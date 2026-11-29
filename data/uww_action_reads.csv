@@ -1,22 +1,22 @@
 side,scouted_opponent,offense_team,team,side_of_ball,role,player,action,read,uses,games,ppp,share_pct
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,Carroll (WI) Pioneers,Defense,Off-ball defender,#23 Jimmy Tarjan,Flare,Through,1,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#20 Andy Colvin,Ball Screen,Pop,1,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#21 Talen Pearson,Ball Screen,Pop,1,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Pop,1,1,0.0,100.0
-Banked,Gustavus Adolphus Golden Gusties,Elmhurst University Bluejays,Elmhurst University Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Slip,1,1,3.0,100.0
-Opponent,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gusties,Offense,Screener,#22 Landon Dimler,Ball Screen,Pop,1,1,0.0,100.0
-Opponent,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gusties,Offense,Screener,#35 Andrew Quam,Ball Screen,Pop,2,1,1.5,100.0
-Opponent,Gustavus Adolphus Golden Gusties,Washington-St. Louis Bears,Gustavus Adolphus Golden Gusties,Defense,Off-ball defender,(no number),Ball Screen,Switch,1,1,0.0,100.0
-Opponent,Gustavus Adolphus Golden Gusties,Washington-St. Louis Bears,Gustavus Adolphus Golden Gusties,Defense,On-ball defender,(no number),Ball Screen,Switch,1,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#34 Jackson Flowers,Ball Screen,Slip,2,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Pop,2,1,0.0,50.0
-UWW,Gustavus Adolphus Golden Gusties,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Roll,1,1,0.0,25.0
-UWW,Gustavus Adolphus Golden Gusties,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Slip,1,1,2.0,25.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Screener,#25 Taveon Vann,Ball Screen,Roll,2,1,1.5,100.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,33.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,1,1,0.0,33.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,33.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0
-UWW,Gustavus Adolphus Golden Gusties,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Down Screen,Pop,1,1,0.0,100.0
+UWW,Olivet Comets,UW-Whitewater,Carroll (WI) Pioneers,Defense,Off-ball defender,#23 Jimmy Tarjan,Flare,Through,1,1,0.0,100.0
+UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#20 Andy Colvin,Ball Screen,Pop,1,1,0.0,100.0
+UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#21 Talen Pearson,Ball Screen,Pop,1,1,0.0,100.0
+UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Pop,1,1,0.0,100.0
+Banked,Olivet Comets,Elmhurst University Bluejays,Elmhurst University Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Slip,1,1,3.0,100.0
+Banked,Olivet Comets,Gustavus Adolphus,Gustavus Adolphus,Offense,Screener,#22 Landon Dimler,Ball Screen,Pop,1,1,0.0,100.0
+Banked,Olivet Comets,Gustavus Adolphus,Gustavus Adolphus,Offense,Screener,#35 Andrew Quam,Ball Screen,Pop,2,1,1.5,100.0
+Banked,Olivet Comets,Washington (St. Louis) Bears,Gustavus Adolphus,Defense,Off-ball defender,(no number),Ball Screen,Switch,1,1,0.0,100.0
+Banked,Olivet Comets,Washington (St. Louis) Bears,Gustavus Adolphus,Defense,On-ball defender,(no number),Ball Screen,Switch,1,1,0.0,100.0
+UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#34 Jackson Flowers,Ball Screen,Slip,2,1,0.0,100.0
+UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Pop,2,1,0.0,50.0
+UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Roll,1,1,0.0,25.0
+UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Slip,1,1,2.0,25.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#25 Taveon Vann,Ball Screen,Roll,2,1,1.5,100.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,33.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,1,1,0.0,33.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,33.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Down Screen,Pop,1,1,0.0,100.0
