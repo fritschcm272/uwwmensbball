@@ -1,12 +1,7 @@
 scouted_opponent,side,team,motion_family,uses,share_pct,ppp,actions,trigger,screener,finish,games
 Olivet Comets,Banked,Elmhurst University Bluejays,Motion,3,100,1.0,Motion (3),,,Post-Up (1) · Hand Off (1),1
-Olivet Comets,Banked,Franklin Grizzlies,Spread Motion,1,100,0.0,Spread Motion (1),,,Off Screen (1),1
-Olivet Comets,Banked,Gustavus Adolphus,Motion,3,60,1.0,Motion (3),Myles Barnette (2),,Non Possession (1) · Post-Up (1),1
-Olivet Comets,Banked,Gustavus Adolphus,5 Out Motion,2,40,1.0,5 Out Motion (2),,,Post-Up (1) · P&R Ball Handler (1),1
-Olivet Comets,Banked,Hope College Flying Dutchmen,Motion,6,55,1.5,Motion (6),,,P&R Ball Handler (4) · ISO (1),1
-Olivet Comets,Banked,Hope College Flying Dutchmen,4-1 Motion,5,45,1.0,4-1 Motion (5),,,Non Possession (2) · Post-Up (2),2
-Olivet Comets,Banked,Washington (St. Louis) Bears,Motion,6,86,0.33,Motion (6),,,P&R Ball Handler (5) · Spot-Up (1),1
-Olivet Comets,Banked,Washington (St. Louis) Bears,SLOB Motion,1,14,0.0,SLOB Motion (1),,,P&R Ball Handler (1),1
+Olivet Comets,Banked,Hope College Flying Dutchmen,Motion,6,67,1.5,Motion (6),,,P&R Ball Handler (4) · ISO (1),1
+Olivet Comets,Banked,Hope College Flying Dutchmen,4-1 Motion,3,33,1.0,4-1 Motion (3),,,Post-Up (2) · P&R Ball Handler (1),1
 Olivet Comets,UWW,UW-Whitewater,5 Out Motion,24,46,0.78,5 Out Motion (24),,Rashad Rogers (1),Spot-Up (6) · P&R Ball Handler (6),3
 Olivet Comets,UWW,UW-Whitewater,Motion,18,35,0.78,Motion (18),Collin Madson (1),,P&R Ball Handler (6) · Post-Up (3),3
 Olivet Comets,UWW,UW-Whitewater,SLOB Motion,6,12,0.4,SLOB Motion (6),,,P&R Ball Handler (4) · Off Screen (2),2

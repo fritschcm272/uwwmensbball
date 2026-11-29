@@ -1,21 +1,42 @@
 opponent,day,date,segment,minutes,detail,ties_to,schedule_is_sample,is_sample
-Gustavus Adolphus Golden Gusties,Recovery + film,"Wed, Nov 25",Film,40,"Scout film: Motion, Split, BOOTY",Opponent sets,True,True
-Gustavus Adolphus Golden Gusties,Recovery + film,"Wed, Nov 25",Shooting,20,"Form and free throws, no contact","Collin Madson, Isaiah Robinson, Rashad Rogers",True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Warm-up / dynamic,10,,,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Madson, Robinson, Rogers",True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Defensive install,12,Take away their most efficient high-volume actions,Key 4,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Defensive install,12,Funnel them into their worst high-volume looks,Key 5,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Defensive install,12,Pressure the actions they turn it over on,Key 6,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Scout team,15,"Scout team runs Motion, Split, BOOTY",Opponent sets,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Press reps,8,Skip the press -- pressure only moved their turnover rate -15.4 points; work half-court defense instead,Pressure response,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Offensive emphasis,10,Feature our best look: Motion,Key 1,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Offensive emphasis,10,Attack their weakest look: Drive to the basket,Key 2,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Special situations,8,Defend their BLOB/SLOB/ATO,Opponent sets,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Late game,8,End-of-game situations,,True,True
-Gustavus Adolphus Golden Gusties,Practice 1,"Thu, Nov 26",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Quam, Schmitt, Dimler, Barnette, Izuora",Key 16,True,True
-Gustavus Adolphus Golden Gusties,Practice 2 (light),"Fri, Nov 27",Warm-up / dynamic,10,,,True,True
-Gustavus Adolphus Golden Gusties,Practice 2 (light),"Fri, Nov 27",Defensive walkthrough,10,Take away their most efficient high-volume actions,Key 4,True,True
-Gustavus Adolphus Golden Gusties,Practice 2 (light),"Fri, Nov 27",Scout team,15,"Scout team runs Motion, Split, BOOTY",Opponent sets,True,True
-Gustavus Adolphus Golden Gusties,Practice 2 (light),"Fri, Nov 27",Offensive emphasis,10,Feature our best look: Motion,Key 1,True,True
-Gustavus Adolphus Golden Gusties,Practice 2 (light),"Fri, Nov 27",Special situations,8,Defend their BLOB/SLOB/ATO,Opponent sets,True,True
-Gustavus Adolphus Golden Gusties,Game day,"Sat, Nov 28",Shootaround,45,"Walk their sets, matchups and the foul list; 50 game-speed shots each",Matchups,True,True
+Olivet Comets,Recovery + film,"Mon, Nov 30",Film,40,"Scout film: 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Olivet Comets,Recovery + film,"Mon, Nov 30",Shooting,20,"Form and free throws, no contact","Collin Madson, Isaiah Robinson, Rashad Rogers",True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Warm-up / dynamic,10,,,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Madson, Robinson, Rogers",True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Defensive install,12,Take away their most efficient high-volume actions,Key 4,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Defensive install,12,Funnel them into their worst high-volume looks,Key 5,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Defensive install,12,Pressure the actions they turn it over on,Key 6,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Offensive emphasis,10,Attack their weakest look: Catch-and-shoot (open),Key 1,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Offensive emphasis,10,Go to our best play call: SLOB,Key 2,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Late game,8,End-of-game situations,,True,True
+Olivet Comets,Practice 1,"Tue, Dec 1",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Schipper, Hardy, Richardson, Kretschman, Shenker",Key 8,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Warm-up / dynamic,10,,,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Madson, Robinson, Rogers",True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Defensive install,12,Take away their most efficient high-volume actions,Key 4,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Defensive install,12,Funnel them into their worst high-volume looks,Key 5,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Defensive install,12,Pressure the actions they turn it over on,Key 6,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Offensive emphasis,10,Attack their weakest look: Catch-and-shoot (open),Key 1,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Offensive emphasis,10,Go to our best play call: SLOB,Key 2,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Late game,8,End-of-game situations,,True,True
+Olivet Comets,Practice 2,"Wed, Dec 2",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Schipper, Hardy, Richardson, Kretschman, Shenker",Key 8,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Warm-up / dynamic,10,,,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Madson, Robinson, Rogers",True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Defensive install,12,Take away their most efficient high-volume actions,Key 4,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Defensive install,12,Funnel them into their worst high-volume looks,Key 5,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Defensive install,12,Pressure the actions they turn it over on,Key 6,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Offensive emphasis,10,Attack their weakest look: Catch-and-shoot (open),Key 1,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Offensive emphasis,10,Go to our best play call: SLOB,Key 2,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Late game,8,End-of-game situations,,True,True
+Olivet Comets,Practice 3,"Thu, Dec 3",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Schipper, Hardy, Richardson, Kretschman, Shenker",Key 8,True,True
+Olivet Comets,Practice 4 (light),"Fri, Dec 4",Warm-up / dynamic,10,,,True,True
+Olivet Comets,Practice 4 (light),"Fri, Dec 4",Defensive walkthrough,10,Take away their most efficient high-volume actions,Key 4,True,True
+Olivet Comets,Practice 4 (light),"Fri, Dec 4",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Olivet Comets,Practice 4 (light),"Fri, Dec 4",Offensive emphasis,10,Attack their weakest look: Catch-and-shoot (open),Key 1,True,True
+Olivet Comets,Practice 4 (light),"Fri, Dec 4",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Olivet Comets,Game day,"Sat, Dec 5",Shootaround,45,"Walk their sets, matchups and the foul list; 50 game-speed shots each",Matchups,True,True

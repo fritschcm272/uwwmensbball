@@ -1,28 +1,23 @@
 opponent,side,player,fga,rim_att,rim_share,rim_fg,other2_att,other2_share,other2_fg,three_att,three_share,three_fg
-Gustavus Adolphus Golden Gusties,Opponent,Andrew Quam,39,11,28,63.6,8,21,62.5,20,51,35.0
-Gustavus Adolphus Golden Gusties,Opponent,Drew Kolander,15,11,73,63.6,4,27,100.0,0,0,
-Gustavus Adolphus Golden Gusties,Opponent,Ethan Sonju,26,3,12,66.7,5,19,40.0,18,69,61.1
-Gustavus Adolphus Golden Gusties,Opponent,Jake Schmitt,40,5,12,80.0,4,10,25.0,31,78,25.8
-Gustavus Adolphus Golden Gusties,Opponent,Jedidiah Streed,2,2,100,0.0,0,0,,0,0,
-Gustavus Adolphus Golden Gusties,Opponent,John Mueller,15,10,67,60.0,5,33,60.0,0,0,
-Gustavus Adolphus Golden Gusties,Opponent,Landon Dimler,31,9,29,77.8,6,19,50.0,16,52,43.8
-Gustavus Adolphus Golden Gusties,Opponent,Mark Graff,3,1,33,0.0,1,33,0.0,1,33,0.0
-Gustavus Adolphus Golden Gusties,Opponent,Mason Uhlenbrauck,1,0,0,,1,100,0.0,0,0,
-Gustavus Adolphus Golden Gusties,Opponent,Max Buslee,16,2,12,100.0,0,0,,14,88,50.0
-Gustavus Adolphus Golden Gusties,Opponent,Myles Barnette,78,45,58,62.2,31,40,48.4,2,3,0.0
-Gustavus Adolphus Golden Gusties,Opponent,Na'Sean Hardy,2,0,0,,1,50,100.0,1,50,100.0
-Gustavus Adolphus Golden Gusties,Opponent,Obinna Izuora,45,19,42,36.8,17,38,52.9,9,20,33.3
-Gustavus Adolphus Golden Gusties,Opponent,Tate Olson,9,0,0,,2,22,0.0,7,78,42.9
-Gustavus Adolphus Golden Gusties,Opponent,Tavian Crawford,13,4,31,25.0,5,38,0.0,4,31,25.0
-Gustavus Adolphus Golden Gusties,Opponent,Tommy Shunmugavelu,4,3,75,33.3,1,25,0.0,0,0,
-Gustavus Adolphus Golden Gusties,UWW,Brock Marino,8,4,50,50.0,3,38,0.0,1,12,0.0
-Gustavus Adolphus Golden Gusties,UWW,Collin Madson,59,28,47,71.4,13,22,30.8,18,31,22.2
-Gustavus Adolphus Golden Gusties,UWW,Darius Chestnut,11,4,36,75.0,2,18,50.0,5,45,20.0
-Gustavus Adolphus Golden Gusties,UWW,Isaiah Robinson,19,10,53,60.0,1,5,0.0,8,42,37.5
-Gustavus Adolphus Golden Gusties,UWW,JR Lukenbill,20,7,35,42.9,4,20,75.0,9,45,33.3
-Gustavus Adolphus Golden Gusties,UWW,Kelton McEwen,39,4,10,75.0,13,33,69.2,22,56,27.3
-Gustavus Adolphus Golden Gusties,UWW,Rashad Rogers,18,9,50,55.6,4,22,50.0,5,28,20.0
-Gustavus Adolphus Golden Gusties,UWW,Taveon Vann,1,1,100,100.0,0,0,,0,0,
-Gustavus Adolphus Golden Gusties,UWW,Trent Grunewald,6,1,17,0.0,0,0,,5,83,40.0
-Gustavus Adolphus Golden Gusties,UWW,Tyshawn Teague-Johnson,33,12,36,41.7,8,24,12.5,13,39,15.4
-Gustavus Adolphus Golden Gusties,UWW,Zavier Castillo,3,2,67,100.0,1,33,0.0,0,0,
+Olivet Comets,Opponent,Alex Genuise,33,10,30,50.0,6,18,33.3,17,52,29.4
+Olivet Comets,Opponent,Conner Schipper,61,16,26,68.8,30,49,30.0,15,25,73.3
+Olivet Comets,Opponent,Kayden Neiderquill,1,1,100,0.0,0,0,,0,0,
+Olivet Comets,Opponent,Lee Hardy,12,10,83,80.0,1,8,0.0,1,8,0.0
+Olivet Comets,Opponent,Levi Stambaugh,3,0,0,,1,33,0.0,2,67,0.0
+Olivet Comets,Opponent,Mike Okello,17,11,65,54.5,5,29,60.0,1,6,100.0
+Olivet Comets,Opponent,Nathan Richardson,57,24,42,50.0,15,26,40.0,18,32,44.4
+Olivet Comets,Opponent,Porter Kretschman,34,33,97,57.6,0,0,,1,3,0.0
+Olivet Comets,Opponent,Sam Howard,52,23,44,73.9,12,23,33.3,17,33,23.5
+Olivet Comets,Opponent,Sean Shenker,36,15,42,60.0,4,11,25.0,17,47,29.4
+Olivet Comets,UWW,Brock Marino,10,6,60,33.3,3,30,0.0,1,10,0.0
+Olivet Comets,UWW,Collin Madson,73,33,45,66.7,17,23,29.4,23,32,26.1
+Olivet Comets,UWW,Darius Chestnut,11,4,36,75.0,2,18,50.0,5,45,20.0
+Olivet Comets,UWW,Isaiah Robinson,25,11,44,54.5,2,8,0.0,12,48,33.3
+Olivet Comets,UWW,JR Lukenbill,21,7,33,42.9,4,19,75.0,10,48,30.0
+Olivet Comets,UWW,Kelton McEwen,47,5,11,60.0,15,32,66.7,27,57,33.3
+Olivet Comets,UWW,Luke Paddock,1,0,0,,0,0,,1,100,0.0
+Olivet Comets,UWW,Rashad Rogers,20,10,50,60.0,4,20,50.0,6,30,16.7
+Olivet Comets,UWW,Taveon Vann,1,1,100,100.0,0,0,,0,0,
+Olivet Comets,UWW,Trent Grunewald,12,2,17,0.0,1,8,0.0,9,75,55.6
+Olivet Comets,UWW,Tyshawn Teague-Johnson,41,14,34,42.9,10,24,10.0,17,41,23.5
+Olivet Comets,UWW,Zavier Castillo,3,2,67,100.0,1,33,0.0,0,0,

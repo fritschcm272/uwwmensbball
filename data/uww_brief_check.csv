@@ -1,5 +1,5 @@
 opponent,file,severity,check,detail
-Gustavus Adolphus Golden Gusties,scouting_brief_Gustavus_Adolphus_Golden_Gusties.html,problem,leftover,"""nan"" in: ...ndan Cargill No Violation — not a possession nan Click ""watch N plays in Synergy"" to see this..."
-Gustavus Adolphus Golden Gusties,scouting_brief_Gustavus_Adolphus_Golden_Gusties.html,problem,missing section,no ROSTER section in the brief
-Gustavus Adolphus Golden Gusties,scouting_brief_Gustavus_Adolphus_Golden_Gusties.html,problem,keys,no Keys to Victory are printed
-Gustavus Adolphus Golden Gusties,scouting_brief_Gustavus_Adolphus_Golden_Gusties.html,note,roster,"19 Offense / Defense box(es) say ""nothing on file yet"""
+Olivet Comets,scouting_brief_Olivet_Comets.html,problem,leftover,"""nan"" in: ... against: Transition 0.38 PPP Worst against: nan 0.62 PPP Who closes it down Conner Schipper ..."
+Olivet Comets,scouting_brief_Olivet_Comets.html,problem,missing section,no ROSTER section in the brief
+Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,no Keys to Victory are printed
+Olivet Comets,scouting_brief_Olivet_Comets.html,note,roster,"12 Offense / Defense box(es) say ""nothing on file yet"""

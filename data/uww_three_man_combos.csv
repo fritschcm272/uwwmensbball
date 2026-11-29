@@ -1,363 +1,240 @@
 lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40,off_per40,on_off,side,scouted_opponent,gp_exact
-"Brock Marino, Collin Madson, Darius Chestnut",5.67,9.0,-3.0,1.0,5.67,-3.0,1.0,0.0,-21.164021164021165,-2.627545434639807,0.7602153943617357,-21.9242365583829,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Collin Madson, Isaiah Robinson",6.390000000000001,11.0,5.0,1.0,6.390000000000001,5.0,1.0,0.0,31.298904538341155,4.311273981461522,-1.2728314134792849,32.57173595182044,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Collin Madson, JR Lukenbill",2.64,6.0,4.0,1.0,2.64,4.0,1.0,0.0,60.60606060606061,3.7523452157598496,-0.994530084535057,61.600590690595666,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Collin Madson, Kelton McEwen",13.11,22.0,4.0,1.0,13.11,4.0,1.0,0.0,12.204424103737605,3.0126153266804745,-1.063759058573233,13.268183162310837,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Collin Madson, Trent Grunewald",5.45,10.0,5.0,1.0,5.45,5.0,1.0,0.0,36.69724770642202,4.4004400440044,-1.265262225596255,37.96250993201827,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Collin Madson, Tyshawn Teague-Johnson",6.07,8.0,-3.0,1.0,6.07,-3.0,1.0,0.0,-19.769357495881383,-2.6047319296722375,0.762146713242299,-20.531504209123682,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Darius Chestnut, Isaiah Robinson",1.52,2.0,-1.0,1.0,1.52,-1.0,1.0,0.0,-26.315789473684212,-0.9633911368015413,0.24691358024691357,-26.562703053931127,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Darius Chestnut, JR Lukenbill",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,1.235712079085573,-120.99619112100174,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Darius Chestnut, Kelton McEwen",7.34,9.0,-8.0,1.0,7.34,-8.0,1.0,0.0,-43.59673024523161,-6.759611322348964,2.048917915226021,-45.64564816045763,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Darius Chestnut, Trent Grunewald",4.04,5.0,-1.0,1.0,4.04,-1.0,1.0,0.0,-9.900990099009901,-0.9082652134423251,0.25081514923501375,-10.151805248244914,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Darius Chestnut, Tyshawn Teague-Johnson",3.15,6.0,-3.0,1.0,3.15,-3.0,1.0,0.0,-38.095238095238095,-2.7809965237543457,0.7482696264887447,-38.84350772172684,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Darius Chestnut, Zavier Castillo",3.19,2.0,-6.0,1.0,3.19,-6.0,1.0,0.0,-75.23510971786834,-5.556841861542024,1.4969126177259402,-76.73202233559428,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Isaiah Robinson, JR Lukenbill",2.64,6.0,4.0,1.0,2.64,4.0,1.0,0.0,60.60606060606061,3.7523452157598496,-0.994530084535057,61.600590690595666,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Isaiah Robinson, Kelton McEwen",6.390000000000001,11.0,5.0,1.0,6.390000000000001,5.0,1.0,0.0,31.298904538341155,4.311273981461522,-1.2728314134792849,32.57173595182044,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Isaiah Robinson, Trent Grunewald",3.4,7.0,2.0,1.0,3.4,2.0,1.0,0.0,23.529411764705884,1.8433179723502304,-0.49962528103922055,24.029037045745106,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Isaiah Robinson, Tyshawn Teague-Johnson",1.87,0.0,-2.0,1.0,1.87,-2.0,1.0,0.0,-42.7807486631016,-1.9106759016001913,0.4948963810702134,-43.27564504417181,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Isaiah Robinson, Zavier Castillo",1.52,2.0,-1.0,1.0,1.52,-1.0,1.0,0.0,-26.315789473684212,-0.9633911368015413,0.24691358024691357,-26.562703053931127,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, JR Lukenbill, Kelton McEwen",4.3100000000000005,6.0,-1.0,1.0,4.3100000000000005,-1.0,1.0,0.0,-9.28074245939675,-0.9027307605506657,0.25124049996859493,-9.531982959365346,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,1.235712079085573,-120.99619112100174,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Kelton McEwen, Trent Grunewald",5.45,10.0,5.0,1.0,5.45,5.0,1.0,0.0,36.69724770642202,4.4004400440044,-1.265262225596255,37.96250993201827,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Kelton McEwen, Tyshawn Teague-Johnson",6.07,8.0,-3.0,1.0,6.07,-3.0,1.0,0.0,-19.769357495881383,-2.6047319296722375,0.762146713242299,-20.531504209123682,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Kelton McEwen, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,1.235712079085573,-120.99619112100174,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Trent Grunewald, Tyshawn Teague-Johnson",1.05,2.0,2.0,1.0,1.05,2.0,1.0,0.0,76.19047619047619,1.94884287454324,-0.49239859666399954,76.6828747871402,UWW,Gustavus Adolphus Golden Gusties,True
-"Brock Marino, Trent Grunewald, Zavier Castillo",1.52,2.0,-1.0,1.0,1.52,-1.0,1.0,0.0,-26.315789473684212,-0.9633911368015413,0.24691358024691357,-26.562703053931127,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Isaiah Robinson",21.23,44.0,-2.0,4.0,21.23,-2.0,4.0,0.0,-3.768252472915685,-1.3065490772497141,0.5622320612832946,-4.3304845341989795,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, JR Lukenbill",28.7,55.0,1.0,4.0,28.7,1.0,4.0,0.0,1.3937282229965156,0.5822416302765647,-0.29669188547693215,1.6904201084734476,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Kelton McEwen",29.01,55.0,1.0,4.0,29.01,1.0,4.0,0.0,1.3788348845225784,0.5796261411389654,-0.2973756598022451,1.6762105443248236,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.740101147156778,87.69662288628723,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Rashad Rogers",22.89,51.0,9.0,3.0,22.89,9.0,3.0,0.0,15.727391874180865,5.724280489743997,-2.5599089810140088,18.287300855194875,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Taveon Vann",9.49,17.0,1.0,2.0,9.49,1.0,2.0,0.0,4.214963119072708,0.8082440897150939,-0.2596896708433422,4.474652789916051,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Trent Grunewald",10.2,28.0,11.0,2.0,10.2,11.0,2.0,0.0,43.13725490196079,8.764940239043824,-2.8698147665014346,46.00706966846222,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Tyshawn Teague-Johnson",20.8,38.0,-8.0,4.0,20.8,-8.0,4.0,0.0,-15.384615384615383,-5.263157894736842,2.2421524663677133,-17.626767850983097,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Darius Chestnut, Zavier Castillo",1.53,0.0,-7.0,1.0,1.53,-7.0,1.0,0.0,-183.0065359477124,-6.742114134360703,1.728501759367862,-184.73503770708027,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Isaiah Robinson, JR Lukenbill",36.94,60.0,8.0,4.0,36.94,8.0,4.0,0.0,8.662696264212236,4.159085001299714,-2.5280455048190866,11.190741769031323,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Isaiah Robinson, Kelton McEwen",77.0,123.0,8.0,4.0,77.0,8.0,4.0,0.0,4.155844155844156,2.735042735042735,-3.6985668053629217,7.854410961207078,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Isaiah Robinson, Rashad Rogers",66.49,120.0,-5.0,4.0,66.49,-5.0,4.0,0.0,-3.007971123477215,-1.8781106207155602,2.0612181799443468,-5.069189303421561,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Isaiah Robinson, Taveon Vann",5.13,3.0,-4.0,2.0,5.13,-4.0,2.0,0.0,-31.18908382066277,-3.5453135386660755,1.010164783130248,-32.199248603793016,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Isaiah Robinson, Trent Grunewald",15.16,30.0,13.0,2.0,15.16,13.0,2.0,0.0,34.30079155672823,9.427121102248005,-3.5049878673496897,37.80577942407792,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Isaiah Robinson, Tyshawn Teague-Johnson",83.05,140.0,3.0,4.0,83.05,3.0,4.0,0.0,1.444912703190849,0.9752133279154815,-1.4912389710451097,2.936151674235959,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Isaiah Robinson, Zavier Castillo",3.23,3.0,-6.0,1.0,3.23,-6.0,1.0,0.0,-74.30340557275541,-5.551700208188758,1.4972861688190153,-75.80069174157443,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, JR Lukenbill, Kelton McEwen",57.32,96.0,5.0,4.0,57.32,5.0,4.0,0.0,3.489183531053733,2.055076037813399,-1.8832391713747643,5.372422702428498,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.740101147156778,87.69662288628723,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, JR Lukenbill, Rashad Rogers",19.82,33.0,-6.0,3.0,19.82,-6.0,3.0,0.0,-12.108980827447022,-4.012036108324975,1.6701461377870561,-13.779126965234077,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, JR Lukenbill, Taveon Vann",8.76,18.0,5.0,2.0,8.76,5.0,2.0,0.0,22.831050228310502,4.1017227235438884,-1.2923235978288963,24.1233738261394,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, JR Lukenbill, Trent Grunewald",6.87,9.0,-7.0,2.0,6.87,-7.0,2.0,0.0,-40.756914119359536,-5.973970556859398,1.7874241940631983,-42.544338313422735,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, JR Lukenbill, Tyshawn Teague-Johnson",28.34,44.0,-3.0,4.0,28.34,-3.0,4.0,0.0,-4.234297812279464,-1.7559262510974538,0.8877052818464269,-5.1220030941258905,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, JR Lukenbill, Zavier Castillo",8.879999999999999,21.0,2.0,2.0,8.879999999999999,2.0,2.0,0.0,9.00900900900901,1.6366612111292964,-0.5173305742369374,9.526339583245946,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Kelton McEwen, Rashad Rogers",70.71,131.0,5.0,4.0,70.71,5.0,4.0,0.0,2.8284542497525105,1.8065215427693975,-2.1549402004094382,4.983394450161949,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Kelton McEwen, Taveon Vann",8.98,16.0,3.0,2.0,8.98,3.0,2.0,0.0,13.3630289532294,2.449979583503471,-0.7764979940468486,14.139526947276249,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Kelton McEwen, Trent Grunewald",19.09,42.0,15.0,2.0,19.09,15.0,2.0,0.0,31.43006809848088,10.154002369267218,-4.154261580004154,35.584329678485034,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson",78.15,124.0,-9.0,4.0,78.15,-9.0,4.0,0.0,-4.606525911708253,-3.046974185357596,4.216938034438328,-8.823463946146582,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Kelton McEwen, Zavier Castillo",16.32,42.0,16.0,2.0,16.32,16.0,2.0,0.0,39.2156862745098,11.363636363636365,-4.3478260869565215,43.56351236146632,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.740101147156778,87.69662288628723,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Rashad Rogers, Trent Grunewald",12.87,36.0,21.0,2.0,12.87,21.0,2.0,0.0,65.26806526806527,15.888027236618122,-5.575838035180882,70.84390330324615,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Rashad Rogers, Tyshawn Teague-Johnson",65.51,114.0,-9.0,4.0,65.51,-9.0,4.0,0.0,-5.4953442222561435,-3.4119988626670454,3.673094582185491,-9.168438804441635,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Rashad Rogers, Zavier Castillo",13.4,34.0,11.0,2.0,13.4,11.0,2.0,0.0,32.83582089552239,8.239700374531836,-2.9309885424993336,35.766809438021724,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,1.246261216350947,-67.03573490056147,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Trent Grunewald, Tyshawn Teague-Johnson",7.33,13.0,6.0,1.0,7.33,6.0,1.0,0.0,32.74215552523874,5.0707796323684775,-1.5365900505794226,34.278745575818164,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Trent Grunewald, Zavier Castillo",3.6399999999999997,9.0,5.0,1.0,3.6399999999999997,5.0,1.0,0.0,54.945054945054956,4.58295142071494,-1.2509382036527394,56.19599314870769,UWW,Gustavus Adolphus Golden Gusties,True
-"Collin Madson, Tyshawn Teague-Johnson, Zavier Castillo",6.55,17.0,6.0,1.0,6.55,6.0,1.0,0.0,36.6412213740458,5.155746509129968,-1.528954577307766,38.17017595135356,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Isaiah Robinson, JR Lukenbill",11.77,23.0,-3.0,4.0,11.77,-3.0,4.0,0.0,-10.195412064570943,-2.3179447556499904,0.7907742998352553,-10.9861863644062,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Isaiah Robinson, Kelton McEwen",1.32,2.0,0.0,1.0,1.32,0.0,1.0,0.0,0.0,0.0,0.0,0.0,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Isaiah Robinson, Rashad Rogers",16.09,34.0,0.0,3.0,16.09,0.0,3.0,0.0,0.0,0.0,0.0,0.0,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Isaiah Robinson, Taveon Vann",2.8200000000000003,2.0,-3.0,2.0,2.8200000000000003,-3.0,2.0,0.0,-42.5531914893617,-2.802428771602055,0.7467330429371499,-43.29992453229885,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Isaiah Robinson, Trent Grunewald",5.97,12.0,3.0,1.0,5.97,3.0,1.0,0.0,20.100502512562816,2.6103980857080704,-0.7616629641383688,20.862165476701186,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson",15.48,32.0,0.0,3.0,15.48,0.0,3.0,0.0,0.0,0.0,0.0,0.0,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Isaiah Robinson, Zavier Castillo",4.65,2.0,-12.0,2.0,4.65,-12.0,2.0,0.0,-103.2258064516129,-10.750279955207168,3.021338201044879,-106.24714465265778,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, JR Lukenbill, Kelton McEwen",21.14,36.0,-3.0,4.0,21.14,-3.0,4.0,0.0,-5.676442762535477,-1.9627085377821394,0.8428150021070375,-6.519257764642514,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.740101147156778,87.69662288628723,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, JR Lukenbill, Rashad Rogers",11.13,20.0,3.0,1.0,11.13,3.0,1.0,0.0,10.78167115902965,2.346958732642284,-0.7874532449635802,11.569124403993229,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, JR Lukenbill, Taveon Vann",7.92,17.0,4.0,2.0,7.92,4.0,2.0,0.0,20.202020202020204,3.33889816360601,-1.0282776349614395,21.230297836981645,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, JR Lukenbill, Trent Grunewald",3.05,5.0,-5.0,1.0,3.05,-5.0,1.0,0.0,-65.57377049180329,-4.645760743321719,1.2463388795413473,-66.82010937134463,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, JR Lukenbill, Tyshawn Teague-Johnson",10.48,21.0,1.0,3.0,10.48,1.0,3.0,0.0,3.8167938931297707,0.7923930269413628,-0.2613695765812859,4.078163469711057,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,1.235712079085573,-120.99619112100174,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Kelton McEwen, Rashad Rogers",11.0,22.0,6.0,2.0,11.0,6.0,2.0,0.0,21.818181818181817,4.705882352941177,-1.5735641227380015,23.39174594091982,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Kelton McEwen, Taveon Vann",6.67,15.0,4.0,2.0,6.67,4.0,2.0,0.0,23.9880059970015,3.4283265481037066,-1.0200828817341407,25.00808887873564,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Kelton McEwen, Trent Grunewald",7.05,18.0,3.0,2.0,7.05,3.0,2.0,0.0,17.02127659574468,2.55047821466525,-0.7669201763916406,17.78819677213632,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson",6.84,8.0,-10.0,2.0,6.84,-10.0,2.0,0.0,-58.47953216374269,-8.539709649871904,2.552974214960429,-61.03250637870312,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Kelton McEwen, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,1.235712079085573,-120.99619112100174,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.740101147156778,87.69662288628723,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Rashad Rogers, Trent Grunewald",5.93,20.0,12.0,2.0,5.93,12.0,2.0,0.0,80.94435075885329,10.450685826257349,-3.0458785455929944,83.99022930444629,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Rashad Rogers, Tyshawn Teague-Johnson",11.1,21.0,-1.0,2.0,11.1,-1.0,2.0,0.0,-3.603603603603604,-0.7827788649706457,0.26243275160740054,-3.866036355211005,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Rashad Rogers, Zavier Castillo",3.13,0.0,-11.0,2.0,3.13,-11.0,2.0,0.0,-140.57507987220447,-10.201715743102248,2.7433131741380383,-143.31839304634252,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Taveon Vann, Tyshawn Teague-Johnson",1.57,0.0,-3.0,1.0,1.57,-3.0,1.0,0.0,-76.43312101910828,-2.886697137358672,0.7409694350108058,-77.1740904541191,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Trent Grunewald, Zavier Castillo",2.8200000000000003,2.0,-5.0,1.0,2.8200000000000003,-5.0,1.0,0.0,-70.92198581560284,-4.670714619336758,1.2445550715619165,-72.16654088716476,UWW,Gustavus Adolphus Golden Gusties,True
-"Darius Chestnut, Tyshawn Teague-Johnson, Zavier Castillo",0.3,0.0,0.0,1.0,0.3,0.0,1.0,0.0,0.0,0.0,0.0,0.0,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, JR Lukenbill, Kelton McEwen",29.62,44.0,10.0,4.0,29.62,10.0,4.0,0.0,13.50438892640108,5.745475438092502,-2.9873039581777445,16.491692884578825,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, JR Lukenbill, Rashad Rogers",8.49,13.0,-5.0,3.0,8.49,-5.0,3.0,0.0,-23.55712603062426,-4.124561765312436,1.290072889118235,-24.847198919742496,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, JR Lukenbill, Taveon Vann",2.09,3.0,1.0,2.0,2.09,1.0,2.0,0.0,19.138755980861248,0.950344499881207,-0.2477854178281608,19.38654139868941,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, JR Lukenbill, Trent Grunewald",4.84,4.0,-4.0,2.0,4.84,-4.0,2.0,0.0,-33.057851239669425,-3.5682426404995535,1.008318628686665,-34.06616986835609,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson",22.15,39.0,9.0,4.0,22.15,9.0,4.0,0.0,16.252821670428894,5.792437650844731,-2.5465091603593404,18.799330830788236,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, JR Lukenbill, Zavier Castillo",1.67,3.0,1.0,1.0,1.67,1.0,1.0,0.0,23.952095808383234,0.9599232061435086,-0.24714241581711457,24.19923822420035,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Kelton McEwen, Rashad Rogers",46.949999999999996,75.0,-18.0,4.0,46.949999999999996,-18.0,4.0,0.0,-15.335463258785945,-8.280621046578494,6.176546281204426,-21.51200953999037,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Kelton McEwen, Taveon Vann",2.31,1.0,-1.0,1.0,2.31,-1.0,1.0,0.0,-17.316017316017316,-0.9454029780193807,0.24812356553563675,-17.56414088155295,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Kelton McEwen, Trent Grunewald",7.38,13.0,5.0,2.0,7.38,5.0,2.0,0.0,27.100271002710027,4.221190375685943,-1.280901754835404,28.381172757545432,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson",62.82,97.0,-6.0,4.0,62.82,-6.0,4.0,0.0,-3.8204393505253105,-2.3341762303053883,2.383316782522343,-6.203756133047653,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Kelton McEwen, Zavier Castillo",3.15,3.0,-6.0,2.0,3.15,-6.0,2.0,0.0,-76.19047619047619,-5.561993047508691,1.4965392529774895,-77.68701544345367,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Rashad Rogers, Trent Grunewald",8.06,17.0,6.0,1.0,8.06,6.0,1.0,0.0,29.776674937965257,4.9937578027465666,-1.5438054805094557,31.320480418474713,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson",62.35,107.0,-12.0,4.0,62.35,-12.0,4.0,0.0,-7.698476343223737,-4.689789936492429,4.744489473163981,-12.442965816387717,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Rashad Rogers, Zavier Castillo",4.58,0.0,-18.0,3.0,4.58,-18.0,3.0,0.0,-157.2052401746725,-16.150740242261104,4.530011325028313,-161.7352514997008,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,1.246261216350947,-67.03573490056147,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Trent Grunewald, Tyshawn Teague-Johnson",6.279999999999999,11.0,4.0,1.0,6.279999999999999,4.0,1.0,0.0,25.477707006369428,3.4572169403630078,-1.0175527855507502,26.49525979192018,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Trent Grunewald, Zavier Castillo",2.85,2.0,-5.0,2.0,2.85,-5.0,2.0,0.0,-70.17543859649122,-4.667444574095683,1.2447874525424782,-71.4202260490337,UWW,Gustavus Adolphus Golden Gusties,True
-"Isaiah Robinson, Tyshawn Teague-Johnson, Zavier Castillo",1.75,0.0,-7.0,2.0,1.75,-7.0,2.0,0.0,-160.0,-6.706586826347305,1.7308524448290783,-161.73085244482908,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Kelton McEwen, Rashad Rogers",18.95,30.0,-6.0,3.0,18.95,-6.0,3.0,0.0,-12.66490765171504,-4.071246819338422,1.6600954554886904,-14.325003107203731,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Kelton McEwen, Taveon Vann",7.51,16.0,5.0,2.0,7.51,5.0,2.0,0.0,26.63115845539281,4.209640075773521,-1.2819691045445802,27.91312755993739,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Kelton McEwen, Trent Grunewald",5.85,9.0,-5.0,2.0,5.85,-5.0,2.0,0.0,-34.188034188034194,-4.362050163576881,1.268472125325046,-35.45650631335924,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",23.310000000000002,30.0,-8.0,3.0,23.310000000000002,-8.0,3.0,0.0,-13.728013728013726,-5.0544937608592635,2.2822908494401255,-16.01030457745385,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Kelton McEwen, Zavier Castillo",10.55,21.0,-3.0,3.0,10.55,-3.0,3.0,0.0,-11.374407582938389,-2.3738872403560833,0.7844675426554226,-12.158875125593811,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.740101147156778,87.69662288628723,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson",6.0,5.0,-11.0,3.0,6.0,-11.0,3.0,0.0,-73.33333333333333,-9.565217391304348,2.793296089385475,-76.1266294227188,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Rashad Rogers, Zavier Castillo",4.46,13.0,4.0,1.0,4.46,4.0,1.0,0.0,35.87443946188341,3.598740440845704,-1.0059097196026656,36.880349181486075,UWW,Gustavus Adolphus Golden Gusties,True
-"JR Lukenbill, Tyshawn Teague-Johnson, Zavier Castillo",2.75,5.0,-3.0,1.0,2.75,-3.0,1.0,0.0,-43.63636363636363,-2.807017543859649,0.7464079119238664,-44.3827715482875,UWW,Gustavus Adolphus Golden Gusties,True
-"Kelton McEwen, Rashad Rogers, Trent Grunewald",6.109999999999999,19.0,11.0,1.0,6.109999999999999,11.0,1.0,0.0,72.01309328968904,9.542398612014747,-2.7952480782669458,74.80834136795599,UWW,Gustavus Adolphus Golden Gusties,True
-"Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",51.03,82.0,-21.0,4.0,51.03,-21.0,4.0,0.0,-16.46090534979424,-9.227727122926508,7.467330429371499,-23.92823577916574,UWW,Gustavus Adolphus Golden Gusties,True
-"Kelton McEwen, Rashad Rogers, Zavier Castillo",13.32,34.0,11.0,2.0,13.32,11.0,2.0,0.0,33.03303303303303,8.252063015753938,-2.9294274300932086,35.962460463126234,UWW,Gustavus Adolphus Golden Gusties,True
-"Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson",1.47,0.0,-2.0,1.0,1.47,-2.0,1.0,0.0,-54.42176870748299,-1.9291053773812394,0.4936747917309472,-54.915443499213936,UWW,Gustavus Adolphus Golden Gusties,True
-"Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson",2.7,6.0,6.0,1.0,2.7,6.0,1.0,0.0,88.88888888888887,5.620608899297423,-1.492351697550056,90.38124058643892,UWW,Gustavus Adolphus Golden Gusties,True
-"Kelton McEwen, Trent Grunewald, Zavier Castillo",3.6399999999999997,9.0,5.0,1.0,3.6399999999999997,5.0,1.0,0.0,54.945054945054956,4.58295142071494,-1.2509382036527394,56.19599314870769,UWW,Gustavus Adolphus Golden Gusties,True
-"Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",8.0,17.0,-1.0,1.0,8.0,-1.0,1.0,0.0,-5.0,-0.8333333333333333,0.257201646090535,-5.257201646090535,UWW,Gustavus Adolphus Golden Gusties,True
-"Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson",4.63,7.0,0.0,1.0,4.63,0.0,1.0,0.0,0.0,0.0,0.0,0.0,UWW,Gustavus Adolphus Golden Gusties,True
-"Rashad Rogers, Trent Grunewald, Zavier Castillo",4.91,9.0,1.0,2.0,4.91,1.0,2.0,0.0,8.146639511201629,0.8906702293475842,-0.25219090851774795,8.398830419719378,UWW,Gustavus Adolphus Golden Gusties,True
-"Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",5.550000000000001,12.0,2.0,2.0,5.550000000000001,2.0,2.0,0.0,14.414414414414411,1.7563117453347972,-0.506425270621004,14.920839685035414,UWW,Gustavus Adolphus Golden Gusties,True
-"Andrew Olson, Andrew Quam, Ethan Sonju",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Andrew Quam, Landon Dimler",0.0,2.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Andrew Quam, Obinna Izuora",0.5,2.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Andrew Quam, Tavian Crawford",0.5,2.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Emmett Olson, John Mueller",1.0,3.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Emmett Olson, Mark Graff",1.9,3.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Emmett Olson, Tate Olson",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Emmett Olson, Tommy Shunmugavelu",1.9,3.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Ethan Sonju, John Mueller",1.7,4.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Ethan Sonju, Landon Dimler",1.7,4.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Ethan Sonju, Obinna Izuora",2.2,4.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Ethan Sonju, Tavian Crawford",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, John Mueller, Landon Dimler",1.7,4.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, John Mueller, Mark Graff",1.0,3.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, John Mueller, Obinna Izuora",1.7,4.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, John Mueller, Tommy Shunmugavelu",1.0,3.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Landon Dimler, Obinna Izuora",1.7,6.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Landon Dimler, Tavian Crawford",0.0,2.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Mark Graff, Tate Olson",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Mark Graff, Tommy Shunmugavelu",1.9,3.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Obinna Izuora, Tavian Crawford",0.5,2.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Olson, Tate Olson, Tommy Shunmugavelu",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, Ethan Sonju",12.1,35.0,15.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, Jake Schmitt",38.3,97.0,26.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, John Mueller",2.6,7.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, Landon Dimler",9.2,20.0,3.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, Max Buslee",3.8,4.0,-1.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, Myles Barnette",33.7,88.0,15.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, Obinna Izuora",31.0,71.0,22.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Drew Kolander, Tavian Crawford",13.9,28.0,10.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ethan Sonju, Jake Schmitt",16.7,49.0,18.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ethan Sonju, John Mueller",10.7,31.0,13.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ethan Sonju, Landon Dimler",3.0999999999999996,14.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ethan Sonju, Max Buslee",6.6,10.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ethan Sonju, Myles Barnette",14.2,45.0,21.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ethan Sonju, Obinna Izuora",9.4,28.0,17.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ethan Sonju, Tavian Crawford",5.9,7.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, John Mueller",31.4,65.0,9.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, Landon Dimler",52.5,112.0,25.0,4.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, Mason Uhlenbrauck",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, Max Buslee",19.7,32.0,1.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, Myles Barnette",88.2,191.0,19.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, Obinna Izuora",75.6,156.0,21.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, Ryker Van Nostrand",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Jake Schmitt, Tavian Crawford",9.7,20.0,6.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, John Mueller, Landon Dimler",8.7,21.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, John Mueller, Max Buslee",28.2,56.0,12.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, John Mueller, Myles Barnette",26.5,61.0,11.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, John Mueller, Obinna Izuora",20.8,53.0,11.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, John Mueller, Tavian Crawford",5.8,6.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Landon Dimler, Mason Uhlenbrauck",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Landon Dimler, Max Buslee",4.4,7.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Landon Dimler, Myles Barnette",50.1,108.0,18.0,4.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Landon Dimler, Obinna Izuora",47.5,100.0,17.0,4.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Landon Dimler, Ryker Van Nostrand",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Landon Dimler, Tavian Crawford",1.5,2.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Mason Uhlenbrauck, Max Buslee",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Mason Uhlenbrauck, Myles Barnette",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Mason Uhlenbrauck, Obinna Izuora",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Mason Uhlenbrauck, Ryker Van Nostrand",10.7,32.0,15.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Mason Uhlenbrauck, Tommy Shunmugavelu",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Max Buslee, Myles Barnette",22.0,45.0,5.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Max Buslee, Obinna Izuora",8.8,20.0,8.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Max Buslee, Ryker Van Nostrand",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Max Buslee, Tavian Crawford",7.0,6.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Max Buslee, Tommy Shunmugavelu",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Myles Barnette, Obinna Izuora",69.0,146.0,11.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Myles Barnette, Ryker Van Nostrand",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Myles Barnette, Tavian Crawford",7.1,20.0,4.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Obinna Izuora, Ryker Van Nostrand",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Obinna Izuora, Tavian Crawford",9.2,17.0,1.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Andrew Quam, Ryker Van Nostrand, Tommy Shunmugavelu",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Devin Pass, Emmett Olson, Mark Graff",1.3,6.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Devin Pass, Emmett Olson, Tate Olson",1.3,6.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Devin Pass, Emmett Olson, Tommy Shunmugavelu",1.3,6.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Devin Pass, Mark Graff, Tate Olson",1.3,6.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Devin Pass, Mark Graff, Tommy Shunmugavelu",1.3,6.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Devin Pass, Tate Olson, Tommy Shunmugavelu",1.3,6.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Ethan Sonju, Jake Schmitt",14.5,31.0,9.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Ethan Sonju, John Mueller",3.8,18.0,8.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Ethan Sonju, Landon Dimler",10.1,25.0,13.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Ethan Sonju, Max Buslee",5.6,18.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Ethan Sonju, Myles Barnette",20.5,54.0,17.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Ethan Sonju, Obinna Izuora",14.1,32.0,20.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Ethan Sonju, Tavian Crawford",15.6,33.0,17.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Jake Schmitt, John Mueller",2.6999999999999997,10.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Jake Schmitt, Landon Dimler",9.6,21.0,4.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Jake Schmitt, Max Buslee",4.3,7.0,0.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Jake Schmitt, Myles Barnette",33.5,77.0,6.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Jake Schmitt, Obinna Izuora",26.6,59.0,18.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Jake Schmitt, Tavian Crawford",13.9,24.0,6.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, John Mueller, Max Buslee",4.0,18.0,8.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, John Mueller, Myles Barnette",3.5,15.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, John Mueller, Obinna Izuora",2.4,7.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, John Mueller, Tavian Crawford",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Landon Dimler, Max Buslee",2.1,2.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Landon Dimler, Myles Barnette",15.1,35.0,10.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Landon Dimler, Obinna Izuora",11.4,25.0,11.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Landon Dimler, Tavian Crawford",10.0,24.0,14.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Max Buslee, Myles Barnette",8.1,22.0,3.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Max Buslee, Obinna Izuora",5.7,5.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Max Buslee, Tavian Crawford",5.3999999999999995,5.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Myles Barnette, Obinna Izuora",26.6,60.0,9.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Myles Barnette, Tavian Crawford",19.5,41.0,12.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Drew Kolander, Obinna Izuora, Tavian Crawford",14.8,28.0,11.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Ethan Sonju, John Mueller",2.0,9.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Ethan Sonju, Landon Dimler",1.6,5.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Ethan Sonju, Max Buslee",2.0,9.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Ethan Sonju, Tavian Crawford",3.6,14.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Ethan Sonju, Tommy Shunmugavelu",1.6,5.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, John Mueller, Mark Graff",1.0,3.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, John Mueller, Max Buslee",2.0,9.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, John Mueller, Tavian Crawford",2.0,9.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, John Mueller, Tommy Shunmugavelu",1.0,3.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Landon Dimler, Tavian Crawford",1.6,5.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Landon Dimler, Tommy Shunmugavelu",1.6,5.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Mark Graff, Tate Olson",2.2,6.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Mark Graff, Tommy Shunmugavelu",3.2,9.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Max Buslee, Tavian Crawford",2.0,9.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Tate Olson, Tommy Shunmugavelu",2.2,6.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Emmett Olson, Tavian Crawford, Tommy Shunmugavelu",1.6,5.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Jake Schmitt, John Mueller",14.299999999999999,43.0,21.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Jake Schmitt, Landon Dimler",4.2,10.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Jake Schmitt, Max Buslee",8.7,14.0,2.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Jake Schmitt, Myles Barnette",19.1,50.0,19.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Jake Schmitt, Obinna Izuora",12.5,30.0,13.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Jake Schmitt, Tavian Crawford",7.2,7.0,-5.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Jake Schmitt, Tommy Shunmugavelu",1.2,0.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, John Mueller, Landon Dimler",6.1,13.0,6.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, John Mueller, Max Buslee",17.6,51.0,25.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, John Mueller, Myles Barnette",16.6,60.0,38.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, John Mueller, Obinna Izuora",10.6,35.0,17.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, John Mueller, Tavian Crawford",4.2,9.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Landon Dimler, Mason Uhlenbrauck",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Landon Dimler, Max Buslee",2.7,3.0,0.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Landon Dimler, Myles Barnette",10.0,26.0,17.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Landon Dimler, Obinna Izuora",7.7,20.0,8.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Landon Dimler, Ryker Van Nostrand",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Landon Dimler, Tavian Crawford",13.3,38.0,21.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Landon Dimler, Tommy Shunmugavelu",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Mason Uhlenbrauck, Ryker Van Nostrand",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Mason Uhlenbrauck, Tavian Crawford",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Max Buslee, Myles Barnette",10.8,33.0,18.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Max Buslee, Obinna Izuora",5.1,6.0,-2.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Max Buslee, Tavian Crawford",4.2,9.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Myles Barnette, Obinna Izuora",9.4,32.0,20.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Myles Barnette, Tavian Crawford",9.5,18.0,9.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Myles Barnette, Tommy Shunmugavelu",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Obinna Izuora, Tavian Crawford",5.8,14.0,10.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Ryker Van Nostrand, Tavian Crawford",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Ethan Sonju, Tavian Crawford, Tommy Shunmugavelu",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, John Mueller, Landon Dimler",12.4,25.0,12.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, John Mueller, Max Buslee",25.7,48.0,11.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, John Mueller, Myles Barnette",31.099999999999998,69.0,19.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, John Mueller, Obinna Izuora",20.599999999999998,46.0,6.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, John Mueller, Tavian Crawford",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Landon Dimler, Mason Uhlenbrauck",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Landon Dimler, Max Buslee",5.5,11.0,6.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Landon Dimler, Myles Barnette",57.1,118.0,25.0,4.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Landon Dimler, Obinna Izuora",48.0,96.0,14.0,4.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Landon Dimler, Ryker Van Nostrand",4.9,20.0,9.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Landon Dimler, Tavian Crawford",2.4,2.0,-4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Landon Dimler, Tommy Shunmugavelu",1.2,0.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Mason Uhlenbrauck, Myles Barnette",6.5,23.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Mason Uhlenbrauck, Obinna Izuora",6.5,23.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Mason Uhlenbrauck, Ryker Van Nostrand",6.5,23.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Max Buslee, Myles Barnette",22.6,39.0,3.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Max Buslee, Obinna Izuora",6.3999999999999995,5.0,-3.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Max Buslee, Tavian Crawford",1.2999999999999998,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Myles Barnette, Obinna Izuora",65.1,138.0,8.0,5.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Myles Barnette, Ryker Van Nostrand",6.5,23.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Myles Barnette, Tavian Crawford",8.9,16.0,0.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Myles Barnette, Tommy Shunmugavelu",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Obinna Izuora, Ryker Van Nostrand",6.5,23.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Obinna Izuora, Tavian Crawford",3.3000000000000003,3.0,-2.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jake Schmitt, Tavian Crawford, Tommy Shunmugavelu",1.2,0.0,-3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Mark Graff, Mason Uhlenbrauck",0.7,5.0,1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Mark Graff, Na'Sean Hardy",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Mark Graff, Ryker Van Nostrand",0.7,5.0,1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Mark Graff, Tate Olson",0.6,5.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Mason Uhlenbrauck, Na'Sean Hardy",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Mason Uhlenbrauck, Ryker Van Nostrand",0.7,5.0,1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Mason Uhlenbrauck, Tate Olson",0.6,5.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Na'Sean Hardy, Ryker Van Nostrand",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Jedidiah Streed, Ryker Van Nostrand, Tate Olson",0.6,5.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Landon Dimler, Max Buslee",14.200000000000001,24.0,5.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Landon Dimler, Myles Barnette",16.4,29.0,9.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Landon Dimler, Obinna Izuora",12.5,26.0,6.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Landon Dimler, Tavian Crawford",2.1,2.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Mark Graff, Tommy Shunmugavelu",1.0,3.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Mason Uhlenbrauck, Max Buslee",2.5,11.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Mason Uhlenbrauck, Myles Barnette",2.5,11.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Mason Uhlenbrauck, Ryker Van Nostrand",2.5,11.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Max Buslee, Myles Barnette",37.3,94.0,30.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Max Buslee, Obinna Izuora",15.5,32.0,8.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Max Buslee, Ryker Van Nostrand",2.5,11.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Max Buslee, Tavian Crawford",7.4,15.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Myles Barnette, Obinna Izuora",18.4,47.0,16.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Myles Barnette, Ryker Van Nostrand",2.5,11.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Myles Barnette, Tavian Crawford",1.2,2.0,2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"John Mueller, Obinna Izuora, Tavian Crawford",3.1,8.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Mason Uhlenbrauck, Myles Barnette",6.0,20.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Mason Uhlenbrauck, Obinna Izuora",6.0,20.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Mason Uhlenbrauck, Ryker Van Nostrand",9.3,33.0,12.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Mason Uhlenbrauck, Tavian Crawford",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Max Buslee, Myles Barnette",11.6,21.0,4.0,3.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Max Buslee, Obinna Izuora",5.9,8.0,-2.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Max Buslee, Tavian Crawford",2.5,2.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Myles Barnette, Obinna Izuora",52.6,98.0,9.0,4.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Myles Barnette, Ryker Van Nostrand",6.0,20.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Myles Barnette, Tavian Crawford",6.0,14.0,8.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Myles Barnette, Tommy Shunmugavelu",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Obinna Izuora, Ryker Van Nostrand",6.0,20.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Obinna Izuora, Tavian Crawford",5.8,16.0,12.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Ryker Van Nostrand, Tavian Crawford",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Landon Dimler, Tavian Crawford, Tommy Shunmugavelu",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mark Graff, Mason Uhlenbrauck, Na'Sean Hardy",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mark Graff, Mason Uhlenbrauck, Ryker Van Nostrand",0.7,5.0,1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mark Graff, Mason Uhlenbrauck, Tate Olson",0.6,5.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mark Graff, Na'Sean Hardy, Ryker Van Nostrand",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mark Graff, Ryker Van Nostrand, Tate Olson",0.6,5.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mark Graff, Tate Olson, Tommy Shunmugavelu",2.2,6.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Max Buslee, Myles Barnette",2.5,11.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Max Buslee, Ryker Van Nostrand",8.3,23.0,10.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Max Buslee, Tommy Shunmugavelu",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Myles Barnette, Obinna Izuora",7.6000000000000005,23.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Myles Barnette, Ryker Van Nostrand",10.100000000000001,34.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Na'Sean Hardy, Ryker Van Nostrand",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Obinna Izuora, Ryker Van Nostrand",7.6000000000000005,23.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Ryker Van Nostrand, Tate Olson",0.6,5.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Ryker Van Nostrand, Tavian Crawford",3.3,13.0,7.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Mason Uhlenbrauck, Ryker Van Nostrand, Tommy Shunmugavelu",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Max Buslee, Myles Barnette, Obinna Izuora",10.8,24.0,8.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Max Buslee, Myles Barnette, Ryker Van Nostrand",2.5,11.0,4.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Max Buslee, Myles Barnette, Tavian Crawford",2.5999999999999996,3.0,-1.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Max Buslee, Obinna Izuora, Tavian Crawford",5.4,11.0,5.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Max Buslee, Ryker Van Nostrand, Tommy Shunmugavelu",5.8,12.0,6.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Myles Barnette, Obinna Izuora, Ryker Van Nostrand",7.6000000000000005,23.0,3.0,1.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
-"Myles Barnette, Obinna Izuora, Tavian Crawford",7.8999999999999995,15.0,-1.0,2.0,,,,,,,,,Opponent,Gustavus Adolphus Golden Gusties,False
+"Brock Marino, Collin Madson, Darius Chestnut",5.67,9.0,-3.0,1.0,5.67,-3.0,1.0,0.0,-21.164021164021165,-2.627545434639807,-1.0133765707336846,-20.15064459328748,UWW,Olivet Comets,True
+"Brock Marino, Collin Madson, Isaiah Robinson",12.16,16.0,-2.0,2.0,12.16,-2.0,2.0,0.0,-6.578947368421053,-1.5337423312883436,-1.2574003248284171,-5.321547043592636,UWW,Olivet Comets,True
+"Brock Marino, Collin Madson, JR Lukenbill",5.37,13.0,6.0,2.0,5.37,6.0,2.0,0.0,44.6927374301676,5.289839100727352,-2.833147829606395,47.52588525977399,UWW,Olivet Comets,True
+"Brock Marino, Collin Madson, Kelton McEwen",26.11,37.0,-5.0,2.0,26.11,-5.0,2.0,0.0,-7.659900421294523,-3.025260928755105,-0.6782726656115757,-6.981627755682948,UWW,Olivet Comets,True
+"Brock Marino, Collin Madson, Trent Grunewald",10.129999999999999,15.0,6.0,2.0,10.129999999999999,6.0,2.0,0.0,23.692003948667328,4.7875523638539805,-2.903058579574909,26.595062528242238,UWW,Olivet Comets,True
+"Brock Marino, Collin Madson, Tyshawn Teague-Johnson",17.169999999999998,21.0,-12.0,2.0,17.169999999999998,-12.0,2.0,0.0,-27.955736750145608,-8.396011894350185,0.8608630151727106,-28.81659976531832,UWW,Olivet Comets,True
+"Brock Marino, Collin Madson, Zavier Castillo",1.72,0.0,-5.0,1.0,1.72,-5.0,1.0,0.0,-116.27906976744185,-4.793863854266539,-0.5960955739903631,-115.68297419345149,UWW,Olivet Comets,True
+"Brock Marino, Darius Chestnut, Isaiah Robinson",1.52,2.0,-1.0,1.0,1.52,-1.0,1.0,0.0,-26.315789473684212,-0.9633911368015413,-1.3895092054984866,-24.926280268185725,UWW,Olivet Comets,True
+"Brock Marino, Darius Chestnut, JR Lukenbill",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,-0.5959475566150179,-119.16453148530115,UWW,Olivet Comets,True
+"Brock Marino, Darius Chestnut, Kelton McEwen",7.34,9.0,-8.0,1.0,7.34,-8.0,1.0,0.0,-43.59673024523161,-6.759611322348964,0.0,-43.59673024523161,UWW,Olivet Comets,True
+"Brock Marino, Darius Chestnut, Trent Grunewald",4.04,5.0,-1.0,1.0,4.04,-1.0,1.0,0.0,-9.900990099009901,-0.9082652134423251,-1.407105884717825,-8.493884214292075,UWW,Olivet Comets,True
+"Brock Marino, Darius Chestnut, Tyshawn Teague-Johnson",3.15,6.0,-3.0,1.0,3.15,-3.0,1.0,0.0,-38.095238095238095,-2.7809965237543457,-1.0006003602161297,-37.09463773502196,UWW,Olivet Comets,True
+"Brock Marino, Darius Chestnut, Zavier Castillo",3.19,2.0,-6.0,1.0,3.19,-6.0,1.0,0.0,-75.23510971786834,-5.556841861542024,-0.400320256204964,-74.83478946166338,UWW,Olivet Comets,True
+"Brock Marino, Isaiah Robinson, JR Lukenbill",2.64,6.0,4.0,1.0,2.64,4.0,1.0,0.0,60.60606060606061,3.7523452157598496,-2.3953291082389336,63.00138971429954,UWW,Olivet Comets,True
+"Brock Marino, Isaiah Robinson, Kelton McEwen",12.91,19.0,1.0,2.0,12.91,1.0,2.0,0.0,3.098373353989156,0.756000756000756,-1.8935409215232486,4.991914275512404,UWW,Olivet Comets,True
+"Brock Marino, Isaiah Robinson, Luke Paddock",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,-1.3825112329037672,-78.61748876709623,UWW,Olivet Comets,True
+"Brock Marino, Isaiah Robinson, Trent Grunewald",5.68,10.0,4.0,2.0,5.68,4.0,2.0,0.0,28.169014084507044,3.502626970227671,-2.4322270078540664,30.60124109236111,UWW,Olivet Comets,True
+"Brock Marino, Isaiah Robinson, Tyshawn Teague-Johnson",6.609999999999999,5.0,-9.0,2.0,6.609999999999999,-9.0,2.0,0.0,-54.46293494704993,-7.723664449688909,0.20364524997454433,-54.66658019702447,UWW,Olivet Comets,True
+"Brock Marino, Isaiah Robinson, Zavier Castillo",2.77,5.0,1.0,2.0,2.77,1.0,2.0,0.0,14.44043321299639,0.9352349777881692,-1.7976630380505343,16.238096251046926,UWW,Olivet Comets,True
+"Brock Marino, JR Lukenbill, Kelton McEwen",7.04,13.0,1.0,2.0,7.04,1.0,2.0,0.0,5.6818181818181825,0.8503401360544217,-1.8368284096127352,7.518646591430918,UWW,Olivet Comets,True
+"Brock Marino, JR Lukenbill, Trent Grunewald",0.7,2.0,0.0,1.0,0.7,0.0,1.0,0.0,0.0,0.0,-1.5815746552661492,1.5815746552661492,UWW,Olivet Comets,True
+"Brock Marino, JR Lukenbill, Tyshawn Teague-Johnson",2.03,5.0,2.0,1.0,2.03,2.0,1.0,0.0,39.40886699507389,1.903402331667856,-1.9900497512437811,41.398916746317674,UWW,Olivet Comets,True
+"Brock Marino, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,-0.5959475566150179,-119.16453148530115,UWW,Olivet Comets,True
+"Brock Marino, Kelton McEwen, Trent Grunewald",10.879999999999999,18.0,9.0,2.0,10.879999999999999,9.0,2.0,0.0,33.08823529411765,7.075471698113208,-3.5389018995576373,36.62713719367529,UWW,Olivet Comets,True
+"Brock Marino, Kelton McEwen, Tyshawn Teague-Johnson",17.169999999999998,21.0,-12.0,2.0,17.169999999999998,-12.0,2.0,0.0,-27.955736750145608,-8.396011894350185,0.8608630151727106,-28.81659976531832,UWW,Olivet Comets,True
+"Brock Marino, Kelton McEwen, Zavier Castillo",4.14,3.0,-7.0,2.0,4.14,-7.0,2.0,0.0,-67.6328502415459,-6.3434526506569995,-0.20111619488159282,-67.4317340466643,UWW,Olivet Comets,True
+"Brock Marino, Luke Paddock, Trent Grunewald",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,-1.3825112329037672,-78.61748876709623,UWW,Olivet Comets,True
+"Brock Marino, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,-1.3825112329037672,-78.61748876709623,UWW,Olivet Comets,True
+"Brock Marino, Trent Grunewald, Tyshawn Teague-Johnson",3.83,5.0,3.0,2.0,3.83,3.0,2.0,0.0,31.33159268929504,2.737850787132101,-2.208835341365462,33.5404280306605,UWW,Olivet Comets,True
+"Brock Marino, Trent Grunewald, Zavier Castillo",2.94,5.0,1.0,2.0,2.94,1.0,2.0,0.0,13.605442176870747,0.9315323707498836,-1.7991903643360487,15.404632541206796,UWW,Olivet Comets,True
+"Brock Marino, Tyshawn Teague-Johnson, Zavier Castillo",1.55,0.0,-5.0,1.0,1.55,-5.0,1.0,0.0,-129.03225806451613,-4.813477737665464,-0.5955926146515784,-128.43666544986456,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Isaiah Robinson",21.23,44.0,-2.0,4.0,21.23,-2.0,4.0,0.0,-3.768252472915685,-1.3065490772497141,-1.3201320132013201,-2.448120459714365,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, JR Lukenbill",28.7,55.0,1.0,4.0,28.7,1.0,4.0,0.0,1.3937282229965156,0.5822416302765647,-2.0650490449148164,3.4587772679113318,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Kelton McEwen",29.01,55.0,1.0,4.0,29.01,1.0,4.0,0.0,1.3788348845225784,0.5796261411389654,-2.0687277324445468,3.447562616967125,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Rashad Rogers",22.89,51.0,9.0,3.0,22.89,9.0,3.0,0.0,15.727391874180865,5.724280489743997,-3.7748417897191078,19.502233663899972,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Taveon Vann",9.49,17.0,1.0,2.0,9.49,1.0,2.0,0.0,4.214963119072708,0.8082440897150939,-1.860080603492818,6.0750437225655265,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Trent Grunewald",10.2,28.0,11.0,2.0,10.2,11.0,2.0,0.0,43.13725490196079,8.764940239043824,-3.9412954415806665,47.07855034354145,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Tyshawn Teague-Johnson",20.8,38.0,-8.0,4.0,20.8,-8.0,4.0,0.0,-15.384615384615383,-5.263157894736842,0.0,-15.384615384615383,UWW,Olivet Comets,True
+"Collin Madson, Darius Chestnut, Zavier Castillo",1.53,0.0,-7.0,1.0,1.53,-7.0,1.0,0.0,-183.0065359477124,-6.742114134360703,-0.19851116625310172,-182.8080247814593,UWW,Olivet Comets,True
+"Collin Madson, Isaiah Robinson, JR Lukenbill",36.94,60.0,8.0,4.0,36.94,8.0,4.0,0.0,8.662696264212236,4.159085001299714,-3.8533325305557224,12.516028794767958,UWW,Olivet Comets,True
+"Collin Madson, Isaiah Robinson, Kelton McEwen",97.1,151.0,0.0,5.0,97.1,0.0,5.0,0.0,0.0,0.0,-3.0208628339469454,3.0208628339469454,UWW,Olivet Comets,True
+"Collin Madson, Isaiah Robinson, Rashad Rogers",77.92,135.0,-4.0,5.0,77.92,-4.0,5.0,0.0,-2.0533880903490758,-1.3568521031207599,-1.2788745903604828,-0.774513499988593,UWW,Olivet Comets,True
+"Collin Madson, Isaiah Robinson, Taveon Vann",5.13,3.0,-4.0,2.0,5.13,-4.0,2.0,0.0,-31.18908382066277,-3.5453135386660755,-0.808489135927236,-30.380594684735534,UWW,Olivet Comets,True
+"Collin Madson, Isaiah Robinson, Trent Grunewald",24.5,43.0,9.0,3.0,24.5,9.0,3.0,0.0,14.693877551020408,5.5813953488372094,-3.808883661009354,18.502761212029764,UWW,Olivet Comets,True
+"Collin Madson, Isaiah Robinson, Tyshawn Teague-Johnson",101.12,163.0,-3.0,5.0,101.12,-3.0,5.0,0.0,-1.1867088607594936,-0.8503401360544217,-1.9625159454420569,0.7758070846825633,UWW,Olivet Comets,True
+"Collin Madson, Isaiah Robinson, Zavier Castillo",3.23,3.0,-6.0,1.0,3.23,-6.0,1.0,0.0,-74.30340557275541,-5.551700208188758,-0.40040040040040037,-73.90300517235501,UWW,Olivet Comets,True
+"Collin Madson, JR Lukenbill, Kelton McEwen",60.05,103.0,7.0,5.0,60.05,7.0,5.0,0.0,4.6627810158201495,2.798600699650175,-4.19639110365086,8.859172119471008,UWW,Olivet Comets,True
+"Collin Madson, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Collin Madson, JR Lukenbill, Rashad Rogers",19.82,33.0,-6.0,3.0,19.82,-6.0,3.0,0.0,-12.108980827447022,-4.012036108324975,-0.43665738769717805,-11.672323439749844,UWW,Olivet Comets,True
+"Collin Madson, JR Lukenbill, Taveon Vann",8.76,18.0,5.0,2.0,8.76,5.0,2.0,0.0,22.831050228310502,4.1017227235438884,-2.6766870849848146,25.507737313295316,UWW,Olivet Comets,True
+"Collin Madson, JR Lukenbill, Trent Grunewald",7.57,11.0,-7.0,3.0,7.57,-7.0,3.0,0.0,-36.98811096433289,-5.886062644523859,-0.20464545175483476,-36.783465512578054,UWW,Olivet Comets,True
+"Collin Madson, JR Lukenbill, Tyshawn Teague-Johnson",30.37,49.0,-1.0,5.0,30.37,-1.0,5.0,0.0,-1.317089232795522,-0.5684240443370754,-1.6216842349125449,0.30459500211702295,UWW,Olivet Comets,True
+"Collin Madson, JR Lukenbill, Zavier Castillo",8.879999999999999,21.0,2.0,2.0,8.879999999999999,2.0,2.0,0.0,9.00900900900901,1.6366612111292964,-2.0602626834921454,11.069271692501154,UWW,Olivet Comets,True
+"Collin Madson, Kelton McEwen, Rashad Rogers",88.6,159.0,1.0,5.0,88.6,1.0,5.0,0.0,0.45146726862302483,0.3110419906687403,-3.1460281394739145,3.5974954080969392,UWW,Olivet Comets,True
+"Collin Madson, Kelton McEwen, Taveon Vann",8.98,16.0,3.0,2.0,8.98,3.0,2.0,0.0,13.3630289532294,2.449979583503471,-2.2674568410203557,15.630485794249754,UWW,Olivet Comets,True
+"Collin Madson, Kelton McEwen, Trent Grunewald",38.69,76.0,9.0,3.0,38.69,9.0,3.0,0.0,9.304729904368054,4.574914220358368,-4.137763173907752,13.442493078275806,UWW,Olivet Comets,True
+"Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson",109.19,171.0,-20.0,5.0,109.19,-20.0,5.0,0.0,-7.32667826724059,-5.362289697700918,5.115089514066496,-12.441767781307085,UWW,Olivet Comets,True
+"Collin Madson, Kelton McEwen, Zavier Castillo",18.19,45.0,13.0,3.0,18.19,13.0,3.0,0.0,28.587135788894997,8.936243340780203,-4.544470893745942,33.131606682640935,UWW,Olivet Comets,True
+"Collin Madson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Collin Madson, Rashad Rogers, Trent Grunewald",24.74,54.0,14.0,3.0,24.74,14.0,3.0,0.0,22.635408245755862,8.649984553599012,-4.935778787368894,27.571187033124755,UWW,Olivet Comets,True
+"Collin Madson, Rashad Rogers, Tyshawn Teague-Johnson",82.4,137.0,-11.0,5.0,82.4,-11.0,5.0,0.0,-5.339805825242719,-3.5947712418300655,0.9947774185525988,-6.334583243795318,UWW,Olivet Comets,True
+"Collin Madson, Rashad Rogers, Zavier Castillo",13.4,34.0,11.0,2.0,13.4,11.0,2.0,0.0,32.83582089552239,8.239700374531836,-4.0078046722564995,36.843625567778886,UWW,Olivet Comets,True
+"Collin Madson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,-0.600030001500075,-65.18944368271045,UWW,Olivet Comets,True
+"Collin Madson, Trent Grunewald, Tyshawn Teague-Johnson",24.03,40.0,2.0,2.0,24.03,2.0,2.0,0.0,3.329171868497711,1.2494143370295174,-2.2346368715083798,5.563808740006091,UWW,Olivet Comets,True
+"Collin Madson, Trent Grunewald, Zavier Castillo",3.96,12.0,7.0,2.0,3.96,7.0,2.0,0.0,70.70707070707071,6.369426751592356,-3.014015170543025,73.72108587761373,UWW,Olivet Comets,True
+"Collin Madson, Tyshawn Teague-Johnson, Zavier Castillo",8.25,20.0,3.0,2.0,8.25,3.0,2.0,0.0,14.545454545454547,2.4870466321243523,-2.258958825341411,16.804413370795956,UWW,Olivet Comets,True
+"Darius Chestnut, Isaiah Robinson, JR Lukenbill",11.77,23.0,-3.0,4.0,11.77,-3.0,4.0,0.0,-10.195412064570943,-2.3179447556499904,-1.045696957021855,-9.149715107549088,UWW,Olivet Comets,True
+"Darius Chestnut, Isaiah Robinson, Kelton McEwen",1.32,2.0,0.0,1.0,1.32,0.0,1.0,0.0,0.0,0.0,-1.586435972435675,1.586435972435675,UWW,Olivet Comets,True
+"Darius Chestnut, Isaiah Robinson, Rashad Rogers",16.09,34.0,0.0,3.0,16.09,0.0,3.0,0.0,0.0,0.0,-1.7117791804857174,1.7117791804857174,UWW,Olivet Comets,True
+"Darius Chestnut, Isaiah Robinson, Taveon Vann",2.8200000000000003,2.0,-3.0,2.0,2.8200000000000003,-3.0,2.0,0.0,-42.5531914893617,-2.802428771602055,-0.9989511013435892,-41.554240388018115,UWW,Olivet Comets,True
+"Darius Chestnut, Isaiah Robinson, Trent Grunewald",5.97,12.0,3.0,1.0,5.97,3.0,1.0,0.0,20.100502512562816,2.6103980857080704,-2.2328224906119964,22.333325003174814,UWW,Olivet Comets,True
+"Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson",15.48,32.0,0.0,3.0,15.48,0.0,3.0,0.0,0.0,0.0,-1.7062116768861635,1.7062116768861635,UWW,Olivet Comets,True
+"Darius Chestnut, Isaiah Robinson, Zavier Castillo",4.65,2.0,-12.0,2.0,4.65,-12.0,2.0,0.0,-103.2258064516129,-10.750279955207168,0.8065329166246598,-104.03233936823756,UWW,Olivet Comets,True
+"Darius Chestnut, JR Lukenbill, Kelton McEwen",21.14,36.0,-3.0,4.0,21.14,-3.0,4.0,0.0,-5.676442762535477,-1.9627085377821394,-1.099565671559734,-4.576877090975743,UWW,Olivet Comets,True
+"Darius Chestnut, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Darius Chestnut, JR Lukenbill, Rashad Rogers",11.13,20.0,3.0,1.0,11.13,3.0,1.0,0.0,10.78167115902965,2.346958732642284,-2.2928608650338718,13.07453202406352,UWW,Olivet Comets,True
+"Darius Chestnut, JR Lukenbill, Taveon Vann",7.92,17.0,4.0,2.0,7.92,4.0,2.0,0.0,20.202020202020204,3.33889816360601,-2.4601506842294087,22.662170886249612,UWW,Olivet Comets,True
+"Darius Chestnut, JR Lukenbill, Trent Grunewald",3.05,5.0,-5.0,1.0,3.05,-5.0,1.0,0.0,-65.57377049180329,-4.645760743321719,-0.6000600060006002,-64.97371048580268,UWW,Olivet Comets,True
+"Darius Chestnut, JR Lukenbill, Tyshawn Teague-Johnson",10.48,21.0,1.0,3.0,10.48,1.0,3.0,0.0,3.8167938931297707,0.7923930269413628,-1.8696442482472084,5.686438141376979,UWW,Olivet Comets,True
+"Darius Chestnut, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,-0.5959475566150179,-119.16453148530115,UWW,Olivet Comets,True
+"Darius Chestnut, Kelton McEwen, Rashad Rogers",11.0,22.0,6.0,2.0,11.0,6.0,2.0,0.0,21.818181818181817,4.705882352941177,-2.916211008696558,24.734392826878373,UWW,Olivet Comets,True
+"Darius Chestnut, Kelton McEwen, Taveon Vann",6.67,15.0,4.0,2.0,6.67,4.0,2.0,0.0,23.9880059970015,3.4283265481037066,-2.4444897127724587,26.43249570977396,UWW,Olivet Comets,True
+"Darius Chestnut, Kelton McEwen, Trent Grunewald",7.05,18.0,3.0,2.0,7.05,3.0,2.0,0.0,17.02127659574468,2.55047821466525,-2.245127053780998,19.266403649525678,UWW,Olivet Comets,True
+"Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson",6.84,8.0,-10.0,2.0,6.84,-10.0,2.0,0.0,-58.47953216374269,-8.539709649871904,0.407767980019369,-58.88730014376206,UWW,Olivet Comets,True
+"Darius Chestnut, Kelton McEwen, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,-0.5959475566150179,-119.16453148530115,UWW,Olivet Comets,True
+"Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Darius Chestnut, Rashad Rogers, Trent Grunewald",5.93,20.0,12.0,2.0,5.93,12.0,2.0,0.0,80.94435075885329,10.450685826257349,-4.058853373921868,85.00320413277515,UWW,Olivet Comets,True
+"Darius Chestnut, Rashad Rogers, Tyshawn Teague-Johnson",11.1,21.0,-1.0,2.0,11.1,-1.0,2.0,0.0,-3.603603603603604,-0.7827788649706457,-1.458865211274944,-2.14473839232866,UWW,Olivet Comets,True
+"Darius Chestnut, Rashad Rogers, Zavier Castillo",3.13,0.0,-11.0,2.0,3.13,-11.0,2.0,0.0,-140.57507987220447,-10.201715743102248,0.6003001500750376,-141.1753800222795,UWW,Olivet Comets,True
+"Darius Chestnut, Taveon Vann, Tyshawn Teague-Johnson",1.57,0.0,-3.0,1.0,1.57,-3.0,1.0,0.0,-76.43312101910828,-2.886697137358672,-0.9927529038022436,-75.44036811530604,UWW,Olivet Comets,True
+"Darius Chestnut, Trent Grunewald, Zavier Castillo",2.8200000000000003,2.0,-5.0,1.0,2.8200000000000003,-5.0,1.0,0.0,-70.92198581560284,-4.670714619336758,-0.5993706608061535,-70.32261515479668,UWW,Olivet Comets,True
+"Darius Chestnut, Tyshawn Teague-Johnson, Zavier Castillo",0.3,0.0,0.0,1.0,0.3,0.0,1.0,0.0,0.0,0.0,-1.5784541015143294,1.5784541015143294,UWW,Olivet Comets,True
+"Isaiah Robinson, JR Lukenbill, Kelton McEwen",29.62,44.0,10.0,4.0,29.62,10.0,4.0,0.0,13.50438892640108,5.745475438092502,-4.152009688022606,17.656398614423686,UWW,Olivet Comets,True
+"Isaiah Robinson, JR Lukenbill, Rashad Rogers",8.49,13.0,-5.0,3.0,8.49,-5.0,3.0,0.0,-23.55712603062426,-4.124561765312436,-0.6168397244782564,-22.940286306146003,UWW,Olivet Comets,True
+"Isaiah Robinson, JR Lukenbill, Taveon Vann",2.09,3.0,1.0,2.0,2.09,1.0,2.0,0.0,19.138755980861248,0.950344499881207,-1.791579575992834,20.930335556854082,UWW,Olivet Comets,True
+"Isaiah Robinson, JR Lukenbill, Trent Grunewald",4.84,4.0,-4.0,2.0,4.84,-4.0,2.0,0.0,-33.057851239669425,-3.5682426404995535,-0.8073061203895251,-32.2505451192799,UWW,Olivet Comets,True
+"Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson",22.15,39.0,9.0,4.0,22.15,9.0,4.0,0.0,16.252821670428894,5.792437650844731,-3.759398496240602,20.012220166669497,UWW,Olivet Comets,True
+"Isaiah Robinson, JR Lukenbill, Zavier Castillo",1.67,3.0,1.0,1.0,1.67,1.0,1.0,0.0,23.952095808383234,0.9599232061435086,-1.7878426698450536,25.73993847822829,UWW,Olivet Comets,True
+"Isaiah Robinson, Kelton McEwen, Rashad Rogers",56.91,90.0,-17.0,5.0,56.91,-17.0,5.0,0.0,-11.948690915480585,-7.0168197296460635,2.463728442376129,-14.412419357856713,UWW,Olivet Comets,True
+"Isaiah Robinson, Kelton McEwen, Taveon Vann",2.31,1.0,-1.0,1.0,2.31,-1.0,1.0,0.0,-17.316017316017316,-0.9454029780193807,-1.3949780789159028,-15.921039237101413,UWW,Olivet Comets,True
+"Isaiah Robinson, Kelton McEwen, Trent Grunewald",16.0,29.0,4.0,3.0,16.0,4.0,3.0,0.0,10.0,2.8571428571428568,-2.566433192535957,12.566433192535957,UWW,Olivet Comets,True
+"Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson",79.42,120.0,-12.0,5.0,79.42,-12.0,5.0,0.0,-6.043817678166708,-4.019427231619494,1.2943936574710784,-7.338211335637787,UWW,Olivet Comets,True
+"Isaiah Robinson, Kelton McEwen, Zavier Castillo",3.9,6.0,-3.0,3.0,3.9,-3.0,3.0,0.0,-30.76923076923077,-2.733485193621868,-1.0043690051725005,-29.76486176405827,UWW,Olivet Comets,True
+"Isaiah Robinson, Luke Paddock, Rashad Rogers",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Isaiah Robinson, Luke Paddock, Trent Grunewald",1.88,3.0,2.0,1.0,1.88,2.0,1.0,0.0,42.5531914893617,1.9102196752626552,-1.9885657469550087,44.54175723631671,UWW,Olivet Comets,True
+"Isaiah Robinson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Isaiah Robinson, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,-1.3825112329037672,-78.61748876709623,UWW,Olivet Comets,True
+"Isaiah Robinson, Rashad Rogers, Trent Grunewald",13.379999999999999,25.0,7.0,2.0,13.379999999999999,7.0,2.0,0.0,20.92675635276532,5.2454102660172355,-3.1637226469812814,24.0904789997466,UWW,Olivet Comets,True
+"Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson",72.69,120.0,-6.0,5.0,72.69,-6.0,5.0,0.0,-3.3016921172100706,-2.1297364451149168,-0.6137793463249962,-2.6879127708850743,UWW,Olivet Comets,True
+"Isaiah Robinson, Rashad Rogers, Zavier Castillo",4.58,0.0,-18.0,3.0,4.58,-18.0,3.0,0.0,-157.2052401746725,-16.150740242261104,2.015621063240111,-159.2208612379126,UWW,Olivet Comets,True
+"Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,-0.600030001500075,-65.18944368271045,UWW,Olivet Comets,True
+"Isaiah Robinson, Trent Grunewald, Tyshawn Teague-Johnson",13.5,22.0,5.0,2.0,13.5,5.0,2.0,0.0,14.814814814814813,3.7383177570093458,-2.743628976942964,17.558443791757778,UWW,Olivet Comets,True
+"Isaiah Robinson, Trent Grunewald, Zavier Castillo",4.1,5.0,-3.0,3.0,4.1,-3.0,3.0,0.0,-29.268292682926834,-2.721088435374149,-1.005378776454029,-28.262913906472804,UWW,Olivet Comets,True
+"Isaiah Robinson, Tyshawn Teague-Johnson, Zavier Castillo",1.75,0.0,-7.0,2.0,1.75,-7.0,2.0,0.0,-160.0,-6.706586826347305,-0.1987281399046105,-159.8012718600954,UWW,Olivet Comets,True
+"JR Lukenbill, Kelton McEwen, Rashad Rogers",18.95,30.0,-6.0,3.0,18.95,-6.0,3.0,0.0,-12.66490765171504,-4.071246819338422,-0.43459365493263796,-12.230313996782403,UWW,Olivet Comets,True
+"JR Lukenbill, Kelton McEwen, Taveon Vann",7.51,16.0,5.0,2.0,7.51,5.0,2.0,0.0,26.63115845539281,4.209640075773521,-2.6595744680851063,29.29073292347792,UWW,Olivet Comets,True
+"JR Lukenbill, Kelton McEwen, Trent Grunewald",6.55,11.0,-5.0,3.0,6.55,-5.0,3.0,0.0,-30.53435114503817,-4.296455424274973,-0.6107491856677525,-29.923601959370416,UWW,Olivet Comets,True
+"JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",25.34,35.0,-6.0,4.0,25.34,-6.0,4.0,0.0,-9.47119179163378,-3.673094582185491,-0.45022229725927176,-9.020969494374508,UWW,Olivet Comets,True
+"JR Lukenbill, Kelton McEwen, Zavier Castillo",10.55,21.0,-3.0,3.0,10.55,-3.0,3.0,0.0,-11.374407582938389,-2.3738872403560833,-1.0390689941812137,-10.335338588757175,UWW,Olivet Comets,True
+"JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson",6.0,5.0,-11.0,3.0,6.0,-11.0,3.0,0.0,-73.33333333333333,-9.565217391304348,0.6090443079734051,-73.94237764130673,UWW,Olivet Comets,True
+"JR Lukenbill, Rashad Rogers, Zavier Castillo",4.46,13.0,4.0,1.0,4.46,4.0,1.0,0.0,35.87443946188341,3.598740440845704,-2.417283577579695,38.29172303946311,UWW,Olivet Comets,True
+"JR Lukenbill, Tyshawn Teague-Johnson, Zavier Castillo",2.75,5.0,-3.0,1.0,2.75,-3.0,1.0,0.0,-43.63636363636363,-2.807017543859649,-0.9986019572598361,-42.6377616791038,UWW,Olivet Comets,True
+"Kelton McEwen, Rashad Rogers, Trent Grunewald",16.509999999999998,37.0,4.0,2.0,16.509999999999998,4.0,2.0,0.0,9.691096305269534,2.8313572818970094,-2.5734505683036666,12.2645468735732,UWW,Olivet Comets,True
+"Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",66.45,105.0,-23.0,5.0,66.45,-23.0,5.0,0.0,-13.84499623777276,-8.642555190230155,4.393029726167814,-18.238025963940572,UWW,Olivet Comets,True
+"Kelton McEwen, Rashad Rogers, Zavier Castillo",13.32,34.0,11.0,2.0,13.32,11.0,2.0,0.0,33.03303303303303,8.252063015753938,-4.0061145959622575,37.03914762899529,UWW,Olivet Comets,True
+"Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson",1.47,0.0,-2.0,1.0,1.47,-2.0,1.0,0.0,-54.42176870748299,-1.9291053773812394,-1.1907124429450286,-53.23105626453796,UWW,Olivet Comets,True
+"Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson",17.93,33.0,2.0,2.0,17.93,2.0,2.0,0.0,4.461795872838818,1.380977041256689,-2.1609940572663424,6.62278993010516,UWW,Olivet Comets,True
+"Kelton McEwen, Trent Grunewald, Zavier Castillo",4.71,15.0,10.0,2.0,4.71,10.0,2.0,0.0,84.92569002123142,8.946544397226571,-3.630496167809601,88.55618618904101,UWW,Olivet Comets,True
+"Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",9.700000000000001,20.0,-4.0,2.0,9.700000000000001,-4.0,2.0,0.0,-16.49484536082474,-3.219315895372233,-0.8276004758702736,-15.667244884954467,UWW,Olivet Comets,True
+"Luke Paddock, Rashad Rogers, Trent Grunewald",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-2.1819985122737413,89.13852025140419,UWW,Olivet Comets,True
+"Luke Paddock, Trent Grunewald, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,-1.3825112329037672,-78.61748876709623,UWW,Olivet Comets,True
+"Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson",15.41,23.0,-2.0,2.0,15.41,-2.0,2.0,0.0,-5.191434133679429,-1.4437827107020396,-1.2791813239526704,-3.912252809726759,UWW,Olivet Comets,True
+"Rashad Rogers, Trent Grunewald, Zavier Castillo",4.91,9.0,1.0,2.0,4.91,1.0,2.0,0.0,8.146639511201629,0.8906702293475842,-1.8170805572380375,9.963720068439667,UWW,Olivet Comets,True
+"Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",5.550000000000001,12.0,2.0,2.0,5.550000000000001,2.0,2.0,0.0,14.414414414414411,1.7563117453347972,-2.02552157180474,16.43993598621915,UWW,Olivet Comets,True
+"Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",0.15,3.0,2.0,1.0,0.15,2.0,1.0,0.0,533.3333333333334,1.9925280199252804,-1.971608832807571,535.3049421661409,UWW,Olivet Comets,True
+"Alex Genuise, Conner Schipper, Kayden Neiderquill",4.3,10.0,5.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Conner Schipper, Lee Hardy",7.699999999999999,11.0,-1.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Conner Schipper, Levi Stambaugh",4.7,5.0,-7.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Conner Schipper, Mike Okello",17.2,28.0,7.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Conner Schipper, Nathan Richardson",53.9,95.0,27.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Conner Schipper, Porter Kretschman",27.1,53.0,8.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Conner Schipper, Sam Howard",40.4,69.0,24.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Conner Schipper, Sean Shenker",41.2,81.0,23.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Kayden Neiderquill, Levi Stambaugh",2.5,5.0,3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Kayden Neiderquill, Mike Okello",1.6,3.0,1.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Kayden Neiderquill, Nathan Richardson",4.8,10.0,3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Kayden Neiderquill, Porter Kretschman",0.6,0.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Kayden Neiderquill, Sam Howard",2.9,6.0,3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Kayden Neiderquill, Sean Shenker",2.8,5.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Lee Hardy, Mike Okello",4.6000000000000005,6.0,-6.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Lee Hardy, Nathan Richardson",18.8,29.0,-5.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Lee Hardy, Porter Kretschman",6.5,15.0,2.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Lee Hardy, Sam Howard",22.7,46.0,5.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Lee Hardy, Sean Shenker",15.6,37.0,8.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Levi Stambaugh, Mike Okello",1.6,3.0,1.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Levi Stambaugh, Nathan Richardson",5.6,8.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Levi Stambaugh, Porter Kretschman",3.5999999999999996,3.0,-9.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Levi Stambaugh, Sam Howard",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Levi Stambaugh, Sean Shenker",0.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Mike Okello, Nathan Richardson",33.6,55.0,8.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Mike Okello, Porter Kretschman",22.400000000000002,39.0,2.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Mike Okello, Sam Howard",32.0,50.0,8.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Mike Okello, Sean Shenker",26.2,45.0,11.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Nathan Richardson, Porter Kretschman",38.0,72.0,13.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Nathan Richardson, Sam Howard",51.9,89.0,26.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Nathan Richardson, Sean Shenker",47.2,93.0,29.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Porter Kretschman, Sam Howard",30.900000000000002,58.0,8.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Porter Kretschman, Sean Shenker",34.1,67.0,11.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Alex Genuise, Sam Howard, Sean Shenker",41.9,84.0,28.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Brendan Ray, Caleb Betz, Jamahr Motley",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Brendan Ray, Caleb Betz, Kayden Neiderquill",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Brendan Ray, Caleb Betz, Levi Stambaugh",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Brendan Ray, Jamahr Motley, Kayden Neiderquill",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Brendan Ray, Jamahr Motley, Levi Stambaugh",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Brendan Ray, Kayden Neiderquill, Levi Stambaugh",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Caleb Betz, Jamahr Motley, Kayden Neiderquill",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Caleb Betz, Jamahr Motley, Levi Stambaugh",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Caleb Betz, Kayden Neiderquill, Levi Stambaugh",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Kayden Neiderquill, Levi Stambaugh",0.9,2.0,2.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Kayden Neiderquill, Nathan Richardson",4.8999999999999995,13.0,6.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Kayden Neiderquill, Porter Kretschman",2.3,6.0,1.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Kayden Neiderquill, Sam Howard",5.199999999999999,12.0,4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Kayden Neiderquill, Sean Shenker",2.2,5.0,0.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Lee Hardy, Nathan Richardson",24.6,34.0,-17.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Lee Hardy, Porter Kretschman",18.2,27.0,-12.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Lee Hardy, Sam Howard",10.1,17.0,-4.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Lee Hardy, Sean Shenker",17.1,25.0,-5.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Levi Stambaugh, Nathan Richardson",4.0,5.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Levi Stambaugh, Porter Kretschman",3.5999999999999996,3.0,-9.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Levi Stambaugh, Sam Howard",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Levi Stambaugh, Sean Shenker",0.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Mike Okello, Nathan Richardson",50.0,82.0,-1.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Mike Okello, Porter Kretschman",30.700000000000003,48.0,-6.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Mike Okello, Sam Howard",27.400000000000002,42.0,-5.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Mike Okello, Sean Shenker",41.8,83.0,16.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Nathan Richardson, Porter Kretschman",85.0,142.0,1.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Nathan Richardson, Sam Howard",66.3,105.0,4.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Nathan Richardson, Sean Shenker",87.8,158.0,28.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Porter Kretschman, Sam Howard",39.300000000000004,58.0,-14.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Porter Kretschman, Sean Shenker",66.5,114.0,12.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Conner Schipper, Sam Howard, Sean Shenker",44.5,81.0,18.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Jamahr Motley, Kayden Neiderquill, Levi Stambaugh",1.8,0.0,-4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Levi Stambaugh, Mike Okello",1.6,3.0,1.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Levi Stambaugh, Nathan Richardson",2.5,5.0,3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Mike Okello, Nathan Richardson",1.6,3.0,1.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Nathan Richardson, Porter Kretschman",2.9,6.0,-2.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Nathan Richardson, Sam Howard",3.5,9.0,4.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Nathan Richardson, Sean Shenker",1.1,2.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Porter Kretschman, Sam Howard",2.3,6.0,1.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Porter Kretschman, Sean Shenker",0.6,0.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Kayden Neiderquill, Sam Howard, Sean Shenker",1.7,3.0,0.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Mike Okello, Nathan Richardson",14.3,22.0,-5.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Mike Okello, Porter Kretschman",13.4,26.0,1.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Mike Okello, Sam Howard",14.9,26.0,-5.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Mike Okello, Sean Shenker",3.8000000000000003,10.0,3.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Nathan Richardson, Porter Kretschman",33.9,51.0,-16.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Nathan Richardson, Sam Howard",32.3,55.0,-11.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Nathan Richardson, Sean Shenker",29.1,49.0,-3.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Porter Kretschman, Sam Howard",23.1,49.0,-4.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Porter Kretschman, Sean Shenker",24.9,48.0,5.0,3.0,,,,,,,,,Opponent,Olivet Comets,False
+"Lee Hardy, Sam Howard, Sean Shenker",17.2,47.0,16.0,2.0,,,,,,,,,Opponent,Olivet Comets,False
+"Levi Stambaugh, Mike Okello, Nathan Richardson",1.6,3.0,1.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Levi Stambaugh, Nathan Richardson, Porter Kretschman",2.9,3.0,-6.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Levi Stambaugh, Nathan Richardson, Sam Howard",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Levi Stambaugh, Porter Kretschman, Sean Shenker",0.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Olivet Comets,False
+"Mike Okello, Nathan Richardson, Porter Kretschman",53.300000000000004,88.0,-5.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Mike Okello, Nathan Richardson, Sam Howard",44.7,68.0,-9.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Mike Okello, Nathan Richardson, Sean Shenker",46.9,91.0,18.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Mike Okello, Porter Kretschman, Sam Howard",33.7,50.0,-10.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Mike Okello, Porter Kretschman, Sean Shenker",39.4,74.0,14.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Mike Okello, Sam Howard, Sean Shenker",25.5,52.0,15.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Nathan Richardson, Porter Kretschman, Sam Howard",54.9,85.0,-13.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Nathan Richardson, Porter Kretschman, Sean Shenker",72.9,127.0,18.0,5.0,,,,,,,,,Opponent,Olivet Comets,False
+"Nathan Richardson, Sam Howard, Sean Shenker",46.2,87.0,23.0,4.0,,,,,,,,,Opponent,Olivet Comets,False
+"Porter Kretschman, Sam Howard, Sean Shenker",33.3,60.0,8.0,4.0,,,,,,,,,Opponent,Olivet Comets,False

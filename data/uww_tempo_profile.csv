@@ -1,5 +1,5 @@
 opponent,metric,value,note,is_sample
-Gustavus Adolphus Golden Gusties,Possessions per game,76.7,Estimated over 5 game(s): FGA - OREB + TO + 0.475*FTA,False
-Gustavus Adolphus Golden Gusties,Points per possession,1.21,Their scoring over 5 game(s) of film,False
-UW-Whitewater,Possessions per game,71.4,Our own pace over 4 game(s),False
-Gustavus Adolphus Golden Gusties,Early-offense share,42.0,% of 251 tagged possessions shooting inside 10 seconds,False
+Olivet Comets,Possessions per game,69.8,Estimated over 5 game(s): FGA - OREB + TO + 0.475*FTA,False
+Olivet Comets,Points per possession,0.98,Their scoring over 5 game(s) of film,False
+UW-Whitewater,Possessions per game,69.9,Our own pace over 5 game(s),False
+Olivet Comets,Early-offense share,29.0,% of 78 tagged possessions shooting inside 10 seconds,False

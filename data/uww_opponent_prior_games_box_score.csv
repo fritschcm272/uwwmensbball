@@ -1,139 +1,109 @@
 opponent,game_date,team,player,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,AST,STL,BLK,TO,PF,REB,FG%,3P%,FT%,MIN,started
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Cameron Hopkins,1,0,0,0,0,1,2,0,0,0,0,0,0,2,0,,,50.0,3.6,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Carter Sievers,18,7,11,2,5,2,3,1,4,2,0,0,5,2,5,63.6,40.0,66.7,28.5,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Easton Switzer,8,3,4,2,3,0,0,0,3,0,0,1,2,1,3,75.0,66.7,,19.3,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Eli Salas,3,1,1,1,1,0,0,0,1,1,0,0,0,1,1,100.0,100.0,,14.6,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Jaden Jones,2,1,2,0,1,0,0,1,0,5,2,0,2,2,1,50.0,0.0,,29.2,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Jayden Brink,24,8,17,5,11,3,4,0,5,1,0,0,2,2,5,47.1,45.5,75.0,37.5,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Joshua Jackson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.0,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Ke'Von Taylor,0,0,0,0,0,0,0,0,2,1,1,1,0,0,2,,,,14.7,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Kyle Sternberg,7,3,6,1,3,0,0,0,2,1,0,0,0,3,2,50.0,33.3,,18.6,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Landon Blacthford,6,2,4,0,2,2,3,0,0,0,0,1,1,2,0,50.0,0.0,66.7,12.6,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,Shane Bierle,0,0,0,0,0,0,0,0,1,1,0,0,4,4,1,,,,17.3,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Andrew Olson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.0,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Andrew Quam,6,2,3,0,1,2,2,3,1,6,1,0,0,2,4,66.7,0.0,100.0,27.7,True
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Drew Kolander,2,1,3,0,0,0,0,0,1,1,0,0,1,2,1,33.3,,,12.5,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Emmett Olson,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,1.0,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Ethan Sonju,3,1,2,1,2,0,0,0,0,0,0,0,0,0,0,50.0,50.0,,8.4,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Jake Schmitt,16,5,13,4,10,2,2,0,2,2,2,0,0,2,2,38.5,40.0,100.0,29.4,True
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,John Mueller,4,2,3,0,0,0,0,0,1,1,2,0,0,2,1,66.7,,,17.4,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Landon Dimler,14,5,8,3,5,1,2,0,4,0,0,0,1,2,4,62.5,60.0,50.0,24.7,True
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Mark Graff,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.0,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Max Buslee,8,2,4,2,4,2,2,1,1,0,0,0,0,1,2,50.0,50.0,100.0,9.8,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Myles Barnette,25,7,13,0,0,11,14,0,2,2,5,1,0,2,2,53.8,,78.6,26.4,True
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Obinna Izuora,7,3,10,1,2,0,0,3,3,1,0,0,0,1,6,30.0,50.0,,28.1,True
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Tate Olson,3,1,2,1,2,0,0,0,0,0,0,0,0,0,0,50.0,50.0,,,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Tavian Crawford,0,0,1,0,0,0,0,1,0,1,1,0,1,1,1,0.0,,,8.5,False
-Buena Vista Beavers,2026-11-24,Gustavus Adolphus Golden Gusties,Tommy Shunmugavelu,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0.0,,,1.0,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Andrew Quam,6,3,5,0,1,0,0,1,1,3,2,0,0,0,2,60.0,0.0,,22.0,True
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Devin Pass,2,0,0,0,0,2,2,0,0,0,0,0,1,0,0,,,100.0,,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Drew Kolander,7,3,5,0,0,1,2,3,3,1,0,0,0,2,6,60.0,,50.0,16.6,True
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Emmett Olson,3,0,0,0,0,3,4,1,0,1,1,0,1,1,1,,,75.0,,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Ethan Sonju,19,7,10,5,6,0,0,2,0,0,3,0,0,1,2,70.0,83.3,,15.2,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Jake Schmitt,12,4,6,3,5,1,1,1,2,1,0,0,0,1,3,66.7,60.0,100.0,22.3,True
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Jedidiah Streed,0,0,2,0,0,0,0,1,1,0,1,0,0,0,2,0.0,,,0.8,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,John Mueller,8,3,4,0,0,2,4,1,2,0,0,0,2,1,3,75.0,,50.0,9.6,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Landon Dimler,14,5,7,1,2,3,4,1,7,3,0,0,2,5,8,71.4,50.0,75.0,17.0,True
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Mark Graff,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,0.8,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Mason Uhlenbrauck,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0.0,,,20.0,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Max Buslee,7,3,6,1,4,0,0,0,1,2,0,0,0,3,1,50.0,25.0,,15.5,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Myles Barnette,24,8,17,0,0,8,8,2,1,4,3,0,1,1,3,47.1,,100.0,26.9,True
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Na'Sean Hardy,5,2,2,1,1,0,1,1,0,0,0,0,0,0,1,100.0,100.0,0.0,0.1,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Obinna Izuora,6,2,4,1,1,1,2,0,2,3,1,0,3,2,2,50.0,100.0,50.0,15.5,True
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Ryker Van Nostrand,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,,,,20.0,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Tate Olson,3,1,5,1,3,0,0,0,3,0,0,0,1,1,3,20.0,33.3,,0.6,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Tavian Crawford,0,0,2,0,1,0,0,0,3,0,1,0,2,1,3,0.0,0.0,,5.9,False
-Howard Payne Yellow Jackets,2026-11-13,Gustavus Adolphus Golden Gusties,Tommy Shunmugavelu,2,1,2,0,0,0,0,0,2,0,1,0,0,0,2,50.0,,,5.8,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Amaree Garmon,0,0,1,0,1,0,0,1,0,0,1,0,0,0,1,0.0,0.0,,3.6,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Branden Campbell,14,4,11,2,5,4,4,0,0,1,0,0,2,2,0,36.4,40.0,100.0,13.1,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Braylon McGee,2,1,6,0,1,0,0,1,2,2,0,0,1,2,3,16.7,0.0,,8.2,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Carter May,0,0,2,0,1,0,2,1,2,2,1,1,1,1,3,0.0,0.0,0.0,23.1,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Connor Yocom,0,0,0,0,0,0,0,2,0,0,1,0,1,1,2,,,,7.2,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Demarcus Johnson,4,2,4,0,2,0,0,0,1,0,0,0,0,1,1,50.0,0.0,,3.8,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Evan Duncan,2,1,5,0,0,0,2,4,1,0,0,0,0,1,5,20.0,,0.0,13.1,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Jace Reed,15,5,9,2,4,3,3,0,2,0,0,0,1,2,2,55.6,50.0,100.0,10.0,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Jackson Tomlin,8,3,7,0,2,2,2,0,4,4,1,0,7,1,4,42.9,0.0,100.0,20.8,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Jaime Puentes,4,1,7,0,3,2,2,0,1,0,1,1,0,3,1,14.3,0.0,100.0,11.7,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Jayden Bush,4,2,4,0,1,0,2,1,0,0,2,0,1,0,1,50.0,0.0,0.0,5.7,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Jordan McClendon,12,4,5,1,2,3,4,0,2,2,0,0,1,4,2,80.0,50.0,75.0,16.6,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Jordan Willis,2,1,3,0,1,0,0,1,0,0,0,0,3,2,1,33.3,0.0,,12.0,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Keegan Rowell,7,3,7,1,3,0,0,0,2,2,1,0,0,1,2,42.9,33.3,,20.9,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Luke Sanderson,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,20.0,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Tre Riley,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,3.8,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Trey Falcon,2,1,2,0,0,0,0,1,1,1,0,0,1,2,2,50.0,,,8.5,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,Will Jefferson,0,0,2,0,0,0,0,0,3,0,0,0,0,0,3,0.0,,,,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Andrew Olson,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,,3.1,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Andrew Quam,14,4,8,1,5,5,6,1,6,3,0,0,3,2,7,50.0,20.0,83.3,24.5,True
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Devin Pass,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Drew Kolander,3,0,0,0,0,3,4,1,0,2,0,0,1,1,1,,,75.0,7.8,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Emmett Olson,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,3.8,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Ethan Sonju,11,4,7,3,6,0,0,0,2,2,0,0,0,2,2,57.1,50.0,,16.7,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Jake Schmitt,1,0,2,0,2,1,2,0,2,1,1,2,1,4,2,0.0,0.0,50.0,19.3,True
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,John Mueller,6,3,3,0,0,0,0,1,0,1,0,0,0,0,1,100.0,,,15.9,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Landon Dimler,13,5,9,3,6,0,0,2,9,2,0,0,1,0,11,55.6,50.0,,24.0,True
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Mark Graff,3,0,1,0,0,3,3,0,0,0,1,0,0,1,0,0.0,,100.0,2.2,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Max Buslee,0,0,1,0,1,0,0,0,1,0,0,0,0,1,1,0.0,0.0,,12.6,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Myles Barnette,17,6,13,0,0,5,5,0,0,4,1,0,1,3,0,46.2,,100.0,22.8,True
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Obinna Izuora,20,8,14,0,3,4,4,3,3,2,1,1,1,3,6,57.1,0.0,100.0,22.7,True
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Tate Olson,3,1,2,1,2,0,0,0,0,0,0,0,0,0,0,50.0,50.0,,2.2,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Tavian Crawford,3,1,6,1,3,0,0,0,2,0,2,0,0,0,2,16.7,33.3,,14.0,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,Tommy Shunmugavelu,0,0,1,0,0,0,0,3,4,1,1,0,0,2,7,0.0,,,5.0,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Alexander Munson,7,2,2,1,1,2,3,1,0,0,1,0,0,2,1,100.0,100.0,66.7,7.2,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Brian LaRoche Jr.,0,0,3,0,2,0,0,1,3,3,0,0,2,3,4,0.0,0.0,,17.6,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Cadyn Dahl,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.2,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Carvin Fish,24,9,15,0,1,6,11,4,5,0,0,0,1,1,9,60.0,0.0,54.5,33.7,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Ian Fahje,4,1,3,0,2,2,2,0,1,0,0,0,2,2,1,33.3,0.0,100.0,13.5,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Jack Boos,8,4,9,0,2,0,0,0,3,1,0,0,3,2,3,44.4,0.0,,24.6,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Jase Nelson,5,2,4,0,1,1,1,1,3,1,0,0,0,1,4,50.0,0.0,100.0,14.5,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Kaden Pieper,4,2,13,0,5,0,0,1,3,3,1,0,1,3,4,15.4,0.0,,29.8,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Leul Samuel,3,1,1,0,0,1,3,1,0,0,1,0,0,0,1,100.0,,33.3,2.2,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Marshall Dewey,2,1,1,0,0,0,0,0,0,1,0,0,1,1,0,100.0,,,9.7,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Rysley Borman,8,2,8,2,6,2,5,0,3,3,0,0,2,1,3,25.0,33.3,40.0,29.0,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,Tyson Grove,2,1,2,0,1,0,0,1,0,1,0,0,2,3,1,50.0,0.0,,13.9,False
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Andrew Quam,17,6,12,5,8,0,0,0,5,0,0,0,0,2,5,50.0,62.5,,27.6,True
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Drew Kolander,9,4,4,0,0,1,2,3,1,1,0,0,1,3,4,100.0,,50.0,14.8,False
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Emmett Olson,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,,2.0,False
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Ethan Sonju,6,2,5,2,4,0,0,0,2,0,0,0,0,0,2,40.0,50.0,,14.1,False
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Jake Schmitt,7,2,11,1,9,2,2,0,2,2,0,0,3,3,2,18.2,11.1,100.0,25.7,True
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,John Mueller,2,1,4,0,0,0,0,2,2,3,1,0,1,2,4,25.0,,,19.4,False
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Landon Dimler,4,1,4,0,2,2,2,3,3,2,2,0,1,2,6,25.0,0.0,100.0,13.6,True
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Max Buslee,12,4,5,4,5,0,0,1,1,0,2,0,0,2,2,80.0,80.0,,16.0,False
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Myles Barnette,22,9,15,0,2,4,4,0,1,3,3,0,0,3,1,60.0,0.0,100.0,27.3,True
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Obinna Izuora,6,3,8,0,0,0,0,4,4,1,3,0,3,3,8,37.5,,,24.9,True
-Transylvania Pioneers,2026-11-06,Gustavus Adolphus Golden Gusties,Tavian Crawford,2,0,2,0,0,2,4,3,3,3,1,0,1,2,6,0.0,,50.0,11.7,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Brandon Rowe,2,0,1,0,0,2,3,0,1,2,0,0,0,1,1,0.0,,66.7,9.6,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Cameron Bischoff,0,0,2,0,2,0,0,0,2,2,0,0,2,4,2,0.0,0.0,,13.4,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Cayden Lancaster,0,0,4,0,4,0,2,0,1,0,0,0,1,0,1,0.0,0.0,0.0,11.6,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Colby Wilburn,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.0,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Drew Marshall,3,1,2,1,1,0,0,1,2,1,5,1,4,2,3,50.0,100.0,,24.4,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Hunter Barr,21,7,11,0,1,7,15,7,3,2,0,1,2,4,10,63.6,0.0,46.7,32.5,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Ian Reesor,12,4,7,2,3,2,2,1,2,3,3,0,2,0,3,57.1,66.7,100.0,29.5,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,J.C. Walbert,0,0,3,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0.0,,8.8,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Jaxon Smith,6,2,5,2,4,0,2,1,3,1,0,0,0,0,4,40.0,50.0,0.0,27.5,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Luke Idlett,13,5,14,3,9,0,0,1,4,2,2,0,5,2,5,35.7,33.3,,31.7,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,Sam Stone,2,1,1,0,0,0,0,1,0,0,0,1,1,0,1,100.0,,,6.1,False
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Andrew Quam,16,4,11,1,5,7,9,1,0,2,1,0,2,4,1,36.4,20.0,77.8,35.1,True
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Drew Kolander,7,3,3,0,0,1,2,1,1,0,3,2,2,4,2,100.0,,50.0,19.6,False
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Ethan Sonju,2,1,2,0,0,0,0,1,3,0,0,0,0,2,4,50.0,,,13.2,False
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Jake Schmitt,6,2,8,0,5,2,2,1,2,1,2,0,2,5,3,25.0,0.0,100.0,37.7,True
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,John Mueller,0,0,1,0,0,0,0,1,1,0,1,0,1,1,2,0.0,,,16.1,False
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Landon Dimler,2,1,3,0,1,0,0,1,1,0,0,0,1,4,2,33.3,0.0,,12.8,True
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Max Buslee,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,,,,15.1,False
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Myles Barnette,34,13,20,0,0,8,10,1,4,2,3,0,4,4,5,65.0,,80.0,41.4,True
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Obinna Izuora,7,3,9,1,3,0,0,0,5,0,0,0,0,4,5,33.3,33.3,,26.3,True
-Washington-St. Louis Bears,2026-11-07,Gustavus Adolphus Golden Gusties,Tavian Crawford,2,1,2,0,0,0,0,0,1,0,0,0,0,0,1,50.0,,,6.6,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Anthony Przybilla,16,7,13,1,1,1,2,3,2,2,0,0,2,2,5,53.8,100.0,50.0,32.6,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,George Gale,8,3,5,0,1,2,2,1,4,0,0,0,3,3,5,60.0,0.0,100.0,26.9,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Jake Davis,0,0,1,0,1,0,0,1,0,0,0,0,1,1,1,0.0,0.0,,15.1,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Josh Kim,13,4,10,1,4,4,7,0,3,5,3,1,7,2,3,40.0,25.0,57.1,40.0,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Lleyton Thomas-Johnson,13,3,5,2,4,5,8,0,9,2,1,2,1,5,9,60.0,50.0,62.5,34.6,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Lucas Vogel,5,2,5,1,4,0,0,0,0,1,0,0,0,0,0,40.0,25.0,,8.0,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Rex Lamb,6,2,7,1,5,1,2,1,2,0,0,0,0,1,3,28.6,20.0,50.0,11.9,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Ryan Cohen,9,2,7,2,7,3,4,1,3,1,0,0,0,2,4,28.6,28.6,75.0,35.0,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,Stryckland Whittley-Ligon,7,3,7,0,2,1,3,5,2,0,0,0,2,2,7,42.9,0.0,33.3,19.8,False
-Buena Vista Beavers,2026-11-24,Buena Vista Beavers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-Howard Payne Yellow Jackets,2026-11-13,Howard Payne Yellow Jackets,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
-Minnesota Morris Cougars,2026-11-20,Gustavus Adolphus Golden Gusties,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-Minnesota Morris Cougars,2026-11-20,Minnesota Morris Cougars,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-Transylvania Pioneers,2026-11-06,Transylvania Pioneers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-Washington-St. Louis Bears,2026-11-07,Washington-St. Louis Bears,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Aden Daugherty,0,0,1,0,0,0,0,1,1,1,0,0,1,1,2,0.0,,,11.0,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Brevon Burns,5,2,7,1,3,0,0,2,4,1,2,1,0,4,6,28.6,33.3,,19.9,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Bryce Williams,25,11,22,3,9,0,0,2,6,6,1,0,2,2,8,50.0,33.3,,35.3,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Cole Duncan,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,,,,2.2,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Jacob Scruggs,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,7.7,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Nolan Swan,3,1,8,1,8,0,0,0,3,3,1,0,3,3,3,12.5,12.5,,24.8,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Patrick Hardimon,4,2,4,0,0,0,0,1,2,0,2,0,1,5,3,50.0,,,16.9,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Randy Smith,10,5,9,0,3,0,0,0,1,1,1,1,1,3,1,55.6,0.0,,28.1,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Rob Davidson,15,7,11,1,3,0,0,3,6,2,0,0,5,3,9,63.6,33.3,,31.5,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Will Jamison,8,3,5,2,4,0,0,0,1,0,0,0,2,0,1,60.0,50.0,,19.7,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Worthy Ebiringa,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.1,False
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Alex Genuise,7,3,8,1,4,0,0,1,0,1,0,0,1,0,1,37.5,25.0,,27.4,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Conner Schipper,21,9,14,3,4,0,0,1,8,1,0,2,2,4,9,64.3,75.0,,35.0,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Kayden Neiderquill,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,,2.8,False
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Levi Stambaugh,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0.0,0.0,,2.9,False
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Mike Okello,4,2,2,0,0,0,0,0,4,0,1,1,2,2,4,100.0,,,11.5,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Nathan Richardson,11,5,12,1,3,0,0,2,3,5,5,0,0,1,5,41.7,33.3,,35.6,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Porter Kretschman,14,7,13,0,0,0,0,7,6,2,2,0,1,1,13,53.8,,,30.1,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sam Howard,3,1,7,1,5,0,0,0,1,1,0,0,1,0,1,14.3,20.0,,19.8,False
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sean Shenker,6,2,6,2,4,0,0,0,0,2,2,0,1,0,0,33.3,50.0,,31.6,True
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Alec Platipodis,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,,,,2.4,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,David Streitmatter,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0.0,0.0,,6.0,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Dylan Beverly,2,1,7,0,2,0,0,1,1,1,1,0,0,0,2,14.3,0.0,,26.8,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Eli Zahm,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Isaac Richardson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Jace Birney,0,0,4,0,0,0,0,1,0,0,0,0,0,0,1,0.0,,,5.8,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Justin Harrington,11,4,13,3,8,0,0,1,2,2,1,0,0,2,3,30.8,37.5,,28.1,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Kaden Temple,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0.0,,,6.6,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,LeBron Bennie-Powell,8,4,11,0,5,0,0,2,5,2,1,1,3,2,7,36.4,0.0,,24.3,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Ledger Gelfius,0,0,3,0,1,0,0,1,1,0,0,0,2,0,2,0.0,0.0,,1.8,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Parker Doolin,2,1,4,0,1,0,0,0,0,0,1,0,0,1,0,25.0,0.0,,10.1,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Rohan Pearson,13,6,16,1,6,0,0,2,2,1,4,0,2,3,4,37.5,16.7,,29.3,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Terrence Nord,3,1,2,1,1,0,0,1,1,1,0,0,0,2,2,50.0,100.0,,6.5,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Tommy Williams Jr.,10,4,7,2,3,0,0,4,0,1,1,0,1,3,4,57.1,66.7,,24.0,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Zaryen Moore,7,3,10,1,5,0,0,1,5,4,2,0,0,2,6,30.0,20.0,,23.9,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Alex Genuise,3,1,3,1,3,0,0,1,4,2,1,1,2,0,5,33.3,33.3,,21.5,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Brendan Ray,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.8,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Caleb Betz,0,0,0,0,0,0,0,0,1,0,0,1,0,1,1,,,,1.8,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Conner Schipper,16,7,13,2,3,0,0,1,8,4,2,4,3,1,9,53.8,66.7,,30.9,True
+Franklin Grizzlies,2026-11-06,Olivet Comets,Jamahr Motley,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,1.8,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Kayden Neiderquill,0,0,1,0,0,0,0,1,1,0,0,0,0,0,2,0.0,,,7.8,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Levi Stambaugh,0,0,2,0,1,0,0,0,0,1,0,0,1,0,0,0.0,0.0,,5.1,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Mike Okello,4,2,3,0,0,0,0,0,7,5,0,0,2,4,7,66.7,,,23.7,True
+Franklin Grizzlies,2026-11-06,Olivet Comets,Nathan Richardson,21,8,12,5,8,0,0,1,2,5,1,2,1,0,3,66.7,62.5,,30.8,True
+Franklin Grizzlies,2026-11-06,Olivet Comets,Porter Kretschman,8,4,6,0,0,0,0,2,8,2,0,0,2,4,10,66.7,,,20.4,True
+Franklin Grizzlies,2026-11-06,Olivet Comets,Sam Howard,16,8,11,0,3,0,0,0,0,0,1,2,4,1,0,72.7,0.0,,28.2,False
+Franklin Grizzlies,2026-11-06,Olivet Comets,Sean Shenker,6,3,8,0,5,0,0,0,1,3,0,0,3,4,1,37.5,0.0,,23.4,True
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Alec Belter,0,0,3,0,3,0,0,1,0,0,0,0,2,0,1,0.0,0.0,,5.5,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Andrew Messenger,12,5,12,2,6,0,0,0,3,2,3,0,1,0,3,41.7,33.3,,21.2,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Asher Fleming,8,4,14,0,3,0,0,2,4,2,0,0,1,1,6,28.6,0.0,,34.1,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Chris Bryant,8,4,6,0,0,0,0,2,2,0,1,0,1,5,4,66.7,,,14.1,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Gavin Davis,0,0,2,0,1,0,0,1,0,1,0,0,0,0,1,0.0,0.0,,8.8,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Jabari Parker,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,2.9,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Jared Cox,4,2,4,0,1,0,0,1,1,0,2,1,0,3,2,50.0,0.0,,12.8,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Myles Amason,16,8,15,0,3,0,0,3,2,1,0,0,0,5,5,53.3,0.0,,32.4,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Silas Davis,7,3,11,1,5,0,0,1,5,2,0,0,2,2,6,27.3,20.0,,37.0,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Theo Ohnell,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,2.0,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Tyler Williams,0,0,5,0,1,0,0,3,2,1,0,1,2,4,5,0.0,0.0,,23.2,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Alex Genuise,12,5,10,2,4,0,0,2,4,3,0,0,0,4,6,50.0,50.0,,21.4,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Conner Schipper,12,5,10,2,3,0,0,0,7,1,0,2,1,4,7,50.0,66.7,,23.5,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Lee Hardy,4,2,4,0,0,0,0,1,5,2,0,0,2,2,6,50.0,,,20.8,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Mike Okello,4,2,4,0,0,0,0,1,2,0,0,0,0,2,3,50.0,,,10.3,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Nathan Richardson,11,5,9,1,1,0,0,1,3,3,2,1,3,0,4,55.6,100.0,,35.3,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Porter Kretschman,6,3,5,0,0,0,0,3,8,1,2,0,2,4,11,60.0,,,22.7,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sam Howard,8,4,9,0,2,0,0,0,1,4,1,1,2,2,1,44.4,0.0,,26.2,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sean Shenker,13,6,9,1,3,0,0,0,0,3,1,1,2,0,0,66.7,33.3,,33.9,True
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Alex Genuise,6,2,7,1,4,1,2,1,0,2,2,1,0,0,1,28.6,25.0,50.0,20.9,False
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Conner Schipper,18,7,15,3,3,1,2,1,6,0,1,2,2,4,7,46.7,100.0,50.0,22.0,True
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Lee Hardy,4,2,3,0,0,0,1,1,0,1,0,0,1,3,1,66.7,,0.0,17.1,False
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Mike Okello,2,0,2,0,0,2,2,1,2,2,0,2,1,3,3,0.0,,100.0,23.1,True
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Nathan Richardson,11,5,15,1,2,0,0,2,1,4,3,0,3,2,3,33.3,50.0,,32.9,True
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Porter Kretschman,4,2,6,0,1,0,0,1,3,0,1,1,1,1,4,33.3,0.0,,30.2,True
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Sam Howard,20,7,12,2,4,4,4,1,2,2,1,0,0,0,3,58.3,50.0,100.0,26.1,False
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Sean Shenker,4,1,4,1,2,1,2,0,1,3,3,1,5,3,1,25.0,50.0,50.0,25.1,True
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Aidan Duran,8,2,4,1,2,3,4,0,8,1,2,0,7,1,8,50.0,50.0,75.0,27.2,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Cyrus Goins,7,3,3,1,1,0,0,0,5,0,1,0,1,1,5,100.0,100.0,,14.6,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Dontez Scott II,14,3,12,1,5,7,7,1,2,5,3,0,4,3,3,25.0,20.0,100.0,27.3,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Javontae Ross,0,0,1,0,0,0,0,0,1,4,1,0,1,0,1,0.0,,,11.1,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Michael Sulaka,9,3,5,1,3,2,2,1,3,1,1,0,1,3,4,60.0,33.3,100.0,22.9,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Niko Newsome,8,2,3,0,1,4,4,1,1,0,0,0,1,0,2,66.7,0.0,100.0,14.4,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Randy Chapman Jr.,1,0,2,0,0,1,2,3,4,0,0,0,2,0,7,0.0,,50.0,18.6,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Trenton Taratuta,24,8,12,6,10,2,2,3,1,1,0,2,2,2,4,66.7,60.0,100.0,28.2,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Triston Nichols,4,2,5,0,1,0,0,1,5,0,1,0,3,1,6,40.0,0.0,,22.9,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Wilson Huckeby,3,1,6,1,5,0,0,0,0,1,0,0,0,1,0,16.7,20.0,,10.3,False
+Transylvania Pioneers,2026-11-15,Olivet Comets,Alex Genuise,2,1,5,0,2,0,0,0,2,0,2,0,0,2,2,20.0,0.0,,16.0,False
+Transylvania Pioneers,2026-11-15,Olivet Comets,Conner Schipper,7,3,9,1,2,0,0,1,3,2,2,1,3,4,4,33.3,50.0,,25.7,True
+Transylvania Pioneers,2026-11-15,Olivet Comets,Lee Hardy,10,4,5,0,1,2,4,0,1,0,0,2,2,2,1,80.0,0.0,50.0,20.8,False
+Transylvania Pioneers,2026-11-15,Olivet Comets,Mike Okello,9,4,6,1,1,0,0,1,4,3,1,0,3,4,5,66.7,100.0,,27.5,True
+Transylvania Pioneers,2026-11-15,Olivet Comets,Nathan Richardson,10,3,9,0,4,4,4,2,3,2,2,0,0,0,5,33.3,0.0,100.0,34.2,True
+Transylvania Pioneers,2026-11-15,Olivet Comets,Porter Kretschman,6,3,4,0,0,0,0,1,5,1,2,0,2,0,6,75.0,,,28.9,True
+Transylvania Pioneers,2026-11-15,Olivet Comets,Sam Howard,11,5,13,1,3,0,0,1,1,3,1,0,4,4,2,38.5,33.3,,24.6,False
+Transylvania Pioneers,2026-11-15,Olivet Comets,Sean Shenker,7,3,9,1,3,0,0,0,0,0,2,0,2,2,0,33.3,33.3,,20.5,True
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Brandon Rowe,0,0,0,0,0,0,0,1,1,0,0,0,0,0,2,,,,14.2,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Cameron Bischoff,3,1,4,1,3,0,0,0,3,2,0,1,0,3,3,25.0,33.3,,14.9,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Cayden Lancaster,4,1,2,0,0,2,2,2,3,0,0,0,3,1,5,50.0,,100.0,10.8,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Colby Wilburn,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.8,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Drew Marshall,13,4,11,2,5,3,7,1,2,2,3,1,5,3,3,36.4,40.0,42.9,26.0,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Hunter Barr,14,5,12,0,1,4,8,4,8,0,0,1,5,0,12,41.7,0.0,50.0,31.9,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Ian Reesor,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,0.7,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,J.C. Walbert,2,0,3,0,1,2,2,1,0,1,0,0,0,0,1,0.0,0.0,100.0,7.6,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Jaxon Smith,6,2,2,2,2,0,0,2,0,2,1,0,1,0,2,100.0,100.0,,24.2,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Luke Idlett,19,5,10,5,10,4,4,1,1,3,1,1,1,0,2,50.0,50.0,100.0,31.7,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Nate Coen,7,3,5,0,0,1,2,1,3,3,0,0,0,2,4,60.0,,50.0,21.8,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Sam Stone,3,1,3,0,0,1,2,1,1,1,1,0,2,1,2,33.3,,50.0,12.6,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
+Saginaw Valley Cardinals,2026-11-20,Olivet Comets,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,,,,,False
+Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
+Transylvania Pioneers,2026-11-15,Transylvania Pioneers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
