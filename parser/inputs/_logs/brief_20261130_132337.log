@@ -4197,3 +4197,130 @@ Processing 6 scout report(s) from scout_report_files...
     [DIAG] info_text = '#23 • Nathan Richardson • G • 6\'1" • 160 lbs'
     [DIAG] regex match: True
     [DIAG] captured name: 'Nathan Richardson'
+
+[INFO] No headshots required authenticated download.
+
+Extracted 8 new player headshot(s) to ../data\player_images
+Skipped 44 already-on-disk headshot(s)
+  [NEW] [Olivet Comets] Nathan Richardson
+  [NEW] [Olivet Comets] Sean Shenker
+  [NEW] [Olivet Comets] Porter Kretschman
+  [NEW] [Olivet Comets] Mike Okello
+  [NEW] [Olivet Comets] Conner Schipper
+  [NEW] [Olivet Comets] Sam Howard
+  [NEW] [Olivet Comets] Lee Hardy
+  [NEW] [Olivet Comets] Alex Genuise
+  [roster site] Hope Flying Dutchmen: 17 player(s) from athletics.hope.edu (saved page)
+  [roster site] 17 roster row(s) -> uww_opponent_web_rosters.csv (hometown, high school, class, height, weight)
+
+===== cell 193 83_assemble_every_key_to_victory_into_one =====
+  3-man combos: 139 ours, 100 Olivet Comets -> uww_three_man_combos.csv
+Wrote uww_ktv_keys.csv -- 11 key(s) for Olivet Comets: {'Defense': 4, 'Personnel': 4, 'Offense': 3}
+  Brief will show 7 of 11 (score >= 55, max 7); Bottom Line keys are added and re-ranked in the brief cell:
+   *  83.2  #9 Counter with Madson, Chestnut, McEwen, Rogers, Grunewald
+   *  82.2  #10 Attack Olivet Comets's Schipper, Hardy, Richardson combo
+   *  75.5  #3 Send an extra body to the offensive glass
+      66.8  #8 Attack lineup of Schipper, Hardy, Richardson, Kretschman, Shenker
+   *  63.0  #7 What Olivet Comets goes to most: Drive to the basket
+   *  62.5  #4 Take away their most efficient high-volume actions
+   *  62.5  #6 Pressure the actions they turn it over on
+      61.5  #1 Attack their weakest look: Putback off the offensive glass
+   *  55.5  #5 Funnel them into their worst high-volume looks
+      51.4  #2 Go to our best play call: SLOB
+      49.8  #11 Feature the Madson, Lukenbill, McEwen combo
+  Generators that FAILED (their keys are missing from the table above):
+    - Data-Driven (feature our best look): not enough tagged data yet on both sides -- our own series usage (6+ needed) and what's been run against this opponent by anyone (5+ needed) -- to cross-reference a matchup-specific best look.
+
+===== cell 195 84_style_matchups =====
+Wrote uww_style_matchups.csv -- 6 matched team(s) for Olivet Comets: {'like_them': 3, 'like_us': 3}
+
+===== cell 197 85_scouting_notes_and_keys_to_defending =====
+Wrote uww_scouting_notes.csv -- 57 row(s) for Olivet Comets: {('lineup', 'Data-Driven'): 44, ('player', 'Data-Driven'): 13}
+Read check (Olivet Comets): 2 line(s) reworded, 0 dropped, 0 of the report's lines flagged -> uww_read_conflicts.csv
+    reword Lee Hardy: "Driver — 83% of his shots at the rim, 80% there" (numbers) vs 1 drive(s) in 8 finishes; 50% post-ups (film)
+    reword Porter Kretschman: "Driver — 97% of his shots at the rim, 58% there" (numbers) vs 2 drive(s) in 20 finishes; 25% cuts (film)
+
+===== cell 199 86_game_plan =====
+  opp_defense: 0 clip(s) tagged with a defense Olivet Comets PLAYED (need 5+), and 0 tagged with a defense they FACED -- staying sample.
+  player_shot_profile: 10 of theirs, 12 of ours (rim / other 2 / three, from play-by-play).
+  defense_by_situation: 0 opponent clip(s) with a defense tag for Olivet Comets, none of which reached 4+ in any one situation -- staying sample. (0 clips usually means opponent_plays.csv hasn't been re-tagged with the new Title format yet.)
+  ball_screen_coverage: 0 tagged clip(s) with a coverage call for Olivet Comets, none of which reached 3+ on any one coverage -- staying sample. (0 clips usually means opponent_plays.csv hasn't been re-tagged with the new Title format yet.)
+  trend_profile: only 2 tagged game(s) -- needs 4+ before an earlier-vs-recent split says anything. Staying sample.
+  rebound_tendencies: 376 misses across 5 game(s), 360 paired to a rebound, 166 of them Olivet Comets's -> 7 row(s).
+Wrote game-plan tables for Olivet Comets:
+  uww_late_game_foul_list        2 row(s)  [real]
+  uww_sample_size_warnings       5 row(s)  [real]
+  uww_opp_sets                   9 row(s)  [SAMPLE]
+  uww_opp_defense                6 row(s)  [SAMPLE]
+  uww_opp_personnel             13 row(s)  [real]
+  uww_opp_shot_zones             5 row(s)  [SAMPLE]
+  uww_opp_tendencies             5 row(s)  [SAMPLE]
+  uww_matchups                   5 row(s)  [SAMPLE]
+  uww_scout_team                 5 row(s)  [SAMPLE]
+  uww_uww_availability           5 row(s)  [SAMPLE]
+  uww_film_clips                 5 row(s)  [SAMPLE]
+  uww_shot_clock_tendencies      3 row(s)  [SAMPLE]
+  uww_defense_by_situation       4 row(s)  [SAMPLE]
+  uww_ball_screen_coverage       5 row(s)  [SAMPLE]
+  uww_help_rotation_tendencies   4 row(s)  [SAMPLE]
+  uww_personnel_grouping         8 row(s)  [real]
+  uww_rebound_tendencies         7 row(s)  [real]
+  uww_game_situation_splits      3 row(s)  [SAMPLE]
+  uww_shot_quality_by_contest    4 row(s)  [SAMPLE]
+  uww_double_team_tendencies     2 row(s)  [SAMPLE]
+  uww_offball_screen_navigation   3 row(s)  [SAMPLE]
+  uww_matchup_history            4 row(s)  [SAMPLE]
+  uww_play_counters              3 row(s)  [SAMPLE]
+  uww_practice_plan             41 row(s)  [SAMPLE]
+  uww_personnel_tiers           25 row(s)  [real]
+  uww_tempo_profile              4 row(s)  [real]
+  uww_trend_profile              1 row(s)  [SAMPLE]
+  uww_uww_lineup_season         56 row(s)  [real]
+  Staff input templates: F:\uwwmensbball\data\staff_input_templates
+
+===== cell 201 86b_two_for_one =====
+Two-for-one: possessions rebuilt -- our games 683, Olivet Comets's games 714. 2-for-1 chances (a possession starting with 35-60 sec left): 5 in our games, 5 in theirs.
+  Situation on our play-by-play rows: Half court 1,295, Transition 471, unknown 291, SLOB 81, BLOB 79, Offensive rebound 59, ATO 30, Opener 22, Opening set 8, Timeout 6, timeout 5, EOH (END OF HALF) 4, EOG 1  (coach tag on 1,667)
+  [Our 2-for-1 chances] Get a shot up by 0:33: we went for it in 1 of 1 (100%) of our chances, and got two shots to one in 1 of those
+  [Their late-half defense] Teams with a 2-for-1 chance against Olivet Comets scored 1.67 points per possession from there to the horn (their defense all game: 0.91; every team in this spot in our games: 0.56)
+  [Their late-half defense] Olivet Comets carried 5.0 team fouls into the 2-for-1 window on average: in the bonus 0 of 2 (0%), double bonus 0 of 2 (0%)
+  [When they have the chance] Olivet Comets went for the 2-for-1 in 2 of 3 (67%) of their chances and got two shots to one in 2
+  [Who to attack] Attack Conner Schipper (5.0 fouls/40), Sean Shenker (2.7 fouls/40, 1 in 2-for-1 spots), Porter Kretschman (3.0 fouls/40) -- on the floor late in halves and the most foul-prone
+
+===== cell 203 87_build_html_scouting_brief_for_upcoming =====
+  Brief type: regular
+  Keys to victory: 2 key(s) folded into related ones (15 left) -- BRIEF_KTV_MERGE = False shows every key
+Sample data left out of the brief (still in the app): uww_defense_by_situation, uww_double_team_tendencies, uww_offball_screen_navigation, uww_opp_defense, uww_opp_shot_zones, uww_opp_tendencies, uww_play_counters, uww_shot_quality_by_contest, uww_uww_availability
+Wrote F:\uwwmensbball\data\scouting_briefs\scouting_brief_Olivet_Comets.html (752,291 bytes) -- open it in a browser, or attach it to an email as-is.
+  9 methodology note(s) -> uww_brief_notes.csv (the brief links to these instead of printing them).
+  Opponent headshots: 13 found, 0 missing
+  UWW headshots: 14 found, 0 missing
+  Tables that were empty or missing (their sections were left out of the brief): uww_defense_by_situation, uww_double_team_tendencies, uww_head_to_head, uww_offball_screen_navigation, uww_opp_defense, uww_opp_shot_zones, uww_opp_tendencies, uww_play_counters, uww_shot_quality_by_contest, uww_uww_availability
+  !! Brief check: 2 problem(s) in the finished brief -- details in uww_brief_check.csv and below
+  !! [missing section] no ROSTER section in the brief
+  !! [keys] no Keys to Victory are printed
+     note: [roster] 12 Offense / Defense box(es) say "nothing on file yet"
+
+===== cell 205 88_tracking_review_export =====
+
+===== cell 207 46a_frame_archive =====
+
+===== cell 209 89_cleanup =====
+
+===== cell 211 90_model_versions =====
+Model versions: 17 model(s) -> ../data\uww_model_versions.csv (no new versions this run)
+
+===== cell 212  =====
+Run time: 8 min across 90 section(s) -- the slowest:
+     2.7 min  47_play_calls
+     1.8 min  02_parse_every_team_schedule_scrape_live_from
+     0.6 min  36_parse_play_by_play_mhtml_files_into
+     0.5 min  82_extract_player_headshots_from_scouting
+     0.3 min  54_tracking_insights
+     0.2 min  46_frame_capture
+     0.2 min  78_rebuild_player_comparisons_with_pbp_3
+     0.2 min  46a_frame_archive
+     0.2 min  87_build_html_scouting_brief_for_upcoming
+     0.1 min  75_back_fill_past_scouted_opponents_player
+     0.1 min  50_player_tracking
+     0.1 min  08_parse_each_opponent_fastscout_scoutbuilder
