@@ -8526,18 +8526,24 @@ def render_film_tagging():
     _sit_tags = _ft_situation_tags(d)
     _sit_n = {t: sum(1 for p_ in d.get("plays", []) if t in _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set()))
               for t in _FT_SIT_ORDER}
-    _sit_opts = ["All"] + [t for t in _FT_SIT_ORDER if _sit_n.get(t)]
+    # (requested 11/30: "Don't bring up clips until that selection is made. So do not default it to All Clips") the list
+    # starts on "choose a situation"; no clip is drawn or fetched until one is picked ("All" is an explicit choice).
+    _SIT_PICK = "\u2014 choose a situation \u2014"
+    _sit_opts = [_SIT_PICK, "All"] + [t for t in _FT_SIT_ORDER if _sit_n.get(t)]
     _sit_key = f"ft_sit_{d.get('slug')}"
     if st.session_state.get(_sit_key) not in _sit_opts:
         st.session_state.pop(_sit_key, None)
     _sit = "All"
-    if len(_sit_opts) > 2:
+    if len(_sit_opts) > 3:
         _sit = st.selectbox("Situation", _sit_opts, key=_sit_key,
-                            format_func=lambda t: t if t == "All" else f"{t} ({_sit_n[t]})",
+                            format_func=lambda t: t if t in ("All", _SIT_PICK) else f"{t} ({_sit_n[t]})",
                             help="Tag only some of this game's clips. Half court / Transition / Offensive rebound / BLOB / SLOB "
                                  "come from what is already tagged, or the film itself where nothing is tagged yet (the "
                                  "BLOB / SLOB list is only as complete as the tagging); Clutch moments (last 5 min, margin 8 "
                                  "or less) and Leading / Trailing by 10+ come from the score and clock, so they are complete.")
+    if _sit == _SIT_PICK:
+        st.info("Pick the situation you want to tag (or All) -- its clips load once you choose.")
+        return
     _sit_sfx = ""
     if _sit != "All":
         _sit_sfx = "_s" + re.sub(r"[^a-z0-9]+", "", _sit.lower())
