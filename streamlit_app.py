@@ -8938,6 +8938,17 @@ def render_play_diagrams():
     coach = st.text_input("Your name (required to upload)", key="pd_coach")
     tt = t[t["offense_team"].astype(str) == team]
     calls = tt.groupby(tt["play_call"].astype(str)).size().sort_values(ascending=False)
+    # CONFIRMED BUG (fixed 11/30): two spellings with the same _pd_key (e.g. "Blob #1" / "BLOB 1" / "Zoom (left)" / "Zoom")
+    # gave two expanders with the same widget key -> StreamlitDuplicateElementKey. One row per key now: the most-used
+    # spelling, with the counts added (the upload is saved under that key anyway, so one diagram covers every spelling).
+    _byk = {}
+    for _c, _n in calls.items():
+        _k = _pd_key(_c)
+        if _k in _byk:
+            _byk[_k][1] += int(_n)
+        else:
+            _byk[_k] = [_c, int(_n)]
+    calls = pd.Series({v[0]: v[1] for v in _byk.values()}).sort_values(ascending=False)
     have = _pd_latest(team)
     st.caption(f"{len(calls)} play call(s) tagged \u00b7 {sum(_pd_key(c) in have for c in calls.index)} with a diagram (\u2705)")
     for call, n in calls.items():
