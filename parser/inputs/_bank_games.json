@@ -24,7 +24,10 @@
   "cFEWvQ5JSr-t2qZOF1FO-A": "6ab818207c04d5284e260158",
   "9wJIHeMUSMC4qXdofOqPuQ": "6af13923a457001dbd2ab1d6",
   "DtC7eFamSaWt9hcY_CcxFQ": "6ab8be88d87a12f99c5b7184",
-  "Pj1-1xBEQz2He5dlv2td9w": "6abc2e9c5676e45fb3fa628a"
+  "Pj1-1xBEQz2He5dlv2td9w": "6abc2e9c5676e45fb3fa628a",
+  "XWDiVtSRR22cBD9ouRrUGw": "6ad30069ab39d18c7c695219",
+  "WPktvH_cQ16pvIg5GVdRog": "6aa4d15c802ef46f8304b3f2",
+  "2RnH6PePS329ZnXLmoOrzQ": "6abc2e9c5676e45fb3fa628b"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -108,6 +111,50 @@
   },
   "date": "2026-11-24",
   "label": "Gustavus Adolphus vs Buena Vista Beavers",
+  "for": "Gustavus Adolphus"
+ },
+ "6ad30069ab39d18c7c695219": {
+  "starters": {
+   "OlivetCollege": [
+    "Conner Schipper",
+    "Nathan Richardson",
+    "Porter Kretschman",
+    "Sean Shenker",
+    "Mike Okello"
+   ],
+   "SaginawValley": [
+    "Dontez Scott II",
+    "Michael Sulaka",
+    "Aidan Duran",
+    "Niko Newsome",
+    "Triston Nichols"
+   ]
+  }
+ },
+ "6aa4d15c802ef46f8304b3f2": {
+  "starters": {
+   "HardinSimmons": [
+    "Silas Davis",
+    "Asher Fleming",
+    "Myles Amason",
+    "Tyler Williams",
+    "Christian Bryant"
+   ],
+   "OlivetCollege": [
+    "Nathan Richardson",
+    "Sean Shenker",
+    "Conner Schipper",
+    "Porter Kretschman",
+    "Lee Hardy"
+   ]
+  },
+  "date": "2026-11-28",
+  "label": "Hardin-Simmons Cowboys vs Olivet Comets",
+  "for": "Olivet Comets"
+ },
+ "6abc2e9c5676e45fb3fa628b": {
+  "date": "2026-11-28",
+  "label": "Wisconsin-(Whitewater) Warhawks vs Gustavus Adolphus",
   "for": "Gustavus Adolphus"
  }
 }

@@ -31,6 +31,7 @@ else:
                          # it would spend calls to reproduce the same answers. The earlier LLM artifacts are
                          # left untouched in the globals from the first run.
         upcoming_opponent=upcoming_opponent_short,
+        last_season_dir=globals().get("LAST_SEASON_DATA_DIR"), last_season_label=globals().get("LAST_SEASON"),
     )
     _new_best = _rebuilt["best_matches"]
 

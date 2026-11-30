@@ -170,7 +170,8 @@ def parse_pct(val):
 
 
 def build_player_comparison_artifacts(schedule, scout_reports, player_profiles,
-                                      cache_path=None, use_llm=True, upcoming_opponent=None):
+                                      cache_path=None, use_llm=True, upcoming_opponent=None,
+                                      last_season_dir=None, last_season_label=None):
     """Build player comparison data. No Spark required.
 
 
@@ -200,6 +201,12 @@ def build_player_comparison_artifacts(schedule, scout_reports, player_profiles,
     role_weight = 0.5
     stat_weight = 3
     stat_decay_std = 1.5
+    # CONFIRMED CHANGE (requested 11/26: "I think that the stat-similarity requirement needs to be added"). Myles Barnette
+    # (24.4 PTS, 55% FG) was matched to a bench guard averaging 4.0 PTS on notes tags alone -- stat_similarity 0.0 and still
+    # first. A pair whose stat similarity was MEASURED and falls below this floor can no longer be a best match. A pair with
+    # no stats on either side (None) stays eligible: nothing was measured, and the method / evidence_coverage columns already
+    # label it as a size-and-notes guess. Override with STAT_SIM_MIN in the notebook (0 turns the rule off).
+    stat_sim_min = float(globals().get("STAT_SIM_MIN", 0.25))
     stat_cols = ["PTS", "REB", "AST"]
     pct_cols = ["FG%", "3P%"]
     all_stat_cols = stat_cols + pct_cols
@@ -299,6 +306,30 @@ def build_player_comparison_artifacts(schedule, scout_reports, player_profiles,
     target_players = player_profiles[player_profiles["opponent"] == target_opponent]
     candidate_players = player_profiles[player_profiles["opponent"].isin(previous_opponents)]
 
+    # CONFIRMED CHANGE (requested 11/26: "show no comparable unless you are able to do a 2nd fallback to players we played last
+    # year"). Second pool: last season's profiles of the teams we played then (LAST_SEASON_DATA_DIR/uww_player_profiles.csv),
+    # which carry that season's stats, heights, roles and notes tags. It is consulted for a target ONLY when nobody from this
+    # season clears the stat floor. compared_opponent keeps the plain team name; compared_season says which season it is.
+    fallback_players = pd.DataFrame()
+    _fb_label = last_season_label or "last season"
+    if last_season_dir:
+        _fb_path = os.path.join(str(last_season_dir), "uww_player_profiles.csv")
+        if os.path.exists(_fb_path):
+            try:
+                fallback_players = pd.read_csv(_fb_path, low_memory=False)
+                def _fb_tags(x):
+                    return set() if pd.isna(x) else {t.strip() for t in str(x).replace("[", "").replace("]", "").replace("{", "").replace("}", "").replace("'", "").split(",") if t.strip()}
+                for _c in ("notes_tags", "keys_tags"):
+                    fallback_players[_c] = fallback_players[_c].apply(_fb_tags) if _c in fallback_players.columns else [set()] * len(fallback_players)
+                for _c in ("player_notes", "keys_to_defending"):
+                    fallback_players[_c] = fallback_players[_c].fillna("") if _c in fallback_players.columns else ""
+                fallback_players["has_scouting_report"] = fallback_players["has_scouting_report"].astype(bool) if "has_scouting_report" in fallback_players.columns else False
+                fallback_players["_orig_opponent"] = fallback_players["opponent"]
+                fallback_players["opponent"] = fallback_players["opponent"].astype(str) + f" [{_fb_label}]"
+            except Exception as _fe:
+                print(f"  [comparisons] last season's profiles could not be read ({type(_fe).__name__}: {_fe}) -- no second fallback", flush=True)
+                fallback_players = pd.DataFrame()
+
 
     def per_game(row, col):
         """`col` as a per-game rate, whatever scale player_profiles happens to store it on.
@@ -316,7 +347,15 @@ def build_player_comparison_artifacts(schedule, scout_reports, player_profiles,
             return float("nan")
         return value / games
 
-    pool = pd.concat([target_players, candidate_players], ignore_index=True)
+    # a tag that only last season's players carry has no weight yet; give it the rarest-tag weight WITHOUT touching the
+    # weights of any tag this season already has (that would silently move every existing ranking)
+    if not fallback_players.empty:
+        for _col, _imp in (("notes_tags", notes_tag_importance), ("keys_tags", keys_tag_importance)):
+            _n = len(player_profiles)
+            for _tags in fallback_players[_col]:
+                for _t in _tags:
+                    _imp.setdefault(_t, math.log((_n + 1) / 1) + 1)
+    pool = pd.concat([target_players, candidate_players] + ([fallback_players] if not fallback_players.empty else []), ignore_index=True)
     # Keyed by (opponent, name) rather than (opponent, jersey_number): players added straight from the
     # play-by-play have no jersey number at all, so several of them on one team collapsed onto the same
     # (opponent, None) key and every one but the last silently inherited another player's z-scores.
@@ -412,14 +451,17 @@ def build_player_comparison_artifacts(schedule, scout_reports, player_profiles,
 
     stat_display_cols = ["PTS", "REB", "AST", "FG%", "3P%"]
     similarity_rows = []
+    _all_cands = pd.concat([candidate_players.assign(_orig_opponent=candidate_players["opponent"], _season="")] +
+                           ([fallback_players.assign(_season=_fb_label)] if not fallback_players.empty else []), ignore_index=True)
     for _, t in target_players.iterrows():
-        for _, c in candidate_players.iterrows():
+        for _, c in _all_cands.iterrows():
             (score, shared_notes_tags, shared_keys_tags, height_diff, stat_sim,
              evidence_coverage, comparison_method) = similarity_score(t, c)
             row = {
                 "target_player": t["name"], "target_position": t["position"], "target_role": t["role"],
                 "target_opponent": target_opponent, "target_game_date": scout_game_dates.get(target_opponent),
-                "compared_opponent": c["opponent"], "compared_game_date": scout_game_dates.get(c["opponent"]),
+                "compared_opponent": c["_orig_opponent"], "compared_game_date": scout_game_dates.get(c["opponent"]),
+                "compared_season": c["_season"],
                 "compared_player": c["name"],
                 "compared_position": c["position"], "compared_role": c["role"],
                 "similarity_score": score,
@@ -471,12 +513,31 @@ def build_player_comparison_artifacts(schedule, scout_reports, player_profiles,
     # Juvon Crawford's both 3.25), and pandas' default quicksort is not stable, so which of two equally-good
     # comparables gets exported was down to sort internals and could differ between runs on the same data.
     # A stable sort breaks ties by player_profiles' own row order instead -- arbitrary, but at least fixed.
-    best_matches = (
-        player_similarity.sort_values("similarity_score", ascending=False, kind="stable")
-        .groupby("target_player", as_index=False).head(1)
-        .sort_values("similarity_score", ascending=False, kind="stable")
-        .reset_index(drop=True)
-    ) if not player_similarity.empty else pd.DataFrame()
+    # CONFIRMED CHANGE (requested 11/26): a best match needs MEASURED stat similarity of at least stat_sim_min. Order: this
+    # season's opponents first, then last season's players; if neither has one the target gets NO comparable (no size-only
+    # guess). A target for whom no pair at all could be measured (no stats anywhere) keeps the old best-overall behaviour,
+    # labelled by comparison_method, since "no comparable" would be wrong when the stats simply do not exist.
+    best_matches = pd.DataFrame()
+    if not player_similarity.empty:
+        _ps = player_similarity.sort_values("similarity_score", ascending=False, kind="stable")
+        _ok = _ps["stat_similarity"].notna() & (_ps["stat_similarity"] >= stat_sim_min)
+        _picked, _none = [], []
+        for _tp, _g in _ps.groupby("target_player", sort=False):
+            _gok = _ok.loc[_g.index]
+            if not _g["stat_similarity"].notna().any():
+                _picked.append(_g.head(1)); continue
+            _main = _g[_gok & (_g["compared_season"] == "")]
+            _fb = _g[_gok & (_g["compared_season"] != "")]
+            if not _main.empty:
+                _picked.append(_main.head(1))
+            elif not _fb.empty:
+                _picked.append(_fb.head(1))
+            else:
+                _none.append(str(_tp))
+        if _none:
+            print(f"  [comparisons] no comparable (nobody this season or last reaches stat similarity {stat_sim_min}): {', '.join(sorted(_none))}")
+        if _picked:
+            best_matches = (pd.concat(_picked).sort_values("similarity_score", ascending=False, kind="stable").reset_index(drop=True))
 
 
     # --- LLM-based comparison (replaces Spark ai_query with OpenAI client) ---

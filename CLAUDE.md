@@ -3119,3 +3119,131 @@ ran 27 min with one line at the end). `00_parser_modes.py` models mode: `quiet_s
 `quiet_show` prints the clip-push milestones (`[videos] N new ...`, `pushing`, `i of n`, `push failed`) and `[clip cache]` as they
 happen. 55c's push now announces each silent step: asking GitHub what it has, how many are new, adding files to the videos git
 folder, clearing old clips. Everything also goes to the log as before. Not seen in a real run yet.
+
+## 2026-11-26 -- "Our fit" only names players on our current roster
+
+Requested: "Luke Bara is not even on our team any longer." The "Struggles against ... Our fit:" lines (87 `_our_fits`) read
+`uww_defensive_roles`, which keeps every player who ever played for us, so Bara (gone) was named. `_our_fits` now keeps only
+players on this season's live UW-Whitewater roster (`uww_live_rosters`, matched with `_xkey`; skipped if that roster has fewer
+than 8 names). Checked against the real files: Madson, Rogers, Vann, Marino, Teague-Johnson (+ position-only Keyes, Johnson,
+Aluyi, which `role_basis` already filters out) remain; Bara is gone. Same stale-roster risk exists anywhere else that reads
+uww_defensive_roles / uww_offensive_roles for "our" players -- not audited yet. Not seen in a real run yet (needs parser_brief).
+
+## 2026-11-26 -- "How to stop him": a collapsed block under each opponent player's Struggles list
+
+Requested: "Let's do all 5 and then we can decide later which to keep ... include the types of players that were on the court when
+he struggled most (ex. 4 guards 1 big)". 87 `_stop_him(name, side)` (before `_roster_player`; dict key `stop`, rendered right after
+"Struggles against" in the table layout; CSS `details.stop-det`) -- one `<details>` "How to stop him" per player with a 1-3 sentence
+summary and five parts, each shown only when it clears its floor (`BRIEF_STOP_MIN_POSS` = 5 possessions, `BRIEF_STOP_GAP_PPP` = 0.15
+below his own PPP; coverage groups need 3):
+1. How teams have guarded him -- PPP by coach-tagged defense / ball-screen coverage on his possessions (thin until defense is tagged).
+2. Our players on the floor against him -- only from his games against us, current roster only (usually absent).
+3. Where he is weaker / stronger -- play type, guarded/open, shot zone, drive hand, shot clock, half, parsed from `synergy_string`.
+4. Who was on the floor when he struggled -- his team's own shape (3G-2W ...) from `personnel_grouping_type`, and the DEFENDERS' shape
+   (G/W/B from listed positions) only when positions are on file for most of them. **Today they are not**: positions exist for
+   about 118 players (our roster, scouted opponents, a few more), none of the other teams' defenders -- Barnette 0 of 67. The block
+   says so instead of guessing. To get it: pull the rosters of every team on the scouted opponent's schedule (FastScout roster pages /
+   `opponent_sites.json`) into `uww_opponent_rosters`; `_stop_positions()` already reads that table.
+5. Late game -- shooting fouls drawn %, FT% and the late-foul call (`_foul_by`), clutch PPP.
+PPP = points on the clips where he is the credited player / those clips (Non Possession, non-shooting fouls, Run Offense dropped).
+Tested offline on the real CSVs (`~/wmtest/stop_t.py`): Barnette (67 Poss) and Trelenberg render; nothing printed when < 5 possessions.
+Not seen in a real parser_brief run yet.
+
+## 2026-11-26 -- "How he defends" in the Defense column of the roster cards
+
+Requested: "I also want more information put into the Defensive side of the upcoming opponent's roster." 87 `_def_more(name, side)`
+(dict key `def_more`, rendered under the clutch-defense list; floor `BRIEF_DEF_MIN_POSS` = 15 possessions on and 15 off):
+per-40 steals / blocks / defensive rebounds / fouls from the box score (+ "Foul-prone: attack him" at 4.0+ fouls per 40 and 10+ mpg, or
+"Disruptive" at 2.5+ steals+blocks per 40); then, from his team's DEFENSIVE possessions (possession_side Defense, defense_team = his team)
+split on whether he is in `defense_lineup`: points allowed with him on vs off, what opponents shot / turned it over / fouled with him on,
+the play types that scored most against them with him in (5+ Poss, 0.15 PPP above their average), and the defense they played
+(coach tags first; model read, labelled, when tags are missing). It is the FIVE's result with him on the floor, not his own stat, and
+the lines say so. Tested offline on Barnette (213 Poss on, 40 off). `uww_screen_defenders.csv` is empty, so who-guards-the-screen is
+not used yet. Not seen in a real parser_brief run yet.
+
+## 2026-11-26 -- "How to attack him" under "How he defends" (Defense column)
+
+Requested: 'Also add a "How to attack him"'. 87 `_attack_him(name, side)` (dict key `attack`) turns the defensive evidence into actions and
+names OUR current-roster players whose offensive role fits (`_atk_fit`, `_ATK_FIT`; roles from position alone are ignored): foul-prone
+(4.0+ per 40, 10+ mpg) -> slashers / post / ball handlers; team defense worse with him on (15+ Poss each, 0.1 PPP) -> keep him in the
+action; "Run at him" = play types that scored 0.15+ PPP above their average with him on (5+ Poss; rebounds / putbacks excluded);
+a team that gives up threes with him on (45%+ of shots, 40%+ made, 15+ shots) -> shooters; few turnovers forced (< 12%) -> attack with
+the dribble; and one line from his defensive role when it has film behind it (Anchor Big -> pull him out with pick-and-pop,
+Mobile Big -> slip / short-roll, Point of Attack -> screens, Wing Stopper / Chaser -> down screens, Helper -> pull him off with
+shooters). Same evidence floors as `_def_more`; nothing prints without evidence. Tested offline on Barnette, Schmitt, Pryzbilla (the last
+has no qualifying evidence and prints nothing). Not seen in a real parser_brief run yet.
+
+## 2026-11-26 -- "Our fit" has to be the right size and kind of defender
+
+Corey (screenshot of Barnette, 6-1 G): "our 6-7 Forward should guard one of their 6-1 guards." The "Struggles against ... Our fit" names
+(87 `_our_fits`) matched the defensive ROLE only, so Teague-Johnson (F, 6-5, "Wing Stopper") was named for a guard. `_our_fits(roles, him)` now
+also requires: within 3 inches of his height; a guard only for a guard (a wing only if no more than 2 inches taller); a big never for a
+guard and a guard never for a big. Heights / positions from the live and opponent rosters (`_fit_size`); if either is unknown the role
+decides as before. The same size check is NOT yet applied to the "How to attack him" offensive fits (`_atk_fit`), where size matters less.
+Not seen in a real run yet.
+
+**Same day, requested ("it is doubtful that they would use Barnette to guard Teague-Johnson"):** the size / kind rule now also applies to the
+"How to attack him" fits (`_atk_fit(kind, him)`): within 3 inches, guard-vs-big excluded, a wing no more than 2 inches taller than a guard.
+Not seen in a real run yet.
+
+**Same day (requested: "Allow for 3-4 inches if they have the same guard, wing or big"):** the height tolerance in `_our_fits` and
+`_atk_fit` is 3 inches, or 4 when both players are the same kind (guard / wing / big). Not seen in a real run yet.
+
+## 2026-11-26 -- "How to stop him" opens by default; "Plays like ..." on the roster cards
+
+Requested: "How to Stop Him should be expanded by default on the player rosters" -> `<details class="stop-det" open>` (87).
+Requested: "who this player is most similar to ... that we've already played ... added to the player roster information as well".
+87 `_similar_of(name, side)` (dict key `similar`, drawn under the lead notes of each OPPONENT card, `.rd-sim`): reads
+`uww_player_comparisons` (same table the app's player dialog "Comparable Player" box uses; the parser builds it per scouted opponent,
+matched against teams we have already scouted / played), and prints who he plays like, that player's position / role / team / our game
+date, the shared scouting tags, "same size / within N in.", a "weak match" warning when evidence coverage < 0.7, the match method, and
+what that player did AGAINST US from `uww_pbp_box_score` (points, FG, games). The app already shows the match inside each player's
+details dialog; it is not on the app's roster CARD itself (not changed). Tested offline: Dimler -> Jackson Flowers (Ripon), Quam ->
+Aidyn Boone (Elmhurst), Barnette -> EJ Marshall (Elmhurst, bench -- the algorithm's pick, a thin match). Not seen in a real run yet.
+
+**Same day (requested: "how we did against that comparable player during our games against them"):** the "Plays like ..." line now says
+"How we did: we allowed him x.xx PPP on N possessions, a-of-b shooting, N turnovers forced, N shooting fouls", from OUR defensive possessions
+in those games (side UWW, possession_side Defense, he is the credited player; 3+ possessions). With fewer than 3 it falls back to his box-score
+"Against us" line. Offline: Flowers 0.22 PPP / 9, Boone 0.00 / 8, E.J. Marshall 1.25 / 4. Not seen in a real run yet.
+
+
+## 2026-11-26 -- lineups vs the comparable player, and earlier games vs the upcoming opponent
+
+**CONFIRMED CHANGE (requested:** "we would know what type of our lineups worked well and poorly against that comparable player, as well as what lineups previously worked against the upcoming opponent in previous games.") `87`:
+`_stints_for(opp_team, on_floor)` reads `uww_lineup_stints.csv` from `APP_DATA_DIR`, `LAST_SEASON_DATA_DIR` and every `data_*` beside it; `_stint_lines` gives our best / worst five (3+ min, only players on our live roster) and net points per 40 by TYPE of five (5+ min).
+* On each opponent player's "Plays like" block: our lineups in our games against the comparable player's team WITH him on the floor.
+* Once, above the opponent's "Full roster" expander: "Earlier games vs <opponent>" (all seasons on file). Prints nothing when we have never played them (e.g. Gustavus).
+* Fixed before shipping: the helper used an undefined `DATA_DIR`. Not yet seen in a real run.
+
+
+## 2026-11-26 -- comparable player needs real stat similarity
+
+**CONFIRMED CHANGE (requested:** "the stat-similarity requirement needs to be added.") `parser/player_comparison.py`: a candidate whose MEASURED `stat_similarity` is below `stat_sim_min` (default 0.25, `STAT_SIM_MIN` overrides, 0 = off) can't be a target's best match. Pairs with no stats at all (None) stay eligible, labelled by `comparison_method`. A target with no eligible candidate keeps its best overall match and a log line names him. Motive: Barnette (24.4 PTS) -> EJ Marshall (4.0 PTS, stat_sim 0.0). Takes effect on the next `parser_models` run; not seen in a real run.
+
+
+## 2026-11-26 -- Carroll had a report but no STATS: fall back to the game against us
+
+**Why Carroll was blank.** `75_back_fill_past_scouted_opponents_player.py` fills a past opponent's stats from games strictly BEFORE the date we played them. Carroll was our opener (11/7), so no earlier game exists, the run logged "no games before ..." and its 8 scouted players kept NaN stats. The scouting report itself was loaded (`has_scouting_report` True); its stats are last season's and are blanked parser-wide. With no stats, `stat_similarity` is None for every Carroll pair, so they were size / position / notes guesses (Dennis Estepp -> Barnette, 5.82).
+**CONFIRMED CHANGE (requested:** "otherwise could you use a fall back for stats of how they did in the game against us.") When an opponent has no earlier game, 75 uses the game they played against us (`_pp_vs_us`); it prints "stats are from the one game they played against us ... 1 game" and the summary table gets a `basis` column. Only the OPENER opponent can hit this (Carroll); Ripon, Elmhurst and Hope already have earlier games. Known gap: names are matched exactly (case-folded), so "Greg Smith, Jr." (profile) vs "Greg Smith" (box score) stays blank. Not seen in a real run.
+
+
+## 2026-11-26 (later) -- name match, "no comparable", and the last-season fallback
+
+**CONFIRMED CHANGE (requested:** "Fix the name mismatch. Yes show no comparable unless you are able to do a 2nd fallback to players we played last year. Then re-run the comparison.")
+* `75_back_fill...`: names match ignoring punctuation and Jr / Sr / II / III / IV ("Greg Smith, Jr." = "Greg Smith"); the "no PBP match" list uses the same key.
+* `player_comparison.py`: a best match needs MEASURED stat similarity >= `stat_sim_min` (0.25). Order: this season's opponents, then last season's players (`last_season_dir` = LAST_SEASON_DATA_DIR/uww_player_profiles.csv; new `compared_season` column, `compared_opponent` stays the plain team name; tags only last season has get the rarest-tag weight without moving this season's weights); otherwise NO comparable is exported and the log lists the player. A target with no measurable pair anywhere (no stats at all) keeps the old best-overall guess, labelled by `comparison_method`. `32_` and `76_` pass the last-season folder.
+* Offline re-run (current profiles + Carroll filled from the 11/7 game): 20 of 20 Gustavus players matched, none needed the last-season fallback, none came out "no comparable". Barnette -> Brendan Cargill (Hope, 17.2 PTS, stat similarity 0.303). Not seen in a real run. Watch: the app / brief read `compared_opponent` to find "how we did" against the comparable, which only knows this season, so a last-season comparable would show no results line.
+
+
+## 2026-11-29 -- no links on the expander bars
+
+**CONFIRMED CHANGE (requested:** "remove any of the clickable links within the expandable bars and only include them within the details section.") `87`: the footnote link (the "i-in-a-circle N") that rode on the "Full roster" bar and on both "Full tables" bars now sits as the first line INSIDE the expander (`.fn-in`). `_sb_collapse` also strips any footnote / `<a>` from a section header's bar when it wraps the section in an expander and puts them at the top of that section's details. The "All N keys" link was already inside its details. Not seen in a real run.
+
+
+## 2026-11-29 -- Film Tagging: Press folded into Defense, "Ball screen coverage" in its spot
+
+**CONFIRMED CHANGE (requested:** "combine the Press dropdown into the Defense dropdown ... make sure that it still works everywhere ... replace the Press spot with ball screen coverage.") `streamlit_app.py`, `_ft_field_widgets` + `_pr_payload` + the reload seed (`_ft_seed_from_saves`). **Nothing the parser reads changed**: the saved answers are still the separate `defense` and `press` (and `ball_screen_coverage`) answers.
+* ONE "Defense" list = the defenses + the presses (the "None" press is gone from it; "--" / a defense means no press). The headline automatic answer is the model's press when it sees one, else its defense (its own defense guess stays pickable). A press choice is saved as the `press` answer and the `defense` answer is left out (the parser fills Man-to-Man, as it already did for a press); a defense choice is saved as `defense` and an automatic press is cleared. Typing an answer, "--", reloading a saved press, "Clear suggestions" and an untouched row all behave as before.
+* The old Press slot is a "Ball screen coverage" list (field `ball_screen_coverage`). It is saved ONLY when the coach touched it AND no ball-screen row of the Actions table has its own coverage (the table wins); an automatic guess left alone is not saved (same rule as a coverage in a row with no action). A saved answer reloads into the list. 47 already turns a lone `ball_screen_coverage` answer into a "Ball Screen: <coverage>" entry in `coverage_detail`.
+* NOT changed: the Previous Games Title check grid still has separate Defense and Press columns.
+* Test: `~/wmtest/ftpress_t.py` (stubbed Streamlit; 16 checks covering both lists, press / defense / typed / clear / re-render / reload / the three coverage cases) all pass. Not seen in the live app: needs a commit and push of `streamlit_app.py`.

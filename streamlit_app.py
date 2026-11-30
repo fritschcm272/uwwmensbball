@@ -6718,18 +6718,27 @@ def _pr_payload(d, store, coach, kp, part=None, actions=False, only=None):
                          "ball_screen_coverage": (_ball or {}).get("coverage"),
                          "offball_coverage": (_off or {}).get("coverage")}, _touched_a)
         for fi, f in enumerate(pl.get("fields", []) if part not in ("players", "starters") else []):
+            _via_list = False
             if _derived is not None and f.get("field") in _FT_ACTION_FIELDS:
                 _v = _ft_clean(_derived[0].get(f.get("field")))
                 if not _v:
+                    # CONFIRMED CHANGE (requested 11/29): the play-level "Ball screen coverage" list is an easy way to tag it
+                    # without the Actions table. It counts only when the coach TOUCHED it (an automatic guess left on its
+                    # starting answer is not his tag -- the same rule as a coverage in a row with no action), and the table's
+                    # own coverage, when it has one, wins. It falls through to the generic answer below.
+                    _kvb = f"{kp}_v_{run}_{pi}_{fi}"
+                    if not (f.get("field") == "ball_screen_coverage" and _kvb in store and store.get(_kvb) != "cleared"):
+                        continue
+                    _via_list = True
+                if not _via_list:
+                    _auto = _ft_clean(f.get("auto"))
+                    _right = bool(_auto) and _pr_norm(_v) == _pr_norm(_auto)
+                    out["answers"].append({"clip_key": pl["clip_key"], "clip_number": pl.get("clip_number"), "field": f.get("field"),
+                                           "coach": f.get("coach"), "auto": f.get("auto"), "auto_conf": f.get("conf"),
+                                           "verdict": "right" if _right else "wrong", "correct": None if _right else _v,
+                                           "prefilled": not _derived[1],
+                                           "accepted_default": bool(not _derived[1] and not _ft_clean(f.get("coach")))})
                     continue
-                _auto = _ft_clean(f.get("auto"))
-                _right = bool(_auto) and _pr_norm(_v) == _pr_norm(_auto)
-                out["answers"].append({"clip_key": pl["clip_key"], "clip_number": pl.get("clip_number"), "field": f.get("field"),
-                                       "coach": f.get("coach"), "auto": f.get("auto"), "auto_conf": f.get("conf"),
-                                       "verdict": "right" if _right else "wrong", "correct": None if _right else _v,
-                                       "prefilled": not _derived[1],
-                                       "accepted_default": bool(not _derived[1] and not _ft_clean(f.get("coach")))})
-                continue
             pre, dv, da = _pr_title_default(f)
             kv, ka, kt = f"{kp}_v_{run}_{pi}_{fi}", f"{kp}_a_{run}_{pi}_{fi}", f"{kp}_t_{run}_{pi}_{fi}"
             v = store.get(kv, dv)
@@ -7880,28 +7889,67 @@ def _ft_actions_editor(d, pi, store, kp):
 def _ft_field_widgets(d, pi, store, kp):
     """Film Tagging: one row of pick-lists, one per Title field. Each list offers the automatic answer first, then every
     answer already in use for that field, then "other (type it)". Stored with the same keys as the Play review grid, so
-    the save is the same: the automatic answer = "right", anything else = "wrong" + that answer (the tag)."""
+    the save is the same: the automatic answer = "right", anything else = "wrong" + that answer (the tag).
+
+    CONFIRMED CHANGE (requested 11/29: "combine the Press dropdown into the Defense dropdown ... and I want to make sure that it
+    still works everywhere. Then I want the spot that was for Press replaced with one that says ball screen coverage"):
+      * ONE "Defense" list now offers the defenses AND the presses. NOTHING about how it is saved changed: a press choice is
+        saved as the "press" answer (and the defense answer is left out, which the parser fills with Man-to-Man exactly as it
+        did for a press before), a defense choice is saved as the "defense" answer (and any automatic press is cleared). So
+        the parser, the tag model, the briefs and every old save read the two fields the way they always did.
+      * The old Press spot is a "Ball screen coverage" list. Its answer is saved as the ball_screen_coverage answer when the
+        Actions table below has no coverage of its own on a ball-screen row (the table wins when it does) -- see _pr_payload."""
     pl = d["plays"][pi]
     run = d.get("run")
     fields = pl.get("fields", [])
-    _play_level = [(fi, f) for fi, f in enumerate(fields) if f.get("field") not in _FT_ACTION_FIELDS]
+    _fi_of = {f.get("field"): fi for fi, f in enumerate(fields)}
+    _no_press = lambda v: v in (None, "") or _pr_norm(v) in ("none", "nopress", "no")
+    _merge = "defense" in _fi_of and "press" in _fi_of
+    _play_level = [(fi, f) for fi, f in enumerate(fields)
+                   if f.get("field") not in _FT_ACTION_FIELDS and not (_merge and f.get("field") == "press")]
+    if "ball_screen_coverage" in _fi_of:
+        _play_level.append((_fi_of["ball_screen_coverage"], fields[_fi_of["ball_screen_coverage"]]))
     cols = st.columns(max(1, len(_play_level)))
     for ci, (fi, f) in enumerate(_play_level):
         kv, kt = f"{kp}_v_{run}_{pi}_{fi}", f"{kp}_t_{run}_{pi}_{fi}"
+        merged = _merge and f.get("field") == "defense"
+        pfi = _fi_of.get("press") if merged else None
+        pf = fields[pfi] if merged else None
+        kvp, ktp = (f"{kp}_v_{run}_{pi}_{pfi}", f"{kp}_t_{run}_{pi}_{pfi}") if merged else (None, None)
+        _sv = st.session_state.get(f"_ft_savedvals_{run}") or {}
+        vocab_f = list(d.get("vocab", {}).get(f.get("field"), []))
         auto = f.get("auto")
-        known = [v for v in d.get("vocab", {}).get(f.get("field"), []) if v != auto]
+        auto_kind = "def"
+        coach_v = f.get("coach") if f.get("coach") not in (None, "") else None
+        sure_f = f.get("sure")
+        saved = _sv.get((pi, fi))
+        if merged:
+            _pv = [v for v in d.get("vocab", {}).get("press", []) if not _no_press(v)]
+            _dn = {_pr_norm(v) for v in vocab_f}
+            vocab_f = vocab_f + [v for v in _pv if _pr_norm(v) not in _dn]
+            _press_set = {_pr_norm(v) for v in _pv if _pr_norm(v) not in _dn}
+            if not _no_press(pf.get("auto")):                        # the model sees a press: that is the headline guess
+                auto, auto_kind, sure_f = pf.get("auto"), "press", pf.get("sure")
+            if not _no_press(pf.get("coach")):
+                coach_v = pf.get("coach")
+            _sp = _sv.get((pi, pfi))
+            if _sp and not _no_press(_sp):
+                saved = _sp
+        kind_of = (lambda v: "press" if (merged and v and _pr_norm(v) in _press_set) else "def")
+        known = [v for v in vocab_f if v != auto]
         # requested: on a Tag batch (clips nobody has tagged) the automatic answer is marked "!" -- it's the model's guess,
         # not something a coach has confirmed; on a Title check it stays "\u2713"
         _mark = "\u2757" if "/play_tag/" in str(d.get("_dir", "")).replace(os.sep, "/") else "\u2713"
-        auto_opt = (f"{_mark} {auto}" + ("" if f.get("sure") else " (unsure)")) if auto else None
+        auto_opt = (f"{_mark} {auto}" + ("" if sure_f else " (unsure)")) if auto else None
         # CONFIRMED CHANGE (requested: never just "Motion"): a "Motion" guess carries which Motion it likely is
         if auto_opt and f.get("field") == "play_call" and str(f.get("note") or "").startswith("likely"):
-            auto_opt += f" — {f['note']}"
-        coach_v = f.get("coach") if f.get("coach") not in (None, "") else None
+            auto_opt += f" \u2014 {f['note']}"
         if coach_v and coach_v not in known and not (auto and _pr_norm(coach_v) == _pr_norm(auto)):
             known = [coach_v] + known
+        # the defense's own automatic answer stays pickable when the headline guess is the press
+        if merged and auto_kind == "press" and f.get("auto") and f.get("auto") not in known:
+            known = known + [f.get("auto")]
         # requested: the answer a coach already saved for this field (reloaded from his earlier save) carries the check
-        saved = (st.session_state.get(f"_ft_savedvals_{run}") or {}).get((pi, fi))
         saved_opt = None
         if saved:
             if auto and _pr_norm(saved) == _pr_norm(auto):
@@ -7923,8 +7971,19 @@ def _ft_field_widgets(d, pi, store, kp):
         if saved:
             default_opt = saved_opt or auto_opt
         cur_v, cur_t = store.get(kv), store.get(kt)
+        cur_field_auto = f.get("auto")
+        if merged:
+            if store.get(kvp) in ("right", "wrong"):               # the answer showing is the press one
+                cur_v, cur_t, cur_field_auto = store.get(kvp), store.get(ktp), pf.get("auto")
+            elif cur_v is None and store.get(kvp) == "cleared":
+                cur_v = "cleared"
         if cur_v == "cleared":
             idx = 0
+        elif cur_v == "right" and cur_field_auto and auto and _pr_norm(cur_field_auto) == _pr_norm(auto) and auto_opt:
+            idx = 1
+        elif cur_v == "right" and cur_field_auto:
+            _tgt = next((o for o in opts if o == cur_field_auto), None)
+            idx = opts.index(_tgt) if _tgt else (1 if auto_opt else 0)
         elif cur_v == "right" and auto_opt:
             idx = 1
         elif cur_v == "wrong" and saved_opt and _pr_norm(cur_t) == _pr_norm(saved):
@@ -7935,7 +7994,8 @@ def _ft_field_widgets(d, pi, store, kp):
             idx = opts.index(default_opt) if default_opt in opts else 0
         with cols[ci]:
             # a Title check (a clip the coach tagged in Synergy): his answer is shown with the field, so it can be compared
-            _lab = (f.get("label") or f.get("field")) + (f" \u00b7 coach: {f['coach']}" if f.get("coach") else "")
+            _lab = ("Ball screen coverage" if f.get("field") == "ball_screen_coverage" else (f.get("label") or f.get("field"))) \
+                + (f" \u00b7 coach: {coach_v}" if coach_v else "")
             ch = st.selectbox(_lab, opts, index=idx, key=f"{kv}_ft")
             typed = st.text_input("or type", value=(cur_t if cur_t and cur_t not in known
                                                     and not (saved and _pr_norm(cur_t) == _pr_norm(saved)) else ""),
@@ -7946,36 +8006,68 @@ def _ft_field_widgets(d, pi, store, kp):
             st.session_state[f"{kp}_pcnow_{run}_{pi}"] = (typed or (auto if auto_opt and ch == auto_opt else
                                                                     saved if saved_opt and ch == saved_opt else
                                                                     None if ch == "--" else ch))
+
+        def _own(fld):
+            return (pf if fld == "press" else f)
+
+        def _put(val):
+            """record `val` as the answer of the field it belongs to (right when it IS that field's automatic answer)"""
+            k = kind_of(val) if merged else "def"
+            tv, tt = (kvp, ktp) if k == "press" else (kv, kt)
+            ov, ot = (kv, kt) if k == "press" else (kvp, ktp)
+            _a = _own(k).get("auto") if merged else auto
+            if _a and _pr_norm(val) == _pr_norm(_a):
+                store[tv] = "right"
+                store.pop(tt, None)
+            else:
+                store[tv], store[tt] = "wrong", val
+            if merged:                                  # the field NOT chosen is left out of the save (the parser fills the gap)
+                if _own("press" if k != "press" else "def").get("auto") or _own("press" if k != "press" else "def").get("coach"):
+                    store[ov] = "cleared"
+                else:
+                    store.pop(ov, None)
+                store.pop(ot, None)
+
+        def _clear_all(was_default):
+            for _v_, _t_, _f_ in ([(kv, kt, f)] + ([(kvp, ktp, pf)] if merged else [])):
+                store.pop(_t_, None)
+                if was_default and (_f_.get("auto") or _f_.get("coach")):
+                    store[_v_] = "cleared"              # cleared on purpose -- not saved
+                else:
+                    store.pop(_v_, None)
+
         if typed:                                      # a typed answer wins over the list
-            store[kv] = "wrong" if not (auto and _pr_norm(typed) == _pr_norm(auto)) else "right"
-            if store[kv] == "wrong":
-                store[kt] = typed
-            else:
-                store.pop(kt, None)
+            _put(typed)
         elif saved_opt and ch == saved_opt:
-            store[kv], store[kt] = "wrong", saved      # the coach's saved answer (kept as his answer on every save)
-        elif ch == default_opt and default_opt is not None and kv not in store:
-            pass                                       # still on the starting answer: saved as pre-filled
-        elif ch == default_opt and default_opt is not None and store.get(kv) == "cleared":
-            store.pop(kv, None)                        # back to the starting answer
-            store.pop(kt, None)
-        elif ch == "--":
-            store.pop(kt, None)
-            if default_opt is not None:
-                store[kv] = "cleared"                  # cleared on purpose -- not saved
+            if merged:
+                _put(saved)                            # the coach's saved answer (kept as his answer on every save)
             else:
-                store.pop(kv, None)
+                store[kv], store[kt] = "wrong", saved
+        elif ch == default_opt and default_opt is not None and kv not in store and (not merged or kvp not in store):
+            pass                                       # still on the starting answer: saved as pre-filled
+        elif ch == default_opt and default_opt is not None and (store.get(kv) == "cleared" or (merged and store.get(kvp) == "cleared")):
+            for _v_, _t_ in [(kv, kt)] + ([(kvp, ktp)] if merged else []):
+                store.pop(_v_, None)                   # back to the starting answer
+                store.pop(_t_, None)
+        elif ch == "--":
+            _clear_all(default_opt is not None)
         elif auto_opt and ch == auto_opt:
-            store[kv] = "right"
-            store.pop(kt, None)
+            if merged:
+                _put(auto)
+            else:
+                store[kv] = "right"
+                store.pop(kt, None)
         else:
             val = ch
             if val:
-                store[kv] = "wrong" if not (auto and _pr_norm(val) == _pr_norm(auto)) else "right"
-                if store[kv] == "wrong":
-                    store[kt] = val
+                if merged:
+                    _put(val)
                 else:
-                    store.pop(kt, None)
+                    store[kv] = "wrong" if not (auto and _pr_norm(val) == _pr_norm(auto)) else "right"
+                    if store[kv] == "wrong":
+                        store[kt] = val
+                    else:
+                        store.pop(kt, None)
             else:
                 store.pop(kv, None)
                 store.pop(kt, None)
@@ -8025,7 +8117,8 @@ def _ft_seed_from_saves(d, store, kp, docs=None):
                   if not a.get("prefilled")}
         for a in doc.get("answers") or []:
             pi = pi_of.get(str(a.get("clip_key")))
-            if pi is None or a.get("field") in _FT_ACTION_FIELDS:
+            if pi is None or (a.get("field") in _FT_ACTION_FIELDS
+                              and not (a.get("field") == "ball_screen_coverage" and not a.get("prefilled"))):
                 continue
             if a.get("prefilled") and str(a.get("clip_key")) not in worked:
                 continue

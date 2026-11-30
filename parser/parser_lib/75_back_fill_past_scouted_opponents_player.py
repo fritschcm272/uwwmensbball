@@ -92,9 +92,19 @@ else:
 
         _pp_cutoff = min(_pp_uww_date, reference_date.date())
         _pp_prev = _pp_sched[_pp_sched["game_date"].notna() & (_pp_sched["game_date"] < _pp_cutoff)]
+        # CONFIRMED CHANGE (requested 11/26: "Carroll should have had a scouting report because we played them this year,
+        # otherwise could you use a fall back for stats of how they did in the game against us"). An opponent whose game
+        # against us was OUR OPENER has no earlier game this season, so its players kept blank stats and every comparison
+        # to them fell back to size + position (Dennis Estepp became Barnette's "comparable" on a 5.82 guess). Fallback: use
+        # the game they played AGAINST US. One game is thin, so it is printed as such, but it is real production.
+        _pp_vs_us = False
         if _pp_prev.empty:
-            _pp_skipped.append(f"{_pp_opp}: no games before {_pp_cutoff}")
-            continue
+            _pp_prev = _pp_sched[_pp_sched["game_date"].notna() & (_pp_sched["game_date"] == _pp_uww_date)]
+            if _pp_prev.empty:
+                _pp_skipped.append(f"{_pp_opp}: no games before {_pp_cutoff}, and the game against us is not on their schedule")
+                continue
+            _pp_vs_us = True
+            print(f"  {_pp_opp}: no earlier game this season -- stats are from the one game they played against us ({_pp_uww_date}), 1 game")
 
         # Same column-resolution problem the upcoming opponent has: which raw PBP column holds THIS team's
         # own events depends on whose account exported the snapshot, so resolve it per file against their
@@ -157,11 +167,18 @@ else:
             if _pp_col not in player_profiles.columns:
                 player_profiles[_pp_col] = pd.NA
 
-        _pp_by_name = {str(r["player"]).strip().casefold(): r for r in _pp_agg.to_dict("records")}
+        # CONFIRMED BUG (fixed 11/26: "Fix the name mismatch"): exact casefold matching left "Greg Smith, Jr." (roster) blank
+        # against "Greg Smith" (play-by-play). Names now match ignoring punctuation and a trailing Jr / Sr / II / III / IV.
+        def _pp_nk(n):
+            import re as _re_nk
+            k = _re_nk.sub(r"[^a-z ]", " ", str(n).casefold())
+            k = _re_nk.sub(r"\b(jr|sr|ii|iii|iv)\b", " ", k)
+            return " ".join(k.split())
+        _pp_by_name = {_pp_nk(r["player"]): r for r in _pp_agg.to_dict("records")}
         _pp_mask = player_profiles["opponent"] == _pp_opp
         _pp_matched = 0
         for _pp_idx in player_profiles[_pp_mask].index:
-            _pp_key = str(player_profiles.at[_pp_idx, "name"]).strip().casefold()
+            _pp_key = _pp_nk(player_profiles.at[_pp_idx, "name"])
             if _pp_key in _pp_by_name:
                 for _pp_col in _pp_cols:
                     player_profiles.at[_pp_idx, _pp_col] = _pp_by_name[_pp_key][_pp_col]
@@ -169,8 +186,7 @@ else:
         _pp_filled_rows += _pp_matched
 
         _pp_unmatched = sorted(
-            {str(n) for n in player_profiles.loc[_pp_mask, "name"].dropna()}
-            - {str(p) for p in _pp_agg["player"]}
+            {str(n) for n in player_profiles.loc[_pp_mask, "name"].dropna() if _pp_nk(n) not in _pp_by_name}
         )
         _pp_summary.append({
             "opponent": _pp_opp,
@@ -180,6 +196,7 @@ else:
             "players filled": _pp_matched,
             "roster rows": int(_pp_mask.sum()),
             "no PBP match": len(_pp_unmatched),
+            "basis": "vs us (1 game)" if _pp_vs_us else "games before us",
         })
         if _pp_unmatched:
             print(f"  {_pp_opp}: no PBP box-score rows for {_pp_unmatched} (left blank rather than guessed)")

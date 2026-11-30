@@ -27,6 +27,7 @@ comparison_artifacts = build_player_comparison_artifacts(
     # Details dialog then matched none of the upcoming opponent's roster players and showed "No comparable
     # player found" against a CSV that was not empty at all.
     upcoming_opponent=upcoming_opponent_short,
+    last_season_dir=globals().get("LAST_SEASON_DATA_DIR"), last_season_label=globals().get("LAST_SEASON"),
 )
 globals().update(comparison_artifacts)
 
