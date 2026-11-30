@@ -29,7 +29,7 @@ _PM_CORE_MAX = 45
 _PM_MODEL = {"46_frame_capture", "47_play_calls", "48_jersey_number_recognizer", "49_jersey_number_reader_test",
              "50c_outfit_check", "50d_reid_check", "50_player_tracking", "50b_detector_compare", "51_court_mapping",
              "53_tag_model", "54_tracking_insights", "55_court_insights", "55c_play_review", "55d_defensive_roles",
-             "55e_film_quality", "88_tracking_review_export", "46a_frame_archive", "89_cleanup", "90_model_versions"}
+             "55e_film_quality", "55f_play_videos", "88_tracking_review_export", "46a_frame_archive", "89_cleanup", "90_model_versions"}
 
 PARSER_MODES = {
     "models": {
@@ -70,7 +70,7 @@ PARSER_MODES = {
         "label": "Scouting brief + app data for the upcoming opponent, from everything done before",
         "run": {"46_frame_capture", "47_play_calls", "50_player_tracking", "51_court_mapping", "53_tag_model",
                 "54_tracking_insights", "55_court_insights", "55c_play_review", "55d_defensive_roles", "55e_film_quality",
-                "90_model_versions", "*brief*"},
+                "55f_play_videos", "90_model_versions", "*brief*"},
         "flags": {"46_frame_capture": {"RUN_FRAME_CAPTURE": False},       # loads the captured clips, captures nothing
                   "50_player_tracking": {"RUN_PLAYER_TRACKING": False},
                   "51_court_mapping": {"RUN_COURT_MAPPING": False},

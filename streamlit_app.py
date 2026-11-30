@@ -5809,6 +5809,9 @@ def handle_brief_deeplink() -> None:
     page = {"upcoming": "Upcoming Game", "analytics": "Analytics"}.get(qp.get("page", "").lower())
     if page:
         st.session_state.nav_page = page
+    if qp.get("playvideo"):                       # a play call's video from a brief: open Analytics on the Play Diagrams tab
+        st.session_state["_analytics_open_tab"] = "Play Diagrams"
+        st.session_state["pv_pick"] = qp["playvideo"]
     st.session_state["_brief_deeplink"] = qp
 
 
@@ -8880,11 +8883,37 @@ def _pd_upload(team, play, data, ext, coach):
     return False, f"GitHub said {r.status_code}: {r.text[:200]}"
 
 
+def _pv_render():
+    """CONFIRMED CHANGE (requested 11/30: "view a small .mp4 video for each of the play calls" -> "Link to the app"): the
+    short video of each of OUR play calls, from FastScout's playbook (parser section 55f_play_videos writes
+    data/play_videos/*.mp4 and data/uww_play_videos.csv). The brief's play-call rows link here with ?page=analytics&playvideo=<file>."""
+    try:
+        pv = load_table("uww_play_videos")
+    except Exception:
+        pv = pd.DataFrame()
+    if pv is None or pv.empty or not {"play_name", "file"} <= set(pv.columns):
+        return
+    pv = pv[pv["file"].astype(str).map(lambda f_: os.path.exists(os.path.join(DATA_DIR, "play_videos", f_)))].copy()
+    if pv.empty:
+        return
+    pv["_lab"] = pv.apply(lambda r: f"{r['play_name']} \u2014 {r.get('series', '')} ({r.get('season', '')})", axis=1)
+    files = list(pv["file"])
+    if st.session_state.get("pv_pick") not in files:
+        st.session_state.pop("pv_pick", None)
+    with st.expander(f"\u25b6 Play videos ({len(pv)}) \u2014 a short video of each of our play calls",
+                     expanded=bool(st.session_state.get("pv_pick"))):
+        lab = dict(zip(pv["file"], pv["_lab"]))
+        pick = st.selectbox("Play", files, key="pv_pick", format_func=lambda f_: lab.get(f_, f_))
+        st.video(os.path.join(DATA_DIR, "play_videos", pick))
+        st.caption("From FastScout's playbook (our plays only -- there are no videos of an opponent's sets).")
+
+
 def render_play_diagrams():
     section_header("\U0001f5bc\ufe0f PLAY DIAGRAMS",
                    "Every play call tagged for a team this season. Upload a picture of each play (a whiteboard photo, a "
                    "screenshot of the diagram...) -- every scouting brief shows the team's diagrams in a collapsed "
                    "\"Play diagrams\" section after the next parser run.")
+    _pv_render()
     pc = load_table("uww_play_calls")
     if pc.empty or "play_call" not in pc.columns or "offense_team" not in pc.columns:
         st.info("No tagged play calls yet.")

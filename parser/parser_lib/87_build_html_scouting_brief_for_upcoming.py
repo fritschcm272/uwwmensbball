@@ -1317,6 +1317,7 @@ details.ob-det { margin: 6px 0 10px; }
 .pcs-b { padding: 4px 8px 10px 22px; }
 .pcs-g { margin: 6px 0 10px; }
 .pcs-gh { font-size: 0.78rem; padding: 3px 0; border-bottom: 1px solid #e3ddef; margin-bottom: 2px; }
+.pv-dot { display: inline-block; width: 0; height: 0; margin: 0 0 1px 6px; border-left: 7px solid #4E2A84; border-top: 4px solid transparent; border-bottom: 4px solid transparent; vertical-align: middle; }
 table.pcs-t { table-layout: auto; }
 table.pcs-t td, table.pcs-t th { white-space: normal; }
 .pd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
@@ -7684,12 +7685,47 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     return ("https://editor-web.synergysports.com/video?playlistUrl=" + _up.quote(_api, safe="")
                             + "&title=" + _up.quote(title))
 
+                # CONFIRMED CHANGE (requested 11/30: "I want to be able to view a small .mp4 video for each of the play calls";
+                # answered "Link to the app"): our own play calls that have a video in FastScout's playbook (55f_play_videos ->
+                # uww_play_videos.csv) get a small purple triangle after the name and, inside the opened row, a link that plays
+                # the video in the app (Analytics > Play Diagrams). Our side only -- the playbook holds no opponent sets. The
+                # link is in the detail, not on the bar (no clickable links on expandable bars -- 11/29).
+                _pv_by = {}
+                if side == "UWW":
+                    try:
+                        _pvx = _sb_d("uww_play_videos")
+                        if _pvx is not None and not _pvx.empty and {"key", "key2", "file"} <= set(_pvx.columns):
+                            for _, _pr_ in _pvx.iterrows():                       # newest season first (55f sorts it)
+                                for _kk in (_pr_["key"], _pr_["key2"]):
+                                    if pd.notna(_kk) and str(_kk).strip():
+                                        _pv_by.setdefault(str(_kk), str(_pr_["file"]))
+                    except Exception as _pve:
+                        print(f"  (play videos not linked: {type(_pve).__name__}: {_pve})", flush=True)
+
+                def _pv_file(label):
+                    return _pv_by.get(_sb_pd_key(label)) if _pv_by else None
+
+                def _pv_dot(label):
+                    return ('<span class="pv-dot" title="This play has a video"></span>' if _pv_file(label) else "")
+
+                def _pv_html(label):
+                    _f = _pv_file(label)
+                    if not _f:
+                        return ""
+                    _h = app_href(page="analytics", playvideo=_f)
+                    _a = (f'<a class="applink" href="{_sb_esc(_h)}"{_SB_NEWTAB}>watch this play\u2019s video in the app</a>'
+                          if _h else "video in the app: Analytics > Play Diagrams")
+                    return f'<div class="pcs-gh"><span class="pv-dot"></span> <span class="mini">{_a}</span></div>'
+
                 def _pcs_body(label, sits=("Half court", "ATO"), any_call=False, title=None):
                     _cl = _pcs_clips(label, sits, any_call)
                     _label0, label = label, (title or label)
                     if _cl.empty:
-                        return ""
+                        return _pv_html(_label0)
                     _gh = []
+                    _vh = _pv_html(_label0)
+                    if _vh:
+                        _gh.append(_vh)
                     # CONFIRMED CHANGE (requested 11/22, after the cross-game test link worked in Synergy): one link at the
                     # top of the row that plays this play call's plays from EVERY game together.
                     _all_ids = [str(int(float(x))) for x in _cl.get("synergy_iid", pd.Series(dtype=object)).dropna()]
@@ -7747,7 +7783,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _pcs_rows = []
                 for i, r_ in _sg.iterrows():
                     _ppp_s = _sb_fmt(r_.pts / r_.pn, 2) if r_.pn else "--"
-                    _head = (f'<span class="l">{_sb_esc(i)}</span><span class="t1">{int(r_.n)}</span>'
+                    _head = (f'<span class="l">{_sb_esc(i)}{_pv_dot(i)}</span><span class="t1">{int(r_.n)}</span>'
                              f'<span class="t1">{_ppp_s}</span>')
                     try:
                         _body = _pcs_body(i)
