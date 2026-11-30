@@ -1,0 +1,78 @@
+{
+ "game": "2026-11-28|UWWhitewater@GustavusAdolphus",
+ "run": "20261129_104831_tag",
+ "coach": "Guest",
+ "saved": "2026-11-30T18:13:39+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-11-28|25|15 Collin Madson > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts",
+   "clip_number": 25,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  },
+  {
+   "clip_key": "2026-11-28|49|15 Collin Madson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Trent Grunewald > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+   "clip_number": 49,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-28|6|12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-11-28|73|31 Drew Kolander > Post-Up > Right Block > Left Shoulder > Dribble Move > To Hook > Make 2 Pts",
+  "2026-11-28|74|2 Kelton Mcewen > Non Possession > No Violation",
+  "2026-11-28|82|12 Tyshawn Teague-Johnson > ISO > Left > Drives Left > Turnover"
+ ],
+ "actions": [
+  {
+   "clip_key": "2026-11-28|25|15 Collin Madson > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts",
+   "clip_number": 25,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  },
+  {
+   "clip_key": "2026-11-28|49|15 Collin Madson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Trent Grunewald > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+   "clip_number": 49,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  }
+ ]
+}
