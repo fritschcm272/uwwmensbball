@@ -1,4 +1,8 @@
 scouted_opponent,perspective,team,order,kind,text
+Olivet Comets,Opponent,Olivet Comets,1,formation,"When they are running no formation, be aware that they run Motion the most (33%, 0.00 PPP)."
+Olivet Comets,Opponent,Olivet Comets,2,formation,"When they are running Chin, be aware that they run Pin the most (50%, 0.00 PPP)."
+Olivet Comets,Opponent,Olivet Comets,3,formation,"When they are running 41, be aware that they run Stagger the most (100%, 0.00 PPP)."
+Olivet Comets,Opponent,Olivet Comets,4,scorers,Top scorers on tagged plays: Howard 2 pts (1).
 Olivet Comets,UWW,UW-Whitewater,1,formation,"When we run no formation, we run Motion the most (21%, 0.76 PPP). Ball-screen coverage of Hedge / Show slowed it down best (3x, 0.00 PPP). We were most successful running RAM SCREEN (2%, 2.00 PPP)."
 Olivet Comets,UWW,UW-Whitewater,2,formation,"When we run 5 Out, we run 5 Out Motion the most (37%, 0.72 PPP). Ball-screen coverage of Switch slowed it down best (1x, 0.00 PPP). We were most successful running Motion-ds-rhino (4%, 1.67 PPP)."
 Olivet Comets,UWW,UW-Whitewater,3,formation,"When we run Horns, we run Zona the most (100%, 2.00 PPP). It's also our most successful play call out of Horns."

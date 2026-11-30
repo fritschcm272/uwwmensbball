@@ -1,6 +1,5 @@
 opponent,clip_group,clips,who_watches,is_sample
-Olivet Comets,Their base offense (5-Out Motion),6,Whole team,True
-Olivet Comets,Porter Kretschman post touches and offensive rebounds,5,Bigs,True
-Olivet Comets,BLOB / SLOB / ATO,8,Whole team,True
-Olivet Comets,Their ball-screen coverage vs us-type guards,5,Guards,True
-Olivet Comets,Press break and 1-2-1-1,4,Whole team,True
+Olivet Comets,Flow (Half court),1,Whole team -- scout team runs it,False
+Olivet Comets,Chin Motion (Half court),1,Whole team -- scout team runs it,False
+Olivet Comets,Flair (Half court),1,Whole team -- scout team runs it,False
+Olivet Comets,Motion (Half court),1,Whole team -- scout team runs it,False

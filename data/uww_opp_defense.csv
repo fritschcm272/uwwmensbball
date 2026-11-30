@@ -1,7 +1,2 @@
 opponent,item,what_they_do,how_we_attack,is_sample
-Olivet Comets,Base defense,Man-to-man about 80% of possessions; 2-3 zone out of timeouts,Have a zone offense called from the bench on every dead ball,True
-Olivet Comets,Ball-screen coverage,Hard hedge and recover,Short roll to the free-throw line; slip early,True
-Olivet Comets,Handoffs,Switch,Keep the ball and attack the slower defender; re-screen,True
-Olivet Comets,Post defense,"Play behind, dig from the passer",Swing it after the dig; shooter relocates,True
-Olivet Comets,Help rules,Strong-side low man helps on drives,Corner stays filled; baseline drift,True
-Olivet Comets,Pressure,"1-2-1-1 after made free throws, late halves","Middle flash, ball reversal, attack 4-on-3",True
+Olivet Comets,Base defense,2-3 Zone on 83% of 12 tagged possessions; also 2-2-1 Press Into 2-3 (8%),,False
