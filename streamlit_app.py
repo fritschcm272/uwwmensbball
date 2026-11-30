@@ -8316,6 +8316,62 @@ def _ft_saved_clip_keys(d, docs=None):
     return out
 
 
+# CONFIRMED CHANGE (requested 11/30: "have the coach be able to not only choose the Game, but then have another dropdown for
+# Situation so that they can tag only certain clips within the game ... only the Clutch moments or only the SLOB or BLOB
+# clips"). The batch's clips carry no situation of their own, so it is looked up per clip in uww_play_calls.csv (same game,
+# same clip number): the situation a coach already tagged, else what the film itself says (Synergy's Transition / Offensive
+# Rebound play type, the model's BLOB / SLOB guess), else Half court -- plus the game-clock situations, which come from the
+# play-by-play and are known before anything is tagged: Clutch (last 5 min, margin <= 8), Leading / Trailing by 10+.
+_FT_SIT_ORDER = ["Half court", "Transition", "Offensive rebound", "BLOB", "SLOB", "Clutch moments",
+                 "Leading by 10+", "Trailing by 10+"]
+
+
+def _ft_situation_tags(d):
+    """{clip_number: set of situation labels} for one batch (empty when the table or the game isn't there)."""
+    try:
+        pc = load_table("uww_play_calls")
+        gd, _, gc = str(d.get("game") or "").partition("|")
+        if pc is None or pc.empty or not gd or not gc:
+            return {}
+        g = pc[(pc["game_date"].astype(str).str[:10] == gd[:10]) & (pc["game_code"].astype(str).str.lower() == gc.lower())]
+        out = {}
+        for _, r in g.iterrows():
+            no = pd.to_numeric(r.get("clip_number"), errors="coerce")
+            if pd.isna(no):
+                continue
+            ps = str(r.get("play_situation") or "").strip()
+            if ps.lower() in ("nan", "none"):
+                ps = ""
+            ps_u = re.sub(r"\s*\(ATO\)$", "", ps.upper())
+            if ps_u in ("BLOB", "SLOB"):
+                base = ps_u
+            elif ps_u.startswith("SLOB") or ps_u.startswith("BLOB"):
+                base = ps_u[:4]
+            elif ps_u in ("TRANSITION", "TRAN"):
+                base = "Transition"
+            elif ps_u == "OFFENSIVE REBOUND":
+                base = "Offensive rebound"
+            elif ps:
+                base = ps if ps in _FT_SIT_ORDER else "Half court"
+            else:
+                st_ = str(r.get("synergy_play_type") or "").strip().lower()
+                pred = str(r.get("pred_situation") or "").strip().upper()
+                base = ("Transition" if st_ == "transition" else "Offensive rebound" if st_ == "offensive rebound"
+                        else pred if pred in ("BLOB", "SLOB") else "Half court")
+            tags = {base}
+            gs = str(r.get("game_situation") or "")
+            if gs.startswith("Clutch"):
+                tags.add("Clutch moments")
+            elif gs.startswith("Leading by 10"):
+                tags.add("Leading by 10+")
+            elif gs.startswith("Trailing by 10"):
+                tags.add("Trailing by 10+")
+            out[int(no)] = tags
+        return out
+    except Exception:
+        return {}
+
+
 def _ft_skipped_games(docs=None):
     """The games a coach has marked "skip this whole game" (the latest save for a game wins) -> {"<date>|<game code>"}."""
     state = {}
@@ -8463,6 +8519,33 @@ def render_film_tagging():
     _pr_show_save_history(d.get("game"), "titles")
     store = _pr_store(d.get("run"))
     kp = f"ft{d.get('slug')}"
+    # (requested 11/30) the Situation dropdown: tag only some of the game's clips. The batch is narrowed to those clips
+    # BEFORE anything else is drawn, so the groups of 20, the saved checks, Save and Fill-forward all work on the narrowed
+    # list unchanged; the widget keys carry the situation so answers typed under one choice never land on another.
+    d_full = d
+    _sit_tags = _ft_situation_tags(d)
+    _sit_n = {t: sum(1 for p_ in d.get("plays", []) if t in _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set()))
+              for t in _FT_SIT_ORDER}
+    _sit_opts = ["All"] + [t for t in _FT_SIT_ORDER if _sit_n.get(t)]
+    _sit_key = f"ft_sit_{d.get('slug')}"
+    if st.session_state.get(_sit_key) not in _sit_opts:
+        st.session_state.pop(_sit_key, None)
+    _sit = "All"
+    if len(_sit_opts) > 2:
+        _sit = st.selectbox("Situation", _sit_opts, key=_sit_key,
+                            format_func=lambda t: t if t == "All" else f"{t} ({_sit_n[t]})",
+                            help="Tag only some of this game's clips. Half court / Transition / Offensive rebound / BLOB / SLOB "
+                                 "come from what is already tagged, or the film itself where nothing is tagged yet (the "
+                                 "BLOB / SLOB list is only as complete as the tagging); Clutch moments (last 5 min, margin 8 "
+                                 "or less) and Leading / Trailing by 10+ come from the score and clock, so they are complete.")
+    _sit_sfx = ""
+    if _sit != "All":
+        _sit_sfx = "_s" + re.sub(r"[^a-z0-9]+", "", _sit.lower())
+        d = {**d, "plays": [p_ for p_ in d.get("plays", [])
+                            if _sit in _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set())]}
+        st.caption(f"Showing the {len(d['plays'])} {_sit} clip(s) of {len(d_full.get('plays', []))}. Clips outside this choice "
+                   "stay in the batch -- choose All, or another situation, to get to them.")
+        kp = kp + _sit_sfx
     _n_seed, _seed_when = _ft_seed_from_saves(d, store, kp, _save_docs)
     if _n_seed:
         st.info(f"Loaded the answers already saved for {_n_seed} play(s) in this batch (latest save {_seed_when} UTC). "
@@ -8478,7 +8561,7 @@ def render_film_tagging():
     # every game. This skips the WHOLE game in one go -- same meaning as ticking "Skip this clip" on every clip of it:
     # nothing is tagged, nothing of it reaches the play-call tables, and it never comes back.
     with st.expander("Skip this whole game"):
-        st.caption(f"Leaves {_pnt_game_label(d.get('game'))} out of Film Tagging for good: {len(d.get('plays', []))} "
+        st.caption(f"Leaves {_pnt_game_label(d.get('game'))} out of Film Tagging for good: {len(d_full.get('plays', []))} "
                    f"clip(s) here, and any later batch of the same game. Nothing about the game is tagged -- it is simply "
                    f"never offered again. It comes back only when it is named in the parser's PLAY_TAG_UNSKIP setting.")
         _sg_sure = st.checkbox("Yes -- skip this whole game", key=f"ftskipg_ck_{d.get('slug')}")
@@ -8494,7 +8577,7 @@ def render_film_tagging():
                            f"data/play_review_saves folder.")
                 st.download_button("Download", json.dumps(_out, indent=1), file_name=_fn, mime="application/json",
                                    key=f"ftskipg_dl_{d.get('slug')}")
-    _sfx = f"_ft_{d.get('slug')}"
+    _sfx = f"_ft_{d.get('slug')}{_sit_sfx}"
     # ---- ONE clip at a time, 10 clips loaded at once --------------------------------------------------------------------
     # CONFIRMED CHANGE (requested: one clip at a time with Next / Previous buttons, Enter = next, space = play, "I only want to
     # save it every 10 clips so that it doesn't always have to refresh"; then: "When I hit enter, it is forcing a refresh").
@@ -8503,13 +8586,13 @@ def render_film_tagging():
     # (the only refresh) and opens the next 10.
     _all = d.get("plays", [])
     if not _all:
-        st.info("No plays in this batch.")
+        st.info("No plays in this batch." if _sit == "All" else f"No {_sit} clips in this batch.")
         return
     _sv = _ft_saved_clip_keys(d, _save_docs)
     _skipped = _ft_skipped_clip_keys(d, _save_docs)
     _nb = max(1, -(-len(_all) // FT_SAVE_EVERY))
     _bdone = [all(str(p_.get("clip_key")) in _sv for p_ in _all[i * FT_SAVE_EVERY:(i + 1) * FT_SAVE_EVERY]) for i in range(_nb)]
-    _bk = f"ft_block_{d.get('slug')}_{d.get('run')}"
+    _bk = f"ft_block_{d.get('slug')}_{d.get('run')}{_sit_sfx}"
     if _bk not in st.session_state:
         st.session_state[_bk] = next((i for i, ok_ in enumerate(_bdone) if not ok_), 0)
     _blk = min(int(st.session_state[_bk]), _nb - 1)
@@ -8525,7 +8608,7 @@ def render_film_tagging():
     st.caption(f"{sum(_bdone)} of {_nb} group(s) of {FT_SAVE_EVERY} saved (✅). **Enter** or **Next clip** = next clip, "
                "**space** = play / pause, **M** = 2x, **N** = rewind. "
                f"The last clip's Next saves these {FT_SAVE_EVERY} and opens the next {FT_SAVE_EVERY}.")
-    _bid = f"{d.get('slug')}_{d.get('run')}_{_blk}"
+    _bid = f"{d.get('slug')}_{d.get('run')}{_sit_sfx}_{_blk}"
     _form = _form_no_enter(f"ft_form_{_bid}")
     _clr_pi, _fill_pi = [], []
     _clip_prefetch([os.path.join(d["_dir"], _all[i_]["clip"]) for i_ in range(_lo, _hi) if _all[i_].get("clip")])

@@ -8493,6 +8493,15 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                if _dot(_shots(_b), _cost(_b), _vs(_r)) else ""))
 
         # 2. Plays -- the called sets, with the one that actually scores named
+        # CONFIRMED CHANGE (requested 11/30: "This card should have the same filters as the Play Call Summary and not allow
+        # SLOB to be a Play Call"): the card's pool is filtered the way the Play call summary table is -- a row whose
+        # situation is BLOB / SLOB (ATO or not) is out-of-bounds, not a play call -- and a play call NAMED Blob / Slob is
+        # left out too. The "best play call" below is chosen from this same pool (it used the unfiltered `calls` before,
+        # which is how "SLOB" became the headline).
+        if not calls.empty and "situation" in calls.columns:
+            calls = calls[~calls["situation"].astype(str).str.upper().str.replace(r"\s*\(ATO\)$", "", regex=True).isin(["BLOB", "SLOB"])]
+        if not calls.empty:
+            calls = calls[~calls["name"].astype(str).str.strip().str.upper().isin(["BLOB", "SLOB"])]
         if not calls.empty:
             plays = calls[~calls["name"].astype(str).str.contains(_MOT + r"|blob|slob", regex=True, na=False)]
             if not plays.empty and plays["_u"].sum():
@@ -8504,7 +8513,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 # by 8 possessions, 4+ uses, above that average). The most-used play call moves to the note.
                 _best = None
                 try:
-                    _cb = calls[(calls["_u"] >= int(globals().get("_KTV_PLAY_MIN_USES", 4))) & calls["_p"].notna()].copy()
+                    _cb = plays[(plays["_u"] >= int(globals().get("_KTV_PLAY_MIN_USES", 4))) & plays["_p"].notna()].copy()
                     if len(_cb) and _team is not None:
                         _pts_ = pd.to_numeric(_cb["points"], errors="coerce") if "points" in _cb.columns else _cb["_p"] * _cb["_u"]
                         _pwp_ = pd.to_numeric(_cb["poss_with_points"], errors="coerce") if "poss_with_points" in _cb.columns else _cb["_u"]
