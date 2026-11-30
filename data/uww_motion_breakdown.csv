@@ -1,15 +1,21 @@
 scouted_opponent,side,team,motion_family,uses,share_pct,ppp,actions,trigger,screener,finish,games
 Olivet Comets,Banked,Elmhurst University Bluejays,Motion,3,100,1.0,Motion (3),,,Post-Up (1) · Hand Off (1),1
-Olivet Comets,Banked,Gustavus Adolphus,Motion,4,80,1.0,Motion (4),,,Spot-Up (1) · Off Screen (1),1
-Olivet Comets,Banked,Gustavus Adolphus,5 Out Motion,1,20,3.0,5 Out Motion (1),,,Spot-Up (1),1
+Olivet Comets,Banked,Gustavus Adolphus,Motion,5,38,1.4,Motion (5),,,Off Screen (2) · Spot-Up (1),1
+Olivet Comets,Banked,Gustavus Adolphus,Spread Motion,5,38,0.8,Spread Motion (5),,,P&R Ball Handler (2) · Hand Off (1),1
+Olivet Comets,Banked,Gustavus Adolphus,4-1 Motion,1,8,0.0,4-1 Motion (1),,,P&R Ball Handler (1),1
+Olivet Comets,Banked,Gustavus Adolphus,5 Out Motion,1,8,0.0,5 Out Motion (1),,Obinna Izuora (1),P&R Ball Handler (1),1
+Olivet Comets,Banked,Gustavus Adolphus,SLOB 5 Out Motion,1,8,3.0,SLOB 5 Out Motion (1),,,Spot-Up (1),1
 Olivet Comets,Banked,Hope College Flying Dutchmen,Motion,6,67,1.5,Motion (6),,,P&R Ball Handler (4) · ISO (1),1
 Olivet Comets,Banked,Hope College Flying Dutchmen,4-1 Motion,3,33,1.0,4-1 Motion (3),,,Post-Up (2) · P&R Ball Handler (1),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,5 Out Motion,3,27,0.0,5 Out Motion (3),,JR Lukenbill (1),Spot-Up (1) · P&R Ball Handler (1),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion,2,18,0.0,Motion (2),,,Off Screen (1) · P&R Ball Handler (1),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-ds-rhino,2,18,0.0,Motion-ds-rhino (2),,,P&R Ball Handler (1) · Spot-Up (1),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,SLOB Motion,2,18,0.0,SLOB Motion (2),,,P&R Ball Handler (2),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-DS-Cobra-Post,1,9,0.0,Motion-DS-Cobra-Post (1),,,ISO (1),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Spread Motion,1,9,0.0,Spread Motion (1),,,Hand Off (1),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,5 Out Motion,9,41,0.38,5 Out Motion (9),,JR Lukenbill (1),No Play Type (3) · Spot-Up (2),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,SLOB Motion,4,18,0.0,SLOB Motion (4),,,P&R Ball Handler (4),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion,2,9,0.0,Motion (2),,,Off Screen (1) · ISO (1),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-DS-Cobra-Punch,2,9,0.0,Motion-DS-Cobra-Punch (2),,,Spot-Up (1) · Post-Up (1),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-DS-Cobra-Post,1,5,0.0,Motion-DS-Cobra-Post (1),,,ISO (1),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-DS-Twist,1,5,3.0,Motion-DS-Twist (1),,,Spot-Up (1),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-Zoom,1,5,0.0,Motion-Zoom (1),,,Spot-Up (1),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-ds-cobra,1,5,0.0,Motion-ds-cobra (1),,,Spot-Up (1),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-ds-rhino,1,5,0.0,Motion-ds-rhino (1),,,P&R Ball Handler (1),1
 Olivet Comets,UWW,UW-Whitewater,5 Out Motion,28,35,0.67,5 Out Motion (28),,Rashad Rogers (1),Spot-Up (8) · P&R Ball Handler (7),4
 Olivet Comets,UWW,UW-Whitewater,Motion,25,31,0.88,Motion (25),Collin Madson (1),,P&R Ball Handler (12) · Post-Up (3),4
 Olivet Comets,UWW,UW-Whitewater,Motion-ds,7,9,0.71,Motion-ds (7),,,P&R Ball Handler (3) · Post-Up (2),1
