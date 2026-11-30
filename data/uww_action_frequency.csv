@@ -18,6 +18,25 @@ Olivet Comets,Banked,Elmhurst University Bluejays,Pass to corner,0,0.0,25,1,15
 Olivet Comets,Banked,Elmhurst University Bluejays,Ghost,0,0.0,25,1,16
 Olivet Comets,Banked,Elmhurst University Bluejays,Rifle,0,0.0,25,1,17
 Olivet Comets,Banked,Elmhurst University Bluejays,Wide pin,0,0.0,25,1,18
+Olivet Comets,Banked,Gustavus Adolphus,No action tagged,10,83.3,12,1,0
+Olivet Comets,Banked,Gustavus Adolphus,Ball screen (any),1,8.3,12,1,1
+Olivet Comets,Banked,Gustavus Adolphus,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,12,1,2
+Olivet Comets,Banked,Gustavus Adolphus,Swing / ball reversal,0,0.0,12,1,3
+Olivet Comets,Banked,Gustavus Adolphus,Pinch post (throw / pass to the pinch),0,0.0,12,1,4
+Olivet Comets,Banked,Gustavus Adolphus,Down screen,1,8.3,12,1,5
+Olivet Comets,Banked,Gustavus Adolphus,Isolation,0,0.0,12,1,6
+Olivet Comets,Banked,Gustavus Adolphus,Post entry / throw to the 5,0,0.0,12,1,7
+Olivet Comets,Banked,Gustavus Adolphus,Split action (incl. split scissors),0,0.0,12,1,8
+Olivet Comets,Banked,Gustavus Adolphus,Over,0,0.0,12,1,9
+Olivet Comets,Banked,Gustavus Adolphus,"Cuts (backdoor, slot, shallow, flash)",0,0.0,12,1,10
+Olivet Comets,Banked,Gustavus Adolphus,Flare,0,0.0,12,1,11
+Olivet Comets,Banked,Gustavus Adolphus,Stagger,0,0.0,12,1,12
+Olivet Comets,Banked,Gustavus Adolphus,Cross / back screen,0,0.0,12,1,13
+Olivet Comets,Banked,Gustavus Adolphus,Scissors,0,0.0,12,1,14
+Olivet Comets,Banked,Gustavus Adolphus,Pass to corner,0,0.0,12,1,15
+Olivet Comets,Banked,Gustavus Adolphus,Ghost,0,0.0,12,1,16
+Olivet Comets,Banked,Gustavus Adolphus,Rifle,0,0.0,12,1,17
+Olivet Comets,Banked,Gustavus Adolphus,Wide pin,0,0.0,12,1,18
 Olivet Comets,Banked,Hope College Flying Dutchmen,No action tagged,15,71.4,21,1,0
 Olivet Comets,Banked,Hope College Flying Dutchmen,Ball screen (any),6,28.6,21,1,1
 Olivet Comets,Banked,Hope College Flying Dutchmen,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,21,1,2
@@ -37,22 +56,41 @@ Olivet Comets,Banked,Hope College Flying Dutchmen,Pass to corner,0,0.0,21,1,15
 Olivet Comets,Banked,Hope College Flying Dutchmen,Ghost,0,0.0,21,1,16
 Olivet Comets,Banked,Hope College Flying Dutchmen,Rifle,0,0.0,21,1,17
 Olivet Comets,Banked,Hope College Flying Dutchmen,Wide pin,0,0.0,21,1,18
-Olivet Comets,UWW,UW-Whitewater,No action tagged,183,69.1,265,3,0
-Olivet Comets,UWW,UW-Whitewater,Ball screen (any),43,16.2,265,3,1
-Olivet Comets,UWW,UW-Whitewater,"DHO / handoff (incl. Zoom, Pistol, Give)",11,4.2,265,3,2
-Olivet Comets,UWW,UW-Whitewater,Swing / ball reversal,0,0.0,265,3,3
-Olivet Comets,UWW,UW-Whitewater,Pinch post (throw / pass to the pinch),0,0.0,265,3,4
-Olivet Comets,UWW,UW-Whitewater,Down screen,10,3.8,265,3,5
-Olivet Comets,UWW,UW-Whitewater,Isolation,2,0.8,265,3,6
-Olivet Comets,UWW,UW-Whitewater,Post entry / throw to the 5,0,0.0,265,3,7
-Olivet Comets,UWW,UW-Whitewater,Split action (incl. split scissors),0,0.0,265,3,8
-Olivet Comets,UWW,UW-Whitewater,Over,0,0.0,265,3,9
-Olivet Comets,UWW,UW-Whitewater,"Cuts (backdoor, slot, shallow, flash)",2,0.8,265,3,10
-Olivet Comets,UWW,UW-Whitewater,Flare,2,0.8,265,3,11
-Olivet Comets,UWW,UW-Whitewater,Stagger,0,0.0,265,3,12
-Olivet Comets,UWW,UW-Whitewater,Cross / back screen,0,0.0,265,3,13
-Olivet Comets,UWW,UW-Whitewater,Scissors,0,0.0,265,3,14
-Olivet Comets,UWW,UW-Whitewater,Pass to corner,0,0.0,265,3,15
-Olivet Comets,UWW,UW-Whitewater,Ghost,1,0.4,265,3,16
-Olivet Comets,UWW,UW-Whitewater,Rifle,0,0.0,265,3,17
-Olivet Comets,UWW,UW-Whitewater,Wide pin,0,0.0,265,3,18
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,No action tagged,9,81.8,11,1,0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Ball screen (any),2,18.2,11,1,1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,11,1,2
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Swing / ball reversal,0,0.0,11,1,3
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Pinch post (throw / pass to the pinch),0,0.0,11,1,4
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Down screen,0,0.0,11,1,5
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Isolation,0,0.0,11,1,6
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Post entry / throw to the 5,0,0.0,11,1,7
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Split action (incl. split scissors),0,0.0,11,1,8
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Over,0,0.0,11,1,9
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,"Cuts (backdoor, slot, shallow, flash)",0,0.0,11,1,10
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Flare,0,0.0,11,1,11
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Stagger,0,0.0,11,1,12
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Cross / back screen,0,0.0,11,1,13
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Scissors,0,0.0,11,1,14
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Pass to corner,0,0.0,11,1,15
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Ghost,0,0.0,11,1,16
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Rifle,0,0.0,11,1,17
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Wide pin,0,0.0,11,1,18
+Olivet Comets,UWW,UW-Whitewater,No action tagged,246,68.5,359,4,0
+Olivet Comets,UWW,UW-Whitewater,Ball screen (any),66,18.4,359,4,1
+Olivet Comets,UWW,UW-Whitewater,"DHO / handoff (incl. Zoom, Pistol, Give)",15,4.2,359,4,2
+Olivet Comets,UWW,UW-Whitewater,Swing / ball reversal,0,0.0,359,4,3
+Olivet Comets,UWW,UW-Whitewater,Pinch post (throw / pass to the pinch),0,0.0,359,4,4
+Olivet Comets,UWW,UW-Whitewater,Down screen,13,3.6,359,4,5
+Olivet Comets,UWW,UW-Whitewater,Isolation,3,0.8,359,4,6
+Olivet Comets,UWW,UW-Whitewater,Post entry / throw to the 5,0,0.0,359,4,7
+Olivet Comets,UWW,UW-Whitewater,Split action (incl. split scissors),0,0.0,359,4,8
+Olivet Comets,UWW,UW-Whitewater,Over,0,0.0,359,4,9
+Olivet Comets,UWW,UW-Whitewater,"Cuts (backdoor, slot, shallow, flash)",2,0.6,359,4,10
+Olivet Comets,UWW,UW-Whitewater,Flare,2,0.6,359,4,11
+Olivet Comets,UWW,UW-Whitewater,Stagger,0,0.0,359,4,12
+Olivet Comets,UWW,UW-Whitewater,Cross / back screen,0,0.0,359,4,13
+Olivet Comets,UWW,UW-Whitewater,Scissors,0,0.0,359,4,14
+Olivet Comets,UWW,UW-Whitewater,Pass to corner,0,0.0,359,4,15
+Olivet Comets,UWW,UW-Whitewater,Ghost,1,0.3,359,4,16
+Olivet Comets,UWW,UW-Whitewater,Rifle,0,0.0,359,4,17
+Olivet Comets,UWW,UW-Whitewater,Wide pin,0,0.0,359,4,18

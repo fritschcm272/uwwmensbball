@@ -1,10 +1,11 @@
 scouted_opponent,perspective,team,order,kind,text
-Olivet Comets,UWW,UW-Whitewater,1,formation,"When we run no formation, we run Motion the most (19%, 0.81 PPP). Ball-screen coverage of Hedge / Show slowed it down best (3x, 0.00 PPP). We were most successful running RAM SCREEN (2%, 2.00 PPP)."
-Olivet Comets,UWW,UW-Whitewater,2,formation,"When we run 5 Out, we run 5 Out Motion the most (71%, 0.86 PPP). We were most successful running Pistol (6%, 1.00 PPP)."
-Olivet Comets,UWW,UW-Whitewater,3,oob,"On BLOB (13 possessions, 1.25 PPP), we run Motion the most (23%, 0.00 PPP). We were most successful running BLOB (15%, 2.50 PPP)."
-Olivet Comets,UWW,UW-Whitewater,4,oob,"On SLOB (14 possessions, 0.92 PPP), we run SLOB the most (50%, 1.29 PPP). It's also our most successful play call out of SLOB."
-Olivet Comets,UWW,UW-Whitewater,5,success,"Our most successful play calls: BLOB (2x, 2.50 PPP) · RAM SCREEN (2x, 2.00 PPP) · Twins Right (3x, 1.67 PPP) (team average 0.80 PPP)."
-Olivet Comets,UWW,UW-Whitewater,6,success_actions,"Our most successful actions: Isolation (2x, 3.00 PPP) · DHO / handoff (11x, 1.18 PPP) (team average 0.80 PPP)."
-Olivet Comets,UWW,UW-Whitewater,7,scorers,Our top scorers on tagged plays: Madson 65 pts (31) · Mcewen 36 pts (14) · Teague-Johnson 20 pts (10).
-Olivet Comets,UWW,UW-Whitewater,8,defense,Opponents' ball-screen defense against us: Over 6x (0.33 PPP) · Hedge / Show 5x (0.00 PPP) · Switch 1x (0.00 PPP).
-Olivet Comets,UWW,UW-Whitewater,9,advice,"Expect Hedge / Show -- it held us to 0.00 PPP (5x); we scored best against Over (0.33 PPP, 6x)."
+Olivet Comets,UWW,UW-Whitewater,1,formation,"When we run no formation, we run Motion the most (21%, 0.76 PPP). Ball-screen coverage of Hedge / Show slowed it down best (3x, 0.00 PPP). We were most successful running RAM SCREEN (2%, 2.00 PPP)."
+Olivet Comets,UWW,UW-Whitewater,2,formation,"When we run 5 Out, we run 5 Out Motion the most (37%, 0.72 PPP). Ball-screen coverage of Switch slowed it down best (1x, 0.00 PPP). We were most successful running Motion-ds-rhino (4%, 1.67 PPP)."
+Olivet Comets,UWW,UW-Whitewater,3,formation,"When we run Horns, we run Zona the most (100%, 2.00 PPP). It's also our most successful play call out of Horns."
+Olivet Comets,UWW,UW-Whitewater,4,oob,"On BLOB (21 possessions, 1.37 PPP), we run Motion the most (29%, 1.00 PPP). We were most successful running BLOB (10%, 2.50 PPP)."
+Olivet Comets,UWW,UW-Whitewater,5,oob,"On SLOB (17 possessions, 0.93 PPP), we run SLOB the most (41%, 1.29 PPP). It's also our most successful play call out of SLOB."
+Olivet Comets,UWW,UW-Whitewater,6,success,"Our most successful play calls: BLOB (2x, 2.50 PPP) · RAM SCREEN (2x, 2.00 PPP) · Twins Right (3x, 1.67 PPP) (team average 0.79 PPP)."
+Olivet Comets,UWW,UW-Whitewater,7,success_actions,"Our most successful actions: Isolation (3x, 2.00 PPP) · DHO / handoff (15x, 0.87 PPP) (team average 0.79 PPP)."
+Olivet Comets,UWW,UW-Whitewater,8,scorers,Our top scorers on tagged plays: Madson 91 pts (45) · Mcewen 51 pts (21) · Robinson 27 pts (12).
+Olivet Comets,UWW,UW-Whitewater,9,defense,Opponents' ball-screen defense against us: Hedge / Show 7x (0.00 PPP) · Over 6x (0.33 PPP) · Switch 4x (0.00 PPP).
+Olivet Comets,UWW,UW-Whitewater,10,advice,"Expect Hedge / Show -- it held us to 0.00 PPP (7x); we scored best against Over (0.33 PPP, 6x)."
