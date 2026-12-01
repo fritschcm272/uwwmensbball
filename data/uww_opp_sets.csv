@@ -1,10 +1,5 @@
 opponent,situation,set_name,primary_player,action,frequency,our_call,film_ref,is_sample
-Olivet Comets,Half court,5-Out Motion,Nathan Richardson,Drive-and-kick off a dribble handoff at the top,Base offense (~40%),"Gap help, no middle drives, close out short","Gm 2, 1st half",True
-Olivet Comets,Half court,Horns Flare,Conner Schipper,"Elbow ball screen, weak-side flare for the shooter",3-4x a half,Top-lock the flare; switch 4-5 on the elbow screen,"Gm 1, 2nd half",True
-Olivet Comets,Half court,Post Split,Porter Kretschman,"Entry to the block, split cut above it",2-3x a half,Three-quarter front; dig from the passer,"Gm 3, 1st half",True
-Olivet Comets,Half court,Spain PnR,Nathan Richardson,Ball screen with a back-screen on the roller's man,Late clock,Ice the ball screen; talk the back-screen early,"Gm 4, 2nd half",True
-Olivet Comets,BLOB,Box Up,Conner Schipper,"Stagger to the corner, big seals the rim",Most BLOBs,Switch everything on the box; bump the sealer,Gm 2,True
-Olivet Comets,SLOB,Stack Lob,Porter Kretschman,"Stack at the elbow, back-screen lob to the rim",Under 5:00,Help side sits on the rim; no top-side denial,Gm 1,True
-Olivet Comets,ATO,Elevator,Conner Schipper,Elevator doors at the top of the key for a catch-and-shoot,Out of timeouts,Chase over the top; the screener's man sits in the doors,Gm 3,True
-Olivet Comets,Press break,4-Across,Nathan Richardson,"Four across the free-throw line, inbounder runs baseline",vs full-court pressure,Deny the first pass to the handler; trap the catch,Gm 4,True
-Olivet Comets,End of game,Iso-High Ball Screen,Nathan Richardson,"Clear-out, late high ball screen with 8 on the clock",Last possession,Show and recover; no fouling on the drive,Gm 2,True
+Olivet Comets,Half court,Spread Motion,Sam Howard,Ball Screen,"12 uses in 1 games, 1.33 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False
+Olivet Comets,Half court,Wheel Motion,Lee Hardy,Ball Screen,"9 uses in 1 games, 0.67 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False
+Olivet Comets,Half court,Flow,Conner Schipper,Ball Screen,"8 uses in 1 games, 1.43 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False
+Olivet Comets,Half court,Motion,Mike Okello,Ball Screen,"7 uses in 1 games, 0.86 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False

@@ -1,5 +1,3 @@
 opponent,situation,primary_defense,freq_pct,secondary_defense,note,is_sample
-Olivet Comets,Half court,Man-to-man,78,2-3 zone (after a timeout or a long defensive stretch),"Switches 1-4, doesn't switch Porter Kretschman's matchup",True
-Olivet Comets,BLOB,Man-to-man,60,Box-and-1 on our best shooter,Denies the first pass hard,True
-Olivet Comets,SLOB,Man-to-man,85,,"Same coverage as half court, no separate call seen",True
-Olivet Comets,After a made basket (press),1-2-1-1 full-court,30,Man-to-man (no press),Presses more in the 4th when trailing,True
+Olivet Comets,BLOB,2-3 Zone,100,,6 Poss,False
+Olivet Comets,Half court,2-3 Zone,94,2-2-1 Press Into 2-3,16 Poss,False

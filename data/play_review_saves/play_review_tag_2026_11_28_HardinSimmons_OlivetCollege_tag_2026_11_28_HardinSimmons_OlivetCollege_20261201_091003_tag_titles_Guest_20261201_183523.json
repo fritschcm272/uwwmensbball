@@ -1,0 +1,58 @@
+{
+ "game": "2026-11-28|HardinSimmons@OlivetCollege",
+ "run": "20261201_091003_tag",
+ "coach": "Guest",
+ "saved": "2026-12-01T18:35:23+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-11-28|251|21 Andrew Messenger > Spot-Up > Drives Right > Turnover",
+   "clip_number": 251,
+   "field": "defense",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "2-3 Zone",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-28|252|11 Sean Shenker > Spot-Up > Drives Left > Turnover",
+   "clip_number": 252,
+   "field": "press",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Run & Jump",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-28|254|50 Conner Schipper > Non Possession > Shot Clock Violation",
+   "clip_number": 254,
+   "field": "situation",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Transition",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-28|255|4 Silas Davis > Non Possession > No Violation",
+   "clip_number": 255,
+   "field": "defense",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "2-3 Zone",
+   "prefilled": false,
+   "accepted_default": false
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles"
+}

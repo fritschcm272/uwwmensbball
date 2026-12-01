@@ -1,7 +1,18 @@
 scouted_opponent,side,lineup,top_calls,tagged_possessions,ppp,grouping
-Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Mike Okello, Nathan Richardson, Sam Howard","Motion - Ricky (1x), Pin (1x), Chin Motion (1x)",3,0.0,2G-1W-2B
-Olivet Comets,Opponent,"Alex Genuise, Mike Okello, Porter Kretschman, Sam Howard, Sean Shenker","Flow (1x), Flair (1x)",2,1.0,2G-2W-1B
-Olivet Comets,Opponent,"Conner Schipper, Lee Hardy, Nathan Richardson, Porter Kretschman, Sean Shenker","Motion (4x), Stagger (1x)",5,0.2,2G-1W-2B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Lee Hardy, Nathan Richardson, Sean Shenker","Motion (2x), Wheel Motion (1x)",3,0.0,2G-1W-2B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Mike Okello, Nathan Richardson, Sam Howard","Motion - Ricky (1x), Pin (1x), Chin Motion (1x)",4,0.0,2G-1W-2B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Mike Okello, Nathan Richardson, Sean Shenker",Set #1 (1x),1,1.0,2G-1W-2B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Nathan Richardson, Porter Kretschman, Sean Shenker","Motion (2x), Spread Motion (1x), Stagger- re screen (1x)",4,1.25,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Nathan Richardson, Sam Howard, Sean Shenker","Spread Motion (2x), Motion (1x)",3,1.33,3G-1W-1B
+Olivet Comets,Opponent,"Alex Genuise, Lee Hardy, Mike Okello, Porter Kretschman, Sam Howard","Motion (1x), Flare (1x)",2,2.5,1G-2W-2B
+Olivet Comets,Opponent,"Alex Genuise, Lee Hardy, Nathan Richardson, Porter Kretschman, Sean Shenker","Wheel Motion (1x), SLOB Motion (1x)",2,0.0,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Lee Hardy, Nathan Richardson, Sam Howard, Sean Shenker","Spread Motion (5x), Motion (3x), Wheel Motion (1x)",10,0.9,3G-1W-1B
+Olivet Comets,Opponent,"Alex Genuise, Mike Okello, Nathan Richardson, Porter Kretschman, Sam Howard",Motion (3x),3,1.33,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Mike Okello, Porter Kretschman, Sam Howard, Sean Shenker","Flow (2x), Flair (1x)",3,1.0,2G-2W-1B
+Olivet Comets,Opponent,"Conner Schipper, Lee Hardy, Nathan Richardson, Porter Kretschman, Sean Shenker","Motion (6x), Wheel Motion (3x), Flow (2x)",12,0.58,2G-1W-2B
+Olivet Comets,Opponent,"Conner Schipper, Mike Okello, Nathan Richardson, Sam Howard, Sean Shenker","Wheel Motion (1x), Motion (1x)",2,2.0,3G-2B
+Olivet Comets,Opponent,"Conner Schipper, Nathan Richardson, Porter Kretschman, Sam Howard, Sean Shenker","Motion (5x), Flow (3x), Wheel Motion (1x)",11,1.0,3G-1W-1B
+Olivet Comets,Opponent,"Lee Hardy, Nathan Richardson, Porter Kretschman, Sam Howard, Sean Shenker","Spread Motion (4x), Wheel Motion (1x)",5,1.2,3G-1W-1B
 Olivet Comets,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald","Motion-ds (2x), #1 (1x), #3 (1x)",6,0.5,
 Olivet Comets,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson","Hawkeye (1x), #3 (1x), Motion-Cobra (1x)",8,1.62,
 Olivet Comets,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen","Diamond Motion (1x), Motion-ds (1x), Motion (1x)",6,0.67,

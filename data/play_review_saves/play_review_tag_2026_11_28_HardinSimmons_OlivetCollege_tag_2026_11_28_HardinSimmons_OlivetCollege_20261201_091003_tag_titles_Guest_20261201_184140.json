@@ -1,0 +1,27 @@
+{
+ "game": "2026-11-28|HardinSimmons@OlivetCollege",
+ "run": "20261201_091003_tag",
+ "coach": "Guest",
+ "saved": "2026-12-01T18:41:40+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-28|136|15 Tyler Williams > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-11-28|144|23 Nathan Richardson > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-28|155|23 Myles Amason > Transition > Trailer > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-28|156|23 Nathan Richardson > Transition > Ballhandler > Turnover",
+  "2026-11-28|159|21 Andrew Messenger > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-28|177|23 Nathan Richardson > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-28|189|11 Sean Shenker > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 0 Pts",
+  "2026-11-28|199|4 Silas Davis > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-11-28|200|3 Sam Howard > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-11-28|221|4 Alex Genuise > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-28|223|11 Sean Shenker > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-11-28|234|21 Andrew Messenger > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-28|244|12 Porter Kretschman > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-28|245|4 Silas Davis > Transition > Ballhandler > Dribble Jumper > Long/3pt > Make 3 Pts",
+  "2026-11-28|248|11 Sean Shenker > Transition > Left Wing > Foul",
+  "2026-11-28|253|21 Andrew Messenger > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+ ]
+}

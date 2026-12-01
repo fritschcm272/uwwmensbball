@@ -1,9 +1,9 @@
 opponent,personnel_grouping,minutes_pct,primary_actions_used,note,is_sample
-Olivet Comets,2G-1W-2B,42.0,"Motion (4x), Stagger (1x), Motion - Ricky (1x)","6 Poss, 0.17 PPP (their overall 0.38)",False
-Olivet Comets,2G-2W-1B,28.0,--,Only 2 Poss -- too few to read,False
-Olivet Comets,3G-1W-1B,22.0,--,No tagged clips matched this grouping yet,False
-Olivet Comets,3G-2B,4.0,--,No tagged clips matched this grouping yet,False
-Olivet Comets,1G-2W-2B,1.0,--,No tagged clips matched this grouping yet,False
+Olivet Comets,2G-1W-2B,42.0,"Motion (8x), Wheel Motion (4x), Flow (2x)","21 Poss, 0.50 PPP (their overall 0.90)",False
+Olivet Comets,2G-2W-1B,28.0,"Motion (5x), Flow (2x), Flair (1x)","12 Poss, 1.10 PPP (their overall 0.90)",False
+Olivet Comets,3G-1W-1B,22.0,"Spread Motion (11x), Motion (9x), Flow (4x)","28 Poss, 1.04 PPP (their overall 0.90)",False
+Olivet Comets,3G-2B,4.0,--,Only 2 Poss -- too few to read,False
+Olivet Comets,1G-2W-2B,1.0,--,Only 2 Poss -- too few to read,False
 Olivet Comets,2G-2W-2B,1.0,--,No tagged clips matched this grouping yet,False
 Olivet Comets,3G-2W,1.0,--,No tagged clips matched this grouping yet,False
 Olivet Comets,2G-3W,0.0,--,No tagged clips matched this grouping yet,False

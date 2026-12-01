@@ -1,2 +1,4 @@
 opponent,clock_situation,freq_pct,ppp,fg_pct,note,is_sample
-Olivet Comets,Organized offense (10-19 sec used),75,0.5,25.0,6 Poss -- most often Flare (Sam Howard),False
+Olivet Comets,Early clock (0-9 sec used),17,0.3,16.7,10 Poss -- most often DHO (Porter Kretschman),False
+Olivet Comets,Organized offense (10-19 sec used),56,1.03,52.4,33 Poss -- most often Ball Screen (Sam Howard),False
+Olivet Comets,Late clock (20+ sec used),27,1.12,55.6,16 Poss -- most often Ball Screen (Alex Genuise),False
