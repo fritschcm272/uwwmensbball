@@ -3564,7 +3564,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             for title, rows in parts:
                 html += f'<div class="rd-tend"><span class="rd-sub">{_sb_esc(title)}</span><ul>' + "".join(
                     f"<li>{_sb_esc(x)}</li>" for x in rows) + "</ul></div>"
-            html += (f'<div class="stop-note">Built from his {n_all} tagged possessions this season; a line needs {_STOP_MIN_N}+ '
+            html += (f'<div class="stop-note">Built from his {n_all} possessions this season; a line needs {_STOP_MIN_N}+ '
                      f'possessions and a {_STOP_GAP:.2f} PPP gap from his own average. What happened, not a measured matchup.</div></details>')
             return html
         except Exception as _se:
@@ -4641,7 +4641,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         # the five on the floor for the most tagged possessions ("Be aware of")
         if d["_pn"].notna().any() and d["_pn"].max() > 0:
             ix = d["_pn"].idxmax()
-            _why.setdefault(ix, []).append(f"On the floor most on film ({int(d.at[ix, '_pn'])} tagged possessions)")
+            _why.setdefault(ix, []).append(f"On the floor most on film ({int(d.at[ix, '_pn'])} Poss)")
             if ix not in _order:
                 _order.append(ix)
         if not _order:
@@ -4675,7 +4675,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                      f'{_B(ix, "_rmin", _sb_fmt(_pg))}</td>')(*_min_pg(side, u["_rmin"]))
                 + f'<td>{_B(ix, "_rpm", _signed(u["_rpm"], 0))}</td>'
                 f'<td>{_B(ix, "_per40", _signed(u["_per40"]))}</td>'
-                + (f'<td title="{int(_pn)} tagged possessions">{_B(ix, "_ppp", _sb_fmt(_ppp, 2))}</td>'
+                + (f'<td title="{int(_pn)} Poss">{_B(ix, "_ppp", _sb_fmt(_ppp, 2))}</td>'
                    if pd.notna(_ppp) else '<td class="mini">--</td>')
                 + (f'<td>{_sb_fmt(u.get("FG%"))}</td><td>{_B(ix, "_3p", _sb_fmt(u.get("3P%")))}</td>' if "FG%" in lu_df.columns else "")
                 + f'<td class="wrap mini">{_sb_esc(_lu_calls.get(str(u["lineup"]), "--"))}</td>'
@@ -5182,7 +5182,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         for _ix, u in top.iterrows():
             _run = _det[str(u["lineup"])][2]
             _ppp, _k = u["_ppp"], u["_pn"]
-            _ppp_cell = (f'<td title="{int(_k)} tagged possessions">{_B3(_ix, "_ppp", _sb_fmt(_ppp, 2))}</td>'
+            _ppp_cell = (f'<td title="{int(_k)} Poss">{_B3(_ix, "_ppp", _sb_fmt(_ppp, 2))}</td>'
                          if pd.notna(_ppp) else '<td class="mini">--</td>')
             _twin_txt = (f' <span class="mini">(+{int(u["_twins"])} identical)</span>' if u["_twins"] > 0 else "")
             add(f'<tr><td class="wrap" title="{_sb_esc(str(u["lineup"]))}">{_sb_esc(_lu_short(u["lineup"], 3))}'
@@ -5269,7 +5269,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _bits.append(f"they play {'faster' if _their_pace > _our_pace else 'slower'} than we do "
                          f"({_their_pace:.0f} possessions a game to our {_our_pace:.0f})")
         if _early is not None and pd.notna(_early) and _early >= _R["tempo_early_share"]:
-            _bits.append(f"{_early:.0f}% of their tagged possessions shoot inside 10 seconds, so transition "
+            _bits.append(f"{_early:.0f}% of the time, they shoot inside 10 seconds, so transition "
                          "defense needs its own work")
         if _bits:
             lede.append("Tempo: " + "; ".join(_bits) + ".")
@@ -5482,7 +5482,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 return "off"          # about their defense = what WE do with the ball
             if re.search(r"goes to (the )?(most|first)|go-to|take away|funnel|their (offense|offensive)|spread you out|"
                          r"relentlessly|guarding|1 on 1|on[- ]ball defense|defensive possession|box-?out|crash|"
-                         r"stop |don.t help|help off", h):
+                         r"stop |don.t help|help off|don.t allow|do not allow", h):
                 return "def"          # about their offense = what WE do without it
             return None
         _split = {}
@@ -5540,6 +5540,16 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _lead_txt = _txt(df.at[_lead, "reasoning"]) if "reasoning" in df.columns else ""
             _have = re.sub(r"[^a-z0-9]+", "", _lead_txt.lower())
             _extra, _also = [], []
+            # CONFIRMED CHANGE (requested 11/30, Olivet brief: "Drop the duplicated 'Rebounding edge' line when the key is already
+            # printed, and any other ones that are duplicated"): "They secure only 61% of defensive boards" (the key) and
+            # "Rebounding edge: they secure only 61% of opponents' misses" (the Game Plan line) say the same thing in different
+            # words, so the exact-text test below let both through. A line is also skipped when at least half of its content
+            # words (4+ letters, not filler) are already in what the card says, or when every number it quotes already appears.
+            _stopw = {"their", "they", "them", "with", "that", "this", "have", "from", "ather", "when", "what", "will", "your",
+                      "into", "than", "then", "also", "more", "most", "only", "much", "very", "just", "usually", "every"}
+            _words = lambda t: {w for w in re.findall(r"[a-z]{4,}", t.lower()) if w not in _stopw}
+            _nums = lambda t: set(re.findall(r"\d+(?:\.\d+)?", t))
+            _have_w, _have_n = _words(_lead_txt), _nums(_lead_txt)
             for _o in _ix:
                 if _o == _lead:
                     continue
@@ -5548,9 +5558,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 if not _r and _txt(df.at[_o, "source"]) == "Game Plan":     # (its headline carries the numbers; a bare "Opponent strength:" note adds nothing)
                     _r = re.sub(r"(?i)^opponent strength:\s*", "", _txt(df.at[_o, "headline"]))
                 _k = re.sub(r"[^a-z0-9]+", "", _r.lower())
-                if _r and _k[:40] not in _have and _k not in _have:
+                _rw, _rn = _words(_r), _nums(_r)
+                _dup = bool(_rw) and len(_rw & _have_w) / len(_rw) >= 0.5
+                _dup = _dup or (bool(_rn) and _rn <= _have_n and len(_rw & _have_w) >= 2)
+                if _r and _k[:40] not in _have and _k not in _have and not _dup:
                     _extra.append(_r.rstrip("."))
                     _have += _k
+                    _have_w |= _rw
+                    _have_n |= _rn
             if _extra and "reasoning" in df.columns:
                 df.at[_lead, "reasoning"] = (_lead_txt.rstrip(".") + ". " if _lead_txt else "") + ". ".join(_extra[:2]) + "."
             _best = pd.to_numeric(_sub.get("priority_score"), errors="coerce").max()
@@ -5879,6 +5894,135 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 "FTpct": ftm / fta * 100 if fta else None,
                 "poss": _p, "fga": fga, "fgm": fgm, "fta": fta, "ftm": ftm, "pts": pts}
 
+    def _recent_games_html():
+        """The opponent's record line, their last five games as cards and the rest behind an expander -- the block
+        that used to be the RECENT RESULTS section."""
+        _o = []
+
+        def _rs_cards(gs):
+            _cs = []
+            for _, g in gs.iterrows():
+                _oc = _sb_clean(g.get("outcome")).upper()
+                _sc = (f' {int(g["team_score"])}-{int(g["opponent_score"])}'
+                       if pd.notna(g.get("team_score")) and pd.notna(g.get("opponent_score")) else "")
+                _home = _sb_clean(g.get("location")).lower() == "home"
+                _cs.append(f'<div class="lc"><div class="lc-t">{_sb_esc(g.get("game_date"))}</div>'
+                           f'<div class="lc-n">{"vs" if _home else "@"} {_sb_esc(_sb_strip_mascot(g.get("vs_opponent")))}</div>'
+                           f'<div class="lc-v {"w" if _oc == "W" else "l"}">{_sb_esc(_oc)}{_sb_esc(_sc)}</div></div>')
+            return '<div class="lcards rs-cards">' + "".join(_cs) + "</div>"
+
+        _rs_all = opp_before
+        _rs_last = _rs_all.tail(5)
+        _rs_o = _rs_all["outcome"].astype(str).str.upper() if "outcome" in _rs_all.columns else pd.Series(dtype=str)
+        _rs_w, _rs_l = int((_rs_o == "W").sum()), int((_rs_o == "L").sum())
+        if _rs_w + _rs_l:
+            _rs_home = _rs_all["location"].astype(str).str.lower().eq("home") if "location" in _rs_all.columns \
+                else pd.Series(False, index=_rs_all.index)
+            _hw, _hl = int((_rs_o.eq("W") & _rs_home).sum()), int((_rs_o.eq("L") & _rs_home).sum())
+            _aw, _al = _rs_w - _hw, _rs_l - _hl
+            _bits = [f"{_rs_w}-{_rs_l} so far"]
+            if _hw + _hl:
+                _bits.append(f"{_hw}-{_hl} at home")
+            if _aw + _al:
+                _bits.append(f"{_aw}-{_al} away")
+            _o.append('<p class="mini">' + _sb_esc(" · ".join(_bits)) + "</p>")
+        _o.append(_rs_cards(_rs_last))
+        _rs_rest = _rs_all.iloc[:-len(_rs_last)] if len(_rs_all) > len(_rs_last) else _rs_all.iloc[0:0]
+        if not _rs_rest.empty:
+            _o.append('<details class="rosdet"><summary><span class="rd-open">Every other game</span>'
+                      f'<span class="rd-sub">{len(_rs_rest)} earlier game'
+                      f'{"s" if len(_rs_rest) != 1 else ""} this season</span></summary>')
+            _o.append(_rs_cards(_rs_rest))
+            _o.append("</details>")
+        return "".join(_o)
+
+    def _cmp_opps():
+        """CONFIRMED CHANGE (requested 12/1): "a 4th card in Team Comparison called Comparable Opponents ... information on
+        previous games we've played against similar opponents to <opp> and their previous games against similar opponents
+        to us." The matches come from 84_style_matchups (uww_style_matchups.csv); the RESULTS are read from the two
+        schedules, not from that file's own meeting strings, because those are rebuilt from reconstructed box scores and
+        do not always agree with the real final scores. Returns (card_pieces, detail_html), or None when there is no match."""
+        _smx = _sb_d("uww_style_matchups")
+        if _smx.empty or "opponent" not in _smx.columns:
+            return None
+        _smx = _smx[_smx["opponent"].astype(str) == str(short)]
+        if _smx.empty:
+            return None
+        _dot = " · "
+
+        def _res(sc, team, col_team):
+            if sc is None or sc.empty or col_team not in sc.columns:
+                return []
+            _g = sc[sc[col_team].astype(str).str.strip() == str(team).strip()]
+            _out = []
+            for _, g in _g.iterrows():
+                _oc = _sb_clean(g.get("outcome")).upper()
+                if _oc not in ("W", "L") or pd.isna(g.get("team_score")) or pd.isna(g.get("opponent_score")):
+                    continue
+                _out.append({"oc": _oc, "pf": float(g["team_score"]), "pa": float(g["opponent_score"]),
+                             "txt": f'{_oc} {int(g["team_score"])}-{int(g["opponent_score"])}'})
+            return _out
+
+        _rows = {}
+        for _dirn, _sched, _col in (("like_them", uww_games, "opponent"), ("like_us", opp_before, "vs_opponent")):
+            _g = _smx[_smx["direction"] == _dirn].sort_values("rank").head(3)
+            _lst = []
+            for _, r in _g.iterrows():
+                _lst.append({"team": _sb_strip_mascot(r["team"]), "match": r.get("match"), "alike": _sb_clean(r.get("alike")),
+                             "differs": _sb_clean(r.get("differs")), "res": _res(_sched, r["team"], _col)})
+            _rows[_dirn] = _lst
+        if not any(_rows.values()):
+            return None
+        _opp1 = _sb_strip_mascot(short)
+
+        def _sumup(lst):
+            _all = [x for t in lst for x in t["res"]]
+            if not _all:
+                return None
+            _w = sum(1 for x in _all if x["oc"] == "W")
+            return (_w, len(_all) - _w, sum(x["pf"] for x in _all) / len(_all), sum(x["pa"] for x in _all) / len(_all))
+
+        def _lines(lst):
+            return "<br>".join(
+                f'<b>{_sb_esc(t["team"])}</b> ' + (_dot.join(x["txt"] for x in t["res"]) if t["res"] else "not played")
+                for t in lst)
+
+        _us, _them = _sumup(_rows["like_them"]), _sumup(_rows["like_us"])
+        _more = ""
+        if _rows["like_them"]:
+            _more += "<b>We played:</b><br>" + _lines(_rows["like_them"]) + "<br>"
+        if _rows["like_us"]:
+            _more += "<b>" + _sb_esc(_opp1) + " played:</b><br>" + _lines(_rows["like_us"])
+        if _us:
+            _name, _val = f"We are {_us[0]}-{_us[1]} against teams like {_opp1}", f"{_us[2]:.1f} — {_us[3]:.1f}"
+            _sub = "our points scored — allowed in those games"
+        elif _them:
+            _name, _val = f"{_opp1} is {_them[0]}-{_them[1]} against teams like us", f"{_them[2]:.1f} — {_them[3]:.1f}"
+            _sub = f"{_opp1} points scored — allowed in those games"
+        else:
+            _name, _val, _sub = "Closest style matches", "", ""
+        _card = ("Comparable opponents", _sb_esc(_name), _val, _sub, _sb_esc("Closest matches by how each team plays."), _more)
+
+        def _tbl(title, lst, who):
+            if not lst:
+                return ""
+            _h = ('<div class="pc-sub">' + _sb_esc(title) + '</div><div class="card"><table class="compact"><thead><tr>'
+                  '<th style="text-align:left">Team</th><th>Match</th><th style="text-align:left">Alike in</th>'
+                  '<th style="text-align:left">Differs in</th><th style="text-align:left">' + _sb_esc(who) + "</th></tr></thead><tbody>")
+            for t in lst:
+                _rt = _dot.join(x["txt"] for x in t["res"]) or "not played"
+                _h += ('<tr><td class="nm">' + _sb_esc(t["team"]) + "</td><td>" + _sb_esc(_sb_fmt(t["match"], 0)) + "</td>"
+                       '<td style="text-align:left">' + (_sb_esc(t["alike"]) or "--") + "</td>"
+                       '<td style="text-align:left">' + (_sb_esc(t["differs"]) or "--") + "</td>"
+                       '<td style="text-align:left">' + _sb_esc(_rt) + "</td></tr>")
+            return _h + "</tbody></table></div>"
+
+        _det = (_tbl("Teams like " + _opp1 + " that we have played", _rows["like_them"], "Our result")
+                + _tbl("Teams like us that " + _opp1 + " has played", _rows["like_us"], _opp1 + " result")
+                + '<p class="mini">Match is how closely the two teams play alike, out of 100, from the style profile of each '
+                  "(tempo, shot selection, offense, defense, scoring level). Results are the final scores.</p>")
+        return _card, _det
+
     def _wm_what_matters():
         _sides = _wm_sides()
         if not _sides:
@@ -6110,6 +6254,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 + (" percentage points" if "%" in str(_b["label"]) else " a game"),
                 _sb_esc("Season averages, before this matchup."),
                 ("<b>Next:</b><br>" + _nx) if _nx else ""))
+        _cmp = None
+        try:
+            _cmp = _cmp_opps()
+        except Exception as _ce:
+            print(f"  [brief] comparable opponents card skipped ({type(_ce).__name__}: {_ce})", flush=True)
+        if _cmp:
+            _wm_cards.append(_wm_card(*_cmp[0]))
 
 
         section("\U0001f4ca TEAM COMPARISON" + footnote(
@@ -6207,6 +6358,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         if team_parts:
             add('<div class="pc-sub">Season averages, per game</div>')
             add('<div class="card">' + "".join(team_parts) + "</div>")
+        if _cmp:
+            add(_cmp[1])
+        if not _an["on"] and not opp_before.empty:
+            add('<div class="pc-sub">' + ("How " + _sb_esc(_sb_strip_mascot(short)) + " finished last season" if _bt["last_season"]
+                                          else _sb_esc(_sb_strip_mascot(short)) + "'s previous games") + "</div>")
+            add('<div class="card">' + _recent_games_html() + "</div>")
+            globals()["_RS_MOVED"] = True
 
     _wm_what_matters()
 
@@ -6380,7 +6538,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _off_ppp, _def_ppp = _ppp(_off), _ppp(_def)
                 _o = []
                 if len(_off):
-                    _o.append(f"{len(_off)} tagged possessions \u2014 {_verdict(_off_ppp, _bo)}")
+                    _o.append(f"{len(_off)} Poss \u2014 {_verdict(_off_ppp, _bo)}")
                     _tc = _top_calls(_off, _ppp)
                     if _tc:
                         _o.append(f"Ran most: {_tc}")
@@ -6391,7 +6549,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _o.append('<span class="mini">not tagged</span>')
                 _d = []
                 if len(_def):
-                    _d.append(f"{len(_def)} tagged possessions \u2014 {_verdict(_def_ppp, _bd, lower_is_better=True)}")
+                    _d.append(f"{len(_def)} Poss \u2014 {_verdict(_def_ppp, _bd, lower_is_better=True)}")
                     _dm = _def_mix(_def, "_def_tag")
                     if _dm:
                         _d.append(f"We played: {_dm}")
@@ -6511,56 +6669,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         # CONFIRMED CHANGE (requested 11/18, the roster treatment applied here too): the last five games are
         # always on the page -- this section is in _SB_FIXED, so it cannot be collapsed -- and the rest of
         # their season sits behind one expander under it, the same shape as the roster's "Full roster".
-        def _rs_chip(g):
-            _o = _sb_clean(g.get("outcome")).upper()
-            _sc = (f' {int(g["team_score"])}-{int(g["opponent_score"])}'
-                   if pd.notna(g.get("team_score")) and pd.notna(g.get("opponent_score")) else "")
-            _home = _sb_clean(g.get("location")).lower() == "home"
-            return (f'<span class="rs">{_sb_esc(g.get("game_date"))} {"vs" if _home else "@"} '
-                    f'{_sb_esc(_sb_strip_mascot(g.get("vs_opponent")))} <b class="{"w" if _o == "W" else "l"}">'
-                    f'{_sb_esc(_o)}{_sc}</b></span>')
-
-        # CONFIRMED CHANGE (requested 11/25: "Make these look more like 5 cards across similar to other formatting"): a game is
-        # a card (date and home / away on the top strip, the opponent, then the result) and the cards run five across, the
-        # same markup as every other card row; older games wrap onto further rows of five.
-        def _rs_cards(gs):
-            _cs = []
-            for _, g in gs.iterrows():
-                _o = _sb_clean(g.get("outcome")).upper()
-                _sc = (f' {int(g["team_score"])}-{int(g["opponent_score"])}'
-                       if pd.notna(g.get("team_score")) and pd.notna(g.get("opponent_score")) else "")
-                _home = _sb_clean(g.get("location")).lower() == "home"
-                _cs.append(f'<div class="lc"><div class="lc-t">{_sb_esc(g.get("game_date"))}</div>'
-                           f'<div class="lc-n">{"vs" if _home else "@"} {_sb_esc(_sb_strip_mascot(g.get("vs_opponent")))}</div>'
-                           f'<div class="lc-v {"w" if _o == "W" else "l"}">{_sb_esc(_o)}{_sb_esc(_sc)}</div></div>')
-            return '<div class="lcards rs-cards">' + "".join(_cs) + "</div>"
-
-        add('<div class="card">')
-        _rs_all = opp_before
-        _rs_last = _rs_all.tail(5)
-        # their record, and how it splits home and away -- the one line a coach wants above the games
-        _rs_o = _rs_all["outcome"].astype(str).str.upper() if "outcome" in _rs_all.columns else pd.Series(dtype=str)
-        _rs_w, _rs_l = int((_rs_o == "W").sum()), int((_rs_o == "L").sum())
-        if _rs_w + _rs_l:
-            _rs_home = _rs_all["location"].astype(str).str.lower().eq("home") if "location" in _rs_all.columns \
-                else pd.Series(False, index=_rs_all.index)
-            _hw, _hl = int((_rs_o.eq("W") & _rs_home).sum()), int((_rs_o.eq("L") & _rs_home).sum())
-            _aw, _al = _rs_w - _hw, _rs_l - _hl
-            _bits = [f"{_rs_w}-{_rs_l} so far"]
-            if _hw + _hl:
-                _bits.append(f"{_hw}-{_hl} at home")
-            if _aw + _al:
-                _bits.append(f"{_aw}-{_al} away")
-            add('<p class="mini">' + _sb_esc(" \u00b7 ".join(_bits)) + "</p>")
-        add(_rs_cards(_rs_last))
-        _rs_rest = _rs_all.iloc[:-len(_rs_last)] if len(_rs_all) > len(_rs_last) else _rs_all.iloc[0:0]
-        if not _rs_rest.empty:
-            add('<details class="rosdet"><summary><span class="rd-open">Every other game</span>'
-                f'<span class="rd-sub">{len(_rs_rest)} earlier game'
-                f'{"s" if len(_rs_rest) != 1 else ""} this season</span></summary>')
-            add(_rs_cards(_rs_rest))
-            add("</details>")
-        add("</div>")
+        # CONFIRMED CHANGE (requested 12/1): the previous games moved into TEAM COMPARISON's "Show the detail"
+        # (see _recent_games_html). They stay here only when TEAM COMPARISON is not on the page (parser_analysis).
+        if not globals().get("_RS_MOVED", False):
+            add('<div class="card">' + _recent_games_html() + "</div>")
 
     _sm_unused = None
     if not _sm.empty and "opponent" in _sm.columns:
@@ -6993,7 +7105,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _od = _od[_od["opponent"].astype(str) == str(short)] if not _od.empty and "opponent" in _od.columns else _od
         _item = lambda k: next((str(r.get("what_they_do") or "") for _, r in _od.iterrows()       # noqa: E731
                                 if str(r.get("item")).strip().lower() == k), "") if not _od.empty else ""
-        _nocount = lambda t: re.sub(r"\s*\(\d+x\)", "", re.sub(r"\s+of\s+\d+\s+tagged possessions?", "", t))                # noqa: E731
+        _nocount = lambda t: re.sub(r"\s*\(\d+ Poss\)", "", re.sub(r"\s*\(\d+x\)", "", re.sub(r"\s+of\s+\d+\s+tagged possessions?", "", t)))                # noqa: E731
         _ds = _sb_d("uww_defense_by_situation")
         _ds = _ds[_ds["opponent"].astype(str) == str(short)] if not _ds.empty and "opponent" in _ds.columns else _ds
         # 1. base defense
@@ -7004,20 +7116,25 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 for _, r in _ds.iterrows():
                     if str(r.get("situation")) in ("Half court", "Transition", "BLOB", "SLOB") and pd.notna(r.get("primary_defense")):
                         _bits.append(f'{_sb_esc(r["situation"])}: {_sb_esc(r["primary_defense"])} {int(pd.to_numeric(r.get("freq_pct"), errors="coerce") or 0)}%')
-            _m = re.match(r"\s*([^;]+?)\s+on\s+(\d+)%", _base)
-            _cards.append(_dcard("Base defense", _sb_esc(_m.group(1)) if _m else _sb_esc(_base.split(";")[0]),
-                                 f"{_m.group(2)}% of their possessions" if _m else "", "",
+            # CONFIRMED CHANGE (requested 12/1): "83% of the time, Olivet plays 2-3 Zone" -- 86 now writes the base defense
+            # that way; the old "<defense> on 83% of N tagged possessions" is still read for older files.
+            _m2 = re.match(r"\s*(\d+)% of the time,\s*([^;]+?)\s*(?:;|$)", _base)
+            _m1 = re.match(r"\s*([^;]+?)\s+on\s+(\d+)%", _base)
+            _bname, _bpct = ((_m2.group(2), _m2.group(1)) if _m2 else ((_m1.group(1), _m1.group(2)) if _m1 else (None, None)))
+            _cards.append(_dcard("Base defense", _sb_esc(_bname) if _bname else _sb_esc(_base.split(";")[0]),
+                                 f"{_bpct}% of the time" if _bname else "", "",
                                  ((_sb_esc(_base.split(";", 1)[1].strip()) + "<br>") if ";" in _base else "")
                                  + " \u00b7 ".join(_bits)))
         # 2. pressure
         _pr = _item("pressure")
         _pm = re.search(r"Pressed on (\d+) of (\d+)", _pr)
+        _pm2 = re.search(r"Pressed (\d+)% of the time", _pr)
         if _pr:
-            _pp = int(round(100 * int(_pm.group(1)) / max(int(_pm.group(2)), 1))) if _pm else None
+            _pp = int(_pm2.group(1)) if _pm2 else (int(round(100 * int(_pm.group(1)) / max(int(_pm.group(2)), 1))) if _pm else None)
             _kinds = _pr.split("--", 1)[1].strip() if "--" in _pr else ""
             _kl = [k.strip() for k in _kinds.split(",") if k.strip()]
             _cards.append(_dcard("Pressure", _sb_esc(_kl[0]) if _kl else "Presses",
-                                 f"presses on {_pp}% of possessions" if _pp is not None else "", "",
+                                 f"presses {_pp}% of the time" if _pp is not None else "", "",
                                  _sb_esc(", ".join(_kl[1:]))))
         # 3. screens (the old HOW <OPP> GUARDS SCREENS headline, plus the coverages named in their defense row)
         _bsc = _item("ball-screen coverage")
@@ -7319,7 +7436,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     + f'<td class="wrap mini">{_sb_esc(_top)}</td></tr>')
             if not _fam_rows:
                 add(f'<tr><td colspan="{9 if _have_ours else 6}" class="mini">No defense family has reached '
-                    f'{_DEF_FAMILY_MIN} tagged possessions yet.</td></tr>')
+                    f'{_DEF_FAMILY_MIN} possessions yet.</td></tr>')
             add("</tbody></table>")
 
             _notes = []
@@ -7416,7 +7533,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             add('<div class="tier-h">Confirm these on film</div>')
             add('<ul class="bl">')
             for _w8, _text, _n in sorted(_checks, key=lambda x: -x[0])[:5]:
-                add(f'<li>{_sb_esc(_text)} <span class="mini">({_n} tagged possessions)</span></li>')
+                add(f'<li>{_sb_esc(_text)} <span class="mini">({_n} Poss)</span></li>')
             add("</ul>")
         add("</div>")
         _DFAM_CHUNKS = _sinks.pop()
@@ -9948,6 +10065,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 out.append('<details class="rosdet"><summary><span class="rd-open">Show the detail</span>'
                            '<span class="rd-sub">tables, reads and notes</span></summary>'
                            + "\n".join(_body[1:]) + "</details>")
+            elif _body and re.search(r"\bDEFENSE\b", _title) and _line is None:
+                # CONFIRMED CHANGE (requested 11/30: "Olivet Defense should not be in a expandable section. It should just
+                # be open. And there should be expandable section with 'Show the details' if there is any."): the
+                # defense section never collapses; with no headline cards its body goes behind the same detail bar.
+                out.append(_head)
+                out.append('<details class="rosdet"><summary><span class="rd-open">Show the detail</span>'
+                           '<span class="rd-sub">tables, reads and notes</span></summary>'
+                           + "\n".join(_body) + "</details>")
             elif not _body or any(t in _title for t in _SB_FIXED):
                 out.append(_head)               # always visible, or a header with nothing under it
                 out.extend(_body)

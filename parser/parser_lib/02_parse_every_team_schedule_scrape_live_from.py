@@ -243,6 +243,7 @@ def build_team_schedule_from_html(html, source_label):
     team_schedule["date"] = sched_raw["Date"]
     opp_split = sched_raw["Opponent"].apply(split_opponent)
     team_schedule["opponent"] = opp_split.apply(lambda x: x[0])
+    team_schedule["_rec"] = opp_split.apply(lambda x: x[1])   # the opponent's record; none = exhibition (see below)
     team_schedule["team"] = team_name
     team_schedule["location"] = sched_raw["Location"]
     team_schedule["opponent_url"] = sched_raw["opponent_url"]
@@ -291,7 +292,25 @@ def build_team_schedule_from_html(html, source_label):
         team_schedule["Upcoming"] = "No"
         summary_note = f"all games before {reference_date_str}"
 
-    team_schedule = team_schedule.drop(columns=["_parsed_date"])
+    # CONFIRMED CHANGE (requested 12/1: "Exhibitions should not count anywhere."). FastScout lists every counting
+    # opponent with its record ("Franklin Grizzlies 3-3"); a non-D-III opponent -- the exhibitions against D-I / D-II
+    # teams (Olivet @ Saginaw Valley, Ripon @ Milwaukee) -- has none, and FastScout's own season stats leave those games
+    # out. They are dropped here, before anything is built from the schedule, so no stat, box score, style match,
+    # record, Film Tagging batch or brief ever sees them. The upcoming row is never dropped (a scrimmage / exhibition
+    # we are about to play still needs its preseason brief). Overrides, matched on "<opponent words> <Mon D>" or the
+    # opponent alone: EXHIBITION_GAMES forces a game out, COUNT_GAMES forces one in.
+    _exh_rec = team_schedule["_rec"]
+    if True:
+        _key = (team_schedule["opponent"].astype(str) + " " + team_schedule["date"].astype(str)).str.lower()
+        _hit = lambda lst: _key.apply(lambda k: any(all(w in k for w in str(e).lower().split()) for e in (lst or [])))   # noqa: E731
+        _exh = _exh_rec.isna() | _hit(globals().get("EXHIBITION_GAMES"))
+        _exh &= ~_hit(globals().get("COUNT_GAMES")) & (team_schedule["Upcoming"].astype(str) != "Yes")
+        if _exh.any():
+            print(f"  {team_name}: left out {int(_exh.sum())} exhibition game(s) (no D-III record on FastScout): "
+                  + ", ".join(f"{d} {o}" for d, o in zip(team_schedule.loc[_exh, "date"], team_schedule.loc[_exh, "opponent"])),
+                  flush=True)
+            team_schedule = team_schedule[~_exh].reset_index(drop=True)
+    team_schedule = team_schedule.drop(columns=["_parsed_date", "_rec"], errors="ignore")
 
     # CONFIRMED BUG (fixed here): this nulls every column NOT in the allowlist below for the upcoming
     # (not-yet-played) row -- correct for score/outcome columns, which really would be a leak, but

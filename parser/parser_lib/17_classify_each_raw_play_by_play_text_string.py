@@ -41,8 +41,13 @@ EVENT_PATTERNS = [
     # descriptor optional classifies those correctly AND credits the foul to the right player, rather
     # than just discarding them.
     ("foul", re.compile(r"^(?P<player>.+?) Commits (?P<foul_type>.*?Foul)$")),
-    ("free_throw_made", re.compile(r"^(?P<player>.+?) Makes Free Throw \((?P<ft_num>\d+) of (?P<ft_total>\d+)\)$")),
-    ("free_throw_missed", re.compile(r"^(?P<player>.+?) Misses Free Throw \((?P<ft_num>\d+) of (?P<ft_total>\d+)\)$")),
+    # CONFIRMED BUG (fixed 12/1, found while asking why Olivet's HOME games had no free throws): games whose play-by-play
+    # comes from the home team's own scorekeeper write "<Player> Makes Free Throw" / "Misses Free Throw" with NO "(1 of 2)".
+    # The pattern required it, so every one of those lines fell to "unclassified": Olivet's 11/6, 11/7 and 11/28 box scores
+    # had 0 FTM / 0 FTA and totals 11-21 points short of the real scores (66 against 87). The "(n of m)" part is optional
+    # now; ft_num / ft_total stay empty for those lines, which the possession code already treats as "last free throw".
+    ("free_throw_made", re.compile(r"^(?P<player>.+?) Makes Free Throw(?: \((?P<ft_num>\d+) of (?P<ft_total>\d+)\))?$")),
+    ("free_throw_missed", re.compile(r"^(?P<player>.+?) Misses Free Throw(?: \((?P<ft_num>\d+) of (?P<ft_total>\d+)\))?$")),
     ("sub_in", re.compile(r"^(?P<player>.+?) Subs In$")),
     ("sub_out", re.compile(r"^(?P<player>.+?) Subs Out$")),
     # A timeout is called by a TEAM or an official ("Official TV Timeout"), never by a roster player, so

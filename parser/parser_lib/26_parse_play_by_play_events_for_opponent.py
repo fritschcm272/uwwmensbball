@@ -6,7 +6,7 @@ if opp_schedule.empty:
         "opponent", "game_date", "event_order", "period", "time_remaining",
         "time_remaining_seconds", "team", "event_type", "raw_text",
         "uww_score", "opp_score", "player", "shot_type", "shot_desc",
-        "turnover_type", "foul_type", "ft_num", "ft_total"
+        "turnover_type", "foul_type", "ft_num", "ft_total", "ft_trip_note"
     ])
 else:
     # Run play-by-play parsing for the upcoming opponent's previous games
@@ -27,6 +27,8 @@ else:
             events = build_pbp_events(
                 raw_df, row["opponent"], row["game_date"], self_team=upcoming_opponent_short, self_column=self_column
             )
+            pbp_points_check(events, upcoming_opponent_short, row.get("team_score"), row.get("opponent_score"),
+                             f"{row['game_date']} vs {row['opponent']}")
             pbp_events_list.append(events)
 
     # CONFIRMED BUG (fixed here): a bare pd.DataFrame() has ZERO columns, unlike the well-formed empty
@@ -39,7 +41,7 @@ else:
         "opponent", "game_date", "event_order", "period", "time_remaining",
         "time_remaining_seconds", "team", "event_type", "raw_text",
         "uww_score", "opp_score", "player", "shot_type", "shot_desc",
-        "turnover_type", "foul_type", "ft_num", "ft_total",
+        "turnover_type", "foul_type", "ft_num", "ft_total", "ft_trip_note",
     ]
     pbp_events_upcoming = (
         pd.concat(pbp_events_list, ignore_index=True) if pbp_events_list

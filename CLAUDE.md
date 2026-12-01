@@ -5,6 +5,64 @@ Last updated: Nov 24, 2026 (newest entries are at the bottom: 11/22-11/24). Owne
 
 ---
 
+## BRIEF RULES -- READ BEFORE TOUCHING ANY KEY, BRIEF SECTION OR BRIEF WORDING
+Corey's standing rules. They apply to every brief kind (upcoming, no-seniors, analysis) and to every NEW key or
+section. Before writing or changing one, check it against this list; when Corey states a new rule, add it HERE (in
+his words, with the date) in the same turn, not only in a dated entry further down. If a rule is broken by existing
+code, fix the code and say so. The dated entries below are the history; this is the law.
+
+### A. Keys to Victory
+1. **A key must be game-plannable.** Say who does it, how it scores or fails (rim / three / mid, who feeds it), why
+   it works or fails against THIS opponent (their base defense, ball-screen coverage), and what we do about it.
+   A bare stat plus a generic defensive line is not a key. (11/30: "does not allow for coaches to game plan anything")
+2. **Never write "small sample" in a key's reasoning bullets.** The evidence lines keep the counts. (12/1)
+3. **No SLOB / BLOB / ELOB in play-call keys.** Match the offense section's Play Calls card. (11/30)
+4. **Putbacks are never a weakness to attack.** How a team shoots on putbacks is a result of rebounding; the glass
+   has its own key, "Crash the offensive glass" (not "send a fourth man from the perimeter"). (12/1)
+5. **Do not name a player when the gap to the team rate is small** -- say the gap is small. A defender is named only
+   when he is at least 115% of the team rate. (11/30)
+6. **No duplicated lines** between a lead key and the lines merged into it; drop reworded repeats too. (11/30)
+7. **Key wording is an instruction in plain words** ("Don't allow them to drive to the basket"), not a description
+   ("What they go to most: ..."). (11/30)
+8. **Offense keys must say what has worked against the defense they actually play** (zone or man). (12/1)
+
+### B. Layout and wording of the brief
+1. The five-card rows (Keys to Victory, offense sections, lineups, Team Comparison) are always visible; everything
+   else goes behind ONE "Show the detail" expander. A defense section is NEVER inside a section expander. (11/18, 11/30)
+2. **Never write "N tagged possessions" in visible text.** A frequency is "83% of the time, Olivet plays 2-3 Zone"; a sample
+   beside a number is "(12 Poss)". No possession counts or "on N tagged" otherwise, except the short counts beside a PPP, written
+   "0.97 PPP (30 Poss)". (11/18)
+3. American spelling (defense, not defence). Symbols are drawn with CSS, never typed glyphs.
+4. Every headline or card is computed through the section's OWN selection (`_offense_rows`), never straight from a
+   CSV: `side` names the FILE a clip came from, not whose possession it was. (11/18)
+5. Offense tables carry the lineup that runs it most and the best scorers off it. Play calls stay exactly as the
+   coaches tagged them (only spelling / ordering merges). (11/9, 11/18)
+6. Brief changes must work for every brief kind and keep `87b_brief_check.py` in step: it scrapes the HTML.
+
+7. **Team Comparison has four cards**: biggest of four factors, what we do better, what they do better, comparable opponents. Their
+   previous games and the full comparable-opponent tables live in its "Show the detail" (not under the opponent's divider). (12/1)
+
+### C. Data rules
+1. Never use `is_sample` rows as evidence. Tables built from tagged clips use this season only.
+2. Never change a coach's saved answer or an existing Film Tagging batch.
+3. A statement about a sample says what it rests on; thin film is said once in the evidence, not repeated.
+4. **Exhibitions never count anywhere** -- no stat, record, box score, style match, key or brief. (12/1)
+
+### D. Writing style (add to this as Corey states it)
+1. Short, plain sentences a coach can read at a glance; the instruction first, the reason second.
+2. Use surnames for players in running text; full names only where a player is introduced.
+3. Say what to DO ("Crash the offensive glass"), not what the data shows.
+4. **Say frequencies the way a coach says them:** "83% of the time, Olivet plays 2-3 Zone", not "Olivet mostly plays
+   2-3 Zone, 83% of their tagged possessions". Percentage first, then who does what. (12/1)
+5. No filler hedges and no analyst jargon (no "regression", "sample", "efficiency"). PPP is fine; coaches know it.
+
+### E. Coaching philosophy (Corey: fill in; nothing here yet beyond what he has already said)
+- Rebounding: we crash the offensive glass rather than get back and hold the perimeter. (12/1)
+- (Add: how we want to defend ball screens, pace, shot selection, pressing, how we use the bench, what we want
+  every key to emphasize. Keys should lean toward these when the data allows.)
+
+---
+
 ## 0. "Update all scouting briefs" -- what that means (READ THIS)
 
 There are several kinds of scouting brief. When Corey asks to **update all scouting briefs** (or to change something "in the
@@ -3278,3 +3336,78 @@ in those games (side UWW, possession_side Defense, he is the credited player; 3+
 
 ## 2026-11-30 -- play videos: the downloader's click fixed (55f_play_videos.py)
 First real run saved nothing past the first play: `tr.click()` from JavaScript is a synthetic click and makes FastScout's Plays page replace itself with a 404 (0 rows). `_pv_one` now tags the row, scrolls to it and clicks with Playwright's real mouse click, waits for the detail heading ("26-27 • 25-26 UWW • Specials • <name>") to end with the play's name before touching the thumbnail, reloads once if the list disappears, and removes its response listener each time. Still not seen in a real run: start with `PLAY_VIDEOS_MAX = 3` in parser_nb, then empty it. Check file sizes in the log; if large, host them like the clip videos instead of data/.
+
+
+## 2026-11-30 -- merged keys no longer repeat themselves (87 `_ktv_merge_related`)
+Requested after the Olivet brief printed "They secure only 61% of defensive boards" (the data-driven key) and, two bullets later, "Rebounding edge: they secure only 61% of opponents' misses" (the Game Plan line merged into it). The merge only dropped a line whose exact text was already there. It now also drops a line when at least half of its content words (4+ letters, filler removed) are already on the card, or when every number it quotes is already there. A different claim in the same topic stays (Olivet's "Teams have shot 60% on it" putback line shares 1 word of 6, so it is kept). Brief only; uww_ktv_keys.csv and the app keep every key. Not seen in a real run yet.
+
+
+## 2026-11-30 -- "Go to our best play call" matches the offense section and says why it works against THIS opponent (83)
+Requested: SLOB (a UWW key read "Go to our best play call: SLOB") can't be a play-call key -- same rule as the brief's PLAY CALLS card -- and the key should say why the call will work against the opponent; "note everything if you think the sample size is small."
+- `_calls` in 83's play-call block now drops BLOB / SLOB / ELOB by situation ("(ATO)" stripped) and by name, for both our best call and their go-to / best calls. Their busiest inbounds set is still named in the go-to key's evidence (from `_calls_all`).
+- The best-call key's reasoning/evidence now carry: the opponent's base defense (`uww_opp_defense`, non-sample rows only), how that play call has scored against that defense kind (zone / man) in our own clips, "no tagged ... against zone yet" when it has none, and their ball-screen coverage from `uww_ball_screen_coverage` (non-sample) or "none tagged yet". Anything under `_SMALL` = 15 possessions says "small sample: N possessions"; so does a call with under 15 uses.
+- WATCH OUT: `uww_ball_screen_coverage.csv`, `uww_defense_by_situation.csv` (is_sample = True) are template rows, not Olivet's film (the defense-by-situation one claims 78% man-to-man while the 12 tagged possessions are 83% zone). Never use an `is_sample` row as evidence. `uww_screen_coverage_summary` "Defenses UWW faced" is OUR season against everyone, not the scouted team's coverage.
+- Tested on the real tables (Olivet): best non-out-of-bounds call is Zona (10 uses); the reasoning reads "Olivet mostly plays 2-3 Zone ... we have no tagged Zona possessions against zone yet". Not seen in a real run.
+
+
+## 2026-11-30 -- "What <opp> goes to most: Drive to the basket" is now "Don't allow <opp> to drive to the basket" (83 section I)
+Requested: reword it, say which opponent player drives most, and which of our players gives up the most drive attempts. Only when the most-used look IS the drive to the basket (any other look keeps the old wording).
+- Reasoning: their drive attempts and FG% (labeled small sample under 15), the player with the most drive attempts (+ the next two), then our side.
+- Our side is NOT a defender count: the play-by-play has no defender, so it is opponents' drive attempts against us while each of our players (40+ minutes) was on the floor, per 40 minutes, against the team's own rate. When the top rate is under 115% of the team rate the key names NO player and says the gap is small (11/30 request); the numbers stay in the evidence. Olivet today: Nathan Richardson 24 of 102, Howard, Shenker; ours Lukenbill 20.0 / Grunewald 19.5 / Chestnut 18.7 per 40 vs team 18.0 (so: no one stands out).
+- 87's merge `_side()` now treats "don't allow / do not allow" as a defense-side cue, so the new headline still merges with "Drive to the basket" keys on the right side and never with "Attack their weakest look: Drive to the basket". Not seen in a real run.
+
+
+## 2026-11-30 -- the two action keys can be game planned
+CONFIRMED CHANGE (requested: "This key to victory does not allow for coaches to game plan anything and doesn't really explain what Olivet does well."). 83 section A: "Take away their most efficient high-volume actions" and "Funnel them into their worst high-volume looks" now list, per action, FG% and attempts (small sample under 15), the top 3 shooters (small sample under 8 shots), shot mix (rim / three / mid), who feeds it most, and a plan (the section-30 call, or "don't help off it" for the funnel key). Built from `uww_opponent_prior_games_pbp` via `_act_detail` / `_act_key`; section 30's own rows are unchanged. Re-run parser_brief.
+
+## 2026-11-30 -- the defense section is never an expander
+CONFIRMED CHANGE (requested: "Olivet Defense should not be in a expandable section."). 87 `_sb_collapse`: a section titled ...DEFENSE with no headline cards (so it used to fall into the whole-section expander) now prints its header open with its body behind "Show the detail". With headline cards it already did this. Re-run parser_brief.
+
+## 2026-12-01 -- "Crash the offensive glass"; putbacks are never a shot weakness
+CONFIRMED CHANGE (requested: "I don't think it will ever matter how well a team shoots on putbacks ... a better key would be 'Crash the offensive glass'"). 83: the rebounding key is now "Crash the offensive glass" (no "fourth man from the perimeter" line), and the "Attack their weakest look" key drops "Putback off the offensive glass" before ranking (it used to keep it when the opponent was weak on the defensive glass, which printed "Teams have shot 60% on it ... hunt it"). If putbacks are the only tagged mechanic the key is skipped. Re-run parser_brief.
+
+## 2026-12-01 -- best-play-call key: what has worked against their base defense
+CONFIRMED CHANGE (requested: "You don't ever have to specifically say 'small sample' in either of the bullet points. Another bullet point would be what has been successful for us against the 2-3 zone"). 83 best-call key: "small sample" is gone from the reasoning (the evidence lines keep their counts); new sentence "against zone we have scored X PPP this season, best with <play calls> (n possessions)" from our own clips by `defense_faced` (inbounds sets excluded). Re-run parser_brief.
+
+## 2026-12-01 -- "tagged possessions" wording replaced everywhere it is shown
+CONFIRMED CHANGE (requested: "reword all of them to the same style"). Frequencies read "83% of the time, <team> <does X>"; samples read "(12 Poss)". 86: base defense is now "83% of the time, 2-3 Zone (12 Poss); also ...", pressure "Pressed 33% of the time (12 Poss)", the game-plan notes "N Poss". 83 and 87 read BOTH the new and the old format (`uww_opp_defense.csv` keeps the old text until parser_brief / parser_models rewrites it). 83 evidence "Us: 1.20 PPP (10 Poss)"; 87 tempo line "N% of the time, they shoot inside 10 seconds", lineup / what-to-play / meeting tables "N Poss". Method footnotes and the definition of "tagged" were left as written (they explain the term, they are not data).
+
+## 2026-12-01 -- "Comparable opponents" card; the previous games moved into Team Comparison
+CONFIRMED CHANGE (requested). 87: TEAM COMPARISON gets a 4th card, "Comparable opponents", from `uww_style_matchups.csv` (84): our record and scoring against the three teams most like the opponent, and the opponent's results against the three most like us. The RESULTS come from the two schedules, not from that file's `meetings` / `strip_text`, which are rebuilt from reconstructed box scores and disagree with the real scores (Hardin-Simmons showed "L 55-70"; Olivet won 89-74) -- and its FT-rate gaps read 0.0% for some teams, so `biggest_gaps` is not shown either. "Show the detail" now ends with the two comparable-opponent tables (match, alike in, differs in, result) and the opponent's previous games (record line, last five, every other game). The old RECENT RESULTS block under the opponent divider is gone from the normal brief and stays only in parser_analysis (no Team Comparison there; `_RS_MOVED` flag). Builders: `_recent_games_html`, `_cmp_opps`. Re-run parser_brief.
+
+## 2026-12-01 -- CONFIRMED BUG: free throws missing from every scouted team's HOME-game play-by-play
+Found by asking why the style-matchup / "Comparable opponents" data looked incomplete. In `uww_opponent_prior_games_box_score.csv` Olivet's three HOME games (11/6 Franklin, 11/7 Anderson, 11/28 Hardin-Simmons) had FTM = FTA = 0 and points 11-21 short of the real score (Olivet 66 against the real 87; Hardin-Simmons 55 against the real 74 -- the visiting team's free throws were gone too), while the two AWAY games matched exactly (62-71, 69-78).
+Cause: a game whose play-by-play comes from the home team's own scorekeeper writes "<Player> Makes Free Throw" / "Misses Free Throw" with NO "(1 of 2)". `17_classify_each_raw_play_by_play_text_string.py` required it, so those lines (89 makes, 36 misses in the file) were `unclassified`. Every consumer of the box scores was affected: FT rate and the whole style profile (FT rate read 0.0% for those teams), the four factors, expected scoring, lineup +/- for opponents' home games, `uww_style_matchups`. Our OWN games were never affected (0 unclassified).
+Fix: the "(n of m)" part is optional (17). `ft_num` / `ft_total` stay empty on those lines; the possession code (47, 41b, 86b) already treats an empty ft_num as the last free throw, so a two-shot trip can end a possession on its first shot in those games -- a known small distortion, only in possession counting.
+Checked: the 25 unclassified "Makes Free Throw" lines in Franklin @ Olivet equal the real free-throw points (Olivet 11 + Franklin 14).
+Still unclassified, left alone on purpose: 27 "<Team> Deadball Rebound" lines in the same home-game format (a team rebound with no offensive / defensive word, so it cannot be classed) and one "Misses 2PT Jump Shot" with no player.
+To see it: run parser_models (core sections rerun because 17 changed), then parser_brief. Then re-check `uww_style_matchups.csv`: the `meetings` strings should now agree with the schedule, and the FT-rate gaps should no longer read 0.0%.
+
+## 2026-12-01 -- free-throw trips numbered from the sequence; points checked against the final score
+CONFIRMED CHANGE (requested: "do all of those and analyze the differences now for Olivet"). Follows the 17 fix above.
+- 18 `ft_fill_trips` (called at the end of `build_pbp_events`): un-numbered free throws are grouped into trips -- same shooter,
+  same team, consecutive lines, the clock moving at most `_FT_CLOCK_SLACK` = 3 s; subs, timeouts and team / deadball rebounds
+  in between don't end a trip -- and get `ft_num` 1..n, `ft_total` n. Files that already write "(1 of 2)" are never touched.
+  `ft_trip_note`: numbered / and-one (made basket by the shooter within 3 s before) / front end (one missed shot, no basket)
+  / check (one MADE shot, no basket -- a line is probably missing). Exported in uww_opponent_prior_games_pbp.csv (80).
+- 18 `pbp_points_check`, called per game in 26: prints "!! play-by-play points don't match the final score" when either
+  team's rebuilt points differ from the schedule's final score.
+Olivet, rebuilt from the five raw files with the new code:
+- All 10 team totals equal the real final scores (before: the 3 home games were 11-21 points short per team).
+- Trips: 56 two-shot trips and 13 and-ones in the 3 home games; no "check" left. Two edge cases found and handled: a basket
+  logged a second before its foul (11/6, 4:23 / 4:22) and the clock running between two shots (11/7, 4:31 / 4:29).
+- Olivet per-player FTM-FTA equals FastScout's official season line EXACTLY for all 8 players and the team (57-80) once the
+  11/20 Saginaw Valley exhibition (D-II) is left out, which is what FastScout's "26-27 (D-III)" row does.
+- Size of the old distortion: with ft_num empty every free throw ended a possession, so each two-shot trip added one phantom
+  possession -- about 9 per team per home game, roughly 1 in 8 possessions, deflating PPP / ORB% / TOV% for those games.
+Note for later: our pbp includes the D-II exhibition; FastScout's season stats do not. Decide whether exhibitions count.
+
+## 2026-12-01 -- exhibitions are dropped from every schedule
+CONFIRMED CHANGE (requested: "Exhibitions should not count anywhere."). 02 `build_team_schedule_from_html`: FastScout lists every
+counting opponent with its record ("Franklin Grizzlies 3-3"); a non-D-III opponent has none, and FastScout's own season stats
+leave those games out. Such rows are dropped before anything is built (prints "left out N exhibition game(s)"); the UPCOMING
+row is never dropped (preseason briefs). Overrides: `EXHIBITION_GAMES` forces a game out, `COUNT_GAMES` forces one in
+(entries "<opponent words> <Mon D>" or the opponent alone, in parser_nb). Tested on the saved schedule pages: Olivet loses
+Saginaw Valley (11/20), Ripon loses Milwaukee (11/8), UW-Stout loses North Dakota St. EXH (11/23); Hope and the others lose
+nothing. No Film Tagging batch or tagged clip exists for any of those games. Last season's archived tables (data_2025-26)
+are not rebuilt by this.

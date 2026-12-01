@@ -56,6 +56,7 @@ clutch_events_export = clutch_events[[c for c in CLUTCH_EVENTS_EXPORT_COLS if c 
 OPPONENT_PRIOR_PBP_EXPORT_COLS = [
     "opponent", "game_date", "event_order", "period", "time_remaining", "time_remaining_seconds",
     "team", "player", "event_type", "raw_text", "shot_type", "video_description",
+    "ft_num", "ft_total", "ft_trip_note",   # CONFIRMED CHANGE 12/1: free-throw trip numbering, so it can be checked
     # Decoded play-call fields from opponent_plays.csv.
     "play_call", "play_series", "play_situation", "play_actions", "primary_action", "play_location", "finish_spot",
     "play_title",

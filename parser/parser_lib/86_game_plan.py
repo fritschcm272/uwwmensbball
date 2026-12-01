@@ -404,7 +404,7 @@ if not _gp_pc.empty and "defense_played" in _gp_pc.columns:
         _second = (f"; also {_base.index[1]} ({round(100 * int(_base.iloc[1]) / int(_base.sum()))}%)"
                    if len(_base) > 1 else "")
         _def_real.append([_gp_short, "Base defense",
-                          f"{_base.index[0]} on {_pct}% of {int(_base.sum())} tagged possessions{_second}",
+                          f"{_pct}% of the time, {_base.index[0]} ({int(_base.sum())} Poss){_second}",
                           ""])
         if "coverage_played" in _od.columns:
             _cv = _od[_od["coverage_played"].notna() & ~_od["coverage_played"].astype(str).str.strip().str.lower().isin(["", "nan", "none"])]["coverage_played"] \
@@ -417,7 +417,7 @@ if not _gp_pc.empty and "defense_played" in _gp_pc.columns:
             _forms = (_pf["press_formation_played"].dropna().astype(str).value_counts()
                       if "press_formation_played" in _pf.columns else pd.Series(dtype=int))
             _def_real.append([_gp_short, "Pressure",
-                              f"Pressed on {len(_pf)} of {len(_od)} tagged possessions"
+                              f"Pressed {round(100 * len(_pf) / max(len(_od), 1))}% of the time ({len(_od)} Poss)"
                               + (f" -- {', '.join(_forms.index[:2])}" if len(_forms) else ""), ""])
 opp_defense = _gp_write("opp_defense", _def_cols, _def_sample, real_rows=_def_real)
 
@@ -625,7 +625,7 @@ if not _gp_pc.empty and {"side", "scouted_opponent", "play_situation", "defense_
         _freq = round(100 * int(_counts.iloc[0]) / int(_counts.sum()))
         _secondary = _counts.index[1] if len(_counts) > 1 else ""
         _press_n = int(_grp["press_played"].sum()) if "press_played" in _grp.columns else 0
-        _note = f"{int(_counts.sum())} tagged possession{'s' if _counts.sum() != 1 else ''}"
+        _note = f"{int(_counts.sum())} Poss"
         if _press_n:
             _note += f"; press seen on {_press_n}"
         _def_type_real.append([_gp_short, _situ, _counts.index[0], _freq, _secondary, _note])
@@ -666,7 +666,7 @@ if not _gp_pcs.empty and {"side", "level", "name", "uses"}.issubset(_gp_pcs.colu
             continue
         _r = _row.iloc[0]
         _freq = round(100 * _r["uses"] / _sc_total_uses) if _sc_total_uses else None
-        _note = f"{int(_r['uses'])} tagged possessions"
+        _note = f"{int(_r['uses'])} Poss"
         if isinstance(_r.get("top_action"), str):
             _note += f" -- most often {_r['top_action']}"
         if isinstance(_r.get("top_player"), str):
@@ -723,7 +723,7 @@ if _bsc_cols_ok:
         if int(_r["uses"]) < _BSC_MIN_USES:
             continue
         _freq = round(100 * _r["uses"] / _bsc_total_uses) if _bsc_total_uses else None
-        _note = f"{int(_r['uses'])} tagged possession{'s' if _r['uses'] != 1 else ''}"
+        _note = f"{int(_r['uses'])} Poss"
         if isinstance(_r.get("top_player"), str):
             _note += f" -- most often against {_r['top_player']}"
         _bsc_real.append([_gp_short, _r["name"], _freq, _r.get("ppp"), _r.get("fg_pct"), _note])
@@ -964,10 +964,10 @@ if not _gp_pcs.empty and {"side", "level", "name", "uses"}.issubset(_gp_pcs.colu
                   if not _gp_pc.empty and "personnel_grouping_type" in _gp_pc.columns else pd.Series(dtype=int))
         if int(r["uses"]) < _PG_MIN_USES:
             _pg_real.append([_gp_short, _type_name, _pg_min_by_type.get(_type_name), "--",
-                             f"Only {int(r['uses'])} tagged possession(s) -- too few to read"])
+                             f"Only {int(r['uses'])} Poss -- too few to read"])
             continue
         _what = ", ".join(f"{n} ({int(c)}x)" for n, c in _calls.items()) or (r.get("top_action") or "--")
-        _note = f"{int(r['uses'])} tagged possessions"
+        _note = f"{int(r['uses'])} Poss"
         if pd.notna(r.get("ppp")):
             _note += f", {r['ppp']:.2f} PPP"
         if pd.notna(r.get("team_ppp")):
@@ -1109,7 +1109,7 @@ if not _gp_pcs.empty and {"side", "level", "name", "uses"}.issubset(_gp_pcs.colu
                          & _gp_pc["play_call"].notna()]["play_call"].value_counts().head(2)
                   if not _gp_pc.empty and "game_situation" in _gp_pc.columns else pd.Series(dtype=int))
         _what = ", ".join(f"{n} ({int(c)}x)" for n, c in _calls.items()) or (r.get("top_action") or "--")
-        _note = f"{int(r['uses'])} tagged possessions"
+        _note = f"{int(r['uses'])} Poss"
         if pd.notna(r.get("team_ppp")):
             _note += f" (their overall {r['team_ppp']:.2f} PPP)"
         _gs_real.append([_gp_short, _situ, r.get("ppp"), _what, _note])
@@ -1254,7 +1254,7 @@ if not _gp_pc.empty and "defense_faced" in _gp_pc.columns:
             if _scored:
                 _best_d = min(_scored, key=_scored.get)
                 _def_rec_text = (f"Reps in {_best_d} -- they scored {_scored[_best_d]:.2f} PPP against it on "
-                                 f"{len(_fams[_best_d])} tagged possessions, their lowest")
+                                 f"{len(_fams[_best_d])} Poss, their lowest")
         _pr = _rc[_rc["press_faced"].astype(bool)] if "press_faced" in _rc.columns else pd.DataFrame()
         _np = _rc[~_rc["press_faced"].astype(bool)] if "press_faced" in _rc.columns else pd.DataFrame()
         if len(_pr) >= _REC_MIN and len(_np) >= _REC_MIN:
