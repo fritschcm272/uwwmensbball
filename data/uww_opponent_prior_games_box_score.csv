@@ -5,84 +5,66 @@ Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Bryce Williams,25,11,22,3,9
 Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Cole Duncan,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,,,,2.2,False
 Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Jacob Scruggs,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,7.7,False
 Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Nolan Swan,3,1,8,1,8,0,0,0,3,3,1,0,3,3,3,12.5,12.5,,24.8,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Patrick Hardimon,4,2,4,0,0,0,0,1,2,0,2,0,1,5,3,50.0,,,16.9,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Patrick Hardimon,4,2,4,0,0,0,1,1,2,0,2,0,1,5,3,50.0,,0.0,16.9,False
 Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Randy Smith,10,5,9,0,3,0,0,0,1,1,1,1,1,3,1,55.6,0.0,,28.1,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Rob Davidson,15,7,11,1,3,0,0,3,6,2,0,0,5,3,9,63.6,33.3,,31.5,False
+Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Rob Davidson,20,7,11,1,3,5,7,3,6,2,0,0,5,3,9,63.6,33.3,71.4,31.5,False
 Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Will Jamison,8,3,5,2,4,0,0,0,1,0,0,0,2,0,1,60.0,50.0,,19.7,False
 Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Worthy Ebiringa,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.1,False
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Alex Genuise,7,3,8,1,4,0,0,1,0,1,0,0,1,0,1,37.5,25.0,,27.4,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Conner Schipper,21,9,14,3,4,0,0,1,8,1,0,2,2,4,9,64.3,75.0,,35.0,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Alex Genuise,9,3,8,1,4,2,2,1,0,1,0,0,1,0,1,37.5,25.0,100.0,27.4,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Conner Schipper,25,9,14,3,4,4,4,1,8,1,0,2,2,4,9,64.3,75.0,100.0,35.0,True
 Anderson (IN) Ravens,2026-11-07,Olivet Comets,Kayden Neiderquill,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,,2.8,False
 Anderson (IN) Ravens,2026-11-07,Olivet Comets,Levi Stambaugh,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0.0,0.0,,2.9,False
 Anderson (IN) Ravens,2026-11-07,Olivet Comets,Mike Okello,4,2,2,0,0,0,0,0,4,0,1,1,2,2,4,100.0,,,11.5,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Nathan Richardson,11,5,12,1,3,0,0,2,3,5,5,0,0,1,5,41.7,33.3,,35.6,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Porter Kretschman,14,7,13,0,0,0,0,7,6,2,2,0,1,1,13,53.8,,,30.1,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sam Howard,3,1,7,1,5,0,0,0,1,1,0,0,1,0,1,14.3,20.0,,19.8,False
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sean Shenker,6,2,6,2,4,0,0,0,0,2,2,0,1,0,0,33.3,50.0,,31.6,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Nathan Richardson,16,5,12,1,3,5,6,2,3,5,5,0,0,1,5,41.7,33.3,83.3,35.6,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Porter Kretschman,16,7,13,0,0,2,4,7,6,2,2,0,1,1,13,53.8,,50.0,30.1,True
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sam Howard,7,1,7,1,5,4,8,0,1,1,0,0,1,0,1,14.3,20.0,50.0,19.8,False
+Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sean Shenker,10,2,6,2,4,4,4,0,0,2,2,0,1,0,0,33.3,50.0,100.0,31.6,True
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Alec Platipodis,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,,,,2.4,False
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,David Streitmatter,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0.0,0.0,,6.0,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Dylan Beverly,2,1,7,0,2,0,0,1,1,1,1,0,0,0,2,14.3,0.0,,26.8,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Dylan Beverly,4,1,7,0,2,2,2,1,1,1,1,0,0,0,2,14.3,0.0,100.0,26.8,False
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Eli Zahm,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Isaac Richardson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Jace Birney,0,0,4,0,0,0,0,1,0,0,0,0,0,0,1,0.0,,,5.8,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Justin Harrington,11,4,13,3,8,0,0,1,2,2,1,0,0,2,3,30.8,37.5,,28.1,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Kaden Temple,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0.0,,,6.6,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,LeBron Bennie-Powell,8,4,11,0,5,0,0,2,5,2,1,1,3,2,7,36.4,0.0,,24.3,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Jace Birney,2,0,4,0,0,2,2,1,0,0,0,0,0,0,1,0.0,,100.0,5.8,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Justin Harrington,12,4,13,3,8,1,2,1,2,2,1,0,0,2,3,30.8,37.5,50.0,28.1,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Kaden Temple,0,0,1,0,0,0,2,0,1,0,0,0,0,0,1,0.0,,0.0,6.6,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,LeBron Bennie-Powell,11,4,11,0,5,3,4,2,5,2,1,1,3,2,7,36.4,0.0,75.0,24.3,False
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Ledger Gelfius,0,0,3,0,1,0,0,1,1,0,0,0,2,0,2,0.0,0.0,,1.8,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Parker Doolin,2,1,4,0,1,0,0,0,0,0,1,0,0,1,0,25.0,0.0,,10.1,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Rohan Pearson,13,6,16,1,6,0,0,2,2,1,4,0,2,3,4,37.5,16.7,,29.3,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Parker Doolin,5,1,4,0,1,3,4,0,0,0,1,0,0,1,0,25.0,0.0,75.0,10.1,False
+Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Rohan Pearson,16,6,16,1,6,3,4,2,2,1,4,0,2,3,4,37.5,16.7,75.0,29.3,False
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Terrence Nord,3,1,2,1,1,0,0,1,1,1,0,0,0,2,2,50.0,100.0,,6.5,False
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Tommy Williams Jr.,10,4,7,2,3,0,0,4,0,1,1,0,1,3,4,57.1,66.7,,24.0,False
 Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Zaryen Moore,7,3,10,1,5,0,0,1,5,4,2,0,0,2,6,30.0,20.0,,23.9,False
 Franklin Grizzlies,2026-11-06,Olivet Comets,Alex Genuise,3,1,3,1,3,0,0,1,4,2,1,1,2,0,5,33.3,33.3,,21.5,False
 Franklin Grizzlies,2026-11-06,Olivet Comets,Brendan Ray,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.8,False
 Franklin Grizzlies,2026-11-06,Olivet Comets,Caleb Betz,0,0,0,0,0,0,0,0,1,0,0,1,0,1,1,,,,1.8,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Conner Schipper,16,7,13,2,3,0,0,1,8,4,2,4,3,1,9,53.8,66.7,,30.9,True
+Franklin Grizzlies,2026-11-06,Olivet Comets,Conner Schipper,19,7,13,2,3,3,4,1,8,4,2,4,3,1,9,53.8,66.7,75.0,30.9,True
 Franklin Grizzlies,2026-11-06,Olivet Comets,Jamahr Motley,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,1.8,False
 Franklin Grizzlies,2026-11-06,Olivet Comets,Kayden Neiderquill,0,0,1,0,0,0,0,1,1,0,0,0,0,0,2,0.0,,,7.8,False
 Franklin Grizzlies,2026-11-06,Olivet Comets,Levi Stambaugh,0,0,2,0,1,0,0,0,0,1,0,0,1,0,0,0.0,0.0,,5.1,False
 Franklin Grizzlies,2026-11-06,Olivet Comets,Mike Okello,4,2,3,0,0,0,0,0,7,5,0,0,2,4,7,66.7,,,23.7,True
-Franklin Grizzlies,2026-11-06,Olivet Comets,Nathan Richardson,21,8,12,5,8,0,0,1,2,5,1,2,1,0,3,66.7,62.5,,30.8,True
-Franklin Grizzlies,2026-11-06,Olivet Comets,Porter Kretschman,8,4,6,0,0,0,0,2,8,2,0,0,2,4,10,66.7,,,20.4,True
+Franklin Grizzlies,2026-11-06,Olivet Comets,Nathan Richardson,24,8,12,5,8,3,4,1,2,5,1,2,1,0,3,66.7,62.5,75.0,30.8,True
+Franklin Grizzlies,2026-11-06,Olivet Comets,Porter Kretschman,13,4,6,0,0,5,6,2,8,2,0,0,2,4,10,66.7,,83.3,20.4,True
 Franklin Grizzlies,2026-11-06,Olivet Comets,Sam Howard,16,8,11,0,3,0,0,0,0,0,1,2,4,1,0,72.7,0.0,,28.2,False
 Franklin Grizzlies,2026-11-06,Olivet Comets,Sean Shenker,6,3,8,0,5,0,0,0,1,3,0,0,3,4,1,37.5,0.0,,23.4,True
 Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Alec Belter,0,0,3,0,3,0,0,1,0,0,0,0,2,0,1,0.0,0.0,,5.5,False
 Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Andrew Messenger,12,5,12,2,6,0,0,0,3,2,3,0,1,0,3,41.7,33.3,,21.2,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Asher Fleming,8,4,14,0,3,0,0,2,4,2,0,0,1,1,6,28.6,0.0,,34.1,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Chris Bryant,8,4,6,0,0,0,0,2,2,0,1,0,1,5,4,66.7,,,14.1,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Asher Fleming,13,4,14,0,3,5,6,2,4,2,0,0,1,1,6,28.6,0.0,83.3,34.1,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Chris Bryant,13,4,6,0,0,5,7,2,2,0,1,0,1,5,4,66.7,,71.4,14.1,False
 Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Gavin Davis,0,0,2,0,1,0,0,1,0,1,0,0,0,0,1,0.0,0.0,,8.8,False
 Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Jabari Parker,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,2.9,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Jared Cox,4,2,4,0,1,0,0,1,1,0,2,1,0,3,2,50.0,0.0,,12.8,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Myles Amason,16,8,15,0,3,0,0,3,2,1,0,0,0,5,5,53.3,0.0,,32.4,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Jared Cox,5,2,4,0,1,1,2,1,1,0,2,1,0,3,2,50.0,0.0,50.0,12.8,False
+Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Myles Amason,24,8,15,0,3,8,10,3,2,1,0,0,0,5,5,53.3,0.0,80.0,32.4,False
 Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Silas Davis,7,3,11,1,5,0,0,1,5,2,0,0,2,2,6,27.3,20.0,,37.0,False
 Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Theo Ohnell,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,2.0,False
 Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Tyler Williams,0,0,5,0,1,0,0,3,2,1,0,1,2,4,5,0.0,0.0,,23.2,False
 Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Alex Genuise,12,5,10,2,4,0,0,2,4,3,0,0,0,4,6,50.0,50.0,,21.4,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Conner Schipper,12,5,10,2,3,0,0,0,7,1,0,2,1,4,7,50.0,66.7,,23.5,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Lee Hardy,4,2,4,0,0,0,0,1,5,2,0,0,2,2,6,50.0,,,20.8,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Mike Okello,4,2,4,0,0,0,0,1,2,0,0,0,0,2,3,50.0,,,10.3,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Nathan Richardson,11,5,9,1,1,0,0,1,3,3,2,1,3,0,4,55.6,100.0,,35.3,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Porter Kretschman,6,3,5,0,0,0,0,3,8,1,2,0,2,4,11,60.0,,,22.7,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sam Howard,8,4,9,0,2,0,0,0,1,4,1,1,2,2,1,44.4,0.0,,26.2,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sean Shenker,13,6,9,1,3,0,0,0,0,3,1,1,2,0,0,66.7,33.3,,33.9,True
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Alex Genuise,6,2,7,1,4,1,2,1,0,2,2,1,0,0,1,28.6,25.0,50.0,20.9,False
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Conner Schipper,18,7,15,3,3,1,2,1,6,0,1,2,2,4,7,46.7,100.0,50.0,22.0,True
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Lee Hardy,4,2,3,0,0,0,1,1,0,1,0,0,1,3,1,66.7,,0.0,17.1,False
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Mike Okello,2,0,2,0,0,2,2,1,2,2,0,2,1,3,3,0.0,,100.0,23.1,True
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Nathan Richardson,11,5,15,1,2,0,0,2,1,4,3,0,3,2,3,33.3,50.0,,32.9,True
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Porter Kretschman,4,2,6,0,1,0,0,1,3,0,1,1,1,1,4,33.3,0.0,,30.2,True
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Sam Howard,20,7,12,2,4,4,4,1,2,2,1,0,0,0,3,58.3,50.0,100.0,26.1,False
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,Sean Shenker,4,1,4,1,2,1,2,0,1,3,3,1,5,3,1,25.0,50.0,50.0,25.1,True
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Aidan Duran,8,2,4,1,2,3,4,0,8,1,2,0,7,1,8,50.0,50.0,75.0,27.2,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Cyrus Goins,7,3,3,1,1,0,0,0,5,0,1,0,1,1,5,100.0,100.0,,14.6,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Dontez Scott II,14,3,12,1,5,7,7,1,2,5,3,0,4,3,3,25.0,20.0,100.0,27.3,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Javontae Ross,0,0,1,0,0,0,0,0,1,4,1,0,1,0,1,0.0,,,11.1,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Michael Sulaka,9,3,5,1,3,2,2,1,3,1,1,0,1,3,4,60.0,33.3,100.0,22.9,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Niko Newsome,8,2,3,0,1,4,4,1,1,0,0,0,1,0,2,66.7,0.0,100.0,14.4,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Randy Chapman Jr.,1,0,2,0,0,1,2,3,4,0,0,0,2,0,7,0.0,,50.0,18.6,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Trenton Taratuta,24,8,12,6,10,2,2,3,1,1,0,2,2,2,4,66.7,60.0,100.0,28.2,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Triston Nichols,4,2,5,0,1,0,0,1,5,0,1,0,3,1,6,40.0,0.0,,22.9,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,Wilson Huckeby,3,1,6,1,5,0,0,0,0,1,0,0,0,1,0,16.7,20.0,,10.3,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Conner Schipper,15,5,10,2,3,3,4,0,7,1,0,2,1,4,7,50.0,66.7,75.0,23.5,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Lee Hardy,6,2,4,0,0,2,4,1,5,2,0,0,2,2,6,50.0,,50.0,20.8,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Mike Okello,6,2,4,0,0,2,4,1,2,0,0,0,0,2,3,50.0,,50.0,10.3,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Nathan Richardson,16,5,9,1,1,5,6,1,3,3,2,1,3,0,4,55.6,100.0,83.3,35.3,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Porter Kretschman,8,3,5,0,0,2,3,3,8,1,2,0,2,4,11,60.0,,66.7,22.7,True
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sam Howard,11,4,9,0,2,3,4,0,1,4,1,1,2,2,1,44.4,0.0,75.0,26.2,False
+Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sean Shenker,15,6,9,1,3,2,5,0,0,3,1,1,2,0,0,66.7,33.3,40.0,33.9,True
 Transylvania Pioneers,2026-11-15,Olivet Comets,Alex Genuise,2,1,5,0,2,0,0,0,2,0,2,0,0,2,2,20.0,0.0,,16.0,False
 Transylvania Pioneers,2026-11-15,Olivet Comets,Conner Schipper,7,3,9,1,2,0,0,1,3,2,2,1,3,4,4,33.3,50.0,,25.7,True
 Transylvania Pioneers,2026-11-15,Olivet Comets,Lee Hardy,10,4,5,0,1,2,4,0,1,0,0,2,2,2,1,80.0,0.0,50.0,20.8,False
@@ -104,6 +86,4 @@ Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Luke Idlett,19,5,10,5,10,
 Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Nate Coen,7,3,5,0,0,1,2,1,3,3,0,0,0,2,4,60.0,,50.0,21.8,False
 Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Sam Stone,3,1,3,0,0,1,2,1,1,1,1,0,2,1,2,33.3,,50.0,12.6,False
 Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-Saginaw Valley Cardinals,2026-11-20,Olivet Comets,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,,,,,False
-Saginaw Valley Cardinals,2026-11-20,Saginaw Valley Cardinals,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
 Transylvania Pioneers,2026-11-15,Transylvania Pioneers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False

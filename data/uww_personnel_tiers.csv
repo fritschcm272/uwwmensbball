@@ -1,17 +1,17 @@
 scouted_opponent,side,team,player,tier,tier_order,games,mpg,recent_count,missed_recent,starts_recent,recent_n,starter_basis,last_game_min,last_game_rank,tier_note,offensive_role,offensive_role_basis,defensive_role,defensive_role_basis
-Olivet Comets,Opponent,Olivet Comets,Alex Genuise,Bench — rotation,1,5,21.4,3,0,0,3,started 2+ of the last 3 game(s),21.4,6.0,,Stationary Shooter,Synergy play types (low sample),Wing Stopper,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Conner Schipper,Starter,0,5,27.4,3,0,3,3,started 2+ of the last 3 game(s),23.5,4.0,,Post Scorer,Synergy play types,Anchor Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Kayden Neiderquill,Bench — no minutes,3,2,5.3,0,3,0,3,started 2+ of the last 3 game(s),,,,Roll & Cut Big,play-by-play only (low sample),Mobile Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Levi Stambaugh,Bench — no minutes,3,2,4.0,0,3,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Mike Okello,Starter,0,5,19.2,3,0,2,3,started 2+ of the last 3 game(s),10.3,8.0,,Post Scorer,Synergy play types (low sample),Anchor Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Nathan Richardson,Starter,0,5,33.8,3,0,3,3,started 2+ of the last 3 game(s),35.3,1.0,,Slasher,Synergy play types,Helper,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Porter Kretschman,Starter,0,5,26.5,3,0,3,3,started 2+ of the last 3 game(s),22.7,5.0,,Post Scorer,Synergy play types,Mobile Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Sam Howard,Bench — rotation,1,5,25.0,3,0,0,3,started 2+ of the last 3 game(s),26.2,3.0,,Slasher,Synergy play types,Point of Attack,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Sean Shenker,Starter,0,5,26.9,3,0,3,3,started 2+ of the last 3 game(s),33.9,2.0,,Primary Ball Handler,Synergy play types,Helper,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Brendan Ray,Bench — no minutes,3,1,1.8,0,4,0,3,started 2+ of the last 3 game(s),,,,Secondary Ball Handler,position only,Low Activity,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Caleb Betz,Bench — no minutes,3,1,1.8,0,4,0,3,started 2+ of the last 3 game(s),,,,Roll & Cut Big,position only,Anchor Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Jamahr Motley,Bench — no minutes,3,1,1.8,0,4,0,3,started 2+ of the last 3 game(s),,,,Slasher,play-by-play only (low sample),Low Activity,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Lee Hardy,Bench — rotation,1,3,19.6,3,0,1,3,started 2+ of the last 3 game(s),20.8,7.0,,Post Scorer,Synergy play types (low sample),Anchor Big,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Alex Genuise,Bench — rotation,1,4,21.6,3,0,1,3,started 2+ of the last 3 game(s),21.4,6.0,,Stationary Shooter,Synergy play types (low sample),Wing Stopper,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Conner Schipper,Starter,0,4,28.8,3,0,3,3,started 2+ of the last 3 game(s),23.5,4.0,,Versatile Big,Synergy play types,Anchor Big,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Kayden Neiderquill,Bench — limited minutes,2,2,5.3,1,2,0,3,started 2+ of the last 3 game(s),,,,Roll & Cut Big,play-by-play only (low sample),Mobile Big,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Levi Stambaugh,Bench — limited minutes,2,2,4.0,1,2,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Mike Okello,Starter,0,4,18.2,3,0,2,3,started 2+ of the last 3 game(s),10.3,8.0,,Roll & Cut Big,Synergy play types (low sample),Anchor Big,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Nathan Richardson,Starter,0,4,34.0,3,0,3,3,started 2+ of the last 3 game(s),35.3,1.0,,Stationary Shooter,Synergy play types,Helper,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Porter Kretschman,Starter,0,4,25.5,3,0,3,3,started 2+ of the last 3 game(s),22.7,5.0,,Post Scorer,Synergy play types,Mobile Big,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Sam Howard,Bench — rotation,1,4,24.7,3,0,0,3,started 2+ of the last 3 game(s),26.2,3.0,,Stationary Shooter,Synergy play types,Point of Attack,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Sean Shenker,Starter,0,4,27.4,3,0,3,3,started 2+ of the last 3 game(s),33.9,2.0,,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Brendan Ray,Bench — no minutes,3,1,1.8,0,3,0,3,started 2+ of the last 3 game(s),,,,Secondary Ball Handler,position only,Low Activity,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Caleb Betz,Bench — no minutes,3,1,1.8,0,3,0,3,started 2+ of the last 3 game(s),,,,Roll & Cut Big,position only,Anchor Big,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Jamahr Motley,Bench — no minutes,3,1,1.8,0,3,0,3,started 2+ of the last 3 game(s),,,,Slasher,play-by-play only (low sample),Low Activity,play-by-play only
+Olivet Comets,Opponent,Olivet Comets,Lee Hardy,Bench — rotation,1,2,20.8,2,0,1,3,started 2+ of the last 3 game(s),20.8,7.0,,Post Scorer,Synergy play types (low sample),Anchor Big,play-by-play only
 Olivet Comets,UWW,UW-Whitewater,Collin Madson,Starter,0,5,38.2,3,0,3,3,started 2+ of the last 3 game(s),36.9,1.0,,Primary Ball Handler,Synergy play types,Point of Attack,coach tags + film
 Olivet Comets,UWW,UW-Whitewater,Darius Chestnut,Bench — rotation,1,4,14.4,2,1,0,3,started 2+ of the last 3 game(s),,,,Movement Shooter,Synergy play types (low sample),Low Activity,film tracking (low sample)
 Olivet Comets,UWW,UW-Whitewater,Isaiah Robinson,Starter,0,5,27.7,3,0,3,3,started 2+ of the last 3 game(s),24.2,4.0,,Stationary Shooter,Synergy play types (low sample),Helper,film tracking

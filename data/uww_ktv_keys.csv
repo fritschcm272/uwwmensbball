@@ -1,12 +1,11 @@
 opponent,game_date,category,key_number,icon,headline,evidence,reasoning,source,impact,confidence,brief_eligible,priority_score
-Olivet Comets,2026-12-05,Offense,1,🎯,Attack their weakest look: Catch-and-shoot (open),"Opponents shot 18/55 · 33% FG · 49% eFG · 0.98 pts/attempt · +0.10 vs all looks · 19% of attempts · all threes on this against Olivet Comets
+Olivet Comets,2026-12-05,Offense,1,🎯,Attack their weakest look: Cut to the basket,"Opponents shot 20/42 · 48% FG · 48% eFG · 0.95 pts/attempt · +0.11 vs all looks · 18% of attempts on this against Olivet Comets
 Best on this shot:
-• Madson, Robinson, McEwen, Rogers, Teague-Johnson 3/7 · 43%
-• Madson, Robinson, Lukenbill, McEwen, Teague-Johnson 2/5 · 40%
+• Madson, Robinson, McEwen, Rogers, Teague-Johnson 3/6 · 50%
 Runs it most:
-• Madson, Robinson, McEwen, Rogers, Teague-Johnson 7x · 43%
-• Madson, Robinson, Lukenbill, McEwen, Teague-Johnson 5x · 40%
-• Madson, Chestnut, Lukenbill, McEwen, Grunewald 3x · 33%",Teams have shot 33% on it against Olivet Comets -- hunt it.,Data-Driven,0.6,1.0,True,74.0
+• Madson, Robinson, McEwen, Rogers, Teague-Johnson 6x · 50%
+• Madson, Lukenbill, McEwen, Rogers, Castillo 2x · 100%
+• Marino, Madson, Chestnut, McEwen, Teague-Johnson 1x · 100%",Teams have shot 48% on it against Olivet Comets -- hunt it.,Data-Driven,0.6,1.0,True,74.0
 Olivet Comets,2026-12-05,Offense,2,📋,Go to our best play call: Zona,"1.12 PPP on 10 uses vs our 0.80 overall · 3/6 FG
 Finished most by Collin Madson
 Small sample: only 10 uses this season
@@ -14,28 +13,28 @@ Their base defense: 2-3 Zone on 83% of 12 tagged possessions; also 2-2-1 Press I
 Zona vs man-to-man: 1.12 PPP (small sample: 8 possessions)
 Our zone possessions this season: 3 possessions, 1.67 PPP; Flow 1.67 PPP (3 possessions)
 No ball-screen coverage is tagged for them yet, so how they guard it is unknown
-No coverage tagged against it yet","Our most productive play call this season, with Collin Madson finishing. Olivet mostly plays 2-3 Zone, 83% of their tagged possessions; we have no tagged Zona possessions against zone yet; against zone we have scored 1.67 PPP this season, best with Flow 1.67 PPP (3 possessions).",Data-Driven,0.32499999999999996,0.5,True,48.5
-Olivet Comets,2026-12-05,Offense,3,,Crash the offensive glass,Opponents rebound 39% of their own misses against them.,"They secure only 61% of defensive boards -- our misses are live balls. Go to the glass on every shot -- crash the boards instead of getting back, and keep the bodies there for second shots.",Data-Driven,0.6385786802030458,1.0,True,75.5
-Olivet Comets,2026-12-05,Defense,4,📊,Take away their most efficient high-volume actions,Cut: 65.5% on 29 attempts; Transition: 54.8% on 73 attempts,"Olivet scores best off these, so they are what we game plan first. CUT -- 65.5% on 29 attempts. Who: Kretschman 6 shots (3 made) -- small sample, Schipper 5 shots (3 made) -- small sample, Howard 5 shots (4 made) -- small sample. Shot mix: 70% rim, 30% mid. 7 of the 27 tagged shots were set up by a pass, most often from Schipper (4). Plan: jump to the ball on every pass and see man and ball -- no back-cuts behind ball-watchers. TRANSITION -- 54.8% on 73 attempts. Who: Richardson 19 shots (8 made), Howard 16 shots (9 made), Shenker 15 shots (8 made). Shot mix: 80% rim, 16% 3pt, 4% mid. Plan: sprint back, stop the ball first and match up second.",Data-Driven,,,True,62.5
-Olivet Comets,2026-12-05,Defense,5,📊,Funnel them into their worst high-volume looks,Hand Off: 30.0% on 20 attempts; P&R Ball Handler: 40.0% on 20 attempts,"Olivet struggles on these, so we want them taking them. HAND OFF -- 30.0% on 20 attempts. Who: Richardson 7 shots (2 made) -- small sample, Howard 5 shots (1 made) -- small sample, Schipper 3 shots (2 made) -- small sample. Shot mix: 45% 3pt, 35% mid, 20% rim. Plan: don't help off the hand off -- stay with shooters and drivers and make them keep taking it; it is a 30.0% look for them. P&R BALL HANDLER -- 40.0% on 20 attempts. Who: Shenker 6 shots (2 made) -- small sample, Howard 6 shots (2 made) -- small sample, Richardson 6 shots (3 made) -- small sample. Shot mix: 45% 3pt, 35% rim, 20% mid. Plan: don't help off the p&r ball handler -- stay with shooters and drivers and make them keep taking it; it is a 40.0% look for them.",Data-Driven,,,True,55.5
-Olivet Comets,2026-12-05,Defense,6,📊,Pressure the actions they turn it over on,P&R Ball Handler: 6 TO in 26 uses (23.1% vs 13.2% across all actions); Post-Up: 8 TO in 37 uses (21.6% vs 13.2% across all actions),"Loosest actions per use, not the most common ones -- load ball pressure and gap help onto these specifically rather than pressing everything.",Data-Driven,,,True,62.5
-Olivet Comets,2026-12-05,Defense,7,🛡️,Don't allow Olivet to drive to the basket,"102 drive attempts, 60% -- across their games before UWW
-Who drives it (attempts, FG%): Nathan Richardson 24 (54% FG); Sam Howard 20 (70% FG); Sean Shenker 17 (59% FG)
-Drive attempts against us (91), on-floor per 40 min vs team 18.0: JR Lukenbill 37 (20.0); Trent Grunewald 26 (19.5); Darius Chestnut 27 (18.7); Isaiah Robinson 64 (18.5); Tyshawn Teague-Johnson 64 (18.2)","It is their most-used look: 102 attempts, 60% FG. Nathan Richardson drives it most (24 of their 102), then Howard, Shenker. On our side, drive attempts against us don't point to any one player: the highest on-floor rate is 20.0 per 40 against a team rate of 18.0, a small gap.",Data-Driven,0.5,1.0,True,63.0
-Olivet Comets,2026-12-05,Personnel,8,🔒,"Attack lineup of Schipper, Hardy, Richardson, Kretschman, Shenker","Worst +/- lineups:
--5.0 in 14.0 min, 44% FG — Schipper, Hardy, Richardson, Kretschman, Shenker
+No coverage tagged against it yet","Our most productive play call this season, with Collin Madson finishing. 83% of the time, Olivet plays 2-3 Zone; we have no tagged Zona possessions against zone yet; against zone we have scored 1.67 PPP this season, best with Flow 1.67 PPP (3 possessions).",Data-Driven,0.32499999999999996,0.5,True,48.5
+Olivet Comets,2026-12-05,Offense,3,,Crash the offensive glass,Opponents rebound 37% of their own misses against them.,"They secure only 63% of defensive boards -- our misses are live balls. Go to the glass on every shot -- crash the boards instead of getting back, and keep the bodies there for second shots.",Data-Driven,0.5148775894538606,1.0,True,70.6
+Olivet Comets,2026-12-05,Defense,4,📊,Take away their most efficient high-volume actions,Cut: 60.9% on 23 attempts; Transition: 55.7% on 61 attempts,"Olivet scores best off these, so they are what we game plan first. CUT -- 60.9% on 23 attempts. Who: Kretschman 5 shots (2 made) -- small sample, Schipper 4 shots (2 made) -- small sample, Genuise 4 shots (2 made) -- small sample. Shot mix: 81% rim, 19% mid. 7 of the 21 shots were set up by a pass, most often from Schipper (4). Plan: jump to the ball on every pass and see man and ball -- no back-cuts behind ball-watchers. TRANSITION -- 55.7% on 61 attempts. Who: Richardson 14 shots (5 made), Shenker 14 shots (8 made), Howard 13 shots (7 made). Shot mix: 78% rim, 19% 3pt, 3% mid. Plan: sprint back, stop the ball first and match up second.",Data-Driven,,,True,62.5
+Olivet Comets,2026-12-05,Defense,5,📊,Funnel them into their worst high-volume looks,Hand Off: 26.7% on 15 attempts; Spot-Up: 41.0% on 61 attempts,"Olivet struggles on these, so we want them taking them. HAND OFF -- 26.7% on 15 attempts. Who: Richardson 5 shots (2 made) -- small sample, Howard 3 shots (0 made) -- small sample, Schipper 3 shots (2 made) -- small sample. Shot mix: 60% 3pt, 33% mid, 7% rim. Plan: don't help off the hand off -- stay with shooters and drivers and make them keep taking it; it is a 26.7% look for them. SPOT-UP -- 41.0% on 61 attempts. Who: Schipper 15 shots (7 made), Howard 11 shots (5 made), Genuise 11 shots (3 made). Shot mix: 56% 3pt, 23% rim, 21% mid. 20 of the 61 shots were set up by a pass, most often from Schipper (8). Plan: don't help off the spot-up -- stay with shooters and drivers and make them keep taking it; it is a 41.0% look for them.",Data-Driven,,,True,55.5
+Olivet Comets,2026-12-05,Defense,6,📊,Pressure the actions they turn it over on,Post-Up: 6 TO in 28 uses (21.4% vs 12.6% across all actions); Transition: 15 TO in 76 uses (19.7% vs 12.6% across all actions),"Loosest actions per use, not the most common ones -- load ball pressure and gap help onto these specifically rather than pressing everything.",Data-Driven,,,True,62.5
+Olivet Comets,2026-12-05,Defense,7,🛡️,Don't allow Olivet to drive to the basket,"84 drive attempts, 61% -- across their games before UWW
+Who drives it (attempts, FG%): Sam Howard 17 (65% FG); Nathan Richardson 16 (56% FG); Sean Shenker 16 (62% FG)
+Drive attempts against us (91), on-floor per 40 min vs team 18.0: JR Lukenbill 37 (20.0); Trent Grunewald 26 (19.5); Darius Chestnut 27 (18.7); Isaiah Robinson 64 (18.5); Tyshawn Teague-Johnson 64 (18.2)","It is their most-used look: 84 attempts, 61% FG. Sam Howard drives it most (17 of their 84), then Richardson, Shenker. On our side, drive attempts against us don't point to any one player: the highest on-floor rate is 20.0 per 40 against a team rate of 18.0, a small gap.",Data-Driven,0.5,1.0,True,63.0
+Olivet Comets,2026-12-05,Personnel,8,🔒,"Attack lineup of Hardy, Okello, Richardson, Kretschman, Howard","Worst +/- lineups:
 -3.0 in 9.0 min, 54% FG — Hardy, Okello, Richardson, Kretschman, Howard
+-2.0 in 10.8 min, 58% FG — Schipper, Hardy, Richardson, Kretschman, Shenker
 Highest TO rate (per 40 min):
-22.9 TO/40 — Schipper, Hardy, Richardson, Kretschman, Shenker
-15.7 TO/40 — Genuise, Schipper, Richardson, Howard, Shenker",their worst net-rating lineups with real minutes this season,Lineup Scouting,0.7142857142857143,0.35,True,66.8
+22.2 TO/40 — Schipper, Hardy, Richardson, Kretschman, Shenker
+16.3 TO/40 — Genuise, Schipper, Richardson, Howard, Shenker",their worst net-rating lineups with real minutes this season,Lineup Scouting,0.6666666666666666,0.225,True,63.0
 Olivet Comets,2026-12-05,Personnel,9,🔒,"Counter with Madson, Chestnut, McEwen, Rogers, Grunewald","+2.40/min — Madson, Chestnut, McEwen, Rogers, Grunewald
 +2.37/min — Madson, McEwen, Rogers, Teague-Johnson, Castillo
 +1.47/min — Madson, Chestnut, Lukenbill, McEwen, Vann
 Measured across 26 comparable opponent unit(s), 41 min this season.","This five is +96.0 points per 40 minutes against opponent units like Olivet Comets's most-used lineup (Schipper, Okello, Richardson, Kretschman, Shenker).",Lineup Scouting,1.0,0.6779999999999998,True,83.2
-Olivet Comets,2026-12-05,Personnel,10,🔒,"Attack Olivet Comets's Schipper, Hardy, Richardson combo","Worst +/- 3-man combos:
--17.0 in 24.6 min — Schipper, Hardy, Richardson
--16.0 in 33.9 min — Hardy, Richardson, Kretschman
--14.0 in 39.3 min — Schipper, Kretschman, Howard",Olivet Comets's most exploitable 3-man combinations: their worst net-rating units with real minutes this season.,Lineup Scouting,1.0,0.615,True,82.2
+Olivet Comets,2026-12-05,Personnel,10,🔒,"Attack Olivet Comets's Hardy, Richardson, Kretschman combo","Worst +/- 3-man combos:
+-10.0 in 27.0 min — Hardy, Richardson, Kretschman
+-10.0 in 25.2 min — Okello, Kretschman, Howard
+-9.0 in 16.5 min — Schipper, Hardy, Richardson",Olivet Comets's most exploitable 3-man combinations: their worst net-rating units with real minutes this season.,Lineup Scouting,0.7407407407407407,0.675,True,72.8
 Olivet Comets,2026-12-05,Personnel,11,,"Feature the Madson, Lukenbill, McEwen combo","Madson, Lukenbill, McEwen: +2.8 per 40 after shrinkage · on/off +8.9 · 60 competitive min in 5 games
 Madson, McEwen, Rogers: +0.3 per 40 after shrinkage · on/off +3.6 · 89 competitive min in 5 games
 On/off: +8.9 per 40 minutes (better with them on the floor)",Our best trio this season -- +2.8 per 40 minutes together; get them on the floor together.,Lineup Scouting,0.23321672497084792,0.5004166666666666,True,49.8
