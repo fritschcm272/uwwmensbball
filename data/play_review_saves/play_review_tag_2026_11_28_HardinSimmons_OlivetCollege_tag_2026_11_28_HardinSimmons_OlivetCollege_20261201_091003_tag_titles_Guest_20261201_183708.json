@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-28|HardinSimmons@OlivetCollege",
+ "run": "20261201_091003_tag",
+ "coach": "Guest",
+ "saved": "2026-12-01T18:37:08+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-28|3|12 Porter Kretschman > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-28|5|23 Nathan Richardson > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-28|7|11 Sean Shenker > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-11-28|18|10 Jared Cox > Transition > Trailer > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts",
+  "2026-11-28|28|3 Sam Howard > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-28|35|3 Sam Howard > Transition > Ballhandler > Turnover",
+  "2026-11-28|36|2 Alec Belter > Transition > Ballhandler > Turnover",
+  "2026-11-28|37|3 Sam Howard > Transition > Ballhandler > Turnover",
+  "2026-11-28|50|11 Sean Shenker > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-28|53|11 Sean Shenker > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-28|64|23 Nathan Richardson > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-28|65|21 Andrew Messenger > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-28|69|3 Sam Howard > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-11-28|73|10 Jared Cox > Transition > First Middle > Dribble Jumper > Short to < 17' > Make 2 Pts",
+  "2026-11-28|75|21 Andrew Messenger > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-28|76|11 Sean Shenker > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-11-28|79|21 Andrew Messenger > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-28|109|3 Asher Fleming > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-28|119|11 Sean Shenker > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-11-28|132|23 Nathan Richardson > Transition > Ballhandler > To Basket > Miss 2 Pts"
+ ]
+}
