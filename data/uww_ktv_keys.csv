@@ -1,17 +1,21 @@
 opponent,game_date,category,key_number,icon,headline,evidence,reasoning,source,impact,confidence,brief_eligible,priority_score
-Olivet Comets,2026-12-05,Offense,1,🎯,Attack their weakest look: Putback off the offensive glass,"Opponents shot 3/5 · 60% FG · 70% eFG · 1.40 pts/attempt · +0.51 vs all looks · 2% of attempts · 20% of them threes on this against Olivet Comets
+Olivet Comets,2026-12-05,Offense,1,🎯,Attack their weakest look: Catch-and-shoot (open),"Opponents shot 18/55 · 33% FG · 49% eFG · 0.98 pts/attempt · +0.10 vs all looks · 19% of attempts · all threes on this against Olivet Comets
+Best on this shot:
+• Madson, Robinson, McEwen, Rogers, Teague-Johnson 3/7 · 43%
+• Madson, Robinson, Lukenbill, McEwen, Teague-Johnson 2/5 · 40%
 Runs it most:
-• Madson, Robinson, Lukenbill, McEwen, Teague-Johnson 1x · 100%
-• Madson, Robinson, Rogers, Teague-Johnson 1x · 100%
-• Madson, Lukenbill, McEwen, Rogers, Castillo 1x · 100%",Teams have shot 60% on it against Olivet Comets -- hunt it.,Data-Driven,0.6,0.16666666666666666,True,61.5
+• Madson, Robinson, McEwen, Rogers, Teague-Johnson 7x · 43%
+• Madson, Robinson, Lukenbill, McEwen, Teague-Johnson 5x · 40%
+• Madson, Chestnut, Lukenbill, McEwen, Grunewald 3x · 33%",Teams have shot 33% on it against Olivet Comets -- hunt it.,Data-Driven,0.6,1.0,True,74.0
 Olivet Comets,2026-12-05,Offense,2,📋,Go to our best play call: Zona,"1.12 PPP on 10 uses vs our 0.80 overall · 3/6 FG
 Finished most by Collin Madson
 Small sample: only 10 uses this season
 Their base defense: 2-3 Zone on 83% of 12 tagged possessions; also 2-2-1 Press Into 2-3 (8%)
 Zona vs man-to-man: 1.12 PPP (small sample: 8 possessions)
+Our zone possessions this season: 3 possessions, 1.67 PPP; Flow 1.67 PPP (3 possessions)
 No ball-screen coverage is tagged for them yet, so how they guard it is unknown
-No coverage tagged against it yet","Our most productive play call this season (10 uses -- small sample), with Collin Madson finishing. Olivet mostly plays 2-3 Zone -- small sample, only 12 tagged possessions; we have no tagged Zona possessions against zone yet.",Data-Driven,0.32499999999999996,0.5,True,48.5
-Olivet Comets,2026-12-05,Offense,3,,Send an extra body to the offensive glass,Opponents rebound 39% of their own misses against them.,They secure only 61% of defensive boards -- our misses are live balls. Crash with a fourth man when the shot goes up from the perimeter.,Data-Driven,0.6385786802030458,1.0,True,75.5
+No coverage tagged against it yet","Our most productive play call this season, with Collin Madson finishing. Olivet mostly plays 2-3 Zone, 83% of their tagged possessions; we have no tagged Zona possessions against zone yet; against zone we have scored 1.67 PPP this season, best with Flow 1.67 PPP (3 possessions).",Data-Driven,0.32499999999999996,0.5,True,48.5
+Olivet Comets,2026-12-05,Offense,3,,Crash the offensive glass,Opponents rebound 39% of their own misses against them.,"They secure only 61% of defensive boards -- our misses are live balls. Go to the glass on every shot -- crash the boards instead of getting back, and keep the bodies there for second shots.",Data-Driven,0.6385786802030458,1.0,True,75.5
 Olivet Comets,2026-12-05,Defense,4,📊,Take away their most efficient high-volume actions,Cut: 65.5% on 29 attempts; Transition: 54.8% on 73 attempts,"Olivet scores best off these, so they are what we game plan first. CUT -- 65.5% on 29 attempts. Who: Kretschman 6 shots (3 made) -- small sample, Schipper 5 shots (3 made) -- small sample, Howard 5 shots (4 made) -- small sample. Shot mix: 70% rim, 30% mid. 7 of the 27 tagged shots were set up by a pass, most often from Schipper (4). Plan: jump to the ball on every pass and see man and ball -- no back-cuts behind ball-watchers. TRANSITION -- 54.8% on 73 attempts. Who: Richardson 19 shots (8 made), Howard 16 shots (9 made), Shenker 15 shots (8 made). Shot mix: 80% rim, 16% 3pt, 4% mid. Plan: sprint back, stop the ball first and match up second.",Data-Driven,,,True,62.5
 Olivet Comets,2026-12-05,Defense,5,📊,Funnel them into their worst high-volume looks,Hand Off: 30.0% on 20 attempts; P&R Ball Handler: 40.0% on 20 attempts,"Olivet struggles on these, so we want them taking them. HAND OFF -- 30.0% on 20 attempts. Who: Richardson 7 shots (2 made) -- small sample, Howard 5 shots (1 made) -- small sample, Schipper 3 shots (2 made) -- small sample. Shot mix: 45% 3pt, 35% mid, 20% rim. Plan: don't help off the hand off -- stay with shooters and drivers and make them keep taking it; it is a 30.0% look for them. P&R BALL HANDLER -- 40.0% on 20 attempts. Who: Shenker 6 shots (2 made) -- small sample, Howard 6 shots (2 made) -- small sample, Richardson 6 shots (3 made) -- small sample. Shot mix: 45% 3pt, 35% rim, 20% mid. Plan: don't help off the p&r ball handler -- stay with shooters and drivers and make them keep taking it; it is a 40.0% look for them.",Data-Driven,,,True,55.5
 Olivet Comets,2026-12-05,Defense,6,📊,Pressure the actions they turn it over on,P&R Ball Handler: 6 TO in 26 uses (23.1% vs 13.2% across all actions); Post-Up: 8 TO in 37 uses (21.6% vs 13.2% across all actions),"Loosest actions per use, not the most common ones -- load ball pressure and gap help onto these specifically rather than pressing everything.",Data-Driven,,,True,62.5
