@@ -12,14 +12,21 @@ Opponent,Olivet Comets,Olivet Comets,Hardin-Simmons Cowboys,Defense,On-ball defe
 UWW,Olivet Comets,Hope Flying Dutchmen,Hope Flying Dutchmen,Offense,Screener,#24 Carter Goodyke,Ball Screen,Roll,1,1,2.0,100.0
 UWW,Olivet Comets,UW-Whitewater,Hope Flying Dutchmen,Defense,Off-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,Hope Flying Dutchmen,Defense,On-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Pop,1,1,2.0,50.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Slip,1,1,1.0,50.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Slip,3,1,1.0,75.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Pop,1,1,3.0,25.0
+Banked,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Roll,1,1,2.0,33.0
+Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Pop,1,1,2.0,33.0
+Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Slip,1,1,1.0,33.0
+Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Slip,3,1,1.0,60.0
+Banked,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Pop,1,1,0.0,20.0
+Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Pop,1,1,3.0,20.0
 UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#34 Jackson Flowers,Ball Screen,Slip,2,1,0.0,100.0
 UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Pop,2,1,0.0,50.0
 UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Roll,1,1,0.0,25.0
 UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Slip,1,1,2.0,25.0
+Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Hunter Barr,Ball Screen,Pop,3,1,0.67,75.0
+Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Hunter Barr,Ball Screen,Roll,1,1,2.0,25.0
+Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Ian Reesor,Ball Screen,Roll,1,1,0.0,100.0
+Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Nate Coen,Ball Screen,Pop,1,1,2.0,50.0
+Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Nate Coen,Ball Screen,Roll,1,1,0.0,50.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#21 Brock Marino,Ball Screen,Roll,1,1,3.0,100.0
