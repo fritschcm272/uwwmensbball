@@ -1,9 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
 Olivet Comets,Their missed layup / dunk,39,"Porter Kretschman (8), Nathan Richardson (2), Alex Genuise (2)",39% offensive rebound on 44 of 44 misses (0 unpaired),False
-Olivet Comets,Their missed two-point jumper,25,"Porter Kretschman (4), Nathan Richardson (4), Alex Genuise (2)",25% offensive rebound on 76 of 78 misses (2 unpaired),False
+Olivet Comets,Their missed two-point jumper,23,"Nathan Richardson (2), Conner Schipper (1), Alex Genuise (1)",23% offensive rebound on 30 of 31 misses (1 unpaired),False
+Olivet Comets,Their missed three,26,"Porter Kretschman (3), Nathan Richardson (2), Alex Genuise (1)",26% offensive rebound on 46 of 47 misses (1 unpaired),False
 Olivet Comets,Their missed free throw,11,,11% offensive rebound on 9 of 23 misses (14 unpaired),False
 Olivet Comets,All their misses,29,"Porter Kretschman (12), Nathan Richardson (6), Alex Genuise (4)",29% offensive rebound on 129 of 145 misses (16 unpaired),False
-Olivet Comets,Opponent missed layup / dunk,62,"Conner Schipper (8), Porter Kretschman (6), Mike Okello (6)",They secure 62% of 40 opponent misses (2 unpaired),False
-Olivet Comets,Opponent missed two-point jumper,64,"Porter Kretschman (17), Conner Schipper (16), Mike Okello (9)",They secure 64% of 118 opponent misses (9 unpaired),False
+Olivet Comets,Opponent missed layup / dunk,63,"Conner Schipper (7), Porter Kretschman (6), Mike Okello (6)",They secure 63% of 38 opponent misses (2 unpaired),False
+Olivet Comets,Opponent missed two-point jumper,57,"Porter Kretschman (7), Nathan Richardson (4), Conner Schipper (4)",They secure 57% of 47 opponent misses (2 unpaired),False
+Olivet Comets,Opponent missed three,67,"Conner Schipper (13), Porter Kretschman (10), Mike Okello (6)",They secure 67% of 73 opponent misses (7 unpaired),False
 Olivet Comets,Opponent missed free throw,63,"Porter Kretschman (4), Alex Genuise (2), Conner Schipper (2)",They secure 63% of 19 opponent misses (6 unpaired),False
 Olivet Comets,All opponent misses,63,"Porter Kretschman (27), Conner Schipper (26), Mike Okello (17)",They secure 63% of 177 opponent misses (17 unpaired),False
