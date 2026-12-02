@@ -1209,6 +1209,9 @@ th.num, td.num { text-align: right; width: 2.4rem; }
 .divider .dt { font-size: 1.05rem; font-weight: 800; letter-spacing: 0.6px; }
 .divider .ds { font-size: 0.78rem; color: var(--warhawk-gray); margin-top: 2px; }
 .linkbar { font-size: 0.8rem; margin: -4px 0 10px; }
+ul.fnlist { columns: 2; column-gap: 24px; margin: 4px 0 10px 18px; padding: 0; font-size: 0.8rem; }
+ul.fnlist li { margin: 0 0 3px; break-inside: avoid; }
+@media (max-width: 640px) { ul.fnlist { columns: 1; } }
 a.applink { color: var(--warhawk-purple); font-weight: 700; text-decoration: none; white-space: nowrap; }
 a.applink:hover { text-decoration: underline; }
 .applink.off { color: var(--dim); font-weight: 600; font-style: italic; }
@@ -1618,6 +1621,15 @@ details.rosdet + .lc-lab, details.rosdet + .tier-h { margin-top: 22px; }
 .lcards.ktv-cards .lc-x.mini { font-weight: 400; color: var(--dim); }
 .lcards.ktv-cards ul.ktv-bul { margin: 4px 0 0; padding-left: 16px; font-size: 0.68rem; color: var(--dim); line-height: 1.35; }
 .lcards.ktv-cards ul.ktv-bul li { margin: 0 0 2px; }
+/* (12/2) a bullet built from a known set of plays opens them in Synergy */
+/* (12/2: "Just leave the icon to open Synergy and you can remove the link from the entire sentence") */
+a.ktvclip { display: inline-block; position: relative; width: 16px; height: 12px; margin-left: 3px; vertical-align: -1px;
+            text-decoration: none; border-radius: 3px; }
+a.ktvclip::after { content: ""; position: absolute; left: 5px; top: 2px; width: 0; height: 0;
+                   border-left: 7px solid #7b5aa6; border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; }
+a.ktvclip:hover { background: #efe8f7; }
+a.ktvclip:hover::after { border-left-color: #4b2e83; }
+@media print { a.ktvclip { display: none; } }
 .lcards.ktv-cards .lc-s.ktv-why { font-variant-numeric: normal; line-height: 1.35; margin-top: 4px; }
 /* CONFIRMED BUG (fixed 11/19: "All keys table is way too wide"). The page's own `td` rule is
    `white-space: nowrap`, which is right for a stat cell and wrong for a sentence: each key's reasoning sat on one
@@ -1636,6 +1648,7 @@ table.ktv-tbl tr.ktv-on td { background: #fffbe9; }
 /* requested 11/24: a Source column in the all-keys table (the play-call table keeps its three) */
 .pcs-ktv .pcs-h, .pcs-ktv .pcs-r > summary { grid-template-columns: 1fr 60px 130px 150px; }
 .pcs-ktv .ktv-srccol { text-align: left; white-space: nowrap; }
+.pcs-cmp .pcs-h, .pcs-cmp .pcs-r > summary { grid-template-columns: 1.3fr 60px 1.4fr 1fr 110px; }
 table.ktv-tbl .mini { color: var(--dim); font-weight: 400; }
 /* ---- the five starters across the top of a roster ---------------------------------------------- */
 .sfive { display: flex; gap: 8px; align-items: stretch; margin: 0 0 8px; }
@@ -1680,6 +1693,15 @@ details.rosdet[open] > summary { margin-bottom: 8px; }
 @media screen and (max-width: 820px) { .sfive { flex-wrap: wrap; } .sfive .sf { flex: 1 1 45%; } }
 /* ---- collapsible sections: the header bar IS the summary --------------------------------------- */
 details.secdet { margin: 0; }
+/* BRIEF_LAYOUT "levels" (12/1): level 1 line, level 3 "How we got this", our own part closed */
+p.lvl1-line { font-size: 1.05rem; font-weight: 700; line-height: 1.4; margin: 4px 0 6px; color: var(--ink, #1a1a2e); }
+details.rosdet.lvl3 > summary .rd-open { font-weight: 600; font-size: 0.72rem; color: var(--dim); }
+details.rosdet.lvl3 > summary .rd-open::before { border-left-color: var(--dim); }
+details.rosdet.lvl3 .lvl3-body { font-size: 0.72rem; color: #4a4a5a; line-height: 1.45; }
+.lcards.ktv-cards .lc-s.ktv-why1 { font-variant-numeric: normal; line-height: 1.35; margin-top: 4px; font-size: 0.8rem; color: #33334a; }
+.lcards.ktv-cards details.rosdet { margin: 8px 0 0; }
+details.rosdet.lv-uww { border: 1px solid #e0e0e0; border-radius: 12px; padding: 10px 16px; margin: 18px 0; }
+details.rosdet.lv-uww > summary .rd-open { font-size: 1rem; }
 details.secdet > summary { list-style: none; cursor: pointer; }
 details.secdet > summary::-webkit-details-marker { display: none; }
 details.secdet > summary .sect { display: flex; align-items: center; gap: 10px; }
@@ -1836,12 +1858,18 @@ def _sb_strip_mascot(name):
     # trailing word works correctly for every UW campus regardless of how many words its name has --
     # "UW-Eau Claire Blugolds" -> "UW-Eau Claire", "UW-Whitewater Warhawks" -> "UW-Whitewater", etc.
     # CONFIRMED BUG (fixed; the Ripon brief said "RIPON RED"): a two-word mascot ("Red Hawks") lost only its last word.
-    if len(words) >= 3 and " ".join(words[-2:]).lower() in _SB_TWO_WORD_MASCOTS:
+    if len(words) >= 3 and (" ".join(words[-2:]).lower() in _SB_TWO_WORD_MASCOTS
+                            or words[-2].lower() in _SB_MASCOT_FIRST_WORDS):
         return " ".join(words[:-2])
     if len(words) >= 2 and words[-1][:1].isupper():
         return " ".join(words[:-1])
     return text
 
+
+# (12/2, "Gustavus Adolphus Golden" on the Comparable opponents card) a word like these in front of the last word is
+# part of the mascot ("Golden Gusties", "Flying Dutchmen"), so both go
+_SB_MASCOT_FIRST_WORDS = {"golden", "flying", "fighting", "blue", "red", "purple", "green", "black", "big", "great",
+                          "scarlet", "crimson", "mean", "lady", "running", "screaming", "thundering", "white", "silver"}
 
 _SB_TWO_WORD_MASCOTS = {
     "red hawks", "red devils", "blue devils", "blue jays", "golden eagles", "golden bears", "golden gophers",
@@ -2142,8 +2170,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             # No app URL configured -- a numbered marker pointing at a page the reader can't reach (and
             # that isn't printed here any more) is worse than no marker at all.
             return ""
-        return (f' <sup class="fn"><a class="fnlink" href="{_sb_esc(_href)}"{_SB_NEWTAB} '
-                f'title="Why this number is what it is \u2014 opens the app">\u24d8{_n}</a></sup>')
+        # CONFIRMED CHANGE (requested 12/2): "Remove ... all [the numbered i links] from the scouting report and move
+        # it to the How this brief was created section." The note is still numbered and exported for the app; the
+        # brief now carries only an invisible marker, which the final assembly turns into one line per note in
+        # the footer, labelled with the section it was attached to (_sb_fn_list).
+        return f"<!--fn:{_n}-->"
 
     def page_break():
         add('<div class="pb"></div>')
@@ -2195,6 +2226,21 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # never wrapped in a section expander of its own, so the line a coach needs cannot be collapsed away.
     # Each headline is computed from the very data its own section is about to render, so the two cannot
     # disagree, and it prints nothing at all when that data is missing.
+    # CONFIRMED CHANGE (requested 12/1: "There are different levels of coaches ... the head coach that needs the most
+    # important information to be visible right away, and only that information visible ... the second level ... details
+    # in the collapsed sections ... a third level of coaches that want to see how everything ... is created").
+    # BRIEF_LAYOUT = "classic" (the default -- Corey's choice after seeing both, 12/1) or "levels": level 1 = one line or one card per section, level 2 = "Details" under it, level 3 =
+    # "How we got this" inside the details; our own part of the brief sits behind one closed bar. "classic" = the layout
+    # before 12/1, unchanged (the error fixes made the same day apply to both).
+    _LV = str(globals().get("BRIEF_LAYOUT", "classic")).strip().lower() == "levels"   # (12/1) Corey kept "classic"
+
+    def _lv_how(text_html, link_html=""):
+        """A level-3 'How we got this' expander."""
+        if not (text_html or link_html):
+            return ""
+        return ('<details class="rosdet lvl3"><summary><span class="rd-open">How we got this</span></summary>'
+                f'<div class="lvl3-body">{text_html}{(" " + link_html) if link_html else ""}</div></details>')
+
     def _sb_sechead(html):
         if _sb_clean(html):
             add(f'<div class="sechead">{html}</div>')
@@ -2534,7 +2580,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # =====================================================================================================
     OPP_UP = _sb_esc(str(opp_display).upper())
     _team_gp = int(them.get("games") or 0)
-    add('<div class="linkbar">' + app_link("Open this matchup in the app", page="upcoming") + "</div>")
+    # CONFIRMED CHANGE (requested 12/2): the "Open this matchup in the app" link moved to the footer's
+    # "How this brief was built" section (_sb_fn_list).
 
     # ---- shared data --------------------------------------------------------------------------------
     _notes_tbl = _sb_d("uww_scouting_notes")
@@ -2545,6 +2592,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _tiers = _tiers[_tiers["scouted_opponent"].astype(str) == str(short)]
     _pcs_all = _sb_d("uww_play_call_summary")
     _pcc_all = _sb_d("uww_play_calls")
+    # (12/2: "drop exhibition games from everything built from tagged film") -- every film table below reads this frame
+    _pcc_all = _pcc_all[~_pcc_all["exhibition"].astype(str).str.lower().isin(["true", "1"])] if "exhibition" in _pcc_all.columns else _pcc_all
     if not _pcs_all.empty and "scouted_opponent" in _pcs_all.columns:
         _pcs_all = _pcs_all[_pcs_all["scouted_opponent"].astype(str) == str(short)]
 
@@ -4414,7 +4463,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     add(f'<div class="sf-role"><span class="sf-k">{_lab}</span>'
                         + _html.replace("Role: ", "", 1) + "</div>")
             if _say:
-                add('<div class="sf-say">' + " ".join(f"{_sb_esc(x.rstrip('.'))}." for x in _say) + "</div>")
+                _say_v = _say[:1] if _LV else _say          # levels: one read on the strip, the rest are on the card below
+                add('<div class="sf-say">' + " ".join(f"{_sb_esc(x.rstrip('.'))}." for x in _say_v) + "</div>")
             # CONFIRMED CHANGE (requested 11/18): "Add the foul late and don't foul late flags to the bottom of
             # the starters cards. But only those 2 flags." So no neutral "Late foul: -" chip -- a card says
             # something here only when the call is one of the two, and nothing at all otherwise. Same source,
@@ -5050,7 +5100,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                             f'<div class="lc-n">{_sb_esc(_lu_short(_r["lineup"]))}'
                             + ('<span class="thin-ast">*</span>' if _r.get("_star") else "") + "</div>"
                             f'<div class="lc-v">{_sb_esc(_fmt(_r))}</div>'
-                            f'<div class="lc-s">{_pg(_r):.1f} Min/G \u00b7 {_sb_esc(_share)}</div>'
+                            # CONFIRMED BUG (fixed 12/1): "3.9 Min/G 3.9 Min/G" -- the value line already carries Min/G on the
+                            # minutes and +/- cards, so this line repeats it only on the PPP card.
+                            + (f'<div class="lc-s">{_pg(_r):.1f} Min/G \u00b7 {_sb_esc(_share)}</div>' if _kind == "ppp"
+                               else f'<div class="lc-s">{_sb_esc(_share)}</div>')
                             # no possession counts in the brief's visible text (requested 11/18); the
                             # 3-possession floor still decides whether a PPP is ranked on at all
                             + f'<div class="lc-s">{_r["_p"]:+.0f} +/-'
@@ -5305,7 +5358,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _o, _d = _rv("their_oreb_pct"), _rv("their_dreb_pct")
         _our_dreb_base = _rv("our_dreb_allowed_base")
         _our_oreb_base = _rv("our_oreb_base")
-        if _o is not None and int(_o["paired"]) >= _RR["min_paired"] and float(_o["value"]) >= _RR["crash_rate"]:
+        # (12/1) same matchup rule on the box-out side: 5+ points above what teams usually get against us
+        _gap1 = (float(_o["value"]) - float(_our_dreb_base["value"])) if (_o is not None and _our_dreb_base is not None) else None
+        if (_o is not None and int(_o["paired"]) >= _RR["min_paired"] and float(_o["value"]) >= _RR["crash_rate"]
+                and (_gap1 is None or _gap1 >= 5)):
             _top = _rs[_rs["metric"] == "their_oreb_player"].sort_values("count", ascending=False)
             # "Is 38% a lot?" (requested) -- compared against what we usually allow ourselves, from our own
             # season's play-by-play, not a bare percentage with nothing to judge it against.
@@ -5313,10 +5369,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _reb_bits.append(f"they grab {float(_o['value']):.0f}% of their own misses{_vs}"
                              + (f", {_sb_title(_top.iloc[0]['player'])} the most ({int(_top.iloc[0]['count'])})"
                                 if not _top.empty else ""))
-        if _d is not None and int(_d["paired"]) >= _RR["min_paired"] and float(_d["value"]) <= _RR["soft_rate"]:
-            _vs2 = (f" (we usually get {float(_our_oreb_base['value']):.0f}%)" if _our_oreb_base is not None else "")
-            _reb_bits.append(f"they secure only {float(_d['value']):.0f}% of opponents' misses{_vs2}, so our "
-                             "misses are live balls")
+        # CONFIRMED CHANGE (12/1, requested): an edge only when they give up 5+ points more offensive boards than we
+        # normally get (37% against our 36% is none), and no "our misses are live balls" -- that is advice (rule A9).
+        _gap2 = ((100 - float(_d["value"])) - float(_our_oreb_base["value"])) if (_d is not None and _our_oreb_base is not None) else None
+        if (_d is not None and int(_d["paired"]) >= _RR["min_paired"] and float(_d["value"]) <= _RR["soft_rate"]
+                and (_gap2 is None or _gap2 >= 5)):
+            _vs2 = (f" (we usually get {float(_our_oreb_base['value']):.0f}% of ours)" if _our_oreb_base is not None else "")
+            _reb_bits.append(f"teams get back {100 - float(_d['value']):.0f}% of their misses against them{_vs2}")
     if _reb_bits:
         lede.append("Rebounding: " + "; ".join(_reb_bits) + ".")
 
@@ -5458,11 +5517,31 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             # CONFIRMED CHANGE (requested 11/25, Gustavus brief): "Spread you out and drive to the rim relentlessly" belongs with
             # "Drive to the basket" -- the rim is the paint -- and the two staff keys on guarding the ball (1 on 1, handling
             # pressure) with the pressure key.
+            # CONFIRMED CHANGE (requested 12/1: "You do your best at grouping them"): the matchup keys built 12/1 get
+            # topics of their own, and free throws are no longer lumped in with rebounding. Same table as 83's ktv_topic.
             if re.search(r"drive to the (basket|rim)|\bpaint\b", h):
                 return "paint"
-            if re.search(r"rebound|box-?out|\bglass\b|free throw", h):
+            if re.search(r"rebound|box-?out|\bglass\b", h):
                 return "rebounding"
-            if re.search(r"pressure|guarding the ball|\b1 on 1\b|on[- ]ball", h):
+            if re.search(r"free[- ]throw|\bfts?\b", h):
+                return "free-throws"
+            if re.search(r"\bzone\b|shooting threes|let it fly", h):
+                return "zone"
+            if re.search(r"close out|three-point|3-point|\bthrees?\b", h):
+                return "perimeter"
+            if re.search(r"shot clock|early offense", h):
+                return "shot-clock"
+            if re.search(r"after-timeout|our timeouts|\bato\b", h):
+                return "timeouts"
+            if re.search(r"slow the game|\btempo\b|\bpace\b|transition", h):
+                return "tempo"
+            if re.search(r"inbounds", h):
+                return "inbounds"
+            if re.search(r"high-volume (actions|looks)", h):
+                return "their-actions"
+            if re.search(r"^attack .*(lineup|combo)", h):
+                return "their-lineups"
+            if re.search(r"pressure|guarding the ball|\b1 on 1\b|on[- ]ball|turnover|turn it over|take care of the ball|\bpress\b", h):
                 return "pressure"
             return None
         _grp = {}
@@ -5478,11 +5557,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         def _side(h):
             if re.search(r"attack their|weakest|handling pressure|handle .*pressure|defensive pressure|turn you over|"
                          r"beat the (press|trap)|against (their|the) (press|zone)|our best set|our best play call|our best look|"
-                         r"feature our|call our", h):
+                         r"feature our|call our|attack the |get a shot up|our timeouts|take care of the ball|handle their press|"
+                         r"get to the free|push the ball|score out of|get the ball inside|let it fly|end of halves", h):
                 return "off"          # about their defense = what WE do with the ball
             if re.search(r"goes to (the )?(most|first)|go-to|take away|funnel|their (offense|offensive)|spread you out|"
                          r"relentlessly|guarding|1 on 1|on[- ]ball defense|defensive possession|box-?out|crash|"
-                         r"stop |don.t help|help off|don.t allow|do not allow", h):
+                         r"stop |don.t help|help off|don.t allow|do not allow|defend |keep them|be ready for their|"
+                         r"slow the game|force turnovers|pressure them|close out|late in games", h):
                 return "def"          # about their offense = what WE do without it
             return None
         _split = {}
@@ -5557,10 +5638,23 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _r = _txt(df.at[_o, "reasoning"]) if "reasoning" in df.columns else ""
                 if not _r and _txt(df.at[_o, "source"]) == "Game Plan":     # (its headline carries the numbers; a bare "Opponent strength:" note adds nothing)
                     _r = re.sub(r"(?i)^opponent strength:\s*", "", _txt(df.at[_o, "headline"]))
+                # (12/2) sentence by sentence: a folded key's sentence already said by the lead ("92% of the time, Olivet
+                # plays 2-3 Zone" under "Olivet plays 2-3 Zone 92% of the time on defense") is dropped on its own
+                _keep_s = []
+                for _sn in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", _r):
+                    _sw, _snn = _words(_sn), _nums(_sn)
+                    if _sw and (len(_sw & _have_w) / len(_sw) >= 0.6 or (_snn and _snn <= _have_n and len(_sw & _have_w) >= 2)):
+                        continue
+                    _keep_s.append(_sn.strip())
+                _r = " ".join(x for x in _keep_s if x)
                 _k = re.sub(r"[^a-z0-9]+", "", _r.lower())
                 _rw, _rn = _words(_r), _nums(_r)
                 _dup = bool(_rw) and len(_rw & _have_w) / len(_rw) >= 0.5
                 _dup = _dup or (bool(_rn) and _rn <= _have_n and len(_rw & _have_w) >= 2)
+                # (12/1, rule A9) a folded line with no number in it ("Monitor three-point shooting", "Scoring/pace context")
+                # is not data -- it stays in "Also covers" but is not added to the reasoning
+                if _r and not re.search(r"\d", _r):
+                    continue
                 if _r and _k[:40] not in _have and _k not in _have and not _dup:
                     _extra.append(_r.rstrip("."))
                     _have += _k
@@ -5671,12 +5765,52 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             """(headline as a link where the app has the key, its score + source badge). link=False: plain text."""
             _h = _ktv_sentence(_sb_clean(k.get("headline")).rstrip("."))
             _ak = int(k["key_number"]) if pd.notna(k.get("key_number")) else None
-            _hh = (name_link(_h, page="upcoming", tab="keys", key=_ak)
-                   if link and _ak and str(k.get("source")) != "Game Plan" else _sb_esc(_h))
+            _hh = _sb_esc(_h)                        # (12/2) no per-key app link
             _p = pd.to_numeric(k.get("priority_score"), errors="coerce")
             _sc = (f'<span class="ktv-score" title="Priority score (0-100)">{int(round(_p))}</span>'
                    if pd.notna(_p) else "")
             return _hh, _sc + (source_badge(k.get("source")) or "")
+
+        # CONFIRMED CHANGE (requested 12/2: "When a play call is listed in the keys to victory, you should be able to click on
+        # the bullet point and open the synergy edit that shows those plays"). 83 records, for every sentence it builds from a
+        # known set of plays, the Synergy play ids behind it (uww_ktv_clip_links.csv); a bullet that matches one is a link to
+        # Synergy's video player on exactly those plays (the same editor-web playlist the Play Call Summary rows use).
+        _kcl = {}
+        try:
+            _kcl_df = _sb_d("uww_ktv_clip_links")
+            if _kcl_df is not None and not _kcl_df.empty and {"sentence", "iids"} <= set(_kcl_df.columns):
+                if "opponent" in _kcl_df.columns:
+                    _kcl_df = _kcl_df[_kcl_df["opponent"].astype(str) == str(short)]
+                for _, _kr_ in _kcl_df.iterrows():
+                    _ids_ = str(_kr_["iids"]).split()
+                    if _ids_:
+                        _kcl[re.sub(r"\s+", " ", str(_kr_["sentence"])).strip().rstrip(".!?;:").strip().lower()] = _kr_
+        except Exception as _kce:
+            print(f"  (key play links not read: {type(_kce).__name__}: {_kce})", flush=True)
+
+        def _ktv_watch(iids, title):
+            import base64 as _b64
+            import urllib.parse as _up
+            _ex = _b64.b64encode(" or ".join(f"iid eq {i}" for i in iids).encode()).decode()
+            _api = ("https://basketball.synergysportstech.com/api/possessionplaylists/statistics/37/clips?expression="
+                    + _up.quote(_ex, safe="") + "&sort=gameDate:desc&take=500")
+            return ("https://editor-web.synergysports.com/video?playlistUrl=" + _up.quote(_api, safe="")
+                    + "&title=" + _up.quote(str(title)))
+
+        def _ktv_bullet(x):
+            """One sentence of a key, escaped, with its trailing period -- a link to its plays when 83 registered them."""
+            _t = str(x).strip().rstrip(".")
+            _k = re.sub(r"\s+", " ", _t).strip().rstrip(".!?;:").strip().lower()
+            _hit = _kcl.get(_k)
+            if _hit is None:          # a sentence the staff-match step extended ("... and they are active"): its start still matches
+                _hit = next((v for kk, v in _kcl.items() if len(kk) >= 25 and _k.startswith(kk)), None)
+            if _hit is None:
+                return f"{_sb_esc(_t)}."
+            _ids = str(_hit["iids"]).split()
+            _n, _p = len(_ids), int(pd.to_numeric(_hit.get("possessions"), errors="coerce") or len(_ids))
+            _tip = (f"Opens these {_n} plays in Synergy" + (f" ({_p - _n} more {'has' if _p - _n == 1 else 'have'} no Synergy video)" if _p > _n else ""))
+            return (f'{_sb_esc(_t)}.<a class="ktvclip" href="{_sb_esc(_ktv_watch(_ids, _hit.get("title") or _t))}"{_SB_NEWTAB} '
+                    f'title="{_sb_esc(_tip)}" aria-label="{_sb_esc(_tip)}"></a>')
 
         _ktv_on_card = set()
         if _ktv_cards:
@@ -5707,14 +5841,38 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     # CONFIRMED CHANGE (requested 11/25: "Make these bullet points"): a reasoning of two or more sentences
                     # (a merged key carries several) is a bullet list, one sentence each, the "From the numbers:" lead-in
                     # dropped; one sentence stays a plain line.
-                    _kw_s = [x.strip().rstrip(".") for x in re.split(r"(?<=[.!?])\s+(?=[A-Z])",
+                    _kw_s = [x.strip().rstrip(".") for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])",
                              re.sub(r"(?i)^from the numbers:\s*", "", _kw)) if x.strip().rstrip(".")]
                     if len(_kw_s) >= 2:
-                        _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{_sb_esc(x)}.</li>" for x in _kw_s) + "</ul>")
+                        _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{_ktv_bullet(x)}</li>" for x in _kw_s) + "</ul>")
                     else:
-                        _kw_html = f'<div class="lc-s ktv-why">{_sb_esc(_kw)}.</div>' if _kw else ""
+                        _kw_html = f'<div class="lc-s ktv-why">{_ktv_bullet(_kw)}</div>' if _kw else ""
                     _kb.append(f'<div class="lc-n"{_kst}>{_kh}</div>' + _kw_html)
-                _cards_out.append(f'<div class="lc"><div class="lc-t">{_gname}</div>' + "".join(_kb) + "</div>")
+                if _LV:
+                    # level 1: the group's lead key and ONE sentence; level 2: its full reasoning and the group's other keys;
+                    # level 3: where each key comes from (evidence, source, score) and the app link.
+                    _lead = _shown.iloc[0]
+                    _lw = _ktv_sentence(_sb_clean(_lead.get("reasoning")) or _sb_clean(_lead.get("evidence")))
+                    _lw_s = [x.strip().rstrip(".") for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])",
+                             re.sub(r"(?i)^from the numbers:\s*", "", _lw)) if x.strip().rstrip(".")]
+                    _l1 = (f'<div class="lc-n">{_ktv_key_html(_lead, link=False)[0]}</div>'
+                           + (f'<div class="lc-s ktv-why1">{_sb_esc(_lw_s[0])}.</div>' if _lw_s else ""))
+                    _det = ""
+                    if len(_lw_s) > 1:
+                        _det += '<ul class="ktv-bul">' + "".join(f"<li>{_ktv_bullet(x)}</li>" for x in _lw_s[1:]) + "</ul>"
+                    _det += "".join(_kb[1:])
+                    _how = []
+                    for _, _kr in _shown.iterrows():
+                        _ev = _sb_clean(_kr.get("evidence"))
+                        _hh, _badge = _ktv_key_html(_kr, link=True)
+                        _how.append(f'<div style="margin-top:6px"><b>{_hh}</b> {_badge}'
+                                    + (f'<br>{_sb_esc(_ev).replace(chr(10), "<br>")}' if _ev else "") + "</div>")
+                    _det += _lv_how("".join(_how))
+                    _cards_out.append(f'<div class="lc"><div class="lc-t">{_gname}</div>' + _l1
+                                      + ('<details class="rosdet"><summary><span class="rd-open">Details</span></summary>'
+                                         + _det + "</details>" if _det else "") + "</div>")
+                else:
+                    _cards_out.append(f'<div class="lc"><div class="lc-t">{_gname}</div>' + "".join(_kb) + "</div>")
             if _cards_out:
                 add('<div class="lcards ktv-cards">' + "".join(_cards_out) + "</div>")
             else:
@@ -5732,8 +5890,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _reasoning = _sb_clean(k.get("reasoning")).rstrip(".")
             _source = source_badge(k.get("source"))
             # Bottom Line keys exist only in the brief, so only the app's own keys link to an entry there.
-            _head_html = (name_link(_headline, page="upcoming", tab="keys", key=_app_key)
-                          if _app_key and str(k.get("source")) != "Game Plan" else _sb_esc(_headline))
+            _head_html = _sb_esc(_headline)          # (12/2) no per-key app link
 
             # Sentence format: "N. Headline — reason."
             _sentence = f'<span class="n">{_rank}.</span> <span>{_head_html}'
@@ -5800,6 +5957,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                  else f"data behind it {'staff-written' if staff else 'default'} +{15 * conf:.0f}")
                     parts.append(f"{'an instruction' if act == 15 else 'a description'} +{act}")
                     calc = sp + 40 * imp + 15 * conf + act
+                    _sbn = pd.to_numeric(k.get("staff_bonus"), errors="coerce")
+                    if pd.notna(_sbn) and _sbn > 0:
+                        parts.append(f"noted by the coaches +{int(_sbn)}")
+                        calc += float(_sbn)
                     _mb = pd.to_numeric(k.get("merge_bonus"), errors="coerce")
                     if pd.notna(_mb) and _mb > 0:
                         parts.append(f"noticed by {int(round(_mb / max(int(globals().get('KTV_MERGE_BONUS', 4)), 1))) + 1} keys +{int(_mb)}")
@@ -5825,12 +5986,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _why_sc = _score_why(k, _psv)
                 _also_txt = ("" if str(k.get("merged_keys") or "").strip().lower() in ("", "nan")
                              else str(k.get("merged_keys")).replace(" | ", " \u00b7 "))
-                _body = ((f'<div class="mini" style="margin:2px 0 6px">{_sb_esc(_why)}.</div>' if _why else "")
+                # (12/2) each sentence built from known plays opens them in Synergy here too
+                _why_h = " ".join(_ktv_bullet(x) for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", _why) if x.strip()) if _why else ""
+                _body = ((f'<div class="mini" style="margin:2px 0 6px">{_why_h}</div>' if _why else "")
                          + f'<div class="pcs-gh"><b>Why {_sc or "this"}</b> <span class="mini">{_sb_esc(_why_sc)}</span></div>'
-                         + (f'<div class="pcs-gh"><b>Also covers</b> <span class="mini">{_sb_esc(_also_txt)}</span></div>' if _also_txt else "")
-                         # requested 11/24: the app link lives here, in the details table, and not on the cards
-                         + (f'<div class="pcs-gh"><b>App</b> {app_link("Open this key in the app", page="upcoming", tab="keys", key=int(float(_kn)))}</div>'
-                            if _kn and str(k.get("source")) != "Game Plan" else ""))
+                         + (f'<div class="pcs-gh"><b>Also covers</b> <span class="mini">{_sb_esc(_also_txt)}</span></div>' if _also_txt else ""))
+                # CONFIRMED CHANGE (requested 12/2: "I don't need a link to open individual keys to victory in the app"): the
+                # per-key "Open this key in the app" line is gone from every brief surface.
                 _ktv_rows.append(
                     f'<details class="pcs-r{" ktv-on" if _star else ""}"><summary>'
                     f'<span class="l">{_sb_esc(_hl)}'
@@ -5969,7 +6131,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _lst = []
             for _, r in _g.iterrows():
                 _lst.append({"team": _sb_strip_mascot(r["team"]), "match": r.get("match"), "alike": _sb_clean(r.get("alike")),
-                             "differs": _sb_clean(r.get("differs")), "res": _res(_sched, r["team"], _col)})
+                             "differs": _sb_clean(r.get("differs")), "res": _res(_sched, r["team"], _col),
+                             "close": _sb_clean(r.get("closest_features")), "gaps": _sb_clean(r.get("biggest_gaps")),
+                             "feat": _sb_clean(r.get("features_json"))})
             _rows[_dirn] = _lst
         if not any(_rows.values()):
             return None
@@ -6001,24 +6165,78 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _sub = f"{_opp1} points scored — allowed in those games"
         else:
             _name, _val, _sub = "Closest style matches", "", ""
-        _card = ("Comparable opponents", _sb_esc(_name), _val, _sub, _sb_esc("Closest matches by how each team plays."), _more)
+        # CONFIRMED CHANGE (requested 12/2: "Change this card to just the closest resembled opponents that we and <opp> have
+        # played and the reasons why"). One team each way -- the closest match to them that WE played, and the closest match
+        # to us that THEY played -- with the result and the stats where the two are nearly the same (84's closest_features).
+        # The record lines and the other matches stay in the detail tables.
+        def _why(t, other):
+            """'Points per 100: 106.7 vs 105.2 (Olivet Comets)' -> 'Points per 100: Gustavus Adolphus 106.7, Olivet 105.2'."""
+            _out = []
+            for x in str(t.get("close") or "").split(" | "):
+                _m = re.match(r"\s*(.+?):\s*(.+?)\s+vs\s+(.+?)\s*\((.+)\)\s*$", x)
+                if _m:
+                    _out.append(f"{_m.group(1)}: {t['team']} {_m.group(2)}, {other} {_m.group(3)}")
+                elif x.strip():
+                    _out.append(x.strip())
+            return "<br>".join(_sb_esc(x) for x in _out)
 
-        def _tbl(title, lst, who):
+        def _blk(t, lead, who_res, other):
+            if not t:
+                return ""
+            _r = " \u00b7 ".join(x["txt"] for x in t["res"]) or "not played"
+            return (f'<div class="lc-n">{_sb_esc(t["team"])}</div>'
+                    f'<div class="lc-s">{_sb_esc(lead)} \u00b7 {_sb_esc(who_res)} {_sb_esc(_r)}</div>'
+                    + (f'<div class="lc-x"><b>Why:</b><br>{_why(t, other)}</div>' if _why(t, other) else ""))
+        _t1 = _rows["like_them"][0] if _rows["like_them"] else None
+        _t2 = _rows["like_us"][0] if _rows["like_us"] else None
+        _card = ('<div class="lc"><div class="lc-t">Comparable opponents</div>'
+                 + _blk(_t1, f"Most like {_opp1}", "we went", _opp1)
+                 + ('<div style="height:10px"></div>' if _t1 and _t2 else "")
+                 + _blk(_t2, "Most like us", f"{_opp1} went", "us")
+                 + "</div>")
+
+        def _tbl(title, lst, who, other):
+            # CONFIRMED CHANGE (requested 12/2: "Allow these to be expanded to show the details of each of the categories"):
+            # each team is an expandable row (the same pcs-r rows as the All keys table); opening it lists every category,
+            # closest first, with each stat for both teams.
             if not lst:
                 return ""
-            _h = ('<div class="pc-sub">' + _sb_esc(title) + '</div><div class="card"><table class="compact"><thead><tr>'
-                  '<th style="text-align:left">Team</th><th>Match</th><th style="text-align:left">Alike in</th>'
-                  '<th style="text-align:left">Differs in</th><th style="text-align:left">' + _sb_esc(who) + "</th></tr></thead><tbody>")
+            _rws = []
             for t in lst:
                 _rt = _dot.join(x["txt"] for x in t["res"]) or "not played"
-                _h += ('<tr><td class="nm">' + _sb_esc(t["team"]) + "</td><td>" + _sb_esc(_sb_fmt(t["match"], 0)) + "</td>"
-                       '<td style="text-align:left">' + (_sb_esc(t["alike"]) or "--") + "</td>"
-                       '<td style="text-align:left">' + (_sb_esc(t["differs"]) or "--") + "</td>"
-                       '<td style="text-align:left">' + _sb_esc(_rt) + "</td></tr>")
-            return _h + "</tbody></table></div>"
+                _body = ""
+                try:
+                    _fj = __import__("json").loads(t.get("feat") or "{}")
+                except Exception:
+                    _fj = {}
+                _cats = _fj.get("categories") or {}
+                _fs = _fj.get("features") or []
+                for _c in sorted(_cats, key=_cats.get):
+                    _items = [x for x in _fs if x.get("cat") == _c]
+                    if not _items:
+                        continue
+                    _tag = ("alike" if _c in str(t["alike"]) else "differs most" if _c in str(t["differs"]) else "")
+                    _body += (f'<div class="pcs-gh"><b>{_sb_esc(_c)}</b>' + (f' <span class="mini">{_tag}</span>' if _tag else "") + "</div>"
+                              '<table class="compact" style="margin:0 0 6px"><thead><tr><th style="text-align:left">Stat</th>'
+                              f'<th>{_sb_esc(t["team"])}</th><th>{_sb_esc(other)}</th></tr></thead><tbody>'
+                              + "".join(f'<tr><td style="text-align:left">{_sb_esc(x.get("label"))}</td><td>{_sb_esc(x.get("them"))}</td>'
+                                        f'<td>{_sb_esc(x.get("target"))}</td></tr>' for x in sorted(_items, key=lambda q: q.get("gap", 0)))
+                              + "</tbody></table>")
+                if not _body:
+                    _body = '<div class="mini">No stat-by-stat detail on file for this match yet (parser_brief writes it).</div>'
+                _rws.append('<details class="pcs-r"><summary>'
+                            f'<span class="l">{_sb_esc(t["team"])}</span><span class="t1">{_sb_esc(_sb_fmt(t["match"], 0))}</span>'
+                            f'<span class="t1" style="text-align:left">{_sb_esc(t["alike"]) or "--"}</span>'
+                            f'<span class="t1" style="text-align:left">{_sb_esc(t["differs"]) or "--"}</span>'
+                            f'<span class="t1" style="text-align:left">{_sb_esc(_rt)}</span></summary>'
+                            f'<div class="pcs-b">{_body}</div></details>')
+            return ('<div class="pc-sub">' + _sb_esc(title) + '</div><div class="card pcs pcs-cmp"><div class="pcs-h">'
+                    '<span class="l">Team</span><span class="t1">Match</span><span class="t1" style="text-align:left">Alike in</span>'
+                    '<span class="t1" style="text-align:left">Differs in</span><span class="t1" style="text-align:left">'
+                    + _sb_esc(who) + "</span></div>" + "".join(_rws) + "</div>")
 
-        _det = (_tbl("Teams like " + _opp1 + " that we have played", _rows["like_them"], "Our result")
-                + _tbl("Teams like us that " + _opp1 + " has played", _rows["like_us"], _opp1 + " result")
+        _det = (_tbl("Teams like " + _opp1 + " that we have played", _rows["like_them"], "Our result", _opp1)
+                + _tbl("Teams like us that " + _opp1 + " has played", _rows["like_us"], _opp1 + " result", "Us")
                 + '<p class="mini">Match is how closely the two teams play alike, out of 100, from the style profile of each '
                   "(tempo, shot selection, offense, defense, scoring level). Results are the final scores.</p>")
         return _card, _det
@@ -6260,7 +6478,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         except Exception as _ce:
             print(f"  [brief] comparable opponents card skipped ({type(_ce).__name__}: {_ce})", flush=True)
         if _cmp:
-            _wm_cards.append(_wm_card(*_cmp[0]))
+            _wm_cards.append(_cmp[0] if isinstance(_cmp[0], str) else _wm_card(*_cmp[0]))
 
 
         section("\U0001f4ca TEAM COMPARISON" + footnote(
@@ -6300,7 +6518,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             "read the order of the rows, which is stable, before the size of any one number. Everything here "
             "comes from the box scores, the offensive roles and the film tendencies printed further down this "
             "brief, so it cannot disagree with them."))
-        _sb_sechead('<div class="lcards wm-cards">' + "".join(_wm_cards) + "</div>")
+        if _LV:
+            _v1 = (f'<b>{_sb_esc(_name_of(_top))}</b> decides it ({_ppg(_top)}): {_sb_esc(_top["real"])}.'
+                   + (f' {_who_html} {_sb_esc(_does)}.' if _who_html else ""))
+            _sb_sechead(f'<p class="lvl1-line">{_v1}</p>')
+            add('<div class="lcards wm-cards">' + "".join(_wm_cards) + "</div>")
+        else:
+            _sb_sechead('<div class="lcards wm-cards">' + "".join(_wm_cards) + "</div>")
         add('<div class="card">')
         add('<table class="wm-ff"><tr><th>What decides it</th><th>Us here</th><th>Them here</th>'
             '<th class="wm-real">In this game</th><th>PPG difference</th>'
@@ -7063,6 +7287,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             "that exact five on the floor, and \"Group\" is its position shape (3G-2B = three guards and two "
             "bigs, from roster positions). Every lineup's full strengths, weaknesses and keys are in the app.")
         _open_or_join_card()
+        if _LV:
+            add('<details class="rosdet"><summary><span class="rd-open">Their lineups</span>'
+                '<span class="rd-sub">most minutes, best +/-, best PPP and the full tables</span></summary>')
         _lu_cards("Opponent", lineups)
         add('<details class="rosdet"><summary><span class="rd-open">Full tables</span>'
             '<span class="rd-sub">every five-man unit and 3-man combo, with what they run</span>'
@@ -7076,7 +7303,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             add("".join(_combo_html))
         add('<p class="mini">' + app_link("All lineups and combos with full reads", page="upcoming",
                                           tab="personnel", section="lineups") + "</p>")
-        add("</details></div>")
+        add("</details>" + ("</details>" if _LV else "") + "</div>")
 
     # =====================================================================================================
     # HOW THEY GUARD SCREENS (requested) -- from the structured tags' defensive details ("5tl" = defender #5
@@ -7883,9 +8110,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                             _tr_.append(
                                 f'<tr><td class="t1">{_sb_esc(_no_s)}</td>'
                                 f'<td class="l">{_sb_esc(_pcs_clock(_c_.get("period"), _c_.get("time_remaining_seconds")))}</td>'
-                                f'<td class="l">{_sb_esc(str(_c_.get("player") or "").strip())}</td>'
+                                f'<td class="l">{_sb_esc(_sb_clean(_c_.get("player")).strip())}</td>'
                                 f'<td class="l">{_sb_esc(_res_s)}</td>'
-                                f'<td class="l">{_sb_esc(_pcs_sur(_c_.get("offense_lineup") or _c_.get("on_court_lineup")))}</td></tr>')
+                                # CONFIRMED BUG (fixed 12/1): a missing lineup is NaN, which is truthy, so "nan" was printed
+                                f'<td class="l">{_sb_esc(_pcs_sur(_sb_clean(_c_.get("offense_lineup")) or _sb_clean(_c_.get("on_court_lineup"))))}</td></tr>')
                         _gh.append(
                             f'<div class="pcs-g"><div class="pcs-gh"><b>vs {_name}</b> <span class="mini">{_sb_esc(_gdate)} \u00b7 '
                             f'{len(_gr)} play{"s" if len(_gr) != 1 else ""} \u00b7 {_how}</span></div>'
@@ -8682,11 +8910,16 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                        _dot("Best play call by points a possession", _who(_best), _into(_best)),
                                        _mu + ".",
                                        split=_formation_line()))
+                elif _top["_u"] < 2:
+                    # CONFIRMED BUG (fixed 12/1): "Flair 0.00 PPP (1 Poss) -- Most used" -- a call seen once is not "most used".
+                    cards.append(_card("Play calls", "None repeated yet", "",
+                                       "Every named play call has been seen once on film", "",
+                                       split=_formation_line()))
                 else:
                     cards.append(_card("Play calls", _sb_clean(_top["name"]), _poss(_top["_u"], _n(_top, "ppp")),
                                        _dot("Most used", _who(_top), _into(_top)),
-                                       (f"Nothing run more than {int(_top['_u'])} times yet, so no play call has earned a \"best\" yet."
-                                        if _top["_u"] < 3 else ""),
+                                       (f"Nothing run more than {int(_top['_u'])} time{'s' if int(_top['_u']) != 1 else ''} yet, "
+                                        "so no play call has earned a \"best\" yet." if _top["_u"] < 3 else ""),
                                        split=_formation_line()))
 
         # 3. Actions -- what they run into, and how it has gone against each coverage
@@ -8758,7 +8991,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _trtxt = ""
             if not _tr.empty and _tr["_u"].sum():
                 _trr = _n(_tr.iloc[0], "ppp")
-                _trtxt = (f"{_trr:.2f} PPP in transition ({int(_tr['_u'].sum())} Poss)" if _trr is not None
+                # (12/1) "on tagged film": the keys' transition numbers come from every shot in the play-by-play, this
+                # from the coach-tagged clips only, so the two can differ a lot early in the season.
+                _trtxt = (f"{_trr:.2f} PPP in transition on tagged film ({int(_tr['_u'].sum())} Poss)" if _trr is not None
                           else f"{int(_tr['_u'].sum())} Poss in transition")
             _bb = _bestsc.iloc[0] if len(_bestsc) else None
             cards.append(_card(
@@ -8791,10 +9026,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _up_ = _pfx[~_pfx["press_faced"].astype(bool)]
                 if len(_pd_) >= _fmin and len(_up_) >= _fmin:
                     _tp, _tu = 100 * _pd_["_to"].sum() / len(_pd_), 100 * _up_["_to"].sum() / len(_up_)
-                    _pres = f"Pressure moves {_us} turnover rate {_tp - _tu:+.1f} points ({_tu:.1f}% to {_tp:.1f}%)"
+                    _pres = (f"Pressure moves {'our' if _us == 'we' else 'their'} turnover rate {_tp - _tu:+.1f} points "
+                             f"({_tu:.1f}% to {_tp:.1f}%)")   # CONFIRMED BUG (fixed 12/1): read "Pressure moves they turnover rate"
 
             def _ranked(d, hi):
-                d = d[d["_p"].notna() & (d["_u"] >= 2)] if not d.empty else d
+                # CONFIRMED CHANGE (12/1): "RAM SCREEN 2.00 PPP (2 Poss)" headlined "What we're good at". A set, action or
+                # clock needs BRIEF_GOOD_AT_MIN_USES (5) uses to be called best or weakest.
+                d = d[d["_p"].notna() & (d["_u"] >= int(globals().get("BRIEF_GOOD_AT_MIN_USES", 5)))] if not d.empty else d
                 return d.sort_values("_p", ascending=not hi) if not d.empty else d
             _pl = calls[~calls["name"].astype(str).str.contains(r"(?i)blob|slob", regex=True, na=False)] if not calls.empty else calls
             _bs, _ws = _ranked(_pl, True), _ranked(_pl, False)
@@ -8815,8 +9053,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                    f"{_bs.iloc[0]['_p']:.2f} PPP ({int(_bs.iloc[0]['_u'])} Poss)" if len(_bs) else "",
                                    _good_sub, _good_note))
                 _w_name = (f"Press" if False else (_fr[0][0] if _fr else (_sb_clean(_ws.iloc[0]["name"]) if len(_ws) else "--")))
-                _st_sub = _dot((f"Hurt most against {_fr[-1][0]}: {_fr[-1][1]:.2f} PPP" if len(_fr) > 1 and _fr[-1][1] > _fr[0][1] else ""),
-                               _pres)
+                # CONFIRMED BUG (fixed 12/1): this said "Hurt most against <the BEST family>" (_fr[-1]), so "Zone 1.38" was both
+                # our best and our worst. The lowest family is already the card's value line; the sub keeps only pressure.
+                _st_sub = _pres
                 _st_note = _cap1(_dot(
                     ("Weakest set: " + _row(_ws.iloc[0])) if len(_ws) and (not len(_bs) or _ws.iloc[0]["name"] != _bs.iloc[0]["name"]) else "",
                     ("weakest action: " + _row(_wa.iloc[0])) if len(_wa) and (not len(_ba) or _wa.iloc[0]["name"] != _ba.iloc[0]["name"]) else "",
@@ -9847,6 +10086,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # lists them ("Tables that were empty or missing").
     add("<p>Prepared ahead of the staff's own scouting reports. Numbers will move as more film is "
         "tagged.</p>")
+    add("<!--FNLIST-->")
     # CONFIRMED CHANGE (requested 11/18: "add a part in 'How this brief was built' that shows our metric definitions").
     # Every number here is OUR definition, written from the constants the code actually uses -- the Four Factors weights
     # come straight out of _SB_FF_WEIGHTS, so this list cannot drift from the ranking it describes. Where the repo
@@ -9968,6 +10208,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     #   still untagged this season  possessions on film with no tag yet (what to tag next)
     try:
         _pcf = _sb_d("uww_play_calls")
+        _pcf = _pcf[~_pcf["exhibition"].astype(str).str.lower().isin(["true", "1"])] if "exhibition" in _pcf.columns else _pcf      # (12/2) exhibitions never count
         if not _pcf.empty and {"game_date", "game_code", "offense_team", "decode_quality"} <= set(_pcf.columns):
             if "scouted_opponent" in _pcf.columns:
                 _pcf = _pcf[_pcf["scouted_opponent"].astype(str) == str(short)]
@@ -10039,6 +10280,55 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # (the lineup blocks have no section header of their own any more -- requested -- so they ride inside the
     # roster section above them, which is itself always visible)
 
+    def _lv_cards(html):
+        """The <div class="lc"> cards inside a headline chunk, in order (balanced on <div>)."""
+        out, i = [], 0
+        while True:
+            a = html.find('<div class="lc">', i)
+            if a < 0:
+                return out
+            d, j = 0, a
+            while j < len(html):
+                if html.startswith("<div", j):
+                    d += 1
+                elif html.startswith("</div>", j):
+                    d -= 1
+                    if d == 0:
+                        j += 6
+                        break
+                j += 1
+            out.append(html[a:j])
+            i = j
+
+    def _lv_split(title, line):
+        """(level-1 headline chunk, cards moved to level 2) for the opponent's DEFENSE / OFFENSE sections."""
+        if not _LV or "WHITEWATER" in title or not ("DEFENSE" in title or "OFFENSE" in title):
+            return line, ""
+        cards = _lv_cards(line)
+        if len(cards) < 2:
+            return line, ""
+        _t = lambda c: re.sub(r"<[^>]+>", "", (re.search(r'<div class="lc-t">(.*?)</div>', c) or [None, ""])[1]).lower()  # noqa: E731
+        if "DEFENSE" in title:
+            keep = cards[:1]
+        else:
+            keep = [c for c in cards if _t(c) == "actions" or "good at" in _t(c) or "struggle" in _t(c)][:3] or cards[:3]
+        moved = [c for c in cards if c not in keep]
+        return ('<div class="sechead"><div class="lcards wm-cards">' + "".join(keep) + "</div></div>",
+                '<div class="lcards wm-cards">' + "".join(moved) + "</div>" if moved else "")
+
+    def _lv_fn(head):
+        """(header without its footnote link, level-3 block with the footnote's own text)."""
+        if not _LV:
+            return head, ""
+        m = re.search(r'<sup class="fn">.*?note=(\d+).*?</sup>', head, flags=re.S)
+        if not m:
+            return head, ""
+        n = int(m.group(1))
+        txt = footnotes[n - 1] if 0 < n <= len(footnotes) else ""
+        link = re.search(r'<a\b[^>]*>.*?</a>', m.group(0), flags=re.S)
+        _a = re.sub(r'>\s*\u24d8\d+\s*<', '>Open in the app<', link.group(0)) if link else ""
+        return head.replace(m.group(0), ""), _lv_how(_sb_esc(txt), _a)
+
     def _sb_collapse(chunks):
         """Each run of output from one section header to the next becomes a <details>. Dividers, the banner
         and the footer are left alone -- they are not sections and a reader needs them on sight."""
@@ -10059,12 +10349,20 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _body = chunks[i + 1:j]
             # a headline emitted by _sb_sechead rides with the header, and the rest goes behind one expander
             _line = _body[0] if _body and str(_body[0]).lstrip().startswith('<div class="sechead"') else None
-            if _line is not None and len(_body) > 1:
+            _head, _how3 = _lv_fn(_head)
+            if _line is not None:
+                _line, _moved = _lv_split(_title, _line)
+                if _moved or _how3:
+                    _body = [_line] + ([_moved] if _moved else []) + list(_body[1:]) + ([_how3] if _how3 else [])
+                # CONFIRMED BUG (fixed 12/1, "Defense is still closed by default"): a section whose ONLY content is its
+                # headline cards (OLIVET DEFENSE, no tables yet) fell through to the whole-section expander below. The
+                # cards always show; "Show the detail" is added only when there is something behind it.
                 out.append(_head)
                 out.append(_line)
-                out.append('<details class="rosdet"><summary><span class="rd-open">Show the detail</span>'
-                           '<span class="rd-sub">tables, reads and notes</span></summary>'
-                           + "\n".join(_body[1:]) + "</details>")
+                if len(_body) > 1:
+                    out.append('<details class="rosdet"><summary><span class="rd-open">Show the detail</span>'
+                               '<span class="rd-sub">tables, reads and notes</span></summary>'
+                               + "\n".join(_body[1:]) + "</details>")
             elif _body and re.search(r"\bDEFENSE\b", _title) and _line is None:
                 # CONFIRMED CHANGE (requested 11/30: "Olivet Defense should not be in a expandable section. It should just
                 # be open. And there should be expandable section with 'Show the details' if there is any."): the
@@ -10072,10 +10370,12 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 out.append(_head)
                 out.append('<details class="rosdet"><summary><span class="rd-open">Show the detail</span>'
                            '<span class="rd-sub">tables, reads and notes</span></summary>'
-                           + "\n".join(_body) + "</details>")
+                           + "\n".join(_body) + (_how3 or "") + "</details>")
             elif not _body or any(t in _title for t in _SB_FIXED):
                 out.append(_head)               # always visible, or a header with nothing under it
                 out.extend(_body)
+                if _how3:
+                    out.append(_how3)
             else:
                 _open = " open" if any(t in _title for t in _SB_OPEN) else ""
                 # links (footnotes, app links) never ride on the bar -- they move into the details (requested 11/29)
@@ -10083,10 +10383,89 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _head2 = re.sub(r'<sup class="fn">.*?</sup>|<a\b[^>]*>.*?</a>', "", _head, flags=re.S) if _lk else _head
                 _lkh = ('<div class="mini fn-in">' + " ".join(_lk) + "</div>") if _lk else ""
                 out.append(f'<details class="secdet"{_open}><summary>{_head2}</summary>' + _lkh
-                           + "\n".join(_body) + "</details>")
+                           + "\n".join(_body) + (_how3 or "") + "</details>")
             i = j
+        # levels: our own part of the brief (the UW-WHITEWATER divider to the footer) sits behind one closed bar --
+        # the head coach knows our team; what matters against this opponent is already in the keys.
+        if _LV:
+            _dv = next((k for k, c in enumerate(out) if isinstance(c, str) and c.lstrip().startswith('<div class="divider"')
+                        and "WHITEWATER" in re.sub(r"<[^>]+>", " ", c).upper()), None)
+            if _dv is not None:
+                _ft = next((k for k in range(_dv + 1, len(out)) if isinstance(out[k], str)
+                            and out[k].lstrip().startswith('<div class="foot"')), len(out))
+                if _ft > _dv + 1:
+                    out = (out[:_dv]
+                           + ['<details class="rosdet lv-uww"><summary><span class="rd-open">UW-Whitewater</span>'
+                              '<span class="rd-sub">our roster, lineups, offense and defense</span></summary>'
+                              + "\n".join(str(c) for c in out[_dv + 1:_ft]) + "</details>"]
+                           + out[_ft:])
         return out
 
+    def _sb_fn_list(chunks):
+        """CONFIRMED CHANGE (requested 12/2): the numbered methodology links come out of the sections and go into
+        "How this brief was built", one line per note, named after the section it belonged to, with the
+        "Open this matchup in the app" link above them. Only notes that are actually in this brief are listed
+        (ANALYSIS_MODE leaves sections out, and their notes go with them)."""
+        _txt_of = lambda h: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<!--.*?-->", "", h, flags=re.S))).strip()  # noqa: E731
+        _sect, _team, _found, _out = "", "", [], []
+        for c in chunks:
+            if not isinstance(c, str):
+                _out.append(c)
+                continue
+            _is_head = c.lstrip().startswith('<div class="sect"')
+            if c.lstrip().startswith('<div class="divider"'):
+                _team = _txt_of(re.search(r'<div class="dt">(.*?)</div>', c, flags=re.S).group(1)) \
+                    if re.search(r'<div class="dt">', c) else _team
+            if _is_head:
+                _t = re.sub(r"<!--.*?-->", "", c, flags=re.S)
+                _sect = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _t)).strip()
+                _sect = re.sub(r"^[^\w&]+", "", _sect).strip()
+            for _m in re.finditer(r"<!--fn:(\d+)-->", c):
+                _n = int(_m.group(1))
+                _lab = _sect
+                if not _is_head:
+                    # A note that rides on something other than a section header (the lineup tables' bar, the
+                    # starters strip, the team-stats strip) is named by its own lead-in ("Five-man units: ...").
+                    _lead = re.match(r"\s*([^:.]{3,40}):", footnotes[_n - 1] if 0 < _n <= len(footnotes) else "")
+                    if _lead:
+                        _lab = _lead.group(1).strip()
+                _found.append((_n, _lab, _team))
+            _out.append(re.sub(r"\s*<!--fn:\d+-->", "", c))
+        _seen, _rows = {}, []
+        def _tc(x):
+            # ALL-CAPS words read as headings ("OLIVET starters", "UW-WHITEWATER"): Title them, keep short
+            # initialisms ("UW", "ATO") as they are and the small words lower-case.
+            def _w(w):
+                if not w.isupper() or len(w) <= 3 and w.isalpha() and w not in ("THE", "AND", "FOR", "TO", "OF", "VS"):
+                    return w
+                if w.lower() in ("the", "and", "for", "to", "of", "vs", "vs."):
+                    return w.lower()
+                return "-".join(p if len(p) <= 2 and p.isalpha() else p.capitalize() for p in w.split("-"))
+            out = " ".join(_w(w) for w in str(x).split())
+            return out[:1].upper() + out[1:]
+        _lbl = [(n, (lab or re.split(r"(?<=[.:])\s", footnotes[n - 1] if 0 < n <= len(footnotes) else "", maxsplit=1)[0][:70]
+                     .rstrip(".:") or f"Note {n}"), team) for n, lab, team in _found]
+        _cnt = {}
+        for _n_, lab, _t_ in _lbl:
+            _cnt[lab.lower()] = _cnt.get(lab.lower(), 0) + 1
+        for n, lab, team in _lbl:
+            _lab = _tc(lab)
+            if _cnt[lab.lower()] > 1:                    # the same kind of note for both teams: say whose
+                if team and team.lower() not in lab.lower():
+                    _lab = f"{_lab} \u2014 {_tc(team)}"
+                else:
+                    _seen[lab] = _seen.get(lab, 0) + 1
+                    _lab = f"{_lab} ({_seen[lab]})"
+            _href = app_href(page="upcoming", tab="notes", note=n)
+            _rows.append(f'<li><a class="applink" href="{_sb_esc(_href)}"{_SB_NEWTAB}>{_sb_esc(_lab)}</a></li>'
+                         if _href else f"<li>{_sb_esc(_lab)}</li>")
+        _blk = ('<p class="linkbar">' + app_link("Open this matchup in the app", page="upcoming") + "</p>")
+        if _rows:
+            _blk += ("<p><b>How each section's numbers are built</b> (each opens its note in the app):</p>"
+                     '<ul class="fnlist">' + "".join(_rows) + "</ul>")
+        return [c.replace("<!--FNLIST-->", _blk) if isinstance(c, str) else c for c in _out]
+
+    parts = _sb_fn_list(parts)
     body = "\n".join(_sb_collapse(parts) if globals().get("BRIEF_COLLAPSE_SECTIONS", True) else parts)
     # CONFIRMED CHANGE (requested 11/18): "Create an expand all button or option somewhere." One button at the
     # top right that opens every <details> on the page -- the sections, the full-roster blocks and the

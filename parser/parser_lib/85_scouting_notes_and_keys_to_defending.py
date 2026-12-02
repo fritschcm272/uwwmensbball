@@ -326,6 +326,8 @@ try:
         # Per-player read of the decoded play-call tags (play_call/primary_action/play_location), joined onto
         # the opponent's clips in the "Play calls" cell. Loaded once, filtered per player inside the loop below.
         _pn_calls_all = _pn_load("uww_play_calls")
+        if "exhibition" in _pn_calls_all.columns:      # (12/2) exhibition film never counts
+            _pn_calls_all = _pn_calls_all[~_pn_calls_all["exhibition"].astype(str).str.lower().isin(["true", "1"])]
         _pn_calls_ok = (not _pn_calls_all.empty
                         and {"side", "scouted_opponent", "offense_team", "player", "play_call",
                              "decode_quality", "points"}.issubset(_pn_calls_all.columns))

@@ -1,10 +1,2 @@
 url,label,error,failed_at
 https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f68dc8154c5675505f18412f3%2ffullgamevideo%2fclips,Occidental Tigers,StopIteration: ,2026-10-10T11:05:26
-https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6aa4d15c802ef46f8304b3f2%2ffullgamevideo%2fclips,Hardin-Simmons Cowboys,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator(""table"") to be visible
-",2026-11-28T20:07:31
-https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2e9c5676e45fb3fa628b%2ffullgamevideo%2fclips,Gustavus Adolphus Golden Gusties,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator(""table"") to be visible
-",2026-11-28T20:09:11

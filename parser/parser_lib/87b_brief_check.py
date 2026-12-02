@@ -82,6 +82,9 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
             add("problem", "empty section", f'"{title}" has nothing under it')
     want = ("ROSTER",) if analysis else ("KEYS TO VICTORY", "ROSTER")
     for w in want:
+        # (12/1) the roster has had no section header since 11/22 -- the starters strip is what marks it
+        if w == "ROSTER" and 'class="sfive"' in body:
+            continue
         if not any(w in t.upper() for t in titles):
             add("problem", "missing section", f"no {w} section in the brief")
     if short and _bc_text(str(short)).split()[0].lower() not in text.lower():
@@ -128,6 +131,13 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
                      re.finditer(r'<div class="lc-t">Key[^<]*((?:(?!<div class="lc\b").)*?)</div>'
                                  r'<div class="lc-n">(?:<a [^>]*>)?(.*?)(?:</a>)?</div>', body, flags=re.S)
                      if _not_gp(m.group(1))]
+        if not shown:
+            # (12/1) the 11/19 cards group keys by Offense / Defense / Personnel: every key headline is an lc-n inside them
+            _kc = re.search(r'<div class="lcards ktv-cards">(.*?)<details class="rosdet"><summary><span class="rd-open">All ',
+                            body, flags=re.S) or re.search(r'<div class="lcards ktv-cards">(.*)', body, flags=re.S)
+            if _kc:
+                shown = [_bc_text(x) for x in re.findall(r'<div class="lc-n"[^>]*>(?:<a [^>]*>)?(.*?)(?:</a>)?</div>',
+                                                         _kc.group(1).split('class="foot"')[0], flags=re.S)]
         if not shown:
             add("problem", "keys", "no Keys to Victory are printed")
         else:

@@ -34,6 +34,7 @@
 # -- the feature spec, the weights, the scaling, the ranking, the confidence -- is copied verbatim.
 
 import math as _sm_math
+import json
 
 _SM_OUT = "uww_style_matchups"
 
@@ -305,6 +306,20 @@ def _sm_card_fields(rank_row, profiles, target_row, target_label):
         gaps.append((abs(float(a) - float(b)) / (abs(float(a)) + 1e-6), key, label, a, b))
     gap_lines = [f"{label}: {_sm_format_feature(key, b)} vs {_sm_format_feature(key, a)} ({target_label})"
                  for _, key, label, a, b in sorted(gaps, reverse=True)[:2]]
+    # CONFIRMED CHANGE (12/2, the brief's Comparable Opponents card: "the reasons why"): the three heaviest-weighted
+    # features where the two teams are CLOSEST, with both numbers -- what actually makes them alike.
+    _close = sorted(gaps, key=lambda g: (g[0], -_SM_WEIGHTS.get(g[1], 0)))[:3]
+    close_lines = [f"{label}: {_sm_format_feature(key, b)} vs {_sm_format_feature(key, a)} ({target_label})"
+                   for _, key, label, a, b in _close]
+    _sm_card_fields.closest = " | ".join(close_lines)
+    # (12/2, "Allow these to be expanded to show the details of each of the categories") every scored feature, by category,
+    # with both teams' numbers and how close the category is -- the brief's Comparable opponents rows open to it
+    _cat_of = {k: c for k, _, c, _ in _SM_FEATURE_SPEC}
+    _sm_card_fields.features = json.dumps(
+        {"categories": {c: round(float(v), 3) for c, v in cats.items()},
+         "features": [{"cat": _cat_of.get(key, ""), "label": label, "them": _sm_format_feature(key, b),
+                       "target": _sm_format_feature(key, a), "gap": round(float(g), 3)}
+                      for g, key, label, a, b in gaps]})
     return ", ".join(alike), ", ".join(differs), " | ".join(gap_lines)
 
 
@@ -326,6 +341,8 @@ def _sm_add(direction, rank, name, rank_row, profiles, target_row, target_label,
         "alike": alike,
         "differs": differs,
         "biggest_gaps": gaps,
+        "closest_features": getattr(_sm_card_fields, "closest", ""),
+        "features_json": getattr(_sm_card_fields, "features", ""),
         "meetings": " | ".join(meetings),
         # Repeated on every row of a direction rather than kept in a second table: one row is enough to
         # render the panel, and a summary that can go missing when a row is filtered out is worse.

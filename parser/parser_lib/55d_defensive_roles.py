@@ -41,6 +41,8 @@ def _dr_tag_actions():
     out = []
     if not isinstance(pc, pd.DataFrame) or pc.empty or "coverage_detail" not in pc.columns:
         return out
+    if "exhibition" in pc.columns:          # (12/2) exhibition film never counts
+        pc = pc[~pc["exhibition"].astype(str).str.lower().isin(["true", "1"])]
     _nums_by_game = {}
     for _, r in pc[pc["coverage_detail"].astype(str).str.contains("def #", na=False)].iterrows():
         team = r.get("defense_team")

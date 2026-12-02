@@ -27,6 +27,7 @@ import pandas as pd
 import numpy as np
 
 _TR_FIELDS = [("situation", "Situation"), ("formation", "Formation"), ("play_call", "Play call"),
+              ("play_call_sub", "Play call subcategory"),      # (12/2) requested: "Twins" + "Left", "Ram" + "15"
               ("primary_action", "Main action"), ("defense", "Defense"), ("press", "Press"),
               ("ball_screen_coverage", "Ball-screen coverage"), ("offball_coverage", "Off-ball coverage"),
               ("screener", "Screener"), ("screen_defender", "Screen defender")]

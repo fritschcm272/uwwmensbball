@@ -262,6 +262,10 @@ def _pm_core_fingerprint(nb, upto):
 # learns from the coach checks each run -- referee / team colors, player look -- still run; they are part of applying.)
 def _pm_apply_options(G):
     o = G.get("_PM_OPTIONS") or {}
+    # CONFIRMED CHANGE (requested 12/1: "Put the BRIEF_LAYOUT in the parser_brief notebook"): "levels" = the three-level
+    # brief, "classic" = the layout before 12/1. Set in parser_brief's first cell; parser_nb's own value (if any) otherwise.
+    if o.get("BRIEF_LAYOUT"):
+        G["BRIEF_LAYOUT"] = str(o["BRIEF_LAYOUT"]).strip().lower()
     if o.get("TRAIN_MODELS") is False:
         G["TAG_MODEL_RETRAIN"] = False
         G["JERSEY_TRAIN_NOW"] = False

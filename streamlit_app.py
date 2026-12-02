@@ -4716,6 +4716,15 @@ def render_data_driven_player_notes(short_opponent, player_name) -> None:
             st.markdown("**Keys to Defending:**  \n" + "  \n".join(f"\u25aa {k}" for k in keys))
 
 
+def _no_exhibitions(df):
+    """CONFIRMED CHANGE (requested 12/2: "drop exhibition games from everything built from tagged film"): the parser flags
+    exhibition clips in uww_play_calls.csv ("exhibition"); every view built from film leaves them out. Film Tagging keeps
+    them."""
+    if isinstance(df, pd.DataFrame) and not df.empty and "exhibition" in df.columns:
+        return df[~df["exhibition"].astype(str).str.lower().isin(["true", "1"])]
+    return df
+
+
 def render_play_call_section(side: str, short_opponent: str, title: str, intro: str) -> None:
     """Play-call breakdown for one side, from the parser's uww_play_call_summary.csv (built from uww_plays.csv /
     opponent_plays.csv). Real data -- never a sample box."""
@@ -4729,7 +4738,7 @@ def render_play_call_section(side: str, short_opponent: str, title: str, intro: 
         sm = sm[sm["possession_side"].astype(str) != "Defense"]
     if sm.empty:
         return
-    clips = load_table("uww_play_calls")
+    clips = _no_exhibitions(load_table("uww_play_calls"))
     if not clips.empty:
         clips = clips[(clips["side"] == side) & (clips["scouted_opponent"].astype(str) == str(short_opponent))]
         if side == "Opponent":
@@ -8914,7 +8923,7 @@ def render_play_diagrams():
                    "screenshot of the diagram...) -- every scouting brief shows the team's diagrams in a collapsed "
                    "\"Play diagrams\" section after the next parser run.")
     _pv_render()
-    pc = load_table("uww_play_calls")
+    pc = _no_exhibitions(load_table("uww_play_calls"))
     if pc.empty or "play_call" not in pc.columns or "offense_team" not in pc.columns:
         st.info("No tagged play calls yet.")
         return

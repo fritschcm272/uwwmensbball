@@ -309,6 +309,19 @@ def build_team_schedule_from_html(html, source_label):
             print(f"  {team_name}: left out {int(_exh.sum())} exhibition game(s) (no D-III record on FastScout): "
                   + ", ".join(f"{d} {o}" for d, o in zip(team_schedule.loc[_exh, "date"], team_schedule.loc[_exh, "opponent"])),
                   flush=True)
+            # CONFIRMED CHANGE (requested 12/2: "drop exhibition games from everything built from tagged film"). The games
+            # dropped here are remembered in inputs/_exhibition_games.csv (accumulated across runs and teams), so the
+            # play-call tables, the keys and the brief can leave the same games' FILM out too (47 _pl_exhibition_mask).
+            try:
+                _exf = os.path.join(INPUT_DIR, "_exhibition_games.csv")
+                _new = pd.DataFrame({"team": str(team_name),
+                                     "opponent": team_schedule.loc[_exh, "opponent"].astype(str).str.strip(),
+                                     "game_date": pd.to_datetime(team_schedule.loc[_exh, "_parsed_date"], errors="coerce").dt.strftime("%Y-%m-%d")})
+                _old = pd.read_csv(_exf) if os.path.exists(_exf) else pd.DataFrame(columns=_new.columns)
+                pd.concat([_old, _new], ignore_index=True).drop_duplicates(["team", "opponent", "game_date"]) \
+                    .to_csv(_exf, index=False)
+            except Exception as _exe:
+                print(f"  (exhibition list not saved: {type(_exe).__name__}: {_exe})", flush=True)
             team_schedule = team_schedule[~_exh].reset_index(drop=True)
     team_schedule = team_schedule.drop(columns=["_parsed_date", "_rec"], errors="ignore")
 

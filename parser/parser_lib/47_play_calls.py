@@ -1707,7 +1707,7 @@ def _pl_apply_app_tags(out):
         out["skipped"] = False
     norm = lambda x: re.sub(r"[^a-z0-9#]+", "", str(x).lower())
     blank = lambda v: v is None or (isinstance(v, float) and pd.isna(v)) or str(v).strip() in ("", "None", "nan")
-    col_of = {"situation": "play_situation", "formation": "play_formation", "play_call": "play_set",
+    col_of = {"situation": "play_situation", "formation": "play_formation", "play_call": "play_set", "play_call_sub": "play_call_sub",
               "primary_action": "primary_action", "defense": "defense_formation", "press": "defense_press_formation"}
     vocab = {f: {} for f in col_of}
     for f, c in col_of.items():
@@ -1756,6 +1756,7 @@ def _pl_apply_app_tags(out):
         if not untagged:
             # a coach-Titled clip: only fields the app answer actually changes
             cur = {"situation": r.get("play_situation"), "formation": r.get("play_formation"), "play_call": r.get("play_set"),
+                   "play_call_sub": r.get("play_call_sub"),
                    "primary_action": r.get("primary_action"), "defense": r.get("defense_formation"),
                    "press": r.get("defense_press_formation") if r.get("defense_press") in (True, "True", "true") else "None"}
             use = {f: v for f, v in use.items() if f not in cur or norm(cur[f]) != norm(v)}
@@ -1770,6 +1771,8 @@ def _pl_apply_app_tags(out):
             put("play_formation", use["formation"])
         if "play_call" in use:
             put("play_set", use["play_call"])
+        if "play_call_sub" in use:            # (12/2) Play Call Subcategory from Film Tagging
+            put("play_call_sub", use["play_call_sub"])
         if "primary_action" in use:
             put("primary_action", use["primary_action"])
             if blank(out.at[idx, "play_actions"]):
@@ -3761,6 +3764,11 @@ PLAY_CALL_COLS = [
     # skipped was offered again: the 11/18 11:39 run built a 196-clip batch for 2026-11-06 Thiel@UWPlatteville, a
     # game a coach had skipped WHOLE at 11:11, and the 14 single-clip skips were being re-offered too.
     "skipped",
+    # (12/2) a clip from an exhibition game (non-D-III opponent, see _pl_exhibition_mask): kept for Film Tagging,
+    # left out of every table built from film
+    "exhibition",
+    # (12/2) Play Call Subcategory -- "Twins" + "Left", "Ram" + "15" -- from Film Tagging or play_call_remap.csv
+    "play_call_sub",
 ]
 _pl_frames = []
 for _f in (_pl_uww, _pl_opp, _pl_other):
@@ -4441,7 +4449,54 @@ play_calls = play_calls[play_calls["side"] != "Other"].reset_index(drop=True)
 # screen coverage, ball-screen defense, coach notes, passing -- uses THIS season's clips only. play_calls itself keeps
 # every season (Film Tagging, tracking and the models still use last season's film). BRIEF_THIS_SEASON_ONLY = False
 # brings last season's clips back into the tables.
+_PL_EXH = {}
+
+
+def _pl_exhibition_list():
+    """inputs/_exhibition_games.csv (02 writes it) + EXHIBITION_GAMES from the notebook -> [(date, [words])]."""
+    if "l" in _PL_EXH:
+        return _PL_EXH["l"]
+    out = []
+    try:
+        p_ = os.path.join(INPUT_DIR, "_exhibition_games.csv")
+        if os.path.exists(p_):
+            for _, r in pd.read_csv(p_).iterrows():
+                out.append((str(r["game_date"])[:10], [str(r["team"]), str(r["opponent"])]))
+    except Exception as e_:
+        print(f"  (exhibition list not read: {type(e_).__name__}: {e_})", flush=True)
+    _PL_EXH["l"] = out
+    return out
+
+
+def _pl_exhibition_mask(df):
+    """True for a clip of an exhibition game: same date, and the non-D-III opponent named in the clip's teams / game code.
+    Matched on the opponent's first distinctive word ("Saginaw", "Milwaukee"), since Synergy, FastScout and the game
+    code spell teams differently."""
+    m = pd.Series(False, index=df.index)
+    lst = _pl_exhibition_list()
+    if not lst or df.empty or "game_date" not in df.columns:
+        return m
+    _skip = {"university", "college", "state", "the", "of", "saint", "st", "univ"}
+    _txt = pd.Series("", index=df.index)
+    for c in ("offense_team", "defense_team", "game_code", "team"):
+        if c in df.columns:
+            _txt = _txt + " " + df[c].astype(str).str.lower()
+    _gd = pd.to_datetime(df["game_date"], errors="coerce").dt.strftime("%Y-%m-%d")
+    for d_, (team, opp) in lst:
+        w = next((x for x in re.findall(r"[a-z]+", opp.lower()) if len(x) >= 4 and x not in _skip), None)
+        if w:
+            m |= (_gd == d_) & _txt.str.contains(w, regex=False)
+    return m
+
+
 def season_play_calls(df):
+    # CONFIRMED CHANGE (requested 12/2: "drop exhibition games from everything built from tagged film"): exhibition clips
+    # leave every table built from film here, whatever the season setting (Film Tagging keeps them: 47 restores the full
+    # play_calls after the summaries, and the CSV keeps every clip with its "exhibition" flag).
+    if isinstance(df, pd.DataFrame) and not df.empty:
+        _ex = df["exhibition"].astype(str).str.lower().isin(["true", "1"]) if "exhibition" in df.columns else _pl_exhibition_mask(df)
+        if _ex.any():
+            df = df[~_ex].reset_index(drop=True)
     if not globals().get("BRIEF_THIS_SEASON_ONLY", True) or not globals().get("LAST_SEASON") or not isinstance(df, pd.DataFrame) \
             or df.empty or "game_date" not in df.columns:
         return df
@@ -4641,16 +4696,46 @@ def _pl_apply_remap(df):
             _form_lc.setdefault(_pl_name_key(_v), _v)
     _keys = df["play_call"].map(lambda v: _pl_name_key(v) if isinstance(v, str) and v.strip() else None)
     _teams = df["offense_team"].astype(str).str.lower() if "offense_team" in df.columns else None
+    # CONFIRMED CHANGE (requested 12/2: "I want to add a Play Call Subcategory option to our play calls and film tagging. Here is
+    # how I want our stuff grouped"). Two optional columns: "Play Call Subcategory" (written to play_call_sub when the clip has
+    # none yet -- a subcategory a coach picked in Film Tagging wins) and "Actions" (comma-separated; added to play_actions in
+    # our own vocabulary -- "Downscreen Action" = Down Screen, "Reject Screen" = Reject, "Ballscreen" = Ball Screen -- and the
+    # first one becomes the Main action when the clip has none). A row with a Team is applied before the rows for every team.
+    _xtra = {c: (_t[c] if c in _t.columns else pd.Series("", index=_t.index)) for c in ("Play Call Subcategory", "Actions")}
+    _avocab = {}
+    if "play_actions" in df.columns:
+        for _v in df["play_actions"].dropna().astype(str):
+            for _a in re.split(r"\s*\|\s*", _v):
+                _a = _a.strip()
+                _ak = re.sub(r"[^a-z]", "", _a.lower())
+                # the capitalized spelling wins ("Cobra" over "cobra")
+                if _a and (_ak not in _avocab or (_avocab[_ak][:1].islower() and _a[:1].isupper())):
+                    _avocab[_ak] = _a
+    for _ab, (_an, _w) in (globals().get("_PT_EXTRA_ACTIONS") or {}).items():
+        _avocab.setdefault(re.sub(r"[^a-z]", "", str(_an).lower()), str(_an))
+
+    def _act_canon(a):
+        k = re.sub(r"[^a-z]", "", str(a).lower())
+        for k2 in (k, re.sub(r"action$", "", k), re.sub(r"(screen)?action$", "", k), re.sub(r"screen$", "", k)):
+            if k2 and k2 in _avocab:
+                return _avocab[k2]
+        return str(a).strip()
+    _extra_of = {}
     _rules, _seen = [], {}
-    for _, _r in _t.iterrows():
+    _t = _t.assign(_team_first=[0 if ("Team" in _t.columns and str(x).strip()) else 1 for x in (_t["Team"] if "Team" in _t.columns else [""] * len(_t))])
+    _t = _t.sort_values("_team_first", kind="stable")
+    for _ri, _r in _t.iterrows():
         _cur = str(_r["Current Play Call"]).strip()
         if not _cur:
             continue
+        _sub = str(_xtra["Play Call Subcategory"].get(_ri, "")).strip()
+        _acts_ = [_act_canon(a) for a in re.split(r"\s*,\s*", str(_xtra["Actions"].get(_ri, ""))) if a.strip()]
         _tm = str(_r["Team"]).strip().lower() if "Team" in _t.columns else ""
         _k = (_pl_name_key(_cur), _tm)
         if _k in _seen and _seen[_k] != tuple(str(_r[c]).strip() for c in _need[1:]):
             print(f"  !! Play-call remap: '{_cur}' is listed twice with different answers -- the later row wins", flush=True)
         _seen[_k] = tuple(str(_r[c]).strip() for c in _need[1:])
+        _extra_of[_k] = (_sub, _acts_)
         _rules.append((_k[0], _tm, _cur, _seen[_k]))
     _done = df["play_call"].isna() & False                         # clips already changed (one pass)
     _hit_n, _by = 0, {}
@@ -4658,13 +4743,33 @@ def _pl_apply_remap(df):
     for _k, _tm, _cur, (_sit, _form, _call) in {(a, b): (a, b, c, d) for a, b, c, d in _rules}.values():
         _m = (_keys == _k) & ~_done
         if _tm and _teams is not None:
-            _m = _m & _teams.str.contains(re.escape(_tm), na=False)
+            # (12/2) a team is matched on its longest word, so "UW-Whitewater" also finds "Wisconsin-(Whitewater) Warhawks"
+            _tw = max(re.findall(r"[a-z]+", _tm) or [_tm], key=len)
+            _m = _m & _teams.str.contains(re.escape(_tw), na=False)
         if not _m.any():
             continue
         _done = _done | _m
         _hit_n += int(_m.sum())
         _by[_cur] = int(_m.sum())
         df.loc[_m, "play_call_as_tagged"] = _snap_call[_m]
+        _sub, _acts_ = _extra_of.get((_k, _tm), ("", []))
+        if _sub:
+            if "play_call_sub" not in df.columns:
+                df["play_call_sub"] = None
+            _bl = _m & df["play_call_sub"].map(lambda v: not (isinstance(v, str) and v.strip()))
+            df.loc[_bl, "play_call_sub"] = _sub
+        if _acts_:
+            for _c in ("play_actions", "primary_action"):
+                if _c not in df.columns:
+                    df[_c] = None
+            for _ix in df.index[_m]:
+                _have = [a for a in re.split(r"\s*\|\s*", str(df.at[_ix, "play_actions"] or "")) if a.strip() and a.lower() != "nan"]
+                _hk = {re.sub(r"[^a-z]", "", a.lower()) for a in _have}
+                _have += [a for a in _acts_ if re.sub(r"[^a-z]", "", a.lower()) not in _hk]
+                df.at[_ix, "play_actions"] = " | ".join(_have) or None
+                _pa = df.at[_ix, "primary_action"]
+                if not (isinstance(_pa, str) and _pa.strip() and _pa.lower() != "nan"):
+                    df.at[_ix, "primary_action"] = _acts_[0]
         if _call:
             _base = _call.split(" - ")[0].strip()
             for _c in ("play_call", "play_call_detail", "play_set", "play_call_base"):
@@ -4692,6 +4797,20 @@ def _pl_apply_remap(df):
 
 
 play_calls = _pl_apply_remap(play_calls)
+# (12/2) the Play Call Subcategory makes the detail level: "Twins" + "Left" -> play_call_detail "Twins Left", so the brief's and
+# the app's play-call-detail tables split a call by its subcategory while the play-call level keeps them together
+if "play_call_sub" in play_calls.columns and "play_call" in play_calls.columns:
+    _psub = play_calls["play_call_sub"].map(lambda v: str(v).strip() if isinstance(v, str) and v.strip() and v.lower() != "nan" else None)
+    _pm = _psub.notna() & play_calls["play_call"].notna()
+    if _pm.any():
+        play_calls.loc[_pm, "play_call_detail"] = play_calls.loc[_pm, "play_call"].astype(str) + " " + _psub[_pm]
+        print(f"  Play Call Subcategory: {int(_pm.sum())} clip(s) -- "
+              + ", ".join(f"{k} ({v})" for k, v in play_calls.loc[_pm, "play_call_detail"].value_counts().head(8).items()), flush=True)
+play_calls["exhibition"] = _pl_exhibition_mask(play_calls)
+if play_calls["exhibition"].any():
+    print(f"  Exhibition film left out of every play-call table: {int(play_calls['exhibition'].sum())} clip(s) from "
+          + ", ".join(sorted(play_calls.loc[play_calls["exhibition"], "game_code"].astype(str).unique()))
+          + " (kept for Film Tagging)", flush=True)
 _pc_all_seasons = play_calls
 play_calls = season_play_calls(play_calls)
 if len(play_calls) != len(_pc_all_seasons):

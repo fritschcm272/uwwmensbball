@@ -206,6 +206,7 @@ def _val_draw(img_path, boxes, header_lines, out_path, scale=1.6, grid=None):
 
 
 _TR_FIELDS = [("situation", "Situation"), ("formation", "Formation"), ("play_call", "Play call"),
+              ("play_call_sub", "Play call subcategory"),      # (12/2) requested: "Twins" + "Left", "Ram" + "15"
               ("primary_action", "Main action"), ("defense", "Defense"), ("press", "Press"),
               ("ball_screen_coverage", "Ball-screen coverage"), ("offball_coverage", "Off-ball coverage"),
               ("screener", "Screener"), ("screen_defender", "Screen defender")]
@@ -280,6 +281,8 @@ def _tr_vocab():
     srcs = [d for d in (globals().get("play_calls"), globals().get("play_calls_other"))
             if isinstance(d, pd.DataFrame) and not d.empty]
     for src in srcs:
+        if "play_call_sub" in src.columns:          # (12/2) the subcategories already in use (Film Tagging + play_call_remap.csv)
+            add("play_call_sub", src["play_call_sub"].dropna())
         for f in vals:
             for c in (f"coach_{f}", f"pred_{f}"):
                 if c in src.columns:
@@ -1789,6 +1792,22 @@ def _tag_refresh_people(pkg, g, gd, gc):
     except Exception:
         _gn = {}
     n = n_auto = 0
+    # (12/2) a field added since the batch was built (Play call subcategory) is put into each play, after its play call, and
+    # its answer list into the batch -- saves are keyed by field NAME, so nothing saved before changes meaning
+    _fl = dict(_TR_FIELDS)
+    _voc = _pr_vocab_now() if "_pr_vocab_now" in globals() else {}
+    _added = 0
+    for pl in doc.get("plays", []):
+        _have = [f.get("field") for f in pl.get("fields", [])]
+        if "play_call_sub" not in _have and "play_call" in _have:
+            pl["fields"].insert(_have.index("play_call") + 1,
+                                {"field": "play_call_sub", "label": _fl.get("play_call_sub", "Play call subcategory"),
+                                 "coach": None, "auto": None, "conf": None, "sure": False, "same": None, "note": ""})
+            _added += 1
+    if isinstance(doc.get("vocab"), dict) and "play_call_sub" in _voc:
+        doc["vocab"]["play_call_sub"] = _voc["play_call_sub"]
+    if _added:
+        n += 1
     rosters = _tag_rosters(g)
     _have_pred = any(c.startswith("pred_") for c in g.columns)
     for pl in doc.get("plays", []):

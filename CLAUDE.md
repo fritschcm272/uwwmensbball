@@ -11,6 +11,12 @@ section. Before writing or changing one, check it against this list; when Corey 
 his words, with the date) in the same turn, not only in a dated entry further down. If a rule is broken by existing
 code, fix the code and say so. The dated entries below are the history; this is the law.
 
+### 0. Generalize -- never hard-code the example (12/2: "Please make sure that you are generalizing all of the things we are
+talking about instead of hard coding them specifically to the examples I'm giving")
+Corey's examples are Olivet's, but every rule must work for ANY opponent, any defense, any staff note, any player. Never key
+code on a team, player, defense name or word from his example ("zone", "active", "Olivet", "TRANSITION"); write the general
+rule, then test it on made-up cases for other opponents as well as on the real one.
+
 ### A. Keys to Victory
 1. **A key must be game-plannable.** Say who does it, how it scores or fails (rim / three / mid, who feeds it), why
    it works or fails against THIS opponent (their base defense, ball-screen coverage), and what we do about it.
@@ -25,6 +31,91 @@ code, fix the code and say so. The dated entries below are the history; this is 
 7. **Key wording is an instruction in plain words** ("Don't allow them to drive to the basket"), not a description
    ("What they go to most: ..."). (11/30)
 8. **Offense keys must say what has worked against the defense they actually play** (zone or man). (12/1)
+
+9. **No coaching advice from the parser** (12/1: "I need you to stop putting in things like this second bullet point. I don't
+   want to make recommendations to the coaches unless we have put stuff into the BRIEF RULES. Instead, I want it to include
+   more bullet points related to the data that we have available related to how we have done previously in this aspect").
+   A key's HEADLINE may be an instruction (A7); its REASONING is data only: the opponent's numbers, then how WE have done
+   in that aspect -- overall, by lineup, by play call, by shot type, by player. No "Plan:", "make someone else beat us",
+   "get them on the floor", "hunt it", "sprint back..." unless that exact advice is written in section E below. Staff-
+   written keys are the coaches' own words and are left as written.
+
+10. **Every data key is measured against OUR OWN normal** (12/1: "Are we sure that them securing only 63% of defensive
+   boards is a bad thing since we get 36% of our own misses?" ... "do something similar for all keys to victory that are
+   created through data ... factored into the calculation for ranking"). Their number is compared with what we usually
+   get / allow, the reasoning says both ("Teams get back 37% against Olivet; we get back 36% against everyone -- about
+   the same"), and the key's IMPACT (its "edge size" in the priority score) comes from that gap. A gap under
+   `_KTV_MATCHUP_GAP` (5 points) is "about the same" and ranks low. Any NEW data key must do the same.
+
+11. **A big gap counts, even on a small sample** (12/1: "NO. 1.60 PPP on 10 possessions against their 0.80 average is a
+   HUGE gap and needs to be HIGHER on the ranking"). Gaps are measured on the raw numbers -- do NOT pull small samples
+   toward normal (`KTV_MU_SHRINK` = 0; the shrink code stays, off). A situation that only happens a few times a game
+   (after timeouts, inbounds, transition as a situation) reaches full confidence at `_KTV_MU_SITUATION_FULL` = 10
+   possessions, not 30. Headlines like "Be ready for...", "Late in games:", "End of halves:" count as instructions.
+
+12. **Offensive keys name what works best inside them** (12/2: "All of these and other offensive keys to victory need to
+   include if there are certain related play calls, actions or players that are statistically better than others"). For
+   the slice of our offense a key is about, list the play calls, actions and finishers that beat that slice's own average
+   (`_ktv_best_within` for clips, PPP, 3+ possessions and 0.15+ above; `_ktv_best_shots` for play-by-play shots, FG%, 3+
+   attempts and 10+ points above). Inbounds calls stay out of non-inbounds keys; putbacks are not an action. Any NEW
+   offensive key must add these lines.
+
+13. **Context numbers only when they differ** (12/2: "(40% of their shots are threes) needs to be shown [only if] that is
+   statistically different than what we do"). A side-by-side number that is there only for comparison (share of threes,
+   pace, rates) is printed only when the two sides differ by `_KTV_MATCHUP_GAP` (5 points) or more.
+
+14. **A sentence about known plays links to them** (12/2: "When a play call is listed in the keys to victory, you should
+   be able to click on the bullet point and open the synergy edit that shows those plays"). Any sentence a key builds
+   from a set of possessions (a play call, an action, a finisher, a situation slice) is wrapped in
+   `_ktv_link(sentence, rows, title)` with the SAME rows its number came from. 83 writes them to
+   `uww_ktv_clip_links.csv`; 87 `_ktv_bullet` turns a matching bullet (cards and the all-keys table) into a link to
+   Synergy's video player on those plays (editor-web playlist of `iid eq N`), the tooltip saying how many plays have no
+   Synergy video. A new generator that names a play call must register its sentence the same way.
+   The link is ONLY a small purple play icon after the sentence; the sentence itself is plain text (12/2).
+   Film matchup keys (`_ktv_mu_add`) link automatically: `_ppp` remembers the possessions behind each "X.XX PPP (N Poss)"
+   and `_ktv_link_ppp` registers every sentence that quotes one (12/2: after-timeout, shot-clock, transition, press keys).
+   Play-by-play rows (shots) link too: `_ktv_iids` maps them to their matched clips (`_ktv_shot_clips`: game date +
+   pbp_event_order + the shooting team on offense) -- 12/2, "Attack their weakest look".
+
+15. **Both sides must point the same way, or the key is not written** (12/2: "The top 2 bullet points are in conflict" --
+   "Get a shot up before late in the shot clock": Olivet allows 0.43 PPP late vs 0.71 overall, but we score 0.85 late vs
+   0.77 overall). `_ktv_mu_add` refuses a key when our gap is below 0 (our side below its own floor counts as 0 and does
+   not block). Keys that list several items (efficient / funnel actions, turnover actions) drop any item whose "against
+   us" number points the other way, and are not written if none is left. The log prints
+   "(key not built -- the two sides disagree: ...)". Never write a bullet that argues against its own headline.
+   **Exception -- their number alone is a big deal** (12/2: "the delta between 0.43 PPP Allowed in late shot clock
+   situations and the .71 PPP Allowed Overall is still a very big deal. But it should be more related to how good they are
+   at locking down the opponents when the opponent uses the full shot clock"). When their gap is `_KTV_MU_THEIR_STRONG`
+   (10 points = 0.20 PPP) or more, the key is written about THEM from the generator's `alone=` reasoning: their number
+   first ("Olivet holds teams to 0.43 PPP (28 Poss) when they use the full shot clock, against 0.71 overall"), then how
+   often we end up in that spot ("We get to the late clock on 25% of our possessions"), then what scores best for us
+   outside it. Our contrary number goes to the evidence only.
+   The "how often" line is said in the direction the headline asks for and set beside the other side's opponents
+   (12/2: "we are trying to stay out of the late clock ... talk about how often we stay out of the late clock and compare
+   that to Olivet's previous opponents"): "We get a shot up before the late clock on 75% of our possessions, against 89%
+   for Olivet's opponents." Scored on their gap alone. Every film matchup key
+   (situations, shot clock, press) has an `alone=` version; a new one must too.
+
+16. **A key says WHY the instruction helps, from the data** (12/2: "This first bullet point doesn't state why it would be
+   beneficial to play at a lower possession game"). A bare difference ("they play at 76, we play at 70") is only the
+   premise; the bullets after it must show the payoff. For pace: each team's record and margin in its faster half of
+   games against its slower half (4+ games), and the faster team's transition PPP against its overall. Each reason is
+   printed only when it points the same way as the headline (A15).
+
+17. **Team Comparison stats back the keys** (12/2: "the 'Assists 9.8 -- 15.8 (5.9)' is a good indicator that they have
+   'Opponent strength: Offensive Ball Movement (unselfish)'"). 83 computes the same per-game team stats as the Team
+   Comparison strip (87 `_sb_team_line`) and adds one to every key on its topic (`_TS_SPEC`: assists -> ball movement,
+   rebounds -> rebounding, 3P% -> perimeter, turnovers / steals -> pressure, blocks -> paint / zone) when the teams differ
+   by 10%+ of the larger number (`KTV_TEAM_STAT_MIN_REL`) and it points the key's way (A15). On a staff Team Strength it is
+   the first bullet and becomes the key's measured edge. "Olivet averages 5.9 more assists a game (15.8) than we do."
+
+18. **Lineup keys say how to exploit them / why to use ours** (12/2: "These need additional information as bullet points as to
+   how to best exploit their lineups and why we should use our lineups"). `_ktv_lineup_bullets(players, us, label)` adds, from
+   tagged film with every one of those players on the floor: what the unit scores and allows against its team's average
+   (only when it favours us by `KTV_LINEUP_MIN_GAP_PPP` 0.05+, rule A15), the actions that score best against THEIR unit, and
+   the play calls / actions / players that score best with OUR unit. Used by "Attack <their> combo", "Counter with", "Feature
+   the". The late-game foul list adds how often each named player is on the floor in the last 5 minutes of close games and
+   who ends their possessions then -- only when their clutch film is tagged (`game_situation` "Clutch...").
 
 ### B. Layout and wording of the brief
 1. The five-card rows (Keys to Victory, offense sections, lineups, Team Comparison) are always visible; everything
@@ -42,11 +133,37 @@ code, fix the code and say so. The dated entries below are the history; this is 
 7. **Team Comparison has four cards**: biggest of four factors, what we do better, what they do better, comparable opponents. Their
    previous games and the full comparable-opponent tables live in its "Show the detail" (not under the opponent's divider). (12/1)
 
+8. **Layout: CLASSIC is the standard** (12/1: "I actually like the old layout much better, so I will be sticking with the
+   classic layout"). The three-level layout below stays available as `BRIEF_LAYOUT = "levels"` but is NOT the default; do
+   not move sections behind expanders or cut level-1 content on the strength of it. For reference --
+   **Three levels of coaches** (12/1). Level 1 (head coach): only the most important thing in each section is visible
+   -- one line or one card. Level 2 (assistants): the supporting detail sits under it, behind "Details" / "Show the
+   detail". Level 3: how it was built -- a "How we got this" expander inside the details (evidence, source, method,
+   app link). Our own sections sit behind one closed "UW-Whitewater" bar. Any new section or card must fit this:
+   decide what is level 1 and push everything else down. `BRIEF_LAYOUT = "classic"` (parser_brief's first cell) brings back the pre-12/1 layout.
+
+10. **No per-key app links** (12/2: "I don't need a link to open individual keys to victory in the app"). Keys in the cards
+   and the all-keys table are plain text; only the section-level "All N keys" link stays.
+
+9. **No app links in the body of the brief** (12/2: "Remove the 'Open this matchup...' link and all [the numbered i links]
+   from the scouting report and move it to the How this brief was created section"). `footnote()` returns an invisible
+   `<!--fn:N-->` marker; `_sb_fn_list` (87, final assembly) strips them and lists every note at `<!--FNLIST-->` in the
+   footer's "How this brief was built", named after its section, with "Open this matchup in the app" above the list.
+   Player-name links and play-diagram links are content and stay where they are. Never add a new ⓘ or app link to a
+   section header -- give it a `footnote()` and it lands in the footer list.
+
 ### C. Data rules
 1. Never use `is_sample` rows as evidence. Tables built from tagged clips use this season only.
+   In 83, filter any `uww_play_calls` read with `_ktv_this_season` (12/2: the "Attack the 2-3 Zone with Flow" key rested
+   on 3 possessions from 11/15/2025).
 2. Never change a coach's saved answer or an existing Film Tagging batch.
 3. A statement about a sample says what it rests on; thin film is said once in the evidence, not repeated.
 4. **Exhibitions never count anywhere** -- no stat, record, box score, style match, key or brief. (12/1)
+   Tagged film too (12/2: "drop exhibition games from everything built from tagged film"): 02 writes every exhibition it
+   drops to `inputs/_exhibition_games.csv`; 47 flags their clips (`exhibition` column in uww_play_calls.csv, matched on
+   date + the opponent's first distinctive word) and `season_play_calls` drops them from every play-call / offense table.
+   83 (`_ktv_this_season`), 85, 87 (`_pcc_all`, footer), 55d and the app (`_no_exhibitions`: play-call sections, play
+   diagrams) leave them out. Film Tagging keeps them. Any NEW reader of uww_play_calls must drop `exhibition` rows.
 
 ### D. Writing style (add to this as Corey states it)
 1. Short, plain sentences a coach can read at a glance; the instruction first, the reason second.
@@ -54,10 +171,20 @@ code, fix the code and say so. The dated entries below are the history; this is 
 3. Say what to DO ("Crash the offensive glass"), not what the data shows.
 4. **Say frequencies the way a coach says them:** "83% of the time, Olivet plays 2-3 Zone", not "Olivet mostly plays
    2-3 Zone, 83% of their tagged possessions". Percentage first, then who does what. (12/1)
-5. No filler hedges and no analyst jargon (no "regression", "sample", "efficiency"). PPP is fine; coaches know it.
+5. **Comparisons say the gap first, then the number, then what it is compared with** (12/2): "McEwen shoots 16% better
+   (65%) than our team average inside the arc", "Madson scores 0.36 PPP more (1.24) than our average early in the shot
+   clock", "Castillo turns it over 6% less (9%) than our average" -- NOT "Our best inside the arc: McEwen 65% (13 of 20),
+   against 49.4% for the team". One player / play call / action per sentence (each becomes its own bullet).
+6. **The headline's premise is the FIRST bullet** (12/2): when a key's headline rests on a fact about the opponent, that
+   fact leads, with the staff's own words when the scouting report names it -- "Olivet plays 2-3 Zone 92% of the time on
+   defense and they are very active" -- then the numbers that support it. No "(scouting report: ...)" tag after it (12/2).
+7. No filler hedges and no analyst jargon (no "regression", "sample", "efficiency"). PPP is fine; coaches know it.
+8. **One fact per sentence; never join two statements with ";"** (12/2: "Flow has scored 1.67 PPP against zone; Zona,
+   our best call overall, hasn't been run against it yet. These should be 2 different bullet points"). The brief makes a
+   bullet of each sentence, so two subjects = two sentences.
 
 ### E. Coaching philosophy (Corey: fill in; nothing here yet beyond what he has already said)
-- Rebounding: we crash the offensive glass rather than get back and hold the perimeter. (12/1)
+- (none yet -- section E is empty until Corey writes a philosophy here; 12/1: the rebounding advice line was removed at his request)
 - (Add: how we want to defend ball screens, pace, shot selection, pressing, how we use the bench, what we want
   every key to emphasize. Keys should lean toward these when the data allows.)
 
@@ -3411,3 +3538,217 @@ row is never dropped (preseason briefs). Overrides: `EXHIBITION_GAMES` forces a 
 Saginaw Valley (11/20), Ripon loses Milwaukee (11/8), UW-Stout loses North Dakota St. EXH (11/23); Hope and the others lose
 nothing. No Film Tagging batch or tagged clip exists for any of those games. Last season's archived tables (data_2025-26)
 are not rebuilt by this.
+
+## 2026-12-01 -- a section with only headline cards is never collapsed
+CONFIRMED BUG (fixed; "Defense is still closed by default"). 87 `_sb_collapse`: OLIVET DEFENSE had its cards and nothing else, so the "cards + Show the detail" branch (which needed 2+ chunks) was skipped and the whole section went into a closed expander. Now any section with headline cards prints header + cards open, and adds "Show the detail" only when there is more under them. Applies to every section with cards, not only defense.
+
+## 2026-12-01 -- three-level brief (BRIEF_LAYOUT), plus the fixes from the Olivet review
+CONFIRMED CHANGE (requested: "build all of the things you recommended ... I want to be able to go back to the old version").
+**Going back:** `BRIEF_LAYOUT = "classic"` in parser_brief's first cell (passed through run_parser options; 00 `_pm_apply_options`) restores the old layout; the error fixes below stay in both.
+Full undo: the 83 / 87 / 87b files from before today are in `parser/Claude outputs/_before_levels_20261201/`.
+Layout (87, all behind `_LV`):
+- Keys: each group card = lead key + one sentence; "Details" = the rest of its reasoning and the group's other keys;
+  "How we got this" = each key's evidence, score, source and app link.
+- Team Comparison: one sentence ("<factor> decides it (PPG): ... <player> is the one to take away"); the four cards and
+  tables are in the detail.
+- Starter strip: one read per starter. Their lineup cards + tables go behind "Their lineups".
+- Opponent DEFENSE keeps its first card at level 1; opponent OFFENSE keeps Actions / What they're good at / What they
+  struggle with; the other cards move to the top of the detail (`_lv_split`, `_lv_cards`).
+- Section footnotes (the ⓘN links) become a "How we got this" block with the note's own text (`_lv_fn`).
+- Everything from the UW-WHITEWATER divider to the footer is one closed "UW-Whitewater" bar.
+Test build on a copy of data/ (Olivet): ~400 words visible vs ~2,700 classic; 87b check 0 problems.
+Previews: `parser/Claude outputs/preview_Olivet_NEW_levels.html` and `preview_Olivet_OLD_classic.html`.
+Fixes (both layouts):
+- 83: no "small sample" in any key's reasoning (the drive key, efficient-actions key, and the < 3 games note -- that
+  note now goes to the evidence as "Built on N games of data"). "Olivet Comets's" -> `_ktv_nm` ("Olivet's").
+  Counter-lineup key needs our five to have KTV_COUNTER_MIN_LINEUP_MINUTES (8) against comparable units (was 2:
+  "+96.0 per 40"; now "+14.1" for a different five) and KTV_COUNTER_MIN_MINUTES (20) in all. Best-play-call key: when
+  our best call has never been run against their base defense, the key is "Attack the <defense> with <call that has
+  worked against it>" ("Attack the 2-3 Zone with Flow").
+- 87: lineup cards no longer print Min/G twice; "What we're good at / struggle with" need BRIEF_GOOD_AT_MIN_USES (5)
+  uses (RAM SCREEN on 2 was a headline) and no longer call the BEST defense family "hurt most against"; "Pressure
+  moves our/their turnover rate"; a play call seen once is not "Most used" ("None repeated yet"); "1 time" plural;
+  tempo card says "in transition on tagged film" (the keys use every shot); "nan" in the play-call clip tables.
+- 87b: keys check reads the grouped KTV cards; roster check accepts the starters strip (both were false alarms).
+
+## 2026-12-01 -- classic layout kept
+Corey compared the two and chose the classic layout. `BRIEF_LAYOUT = "classic"` in parser_brief's first cell (he set it),
+and 87's default is "classic" too (parser_analysis and any run without the option). The "levels" code stays, unused. The
+error fixes from the Olivet review apply to the classic brief.
+
+## 2026-12-01 -- keys show our own record, not advice (rule A9)
+CONFIRMED CHANGE (requested). 83:
+- "Crash the offensive glass": their DREB% then `_ktv_glass_lines` from our own play-by-play: our OREB% this season,
+  by shot type, best / lowest five (12+ misses), by play call (6+ misses), our top offensive rebounders. "Finish every
+  defensive possession with a box-out": their OREB% and top crasher, then the same lines for OUR defensive glass.
+  `rebound_pairs(..., extra=(...))` now carries fields of the miss (uww_lineup, play_call, player); default unchanged.
+- Efficient / funnel action keys: no "Plan:" and no "so we..." lead; each action now ends with how opponents have
+  shot on that action AGAINST US this season (`_act_vs_us`, 5+ attempts).
+- Turnover-actions key: reasoning = the numbers (section 30's advice sentence is no longer used).
+- Removed: "-- hunt it", "take away the X and make someone else beat us" (now "It has scored X PPP against their Y
+  overall"), "get them on the floor together" (now the trio's on/off number).
+- CONFIRMED BUG (fixed): `_reb_shot_kind` compared shot_type to "3" as text; the CSV gives 3.0, so every missed three
+  was counted as a two-point jumper in all rebounding numbers (keys, 86 game plan, rebound tables).
+
+## 2026-12-01 -- data keys ranked by the matchup, not the opponent's number alone (rule A10)
+CONFIRMED CHANGE (requested). 83: helpers `_ktv_clip`, `_ktv_chain_type`, `_ktv_vs_us` (opponents' shots / turnovers
+AGAINST US by Synergy play type, cached), `_KTV_MATCHUP_GAP` = 5.
+- Crash the offensive glass: impact = (their offensive boards allowed - ours normally) / 20; reasoning opens "Teams get
+  back 37% of their misses against Olivet; we get back 36% of ours against everyone -- about the same". Olivet: 75 -> 51.1.
+  Box-out key: same against what teams usually get against us.
+- Take away / funnel actions: impact from their gap on each action AND how we defend that action vs our normal; each
+  action says "Against us this season: X% on N attempts (we allow Y% on all shots)".
+- Pressure the turnover actions: their TO rate vs their norm + our forced TO rate on that action vs our norm.
+- Attack their weakest look: their defense on it vs their defense overall + how we shoot it vs our normal (Olivet cuts:
+  48% vs 36%; we shoot 64% vs 41% -> top key, 90).
+- What they go to most / drive key: their FG% on it vs their overall + what we allow on it vs what we allow overall.
+- Left as they were (already relative to a baseline): best play call / zone call (vs our own PPP), feature our best
+  look, lineup and trio keys (net ratings), go-to play call (volume). Staff keys untouched.
+- 87 bottom-line "Rebounding:" sentence: only with a 5+ point gap, and no "our misses are live balls".
+Note: the KTV group cards show the top keys of each group whatever their score, so a low key can still sit last on its card.
+
+## 2026-12-01 -- matchup keys (83 section L)
+CONFIRMED CHANGE (requested: "Build all 7 of these keys and any additional ones that could show up higher after tagging more
+film or for another opponent. I will work on grouping these after there are lot of them built out."). New block "L. Matchup
+keys" before `rebound_summary` in 83, helper `_ktv_mu_add` (impact = 0.15 + (their gap + our gap) / 40, confidence = n / 30;
+a key is written only when their side favours it and the two together do). Tagged film is THIS SEASON only (from Aug 1 of
+SEASON). Floors: `_KTV_MU_MIN_CLIPS` = 5 tagged possessions, `_KTV_MU_MIN_GAMES` = 2 box-score games. For a situation key, our
+side below its floor is shown but counts 0 in the score.
+Keys (each works for any opponent; which appear depends on the data):
+- Situations, both ends: "Get a good look out of our timeouts" / "Be ready for their after-timeout plays"; "Score out of
+  baseline (sideline) inbounds" / "Defend their baseline (sideline) inbounds plays"; "Push the ball in transition".
+- Shot clock: "Get a shot up early in the shot clock" / "Keep them out of early offense"; "Get a shot up before late in the
+  shot clock" / "Defend the end of the shot clock".
+- Press: "Pressure them full court" / "Handle their press".
+- Box scores: "Slow the game down" (pace gap + our transition defense on film); "Get the ball inside before shooting threes
+  [against the zone]" or "Let it fly from three" (points per two vs per three, us and teams vs them); "Get to the free-throw
+  line" / "Keep them off the free-throw line"; "Force turnovers" / "Take care of the ball"; "Close out on <shooters> at the
+  three-point line" (10+ 3PA, 8+ points over their team).
+- Late game: "Late in games: foul X; don't foul Y" (uww_late_game_foul_list); "End of halves: attack X" (two-for-one table,
+  only players who foul more than their rotation).
+Olivet test (copy of data/): Slow the game down 80.1, Close out on Richardson and Schipper 79.0, Get the ball inside ... zone
+76.5, Be ready for their after-timeout plays 73.0, Defend the end of the shot clock 71.1, Get a shot up before late 65.1,
+Late-game fouling 64.6, Get a shot up early 64.1, Keep them off the line 58.8, End of halves 49.2. Not built for Olivet (their
+side doesn't favour it): baseline / sideline inbounds offense (Olivet allows 0.67 PPP on 6 BLOB, under their 0.71), the press
+keys (we have not pressed on tagged film this season), free throws / turnovers on offense.
+Not grouped yet -- Corey will group them once many are built. Expect overlap with older keys (transition is also in "Take away
+their most efficient high-volume actions"; the three-point and inside keys touch "Shot quality" in Team Comparison).
+
+## 2026-12-01 -- keys grouped (topics shared by 83 and 87)
+CONFIRMED CHANGE (requested: "You do your best at grouping them"). One topic table in two places -- 87 `_ktv_merge_related._topic`
+(folds a group into its best key, "Also covers") and 83 `ktv_topic` (one key per topic on the brief, now topic|side so an
+offense key and a defense key on the same subject never knock each other off): paint, rebounding, free-throws (no longer
+inside rebounding), zone (attacking their zone, inside vs three), perimeter (close outs), shot-clock, timeouts, tempo
+(pace / transition), inbounds, their-actions (efficient + funnel), their-lineups, pressure (turnovers, press). Side cues for
+the new headlines added to 87 `_side`; offense and defense keys still never merge.
+A folded line with no number in it ("Monitor three-point shooting", "Scoring/pace context") stays in "Also covers" but is no
+longer added to the lead key's reasoning (rule A9).
+Olivet test: 8 keys folded, 21 left. Cards -- Offense: Attack their weakest look (cuts) 90; Get the ball inside before
+shooting threes against the zone 84 (+ Attack the 2-3 Zone with Flow, Opponent strength: Active 2-3 Zone Defense); Get a shot
+up before late in the shot clock 69 (+ early). Defense: Slow the game down 88 (+ Opponent strength: TRANSITION); Close out on
+Richardson and Schipper 83; Take away their go-to play call 78. Personnel: Attack the Hardy / Richardson / Kretschman combo 77
+(+ the worst five); Counter with ... 71; Late-game fouling 65.
+
+## 2026-12-01 -- small samples pulled toward normal before scoring (rule A11)
+CONFIRMED CHANGE (requested). 83 `_ktv_shr(v, n, base)` = (v*n + base*15)/(n+15), defined before section A. Used by every
+matchup key (situations, shot clock, press, transition in "Slow the game down", close-out shooters and late-game FT% with
+20 attempts), "Attack their weakest look", "What they go to most / drive", and the efficient / funnel actions' against-us
+numbers. Olivet: after-timeout 73 -> 54.9 (off the brief), close out 79 -> 67, cuts 90 -> 75.5, end of shot clock 71 -> 65,
+late-game fouling 65 -> 54.7. Brief (classic) builds, 87b no problems.
+
+## 2026-12-01 (evening) -- the small-sample pull reversed (rule A11 rewritten)
+Corey: "NO. 1.60 PPP on 10 possessions against their 0.80 average is a HUGE gap and needs to be HIGHER". The question before
+("Do you really think this should be valued where it is?") meant TOO LOW; I misread it as too high. Reverted: `_KTV_MU_SHRINK`
+0 (KTV_MU_SHRINK in parser_nb to turn it back on), the close-out and late-foul gaps raw again. Added: situation keys full
+confidence at 10 possessions (`_KTV_MU_SITUATION_FULL`, `full_n` in `_ktv_mu_add`), and "be ready", "late in games", "end of
+halves", "let it fly", "score", "handle", "don't allow" as instruction words. Olivet: after-timeout plays 90 (tied first),
+close out 79, late-game fouling 71.6, drive key 74.9. Lesson: when Corey asks "should this be valued where it is?", ask which
+way before changing anything.
+
+## 2026-12-02 -- offensive keys name the calls / actions / players that work best (rule A12)
+CONFIRMED CHANGE (requested). 83 helpers before section A: `_ktv_our_clips` (our offense, this season, cached),
+`_ktv_best_within`, `_ktv_best_shots`. Added to: Attack their weakest look (our shots on that look), Attack the <defense>
+with <call> (our clips against that defense), every offensive situation key (after timeouts, inbounds, transition), both
+offensive shot-clock keys (early: what scores best early; late: what scores best BEFORE the late clock), Handle their
+press, Get the ball inside (our best two-point shooters, 15+ attempts, 5+ points over the team; plus our clips against a
+zone), Get to the free-throw line (who draws the most, per 100 shots), Take care of the ball (calls / players with the
+fewest turnovers, 8+ possessions). Crash the offensive glass already had lineups / play calls / rebounders.
+Known: our play_call column keeps Synergy-style titles ("Motion - Zoom", "Motion-ds-rhino"), so a raw title can appear.
+
+## 2026-12-02 -- coach-noted credit on the key score
+CONFIRMED CHANGE (requested: "We need to add additional credit to the score when it is noted in the coach's team strength or
+keys to victory"). 83: new column `staff_bonus` (in _KTV_COLS and ktv_priority, score capped at 100). A computed key whose
+ktv_topic (ignoring side) matches a staff item's topic gets KTV_STAFF_MATCH_BONUS (10) per kind of staff item that names it
+-- Team Strengths, Keys to Victory (Coach Notes count as Keys to Victory) -- and its evidence gains "Noted by the coaches:
+...". New topic "ball-movement" (ball movement / unselfish / passing / assists) so a future passing key can match the staff's
+strength. 87 "Why" line names it: "noted by the coaches +10". Olivet: Slow the game down 80.1 -> 90.1 (TRANSITION!!!), Get
+the ball inside ... zone 76.5 -> 86.5 and Attack the 2-3 Zone with Flow 55.5 -> 65.5 (Active 2-3 Zone Defense). This sits on
+top of the brief's merge bonus (+4 per key folded in), so a strength folded into its data key counts twice, on purpose.
+Olivet's report has no staff Keys to Victory yet (empty on FastScout), so only Team Strengths matched.
+
+## 2026-12-02 -- Comparable opponents card: one team each way, and why
+CONFIRMED CHANGE (requested: "Change this card to just the closest resembled opponents that we and Olivet have played and the
+reasons why"). 84 `_sm_card_fields` also stores `closest_features` (the three stats where the two teams are closest, both
+numbers) in uww_style_matchups.csv. 87 `_cmp_opps`: the card is the closest team to them that WE played (with our result) and
+the closest team to us that THEY played (with their result), each with "Why:" lines as "Points per 100: Gustavus Adolphus
+106.7, Olivet 105.2". The record / averages / the other matches stay in the detail tables. `_sb_strip_mascot` now drops a
+two-word mascot whose first word is a colour or adjective (`_SB_MASCOT_FIRST_WORDS`: "Golden Gusties" -> Gustavus Adolphus).
+84 runs in parser_brief, so one parser_brief run fills the new column.
+
+## 2026-12-02 -- comparable-opponent rows expand to every category
+CONFIRMED CHANGE (requested: "Allow these to be expanded to show the details of each of the categories"). 84 writes
+`features_json` on each uww_style_matchups row (category closeness + every scored stat with both teams' numbers). 87 `_tbl`
+in `_cmp_opps`: each team is an expandable pcs-r row (class pcs-cmp); opening it lists the categories closest first, tagged
+"alike" / "differs most", each with a small Stat | <team> | <opponent or Us> table. A category with no data (Personnel, when
+heights / scouting shares are missing) is left out. 84 runs in parser_brief, so one parser_brief run fills it.
+
+## 2026-12-02 -- share-of-threes shown only when it differs (rule A13)
+"Get the ball inside before shooting threes": the "(N% of their / our shots are threes)" parentheticals print only when the
+two shares differ by 5+ points. Olivet: 40% vs 42% -> left out.
+
+## 2026-12-02 -- wording: gap-first comparisons, premise first (rules D5, D6)
+CONFIRMED CHANGE (requested). 83: `_ktv_best_within` / `_ktv_best_shots` now write one sentence per name, best first, at most
+4 / 3 ("<name> scores N PPP more (v) than our average <situation>", "<name> shoots N% better (v%) than our average on it");
+our Synergy titles print as "Motion (Zoom)" / "Motion (ds, rhino)". Inside-the-arc, free-throw and turnover lines use the
+same pattern. The zone version of "Get the ball inside..." opens with "<opp> plays <defense> N% of the time on defense", plus
+"and they are very active (scouting report: ...)" when a Team Strength names their zone (any strength naming a zone is
+quoted; "very active" only when it says active). 87: reasoning splits into bullets before a sentence that starts with a
+number too, and a folded key's sentences are checked one by one against the lead's (60% word overlap) so a repeated fact
+("92% of the time, Olivet plays 2-3 Zone") is dropped.
+
+## 2026-12-02 -- generalized the premise and the staff-strength wording (rule 0)
+CONFIRMED CHANGE (requested: "make sure that you are generalizing ... instead of hard coding them"). 83, before section A:
+`_ktv_base_defense()` / `_ktv_base_def_sentence()` ("<opp> plays <defense> N% of the time on defense", either stored text
+format, any defense) used by every key that rests on their defense (the inside key -- now " against the zone" OR " against
+man-to-man" from `_ktv_def_family()` -- and "Attack the <defense> with <call>"), replacing two different wordings and a
+zone-only check. `_ktv_strength_clause(strength, first_sentence, topic_words, whole)` folds ANY matched Team Strength into ANY
+matched key's first sentence: one describing word left after removing the topic's own words (`_KTV_TOPIC_WORDS`) and filler
+-> "and they are <word>" ("very" when the staff note has "!"); otherwise "and the coaches list <strength> as a strength";
+nothing when the key already says it; its own sentence when the first sentence also talks about us. The old zone+"active"
+special case is gone. Tested on six strengths (Olivet's two and four made up: Aggressive Man-to-Man Pressure!!, Offensive
+Rebounding, 1-3-1 Zone, Deep physical rotation). Olivet now reads "...92% of the time on defense and they are active" (no
+"very": the staff note "Active 2-3 Zone Defense" has no emphasis) and "Slow the game down" gains "The coaches list
+transition as a strength."
+
+
+## 2026-12-02 -- Play Call Subcategory (Film Tagging + play_call_remap.csv)
+
+Requested: "I want to add a Play Call Subcategory option to our play calls and film tagging. Here is how I want our stuff
+grouped" (a table: Current Play Call -> Situation / Formation / Play Call / Play Call Subcategory / Actions).
+- **Column** `play_call_sub` in uww_play_calls.csv (in PLAY_CALL_COLS). The detail level carries it:
+  `play_call_detail` = "<Play Call> <Subcategory>" ("Twins Left", "Ram 15"), so play-call tables keep "Twins" together and
+  the detail tables split it.
+- **Film Tagging**: a "Play call subcategory" field right after Play call (`_TR_FIELDS` in 55c and 55b). Its answer list is
+  every subcategory in use. Open batches get the field added by `_tag_refresh_people` (saves are keyed by field NAME, so
+  nothing saved changes meaning). 47 `_pl_apply_app_tags` writes the answer to `play_call_sub`.
+- **play_call_remap.csv** gained optional columns `Play Call Subcategory` and `Actions` (comma-separated, put into our
+  action vocabulary: "Downscreen Action" = Down Screen, "Reject Screen" = Reject, "Ballscreen" = Ball Screen; added to
+  play_actions, the first becomes the Main action when the clip has none) and uses `Team`. Rows with a Team apply before the
+  all-teams rows; a team matches on its longest word ("UW-Whitewater" finds "Wisconsin-(Whitewater) Warhawks"). A
+  subcategory a coach picked in Film Tagging is never overwritten by the file.
+- Corey's 37 rows are in with Team = UW-Whitewater. Choices made for him (tell him / he can edit the file):
+  "Snap 30" / "Snap 10" -> Snap + 30 / 10 (same pattern as his "Ram 15" and "53 Ram"); "RAM SCREEN" keeps Formation "Ram"
+  as he wrote it; his blank "Ripon Motion #" row was left out. Calls in our film not in his table are unchanged: Panther,
+  5 Out (and 5 Out Down Screen / DHO / Flare / Ball Screen / Zoom / Curl), Secondary, Set, P2, P4, 23, DHO,
+  Motion-DS-Cobra-Punch, the BLOB / SLOB calls.
+
