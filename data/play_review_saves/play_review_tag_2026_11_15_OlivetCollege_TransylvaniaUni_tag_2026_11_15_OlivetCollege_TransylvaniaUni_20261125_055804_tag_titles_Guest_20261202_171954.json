@@ -1,0 +1,159 @@
+{
+ "game": "2026-11-15|OlivetCollege@TransylvaniaUni",
+ "run": "20261125_055804_tag",
+ "coach": "Guest",
+ "saved": "2026-12-02T17:19:54+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-11-15|210|2 Luke Idlett > No Play Type > Foul",
+   "clip_number": 210,
+   "field": "situation",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Foul",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-15|214|3 Sam Howard > Hand Off > From Stationary > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip_number": 214,
+   "field": "situation",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "BLOB",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-15|214|3 Sam Howard > Hand Off > From Stationary > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip_number": 214,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "DHO",
+   "prefilled": true,
+   "accepted_default": true
+  },
+  {
+   "clip_key": "2026-11-15|214|3 Sam Howard > Hand Off > From Stationary > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip_number": 214,
+   "field": "defense",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Man-to-Man",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-15|215|1 Drew Marshall > Non Possession > No Violation",
+   "clip_number": 215,
+   "field": "situation",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Foul",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-15|215|1 Drew Marshall > Non Possession > No Violation",
+   "clip_number": 215,
+   "field": "defense",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "2-2-1 Press Into 2-3",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-15|219|23 Nathan Richardson > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip_number": 219,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  },
+  {
+   "clip_key": "2026-11-15|219|23 Nathan Richardson > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip_number": 219,
+   "field": "press",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Run & Jump",
+   "prefilled": false,
+   "accepted_default": false
+  },
+  {
+   "clip_key": "2026-11-15|221|50 Conner Schipper > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip_number": 221,
+   "field": "defense",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Man-to-Man",
+   "prefilled": false,
+   "accepted_default": false
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles",
+ "actions": [
+  {
+   "clip_key": "2026-11-15|214|3 Sam Howard > Hand Off > From Stationary > Left > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip_number": 214,
+   "action": "DHO",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  },
+  {
+   "clip_key": "2026-11-15|219|23 Nathan Richardson > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip_number": 219,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  }
+ ],
+ "skipped": [
+  "2026-11-15|222|2 Luke Idlett > Non Possession > No Violation"
+ ]
+}
