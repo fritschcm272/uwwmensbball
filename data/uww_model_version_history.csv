@@ -764,3 +764,4 @@ Tag model: screener,v2026.11.26.2,2026-11-26,trained,2026-11-26T20:53:09,"193 ta
 Tag model: situation,v2026.11.26.2,2026-11-26,trained,2026-11-26T20:53:09,"2408 tagged clips, 8 answers learned",2026-11-26T21:27:40
 Tag model (overall),v2026.11.26.2,2026-11-26,trained,2026-11-26T20:53:09,newest of 10 field model(s); last retrained field: situation,2026-11-26T21:27:40
 Player comparison,v2026.11.27,2026-11-27,rules + code,dd0611319a7d,tag-based similarity; LLM blend off,2026-11-26T21:27:40
+Defensive roles,v2026.12.02,2026-12-02,rules + code,191ecad7f055,"7 BBall Index-style roles, Division III cut-offs",2026-12-02T09:35:54
