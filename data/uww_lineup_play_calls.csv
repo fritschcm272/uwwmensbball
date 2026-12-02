@@ -1,57 +1,68 @@
 scouted_opponent,side,lineup,top_calls,tagged_possessions,ppp,grouping
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Kayden Neiderquill, Levi Stambaugh, Nathan Richardson","Motion - Post (1x), Motion (1x)",2,1.0,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Kayden Neiderquill, Nathan Richardson, Sam Howard",Motion (1x),1,3.0,2G-2W-1B
 Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Lee Hardy, Nathan Richardson, Sean Shenker","Motion (2x), Wheel Motion (1x)",3,0.0,2G-1W-2B
-Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Mike Okello, Nathan Richardson, Sam Howard","Motion - Ricky (1x), pin (1x), Chin Motion (1x)",4,0.0,2G-1W-2B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Levi Stambaugh, Porter Kretschman, Sean Shenker",Motion (2x),2,1.0,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Mike Okello, Nathan Richardson, Sam Howard","Pin (2x), Motion - Ricky (1x), Chin Motion (1x)",6,0.5,2G-1W-2B
 Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Mike Okello, Nathan Richardson, Sean Shenker",Set #1 (1x),1,1.0,2G-1W-2B
-Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Nathan Richardson, Porter Kretschman, Sean Shenker","Motion (2x), Spread Motion (1x), Stagger- re screen (1x)",4,1.25,2G-2W-1B
-Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Nathan Richardson, Sam Howard, Sean Shenker","Spread Motion (2x), Motion (1x)",3,1.33,3G-1W-1B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Mike Okello, Sam Howard, Sean Shenker","Motion - Post (1x), Pin (1x), Motion (1x)",5,1.4,2G-1W-2B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Nathan Richardson, Porter Kretschman, Sam Howard","Pin (1x), Motion (1x)",2,1.0,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Nathan Richardson, Porter Kretschman, Sean Shenker","Motion (3x), Spread Motion (1x), Stagger- re screen (1x)",7,1.43,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Conner Schipper, Nathan Richardson, Sam Howard, Sean Shenker","Spread Motion (2x), Motion (1x), Motion - Post (1x)",5,1.2,3G-1W-1B
+Olivet Comets,Opponent,"Alex Genuise, Kayden Neiderquill, Levi Stambaugh, Mike Okello, Nathan Richardson","Motion (2x), stagger-bs (1x)",3,1.67,2G-2W-1B
 Olivet Comets,Opponent,"Alex Genuise, Lee Hardy, Mike Okello, Porter Kretschman, Sam Howard","Motion (1x), Flare (1x)",2,2.5,1G-2W-2B
 Olivet Comets,Opponent,"Alex Genuise, Lee Hardy, Nathan Richardson, Porter Kretschman, Sean Shenker","Wheel Motion (1x), SLOB Motion (1x)",2,0.0,2G-2W-1B
 Olivet Comets,Opponent,"Alex Genuise, Lee Hardy, Nathan Richardson, Sam Howard, Sean Shenker","Spread Motion (5x), Motion (3x), Wheel Motion (1x)",10,0.9,3G-1W-1B
 Olivet Comets,Opponent,"Alex Genuise, Mike Okello, Nathan Richardson, Porter Kretschman, Sam Howard",Motion (3x),3,1.33,2G-2W-1B
-Olivet Comets,Opponent,"Alex Genuise, Mike Okello, Porter Kretschman, Sam Howard, Sean Shenker","Flow (2x), Flair (1x)",3,1.0,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Mike Okello, Nathan Richardson, Porter Kretschman, Sean Shenker","41 Motion (1x), Motion (1x)",2,1.5,2G-2W-1B
+Olivet Comets,Opponent,"Alex Genuise, Mike Okello, Porter Kretschman, Sam Howard, Sean Shenker","Flow (2x), Hi-Lo (2x), Flair (1x)",5,0.67,2G-2W-1B
+Olivet Comets,Opponent,"Brendan Ray, Caleb Betz, Jamahr Motley, Kayden Neiderquill, Levi Stambaugh",Motion (1x),1,0.0,3G-2W
+Olivet Comets,Opponent,"Conner Schipper, Kayden Neiderquill, Nathan Richardson, Porter Kretschman, Sam Howard",Motion (1x),1,0.0,2G-2W-1B
 Olivet Comets,Opponent,"Conner Schipper, Lee Hardy, Nathan Richardson, Porter Kretschman, Sean Shenker","Motion (6x), Wheel Motion (3x), Flow (2x)",12,0.58,2G-1W-2B
-Olivet Comets,Opponent,"Conner Schipper, Mike Okello, Nathan Richardson, Sam Howard, Sean Shenker","Wheel Motion (1x), Motion (1x)",2,2.0,3G-2B
-Olivet Comets,Opponent,"Conner Schipper, Nathan Richardson, Porter Kretschman, Sam Howard, Sean Shenker","Motion (5x), Flow (3x), Wheel Motion (1x)",11,1.0,3G-1W-1B
+Olivet Comets,Opponent,"Conner Schipper, Mike Okello, Nathan Richardson, Porter Kretschman, Sam Howard","Motion (1x), SLOB Motion (1x), 41 Motion (1x)",4,0.0,2G-1W-2B
+Olivet Comets,Opponent,"Conner Schipper, Mike Okello, Nathan Richardson, Porter Kretschman, Sean Shenker","Motion (3x), Flow (2x), Pin (1x)",6,1.33,2G-1W-2B
+Olivet Comets,Opponent,"Conner Schipper, Mike Okello, Nathan Richardson, Sam Howard, Sean Shenker","Motion (2x), Wheel Motion (1x), Motion - Post (1x)",6,1.33,3G-2B
+Olivet Comets,Opponent,"Conner Schipper, Nathan Richardson, Porter Kretschman, Sam Howard, Sean Shenker","Motion (8x), Flow (3x), Wheel Motion (1x)",15,0.87,3G-1W-1B
 Olivet Comets,Opponent,"Lee Hardy, Nathan Richardson, Porter Kretschman, Sam Howard, Sean Shenker","Spread Motion (4x), Wheel Motion (1x)",5,1.2,3G-1W-1B
-Olivet Comets,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald","Motion-ds (2x), #1 (1x), #3 (1x)",6,0.5,
-Olivet Comets,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson","Hawkeye (1x), #3 (1x), Motion-Cobra (1x)",8,1.62,
-Olivet Comets,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen","Diamond Motion (1x), Motion-ds (1x), Motion (1x)",6,0.67,
-Olivet Comets,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald","SLOB Motion (2x), Motion (2x), Twins Left-Pitch (1x)",5,0.6,
+Olivet Comets,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald","Motion (2x), #1 (1x), #3 (1x)",6,0.5,
+Olivet Comets,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson","Motion (2x), Hawkeye (1x), #3 (1x)",8,1.62,
+Olivet Comets,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen","Motion (2x), Diamond Motion (1x), Clear (1x)",6,0.67,
+Olivet Comets,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald","SLOB Motion (2x), Motion (2x), Twins (1x)",5,0.6,
 Olivet Comets,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson","Gold (2x), #1 (1x), 41 Motion (1x)",4,0.0,
-Olivet Comets,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion-Zoom (1x), rescreen (1x), Gold (1x)",4,0.67,
+Olivet Comets,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (1x), rescreen (1x), Gold (1x)",4,0.67,
 Olivet Comets,UWW,"Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo","#2 (1x), 5 Out Motion (1x), Hawkeye (1x)",3,1.0,
-Olivet Comets,UWW,"Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo","Motion (1x), Motion-ds (1x), #1 (1x)",4,1.25,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Kelton McEwen","Isolation (2x), ISO (1x)",3,0.0,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers","Ripon Motion #1 (1x), 5 Out Motion (1x), Stagger (1x)",3,2.33,
+Olivet Comets,UWW,"Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo","Motion (2x), #1 (1x), Snap (1x)",4,1.25,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Kelton McEwen",Isolation (3x),3,0.0,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers","Ripon Motion #1 (1x), Motion (1x), Stagger (1x)",3,2.33,
 Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Taveon Vann",Motion (2x),2,1.0,
 Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Trent Grunewald","41 Motion (1x), Motion (1x)",2,0.0,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson","Ripon Motion #1 (2x), Motion (2x), Cheetah (1x)",12,0.42,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald","Motion-ds-rhino (1x), Motion (1x), BLOB Diamond (1x)",3,1.67,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson","Motion (3x), Ripon Motion #1 (2x), Cheetah (1x)",12,0.42,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald","Motion (2x), BLOB Diamond (1x)",3,1.67,
 Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","SLOB Motion (3x), Motion (2x), Motion - Zoom (2x)",17,1.15,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo","Motion (2x), Gold (1x), STS (1x)",5,1.25,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo","Motion (3x), Gold (1x), STS (1x)",5,1.25,
 Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson","Set (2x), Motion - Zoom (1x), Stagger (1x)",4,0.0,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers","Ripon Motion #1 (4x), 5 Out Motion (2x), Stagger (2x)",17,0.71,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann","Stagger (5x), Motion (3x), SLOB (2x)",18,0.89,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent Grunewald","41 Motion (1x), Motion-ds-rhino (1x), Stagger (1x)",4,2.0,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers","Ripon Motion #1 (4x), Motion (2x), Stagger (2x)",17,0.71,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann","Motion (5x), Stagger (5x), SLOB (2x)",18,0.89,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent Grunewald","41 Motion (1x), Motion (1x), Stagger (1x)",4,2.0,
 Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (2x), Motion - Zoom (1x), Spread Zoom Motion (1x)",6,0.67,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson","Motion (1x), 5 Out Motion (1x), Ripon Motion #1 (1x)",3,1.0,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (2x), 5 Out Motion (2x), Hawkeye (1x)",8,1.43,
-Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",5 Out Motion (3x),3,0.67,
-Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers","Zona (1x), Ripon Motion #1 (1x), 5 Out Motion (1x)",10,0.62,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson","Motion (2x), Ripon Motion #1 (1x)",3,1.0,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (4x), Hawkeye (1x), Flex Set (1x)",8,1.43,
+Olivet Comets,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (2x), 5 Out Motion (1x)",3,0.67,
+Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers","Motion (2x), Zona (1x), Ripon Motion #1 (1x)",10,0.62,
 Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Taveon Vann","Stagger (1x), Flow (1x), Ripon Motion #1 (1x)",3,0.0,
-Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Motion (2x), Twins Left (1x), Ricky Set (1x)",10,0.44,
-Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (6x), SLOB (2x), 5 Out Motion (2x)",23,0.62,
+Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Motion (3x), Twins (1x), Ricky Set (1x)",10,0.44,
+Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (9x), SLOB (2x), Gold (2x)",23,0.62,
 Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Zavier Castillo","77 BS (1x), Hawk (1x), Go cut-Ball Screen (1x)",3,1.33,
-Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (16x), 5 Out Motion (11x), Ripon Motion #1 (8x)",91,0.77,
-Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson","Motion (2x), SLOB Motion (1x), Twins Left (1x)",5,0.6,
+Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (29x), Ripon Motion #1 (8x), Twins (7x)",91,0.77,
+Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson","Motion (2x), SLOB Motion (1x), Twins (1x)",5,0.6,
 Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","#1 (1x), Motion (1x)",2,1.0,
-Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (2x), Gold (1x), Re screen Set (1x)",12,0.64,
-Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","Zona (3x), Motion (3x), Stagger (2x)",18,0.94,
-Olivet Comets,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Stagger (1x), Gold (1x), Ram 15 (1x)",3,0.67,
+Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (5x), Gold (1x), Re screen Set (1x)",12,0.64,
+Olivet Comets,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","Motion (5x), Zona (3x), Stagger (2x)",18,0.94,
+Olivet Comets,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Stagger (1x), Gold (1x), Ram (1x)",3,0.67,
 Olivet Comets,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo","Zona (3x), Gold (1x), Motion (1x)",7,1.17,
 Olivet Comets,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","Motion (2x), BLOB (1x)",3,0.67,
 Olivet Comets,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (3x), Motion (2x), floppy (1x)",8,0.5,
 Olivet Comets,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","SLOB (2x), Motion (2x)",4,1.75,
-Olivet Comets,UWW,"Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson","Ripon Motion #1 (1x), Twins Left (1x), Stagger (1x)",4,1.33,
-Olivet Comets,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo","STS (1x), Gold (1x), Motion-ds (1x)",3,0.0,
+Olivet Comets,UWW,"Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson","Ripon Motion #1 (1x), Twins (1x), Stagger (1x)",4,1.33,
+Olivet Comets,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo","STS (1x), Gold (1x), Motion (1x)",3,0.0,
 Olivet Comets,UWW,"Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Cheetah (1x), Motion (1x)",2,0.0,

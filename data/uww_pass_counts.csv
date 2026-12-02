@@ -1,5 +1,5 @@
 scouted_opponent,side,offense_team,defense_team,game_date,game_code,clip_number,play_situation,play_call,passes_tracked,ends_on_pass,points
-Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,1,Opener,5 Out Motion,8.0,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,1,Opener,Motion,8.0,False,0.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,2,Transition,,4.0,False,3.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,3,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,4,Transition,,,False,0.0
@@ -31,7 +31,7 @@ Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,32,Half
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,33,Half court,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,34,Transition,,,False,0.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,35,Half court,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,36,ATO,Over,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,36,ATO,Cheetah,,False,0.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,37,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,38,Half court,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,39,Offensive rebound,,,False,0.0
@@ -73,7 +73,7 @@ Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,74,Half
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,75,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,76,Transition,,,False,2.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,77,Opening set,Opening set (unspecified),,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,78,Half court,40Back,,False,2.0
+Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,78,Half court,40 Back,,False,2.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,79,Half court,,,False,0.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,80,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,81,BLOB,BLOB,,False,0.0
@@ -146,7 +146,7 @@ Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,158,Hal
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,159,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,160,Half court,,,False,2.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,161,ATO,ATO (unspecified),,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,162,Half court,ISO,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,162,Half court,Isolation,,False,3.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,WWW@CAR,163,Half court,,,False,1.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,164,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,WWW@CAR,165,Half court,,,False,1.0
@@ -157,9 +157,9 @@ Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,2,
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,4,BLOB,,,False,2.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,5,Opener,40 GO,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,6,Transition,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,7,Half court,5 Out Motion,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,7,Half court,Motion,,False,3.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,8,Half court,Ripon Motion #1,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,9,Half court,Twins Left,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,9,Half court,Twins,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,10,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,11,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,12,Offensive rebound,,,False,0.0
@@ -170,7 +170,7 @@ Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,16
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,18,SLOB,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,20,SLOB,SLOB Motion,,True,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,21,Half court,Motion,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,22,Half court,Twins Left,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,22,Half court,Twins,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,23,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,24,Transition,Secondary,,True,1.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,27,Half court,Stagger,,False,0.0
@@ -178,7 +178,7 @@ Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,28
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,29,Half court,Ripon Motion #1,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,30,Half court,Snap,,True,2.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,31,Half court,Stagger,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,32,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,32,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,33,Half court,Stagger,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,34,Transition,Secondary,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,35,Offensive rebound,,,False,0.0
@@ -193,19 +193,19 @@ Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,45
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,46,Offensive rebound,,,False,
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,47,BLOB,,,False,2.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,48,Half court,Ripon Motion #1,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,49,Half court,Twins Left,,False,
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,49,Half court,Twins,,False,
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,52,Half court,Stagger,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,53,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,54,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,55,Half court,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,56,Half court,5 Out Motion,,False,2.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,56,Half court,Motion,,False,2.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,58,BLOB,Motion,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,59,BLOB,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,60,Half court,Twins Left,,False,
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,60,Half court,Twins,,False,
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,63,Half court,Ripon Motion #1,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,64,Half court,Hawkeye,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,65,Half court,Ripon Motion #1,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,66,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,66,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,67,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,68,Transition,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,69,Offensive rebound,,,False,
@@ -227,9 +227,9 @@ Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,90
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,93,Half court,Pistol,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,94,BLOB,,,False,3.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,96,BLOB,Motion,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,97,Half court,Snap 30,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,97,Half court,Snap,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,98,Transition,,,False,
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,101,Half court,5 Out Motion,,True,3.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,101,Half court,Motion,,True,3.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,102,Half court,Ripon Motion #1,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,103,EOH (END OF HALF),,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,104,Offensive rebound,,,False,0.0
@@ -239,29 +239,29 @@ Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,10
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,108,Half court,Ripon Motion #1,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,109,Transition,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,110,Half court,Ripon Motion #1,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,111,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,111,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,112,BLOB,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,113,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,114,Transition,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,115,Half court,Ripon Motion #1,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,116,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,116,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,117,Half court,Ripon Motion #2,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,118,BLOB,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,119,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,119,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,120,Half court,Ripon Motion #2,,True,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,121,Half court,Twins Right,,True,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,121,Half court,Twins,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,122,Offensive rebound,,,False,
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,124,BLOB,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,125,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,128,Half court,Zona,,True,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,129,Half court,Ripon Motion #1,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,130,Half court,5 Out Motion,,True,1.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,130,Half court,Motion,,True,1.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,133,Half court,Ripon Motion #3,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,134,Half court,Twins Left,,True,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,134,Half court,Twins,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,135,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,136,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,140,BLOB,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,141,Half court,Snap 30,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,141,Half court,Snap,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,142,Half court,Ripon Motion #1,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,143,Half court,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,144,Offensive rebound,,,False,0.0
@@ -269,9 +269,9 @@ Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,14
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,146,Transition,,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,149,Half court,Ripon Motion #4,,False,2.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,151,Offensive rebound,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,152,Half court,Twins Right,,True,3.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,152,Half court,Twins,,True,3.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,153,Half court,Stagger,,True,3.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,154,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,154,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,155,Half court,Set,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,156,Half court,Motion - Zoom,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,157,Offensive rebound,,,False,
@@ -289,13 +289,13 @@ Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,17
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,173,Transition,,,False,3.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,175,Half court,Gold,,True,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,176,Transition,,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,177,Half court,Snap 30,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,177,Half court,Snap,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,178,Offensive rebound,,,False,
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,179,Half court,Motion,,True,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,179,Offensive rebound,Motion,,True,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,180,Half court,Motion,,False,3.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,181,Half court,Cheetah,,False,3.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,183,Half court,Ripon Motion #1,,True,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,184,Half court,5 Out Motion,,True,3.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,184,Half court,Motion,,True,3.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,185,Half court,Set #2,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,186,Half court,Cheetah,,False,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,187,Half court,Ripon Motion #1 Motion,,False,2.0
@@ -306,11 +306,11 @@ Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,19
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,192,Half court,Stagger,,True,2.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,194,SLOB,SLOB Motion,,True,0.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,195,Half court,Ripon Motion #1,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,196,Half court,5 Out Motion,,False,1.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,196,Half court,Motion,,False,1.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,199,Half court,Ripon Motion #1,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,200,Half court,5 Out Motion,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,200,Half court,Motion,,False,3.0
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,201,Half court,Stagger,,True,2.0
-Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,202,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,202,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,203,Offensive rebound,,,False,
 Olivet Comets,UWW,Ripon Red Hawks,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,206,Timeout,,,False,
 Olivet Comets,UWW,UW-Whitewater,Ripon Red Hawks,2026-11-14,Ripon@UWWhitewater,209,Foul,,,False,
@@ -338,7 +338,7 @@ Olivet Comets,UWW,UW-Whitewater,Carroll (WI) Pioneers,2026-11-07,UWWhitewater@Ca
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,UWWhitewater@Carroll(WI),173,Offensive rebound,Stagger,,False,2.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,UWWhitewater@Carroll(WI),185,Transition,,,False,0.0
 Olivet Comets,UWW,Carroll (WI) Pioneers,UW-Whitewater,2026-11-07,UWWhitewater@Carroll(WI),207,Offensive rebound,,,False,
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,1,Opener,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,1,Opener,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,2,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,3,Offensive rebound,,,False,2.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,4,Opener,STS SET,,False,0.0
@@ -347,7 +347,7 @@ Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhur
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,7,Half court,Open BS,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,8,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,9,Transition,,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,10,Half court,5 Out Motion,,True,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,10,Half court,Motion,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,11,BLOB,,,False,2.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,12,Half court,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,13,Half court,Gold,,False,0.0
@@ -355,9 +355,9 @@ Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhur
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,15,Transition,,,False,2.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,16,Half court,Post Set,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,19,BLOB,Motion,,False,1.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,22,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,22,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,23,Half court,5 Out Motion,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,26,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,26,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,27,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,28,Offensive rebound,,,False,
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,29,Offensive rebound,,,False,2.0
@@ -369,7 +369,7 @@ Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhur
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,39,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,40,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,45,Half court,STS,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,46,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,46,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,47,Half court,Motion,,False,2.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,48,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,49,Transition,,,False,0.0
@@ -380,30 +380,30 @@ Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhur
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,58,Transition,,,True,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,59,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,60,BLOB,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,61,Half court,Motion,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,61,Transition,Motion,,False,3.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,63,Half court,Throw 5-over,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,64,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,67,BLOB,Motion,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,68,Half court,Twins Left,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,68,Half court,Twins,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,69,Transition,,,False,2.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,70,,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,73,Half court,Ricky Set,,False,
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,76,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,76,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,77,Half court,Down Screen,,False,2.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,78,,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,79,Half court,Set,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,80,Half court,Hawkeye,,False,3.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,81,Half court,Flex Set,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,82,Half court,Twins Left,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,82,Half court,Twins,,False,3.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,84,BLOB,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,85,Offensive rebound,,,False,
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,86,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,87,Offensive rebound,,,False,2.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,88,Half court,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,89,,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,90,Half court,5 Out Motion,,False,2.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,90,Half court,Motion,,False,2.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,91,Half court,Spread,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,92,Half court,5 Out Motion,,False,
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,92,Half court,Motion,,False,
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,95,Half court,floppy,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,96,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,98,SLOB,,,False,0.0
@@ -432,7 +432,7 @@ Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhur
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,130,BLOB,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,131,Half court,Hawk,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,133,SLOB,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,134,Half court,40Back,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,134,Half court,40 Back,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,135,Half court,Motion,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,136,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,140,SLOB,,,False,2.0
@@ -440,37 +440,37 @@ Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhur
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,142,Half court,Motion,,True,
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,145,Half court,Motion,,False,3.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,147,Half court,Rip,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,148,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,148,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,150,SLOB,SLOB Motion,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,151,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,153,SLOB,SLOB Motion,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,154,Half court,Motion-go-bs,,True,2.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,154,Half court,Motion,,True,2.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,155,Half court,Motion,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,157,BLOB,Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,158,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,159,Transition,,,False,
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,162,Half court,Spread Zoom Motion,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,165,Half court,Motion-over,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,165,Half court,Cheetah,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,166,Half court,Motion Motion,,False,2.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,168,ATO,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,170,Half court,Set #2,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,172,Half court,RAM SCREEN,,False,2.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,172,Half court,Ram,,False,2.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,173,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,174,Transition,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,175,Half court,Zoom flair,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,176,Half court,RAM SCREEN,,False,
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,176,Half court,Ram,,False,
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,180,SLOB,SLOB Motion,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,182,Half court,53 Ram,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,182,Half court,Ram,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,183,Half court,Motion,,True,3.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,184,Half court,Twins Right,,False,2.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,184,Half court,Twins,,False,2.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,187,Half court,Flex,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,188,Half court,Twins Left,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,188,Half court,Twins,,False,3.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,191,Half court,down screen-flex,,False,1.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,194,Half court,Over,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,194,Half court,Cheetah,,False,3.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,195,Half court,5 Out Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,199,BLOB,,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,200,Transition,,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,201,Half court,Ram 15,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,201,Half court,Ram,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,202,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,206,SLOB,SLOB Motion,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,208,BLOB,,,False,0.0
@@ -482,7 +482,7 @@ Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhur
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,214,Offensive rebound,,,False,
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,217,Half court,Isolation,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,218,,,,False,
-Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,221,Half court,ISO,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,221,Half court,Isolation,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,222,Half court,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Elmhurst Bluejays,2026-11-18,UWWhitewater@Elmhurst,223,Half court,Isolation,,False,0.0
 Olivet Comets,UWW,Elmhurst Bluejays,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,224,Half court,,,False,0.0
@@ -492,15 +492,15 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,3,Half court,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,4,Transition,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,5,Transition,,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,6,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,6,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,7,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,8,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,9,Transition,,,False,1.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,11,Half court,Motion-Go,,True,1.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,11,Half court,Motion,,True,1.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,14,Half court,Horns Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,16,BLOB,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,17,Half court,Diamond Motion,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,18,Half court,Motion-ds,,True,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,18,Half court,Motion,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,19,BLOB,Motion,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,20,Half court,Clear,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,21,Transition,,,False,2.0
@@ -508,7 +508,7 @@ Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,25,Transition,,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,26,Half court,41 Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,27,BLOB,Motion,,True,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,28,Half court,Motion-ds,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,28,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,29,Half court,#1,,True,3.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,30,Half court,Snap,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,31,Offensive rebound,,,False,0.0
@@ -522,9 +522,9 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,41,Half court,STS,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,42,Half court,Gold,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,43,Transition,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,44,Half court,Motion-ds,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,44,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,45,Transition,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,46,Half court,Motion-ds-rhino,,False,2.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,46,Half court,Motion,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,47,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,48,Transition,,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,49,,,,False,0.0
@@ -539,11 +539,11 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,62,Half court,#4,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,63,Transition,,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,64,Half court,Back Door,,True,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,65,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,65,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,67,SLOB,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,68,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,68,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,69,Half court,77,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,70,Half court,Gold-Flip It,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,70,Half court,Gold,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,72,BLOB,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,73,Transition,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,74,Transition,,,False,0.0
@@ -557,14 +557,14 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,88,Half court,#1,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,89,Offensive rebound,,,False,
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,90,Offensive rebound,,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,91,Half court,Motion-ds,,True,3.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,91,Half court,Motion,,True,3.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,92,Half court,#3,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,93,Half court,Motion-ds,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,93,Half court,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,94,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,95,Transition,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,96,Half court,Motion-ds,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,96,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,98,Opener,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,99,Half court,Twins Left Keep,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,99,Half court,Twins,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,100,Offensive rebound,,,False,
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,101,Offensive rebound,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,102,Half court,41 Motion,,False,0.0
@@ -576,19 +576,19 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,111,Half court,41 Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,112,Half court,Hawkeye,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,113,Half court,#3,,True,3.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,114,Half court,Motion-Cobra,,True,2.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,114,Half court,Motion,,True,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,115,Half court,Post Iso,,True,2.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,116,Half court,Pistol,,True,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,117,Transition,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,118,Half court,Motion-ds,,False,2.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,118,Half court,Motion,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,119,Half court,41 Motion,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,120,Half court,ISO,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,120,Half court,Isolation,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,121,Half court,Set,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,123,BLOB,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,125,BLOB,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,126,Transition,,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,127,Half court,41 Motion,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,128,Half court,Motion-ds-rhino,,False,3.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,128,Half court,Motion,,False,3.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,129,Half court,Stagger,,False,3.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,130,Half court,Cheetah,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,131,Transition,,,False,0.0
@@ -597,7 +597,7 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,134,Transition,,,False,3.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,135,Half court,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,136,Half court,Stagger,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,137,Half court,Gold-Flip It,,True,2.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,137,Half court,Gold,,True,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,138,Half court,41 Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,139,Transition,,,False,
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,142,Half court,41 Motion,,False,
@@ -609,29 +609,29 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,152,BLOB,Motion,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,153,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,154,Offensive rebound,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,155,Half court,Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,155,Offensive rebound,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,156,Transition,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,157,SLOB,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,158,Half court,Re screen Set,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,159,Half court,5 Out Motion,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,159,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,160,Transition,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,161,Transition,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,164,Half court,Pitch Series,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,165,Transition,,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,168,Half court,Back Door,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,169,Half court,Motion-ds-cobra,,False,
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,169,Half court,Motion,,False,
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,172,Half court,Post Iso,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,173,Offensive rebound,,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,174,Half court,Motion-Zoom,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,174,Half court,Motion,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,175,Half court,41 Motion,,False,3.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,176,Half court,Motion-ds-rhino,,True,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,176,Half court,Motion,,True,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,177,Half court,#1,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,178,Transition,,,False,3.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,180,Half court,rescreen,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,181,Half court,Gold,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,183,SLOB,SLOB Motion,,True,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,184,Offensive rebound,,,False,2.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,185,Half court,Twins Left-Pitch,,False,0.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,185,Half court,Twins,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,187,BLOB,Motion,,True,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,188,Half court,Zona,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,189,Half court,Bs Cont,,False,0.0
@@ -640,7 +640,7 @@ Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewate
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,195,SLOB,,,False,0.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,196,Half court,Zona,,False,2.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,197,Half court,Stagger,,False,0.0
-Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,198,Half court,Motion-Twist,,False,1.0
+Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,198,Half court,Motion,,False,1.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,201,Half court,41 Motion,,True,2.0
 Olivet Comets,UWW,UW-Whitewater,Hope Flying Dutchmen,2026-11-24,Hope@UWWhitewater,202,Half court,Wing,,False,0.0
 Olivet Comets,UWW,Hope Flying Dutchmen,UW-Whitewater,2026-11-24,Hope@UWWhitewater,203,Half court,41 Motion,,False,0.0
@@ -669,7 +669,7 @@ Olivet Comets,Opponent,Olivet Comets,Hardin-Simmons Cowboys,2026-11-28,HardinSim
 Olivet Comets,Opponent,Hardin-Simmons Cowboys,Olivet Comets,2026-11-28,HardinSimmons@OlivetCollege,16,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Hardin-Simmons Cowboys,2026-11-28,HardinSimmons@OlivetCollege,17,Half court,Motion - Ricky,,False,0.0
 Olivet Comets,Opponent,Hardin-Simmons Cowboys,Olivet Comets,2026-11-28,HardinSimmons@OlivetCollege,18,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Hardin-Simmons Cowboys,2026-11-28,HardinSimmons@OlivetCollege,20,Half court,pin,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Hardin-Simmons Cowboys,2026-11-28,HardinSimmons@OlivetCollege,20,Half court,Pin,,False,0.0
 Olivet Comets,Opponent,Hardin-Simmons Cowboys,Olivet Comets,2026-11-28,HardinSimmons@OlivetCollege,21,,,,False,2.0
 Olivet Comets,Opponent,Olivet Comets,Hardin-Simmons Cowboys,2026-11-28,HardinSimmons@OlivetCollege,22,Half court,Chin Motion,,False,0.0
 Olivet Comets,Opponent,Hardin-Simmons Cowboys,Olivet Comets,2026-11-28,HardinSimmons@OlivetCollege,23,ATO,,,False,0.0
@@ -843,109 +843,109 @@ Olivet Comets,Opponent,Hardin-Simmons Cowboys,Olivet Comets,2026-11-28,HardinSim
 Olivet Comets,Opponent,Olivet Comets,Hardin-Simmons Cowboys,2026-11-28,HardinSimmons@OlivetCollege,252,,,,False,0.0
 Olivet Comets,Opponent,Hardin-Simmons Cowboys,Olivet Comets,2026-11-28,HardinSimmons@OlivetCollege,253,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,1,,,,False,3.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,2,,,,False,3.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,2,Half court,Flow,,False,3.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,3,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,4,,,,False,
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,5,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,6,,,,False,2.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,8,,,,False,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,9,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,6,Half court,Flow,,False,2.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,8,BLOB,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,9,Half court,Motion,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,10,Transition,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,11,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,13,,,,False,3.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,14,,,,False,3.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,14,Half court,Motion,,False,3.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,15,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,16,,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,17,,,,False,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,18,,,,True,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,17,Offensive rebound,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,18,Half court,Motion,,True,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,19,Transition,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,20,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,21,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,22,,,,True,3.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,22,Half court,Motion,,True,3.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,23,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,25,ATO,,,True,3.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,25,BLOB,,,True,3.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,26,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,27,Transition,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,28,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,29,,,,True,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,29,Half court,Pin,,True,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,30,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,32,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,32,SLOB,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,35,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,36,,,,True,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,36,Half court,Hi-Lo,,True,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,37,,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,38,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,39,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,39,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,40,Transition,,,False,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,43,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,43,SLOB,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,44,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,45,Transition,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,46,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,47,ATO,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,47,BLOB,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,48,,,,False,
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,49,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,49,Offensive rebound,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,50,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,52,,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,53,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,54,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,52,Half court,stagger-bs,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,53,Half court,Motion,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,54,Half court,Motion,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,55,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,56,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,57,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,58,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,59,,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,60,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,61,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,60,BLOB,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,61,Half court,Motion,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,62,Transition,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,63,,,,False,1.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,66,Transition,,,False,3.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,67,,,,True,1.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,67,Half court,41 Motion,,True,1.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,70,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,71,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,72,Transition,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,73,,,,False,3.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,74,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,74,Half court,Motion,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,75,Transition,,,False,
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,78,Transition,,,False,2.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,80,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,80,BLOB,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,81,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,82,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,83,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,85,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,86,Transition,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,87,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,88,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,88,Half court,Motion,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,89,ATO,,,False,2.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,91,Transition,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,92,,,,False,
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,93,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,93,Half court,Motion - Post,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,94,,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,95,ATO,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,96,,,,True,2.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,95,BLOB,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,96,Half court,Pin,,True,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,97,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,98,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,98,Half court,Motion - Post,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,99,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,100,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,103,,,,True,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,104,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,103,Half court,Motion - Post,,True,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,104,BLOB,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,105,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,106,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,106,Half court,stagger-bs,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,107,,,,False,2.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,108,Transition,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,111,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,111,BLOB,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,112,,,,False,2.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,113,Transition,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,114,,,,True,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,114,Half court,Motion,,True,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,115,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,116,,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,118,,,,True,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,116,Half court,Pin,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,118,SLOB,SLOB Motion,,True,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,119,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,120,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,121,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,121,Half court,41 Motion,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,122,Transition,,,False,3.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,124,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,125,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,128,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,128,BLOB,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,129,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,131,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,131,BLOB,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,132,,,,False,3.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,133,Transition,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,134,,,,False,0.0
@@ -953,53 +953,53 @@ Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@Oliv
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,136,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,137,,,,False,3.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,138,,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,141,,,,True,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,142,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,141,Half court,Motion,,True,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,142,Half court,Motion,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,143,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,147,,,,True,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,147,Half court,Motion - Post,,True,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,148,,,,False,
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,149,,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,150,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,149,Offensive rebound,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,150,Half court,Motion,,False,2.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,151,Transition,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,154,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,154,Half court,Motion,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,155,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,156,,,,False,3.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,157,,,,True,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,156,Half court,stagger-bs,,False,3.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,157,Half court,Motion,,True,2.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,158,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,159,,,,False,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,160,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,160,BLOB,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,161,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,162,Transition,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,163,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,163,BLOB,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,164,,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,165,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,166,Transition,,,False,2.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,167,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,167,Half court,Motion,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,168,Transition,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,169,ATO,,,False,3.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,170,Transition,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,171,Transition,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,174,,,,False,3.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,174,Half court,Motion,,False,3.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,175,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,177,ATO,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,177,SLOB,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,178,,,,False,1.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,181,,,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,181,Half court,Pin,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,182,,,,False,3.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,183,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,184,Transition,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,187,Transition,,,False,2.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,188,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,191,ATO,,,False,3.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,188,Half court,Motion,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,191,SLOB,SLOB Motion,,False,3.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,192,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,193,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,193,Half court,1,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,194,Transition,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,195,Transition,,,False,1.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,197,,,,False,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,200,,,,False,3.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,201,,,,False,0.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,202,,,,False,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,200,Half court,Chin Motion,,False,3.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,201,Half court,Motion,,False,0.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,202,Half court,2,,False,2.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,204,,,,False,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,207,ATO,,,True,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,207,ATO,Pin,,True,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,208,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,209,ATO,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,210,,,,False,2.0
@@ -1013,10 +1013,10 @@ Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@Oliv
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,220,Transition,,,False,2.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,221,,,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,222,Transition,,,False,2.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,223,,,,True,2.0
-Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,224,ATO,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,223,Half court,Motion,,True,2.0
+Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,224,ATO,Strong,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,225,Transition,,,False,0.0
-Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,226,,,,False,0.0
+Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,226,Half court,Motion,,False,0.0
 Olivet Comets,Opponent,Olivet Comets,Franklin Grizzlies,2026-11-06,Franklin@OlivetCollege,227,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,228,,,,False,0.0
 Olivet Comets,Opponent,Franklin Grizzlies,Olivet Comets,2026-11-06,Franklin@OlivetCollege,229,,,,False,
@@ -1207,7 +1207,7 @@ Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,O
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,21,,,,False,0.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,22,Transition,,,False,0.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,24,BLOB,,,False,0.0
-Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,25,Half court,Stagger-BS,,False,2.0
+Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,25,Half court,stagger-bs,,False,2.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,26,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,27,Transition,,,False,2.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,28,,,,False,0.0
@@ -1229,7 +1229,7 @@ Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,O
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,48,,,,False,3.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,49,BLOB,BLOB 4-1 Motion,,False,0.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,50,Half court,Motion,,False,0.0
-Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,51,Half court,Stagger-BS,,False,0.0
+Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,51,Half court,stagger-bs,,False,0.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,52,,,,False,0.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,53,Transition,,,False,
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,56,Half court,Motion,,True,3.0
@@ -1263,7 +1263,7 @@ Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,O
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,88,Transition,,,False,
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,91,Half court,Stagger,,False,2.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,92,Half court,Motion,,True,0.0
-Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,93,Half court,pin,,False,0.0
+Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,93,Half court,Pin,,False,0.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,94,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,95,Transition,,,False,0.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,96,,,,False,
@@ -1275,7 +1275,7 @@ Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,O
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,107,SLOB,SLOB BS,,True,0.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,108,,,,False,2.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,109,,,,False,
-Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,112,Half court,pin,,True,0.0
+Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,112,Half court,Pin,,True,0.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,113,Half court,Motion,,False,3.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,114,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,115,,,,False,3.0
@@ -1314,7 +1314,7 @@ Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,O
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,157,Transition,,,False,0.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,159,Transition,,,False,2.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,160,Half court,Motion,,True,2.0
-Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,161,Half court,Stagger-BS,,False,2.0
+Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,161,Half court,stagger-bs,,False,2.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,162,Half court,Motion,,True,2.0
 Olivet Comets,Banked,Olivet Comets,Transylvania University Pioneers,2026-11-15,OlivetCollege@TransylvaniaUni,163,Transition,,,False,2.0
 Olivet Comets,Banked,Transylvania University Pioneers,Olivet Comets,2026-11-15,OlivetCollege@TransylvaniaUni,164,,,,False,3.0
@@ -1372,14 +1372,14 @@ Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-2
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,9,Offensive rebound,,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,10,Transition,,,True,2.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,11,Half court,Away-Split,,False,0.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,12,Half court,5 Out Motion,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,12,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,13,Transition,,,False,3.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,15,Half court,Motion - Zoom,,False,0.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,16,Half court,5 Out Motion,,True,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,16,Half court,Motion,,True,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,17,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,18,Half court,Gold,,False,3.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,19,Half court,Booty,,True,3.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,20,Half court,Motion-ds-rhino,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,20,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,23,BLOB,Motion,,False,2.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,25,SLOB,SLOB Motion,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,26,,,,False,
@@ -1399,7 +1399,7 @@ Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-2
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,46,BLOB,Motion,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,49,SLOB,SLOB Motion,,True,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,50,,,,False,
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,51,Half court,ISO,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,51,Half court,Isolation,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,52,Half court,Over,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,53,,,,False,
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,55,BLOB,,,False,2.0
@@ -1419,18 +1419,18 @@ Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-2
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,76,,,,False,
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,77,Offensive rebound,Motion-DS-Cobra-Post,,True,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,78,BLOB,Motion,,False,2.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,79,Half court,5 Out Motion,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,79,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,81,Half court,Motion,,False,3.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,82,SLOB,,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,83,Offensive rebound,,,False,
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,86,Half court,5 Out Motion,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,86,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,87,Transition,,,False,2.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,88,Half court,5 Out Motion,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,88,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,90,SLOB,,,False,
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,93,Half court,Cheetah,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,94,,,,False,
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,97,Half court,Booty-Clear,,False,2.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,98,Half court,Motion-Zoom,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,98,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,99,,,,False,
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,102,Half court,Zoom-Sci,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,103,Half court,Gold,,False,0.0
@@ -1465,15 +1465,15 @@ Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-2
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,141,Half court,Motion,,False,3.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,142,Half court,Gold,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,143,Transition,,,False,0.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,144,Half court,Motion-ds-cobra,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,144,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,145,Transition,,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,146,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,149,BLOB,,,False,3.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,150,Half court,5 Out Motion,,False,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,150,Half court,Motion,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,151,Transition,,,False,2.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,152,Half court,Gold-Flip,,False,
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,155,Half court,Booty,,False,2.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,156,Half court,5 Out Motion,,False,3.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,156,Half court,Motion,,False,3.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,157,Half court,Booty,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,158,Half court,Gold,,True,3.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,159,Half court,4-1 Motion,,True,0.0
@@ -1498,9 +1498,9 @@ Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-2
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,188,,,,False,
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,189,Offensive rebound,,,False,3.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,190,Half court,Motion,,True,2.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,191,Half court,5 Out Motion,,True,0.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,191,Half court,Motion,,True,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,192,Half court,Spread Motion,,False,2.0
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,193,Half court,5 Out Motion,,False,
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,193,Half court,Motion,,False,
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,194,Half court,Spread Motion,,False,0.0
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,196,Transition,,,False,
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,199,Half court,Spread Motion,,False,0.0
@@ -1510,6 +1510,6 @@ Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-2
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,205,,,,False,
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,206,Offensive rebound,,,False,0.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,207,,,,False,
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,210,Half court,ISO,,False,3.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,210,Half court,Isolation,,False,3.0
 Olivet Comets,Banked,Gustavus Adolphus,Wisconsin-(Whitewater) Warhawks,2026-11-28,UWWhitewater@GustavusAdolphus,211,,,,False,
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,214,Half court,ISO,,False,3.0
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Gustavus Adolphus,2026-11-28,UWWhitewater@GustavusAdolphus,214,Half court,Isolation,,False,3.0

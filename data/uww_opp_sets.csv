@@ -1,5 +1,9 @@
 opponent,situation,set_name,primary_player,action,frequency,our_call,film_ref,is_sample
+Olivet Comets,Half court,Motion,Conner Schipper,Ball Screen,"17 uses in 2 games, 1.24 PPP",Pick one ball-screen coverage and stay in it; no middle,Franklin@OlivetCollege HardinSimmons@OlivetCollege,False
 Olivet Comets,Half court,Spread Motion,Sam Howard,Ball Screen,"12 uses in 1 games, 1.33 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False
+Olivet Comets,Half court,Flow,Conner Schipper,Ball Screen,"10 uses in 2 games, 1.67 PPP",Pick one ball-screen coverage and stay in it; no middle,Franklin@OlivetCollege HardinSimmons@OlivetCollege,False
 Olivet Comets,Half court,Wheel Motion,Lee Hardy,Ball Screen,"9 uses in 1 games, 0.67 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False
-Olivet Comets,Half court,Flow,Conner Schipper,Ball Screen,"8 uses in 1 games, 1.43 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False
-Olivet Comets,Half court,Motion,Mike Okello,Ball Screen,"7 uses in 1 games, 0.86 PPP",Pick one ball-screen coverage and stay in it; no middle,HardinSimmons@OlivetCollege,False
+Olivet Comets,Half court,Pin,Conner Schipper,DHO,"6 uses in 2 games, 0.67 PPP",Get into the handoff; force it away from the middle,Franklin@OlivetCollege HardinSimmons@OlivetCollege,False
+Olivet Comets,Half court,Motion - Post,Conner Schipper,nan,"4 uses in 1 games, 0.00 PPP",,Franklin@OlivetCollege,False
+Olivet Comets,Half court,stagger-bs,Sean Shenker,Down Screen,"3 uses in 1 games, 1.67 PPP",Lock and trail; bump the cutter off the screen,Franklin@OlivetCollege,False
+Olivet Comets,Half court,Chin Motion,Nathan Richardson,DHO,"2 uses in 2 games, 1.50 PPP",Get into the handoff; force it away from the middle,Franklin@OlivetCollege HardinSimmons@OlivetCollege,False
