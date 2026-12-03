@@ -1628,6 +1628,8 @@ a.ktvclip { display: inline-block; position: relative; width: 16px; height: 12px
 a.ktvclip::after { content: ""; position: absolute; left: 5px; top: 2px; width: 0; height: 0;
                    border-left: 7px solid #7b5aa6; border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; }
 a.ktvclip:hover { background: #efe8f7; }
+table.pcs-bk tr.pcs-grp td { background: #f4effa; padding-top: 6px; }
+table.pcs-bk td:first-child { width: 55%; }
 a.ktvclip:hover::after { border-left-color: #4b2e83; }
 @media print { a.ktvclip { display: none; } }
 .lcards.ktv-cards .lc-s.ktv-why { font-variant-numeric: normal; line-height: 1.35; margin-top: 4px; }
@@ -8079,50 +8081,83 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                    f'<a class="applink" href="{_sb_esc(_pcs_watch(_all_ids, label + " - all games"))}"{_SB_NEWTAB} '
                                    f'title="Opens Synergy\u2019s video player on these plays">watch all {len(_all_ids)} plays '
                                    f'({_all_g} games) in Synergy</a></span></div>')
-                    for (_gc, _gdate), _gr in _cl.groupby([_cl["game_code"].astype(str), _cl["game_date"].astype(str)], sort=False):
-                        _opp = _sb_strip_mascot(str(_gr.iloc[0].get("opponent") or "").strip()) or _gc
-                        _sid = _syn_pcs.get(_gc) or next((str(x) for x in _gr.get("synergy_game_id", pd.Series(dtype=object)).dropna()), "")
-                        _iids = [str(int(float(x))) for x in _gr.get("synergy_iid", pd.Series(dtype=object)).dropna()]
-                        _ttl = f"{label} - {_opp} {_gdate}"
-                        _bd = (f"https://apps.synergysports.com/basketball/games/{_sid}/breakdown" if _sid else "")
-                        # THE GAME ROW (requested 11/22: the link is on "watch N plays in Synergy", not on the opponent's name):
-                        # with Synergy play ids it opens the video player on this play call's plays from that game; without
-                        # them it links to the game's breakdown page.
-                        _name = _sb_esc(_opp)
-                        if _iids:
-                            _how = (f'<a class="applink" href="{_sb_esc(_pcs_watch(_iids, _ttl))}"{_SB_NEWTAB} '
-                                    f'title="Opens Synergy\u2019s video player on these plays">watch {len(_iids)} '
-                                    f'play{"s" if len(_iids) != 1 else ""} in Synergy</a>')
-                        elif _bd:
-                            _how = (f'<a class="applink" href="{_sb_esc(_bd)}"{_SB_NEWTAB}>open the game in Synergy</a> '
-                                    '(play links not fetched yet)')
-                        else:
-                            _how = ""
-                        _tr_ = []
-                        for _, _c_ in _gr.iterrows():
-                            _no = pd.to_numeric(_c_.get("clip_number"), errors="coerce")
-                            _no_s = str(int(_no)) if pd.notna(_no) else "--"
-                            _pts = pd.to_numeric(_c_.get("points"), errors="coerce")
-                            _res = str(_c_.get("result") or "").strip()
-                            _res_s = _res + (f" ({int(_pts)} pt{'s' if int(_pts) != 1 else ''})" if pd.notna(_pts) and _res else "")
-                            if "non possession" in str(_c_.get("synergy_string") or "").lower():
-                                _res_s += " \u2014 not a possession"
-                            _tr_.append(
-                                f'<tr><td class="t1">{_sb_esc(_no_s)}</td>'
-                                f'<td class="l">{_sb_esc(_pcs_clock(_c_.get("period"), _c_.get("time_remaining_seconds")))}</td>'
-                                f'<td class="l">{_sb_esc(_sb_clean(_c_.get("player")).strip())}</td>'
-                                f'<td class="l">{_sb_esc(_res_s)}</td>'
-                                # CONFIRMED BUG (fixed 12/1): a missing lineup is NaN, which is truthy, so "nan" was printed
-                                f'<td class="l">{_sb_esc(_pcs_sur(_sb_clean(_c_.get("offense_lineup")) or _sb_clean(_c_.get("on_court_lineup"))))}</td></tr>')
-                        _gh.append(
-                            f'<div class="pcs-g"><div class="pcs-gh"><b>vs {_name}</b> <span class="mini">{_sb_esc(_gdate)} \u00b7 '
-                            f'{len(_gr)} play{"s" if len(_gr) != 1 else ""} \u00b7 {_how}</span></div>'
-                            '<table class="ob-tbl pcs-t"><thead><tr><th class="t1">Clip</th><th class="l">When</th>'
-                            '<th class="l">Player</th><th class="l">Result</th><th class="l">Five on the floor</th>'
-                            '</tr></thead><tbody>' + "".join(_tr_) + '</tbody></table></div>')
+                    # CONFIRMED CHANGE (requested 12/2: "I need the subcategories to be available in here. And instead of a 'By Game'
+                    # breakdown of each play call, maybe there should be a table that breaks down subcategory, result, player, etc.").
+                    # One table, grouped: by subcategory, by player, by main action, by result -- possessions, PPP and a play icon
+                    # that opens exactly those plays in Synergy. Every single play (all games, one table) sits behind "Every play".
+                    _cl = _cl.copy()
+                    _nonp = _cl.get("synergy_string", pd.Series("", index=_cl.index)).astype(str).str.lower().str.contains("non possession")
+                    _cl["_pts"] = pd.to_numeric(_cl.get("points"), errors="coerce")
+                    # player names as the lineups spell them ("Kelton Mcewen" -> "Kelton McEwen")
+                    _lu_names = {}
+                    for _lu_ in _cl.get("offense_lineup", pd.Series(dtype=object)).dropna().astype(str):
+                        for _p_ in _lu_.split(","):
+                            _lu_names.setdefault(_p_.strip().lower(), _p_.strip())
+                    _nm_ = lambda v: _lu_names.get(str(v).strip().lower(), str(v).strip()) if _sb_clean(v) else ""  # noqa: E731
+
+                    def _play_icon(rows, ttl):
+                        _ids = [str(int(float(x))) for x in rows.get("synergy_iid", pd.Series(dtype=object)).dropna()]
+                        if not _ids:
+                            return ""
+                        return (f'<a class="ktvclip" href="{_sb_esc(_pcs_watch(_ids, ttl))}"{_SB_NEWTAB} '
+                                f'title="Opens these {len(_ids)} play{"s" if len(_ids) != 1 else ""} in Synergy"></a>')
+
+                    def _group(col_vals, head, blank_lab=None, keep_zero=False):
+                        """rows of one breakdown: (name, possessions, PPP, play icon), most-used first"""
+                        _k = col_vals.map(lambda v: _sb_clean(v).strip() if _sb_clean(v).strip() else (blank_lab or ""))
+                        _out = []
+                        for _v, _rows in _cl.groupby(_k, sort=False):
+                            if not _v:
+                                continue
+                            _pos = _rows[~_nonp.loc[_rows.index]]
+                            if not len(_pos) and not keep_zero:
+                                continue            # only non-possessions (a kicked ball, a foul with the ball kept): result list only
+                            _pp = _pos["_pts"].dropna()
+                            _out.append((len(_pos), _v, _sb_fmt(_pp.mean(), 2) if len(_pp) else "--",
+                                         _play_icon(_rows, f"{label} - {_v}"), len(_rows)))
+                        _out.sort(key=lambda z: (-z[0], -z[4], z[1]))
+                        if not _out:
+                            return ""
+                        return (f'<tr class="pcs-grp"><td class="l" colspan="4"><b>{_sb_esc(head)}</b></td></tr>'
+                                + "".join(f'<tr><td class="l">{_sb_esc(v_)}</td><td class="t1">{n_}</td><td class="t1">{p_}</td>'
+                                          f'<td class="l">{ic_}</td></tr>' for n_, v_, p_, ic_, _ in _out))
+                    _bk = ""
+                    if "play_call_sub" in _cl.columns and _cl["play_call_sub"].map(lambda v: bool(_sb_clean(v).strip())).any():
+                        _bk += _group(_cl["play_call_sub"], "By subcategory", "No subcategory")
+                    _bk += _group(_cl.get("player", pd.Series("", index=_cl.index)).map(_nm_), "By player (who finished it)")
+                    if "primary_action" in _cl.columns:
+                        _bk += _group(_cl["primary_action"], "By main action")
+                    _res_k = _cl.get("result", pd.Series("", index=_cl.index)).astype(str).str.strip() \
+                        .where(~_nonp, _cl.get("result", pd.Series("", index=_cl.index)).astype(str).str.strip() + " (not a possession)")
+                    _bk += _group(_res_k.where(_res_k.str.lower() != "nan", ""), "By result", keep_zero=True)
+                    if _bk:
+                        _gh.append('<table class="ob-tbl pcs-t pcs-bk"><thead><tr><th class="l"></th><th class="t1">Poss</th>'
+                                   '<th class="t1">PPP</th><th class="l">Plays</th></tr></thead><tbody>' + _bk + '</tbody></table>')
+                    _tr_ = []
+                    for _, _c_ in _cl.iterrows():
+                        _no = pd.to_numeric(_c_.get("clip_number"), errors="coerce")
+                        _no_s = str(int(_no)) if pd.notna(_no) else "--"
+                        _pts = pd.to_numeric(_c_.get("points"), errors="coerce")
+                        _res = str(_c_.get("result") or "").strip()
+                        _res_s = _res + (f" ({int(_pts)} pt{'s' if int(_pts) != 1 else ''})" if pd.notna(_pts) and _res else "")
+                        if "non possession" in str(_c_.get("synergy_string") or "").lower():
+                            _res_s += " \u2014 not a possession"
+                        _opp = _sb_strip_mascot(str(_c_.get("opponent") or "").strip()) or str(_c_.get("game_code") or "")
+                        _tr_.append(
+                            f'<tr><td class="l">{_sb_esc(_opp)} <span class="mini">{_sb_esc(str(_c_.get("game_date") or ""))}</span></td>'
+                            f'<td class="t1">{_sb_esc(_no_s)}</td>'
+                            f'<td class="l">{_sb_esc(_pcs_clock(_c_.get("period"), _c_.get("time_remaining_seconds")))}</td>'
+                            f'<td class="l">{_sb_esc(_sb_clean(_c_.get("play_call_sub")).strip())}</td>'
+                            f'<td class="l">{_sb_esc(_nm_(_c_.get("player")))}</td>'
+                            f'<td class="l">{_sb_esc(_res_s)}</td>'
+                            f'<td class="l">{_sb_esc(_pcs_sur(_sb_clean(_c_.get("offense_lineup")) or _sb_clean(_c_.get("on_court_lineup"))))}</td></tr>')
+                    _gh.append(f'<details class="rosdet"><summary><span class="rd-open">Every play ({len(_cl)})</span>'
+                               '<span class="rd-sub">game, clip, subcategory, player, result, five on the floor</span></summary>'
+                               '<table class="ob-tbl pcs-t"><thead><tr><th class="l">Game</th><th class="t1">Clip</th><th class="l">When</th>'
+                               '<th class="l">Subcategory</th><th class="l">Player</th><th class="l">Result</th><th class="l">Five on the floor</th>'
+                               '</tr></thead><tbody>' + "".join(_tr_) + '</tbody></table></details>')
                     return ('<div class="pcs-b">' + "".join(_gh)
-                            + '<p class="mini">Click "watch N plays in Synergy" to see this play call\u2019s plays from that game in Synergy\u2019s video player '
-                              '(you must be signed in to Synergy). Without play links, it opens the game and you go to the clip number shown.'
+                            + '<p class="mini">The play icon opens those plays in Synergy\u2019s video player (you must be signed in to Synergy).'
                               '</p></div>')
 
                 _pcs_rows = []

@@ -5818,6 +5818,8 @@ def handle_brief_deeplink() -> None:
     page = {"upcoming": "Upcoming Game", "analytics": "Analytics"}.get(qp.get("page", "").lower())
     if page:
         st.session_state.nav_page = page
+    if qp.get("atab") or qp.get("ftg"):           # (12/3) Analytics' own page / Film Tagging address -- not a brief link
+        return
     if qp.get("playvideo"):                       # a play call's video from a brief: open Analytics on the Play Diagrams tab
         st.session_state["_analytics_open_tab"] = "Play Diagrams"
         st.session_state["pv_pick"] = qp["playvideo"]
@@ -6179,8 +6181,18 @@ def _vid_on_branch(path):
     return rel in _vid_remote_list(token, repo, _vid_branch())
 
 
+_CLIP_PENDING = set()          # (12/3) clips a background download has been asked for and not finished yet
+
+
 def _clip_here(path):
     """The clip's local path, downloaded from the videos branch first when it isn't in the folder; None when it's nowhere."""
+    try:
+        return _clip_here_get(path)
+    finally:
+        _CLIP_PENDING.discard(path)
+
+
+def _clip_here_get(path):
     try:
         if os.path.exists(path) and os.path.getsize(path) > 0:
             return path
@@ -6218,7 +6230,7 @@ def _clip_prefetch(paths):
         return
     try:
         from concurrent.futures import ThreadPoolExecutor
-        with ThreadPoolExecutor(max_workers=6) as ex:
+        with ThreadPoolExecutor(max_workers=8) as ex:          # (12/3) 6 -> 8 at a time
             list(ex.map(_clip_here, todo))
     except Exception:
         pass
@@ -6233,12 +6245,23 @@ def _clip_prefetch(paths):
 _FT_PREFETCHED = set()
 
 
+def _ft_clip_ready(path, wait_s=90):
+    """The clip's file, waiting for the background download (_ft_prefetch_next) to finish it; downloads it here if that
+    hasn't arrived in wait_s seconds. (12/3) Lets a block draw clip by clip instead of after all 20 are in."""
+    import time as _t
+    t0 = _t.time()
+    while path in _CLIP_PENDING and _t.time() - t0 < wait_s:      # its background download is queued or running
+        _t.sleep(0.25)
+    return _clip_here(path)                                       # in the folder now, or fetched here
+
+
 def _ft_prefetch_next(paths, bid):
     """Start downloading the next block's clips in the background. Does nothing if that block is already in hand."""
     todo = [x for x in paths if x and not os.path.exists(x)]
     if not todo or bid in _FT_PREFETCHED:
         return
     _FT_PREFETCHED.add(bid)
+    _CLIP_PENDING.update(todo)
     try:
         import threading
         t = threading.Thread(target=_clip_prefetch, args=(todo,), name=f"ft_prefetch_{bid}", daemon=True)
@@ -6250,6 +6273,7 @@ def _ft_prefetch_next(paths, bid):
         t.start()
     except Exception:
         _FT_PREFETCHED.discard(bid)                      # it never started -- let the next page load try again
+        _CLIP_PENDING.difference_update(todo)
 
 
 def _pr_video(path, rate=None, width_share=None):
@@ -8101,7 +8125,7 @@ def _ft_seed_from_saves(d, store, kp, docs=None):
     already saved for this batch -- every coach's, the latest save winning, same rule as the parser. Untouched defaults
     (prefilled) are not loaded: they're just the automatic answer, which the form shows anyway. Done once per session per
     batch, before the widgets exist, and never over something changed in this session. Returns (n plays, latest save)."""
-    flag = f"_ft_seeded_{d.get('run')}"
+    flag = f"_ft_seeded_{d.get('run')}_{kp}"         # (12/3) per view: hidden saved clips / situation change the numbering
     if st.session_state.get(flag):
         return st.session_state[flag]
     run, game = d.get("run"), str(d.get("game"))
@@ -8437,7 +8461,24 @@ def _ft_skipped_clip_keys(d, docs=None):
     return {k for k, on in state.items() if on}
 
 
+def _ft_rerun():
+    """Rerun only Film Tagging (it is a fragment) -- CONFIRMED CHANGE (requested 12/3, "Let's do 1-4" of the speed review): a
+    pick or a save used to rerun every Analytics tab (18-20 s each on 12/3); now only this page reruns."""
+    try:
+        st.rerun(scope="fragment")
+    except Exception:
+        st.rerun()
+
+
 def render_film_tagging():
+    """Analytics > Film Tagging, drawn as a fragment where Streamlit supports it (see _ft_rerun)."""
+    if hasattr(st, "fragment"):
+        st.fragment(_ft_page)()
+    else:
+        _ft_page()
+
+
+def _ft_page():
     """Analytics > Film Tagging (requested: coaches tag games in the app, not in Synergy's Title field). Every captured
     clip with no tag yet, a batch per game (ours and the upcoming opponent's), in game order: watch the play, pick or type
     each Title field, save. The parser uses the saved answers as the clip's tags in every play-call table, and they teach
@@ -8509,20 +8550,51 @@ def render_film_tagging():
                 "to tag; commit and push the data folder after it runs, then come back here.")
         return
     _is_tag = lambda d: "/play_tag/" in d.get("_dir", "").replace(os.sep, "/")
+    # CONFIRMED CHANGE (requested 12/3: "Are we sure that video clips that have already been tagged aren't ending back in
+    # the film tagging part of the application"). A batch keeps every clip it was built with until the parser's next run
+    # rebuilds it from the clips still untagged, so "tag 204 play(s)" counted the 138 already saved too. The list now says
+    # how many are LEFT (saved and skipped clips don't count).
+    def _left(d):
+        _k = _ft_saved_clip_keys(d, _save_docs) | _ft_skipped_clip_keys(d, _save_docs)
+        return sum(1 for p in d.get("plays", []) if str(p.get("clip_key")) not in _k)
     label = lambda d: (f"{_pnt_game_label(d.get('game'))} \u2014 "
                        + (f"fix {len(d.get('plays', []))} saved play(s)" if d.get("reopen") else
-                          f"tag {len(d.get('plays', []))} play(s)" if _is_tag(d) else f"check {len(d.get('plays', []))} Title(s)"))
-    names = [label(d) for d in pkgs]
+                          f"tag {_left(d)} of {len(d.get('plays', []))} play(s) left" if _is_tag(d)
+                          else f"check {len(d.get('plays', []))} Title(s)"))
+    # (12/3) the list's values are the batches' slugs (shown with their label): the label changes as clips are saved
+    # ("tag 66 of 204 left"), and a changing value would drop the coach back to "choose a game" after every save
+    names = [str(d.get("slug")) for d in pkgs]
+    _lab_of = {str(d.get("slug")): label(d) for d in pkgs}
     # CONFIRMED CHANGE (requested 11/16: "it is kind of slow when you first click on the Film Tagging tab. Instead of
     # loading clips from a game right away, can you make it so you have to choose a game first"). The list starts on
     # "choose a game", so opening the tab draws nothing heavy -- no clip videos are fetched from the videos branch and no
     # saved answers are read until a coach picks the game he is tagging.
     _FT_PICK = "\u2014 choose a game \u2014"
     _opts = [_FT_PICK] + names
+    # CONFIRMED CHANGE (requested 12/3, speed review item 3): the game and situation a coach picked are kept in the page's
+    # address (?page=analytics&atab=film&ftg=<game>&fts=<situation>), so a refresh, a bookmark or a link drops him straight
+    # back on that game and situation -- one wait instead of three. (The situation still never defaults to All: 11/30 request.)
+    try:
+        _qp_ftg, _qp_fts = st.query_params.get("ftg"), st.query_params.get("fts")
+    except Exception:
+        _qp_ftg = _qp_fts = None
+    if _qp_ftg and st.session_state.get("ft_game") in (None, _FT_PICK) and not st.session_state.get("_ft_qp_used"):
+        st.session_state["_ft_qp_used"] = True
+        _qd = next((x for x in pkgs if str(x.get("slug")) == str(_qp_ftg)), None)
+        if _qd is not None:
+            st.session_state["ft_game"] = str(_qd.get("slug"))
+            if _qp_fts:
+                st.session_state[f"ft_sit_{_qd.get('slug')}"] = _qp_fts
     if st.session_state.get("ft_game") not in _opts:
         st.session_state.pop("ft_game", None)              # a game that has gone (tagged, or skipped whole) is not kept
-    pick = st.selectbox("Game", _opts, key="ft_game")
+    pick = st.selectbox("Game", _opts, key="ft_game", format_func=lambda v: _lab_of.get(v, v))
     if pick == _FT_PICK:
+        for _qk in ("ftg", "fts"):
+            try:
+                if _qk in st.query_params:
+                    del st.query_params[_qk]
+            except Exception:
+                pass
         st.info("Pick the game you want to tag. Its clips load once you choose -- that keeps opening this tab quick.")
         for _d_ in pkgs:
             st.caption(f"\u2022 {label(_d_)}")
@@ -8531,6 +8603,22 @@ def render_film_tagging():
     _pr_show_save_history(d.get("game"), "titles")
     store = _pr_store(d.get("run"))
     kp = f"ft{d.get('slug')}"
+    # CONFIRMED CHANGE (requested 12/3: "Yes, let's hide saved clips right away"). Clips already saved (or skipped) in this
+    # batch are left out at once instead of waiting for the parser to rebuild the batch. Every key on the page (answers, the
+    # group of 20, the clip-by-clip script) carries how many are hidden, so when a save hides more clips and the list
+    # shortens, nothing typed for one clip can land on another: the page starts fresh on the clips still to tag. A "fix"
+    # batch (REOPEN_PLAYS) is ALL saved plays on purpose and is not filtered.
+    _hsfx = ""
+    if not d.get("reopen"):
+        _done_k = _ft_saved_clip_keys(d, _save_docs) | _ft_skipped_clip_keys(d, _save_docs)
+        _keep_p = [p_ for p_ in d.get("plays", []) if str(p_.get("clip_key")) not in _done_k]
+        _hid_n = len(d.get("plays", [])) - len(_keep_p)
+        if _hid_n:
+            d = {**d, "plays": _keep_p}
+            _hsfx = f"_h{_hid_n}"
+            kp = kp + _hsfx
+            st.caption(f"{_hid_n} clip(s) of this game already saved are hidden. Their tags count in every table after the "
+                       f"next parser run.")
     # (requested 11/30) the Situation dropdown: tag only some of the game's clips. The batch is narrowed to those clips
     # BEFORE anything else is drawn, so the groups of 20, the saved checks, Save and Fill-forward all work on the narrowed
     # list unchanged; the widget keys carry the situation so answers typed under one choice never land on another.
@@ -8553,6 +8641,15 @@ def render_film_tagging():
                                  "come from what is already tagged, or the film itself where nothing is tagged yet (the "
                                  "BLOB / SLOB list is only as complete as the tagging); Clutch moments (last 5 min, margin 8 "
                                  "or less) and Leading / Trailing by 10+ come from the score and clock, so they are complete.")
+    try:                                                   # (12/3) remember this game and situation in the address
+        st.query_params.update({"page": "analytics", "atab": "film", "ftg": str(d.get("slug"))})
+        if _sit == _SIT_PICK:
+            if "fts" in st.query_params:
+                del st.query_params["fts"]
+        else:
+            st.query_params["fts"] = _sit
+    except Exception:
+        pass
     if _sit == _SIT_PICK:
         st.info("Pick the situation you want to tag (or All) -- its clips load once you choose.")
         return
@@ -8589,7 +8686,7 @@ def render_film_tagging():
             if _ok:
                 st.session_state["_ft_flash"] = (f"{_pnt_game_label(d.get('game'))} is skipped ({_msg}). It leaves the list "
                                                  f"now; the parser takes its batch out of the app when it next runs.")
-                st.rerun()
+                _ft_rerun()
             else:
                 st.warning(f"Couldn't save to GitHub ({_msg}). Download the file and put it in the repo's "
                            f"data/play_review_saves folder.")
@@ -8610,7 +8707,7 @@ def render_film_tagging():
     _skipped = _ft_skipped_clip_keys(d, _save_docs)
     _nb = max(1, -(-len(_all) // FT_SAVE_EVERY))
     _bdone = [all(str(p_.get("clip_key")) in _sv for p_ in _all[i * FT_SAVE_EVERY:(i + 1) * FT_SAVE_EVERY]) for i in range(_nb)]
-    _bk = f"ft_block_{d.get('slug')}_{d.get('run')}{_sit_sfx}"
+    _bk = f"ft_block_{d.get('slug')}_{d.get('run')}{_sit_sfx}{_hsfx}"
     if _bk not in st.session_state:
         st.session_state[_bk] = next((i for i, ok_ in enumerate(_bdone) if not ok_), 0)
     _blk = min(int(st.session_state[_bk]), _nb - 1)
@@ -8621,18 +8718,81 @@ def render_film_tagging():
                                                    + (" ✅" if _bdone[i] else "")))
         if _sel != _blk:
             st.session_state[_bk] = _sel
-            st.rerun()
+            _ft_rerun()
     _lo, _hi = _blk * FT_SAVE_EVERY, min(len(_all), (_blk + 1) * FT_SAVE_EVERY)
     st.caption(f"{sum(_bdone)} of {_nb} group(s) of {FT_SAVE_EVERY} saved (✅). **Enter** or **Next clip** = next clip, "
                "**space** = play / pause, **M** = 2x, **N** = rewind. "
                f"The last clip's Next saves these {FT_SAVE_EVERY} and opens the next {FT_SAVE_EVERY}.")
-    _bid = f"{d.get('slug')}_{d.get('run')}{_sit_sfx}_{_blk}"
+    _bid = f"{d.get('slug')}_{d.get('run')}{_sit_sfx}{_hsfx}_{_blk}"
     _form = _form_no_enter(f"ft_form_{_bid}")
     _clr_pi, _fill_pi = [], []
-    _clip_prefetch([os.path.join(d["_dir"], _all[i_]["clip"]) for i_ in range(_lo, _hi) if _all[i_].get("clip")])
+    # CONFIRMED CHANGE (requested 12/3, speed review item 4): only clip 1 is waited for. Clips 2-20 download in the background
+    # (_ft_prefetch_next, 8 at a time) and each is drawn as soon as its file is in -- Streamlit sends the page as it is built,
+    # so the coach is watching clip 1 while the rest arrive. Before, the page waited for all 20 videos.
+    _blk_paths = [os.path.join(d["_dir"], _all[i_]["clip"]) for i_ in range(_lo, _hi) if _all[i_].get("clip")]
+    if _blk_paths:
+        _clip_here(_blk_paths[0])
+        _ft_prefetch_next(_blk_paths[1:], f"{d.get('slug')}_{d.get('run')}{_sit_sfx}{_hsfx}_{_blk}_cur")
     # this block is in hand; the next one downloads in the background while the coach tags this one
     _ft_prefetch_next([os.path.join(d["_dir"], _all[i_]["clip"]) for i_ in range(_hi, min(len(_all), _hi + FT_SAVE_EVERY))
                        if _all[i_].get("clip")], f"{_bid}_next")
+    # the browser side: one clip shown at a time, a Previous / Next bar, Enter = next, space = play / pause, M = 2x, N = rewind
+    try:
+        import streamlit.components.v1 as _kv1
+        _kv1.html("""<script>(function(){var P=window.parent,D=P.document,BID=%s,N=%d;
+if(P.__ftBid!==BID){P.__ftBid=BID;P.__ftCur=0;P.__ftNeedScroll=true;}
+function boxes(){var o=[];for(var i=0;i<N;i++){var b=D.querySelector('.st-key-ftclip_'+i);if(b)o.push(b);}return o;}
+function saveBtn(){var bs=D.querySelectorAll('button');for(var i=0;i<bs.length;i++){if((bs[i].innerText||'').trim().indexOf('Save clips')===0)return bs[i];}return null;}
+function show(sc){var bx=boxes();if(!bx.length)return;if(P.__ftStopSpeed&&P.__ftSpdVid&&bx[P.__ftCur]&&!bx[P.__ftCur].contains(P.__ftSpdVid))P.__ftStopSpeed();P.__ftCur=Math.max(0,Math.min(P.__ftCur,bx.length-1));
+for(var i=0;i<bx.length;i++){bx[i].style.display=(i===P.__ftCur)?'':'none';if(i!==P.__ftCur){var v=bx[i].querySelector('video');if(v&&!v.paused)v.pause();}}
+var lab=D.getElementById('ftnav-lab');if(lab)lab.textContent='Clip '+(P.__ftCur+1)+' of '+bx.length;
+var nx=D.getElementById('ftnav-next');if(nx)nx.textContent=(P.__ftCur>=bx.length-1)?'Save these clips \u2714':'Next clip \u25b6';
+var pv=D.getElementById('ftnav-prev');if(pv)pv.disabled=(P.__ftCur===0);
+/* CONFIRMED BUG (fixed 12/2: "I have to be at 80%% to even see the video. I can't scroll down to see the video at 100%%"). Every
+   call scrolled the page to the very top, and the script calls this every quarter second for 10 seconds after each block loads,
+   so scrolling down to the video was pulled back up -- and on a normal-size screen the video sits below the fold. Now the page
+   only moves when the clip changes (Next / Previous, or a new block), and it moves to THAT clip, not to the top of the page. */
+if(sc){var cb=bx[P.__ftCur];if(cb&&cb.getBoundingClientRect().height){try{cb.scrollIntoView({block:'start'});}catch(_e){}P.__ftNeedScroll=false;}}}
+P.__ftShow=show;
+/* CONFIRMED CHANGE (requested: "I want to be able to fast forward the video at 2x speed by pressing the M key on the keyboard
+   and rewind using the N key"). M = play at 2x (press M again for normal speed); N = rewind at 2x (press N again, or space,
+   to stop). Moving to another clip goes back to normal speed. The bar shows "2x >>" / "<< 2x" while one is on. */
+P.__ftStopSpeed=function(){if(P.__ftRw){P.clearInterval(P.__ftRw);P.__ftRw=null;}var v=P.__ftSpdVid;if(v){try{v.playbackRate=1;}catch(_e){}}
+P.__ftMode=null;P.__ftSpdVid=null;var sp=D.getElementById('ftnav-spd');if(sp)sp.textContent='';};
+P.__ftSpeed=function(v,m){var was=P.__ftMode,same=(P.__ftSpdVid===v);P.__ftStopSpeed();if(was===m&&same)return;
+P.__ftMode=m;P.__ftSpdVid=v;var sp=D.getElementById('ftnav-spd');
+if(m==='ff'){v.playbackRate=2;v.play();if(sp)sp.textContent='2x \u23e9';}
+else{v.pause();if(sp)sp.textContent='\u23ea 2x';P.__ftRw=P.setInterval(function(){var t=Math.max(0,v.currentTime-0.1);v.currentTime=t;if(t<=0)P.__ftStopSpeed();},50);}};
+P.__ftNext=function(){var bx=boxes();if(P.__ftCur>=bx.length-1){var s=saveBtn();if(s)s.click();}else{P.__ftCur++;show(true);}};
+P.__ftPrev=function(){if(P.__ftCur>0){P.__ftCur--;show(true);}};
+if(!D.getElementById('ftnav')){var bar=D.createElement('div');bar.id='ftnav';
+bar.style.cssText='position:fixed;bottom:14px;left:50%%;transform:translateX(-50%%);z-index:99999;background:#4E2A84;color:#fff;padding:8px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3);font-family:sans-serif';
+bar.innerHTML='<button id="ftnav-prev" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer">\u25c0 Previous clip</button><span id="ftnav-lab"></span><span id="ftnav-spd" style="font-weight:700"></span><button id="ftnav-next" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer;font-weight:700">Next clip \u25b6</button>';
+D.body.appendChild(bar);}
+if(!D.getElementById('ftnav-spd')){var _sp=D.createElement('span');_sp.id='ftnav-spd';_sp.style.fontWeight='700';var _lb=D.getElementById('ftnav-lab');if(_lb)_lb.after(_sp);}
+/* CONFIRMED BUG (fixed; "switch to the Elmhurst vs Ripon game and you'll see that it doesn't work"): the button clicks, the
+   Enter / space listener and the show-hide timer belonged to the FIRST script's little frame; switching games removes that
+   frame and everything it set up stops working. They are now set up again by every new script (the old ones removed). */
+D.getElementById('ftnav-prev').onclick=function(){P.__ftPrev();};D.getElementById('ftnav-next').onclick=function(){P.__ftNext();};
+/* CONFIRMED BUG (fixed twice; bar on every page): it shows only when the clip being tagged is laid out on the page AND every
+   tab it sits in is the selected tab (Streamlit keeps other tabs' content in the page) */
+P.__ftOnScreen=function(){var bx=boxes(),b=bx[P.__ftCur]||bx[0];if(!b||b.offsetParent===null||!b.getBoundingClientRect().width)return false;
+var p=b.closest('[role="tabpanel"]');while(p){var id=p.getAttribute('aria-labelledby'),t=id?D.getElementById(id):null;
+if(t&&t.getAttribute('aria-selected')!=='true')return false;if(p.hidden)return false;p=p.parentElement?p.parentElement.closest('[role="tabpanel"]'):null;}return true;};
+if(P.__ftKeyFn){try{D.removeEventListener('keydown',P.__ftKeyFn,true);}catch(_e){}}P.__ftKeyFn=function(e){if(!P.__ftOnScreen||!P.__ftOnScreen())return;
+var a=D.activeElement,tg=a?a.tagName:'';if(a&&a.getAttribute('aria-expanded')==='true')return;
+var typing=(tg==='INPUT'&&a.getAttribute('role')!=='combobox')||tg==='TEXTAREA'||(a&&a.isContentEditable);
+if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();e.stopPropagation();if(typing){a.blur();setTimeout(function(){P.__ftNext();},250);}else{P.__ftNext();}}
+else if((e.key===' '||e.code==='Space')&&!typing){var bx=boxes(),b=bx[P.__ftCur];var v=b?b.querySelector('video'):null;if(!v)return;e.preventDefault();if(P.__ftMode==='rw'){P.__ftStopSpeed();return;}if(v.paused){v.play();}else{v.pause();}}
+else if((e.code==='KeyM'||e.code==='KeyN')&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){var bx2=boxes(),b2=bx2[P.__ftCur];var v2=b2?b2.querySelector('video'):null;if(!v2)return;e.preventDefault();e.stopPropagation();if(e.repeat)return;P.__ftSpeed(v2,e.code==='KeyM'?'ff':'rw');}};D.addEventListener('keydown',P.__ftKeyFn,true);
+if(!P.__ftWatch2){P.__ftWatch2=P.setInterval(P.Function("var b=document.getElementById('ftnav');if(!b)return;var on=false;try{on=!!(window.__ftOnScreen&&window.__ftOnScreen());}catch(e){on=false;}b.style.display=on?'flex':'none';"),300);}
+/* CONFIRMED BUG (fixed; "this doesn't seem to be working": the check looked at clip 1 itself, which the bar hides once you move
+   to clip 2 -- so the bar and Enter switched off after the first Next. It now checks the box that holds the clips.) */
+/* (12/3) the script now runs before the clips are drawn: it keeps hiding the clips that are not current as they arrive,
+   for up to 3 minutes (cheap: it only hides / shows, and moves the page only when the clip changes) */
+var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInterval(iv);},250);})();</script>""" % (json.dumps(_bid), _hi - _lo), height=0)
+    except Exception:
+        pass
     with _form:
         for pi in range(_lo, _hi):
             pl = _all[pi]
@@ -8653,7 +8813,7 @@ def render_film_tagging():
                     st.markdown(f"Automatic Title: `{pl['auto_title']}`")
                 if pl.get("film"):
                     st.caption(pl["film"])
-                if pl.get("clip") and _clip_here(os.path.join(d["_dir"], pl["clip"])):
+                if pl.get("clip") and _ft_clip_ready(os.path.join(d["_dir"], pl["clip"])):
                     if pl.get("clip_kind") == "video":
                         _pr_video(os.path.join(d["_dir"], pl["clip"]), rate=FT_VIDEO_SPEED)
                     else:
@@ -8682,56 +8842,6 @@ def render_film_tagging():
                 _ft_actions_editor(d, pi, store, kp)
         _go = st.form_submit_button(f"Save clips {_lo + 1}–{_hi}" + (f" and open the next {FT_SAVE_EVERY}" if _blk < _nb - 1 else ""),
                                     type="primary", use_container_width=True)
-    # the browser side: one clip shown at a time, a Previous / Next bar, Enter = next, space = play / pause, M = 2x, N = rewind
-    try:
-        import streamlit.components.v1 as _kv1
-        _kv1.html("""<script>(function(){var P=window.parent,D=P.document,BID=%s,N=%d;
-if(P.__ftBid!==BID){P.__ftBid=BID;P.__ftCur=0;}
-function boxes(){var o=[];for(var i=0;i<N;i++){var b=D.querySelector('.st-key-ftclip_'+i);if(b)o.push(b);}return o;}
-function saveBtn(){var bs=D.querySelectorAll('button');for(var i=0;i<bs.length;i++){if((bs[i].innerText||'').trim().indexOf('Save clips')===0)return bs[i];}return null;}
-function show(){var bx=boxes();if(!bx.length)return;if(P.__ftStopSpeed&&P.__ftSpdVid&&bx[P.__ftCur]&&!bx[P.__ftCur].contains(P.__ftSpdVid))P.__ftStopSpeed();P.__ftCur=Math.max(0,Math.min(P.__ftCur,bx.length-1));
-for(var i=0;i<bx.length;i++){bx[i].style.display=(i===P.__ftCur)?'':'none';if(i!==P.__ftCur){var v=bx[i].querySelector('video');if(v&&!v.paused)v.pause();}}
-var lab=D.getElementById('ftnav-lab');if(lab)lab.textContent='Clip '+(P.__ftCur+1)+' of '+bx.length;
-var nx=D.getElementById('ftnav-next');if(nx)nx.textContent=(P.__ftCur>=bx.length-1)?'Save these clips \u2714':'Next clip \u25b6';
-var pv=D.getElementById('ftnav-prev');if(pv)pv.disabled=(P.__ftCur===0);P.scrollTo(0,0);}
-P.__ftShow=show;
-/* CONFIRMED CHANGE (requested: "I want to be able to fast forward the video at 2x speed by pressing the M key on the keyboard
-   and rewind using the N key"). M = play at 2x (press M again for normal speed); N = rewind at 2x (press N again, or space,
-   to stop). Moving to another clip goes back to normal speed. The bar shows "2x >>" / "<< 2x" while one is on. */
-P.__ftStopSpeed=function(){if(P.__ftRw){P.clearInterval(P.__ftRw);P.__ftRw=null;}var v=P.__ftSpdVid;if(v){try{v.playbackRate=1;}catch(_e){}}
-P.__ftMode=null;P.__ftSpdVid=null;var sp=D.getElementById('ftnav-spd');if(sp)sp.textContent='';};
-P.__ftSpeed=function(v,m){var was=P.__ftMode,same=(P.__ftSpdVid===v);P.__ftStopSpeed();if(was===m&&same)return;
-P.__ftMode=m;P.__ftSpdVid=v;var sp=D.getElementById('ftnav-spd');
-if(m==='ff'){v.playbackRate=2;v.play();if(sp)sp.textContent='2x \u23e9';}
-else{v.pause();if(sp)sp.textContent='\u23ea 2x';P.__ftRw=P.setInterval(function(){var t=Math.max(0,v.currentTime-0.1);v.currentTime=t;if(t<=0)P.__ftStopSpeed();},50);}};
-P.__ftNext=function(){var bx=boxes();if(P.__ftCur>=bx.length-1){var s=saveBtn();if(s)s.click();}else{P.__ftCur++;show();}};
-P.__ftPrev=function(){if(P.__ftCur>0){P.__ftCur--;show();}};
-if(!D.getElementById('ftnav')){var bar=D.createElement('div');bar.id='ftnav';
-bar.style.cssText='position:fixed;bottom:14px;left:50%%;transform:translateX(-50%%);z-index:99999;background:#4E2A84;color:#fff;padding:8px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3);font-family:sans-serif';
-bar.innerHTML='<button id="ftnav-prev" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer">\u25c0 Previous clip</button><span id="ftnav-lab"></span><span id="ftnav-spd" style="font-weight:700"></span><button id="ftnav-next" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer;font-weight:700">Next clip \u25b6</button>';
-D.body.appendChild(bar);}
-if(!D.getElementById('ftnav-spd')){var _sp=D.createElement('span');_sp.id='ftnav-spd';_sp.style.fontWeight='700';var _lb=D.getElementById('ftnav-lab');if(_lb)_lb.after(_sp);}
-/* CONFIRMED BUG (fixed; "switch to the Elmhurst vs Ripon game and you'll see that it doesn't work"): the button clicks, the
-   Enter / space listener and the show-hide timer belonged to the FIRST script's little frame; switching games removes that
-   frame and everything it set up stops working. They are now set up again by every new script (the old ones removed). */
-D.getElementById('ftnav-prev').onclick=function(){P.__ftPrev();};D.getElementById('ftnav-next').onclick=function(){P.__ftNext();};
-/* CONFIRMED BUG (fixed twice; bar on every page): it shows only when the clip being tagged is laid out on the page AND every
-   tab it sits in is the selected tab (Streamlit keeps other tabs' content in the page) */
-P.__ftOnScreen=function(){var bx=boxes(),b=bx[P.__ftCur]||bx[0];if(!b||b.offsetParent===null||!b.getBoundingClientRect().width)return false;
-var p=b.closest('[role="tabpanel"]');while(p){var id=p.getAttribute('aria-labelledby'),t=id?D.getElementById(id):null;
-if(t&&t.getAttribute('aria-selected')!=='true')return false;if(p.hidden)return false;p=p.parentElement?p.parentElement.closest('[role="tabpanel"]'):null;}return true;};
-if(P.__ftKeyFn){try{D.removeEventListener('keydown',P.__ftKeyFn,true);}catch(_e){}}P.__ftKeyFn=function(e){if(!P.__ftOnScreen||!P.__ftOnScreen())return;
-var a=D.activeElement,tg=a?a.tagName:'';if(a&&a.getAttribute('aria-expanded')==='true')return;
-var typing=(tg==='INPUT'&&a.getAttribute('role')!=='combobox')||tg==='TEXTAREA'||(a&&a.isContentEditable);
-if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();e.stopPropagation();if(typing){a.blur();setTimeout(function(){P.__ftNext();},250);}else{P.__ftNext();}}
-else if((e.key===' '||e.code==='Space')&&!typing){var bx=boxes(),b=bx[P.__ftCur];var v=b?b.querySelector('video'):null;if(!v)return;e.preventDefault();if(P.__ftMode==='rw'){P.__ftStopSpeed();return;}if(v.paused){v.play();}else{v.pause();}}
-else if((e.code==='KeyM'||e.code==='KeyN')&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){var bx2=boxes(),b2=bx2[P.__ftCur];var v2=b2?b2.querySelector('video'):null;if(!v2)return;e.preventDefault();e.stopPropagation();if(e.repeat)return;P.__ftSpeed(v2,e.code==='KeyM'?'ff':'rw');}};D.addEventListener('keydown',P.__ftKeyFn,true);
-if(!P.__ftWatch2){P.__ftWatch2=P.setInterval(P.Function("var b=document.getElementById('ftnav');if(!b)return;var on=false;try{on=!!(window.__ftOnScreen&&window.__ftOnScreen());}catch(e){on=false;}b.style.display=on?'flex':'none';"),300);}
-/* CONFIRMED BUG (fixed; "this doesn't seem to be working": the check looked at clip 1 itself, which the bar hides once you move
-   to clip 2 -- so the bar and Enter switched off after the first Next. It now checks the box that holds the clips.) */
-var t=0,iv=setInterval(function(){show();if(++t>40)clearInterval(iv);},250);})();</script>""" % (json.dumps(_bid), _hi - _lo), height=0)
-    except Exception:
-        pass
     if _fill_pi:
         _run = d.get("run")
         _savedv = st.session_state.get(f"_ft_savedvals_{_run}") or {}
@@ -8771,7 +8881,7 @@ var t=0,iv=setInterval(function(){show();if(++t>40)clearInterval(iv);},250);})()
                     _n_fill += 1
         st.session_state["_ft_flash"] = (f"Situation and formation of clip {src - _lo + 1} copied to clips {src - _lo + 2}\u2013"
                                          f"{_hi - _lo} of these {FT_SAVE_EVERY}.")
-        st.rerun()
+        _ft_rerun()
     if _clr_pi:
         _n_clr = 0
         _savedv = st.session_state.get(f"_ft_savedvals_{d.get('run')}") or {}
@@ -8784,14 +8894,14 @@ var t=0,iv=setInterval(function(){show();if(++t>40)clearInterval(iv);},250);})()
                     st.session_state.pop(f"{kv}_ft", None)       # (so the list redraws on --)
                     _n_clr += 1
         st.session_state["_ft_flash"] = f"Cleared {_n_clr} automatic suggestion(s) on clip {_clr_pi[0] - _lo + 1} of these {FT_SAVE_EVERY}."
-        st.rerun()
+        _ft_rerun()
     if _go:
         if _pr_commit(d, store, _coach, kp, "titles", _sfx, actions=True, only=set(range(_lo, _hi))):
             st.session_state["_ft_flash"] = (f"Saved clips {_lo + 1}\u2013{_hi}."
                                              + (" Next 10 below." if _blk < _nb - 1 else " That was the last group."))
             if _blk < _nb - 1:
                 st.session_state[_bk] = _blk + 1
-            st.rerun()
+            _ft_rerun()
 
 
 # ---------------------------------------------------------------------------------------------------------------------
@@ -19085,14 +19195,44 @@ def render_analytics():
         "Film Tagging": render_film_tagging,
         "Play Diagrams": render_play_diagrams,
     }
+    # CONFIRMED CHANGE (requested 12/3, speed review item 2: "Only draw the tab that's open"). st.tabs draws EVERY tab on
+    # every rerun (20.5 s to open Analytics on 12/3, and every pick in Film Tagging paid for all eight). A row of buttons now
+    # picks the page and only that page is drawn. A jump that names a page (_analytics_open_tab -- Game Detail ->
+    # Previous Games, a brief's play video -> Play Diagrams, Court Calibration staying put -- or ?atab=film in the address)
+    # selects it; the choice then stays until the coach picks another.
     _tab_order = list(_renderers)
-    _pinned = st.session_state.get("_analytics_open_tab")
+    _short = {"film": "Film Tagging", "previous": "Previous Games", "team": "Team", "players": "Players",
+              "video": "Video Tracking", "numbers": "Player Number Tracking", "court": "Court Calibration",
+              "diagrams": "Play Diagrams"}
+    _pinned = st.session_state.pop("_analytics_open_tab", None)
+    try:
+        _qa = str(st.query_params.get("atab") or "").lower()
+    except Exception:
+        _qa = ""
+    if not _pinned and _qa and not st.session_state.get("_analytics_atab_used"):
+        st.session_state["_analytics_atab_used"] = True
+        _pinned = _short.get(_qa) or next((t for t in _tab_order if t.lower() == _qa), None)
     if _pinned in _tab_order:
-        _tab_order.remove(_pinned)
-        _tab_order.insert(0, _pinned)
-    for _tab, _label in zip(st.tabs(_tab_order), _tab_order):
-        with _tab:
-            _renderers[_label]()
+        st.session_state["analytics_tab"] = _pinned
+    if st.session_state.get("analytics_tab") not in _tab_order:
+        _last = st.session_state.get("_analytics_tab_last")
+        st.session_state["analytics_tab"] = _last if _last in _tab_order else _tab_order[0]
+    _cur = st.session_state["analytics_tab"]
+    if hasattr(st, "segmented_control"):
+        _picked = st.segmented_control("Analytics page", _tab_order, key="analytics_tab", label_visibility="collapsed")
+    else:
+        _picked = st.radio("Analytics page", _tab_order, key="analytics_tab", horizontal=True, label_visibility="collapsed")
+    if not _picked:                     # a segmented control can be clicked off -- keep the page that was open
+        _picked = _cur
+    st.session_state["_analytics_tab_last"] = _picked
+    try:
+        if _picked != "Film Tagging" and st.query_params.get("atab") == "film":
+            for _qk in ("atab", "ftg", "fts"):
+                if _qk in st.query_params:
+                    del st.query_params[_qk]
+    except Exception:
+        pass
+    _renderers[_picked]()
 
 
 # --------------------------------------------------------------------------------------------------------------

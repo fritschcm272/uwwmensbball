@@ -159,5 +159,31 @@
   "date": "2026-11-28",
   "label": "Wisconsin-(Whitewater) Warhawks vs Gustavus Adolphus",
   "for": "Gustavus Adolphus"
+ },
+ "6ab8bd5d0414c244b2d5973c": {
+  "starters": {
+   "OlivetCollege": [
+    "Sam Howard",
+    "Sean Shenker",
+    "Porter Kretschman",
+    "Nathan Richardson",
+    "Conner Schipper"
+   ],
+   "HowardPayne": [
+    "Keegan Rowell",
+    "Jackson Tomlin",
+    "Branden Campbell",
+    "Carter May",
+    "Jordan Mcclendon"
+   ]
+  },
+  "date": "2026-11-30",
+  "label": "Howard Payne Yellow Jackets vs Olivet Comets",
+  "for": "Olivet Comets"
+ },
+ "6ab807b91605a5d96cca9064": {
+  "date": "2026-11-24",
+  "label": "Alma Scots vs Wisconsin Lutheran Warriors",
+  "for": ""
  }
 }

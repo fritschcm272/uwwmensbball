@@ -2362,3 +2362,2314 @@ Clips with frames: 6071 of 6209 in uww_clip_frames.csv -- 124 with capture error
 
 ===== cell 110 47_play_calls =====
   Film: last season's (2025-26) play-by-play added for the film cells -- UWW 29 game(s). The brief cells see this season's only.
+  Synergy exports: AndersonIND@Hope - Nov 6, 2026\Export.csv: AND@HCD 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: Beloit@Carroll(WI) - Nov 12, 2025\Export.csv: BEL@CAR 2025-11-12 has no coach tags (titles are player names) -- not added
+  Synergy exports: Beloit@Ripon - Feb 21, 2026\Export.csv: BEL@RIP 2026-02-21 has no coach tags (titles are player names) -- not added
+  Synergy exports: BuenaVista@GustavusAdolphus - Nov 24, 2026\Export.csv: BV@GUS 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: Carroll(WI)@Elmhurst - Feb 24, 2026\Export.csv: CAR@EC 2026-02-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: Carroll(WI)@Wash(StLouis) - Nov 7, 2025\Export.csv: CAR@WAS 2025-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: DePauw@Elmhurst - Nov 11, 2026\Export.csv: DPU@EC 2026-11-11 has no coach tags (titles are player names) -- not added
+  Synergy exports: Elmhurst@Hope - Nov 14, 2026\Export.csv: EC@HCD 2026-11-14 has no coach tags (titles are player names) -- not added
+  Synergy exports: Elmhurst@Ripon - Nov 7, 2026\Export.csv: EC@RIP 2026-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: Franklin@Hope - Nov 7, 2026\Export.csv: FC@HCD 2026-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: Franklin@OlivetCollege - Nov 6, 2026\Export.csv: FC@OLI 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: GustavusAdolphus@TransylvaniaUni - Nov 6, 2026\Export.csv: GUS@TRA 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: GustavusAdolphus@Wash(StLouis) - Nov 7, 2026\Export.csv: GUS@WAS 2026-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: HardinSimmons@OlivetCollege - Nov 28, 2026\Export.csv: HSU@OLI 2026-11-28 has no coach tags (titles are player names) -- not added
+  Synergy exports: Hope@NorthCentralIL - Nov 17, 2026\Export.csv: HCD@NCC 2026-11-17 has no coach tags (titles are player names) -- not added
+  Synergy exports: Hope@UWWhitewater - Nov 24, 2026\Export.csv: HCD@WWW 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: MarianWI@MSOE - Feb 26, 2026\Export.csv: MAR@MSE 2026-02-26 has no coach tags (titles are player names) -- not added
+  Synergy exports: Millikin@WheatonIL - Feb 21, 2026\Export.csv: MIL@WHE 2026-02-21 has no coach tags (titles are player names) -- not added
+  Synergy exports: OlivetCollege@SaginawValley - Nov 20, 2026\Export.csv: OLI@SVS 2026-11-20 has no coach tags (titles are player names) -- not added
+  Synergy exports: OlivetCollege@TransylvaniaUni - Nov 15, 2026\Export.csv: OLI@TRA 2026-11-15 has no coach tags (titles are player names) -- not added
+  Synergy exports: PEVGAS\Export.csv: THI@WPL 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: Ripon@UWWhitewater - Nov 14, 2026\Export.csv: RIP@WWW 2026-11-14 has no coach tags (titles are player names) -- not added
+  Synergy exports: Thiel@UWPlatteville - Nov 6, 2026\Export.csv: THI@WPL 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWWhitewater@Elmhurst - Nov 18, 2026\Export.csv: WWW@EC 2026-11-18 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWWhitewater@GustavusAdolphus - Nov 28, 2026\Export.csv: WWW@GUS 2026-11-28 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWWhitewater@Wash(StLouis) - Mar 7, 2026\Export.csv: WWW@WAS 2026-03-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: WheatonIL@NorthPark - Feb 24, 2026\Export.csv: WHE@NP 2026-02-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: _uncoded\Elmhurst@Hope - Nov 14, 2026 (2)\Export.csv: EC@HCD 2026-11-14 has no coach tags (titles are player names) -- not added
+  Synergy exports: _uncoded\Elmhurst@Hope - Nov 14, 2026\Export.csv: EC@HCD 2026-11-14 has no coach tags (titles are player names) -- not added
+  Captured clips with no Title: 5308 clip(s) from 32 game(s) not in uww_plays.csv added as play calls (852 placed on the play-by-play clock through the video-tagging match; the rest have no half / clock, so no lineups). The app's Play review is where they get tagged.
+  Blank Team on 264 clip(s) (Synergy's Non Shooting Foul clips): filled with the named player's own team -- 262 from his other clips in the game, 0 from the play-by-play (he drew the foul, so his team had the ball)
+  Play clips by game type: UWW 1971 clip(s) in 15 game(s), Opponent 605 clip(s) in 3 game(s), Other 4449 clip(s) in 24 game(s)
+  [saves] fetched branch 'saves': 7 new saved review file(s) copied into data/play_review_saves (212 on the branch; its newest commit: 2026-12-02 14:17:41 -0600  Play review: 2026-11-06|Franklin@OlivetCollege by Guest)
+  [saves] 201 saved review file(s) read from play_review_saves:
+    2025-11-07|Carroll(WI)@Wash(StLouis): 19 file(s) by Coach Jake, Corey, Corey2, Corey4, Coreyplay3, coreyplay2 (latest 2026-11-04 17:00 UTC) -- 50 play(s) with coach answers
+    2025-11-12|Beloit@Carroll(WI): 3 file(s) by Coach Jake (latest 2026-11-04 20:04 UTC) -- 22 play(s) with coach answers
+    2025-12-30|WWW@COE: 1 file(s) by Corey (latest 2026-10-05 13:45 UTC) -- 20 play(s) with coach answers
+    2026-01-03|WOS@WWW: 12 file(s) by Corey, someone (latest 2026-10-10 00:18 UTC) -- 77 play(s) with coach answers
+    2026-02-21|Beloit@Ripon: 2 file(s) by Coach Jake (latest 2026-11-06 17:33 UTC) -- 24 play(s) with coach answers
+    2026-02-21|Millikin@WheatonIL: 4 file(s) by Corey (latest 2026-10-28 16:15 UTC) -- 1 play(s) with coach answers
+    2026-02-24|Carroll(WI)@Elmhurst: 6 file(s) by Coach Jake (latest 2026-11-02 17:29 UTC) -- 50 play(s) with coach answers
+    2026-02-24|WheatonIL@NorthPark: 7 file(s) by Coach Jake, Corey (latest 2026-10-27 14:07 UTC) -- 115 play(s) with coach answers
+    2026-02-26|MarianWI@MSOE: 2 file(s) by Coach Jake, CoreyTEST (latest 2026-10-21 15:41 UTC) -- 14 play(s) with coach answers
+    2026-03-07|UWWhitewater@Wash(StLouis): 20 file(s) by COACH JAKE, Coach Jake, Corey (latest 2026-10-27 13:54 UTC) -- 137 play(s) with coach answers
+    2026-11-06|AndersonIND@Hope: 1 file(s) by Guest (latest 2026-11-27 16:08 UTC) -- 0 play(s) with coach answers
+    2026-11-06|Franklin@OlivetCollege: 7 file(s) by Guest (latest 2026-12-02 20:17 UTC) -- 138 play(s) with coach answers
+    2026-11-06|GustavusAdolphus@TransylvaniaUni: 1 file(s) by Guest (latest 2026-11-27 16:11 UTC) -- 0 play(s) with coach answers
+    2026-11-06|Thiel@UWPlatteville: 8 file(s) by Corey, JT (latest 2026-11-18 17:11 UTC) -- 1 play(s) with coach answers
+    2026-11-07|Elmhurst@Ripon: 5 file(s) by Coach Jake (latest 2026-11-09 17:58 UTC) -- 57 play(s) with coach answers
+    2026-11-07|Franklin@Hope: 2 file(s) by Guest (latest 2026-11-27 16:06 UTC) -- 20 play(s) with coach answers
+    2026-11-07|GustavusAdolphus@Wash(StLouis): 5 file(s) by Guest (latest 2026-11-29 02:04 UTC) -- 79 play(s) with coach answers
+    2026-11-07|UWWhitewater@Carroll(WI): 10 file(s) by Coach Jake, Corey, Guest (latest 2026-11-29 02:02 UTC) -- 41 play(s) with coach answers
+    2026-11-07|WWW@CAR: 1 file(s) by Corey (latest 2026-11-16 16:06 UTC) -- 0 play(s) with coach answers
+    2026-11-11|DePauw@Elmhurst: 9 file(s) by JT (latest 2026-11-13 18:26 UTC) -- 83 play(s) with coach answers
+    2026-11-14|Elmhurst@Hope: 4 file(s) by Guest, JT (latest 2026-11-18 19:09 UTC) -- 41 play(s) with coach answers
+    2026-11-14|Ripon@UWWhitewater: 9 file(s) by JT (latest 2026-11-17 21:02 UTC) -- 168 play(s) with coach answers
+    2026-11-15|OlivetCollege@TransylvaniaUni: 7 file(s) by Guest (latest 2026-12-02 17:19 UTC) -- 123 play(s) with coach answers
+    2026-11-17|Hope@NorthCentralIL: 10 file(s) by Guest (latest 2026-11-20 18:48 UTC) -- 185 play(s) with coach answers
+    2026-11-18|UWWhitewater@Elmhurst: 9 file(s) by Guest (latest 2026-11-20 16:57 UTC) -- 171 play(s) with coach answers
+    2026-11-24|BuenaVista@GustavusAdolphus: 1 file(s) by Guest (latest 2026-11-27 16:03 UTC) -- 0 play(s) with coach answers
+    2026-11-24|Hope@UWWhitewater: 10 file(s) by Guest (latest 2026-11-30 04:56 UTC) -- 182 play(s) with coach answers
+    2026-11-28|HardinSimmons@OlivetCollege: 10 file(s) by Guest (latest 2026-12-01 18:41 UTC) -- 144 play(s) with coach answers
+    2026-11-28|UWWhitewater@GustavusAdolphus: 16 file(s) by Guest (latest 2026-11-30 18:13 UTC) -- 140 play(s) with coach answers
+  Film Tagging: answers saved before the tracking reset, and test saves, are set aside (TITLE_CHECKS_BEFORE_RESET = True uses the old ones again):
+    - 2026-01-03|WOS@WWW by unknown coach, saved 2026-10-01T17:23:50.635Z -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by unknown coach, saved 2026-09-30T18:14:20.554Z -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by unknown coach, saved 2026-10-01T19:48:37.750Z -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by Corey, saved 2026-10-07T19:03:11+00:00 -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by Corey, saved 2026-10-09T00:23:56+00:00 -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by Corey, saved 2026-10-10T00:18:04+00:00 -- before the restart on the Synergy exports
+    - 2026-02-26|MarianWI@MSOE by CoreyTEST, saved 2026-10-13T21:18:09+00:00 -- a test save
+  Skipped in the app: 1 clip(s) the coaches marked "skip" -- not tagged, not offered again; 102 put back by PLAY_TAG_UNSKIP
+  App tags: 675 clip(s) tagged in the app (no Title) and 1 coach Title(s) corrected in the app -- used in every play-call table like a Title; 21 play(s) with more than one action recorded
+  Lineups: 1114 clip(s) with no matched play-by-play event got their uww lineup from the game clock
+  Lineups: 1114 clip(s) with no matched play-by-play event got their opp lineup from the game clock
+  Skipped in the app: 36 clip(s) the coaches marked "skip" -- not tagged, not offered again; 67 put back by PLAY_TAG_UNSKIP
+  App tags: 282 clip(s) tagged in the app (no Title) and 0 coach Title(s) corrected in the app -- used in every play-call table like a Title
+  Upcoming-opponent games: 208 clip(s) are the OTHER team's offense -- kept, but excluded from Olivet Comets's play-call scouting.
+  Lineups: 16 clip(s) with no matched play-by-play event got their self lineup from the game clock
+  Lineups: 16 clip(s) with no matched play-by-play event got their their lineup from the game clock
+  Skipped in the app: 1399 clip(s) the coaches marked "skip" -- not tagged, not offered again (1333 of them from 7 whole game(s) skipped)
+  App tags: 1117 clip(s) tagged in the app (no Title) and 0 coach Title(s) corrected in the app -- used in every play-call table like a Title; 92 play(s) with more than one action recorded
+  Banked games: 539 clip(s) kept for Film Tagging / tracking, left out of every scouting table until their team is the upcoming opponent
+  Frames matched to 6071 of 7025 clip(s) (6209 captured).
+    captured page '2025-11-07 Carroll (WI) Pioneers vs Washingto': 221 clip(s), 221 matched to tagged clips
+    captured page '2025-11-07 Ripon Red Hawks vs UW-Whitewater W': 175 clip(s), 73 matched to tagged clips
+    captured page '2025-11-12 Carroll (WI) Pioneers vs Beloit Bu': 182 clip(s), 178 matched to tagged clips
+    captured page '2025-12-20 Alma Scots': 174 clip(s), 174 matched to tagged clips
+    captured page '2025-12-30 Coe Kohawks': 175 clip(s), 175 matched to tagged clips
+    captured page '2026-01-03 UW-Oshkosh Titans': 196 clip(s), 196 matched to tagged clips
+    captured page '2026-02-21 MSOE Raiders vs Aurora Spartans': 165 clip(s), 165 matched to tagged clips
+    captured page '2026-02-21 Ripon Red Hawks vs Beloit Buccanee': 175 clip(s), 175 matched to tagged clips
+    captured page '2026-02-21 Wheaton (IL) Thunder vs Millikin B': 179 clip(s), 179 matched to tagged clips
+    captured page '2026-02-24 Carroll (WI) Pioneers vs Elmhurst ': 176 clip(s), 160 matched to tagged clips
+    captured page '2026-02-24 MSOE Raiders vs Lakeland Muskies': 179 clip(s), 179 matched to tagged clips
+    captured page '2026-02-24 Wheaton (IL) Thunder vs North Park': 244 clip(s), 244 matched to tagged clips
+    captured page '2026-02-26 MSOE Raiders vs Marian (WI) Sabres': 191 clip(s), 191 matched to tagged clips
+    captured page '2026-03-06 Loras Duhawks': 15 clip(s), 1 matched to tagged clips
+    captured page '2026-03-07 Washington-St. Louis Bears': 167 clip(s), 167 matched to tagged clips
+    captured page '2026-11-06 Gustavus Adolphus Golden Gusties v': 197 clip(s), 197 matched to tagged clips
+    captured page '2026-11-06 Hope Flying Dutchmen vs Anderson (': 201 clip(s), 201 matched to tagged clips
+    captured page '2026-11-06 Olivet Comets vs Franklin Grizzlie': 204 clip(s), 204 matched to tagged clips
+    captured page '2026-11-06 Wisconsin-(Platteville) Pioneers v': 197 clip(s), 196 matched to tagged clips
+    captured page '2026-11-07 Carroll (WI) Pioneers': 191 clip(s), 191 matched to tagged clips
+    captured page '2026-11-07 Gustavus Adolphus Golden Gusties v': 197 clip(s), 197 matched to tagged clips
+    captured page '2026-11-07 Hope College Flying Dutchmen vs Fr': 212 clip(s), 212 matched to tagged clips
+    captured page '2026-11-07 Ripon Red Hawks vs Elmhurst Blueja': 178 clip(s), 178 matched to tagged clips
+    captured page '2026-11-11 Elmhurst Bluejays vs DePauw Tigers': 195 clip(s), 195 matched to tagged clips
+    captured page '2026-11-14 Elmhurst Bluejays vs Hope Flying D': 178 clip(s), 178 matched to tagged clips
+    captured page '2026-11-14 Ripon Red Hawks': 175 clip(s), 175 matched to tagged clips
+    captured page '2026-11-17 Hope Flying Dutchmen vs North Cent': 185 clip(s), 185 matched to tagged clips
+    captured page '2026-11-18 Elmhurst Bluejays': 171 clip(s), 171 matched to tagged clips
+    captured page '2026-11-24 Gustavus Adolphus vs Buena Vista B': 168 clip(s), 167 matched to tagged clips
+    captured page '2026-11-24 Hope Flying Dutchmen': 184 clip(s), 184 matched to tagged clips
+    captured page '2026-11-28 Gustavus Adolphus Golden Gusties': 174 clip(s), 174 matched to tagged clips
+    captured page '2026-11-28 Olivet Comets vs Hardin-Simmons Co': 200 clip(s), 200 matched to tagged clips
+    captured page 'banked game 6ab8be88d87a12f99c5b7184 (banked)': 187 clip(s), 187 matched to tagged clips
+    captured page 'banked game 6ad30069ab39d18c7c695219 (banked)': 201 clip(s), 201 matched to tagged clips
+    tagged game 2025-11-14 WWW@STC: 138 clip(s), NO frames -- capture it (Frame capture, VISION_ONLY_GAME = that game)
+    tagged game 2025-11-15 EC@WWW: 167 clip(s), NO frames -- capture it (Frame capture, VISION_ONLY_GAME = that game)
+    tagged game 2026-01-03 WEC@WSP: 140 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+    tagged game 2026-11-07 Cal@WST: 167 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+    tagged game 2026-11-08 BV@WPL: 183 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+  (frame check: 2025-11-14 WWW@STC came in from a Synergy Export.csv -- coach tags only, no frames needed)
+  (frame check: 2025-11-15 EC@WWW came in from a Synergy Export.csv -- coach tags only, no frames needed)
+  (frame check: 34 non-possession line(s) (free throws, no violation) in 2025-12-20 WWW@AC have no clip on Synergy's page and are not counted)
+  (frame check: 36 non-possession line(s) (free throws, no violation) in 2025-12-30 WWW@COE have no clip on Synergy's page and are not counted)
+  (frame check: 1 non-possession line(s) (free throws, no violation) in 2026-01-03 WOS@WWW have no clip on Synergy's page and are not counted)
+  Motion: 762 possession(s) with Motion in the play call -- kept as the coaches tagged them (family noted for the Motion breakdown table only)
+  [bank] Transylvania University Pioneers vs Olivet Comets: Synergy lineups -- both fives found for 185 of 365 clip(s)
+  [bank] Hardin-Simmons Cowboys vs Olivet Comets: Synergy lineups -- both fives found for 199 of 200 clip(s)
+  [bank] Wisconsin-(Whitewater) Warhawks vs Gustavus Adolphus: Synergy lineups -- both fives found for 0 of 174 clip(s)
+  [bank] Wisconsin-(Whitewater) Warhawks vs Gustavus Adolphus: play-by-play 11_28_26 UW-Whitewater @ Gustavus Adolphus Golden Gusties_pbp.html; both fives found for 129 of 174 clip(s)
+  [synergy] 2026-11-28 UWWhitewater@GustavusAdolphus: Synergy lineups -- both fives found for 0 of 45 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 Franklin@Hope: Synergy lineups -- both fives found for 203 of 212 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 Elmhurst@Ripon: Synergy lineups -- both fives found for 177 of 264 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 AndersonIND@Hope: Synergy lineups -- both fives found for 0 of 201 clip(s) with none from the play-by-play
+  [synergy] 2026-11-11 DePauw@Elmhurst: Synergy lineups -- both fives found for 190 of 195 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 GustavusAdolphus@Wash(StLouis): Synergy lineups -- both fives found for 194 of 197 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 GustavusAdolphus@TransylvaniaUni: Synergy lineups -- both fives found for 195 of 197 clip(s) with none from the play-by-play
+  [synergy] 2026-11-14 Elmhurst@Hope: Synergy lineups -- both fives found for 177 of 178 clip(s) with none from the play-by-play
+  [synergy] 2026-11-17 Hope@NorthCentralIL: Synergy lineups -- both fives found for 177 of 184 clip(s) with none from the play-by-play
+  [synergy] 2026-11-15 OlivetCollege@TransylvaniaUni: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-20 OlivetCollege@SaginawValley: Synergy lineups -- both fives found for 198 of 201 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 BuenaVista@GustavusAdolphus: Synergy lineups -- both fives found for 166 of 167 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 UWWhitewater@Carroll(WI): Synergy play ids -- 191 of 191 clip(s) matched
+  [synergy] 2026-11-18 UWWhitewater@Elmhurst: Synergy play ids -- 171 of 171 clip(s) matched
+  [synergy] 2026-11-24 Hope@UWWhitewater: Synergy play ids -- 184 of 184 clip(s) matched
+  [synergy] 2026-11-14 Ripon@UWWhitewater: Synergy play ids -- 175 of 175 clip(s) matched
+  [synergy] 2026-11-07 Franklin@Hope: Synergy play ids -- 212 of 212 clip(s) matched
+  [synergy] 2026-11-07 Elmhurst@Ripon: Synergy play ids -- 178 of 178 clip(s) matched
+  [synergy] 2026-11-06 AndersonIND@Hope: Synergy play ids -- 201 of 201 clip(s) matched
+  [synergy] 2026-11-11 DePauw@Elmhurst: Synergy play ids -- 187 of 195 clip(s) matched
+  [synergy] 2026-11-07 GustavusAdolphus@Wash(StLouis): Synergy play ids -- 197 of 197 clip(s) matched
+  [synergy] 2026-11-06 GustavusAdolphus@TransylvaniaUni: Synergy play ids -- 197 of 197 clip(s) matched
+  [synergy] 2026-11-14 Elmhurst@Hope: Synergy play ids -- 178 of 178 clip(s) matched
+  [synergy] 2026-11-17 Hope@NorthCentralIL: Synergy play ids -- 184 of 184 clip(s) matched
+  [synergy] 2026-11-15 OlivetCollege@TransylvaniaUni: Synergy play ids -- 187 of 187 clip(s) matched
+  [synergy] 2026-11-06 Franklin@OlivetCollege: Synergy play ids -- 204 of 204 clip(s) matched
+  [synergy] 2026-11-20 OlivetCollege@SaginawValley: Synergy play ids -- 201 of 201 clip(s) matched
+  [synergy] 2026-11-24 BuenaVista@GustavusAdolphus: Synergy play ids -- 167 of 167 clip(s) matched
+  [synergy] 2026-11-28 HardinSimmons@OlivetCollege: Synergy play ids -- 200 of 200 clip(s) matched
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/D99vwO1cQ_2BrNCr1V1A_Q?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/D99vwO1cQ_2BrNCr1V1A_Q/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    61 × locator resolved to 21 elements. Proceeding with the first one: <div data-id="CmtUJLsMReaEp-W5kT-7yA">Brady Ward</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/D99vwO1cQ_2BrNCr1V1A_Q/games?league=NCAAB-III&season=26
+  [export lineups] 2026-11-08 BV@WPL: no FastScout play-by-play yet -- the game isn't on Wisconsin-(Platteville) Pioneers's 26 FastScout schedule yet (or has no box score)
+  [export lineups] 2026-11-07 Cal@WST: FastScout play-by-play 11_7_26 Calvin Knights @ UW-Stout Blue Devils_pbp.html; both fives for 128 of 167 clip(s)
+  Play calls: 4 clip(s) had a trailing action taken out of the name and put with the play's actions (Twirl, Swirl) -- e.g. 'Twins Right Twirl' = 'Twins Right' + Twirl
+  Play-call / formation names: 278 clip(s) written the same way as the most-used spelling (e.g. 'Blob #1' = 'BLOB #1', 'I-Form' = 'I Form', '4-1' = '41', '30 Snap' = 'Snap 30', '--' = No Formation)
+F:\uwwmensbball\parser\parser_lib\47_play_calls.py:4754: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise in a future error of pandas. Value '['Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow']' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[_m, "play_call_as_tagged"] = _snap_call[_m]
+F:\uwwmensbball\parser\parser_lib\47_play_calls.py:4760: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise in a future error of pandas. Value 'Left' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[_bl, "play_call_sub"] = _sub
+  Play-call remap (play_call_remap.csv): 517 clip(s) in 55 of 91 listed call(s) now carry the Situation / Formation / Play Call the coaches gave; the tagged call is kept in play_call_as_tagged
+  (remap: no clips use 35 listed call(s): Motion - Zoom, No Play Call, DD, Wide Screen #1, REMEBER THIS SET- BS-DS-CLear, Stagger-zoom, Swing-bs, WTF To ball Screen ...)
+  Play Call Subcategory: 25 clip(s) -- Twins Left (13), Snap 30 (3), Twins Right (3), Snap 10 (2), Gold Flip It (2), Ram 53 (1), Ram 15 (1)
+  Exhibition film left out of every play-call table: 201 clip(s) from OlivetCollege@SaginawValley (kept for Film Tagging)
+  This season only (2026-27): 1664 of 3115 clip(s) go into the brief's and the app's play-call tables (last season's 1451 stay for Film Tagging / tracking -- BRIEF_THIS_SEASON_ONLY = False uses them too)
+  !! Ripon@UWWhitewater: 2 clip(s) tagged with a call that names the other team (Ripon Motion #1) while UW-Whitewater had the ball -- left out of the play tables; re-check clip(s) 88, 95
+  play_call_summary: 301 offensive row(s), 317 defensive.
+  screen_coverage: 37 tagged screen coverage(s) -- Defenses UWW faced: 22, UWW defense: 8, Unknown: 4, Defenses opponent faced: 3
+  Motion breakdown: 29 team x family row(s); 73 Motion play(s) tagged with no action (uww_motion_needs_action -- Analytics > Film Tagging lists them)
+  screen defense by defender: 0 row(s) (defenders with 2+ tagged screens); action reads: 40 row(s) from Film Tagging's Actions / Players -- 12 team(s), 5 defender reaction row(s); screen help (Tagger): 2 help(s) by 2 defender(s)
+UWW games: 1971 clip(s) across 12 game(s); decoded {'No call': 1152, 'App tag': 444, 'Clean': 270, 'Untagged': 69, 'Partial': 29, 'Needs review': 7}; matched to play-by-play 613/1971 ({'synergy string': 469, 'player + clock': 82, 'clip order + player': 33, 'clock + result': 22, 'clip order + foul by the defense': 7}).
+  First unmatched clips (date, period, clock, player, result):
+    game_date period  Clock           player        result
+0  2025-12-20     H1    NaN  Donovan Collins  No Violation
+1  2025-12-20     H1  19:39  Donovan Collins    Make 3 Pts
+2  2025-12-20     H1  19:11     Brock Marino    Miss 2 Pts
+3  2025-12-20     H1  19:11     Brock Marino    Miss 2 Pts
+4  2025-12-20     H1  18:57  Korbin Heitzman      Turnover
+5  2025-12-20     H1    NaN    Collin Madson  No Violation
+  ... 1,352 more row(s) of 1,358 (SHOW_ROWS = 6)
+  Most-called: {'5 Out Motion': 126, 'Motion': 39, 'Flow': 35, 'BLOB': 33, 'SLOB': 23, 'Ball Screen': 22}
+  Shot clock estimated for 613/1971 clip(s) (needs a matched pbp event).
+  Defense tagged on 1148/1971 clip(s): {'Man-to-Man': 1140, '2-3 Zone': 7, 'ZONE': 1}; press on 218, coverage called on 829.
+    Possessions: 995 offensive, 976 defensive -> 578 defense-faced tag(s), 570 defense-played tag(s).
+upcoming-opponent games: 605 clip(s) across 3 game(s); decoded {'Untagged': 323, 'No call': 170, 'App tag': 112}; matched to play-by-play 350/605 ({'synergy string': 273, 'player + clock': 43, 'clock + result': 17, 'clip order + player': 13, 'clip order + foul by the defense': 4}).
+  First unmatched clips (date, period, clock, player, result):
+    game_date period Clock             player      result
+0  2026-11-20     H1  None       Sean Shenker  Miss 2 Pts
+1  2026-11-20     H1  None     Michael Sulaka  Miss 3 Pts
+2  2026-11-20     H1  None       Niko Newsome  Make 2 Pts
+3  2026-11-20     H1  None  Nathan Richardson    Turnover
+4  2026-11-20     H1  None       Niko Newsome  Make 2 Pts
+5  2026-11-20     H1  None    Conner Schipper  Make 2 Pts
+  ... 249 more row(s) of 255 (SHOW_ROWS = 6)
+  Most-called: {'Motion': 27, 'Spread Motion': 12, 'Wheel Motion': 9, 'BS': 8, 'Flow': 7, 'bs': 5}
+  Shot clock estimated for 350/605 clip(s) (needs a matched pbp event).
+  Defense tagged on 256/605 clip(s): {'2-3 Zone': 124, 'Man-to-Man': 108, '2-2-1 Press Into 2-3': 19, '2-2-1 into 2-3': 2, '2-2-1 Press Into Man': 2, '1-3-1': 1}; press on 36, coverage called on 605.
+    Possessions: 397 offensive, 208 defensive -> 116 defense-faced tag(s), 140 defense-played tag(s).
+Play-call problems:
+  - Olivet Comets plays file: 105 clip(s) have no Team value -- assumed OFFENSIVE possessions. Check them before trusting defense splits.
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  CLIP ORDER CHECK: 31 clip(s) sit at a spot in the game video that doesn't match their game clock (captured at the wrong place?):
+     game_date               game_code period  clip_number  video_start_s   clock                                                            description
+0   2026-11-06  Franklin@OlivetCollege     H1           40         2526.4   766.0        3 Rohan Pearson > Transition > Trailer > To Basket > Make 2 Pts
+1   2026-11-06  Franklin@OlivetCollege     H1           87         3633.6   302.0  5 Zaryen Moore > Spot-Up > No Dribble Jumper > Guarded > Long/3pt ...
+2   2026-11-06  Franklin@OlivetCollege     H1          104         4200.4   101.0                                 3 Sam Howard > No Play Type > Turnover
+3   2026-11-06  Franklin@OlivetCollege     H2          182         7022.8   513.0  4 Justin Harrington > Spot-Up > No Dribble Jumper > Guarded > Long...
+4   2026-11-06  Franklin@OlivetCollege     H2          217         8237.5   205.0  3 Rohan Pearson > Offensive Rebound > Short > Scoring Attempt > At...
+5   2026-11-06  Franklin@OlivetCollege     H2          225         8320.6   125.0      3 Rohan Pearson > Transition > Left Wing > To Basket > Miss 2 Pts
+6   2026-11-06  Franklin@OlivetCollege     H2          232         8494.1    44.0  0 Levi Stambaugh > Spot-Up > Drives Right > Dribble Jumper > Mediu...
+7   2026-11-06  Franklin@OlivetCollege     H2          233         8520.9    36.0    25 Kaden Temple > Transition > Ballhandler > To Basket > Miss 2 Pts
+8   2026-11-14           Elmhurst@Hope     H1           24         3474.8   850.0  1 Dominic Trelenberg > Offensive Rebound > Short > Scoring Attempt...
+9   2026-11-14      Ripon@UWWhitewater     H1           17          220.1  1001.0                     3 Keenan Rahn > Non Possession > Non Shooting Foul
+10  2026-11-14      Ripon@UWWhitewater     H1           43          692.5   707.0               15 Collin Madson > No Play Type > To Basket > Make 2 Pts
+11  2026-11-14      Ripon@UWWhitewater     H1           53          870.8   590.0  12 Tyshawn Teague-Johnson > P&R Ball Handler > Left P&R > Side > D...
+12  2026-11-14      Ripon@UWWhitewater     H1           55          888.0   565.0  42 Jack Field > Post-Up > Right Block > Right Shoulder > Dribble M...
+13  2026-11-14      Ripon@UWWhitewater     H2          160         2939.3   576.0  5 Isaiah Robinson > P&R Ball Handler > Left P&R > Side > Dribble O...
+14  2026-11-14      Ripon@UWWhitewater     H2          178         3288.5   205.0             5 Isaiah Robinson > Offensive Rebound > Long > Run Offense
+  ... 16 more row(s) of 31 (SHOW_ROWS = 15)
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  [time] 47_play_calls: 5.4 min
+
+===== cell 112 48_jersey_number_recognizer =====
+
+===== cell 114 49_jersey_number_reader_test =====
+
+===== cell 117 50c_outfit_check =====
+
+===== cell 119 50d_reid_check =====
+
+===== cell 120 50_player_tracking =====
+  [tracking] filled 196 team lineup(s) for clips with no game clock, from the clips just before and after them (same five on both sides = nobody subbed)
+  [reuse] uww_player_tracks: the last run's 1,593 row(s)
+  [reuse] uww_tracking_report: the last run's 1 row(s)
+  [reuse] uww_trk_event_candidates: the last run's 9 row(s)
+  [reuse] uww_trk_lineup_slots: the last run's 70 row(s)
+  [reuse] player tracking (switched off this run): the last run's results put back on 181 clip(s) (18 column(s))
+  Passes per possession: 12 tracked possession(s) with an estimated pass count; 209 of 1514 possession(s) end on a pass (Synergy 'Ball Delivered') -> uww_pass_counts / uww_pass_summary
+
+===== cell 122 50b_detector_compare =====
+
+===== cell 123  =====
+
+===== cell 125 51_court_mapping =====
+  [reuse] court mapping (switched off this run): the last run's results put back on 2,650 clip(s) (2 column(s))
+
+===== cell 127 53_tag_model =====
+  [reuse] tag model (switched off this run): the last run's results put back on 3,115 clip(s) (21 column(s))
+  [reuse] uww_tag_model_report: the last run's 10 row(s)
+  Automatic answers used for untagged plays / prefilled in Film Tagging: defense, situation, primary_action, offball_coverage, screener | offered as 'not sure' only: formation, play_call, press, ball_screen_coverage, screen_defender
+  Tag model history: 0 field(s) changed since the last run -> uww_tag_model_history.csv (the app: Analytics > Film Tagging > How good is the automatic tagging?)
+
+===== cell 129 54_tracking_insights =====
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (212 on the branch; its newest commit: 2026-12-02 14:17:41 -0600  Play review: 2026-11-06|Franklin@OlivetCollege by Guest)
+Tracking insights: matchups 20, help 11, screens 11, screen_coverage 14, screen_pairs 5, sets 1, set_clips 9, inbounds 0, zone_press 0, coverage_execution 10, spacing 1, roles 280, clips 14, matchups_raw 222, help_raw 827, matchups_by_game 22, help_by_game 12, screen_coverage_by_game 16, screen_pairs_by_game 6, sets_by_game 1, inbounds_by_game 0, zone_press_by_game 0, coverage_execution_by_game 12, spacing_by_game 1
+
+===== cell 131 55_court_insights =====
+  [court] tracked shots: 0 placed, 7 set aside (spot didn't match the shot in the play-by-play)
+  [court] five back: 1 transition shot(s); 0 with all five defenders on film one second before the shot
+Court insights: 14 possession(s) on the court -- shots 7, shot_zones 0, heat 565, screens 11, screen_zones 10, help 11, zone_press 0, spacing 1, diagrams 13, report 0, uww_transition_five_back 1, uww_transition_five_back_summary 1, shot_zones_by_game 0, heat_by_game 695, screen_zones_by_game 10, help_by_game 12, zone_press_by_game 0, spacing_by_game 1, uww_transition_five_back_summary_by_game 1
+  Check: 14% of 7 tracked shots land on the right side of the 3-pt line for what Synergy called them (low = the court mapping or the shooter pick needs work).
+
+===== cell 133 55c_play_review =====
+
+===== cell 135 55d_defensive_roles =====
+Defensive roles: 423 player(s) -- 354 from play-by-play only, 50 from position only, 10 from coach tags, 7 from film tracking, 2 from coach tags + film (11 marked low sample)
+  roles: Low Activity 209; Point of Attack 101; Helper 55; Mobile Big 37; Anchor Big 16; Wing Stopper 4; Chaser 1
+
+===== cell 136 55e_film_quality =====
+Film on Olivet Comets: no tracked games yet; 187 coach-tagged possessions on offense, 218 on defense.
+Film on UW-Whitewater: 2 tracked games (11/7/26 vs Carroll (WI) Pioneers; 11/14/26 vs Ripon Red Hawks, 13 clips) -- players named on 26% of floor spots; 974 coach-tagged possessions on offense, 921 on defense. Brief: per-player film reads off (named 26%, needs 50%), court sections off (placed <NA>%, shot spots agree <NA>% -- needs 60% and 80%). The app shows everything either way.
+Film on Wisconsin-(Whitewater) Warhawks: no tracked games yet; 79 coach-tagged possessions on offense, 62 on defense.
+
+===== cell 137 55f_play_videos =====
+[play videos] reading https://fastscout.fastmodelsports.com/plays/plays?league=NCAAB-III&season=26
+[play videos] 41 play(s) listed, 36 with a video
+[play videos] 3 play video(s) in ../data\play_videos (7.4 MB; biggest 2.7 MB)
+!! [play videos] not saved -- Specials / Hawk: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"4\"]").first
+    - locator resolved to <tr data-pvi="4" class="cursor-
+!! [play videos] not saved -- Specials / Hawkeye: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"5\"]").first
+    - locator resolved to <tr data-pvi="5" class="cursor-
+!! [play videos] not saved -- Specials / Secondary: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"6\"]").first
+    - locator resolved to <tr data-pvi="6" class="cursor-
+!! [play videos] not saved -- Specials / Secondary- RAM: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"7\"]").first
+    - locator resolved to <tr data-pvi="7" class="cursor-
+!! [play videos] not saved -- Specials / Wizard: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"8\"]").first
+    - locator resolved to <tr data-pvi="8" class="cursor-
+!! [play videos] not saved -- Specials / Zona: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"9\"]").first
+    - locator resolved to <tr data-pvi="9" class="cursor-
+!! [play videos] not saved -- ELOB / "20": TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"10\"]").first
+    - locator resolved to <tr data-pvi="10" class="curso
+!! [play videos] not saved -- Snap / 20 Snap (flip): TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"11\"]").first
+    - locator resolved to <tr data-pvi="11" class="curso
+!! [play videos] not saved -- Snap / 30 (flip): TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"12\"]").first
+    - locator resolved to <tr data-pvi="12" class="curso
+!! [play videos] not saved -- Snap / 40 Snap: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"13\"]").first
+    - locator resolved to <tr data-pvi="13" class="curso
+!! [play videos] not saved -- Over / Cheetah: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"14\"]").first
+    - locator resolved to <tr data-pvi="14" class="curso
+!! [play videos] not saved -- Bursts / Cobra: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"15\"]").first
+    - locator resolved to <tr data-pvi="15" class="curso
+!! [play videos] not saved -- Bursts / Fox: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"16\"]").first
+    - locator resolved to <tr data-pvi="16" class="curso
+!! [play videos] not saved -- Transition / Get: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"17\"]").first
+    - locator resolved to <tr data-pvi="17" class="curso
+!! [play videos] not saved -- Specials / Kentucky: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"18\"]").first
+    - locator resolved to <tr data-pvi="18" class="curso
+!! [play videos] not saved -- Specials / Panther 2 "P2": TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"19\"]").first
+    - locator resolved to <tr data-pvi="19" class="curso
+!! [play videos] not saved -- Specials / Panther-4 "P4": TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"20\"]").first
+    - locator resolved to <tr data-pvi="20" class="curso
+!! [play videos] not saved -- Specials / Panther "P": TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"21\"]").first
+    - locator resolved to <tr data-pvi="21" class="curso
+!! [play videos] not saved -- Over / Pin Flair: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"22\"]").first
+    - locator resolved to <tr data-pvi="22" class="curso
+!! [play videos] not saved -- Entries / Pistol: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"23\"]").first
+    - locator resolved to <tr data-pvi="23" class="curso
+!! [play videos] not saved -- Transition / Pitch: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"24\"]").first
+    - locator resolved to <tr data-pvi="24" class="curso
+!! [play videos] not saved -- Bursts / Rhino: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"25\"]").first
+    - locator resolved to <tr data-pvi="25" class="curso
+!! [play videos] not saved -- SLOB / Snap: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"26\"]").first
+    - locator resolved to <tr data-pvi="26" class="curso
+!! [play videos] not saved -- Over / Swirl (No Fist): TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"27\"]").first
+    - locator resolved to <tr data-pvi="27" class="curso
+!! [play videos] not saved -- Twins / Top Smash: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"28\"]").first
+    - locator resolved to <tr data-pvi="28" class="curso
+!! [play videos] not saved -- SLOB / Twins: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"29\"]").first
+    - locator resolved to <tr data-pvi="29" class="curso
+!! [play videos] not saved -- Twins / Twins Pitch: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"30\"]").first
+    - locator resolved to <tr data-pvi="30" class="curso
+!! [play videos] not saved -- Twins / Twins Pitch Keep: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"31\"]").first
+    - locator resolved to <tr data-pvi="31" class="curso
+!! [play videos] not saved -- Twins / Twins Pitch Pistol: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"32\"]").first
+    - locator resolved to <tr data-pvi="32" class="curso
+!! [play videos] not saved -- Twins / Twins Pitch Wrap: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"33\"]").first
+    - locator resolved to <tr data-pvi="33" class="curso
+!! [play videos] not saved -- Twins / Twins Up: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"34\"]").first
+    - locator resolved to <tr data-pvi="34" class="curso
+!! [play videos] not saved -- Specials / Wildcat: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"35\"]").first
+    - locator resolved to <tr data-pvi="35" class="curso
+!! [play videos] not saved -- Bursts / Zebra: TimeoutError: Locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator("tr[data-pvi=\"36\"]").first
+    - locator resolved to <tr data-pvi="36" class="curso
+  [time] 55f_play_videos: 6.0 min
+
+===== cell 139 56_compute_biggest_scoring_runs_and_largest =====
+Scoring runs and largest leads: 5 game(s) (lineups for each are in scoring_runs)
+         date                          opponent  UWW run  opp run  UWW lead  opp lead
+0  2026-11-07             Carroll (WI) Pioneers       10        9         4        16
+1  2026-11-18                 Elmhurst Bluejays        6       13         6        11
+2  2026-11-28  Gustavus Adolphus Golden Gusties        7       15        13        13
+3  2026-11-24              Hope Flying Dutchmen       12        7         6        11
+4  2026-11-14                   Ripon Red Hawks       11        9        19         2
+
+===== cell 141 57_surface_clutch_time_events_with_lineup =====
+                   opponent period time_remaining                   team  \
+391         Ripon Red Hawks     H2     04:50 (H2)          UW-Whitewater   
+392         Ripon Red Hawks     H2     04:50 (H2)        Ripon Red Hawks   
+395         Ripon Red Hawks     H2     04:34 (H2)        Ripon Red Hawks   
+396         Ripon Red Hawks     H2     04:06 (H2)          UW-Whitewater   
+398         Ripon Red Hawks     H2     04:02 (H2)          UW-Whitewater   
+...                     ...    ...            ...                    ...   
+2362  Carroll (WI) Pioneers     H2     00:17 (H2)          UW-Whitewater   
+2363  Carroll (WI) Pioneers     H2     00:17 (H2)          UW-Whitewater   
+2367  Carroll (WI) Pioneers     H2     00:06 (H2)  Carroll (WI) Pioneers   
+2368  Carroll (WI) Pioneers     H2     00:06 (H2)          UW-Whitewater   
+2371  Carroll (WI) Pioneers     H2     00:01 (H2)  Carroll (WI) Pioneers   
+
+                      player         event_type  \
+391            Kelton McEwen           turnover   
+392             Seth Bunders              steal   
+395            Michael Asman          made_shot   
+396            Rashad Rogers        missed_shot   
+398             JR Lukenbill          made_shot   
+...                      ...                ...   
+2362  Tyshawn Teague-Johnson  free_throw_missed   
+2363  Tyshawn Teague-Johnson    free_throw_made   
+2367          Peyton McKenna        missed_shot   
+2368  Tyshawn Teague-Johnson              block   
+2371           Dennis Estepp        missed_shot   
+
+                                               raw_text  uww_score  opp_score  \
+391                  Kelton McEwen Turnover (Lost Ball)       61.0       56.0   
+392                                 Seth Bunders Steals       61.0       56.0   
+395                   Michael Asman Makes 2PT Hook Shot       61.0       58.0   
+396                  Rashad Rogers Misses 3PT Jump Shot       61.0       58.0   
+398                              JR Lukenbill Makes 2PT       63.0       58.0   
+...                                                 ...        ...        ...   
+2362  Tyshawn Teague-Johnson Misses Free Throw (2 of 2)       77.0       74.0   
+2363   Tyshawn Teague-Johnson Makes Free Throw (1 of 2)       78.0       74.0   
+2367          Peyton McKenna Misses 2PT Layup (Blocked)       78.0       74.0   
+2368                      Tyshawn Teague-Johnson Blocks       78.0       74.0   
+2371                 Dennis Estepp Misses 3PT Jump Shot       78.0       74.0   
+
+                                                                               uww_lineup  \
+391            Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+392            Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+395            Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+396            Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+398            Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+...                                                                                   ...   
+2362  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+2363  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+2367  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+2368  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+2371  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+
+                                                                            opp_lineup  
+391             Jackson Flowers, Michael Asman, Nick Ahlquist, Sam Leoni, Seth Bunders  
+392             Jackson Flowers, Michael Asman, Nick Ahlquist, Sam Leoni, Seth Bunders  
+395               Jackson Flowers, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders  
+396               Jackson Flowers, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders  
+398               Jackson Flowers, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders  
+...                                                                                ...  
+2362  Dennis Estepp, Jimmy Tarjan, Logan Steffensmeier, Michael McNabb, Peyton McKenna  
+2363  Dennis Estepp, Jimmy Tarjan, Logan Steffensmeier, Michael McNabb, Peyton McKenna  
+2367  Cale Buboltz, Dennis Estepp, Logan Steffensmeier, Michael McNabb, Peyton McKenna  
+2368  Cale Buboltz, Dennis Estepp, Logan Steffensmeier, Michael McNabb, Peyton McKenna  
+2371  Cale Buboltz, Dennis Estepp, Logan Steffensmeier, Michael McNabb, Peyton McKenna  
+
+[142 rows x 11 columns]
+
+Clutch-time points scored, by team:
+                           opponent   game_date                   team  points
+0             Carroll (WI) Pioneers  2026-11-07  Carroll (WI) Pioneers       8
+1             Carroll (WI) Pioneers  2026-11-07          UW-Whitewater      14
+2                 Elmhurst Bluejays  2026-11-18      Elmhurst Bluejays      10
+3                 Elmhurst Bluejays  2026-11-18          UW-Whitewater       2
+4  Gustavus Adolphus Golden Gusties  2026-11-28          UW-Whitewater       6
+5              Hope Flying Dutchmen  2026-11-24   Hope Flying Dutchmen      13
+6              Hope Flying Dutchmen  2026-11-24          UW-Whitewater      16
+7                   Ripon Red Hawks  2026-11-14        Ripon Red Hawks      14
+8                   Ripon Red Hawks  2026-11-14          UW-Whitewater      12
+
+UWW's 5-man lineup(s) used in clutch time, by game:
+  Carroll (WI) Pioneers 2026-11-07: ['Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson', 'Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson']
+  Elmhurst Bluejays 2026-11-18: ['Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Kelton McEwen', 'Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers', 'Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson', 'Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson', 'Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson']
+  Gustavus Adolphus Golden Gusties 2026-11-28: ['Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson', 'Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson', 'Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo']
+  Hope Flying Dutchmen 2026-11-24: ['Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald', 'Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson', 'Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson', 'Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson', 'Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson', 'Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson', 'Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson']
+  Ripon Red Hawks 2026-11-14: ['Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers', 'Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson', 'Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers', 'Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers']
+
+===== cell 143 58_cross_reference_actual_pbp_turnovers =====
+                           opponent outcome  ball_security_was_a_key  \
+0                   Ripon Red Hawks       W                    False   
+1                 Elmhurst Bluejays       L                     True   
+2              Hope Flying Dutchmen       W                    False   
+3  Gustavus Adolphus Golden Gusties       L                    False   
+4             Carroll (WI) Pioneers       W                    False   
+
+   uww_actual_turnovers uww_season_avg_turnovers uww_vs_season_avg  \
+0                    17                     None              None   
+1                    11                     None              None   
+2                    10                     None              None   
+3                    18                     None              None   
+4                     9                     None              None   
+
+   opponent_actual_turnovers uww_season_avg_turnovers_forced  \
+0                         11                            None   
+1                         15                            None   
+2                         18                            None   
+3                         11                            None   
+4                         13                            None   
+
+   turnover_margin_uww_favor  
+0                         -6  
+1                          4  
+2                          8  
+3                         -7  
+4                          4  
+Actual PBP turnovers vs. the Keys-to-Victory 'Ball Security / Turnovers' emphasis:
+
+Ripon Red Hawks (W): ball security was NOT called out as a pre-game key.
+    UWW committed 17 turnovers this game vs. their N/A season average (N/A).
+    Ripon Red Hawks committed 11 turnovers (UWW forces N/A/gm on average).
+    Turnover margin (opponent TOs minus UWW TOs): -6 (against UWW)
+
+Elmhurst Bluejays (L): ball security WAS called out as a pre-game key.
+    UWW committed 11 turnovers this game vs. their N/A season average (N/A).
+    Elmhurst Bluejays committed 15 turnovers (UWW forces N/A/gm on average).
+    Turnover margin (opponent TOs minus UWW TOs): +4 (in UWW's favor)
+
+Hope Flying Dutchmen (W): ball security was NOT called out as a pre-game key.
+    UWW committed 10 turnovers this game vs. their N/A season average (N/A).
+    Hope Flying Dutchmen committed 18 turnovers (UWW forces N/A/gm on average).
+    Turnover margin (opponent TOs minus UWW TOs): +8 (in UWW's favor)
+
+Gustavus Adolphus Golden Gusties (L): ball security was NOT called out as a pre-game key.
+    UWW committed 18 turnovers this game vs. their N/A season average (N/A).
+    Gustavus Adolphus Golden Gusties committed 11 turnovers (UWW forces N/A/gm on average).
+    Turnover margin (opponent TOs minus UWW TOs): -7 (against UWW)
+
+Carroll (WI) Pioneers (W): ball security was NOT called out as a pre-game key.
+    UWW committed 9 turnovers this game vs. their N/A season average (N/A).
+    Carroll (WI) Pioneers committed 13 turnovers (UWW forces N/A/gm on average).
+    Turnover margin (opponent TOs minus UWW TOs): +4 (in UWW's favor)
+
+Win/loss record by who actually won the turnover battle (PBP-verified, once enough games have PBP data):
+   won_turnover_battle  games  wins  losses  win_pct
+0                False      2     1       1    0.500
+1                 True      3     2       1    0.667
+
+UWW turnovers by 5-man lineup on the floor:
+                            opponent  \
+40                   Ripon Red Hawks   
+23  Gustavus Adolphus Golden Gusties   
+2              Carroll (WI) Pioneers   
+35                   Ripon Red Hawks   
+27              Hope Flying Dutchmen   
+17  Gustavus Adolphus Golden Gusties   
+16  Gustavus Adolphus Golden Gusties   
+21  Gustavus Adolphus Golden Gusties   
+38                   Ripon Red Hawks   
+6                  Elmhurst Bluejays   
+3              Carroll (WI) Pioneers   
+12                 Elmhurst Bluejays   
+37                   Ripon Red Hawks   
+36                   Ripon Red Hawks   
+34                   Ripon Red Hawks   
+25              Hope Flying Dutchmen   
+33              Hope Flying Dutchmen   
+32              Hope Flying Dutchmen   
+31              Hope Flying Dutchmen   
+39                   Ripon Red Hawks   
+30              Hope Flying Dutchmen   
+29              Hope Flying Dutchmen   
+28              Hope Flying Dutchmen   
+26              Hope Flying Dutchmen   
+0              Carroll (WI) Pioneers   
+24  Gustavus Adolphus Golden Gusties   
+11                 Elmhurst Bluejays   
+4              Carroll (WI) Pioneers   
+5              Carroll (WI) Pioneers   
+7                  Elmhurst Bluejays   
+8                  Elmhurst Bluejays   
+9                  Elmhurst Bluejays   
+10                 Elmhurst Bluejays   
+13                 Elmhurst Bluejays   
+22  Gustavus Adolphus Golden Gusties   
+14                 Elmhurst Bluejays   
+15  Gustavus Adolphus Golden Gusties   
+18  Gustavus Adolphus Golden Gusties   
+19  Gustavus Adolphus Golden Gusties   
+20  Gustavus Adolphus Golden Gusties   
+1              Carroll (WI) Pioneers   
+41                   Ripon Red Hawks   
+
+                                                                                  uww_lineup  \
+40      Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+23      Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+2       Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+35    Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson   
+27          Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo   
+17       Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson   
+16       Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson   
+21      Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+38                  Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann   
+6     Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson   
+3          Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+12       Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+37                Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+36      Collin Madson, Darius Chestnut, Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson   
+34     Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson   
+25              Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald   
+33         Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo   
+32    Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+31      Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+39                  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Taveon Vann   
+30              Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald   
+29            Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Trent Grunewald   
+28               Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo   
+26       Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson   
+0                   Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann   
+24     Isaiah Robinson, Luke Paddock, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+11                Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+4                 Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo   
+5     Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo   
+7            Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo   
+8        Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+9              Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald   
+10      Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+13      Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+22    Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+14  Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo   
+15              Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald   
+18       Brock Marino, Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo   
+19             Brock Marino, Isaiah Robinson, Luke Paddock, Trent Grunewald, Zavier Castillo   
+20             Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Trent Grunewald   
+1        Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+41        Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson   
+
+    turnovers  
+40          8  
+23          6  
+2           3  
+35          2  
+27          2  
+17          2  
+16          2  
+21          2  
+38          2  
+6           2  
+3           2  
+12          2  
+37          1  
+36          1  
+34          1  
+25          1  
+33          1  
+32          1  
+31          1  
+39          1  
+30          1  
+29          1  
+28          1  
+26          1  
+0           1  
+24          1  
+11          1  
+4           1  
+5           1  
+7           1  
+8           1  
+9           1  
+10          1  
+13          1  
+22          1  
+14          1  
+15          1  
+18          1  
+19          1  
+20          1  
+1           1  
+41          1  
+
+Opponent turnovers by their 5-man lineup on the floor:
+                            opponent  \
+21  Gustavus Adolphus Golden Gusties   
+38                   Ripon Red Hawks   
+29              Hope Flying Dutchmen   
+11                 Elmhurst Bluejays   
+10                 Elmhurst Bluejays   
+33              Hope Flying Dutchmen   
+22  Gustavus Adolphus Golden Gusties   
+15                 Elmhurst Bluejays   
+35              Hope Flying Dutchmen   
+12                 Elmhurst Bluejays   
+13                 Elmhurst Bluejays   
+37                   Ripon Red Hawks   
+7              Carroll (WI) Pioneers   
+6              Carroll (WI) Pioneers   
+5              Carroll (WI) Pioneers   
+4              Carroll (WI) Pioneers   
+24              Hope Flying Dutchmen   
+36                   Ripon Red Hawks   
+30              Hope Flying Dutchmen   
+0              Carroll (WI) Pioneers   
+31              Hope Flying Dutchmen   
+32              Hope Flying Dutchmen   
+34              Hope Flying Dutchmen   
+27              Hope Flying Dutchmen   
+39                   Ripon Red Hawks   
+28              Hope Flying Dutchmen   
+20  Gustavus Adolphus Golden Gusties   
+26              Hope Flying Dutchmen   
+25              Hope Flying Dutchmen   
+23  Gustavus Adolphus Golden Gusties   
+1              Carroll (WI) Pioneers   
+19  Gustavus Adolphus Golden Gusties   
+18  Gustavus Adolphus Golden Gusties   
+17                 Elmhurst Bluejays   
+16                 Elmhurst Bluejays   
+14                 Elmhurst Bluejays   
+9                  Elmhurst Bluejays   
+8              Carroll (WI) Pioneers   
+3              Carroll (WI) Pioneers   
+2              Carroll (WI) Pioneers   
+40                   Ripon Red Hawks   
+
+                                                                             opp_lineup  \
+21              Andrew Quam, Jake Schmitt, Landon Dimler, Myles Barnette, Obinna Izuora   
+38             Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth Bunders   
+29              Avery Sanchez, Brendan Cargill, Kyle Blauch, Orion Yant, Tucker Walther   
+11    Aidyn Boone, Dominic Trelenberg, Jack Cherry, Talen Pearson, Vinnie Adjahoungbeta   
+10    Aidyn Boone, Dominic Trelenberg, EJ Marshall, Talen Pearson, Vinnie Adjahoungbeta   
+33                       Brady Miller, Carter Bishop, Jared Ryg, Kaden Grau, Orion Yant   
+22            Drew Kolander, Jake Schmitt, Landon Dimler, Myles Barnette, Obinna Izuora   
+15     Chris Ketchum, Dominic Trelenberg, EJ Marshall, Luke Smith, Vinnie Adjahoungbeta   
+35                   Brady Miller, Carter Bishop, Jared Ryg, Orion Yant, Tucker Walther   
+12     Aidyn Boone, Dominic Trelenberg, Luke Smith, Talen Pearson, Vinnie Adjahoungbeta   
+13                 Andy Colvin, DJ Jervier, Dominic Trelenberg, EJ Marshall, Luke Smith   
+37              Christian Wilson, Jackson Flowers, Joey Daun, Landon Lee, Michael Asman   
+7   Dennis Estepp, Hayden Stebbins, Logan Steffensmeier, Michael McNabb, Peyton McKenna   
+6            Dennis Estepp, Hayden Stebbins, Jimmy Tarjan, Lucas Parker, Michael McNabb   
+5               Dennis Estepp, Greg Smith, Jimmy Tarjan, Michael McNabb, Peyton McKenna   
+4      Cale Buboltz, Dennis Estepp, Logan Steffensmeier, Michael McNabb, Peyton McKenna   
+24             Avery Sanchez, Brady Miller, Brendan Cargill, Orion Yant, Tucker Walther   
+36                   Anton Kilde, Jose Gonzales, Michael Asman, Sam Leoni, Seth Bunders   
+30             Avery Sanchez, Brendan Cargill, Orion Yant, Sean Wesolek, Tucker Walther   
+0        Cai Joseph, Cale Buboltz, Hayden Stebbins, Logan Steffensmeier, Peyton McKenna   
+31           Brady Miller, Brendan Cargill, Carter Bishop, Carter Goodyke, Sean Wesolek   
+32          Brady Miller, Brendan Cargill, Carter Goodyke, Sean Wesolek, Tucker Walther   
+34                     Brady Miller, Carter Bishop, Jared Ryg, Orion Yant, Sean Wesolek   
+27          Avery Sanchez, Brendan Cargill, Carter Bishop, Carter Goodyke, Sean Wesolek   
+39                 Jackson Flowers, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders   
+28              Avery Sanchez, Brendan Cargill, Carter Bishop, Orion Yant, Sean Wesolek   
+20            Andrew Quam, Drew Kolander, Jake Schmitt, Myles Barnette, Tavian Crawford   
+26            Avery Sanchez, Brendan Cargill, Carter Bishop, Carter Goodyke, Orion Yant   
+25           Avery Sanchez, Brady Miller, Brendan Cargill, Sean Wesolek, Tucker Walther   
+23         Drew Kolander, Landon Dimler, Myles Barnette, Obinna Izuora, Tavian Crawford   
+1                Cai Joseph, Cale Buboltz, Jimmy Tarjan, Michael McNabb, Peyton McKenna   
+19              Andrew Quam, Drew Kolander, Jake Schmitt, Myles Barnette, Obinna Izuora   
+18             Andrew Quam, Drew Kolander, Ethan Sonju, Myles Barnette, Tavian Crawford   
+17   Chris Ketchum, Dominic Trelenberg, Luke Smith, Talen Pearson, Vinnie Adjahoungbeta   
+16     Chris Ketchum, Dominic Trelenberg, Jack Cherry, Luke Smith, Vinnie Adjahoungbeta   
+14    Andy Colvin, Dominic Trelenberg, Jack Cherry, Talen Pearson, Vinnie Adjahoungbeta   
+9       Aidyn Boone, Dominic Trelenberg, EJ Marshall, Jack Cherry, Vinnie Adjahoungbeta   
+8      Dennis Estepp, Jimmy Tarjan, Logan Steffensmeier, Michael McNabb, Peyton McKenna   
+3     Cale Buboltz, Dennis Estepp, Hayden Stebbins, Logan Steffensmeier, Peyton McKenna   
+2         Cai Joseph, Cale Buboltz, Logan Steffensmeier, Michael McNabb, Peyton McKenna   
+40                   Jose Gonzales, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders   
+
+    turnovers  
+21          5  
+38          5  
+29          4  
+11          3  
+10          2  
+33          2  
+22          2  
+15          2  
+35          2  
+12          2  
+13          2  
+37          2  
+7           2  
+6           2  
+5           2  
+4           2  
+24          2  
+36          2  
+30          1  
+0           1  
+31          1  
+32          1  
+34          1  
+27          1  
+39          1  
+28          1  
+20          1  
+26          1  
+25          1  
+23          1  
+1           1  
+19          1  
+18          1  
+17          1  
+16          1  
+14          1  
+9           1  
+8           1  
+3           1  
+2           1  
+40          1  
+
+===== cell 145 59_cross_reference_actual_pbp_rebounding =====
+                           opponent outcome  rebounding_was_a_key  \
+0                   Ripon Red Hawks       W                  True   
+1                 Elmhurst Bluejays       L                  True   
+2              Hope Flying Dutchmen       W                  True   
+3  Gustavus Adolphus Golden Gusties       L                  True   
+4             Carroll (WI) Pioneers       W                 False   
+
+   uww_actual_reb uww_season_avg_reb uww_vs_season_avg_reb  uww_actual_oreb  \
+0              39               None                  None               15   
+1              19               None                  None                2   
+2              32               None                  None                7   
+3              31               None                  None               12   
+4              29               None                  None                7   
+
+   uww_actual_dreb  opponent_actual_reb uww_season_avg_reb_allowed  \
+0               24                   21                       None   
+1               17                   35                       None   
+2               25                   34                       None   
+3               19                   26                       None   
+4               22                   37                       None   
+
+   opponent_actual_oreb  opponent_actual_dreb  rebound_margin_uww_favor  
+0                     7                    14                        18  
+1                    10                    25                       -16  
+2                     5                    29                        -2  
+3                     6                    20                         5  
+4                    14                    23                        -8  
+Actual PBP rebounding vs. the Keys-to-Victory 'Rebounding' emphasis:
+
+Ripon Red Hawks (W): rebounding WAS called out as a pre-game key.
+    UWW grabbed 39 rebounds (15 off. / 24 def.) this game vs. their N/A season average (N/A).
+    Ripon Red Hawks grabbed 21 rebounds (7 off. / 14 def.) -- UWW allows N/A/gm on average.
+    Rebound margin (UWW minus opponent): +18 (in UWW's favor)
+
+Elmhurst Bluejays (L): rebounding WAS called out as a pre-game key.
+    UWW grabbed 19 rebounds (2 off. / 17 def.) this game vs. their N/A season average (N/A).
+    Elmhurst Bluejays grabbed 35 rebounds (10 off. / 25 def.) -- UWW allows N/A/gm on average.
+    Rebound margin (UWW minus opponent): -16 (against UWW)
+
+Hope Flying Dutchmen (W): rebounding WAS called out as a pre-game key.
+    UWW grabbed 32 rebounds (7 off. / 25 def.) this game vs. their N/A season average (N/A).
+    Hope Flying Dutchmen grabbed 34 rebounds (5 off. / 29 def.) -- UWW allows N/A/gm on average.
+    Rebound margin (UWW minus opponent): -2 (against UWW)
+
+Gustavus Adolphus Golden Gusties (L): rebounding WAS called out as a pre-game key.
+    UWW grabbed 31 rebounds (12 off. / 19 def.) this game vs. their N/A season average (N/A).
+    Gustavus Adolphus Golden Gusties grabbed 26 rebounds (6 off. / 20 def.) -- UWW allows N/A/gm on average.
+    Rebound margin (UWW minus opponent): +5 (in UWW's favor)
+
+Carroll (WI) Pioneers (W): rebounding was NOT called out as a pre-game key.
+    UWW grabbed 29 rebounds (7 off. / 22 def.) this game vs. their N/A season average (N/A).
+    Carroll (WI) Pioneers grabbed 37 rebounds (14 off. / 23 def.) -- UWW allows N/A/gm on average.
+    Rebound margin (UWW minus opponent): -8 (against UWW)
+
+Win/loss record by who actually won the rebound battle (PBP-verified, once enough games have PBP data):
+   won_rebound_battle  games  wins  losses  win_pct
+0               False      3     2       1    0.667
+1                True      2     1       1    0.500
+
+UWW rebounds by 5-man lineup on the floor:
+                            opponent  \
+47                   Ripon Red Hawks   
+2              Carroll (WI) Pioneers   
+26  Gustavus Adolphus Golden Gusties   
+1              Carroll (WI) Pioneers   
+51                   Ripon Red Hawks   
+39              Hope Flying Dutchmen   
+48                   Ripon Red Hawks   
+6              Carroll (WI) Pioneers   
+41              Hope Flying Dutchmen   
+42              Hope Flying Dutchmen   
+24  Gustavus Adolphus Golden Gusties   
+23  Gustavus Adolphus Golden Gusties   
+20  Gustavus Adolphus Golden Gusties   
+46                   Ripon Red Hawks   
+14                 Elmhurst Bluejays   
+15                 Elmhurst Bluejays   
+45                   Ripon Red Hawks   
+12                 Elmhurst Bluejays   
+7                  Elmhurst Bluejays   
+5              Carroll (WI) Pioneers   
+40              Hope Flying Dutchmen   
+49                   Ripon Red Hawks   
+35              Hope Flying Dutchmen   
+32              Hope Flying Dutchmen   
+52                   Ripon Red Hawks   
+27  Gustavus Adolphus Golden Gusties   
+53                   Ripon Red Hawks   
+25  Gustavus Adolphus Golden Gusties   
+4              Carroll (WI) Pioneers   
+17  Gustavus Adolphus Golden Gusties   
+3              Carroll (WI) Pioneers   
+50                   Ripon Red Hawks   
+8                  Elmhurst Bluejays   
+9                  Elmhurst Bluejays   
+10                 Elmhurst Bluejays   
+11                 Elmhurst Bluejays   
+13                 Elmhurst Bluejays   
+44                   Ripon Red Hawks   
+43              Hope Flying Dutchmen   
+16  Gustavus Adolphus Golden Gusties   
+18  Gustavus Adolphus Golden Gusties   
+28              Hope Flying Dutchmen   
+19  Gustavus Adolphus Golden Gusties   
+38              Hope Flying Dutchmen   
+37              Hope Flying Dutchmen   
+36              Hope Flying Dutchmen   
+21  Gustavus Adolphus Golden Gusties   
+34              Hope Flying Dutchmen   
+33              Hope Flying Dutchmen   
+22  Gustavus Adolphus Golden Gusties   
+31              Hope Flying Dutchmen   
+30              Hope Flying Dutchmen   
+29              Hope Flying Dutchmen   
+0              Carroll (WI) Pioneers   
+
+                                                                                uww_lineup  \
+47              Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+2     Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+26    Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+1      Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+51    Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+39    Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+48                Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann   
+6     Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo   
+41  Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+42                   Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson   
+24  Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson   
+23    Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+20     Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson   
+46    Collin Madson, Darius Chestnut, Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson   
+14    Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+15           Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo   
+45  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson   
+12     Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+7    Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson   
+5      Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo   
+40  Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson   
+49      Collin Madson, Darius Chestnut, JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson   
+35         Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald   
+32        Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo   
+52      Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson   
+27   Isaiah Robinson, Luke Paddock, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+53   Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson   
+25  Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+4               Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo   
+17     Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson   
+3        Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+50              Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+8   Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson   
+9      Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+10    Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+11            Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald   
+13            Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Zavier Castillo   
+44            Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers   
+43       Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo   
+16            Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald   
+18               Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Trent Grunewald   
+28            Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald   
+19        Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+38     Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+37            Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald   
+36            Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent Grunewald   
+21          Brock Marino, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Zavier Castillo   
+34          Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Trent Grunewald   
+33             Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo   
+22           Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Trent Grunewald   
+31     Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson   
+30     Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson   
+29               Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen   
+0               Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Taveon Vann   
+
+    rebounds  
+47        10  
+2          9  
+26         9  
+1          8  
+51         8  
+39         7  
+48         6  
+6          5  
+41         5  
+42         4  
+24         4  
+23         4  
+20         4  
+46         4  
+14         4  
+15         4  
+45         3  
+12         3  
+7          3  
+5          3  
+40         2  
+49         2  
+35         2  
+32         2  
+52         2  
+27         2  
+53         2  
+25         2  
+4          2  
+17         1  
+3          1  
+50         1  
+8          1  
+9          1  
+10         1  
+11         1  
+13         1  
+44         1  
+43         1  
+16         1  
+18         1  
+28         1  
+19         1  
+38         1  
+37         1  
+36         1  
+21         1  
+34         1  
+33         1  
+22         1  
+31         1  
+30         1  
+29         1  
+0          1  
+
+Opponent rebounds by their 5-man lineup on the floor:
+                            opponent  \
+35  Gustavus Adolphus Golden Gusties   
+7              Carroll (WI) Pioneers   
+46              Hope Flying Dutchmen   
+52              Hope Flying Dutchmen   
+61                   Ripon Red Hawks   
+..                               ...   
+23                 Elmhurst Bluejays   
+1              Carroll (WI) Pioneers   
+31  Gustavus Adolphus Golden Gusties   
+30                 Elmhurst Bluejays   
+0              Carroll (WI) Pioneers   
+
+                                                                            opp_lineup  \
+35             Andrew Quam, Jake Schmitt, Landon Dimler, Myles Barnette, Obinna Izuora   
+7              Dennis Estepp, Greg Smith, Jimmy Tarjan, Michael McNabb, Peyton McKenna   
+46             Avery Sanchez, Brendan Cargill, Kyle Blauch, Orion Yant, Tucker Walther   
+52                      Brady Miller, Carter Bishop, Jared Ryg, Kaden Grau, Orion Yant   
+61                Jackson Flowers, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders   
+..                                                                                 ...   
+23           Andy Colvin, Chris Ketchum, EJ Marshall, Luke Smith, Vinnie Adjahoungbeta   
+1          Cai Joseph, Cale Buboltz, Logan Steffensmeier, Lucas Parker, Peyton McKenna   
+31            Andrew Quam, Drew Kolander, Ethan Sonju, Myles Barnette, Tavian Crawford   
+30  Chris Ketchum, Dominic Trelenberg, Luke Smith, Talen Pearson, Vinnie Adjahoungbeta   
+0       Cai Joseph, Cale Buboltz, Hayden Stebbins, Logan Steffensmeier, Peyton McKenna   
+
+    rebounds  
+35        13  
+7         10  
+46         6  
+52         6  
+61         5  
+..       ...  
+23         1  
+1          1  
+31         1  
+30         1  
+0          1  
+
+[64 rows x 3 columns]
+
+===== cell 147 60_compute_scoring_margin_and_minutes_played =====
+Lineup stints: 246 across 5 game(s).
+Clock check: all 5 game(s) between 35 and 65 elapsed minutes.
+UWW's best 5-man lineups by net margin (of 74):
+                 opponent                                                             uww_lineup  total_minutes  stints  net_margin  margin_per_min
+53   Hope Flying Dutchmen  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tr...            2.1       2        10.0             4.7
+8   Carroll (WI) Pioneers  Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnso...            3.8       4         9.0             2.4
+64        Ripon Red Hawks  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Ty...            3.7       4         7.0             1.9
+16      Elmhurst Bluejays  Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tren...            2.5       3         6.0             2.4
+3   Carroll (WI) Pioneers  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tysha...            8.2      12         6.0             0.7
+UWW's worst 5:
+                            opponent                                                             uww_lineup  total_minutes  stints  net_margin  margin_per_min
+28  Gustavus Adolphus Golden Gusties  Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tysha...            4.7       7        -7.0            -1.5
+71                   Ripon Red Hawks  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...           11.9       6        -7.0            -0.6
+14                 Elmhurst Bluejays  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Za...            1.5       1        -7.0            -4.6
+10             Carroll (WI) Pioneers  Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-John...            1.4       2        -7.0            -4.8
+51              Hope Flying Dutchmen  Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier...            1.7       1        -5.0            -3.0
+Opponent lineups that did best against UWW (of 96):
+                            opponent                                                             opp_lineup  total_minutes  stints  net_margin_for_uww  margin_per_min_for_uww
+48  Gustavus Adolphus Golden Gusties  Andrew Quam, Drew Kolander, Jake Schmitt, Landon Dimler, Myles Bar...            6.2       6               -13.0                    -2.1
+17             Carroll (WI) Pioneers  Dennis Estepp, Jimmy Tarjan, Logan Steffensmeier, Michael McNabb, ...            5.8       8               -11.0                    -1.9
+49  Gustavus Adolphus Golden Gusties  Andrew Quam, Drew Kolander, Jake Schmitt, Myles Barnette, Obinna I...            3.5       5                -7.0                    -2.0
+94                   Ripon Red Hawks  Jackson Flowers, Michael Asman, Nick Ahlquist, Sam Leoni, Seth Bun...            3.5       4                -7.0                    -2.0
+32                 Elmhurst Bluejays  Andy Colvin, Chris Ketchum, Dominic Trelenberg, Luke Smith, Vinnie...            1.8       3                -6.0                    -3.4
+  (LINEUP_MARGIN_VERBOSE = True prints every stint and every lineup.)
+
+===== cell 149 61_add_minutes_played_onto_reconstructed_box =====
+Matched minutes played for 101 of 106 pbp_box_score row(s).
+
+===== cell 151 62_identify_lineups_on_court_during_each_team =====
+Lineups on the floor during each team's biggest scoring run:
+
+[Carroll (WI) Pioneers] Carroll (WI) Pioneers's biggest run: 9 points (H1 08:26 (H1) -> H1 06:51 (H1))
+    UWW made a substitution mid-run -- lineups on the floor: ['Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo', 'Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo']
+    Carroll (WI) Pioneers made a substitution mid-run -- lineups on the floor: ['Dennis Estepp, Jimmy Tarjan, Logan Steffensmeier, Michael McNabb, Peyton McKenna', 'Cale Buboltz, Dennis Estepp, Logan Steffensmeier, Michael McNabb, Peyton McKenna']
+
+[Carroll (WI) Pioneers] UW-Whitewater's biggest run: 10 points (H1 03:07 (H1) -> H1 00:56 (H1))
+    UWW lineup on the floor the whole run: Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo
+    Carroll (WI) Pioneers lineup on the floor the whole run: Dennis Estepp, Hayden Stebbins, Jimmy Tarjan, Lucas Parker, Michael McNabb
+
+[Elmhurst Bluejays] Elmhurst Bluejays's biggest run: 13 points (H1 13:40 (H1) -> H1 10:47 (H1))
+    UWW made a substitution mid-run -- lineups on the floor: ['Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson', 'Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo', 'Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo']
+    Elmhurst Bluejays made a substitution mid-run -- lineups on the floor: ['Andy Colvin, Chris Ketchum, Dominic Trelenberg, EJ Marshall, Luke Smith', 'Andy Colvin, Chris Ketchum, EJ Marshall, Luke Smith, Vinnie Adjahoungbeta', 'Andy Colvin, Dominic Trelenberg, EJ Marshall, Luke Smith, Vinnie Adjahoungbeta', 'Andy Colvin, Chris Ketchum, Dominic Trelenberg, Luke Smith, Vinnie Adjahoungbeta']
+
+[Elmhurst Bluejays] UW-Whitewater's biggest run: 6 points (H1 03:39 (H1) -> H1 02:12 (H1))
+    UWW made a substitution mid-run -- lineups on the floor: ['Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald', 'Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo']
+    Elmhurst Bluejays made a substitution mid-run -- lineups on the floor: ['Andy Colvin, DJ Jervier, Dominic Trelenberg, EJ Marshall, Luke Smith', 'Andy Colvin, Dominic Trelenberg, EJ Marshall, Luke Smith, Vinnie Adjahoungbeta', 'Andy Colvin, Dominic Trelenberg, Jack Cherry, Luke Smith, Vinnie Adjahoungbeta']
+
+[Gustavus Adolphus Golden Gusties] Gustavus Adolphus Golden Gusties's biggest run: 15 points (H1 05:55 (H1) -> H1 02:02 (H1))
+    UWW made a substitution mid-run -- lineups on the floor: ['Brock Marino, Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo', 'Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson', 'Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson']
+    Gustavus Adolphus Golden Gusties lineup on the floor the whole run: Andrew Quam, Drew Kolander, Jake Schmitt, Landon Dimler, Myles Barnette
+
+[Gustavus Adolphus Golden Gusties] UW-Whitewater's biggest run: 7 points (H2 09:33 (H2) -> H2 08:16 (H2))
+    UWW made a substitution mid-run -- lineups on the floor: ['Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Trent Grunewald', 'Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson']
+    Gustavus Adolphus Golden Gusties made a substitution mid-run -- lineups on the floor: ['Andrew Quam, Drew Kolander, Jake Schmitt, Myles Barnette, Obinna Izuora', 'Andrew Quam, Drew Kolander, Jake Schmitt, Obinna Izuora, Tavian Crawford']
+
+[Hope Flying Dutchmen] Hope Flying Dutchmen's biggest run: 7 points (H1 11:37 (H1) -> H1 09:54 (H1))
+    UWW made a substitution mid-run -- lineups on the floor: ['Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo', 'Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo']
+    Hope Flying Dutchmen made a substitution mid-run -- lineups on the floor: ['Brady Miller, Brendan Cargill, Carter Goodyke, Jared Ryg, Sean Wesolek', 'Avery Sanchez, Brady Miller, Brendan Cargill, Kyle Blauch, Orion Yant', 'Avery Sanchez, Brendan Cargill, Kyle Blauch, Orion Yant, Tucker Walther']
+
+[Hope Flying Dutchmen] UW-Whitewater's biggest run: 12 points (H1 09:44 (H1) -> H1 06:44 (H1))
+    UWW made a substitution mid-run -- lineups on the floor: ['Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald', 'Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson']
+    Hope Flying Dutchmen made a substitution mid-run -- lineups on the floor: ['Avery Sanchez, Brendan Cargill, Kyle Blauch, Orion Yant, Tucker Walther', 'Brady Miller, Brendan Cargill, Kyle Blauch, Orion Yant, Tucker Walther', 'Avery Sanchez, Carter Bishop, Orion Yant, Sean Wesolek, Tucker Walther']
+
+[Ripon Red Hawks] Ripon Red Hawks's biggest run: 9 points (H2 08:08 (H2) -> H2 06:25 (H2))
+    UWW lineup on the floor the whole run: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Ripon Red Hawks lineup on the floor the whole run: Jackson Flowers, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders
+
+[Ripon Red Hawks] UW-Whitewater's biggest run: 11 points (H1 15:13 (H1) -> H1 11:01 (H1))
+    UWW made a substitution mid-run -- lineups on the floor: ['Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Taveon Vann', 'Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann', 'Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson']
+    Ripon Red Hawks made a substitution mid-run -- lineups on the floor: ['Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth Bunders', 'Christian Wilson, Jackson Flowers, Joey Daun, Landon Lee, Michael Asman', 'Christian Wilson, Dominic Rasberry, Joey Daun, Landon Lee, Michael Asman', 'Anton Kilde, Christian Wilson, Jack Field, Joey Daun, Landon Lee']
+
+                           opponent   game_date  \
+0             Carroll (WI) Pioneers  2026-11-07   
+1             Carroll (WI) Pioneers  2026-11-07   
+2                 Elmhurst Bluejays  2026-11-18   
+3                 Elmhurst Bluejays  2026-11-18   
+4  Gustavus Adolphus Golden Gusties  2026-11-28   
+5  Gustavus Adolphus Golden Gusties  2026-11-28   
+6              Hope Flying Dutchmen  2026-11-24   
+7              Hope Flying Dutchmen  2026-11-24   
+8                   Ripon Red Hawks  2026-11-14   
+9                   Ripon Red Hawks  2026-11-14   
+
+                               team  run_points  start_event_order  \
+0             Carroll (WI) Pioneers           9                151   
+1                     UW-Whitewater          10                204   
+2                 Elmhurst Bluejays          13                 69   
+3                     UW-Whitewater           6                198   
+4  Gustavus Adolphus Golden Gusties          15                163   
+5                     UW-Whitewater           7                327   
+6              Hope Flying Dutchmen           7                 93   
+7                     UW-Whitewater          12                120   
+8                   Ripon Red Hawks           9                361   
+9                     UW-Whitewater          11                 47   
+
+   end_event_order  
+0              169  
+1              220  
+2              105  
+3              220  
+4              198  
+5              342  
+6              117  
+7              166  
+8              371  
+9              102  
+
+===== cell 153 63_season_wide_5_man_lineup_analysis_across =====
+Season-wide UWW 5-man lineups across 5 game(s) with play-by-play data (56 distinct lineups used):
+
+Most-used lineups overall (by total minutes on the floor):
+                                                               uww_lineup  games                                                              opponents  stints  total_minutes  net_margin  margin_per_min
+37  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...      5  [Carroll (WI) Pioneers, Elmhurst Bluejays, Gustavus Adolphus Golde...      42          48.50        -4.0           -0.08
+34  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tysha...      3       [Carroll (WI) Pioneers, Elmhurst Bluejays, Hope Flying Dutchmen]      22          14.84        10.0            0.67
+46  Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tysh...      1                                     [Gustavus Adolphus Golden Gusties]      10           7.93        -5.0           -0.63
+24  Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rasha...      1                                                      [Ripon Red Hawks]       6           7.13         4.0            0.56
+21  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Ty...      2                                   [Elmhurst Bluejays, Ripon Red Hawks]       8           6.83         2.0            0.29
+25  Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveo...      2                               [Carroll (WI) Pioneers, Ripon Red Hawks]       7           6.67         4.0            0.60
+5   Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tysha...      2               [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]      12           6.61        -9.0           -1.36
+41  Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Ty...      2               [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]       5           6.10         0.0            0.00
+39  Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Ty...      2               [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]       3           6.02         2.0            0.33
+42  Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson      1                                                 [Hope Flying Dutchmen]       2           5.00         1.0            0.20
+  ... 46 more row(s) of 56 (SHOW_ROWS = 10)
+
+Best net-margin-per-minute UWW lineups season-wide (min 2.0 minutes played):
+                                                               uww_lineup  games                                                         opponents  stints  total_minutes  net_margin  margin_per_min
+20  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tr...      1                                            [Hope Flying Dutchmen]       2           2.13        10.0            4.69
+29  Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tren...      1                                               [Elmhurst Bluejays]       3           2.50         6.0            2.40
+48  Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnso...      1                                           [Carroll (WI) Pioneers]       4           3.80         9.0            2.37
+3   Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton...      1                                            [Hope Flying Dutchmen]       2           2.64         4.0            1.52
+47  Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavi...      1                                               [Elmhurst Bluejays]       4           3.61         5.0            1.39
+4   Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent...      2          [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]       6           2.91         3.0            1.03
+7   Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn ...      1                                [Gustavus Adolphus Golden Gusties]       3           2.03         2.0            0.99
+44  Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier ...      1                                           [Carroll (WI) Pioneers]       5           4.46         4.0            0.90
+8   Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tysha...      2          [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]       6           3.83         3.0            0.78
+34  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tysha...      3  [Carroll (WI) Pioneers, Elmhurst Bluejays, Hope Flying Dutchmen]      22          14.84        10.0            0.67
+  ... 20 more row(s) of 30 (SHOW_ROWS = 10)
+
+Worst net-margin-per-minute UWW lineups season-wide (min 2.0 minutes played):
+                                                               uww_lineup  games                                                 opponents  stints  total_minutes  net_margin  margin_per_min
+43  Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn...      2                [Carroll (WI) Pioneers, Elmhurst Bluejays]       5           2.87       -10.0           -3.48
+26  Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent...      1                                    [Hope Flying Dutchmen]       2           2.03        -3.0           -1.48
+5   Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tysha...      2  [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]      12           6.61        -9.0           -1.36
+27  Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tysha...      1                                       [Elmhurst Bluejays]       6           2.32        -3.0           -1.29
+45  Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson...      1                                   [Carroll (WI) Pioneers]       4           2.75        -3.0           -1.09
+2   Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tysha...      1                                    [Hope Flying Dutchmen]       1           3.15        -3.0           -0.95
+36  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tren...      1                        [Gustavus Adolphus Golden Gusties]       3           2.47        -2.0           -0.81
+46  Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tysh...      1                        [Gustavus Adolphus Golden Gusties]      10           7.93        -5.0           -0.63
+33  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent...      2                 [Elmhurst Bluejays, Hope Flying Dutchmen]       7           3.82        -2.0           -0.52
+31  Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rasha...      2                      [Elmhurst Bluejays, Ripon Red Hawks]       6           3.96        -2.0           -0.51
+  ... 20 more row(s) of 30 (SHOW_ROWS = 10)
+
+Lineups that have appeared in MORE than one game (13):
+                                                                                uww_lineup  \
+37    Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+34     Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson   
+19   Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson   
+21  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson   
+25                Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann   
+5      Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson   
+41  Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson   
+39  Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson   
+31              Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers   
+8      Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson   
+33            Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald   
+4             Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald   
+43       Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+
+    games  \
+37      5   
+34      3   
+19      3   
+21      2   
+25      2   
+5       2   
+41      2   
+39      2   
+31      2   
+8       2   
+33      2   
+4       2   
+43      2   
+
+                                                                                                              opponents  \
+37  [Carroll (WI) Pioneers, Elmhurst Bluejays, Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen, Ripon Red Hawks]   
+34                                                     [Carroll (WI) Pioneers, Elmhurst Bluejays, Hope Flying Dutchmen]   
+19                                                          [Carroll (WI) Pioneers, Elmhurst Bluejays, Ripon Red Hawks]   
+21                                                                                 [Elmhurst Bluejays, Ripon Red Hawks]   
+25                                                                             [Carroll (WI) Pioneers, Ripon Red Hawks]   
+5                                                              [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]   
+41                                                             [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]   
+39                                                             [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]   
+31                                                                                 [Elmhurst Bluejays, Ripon Red Hawks]   
+8                                                              [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]   
+33                                                                            [Elmhurst Bluejays, Hope Flying Dutchmen]   
+4                                                              [Gustavus Adolphus Golden Gusties, Hope Flying Dutchmen]   
+43                                                                           [Carroll (WI) Pioneers, Elmhurst Bluejays]   
+
+    stints  total_minutes  net_margin  margin_per_min  
+37      42          48.50        -4.0           -0.08  
+34      22          14.84        10.0            0.67  
+19       8           4.18         0.0            0.00  
+21       8           6.83         2.0            0.29  
+25       7           6.67         4.0            0.60  
+5       12           6.61        -9.0           -1.36  
+41       5           6.10         0.0            0.00  
+39       3           6.02         2.0            0.33  
+31       6           3.96        -2.0           -0.51  
+8        6           3.83         3.0            0.78  
+33       7           3.82        -2.0           -0.52  
+4        6           2.91         3.0            1.03  
+43       5           2.87       -10.0           -3.48  
+
+UWW's starting (tip-off) lineup, by game:
+                           opponent   game_date  \
+0             Carroll (WI) Pioneers  2026-11-07   
+1                 Elmhurst Bluejays  2026-11-18   
+2  Gustavus Adolphus Golden Gusties  2026-11-28   
+3              Hope Flying Dutchmen  2026-11-24   
+4                   Ripon Red Hawks  2026-11-14   
+
+                                                                        starting_lineup  
+0  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson  
+1  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson  
+2  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson  
+3  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson  
+4  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson  
+
+Same starting five has been used in EVERY game so far.
+
+Distinct UWW 5-man combinations used, by game:
+                           opponent   game_date  distinct_lineups_used
+0             Carroll (WI) Pioneers  2026-11-07                     11
+1                 Elmhurst Bluejays  2026-11-18                     16
+2  Gustavus Adolphus Golden Gusties  2026-11-28                     16
+3              Hope Flying Dutchmen  2026-11-24                     19
+4                   Ripon Red Hawks  2026-11-14                     12
+
+===== cell 155 64_uww_performance_vs_opponent_lineup_profile =====
+UWW's season-wide net margin by OPPONENT lineup role composition (Starter/Bench mix on the floor):
+
+                opp_role_bucket  stints  total_minutes  net_margin_for_uww  \
+2  Starter-heavy (4-5 starters)     101          99.22               -22.0   
+1          Mixed (2-3 starters)     119          82.30                16.0   
+0    Bench-heavy (0-1 starters)      19          17.09                 2.0   
+3   Unknown (no scouting match)       7           4.42                -4.0   
+
+   margin_per_min  
+2           -0.22  
+1            0.19  
+0            0.12  
+3           -0.90  
+
+UWW's season-wide net margin by the OPPONENT lineup's dominant scouted playing style (a lineup can count toward more than one tag):
+
+        opp_style_tags  stints  total_minutes  net_margin_for_uww  \
+5       slasher_driver     242         199.64               -16.0   
+6  three_point_shooter     238         196.53                -4.0   
+0      catch_and_shoot     101          87.11               -14.0   
+2          post_scorer      96          77.60                21.0   
+4            rebounder      41          30.92               -20.0   
+3      pull_up_shooter      15          12.57                 7.0   
+1               cutter       5           4.72                 2.0   
+
+   margin_per_min  
+5           -0.08  
+6           -0.02  
+0           -0.16  
+2            0.27  
+4           -0.65  
+3            0.56  
+1            0.42  
+
+UWW's video-tagged shot-attempt play types, season-wide (251 video-matched attempts across 5 game(s)):
+
+            play_type  attempts  makes  fg_pct
+9             Spot-Up        94     37    39.4
+6    P&R Ball Handler        42     17    40.5
+10         Transition        28     15    53.6
+4          Off Screen        18      4    22.2
+0                 Cut        15     10    66.7
+2                 ISO        14      3    21.4
+8             Post-Up        14      7    50.0
+7        P&R Roll Man        11      4    36.4
+1            Hand Off         7      3    42.9
+3        No Play Type         5      2    40.0
+5   Offensive Rebound         3      3   100.0
+
+For the top 5 most-attempted play types, which UWW lineup ran them most:
+
+      play_type  \
+4           Cut   
+5           Cut   
+0           Cut   
+1           Cut   
+2           Cut   
+..          ...   
+126  Transition   
+132  Transition   
+133  Transition   
+134  Transition   
+135  Transition   
+
+                                                                                 uww_lineup  \
+4      Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+5                Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo   
+0              Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald   
+1       Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson   
+2           Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald   
+..                                                                                      ...   
+126  Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson   
+132       Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson   
+133              Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo   
+134     Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo   
+135    Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo   
+
+     attempts  makes  fg_pct  
+4           7      4    57.1  
+5           2      2   100.0  
+0           1      0     0.0  
+1           1      1   100.0  
+2           1      1   100.0  
+..        ...    ...     ...  
+126         1      1   100.0  
+132         1      0     0.0  
+133         1      0     0.0  
+134         1      0     0.0  
+135         1      1   100.0  
+
+[97 rows x 5 columns]
+
+UWW's video-tagged play-type efficiency by individual player, season-wide (every player/play-type combination with at least one attempt):
+
+             player          play_type  attempts  makes  fg_pct
+3      Brock Marino            Post-Up         3      1    33.3
+4      Brock Marino            Spot-Up         2      0     0.0
+0      Brock Marino                Cut         1      0     0.0
+1      Brock Marino                ISO         1      0     0.0
+2      Brock Marino       P&R Roll Man         1      1   100.0
+10    Collin Madson   P&R Ball Handler        24     11    45.8
+12    Collin Madson            Spot-Up        18      7    38.9
+13    Collin Madson         Transition         8      4    50.0
+6     Collin Madson                ISO         6      2    33.3
+5     Collin Madson                Cut         5      4    80.0
+8     Collin Madson         Off Screen         4      1    25.0
+7     Collin Madson       No Play Type         2      1    50.0
+9     Collin Madson  Offensive Rebound         2      2   100.0
+11    Collin Madson            Post-Up         2      1    50.0
+17  Darius Chestnut            Spot-Up         5      2    40.0
+  ... 44 more row(s) of 59 (SHOW_ROWS = 15)
+
+Per-player summary -- overall video-tagged volume/efficiency plus each player's single most-used play type, season-wide:
+
+                    player  total_attempts  total_makes  overall_fg_pct  \
+1            Collin Madson              71           33            46.5   
+5            Kelton McEwen              47           22            46.8   
+10  Tyshawn Teague-Johnson              37           10            27.0   
+3          Isaiah Robinson              24           10            41.7   
+4             JR Lukenbill              20            8            40.0   
+7            Rashad Rogers              17            7            41.2   
+9          Trent Grunewald              12            5            41.7   
+2          Darius Chestnut              10            5            50.0   
+0             Brock Marino               8            2            25.0   
+11         Zavier Castillo               3            2            66.7   
+6             Luke Paddock               1            0             0.0   
+8              Taveon Vann               1            1           100.0   
+
+   most_used_play_type  attempts_of_that_type  makes_of_that_type  
+1     P&R Ball Handler                     24                  11  
+5              Spot-Up                     15                  10  
+10             Spot-Up                     16                   3  
+3              Spot-Up                     11                   5  
+4              Spot-Up                     11                   4  
+7         P&R Roll Man                      6                   2  
+9              Spot-Up                     11                   5  
+2              Spot-Up                      5                   2  
+0              Post-Up                      3                   1  
+11             Spot-Up                      1                   1  
+6              Spot-Up                      1                   0  
+8         P&R Roll Man                      1                   1  
+
+Starters vs. Bench: overall video-tagged shooting, season-wide:
+
+      role  attempts  makes  fg_pct
+0    Bench        55     23    41.8
+1  Starter       196     82    41.8
+
+Starters vs. Bench shooting, broken down by play type, season-wide:
+
+       role          play_type  attempts  makes  fg_pct
+8     Bench            Spot-Up        31     12    38.7
+6     Bench       P&R Roll Man         4      2    50.0
+7     Bench            Post-Up         4      1    25.0
+9     Bench         Transition         4      2    50.0
+0     Bench                Cut         3      2    66.7
+2     Bench                ISO         3      0     0.0
+5     Bench   P&R Ball Handler         3      3   100.0
+1     Bench           Hand Off         1      1   100.0
+3     Bench       No Play Type         1      0     0.0
+4     Bench         Off Screen         1      0     0.0
+19  Starter            Spot-Up        63     25    39.7
+16  Starter   P&R Ball Handler        39     14    35.9
+20  Starter         Transition        24     13    54.2
+14  Starter         Off Screen        17      4    23.5
+10  Starter                Cut        12      8    66.7
+12  Starter                ISO        11      3    27.3
+18  Starter            Post-Up        10      6    60.0
+17  Starter       P&R Roll Man         7      2    28.6
+11  Starter           Hand Off         6      2    33.3
+13  Starter       No Play Type         4      2    50.0
+15  Starter  Offensive Rebound         3      3   100.0
+
+===== cell 157 65_diagnose_spot_up_struggles =====
+Spot-Up shot-quality breakdown, season-wide (94 video-matched attempts):
+
+By shot mechanic:
+             shot_mechanic  attempts  makes  fg_pct
+0          Catch-and-shoot        64     23    35.9
+1      Drive to the basket        16      8    50.0
+2  Pull-up off the dribble        14      6    42.9
+
+By contest level:
+                                                 contest  attempts  makes  fg_pct
+0                                                Guarded        47     17    36.2
+1  Not tagged (contest recorded only on catch-and-shoot)        30     14    46.7
+2                                                   Open        17      6    35.3
+
+By shot distance:
+            distance  attempts  makes  fg_pct
+0           Long/3pt        68     24    35.3
+2                N/A        16      8    50.0
+3     Short to < 17'         9      4    44.4
+1  Medium/17' to <3p         1      1   100.0
+
+Catch-and-shoot Spot-Up jumpers only (64 attempts) -- contest x distance:
+   contest  distance  attempts  makes  fg_pct
+0  Guarded  Long/3pt        47     17    36.2
+1     Open  Long/3pt        17      6    35.3
+
+Per-player Spot-Up volume/efficiency, with their catch-and-shoot% and guarded% of those attempts:
+                    player  attempts  makes  fg_pct  pct_catch_and_shoot  \
+1            Collin Madson        18      7    38.9                 66.7   
+9   Tyshawn Teague-Johnson        16      3    18.8                 56.2   
+5            Kelton McEwen        15     10    66.7                 60.0   
+3          Isaiah Robinson        11      5    45.5                 81.8   
+4             JR Lukenbill        11      4    36.4                 72.7   
+8          Trent Grunewald        11      5    45.5                 81.8   
+2          Darius Chestnut         5      2    40.0                 60.0   
+7            Rashad Rogers         3      0     0.0                100.0   
+0             Brock Marino         2      0     0.0                 50.0   
+6             Luke Paddock         1      0     0.0                100.0   
+10         Zavier Castillo         1      1   100.0                  0.0   
+
+    pct_guarded  
+1          66.7  
+9          37.5  
+5          53.3  
+3          45.5  
+4          45.5  
+8          45.5  
+2          60.0  
+7          66.7  
+0           0.0  
+6         100.0  
+10          0.0  
+
+===== cell 159 66_check_contest_mechanic_patterns_across_all =====
+ALL catch-and-shoot jumpers, every play type, season-wide (90 attempts):
+
+Which play types produce catch-and-shoot jumpers, and their efficiency:
+      play_type  attempts  makes  fg_pct
+5       Spot-Up        64     23    35.9
+3    Off Screen        10      3    30.0
+6    Transition         6      1    16.7
+4  P&R Roll Man         5      1    20.0
+0      Hand Off         3      1    33.3
+1           ISO         1      0     0.0
+2  No Play Type         1      0     0.0
+
+Guarded vs. Open, ALL catch-and-shoot jumpers (every play type combined), season-wide:
+   contest  attempts  makes  fg_pct
+0  Guarded        58     18    31.0
+1     Open        32     11    34.4
+
+Guarded vs. Open catch-and-shoot jumpers, by player, ALL play types combined, season-wide:
+                   player  guarded_attempts  guarded_makes  guarded_fg_pct  \
+4           Kelton McEwen              14.0            4.0            28.6   
+0           Collin Madson              13.0            3.0            23.1   
+2         Isaiah Robinson               6.0            3.0            50.0   
+8  Tyshawn Teague-Johnson               7.0            2.0            28.6   
+3            JR Lukenbill               6.0            2.0            33.3   
+7         Trent Grunewald               5.0            3.0            60.0   
+6           Rashad Rogers               3.0            0.0             0.0   
+1         Darius Chestnut               3.0            1.0            33.3   
+5            Luke Paddock               1.0            0.0             0.0   
+9            Brock Marino               NaN            NaN             NaN   
+
+   open_attempts  open_makes  open_fg_pct  total_attempts  
+4            9.0         4.0         44.4            23.0  
+0            NaN         NaN          NaN            13.0  
+2            5.0         1.0         20.0            11.0  
+8            4.0         2.0         50.0            11.0  
+3            4.0         1.0         25.0            10.0  
+7            4.0         2.0         50.0             9.0  
+6            3.0         1.0         33.3             6.0  
+1            2.0         0.0          0.0             5.0  
+5            NaN         NaN          NaN             1.0  
+9            1.0         0.0          0.0             1.0  
+
+Non-catch-and-shoot attempts (drives, pull-ups, post moves, etc.), by play type and mechanic:
+            play_type                    shot_mechanic  attempts  makes  fg_pct
+11   P&R Ball Handler          Pull-up off the dribble        22      6    27.3
+10   P&R Ball Handler              Drive to the basket        20     11    55.0
+18         Transition              Drive to the basket        18     14    77.8
+16            Spot-Up              Drive to the basket        16      8    50.0
+0                 Cut                Cut to the basket        15     10    66.7
+17            Spot-Up          Pull-up off the dribble        14      6    42.9
+4                 ISO          Pull-up off the dribble         9      2    22.2
+15            Post-Up                          Post-up         9      4    44.4
+7          Off Screen              Drive to the basket         5      1    20.0
+13       P&R Roll Man   Unclassified (no mechanic tag)         5      3    60.0
+14            Post-Up              Drive to the basket         5      3    60.0
+3                 ISO              Drive to the basket         4      1    25.0
+19         Transition          Pull-up off the dribble         4      0     0.0
+8          Off Screen          Pull-up off the dribble         3      0     0.0
+9   Offensive Rebound  Putback off the offensive glass         3      3   100.0
+  ... 5 more row(s) of 20 (SHOW_ROWS = 15)
+
+===== cell 161 67_contest_level =====
+Spot-Up shooting by player and contest level, season-wide (every player/contest combination with at least one attempt):
+
+                    player  \
+0             Brock Marino   
+1             Brock Marino   
+2            Collin Madson   
+3            Collin Madson   
+4          Darius Chestnut   
+5          Darius Chestnut   
+6          Isaiah Robinson   
+8          Isaiah Robinson   
+7          Isaiah Robinson   
+9             JR Lukenbill   
+10            JR Lukenbill   
+11            JR Lukenbill   
+12           Kelton McEwen   
+13           Kelton McEwen   
+14           Kelton McEwen   
+15            Luke Paddock   
+16           Rashad Rogers   
+17           Rashad Rogers   
+18         Trent Grunewald   
+20         Trent Grunewald   
+19         Trent Grunewald   
+22  Tyshawn Teague-Johnson   
+21  Tyshawn Teague-Johnson   
+23  Tyshawn Teague-Johnson   
+24         Zavier Castillo   
+
+                                                  contest  attempts  makes  \
+0   Not tagged (contest recorded only on catch-and-shoot)         1      0   
+1                                                    Open         1      0   
+2                                                 Guarded        12      3   
+3   Not tagged (contest recorded only on catch-and-shoot)         6      4   
+4                                                 Guarded         3      1   
+5   Not tagged (contest recorded only on catch-and-shoot)         2      1   
+6                                                 Guarded         5      3   
+8                                                    Open         4      1   
+7   Not tagged (contest recorded only on catch-and-shoot)         2      1   
+9                                                 Guarded         5      2   
+10  Not tagged (contest recorded only on catch-and-shoot)         3      1   
+11                                                   Open         3      1   
+12                                                Guarded         8      3   
+13  Not tagged (contest recorded only on catch-and-shoot)         6      6   
+14                                                   Open         1      1   
+15                                                Guarded         1      0   
+16                                                Guarded         2      0   
+17                                                   Open         1      0   
+18                                                Guarded         5      3   
+20                                                   Open         4      2   
+19  Not tagged (contest recorded only on catch-and-shoot)         2      0   
+22  Not tagged (contest recorded only on catch-and-shoot)         7      0   
+21                                                Guarded         6      2   
+23                                                   Open         3      1   
+24  Not tagged (contest recorded only on catch-and-shoot)         1      1   
+
+    fg_pct  
+0      0.0  
+1      0.0  
+2     25.0  
+3     66.7  
+4     33.3  
+5     50.0  
+6     60.0  
+8     25.0  
+7     50.0  
+9     40.0  
+10    33.3  
+11    33.3  
+12    37.5  
+13   100.0  
+14   100.0  
+15     0.0  
+16     0.0  
+17     0.0  
+18    60.0  
+20    50.0  
+19     0.0  
+22     0.0  
+21    33.3  
+23    33.3  
+24   100.0  
+
+Guarded vs. Open Spot-Up shooting side-by-side, by player (season-wide):
+
+                   player  guarded_attempts  guarded_makes  guarded_fg_pct  \
+0           Collin Madson              12.0            3.0            25.0   
+2         Isaiah Robinson               5.0            3.0            60.0   
+4           Kelton McEwen               8.0            3.0            37.5   
+7         Trent Grunewald               5.0            3.0            60.0   
+8  Tyshawn Teague-Johnson               6.0            2.0            33.3   
+3            JR Lukenbill               5.0            2.0            40.0   
+1         Darius Chestnut               3.0            1.0            33.3   
+6           Rashad Rogers               2.0            0.0             0.0   
+5            Luke Paddock               1.0            0.0             0.0   
+9            Brock Marino               NaN            NaN             NaN   
+
+   open_attempts  open_makes  open_fg_pct  total_attempts  
+0            NaN         NaN          NaN            12.0  
+2            4.0         1.0         25.0             9.0  
+4            1.0         1.0        100.0             9.0  
+7            4.0         2.0         50.0             9.0  
+8            3.0         1.0         33.3             9.0  
+3            3.0         1.0         33.3             8.0  
+1            NaN         NaN          NaN             3.0  
+6            1.0         0.0          0.0             3.0  
+5            NaN         NaN          NaN             1.0  
+9            1.0         0.0          0.0             1.0  
+
+===== cell 164 68_investigate_why_guarded_catch_and_shoot =====
+Two-proportion z-test, Guarded (31.0%, n=58) vs. Open (34.4%, n=32): z=-0.32, p-value=0.745
+(p > 0.05 means this gap is NOT statistically distinguishable from random chance at this sample size)
+
+Guarded vs. Open catch-and-shoot FG%, broken out by game:
+
+                           opponent   game_date  contest  attempts  makes  fg_pct
+0             Carroll (WI) Pioneers  2026-11-07  Guarded         6      1    16.7
+1             Carroll (WI) Pioneers  2026-11-07     Open        10      4    40.0
+2                 Elmhurst Bluejays  2026-11-18  Guarded         7      2    28.6
+3                 Elmhurst Bluejays  2026-11-18     Open         4      2    50.0
+4  Gustavus Adolphus Golden Gusties  2026-11-28  Guarded        15      5    33.3
+5  Gustavus Adolphus Golden Gusties  2026-11-28     Open         5      2    40.0
+6              Hope Flying Dutchmen  2026-11-24  Guarded         7      1    14.3
+7              Hope Flying Dutchmen  2026-11-24     Open        12      3    25.0
+8                   Ripon Red Hawks  2026-11-14  Guarded        23      9    39.1
+9                   Ripon Red Hawks  2026-11-14     Open         1      0     0.0
+
+Average SEASON-LONG 3P% of the shooter taking the shot, by contest level (catch-and-shoot 3s only) -- tests whether the defense keys on UWW's better shooters, inflating the Guarded bucket's shooter-quality mix relative to Open:
+
+   contest  attempts  avg_shooter_season_3p_pct
+0  Guarded        56                       30.0
+1     Open        31                       30.9
+
+===== cell 167 69_structured_coaching_flags_recommendations =====
+Coaching flags database: 28 flag(s) across 19 player(s) (full roster: 19).
+12 of 19 players have at least one Positive flag.
+All season-stat rules (FG%/3P%/FT%/PPG/MPG/GP-GS) are now built from pbp_box_score restricted to game_date < reference_date (2026-11-29), not the ungated season-to-date page -- 7 of 19 rostered player(s) have no play-by-play data at all before reference_date and fall back to the 'no data yet' flag rather than a leaked full-season number.
+
+Name reconciliation applied via KNOWN_NAME_ALIASES where the play-by-play spelling and the official season-stats spelling of a player's name differ.
+
+                    player              player_key     role sentiment              category                                                             flag  \
+5            Collin Madson           collin madson  Starter  Positive  Play-type efficiency                                  Efficient secondary action: Cut   
+4            Collin Madson           collin madson  Starter  Negative        Shot selection  Shot diet skewed heavily toward contested catch-and-shoot looks   
+9          Isaiah Robinson         isaiah robinson  Starter  Positive  Play-type efficiency                           Efficient secondary action: Transition   
+8          Isaiah Robinson         isaiah robinson  Starter  Negative   Free-throw shooting  Below-average free-throw shooter with meaningful attempt volume   
+7          Isaiah Robinson         isaiah robinson  Starter  Negative   Shooting efficiency                 Missing predominantly OPEN catch-and-shoot looks   
+14           Kelton McEwen           kelton mcewen  Starter  Positive  Play-type efficiency                              Efficient secondary action: Spot-Up   
+20           Rashad Rogers           rashad rogers  Starter  Positive  Play-type efficiency                                  Efficient secondary action: Cut   
+19           Rashad Rogers           rashad rogers  Starter  Negative   Free-throw shooting  Below-average free-throw shooter with meaningful attempt volume   
+18           Rashad Rogers           rashad rogers  Starter  Negative   Shooting efficiency                 Missing predominantly OPEN catch-and-shoot looks   
+25  Tyshawn Teague-Johnson  tyshawn teague-johnson  Starter  Positive  Play-type efficiency                              Efficient secondary action: Post-Up   
+24  Tyshawn Teague-Johnson  tyshawn teague-johnson  Starter  Negative   Free-throw shooting  Below-average free-throw shooter with meaningful attempt volume   
+23  Tyshawn Teague-Johnson  tyshawn teague-johnson  Starter  Negative  Play-type efficiency         Struggles specifically in his most-used action (Spot-Up)   
+2             Brock Marino            brock marino    Bench  Positive               General  Regular rotation minutes without a standout shooting number yet   
+6          Darius Chestnut         darius chestnut    Bench  Positive       Season shooting                               Solid season field-goal percentage   
+13            JR Lukenbill            jr lukenbill    Bench  Positive  Play-type efficiency                     Efficient secondary action: P&R Ball Handler   
+
+                                                                 evidence                                                         recommendation                                                             confidence  
+5                                       4-for-5 (80%) on Cut this season.  A reliable look worth calling more often, even if not his primary ...  Low (n=5 Cut attempts -- small sample, re-check as more games are ...  
+4   3-for-13 (23%) on guarded catch-and-shoot attempts this season, vs...  Design more actions to create separation before the catch (relocat...                                 Medium (n=13 catch-and-shoot attempts)  
+9                                4-for-5 (80%) on Transition this season.  A reliable look worth calling more often, even if not his primary ...  Low (n=5 Transition attempts -- small sample, re-check as more gam...  
+8    47.4% FT this season -- 9-for-19 over 5 games (3.8 attempts a game).  Target free-throw shooting in individual workouts -- meaningful at...                                              Medium (n=19 FT attempts)  
+7   1-for-5 (20%) on open catch-and-shoot attempts this season -- belo...  Since these are UNCONTESTED misses, treat as a shooting-mechanics/...  Low (n=5 open catch-and-shoot attempts -- small sample, re-check a...  
+14                                10-for-15 (67%) on Spot-Up this season.  A reliable look worth calling more often, even if not his primary ...                                         Medium (n=15 Spot-Up attempts)  
+20                                      2-for-3 (67%) on Cut this season.  A reliable look worth calling more often, even if not his primary ...  Low (n=3 Cut attempts -- small sample, re-check as more games are ...  
+19   36.4% FT this season -- 4-for-11 over 5 games (2.2 attempts a game).  Target free-throw shooting in individual workouts -- meaningful at...                                              Medium (n=11 FT attempts)  
+18  1-for-3 (33%) on open catch-and-shoot attempts this season -- belo...  Since these are UNCONTESTED misses, treat as a shooting-mechanics/...  Low (n=3 open catch-and-shoot attempts -- small sample, re-check a...  
+25                                  2-for-3 (67%) on Post-Up this season.  A reliable look worth calling more often, even if not his primary ...  Low (n=3 Post-Up attempts -- small sample, re-check as more games ...  
+24   45.5% FT this season -- 5-for-11 over 5 games (2.2 attempts a game).  Target free-throw shooting in individual workouts -- meaningful at...                                              Medium (n=11 FT attempts)  
+23  3-for-16 (19%) on Spot-Up -- his single most-attempted action this...  Reduce reliance on Spot-Up as his primary look, or work on the spe...                                         Medium (n=16 Spot-Up attempts)  
+2   Averaging 15 MPG, 3.5 PPG over 2-0 (GP-GS) as of reference_date --...  Keep tracking as more games are played for a clearer efficiency si...                                             Low (no standout stat yet)  
+6           45.5% FG this season (1.2-2.8 per game, 14 MPG, 11 attempts).  A reasonably efficient finisher for his role -- keep him involved ...                                                      Medium (n=11 FGA)  
+13                        3-for-3 (100%) on P&R Ball Handler this season.  A reliable look worth calling more often, even if not his primary ...  Low (n=3 P&R Ball Handler attempts -- small sample, re-check as mo...  
+  ... 13 more row(s) of 28 (SHOW_ROWS = 15)
+
+===== cell 169 70_expected_box_score_for_upcoming_game =====
+Projected final score: UW-Whitewater 72 - Olivet Comets 75 (margin -3)
+  UWW inputs: season PTS/gm=69.0, actual PTS/gm vs scouted opponents=75.2
+  Olivet Comets inputs: PBP-derived PTS/gm=80.8, UWW's actual PTS/gm allowed to scouted opponents=70.0
+
+Olivet Comets projected team total: 0.0 pts (scaled from a 60% own-season-average / 40% comp-actual-game blend)
+                  name jersey_number   role position  MIN  projected_PTS  \
+0    Nathan Richardson           #23  Bench     None  NaN            0.0   
+1         Sean Shenker           #11  Bench     None  NaN            0.0   
+2      Conner Schipper           #50  Bench     None  NaN            0.0   
+3           Sam Howard            #3  Bench     None  NaN            0.0   
+4    Porter Kretschman           #12  Bench     None  NaN            0.0   
+5            Lee Hardy           #40  Bench     None  NaN            0.0   
+6         Alex Genuise            #4  Bench     None  NaN            0.0   
+7          Mike Okello           #13  Bench     None  NaN            0.0   
+8   Kayden Neiderquill           #21  Bench     None  NaN            0.0   
+9        Jamahr Motley           #10  Bench     None  NaN            0.0   
+10      Levi Stambaugh            #0  Bench     None  NaN            0.0   
+11          Caleb Betz           #30  Bench     None  NaN            0.0   
+12        Blake Schuch           #32  Bench     None  NaN            0.0   
+13         Brendan Ray            #2  Bench     None  NaN            0.0   
+14          Drew Floyd            #5  Bench     None  NaN            0.0   
+
+    projected_REB  projected_AST     comp_used         comp_from_game  \
+0               1              0  Lucas Parker  Carroll (WI) Pioneers   
+1               1              0  Lucas Parker  Carroll (WI) Pioneers   
+2               1              0  Lucas Parker  Carroll (WI) Pioneers   
+3               1              0  Lucas Parker  Carroll (WI) Pioneers   
+4               1              0  Lucas Parker  Carroll (WI) Pioneers   
+5               1              0  Lucas Parker  Carroll (WI) Pioneers   
+6               1              0  Lucas Parker  Carroll (WI) Pioneers   
+7               1              0  Lucas Parker  Carroll (WI) Pioneers   
+8               1              0  Lucas Parker  Carroll (WI) Pioneers   
+9               1              0  Lucas Parker  Carroll (WI) Pioneers   
+10              1              0  Lucas Parker  Carroll (WI) Pioneers   
+11              1              0  Lucas Parker  Carroll (WI) Pioneers   
+12              1              0  Lucas Parker  Carroll (WI) Pioneers   
+13              1              0  Lucas Parker  Carroll (WI) Pioneers   
+14              1              0  Lucas Parker  Carroll (WI) Pioneers   
+
+    similarity_score  \
+0                0.5   
+1                0.5   
+2                0.5   
+3                0.5   
+4                0.5   
+5                0.5   
+6                0.5   
+7                0.5   
+8                0.5   
+9                0.5   
+10               0.5   
+11               0.5   
+12               0.5   
+13               0.5   
+14               0.5   
+
+                                                                 projection_basis  
+0   No season stats recorded for this player yet -- insufficient data to project.  
+1   No season stats recorded for this player yet -- insufficient data to project.  
+2   No season stats recorded for this player yet -- insufficient data to project.  
+3   No season stats recorded for this player yet -- insufficient data to project.  
+4   No season stats recorded for this player yet -- insufficient data to project.  
+5   No season stats recorded for this player yet -- insufficient data to project.  
+6   No season stats recorded for this player yet -- insufficient data to project.  
+7   No season stats recorded for this player yet -- insufficient data to project.  
+8   No season stats recorded for this player yet -- insufficient data to project.  
+9   No season stats recorded for this player yet -- insufficient data to project.  
+10  No season stats recorded for this player yet -- insufficient data to project.  
+11  No season stats recorded for this player yet -- insufficient data to project.  
+12  No season stats recorded for this player yet -- insufficient data to project.  
+13  No season stats recorded for this player yet -- insufficient data to project.  
+14  No season stats recorded for this player yet -- insufficient data to project.  
+
+UW-Whitewater projected team total: 72.1 pts (season averages scaled x0.95 for pace/matchup)
+         opponent   game_date                  PLAYER   MIN  projected_PTS  \
+0   Olivet Comets  Sat, Dec 5           Collin Madson  39.0           23.9   
+1   Olivet Comets  Sat, Dec 5           Kelton McEwen  34.0           11.0   
+2   Olivet Comets  Sat, Dec 5         Isaiah Robinson  28.0            6.3   
+3   Olivet Comets  Sat, Dec 5  Tyshawn Teague-Johnson  28.0            5.9   
+4   Olivet Comets  Sat, Dec 5         Trent Grunewald  18.0            5.4   
+5   Olivet Comets  Sat, Dec 5            JR Lukenbill  15.0            4.6   
+6   Olivet Comets  Sat, Dec 5           Rashad Rogers  23.0            4.4   
+7   Olivet Comets  Sat, Dec 5         Darius Chestnut  15.0            4.0   
+8   Olivet Comets  Sat, Dec 5            Brock Marino  18.0            3.3   
+9   Olivet Comets  Sat, Dec 5             Taveon Vann   6.0            2.4   
+10  Olivet Comets  Sat, Dec 5         Zavier Castillo   7.0            0.9   
+11  Olivet Comets  Sat, Dec 5            Luke Paddock   2.0            0.0   
+12  Olivet Comets  Sat, Dec 5            Mikey Wildes   NaN            NaN   
+13  Olivet Comets  Sat, Dec 5          Mauryon Turner   NaN            NaN   
+14  Olivet Comets  Sat, Dec 5          Agape Keys Jr.   NaN            NaN   
+15  Olivet Comets  Sat, Dec 5         Agape Keyes Jr.   NaN            NaN   
+16  Olivet Comets  Sat, Dec 5           Chris Johnson   NaN            NaN   
+17  Olivet Comets  Sat, Dec 5              Zay Howard   NaN            NaN   
+18  Olivet Comets  Sat, Dec 5          Jonathan Aluyi   NaN            NaN   
+
+    projected_REB  projected_AST    FG%    3P%    FT%  \
+0             5.6            3.0  45.2%  26.1%  85.7%   
+1             0.8            1.4  46.8%  33.3%   100%   
+2             2.8            2.4    40%  33.3%  47.4%   
+3             7.0            1.0  26.8%  23.5%  45.5%   
+4             3.7            0.7  41.7%  55.6%   100%   
+5             3.2            0.2  42.9%    30%    60%   
+6             4.6            1.0    45%  16.7%  36.4%   
+7             2.0            0.2  45.5%    20%  85.7%   
+8             3.5            0.5    20%     0%   100%   
+9             2.0            0.0   100%      -    75%   
+10            0.0            0.0  66.7%      -     0%   
+11            0.0            0.0     0%     0%      -   
+12            NaN            NaN      -      -      -   
+13            NaN            NaN      -      -      -   
+14            NaN            NaN      -      -      -   
+15            NaN            NaN      -      -      -   
+16            NaN            NaN      -      -      -   
+17            NaN            NaN      -      -      -   
+18            NaN            NaN      -      -      -   
+
+                                                                                                                                                                                                            projection_basis  
+0   Own season avg: 25.2 PTS, 5.6 REB, 3.0 AST/gm over 39 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+1   Own season avg: 11.6 PTS, 0.8 REB, 1.4 AST/gm over 34 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+2    Own season avg: 6.6 PTS, 2.8 REB, 2.4 AST/gm over 28 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+3    Own season avg: 6.2 PTS, 7.0 REB, 1.0 AST/gm over 28 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+4    Own season avg: 5.7 PTS, 3.7 REB, 0.7 AST/gm over 18 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+5    Own season avg: 4.8 PTS, 3.2 REB, 0.2 AST/gm over 15 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+6    Own season avg: 4.6 PTS, 4.6 REB, 1.0 AST/gm over 23 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+7    Own season avg: 4.2 PTS, 2.0 REB, 0.2 AST/gm over 15 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+8    Own season avg: 3.5 PTS, 3.5 REB, 0.5 AST/gm over 18 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+9     Own season avg: 2.5 PTS, 2.0 REB, 0.0 AST/gm over 6 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+10    Own season avg: 1.0 PTS, 0.0 REB, 0.0 AST/gm over 7 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+11    Own season avg: 0.0 PTS, 0.0 REB, 0.0 AST/gm over 2 min | Scaled x0.95 for this matchup's projected pace (UWW projected team total 72 pts: 50% season PPG 69.0 + 50% actual PPG vs scouted opponents this season 75.2)  
+12                                                                                                                                             No season stats recorded for this player yet -- insufficient data to project.  
+13                                                                                                                                             No season stats recorded for this player yet -- insufficient data to project.  
+14                                                                                                                                             No season stats recorded for this player yet -- insufficient data to project.  
+15                                                                                                                                             No season stats recorded for this player yet -- insufficient data to project.  
+16                                                                                                                                             No season stats recorded for this player yet -- insufficient data to project.  
+17                                                                                                                                             No season stats recorded for this player yet -- insufficient data to project.  
+18                                                                                                                                             No season stats recorded for this player yet -- insufficient data to project.  
+
+Olivet Comets's pre-game keys to victory: 1. Sprinting & Elite Communication in Transition defense | 2. | 3.
+Olivet Comets's team strengths: 1. TRANSITION!!! | 2. Active 2-3 Zone Defense | 3. Offensive Ball Movement (unselfish)
+
+Coaching flags on UWW's top-5 projected scorers:
+  [Positive] Collin Madson -- Efficient secondary action: Cut (4-for-5 (80%) on Cut this season.)
+  [Negative] Collin Madson -- Shot diet skewed heavily toward contested catch-and-shoot looks (3-for-13 (23%) on guarded catch-and-shoot attempts this season, vs. only 0 open catch-and-shoot attempt(s).)
+  [Positive] Isaiah Robinson -- Efficient secondary action: Transition (4-for-5 (80%) on Transition this season.)
+  [Negative] Isaiah Robinson -- Below-average free-throw shooter with meaningful attempt volume (47.4% FT this season -- 9-for-19 over 5 games (3.8 attempts a game).)
+  [Negative] Isaiah Robinson -- Missing predominantly OPEN catch-and-shoot looks (1-for-5 (20%) on open catch-and-shoot attempts this season -- below his season 3P% of 33.3%.)
+  [Positive] Kelton McEwen -- Efficient secondary action: Spot-Up (10-for-15 (67%) on Spot-Up this season.)
+  [Positive] Tyshawn Teague-Johnson -- Efficient secondary action: Post-Up (2-for-3 (67%) on Post-Up this season.)
+  [Negative] Tyshawn Teague-Johnson -- Below-average free-throw shooter with meaningful attempt volume (45.5% FT this season -- 5-for-11 over 5 games (2.2 attempts a game).)
+  [Negative] Tyshawn Teague-Johnson -- Struggles specifically in his most-used action (Spot-Up) (3-for-16 (19%) on Spot-Up -- his single most-attempted action this season, well below his overall shooting split.)
+  [Positive] Trent Grunewald -- Respectable 3-point shooter this season (55.6% 3PT this season (1.7-3.0 per game, 9 attempts).)
+
+===== cell 172 71_reconstruct_box_score_for_opponent_games =====
+Added 2 synthetic TEAM row(s) for 3 bare team-level turnover(s) in the upcoming opponent's prior game(s).
+Reconstructed box score for 4 of the upcoming opponent's prior game(s), 88 player-game row(s) total.
+
+===== cell 174 72_minutes_played_for_upcoming_opponent_prior =====
+Matched minutes played for 85 of 88 pbp_box_score_upcoming row(s).
+Starters detected for 4 of Olivet Comets's prior game(s).
+
+===== cell 176 73_replace_upcoming_opponent_pdf_scouting =====
+Replaced PDF-sourced stats with PBP-derived stats for 13 of 15 Olivet Comets player_profiles row(s), from 4 prior game(s) of PBP data.
+  No PBP-only players to add -- every player in the prior-game PBP already had a player_profiles row.
+  Roster player(s) with no matching PBP box-score row yet (kept their PDF-sourced stats, if any): ['Blake Schuch', 'Drew Floyd']
+
+  Roster names for Olivet Comets (15): ['Alex Genuise', 'Blake Schuch', 'Brendan Ray', 'Caleb Betz', 'Conner Schipper', 'Drew Floyd', 'Jamahr Motley', 'Kayden Neiderquill', 'Lee Hardy', 'Levi Stambaugh', 'Mike Okello', 'Nathan Richardson', 'Porter Kretschman', 'Sam Howard', 'Sean Shenker']
+  PBP-derived names found (13): ['Alex Genuise', 'Brendan Ray', 'Caleb Betz', 'Conner Schipper', 'Jamahr Motley', 'Kayden Neiderquill', 'Lee Hardy', 'Levi Stambaugh', 'Mike Okello', 'Nathan Richardson', 'Porter Kretschman', 'Sam Howard', 'Sean Shenker']
+  Per-player PTS after this override (spot-check against what the app is showing):
+                  name   PTS
+63   Nathan Richardson  16.5
+65     Conner Schipper  16.5
+66          Sam Howard  11.2
+67   Porter Kretschman  10.8
+64        Sean Shenker   9.5
+68           Lee Hardy   8.0
+69        Alex Genuise   6.5
+70         Mike Okello   5.8
+71  Kayden Neiderquill   0.0
+72       Jamahr Motley   0.0
+73      Levi Stambaugh   0.0
+74          Caleb Betz   0.0
+76         Brendan Ray   0.0
+75        Blake Schuch  None
+77          Drew Floyd  None
+
+===== cell 178 74_replace_upcoming_opponent_team_totals_with =====
+Replaced PDF-sourced team_totals for Olivet Comets: team_ppg=80.75, opp_ppg_allowed=72.5 (from 4 prior game(s) of PBP data).
+
+===== cell 180 75_back_fill_past_scouted_opponents_player =====
+  Carroll (WI) Pioneers: no earlier game this season -- stats are from the one game they played against us (2026-11-07), 1 game
+  Carroll (WI) Pioneers: no PBP box-score rows for ['Andrew Hollerich', 'Auggie Hoffman', 'Cahlil Jones', 'Evan Oleson', 'Matt Leonhard'] (left blank rather than guessed)
+  Ripon Red Hawks: no PBP box-score rows for ['Domanic Rasberry'] (left blank rather than guessed)
+
+Back-filled PBP-derived stats for 57 player_profiles row(s) across 5 past opponent(s).
+                           opponent UWW matchup  prior games on schedule  with _pbp file  players filled  roster rows  no PBP match            basis
+0             Carroll (WI) Pioneers  2026-11-07                        1               1              10           15             5   vs us (1 game)
+1                   Ripon Red Hawks  2026-11-14                        2               2              11           12             1  games before us
+2                 Elmhurst Bluejays  2026-11-18                        3               3              11           11             0  games before us
+3              Hope Flying Dutchmen  2026-11-24                        4               4              12           12             0  games before us
+4  Gustavus Adolphus Golden Gusties  2026-11-28                        5               5              13           13             0  games before us
+
+Elmhurst spot-check (season stats BEFORE they played UWW on their matchup date):
+                    name games_played   PTS   REB AST    FG%    3P%
+17           Jack Cherry            3   9.0   2.7   6  47.1%  50.0%
+18         Talen Pearson            3   3.7   2.3   2  22.2%  27.3%
+19    Dominic Trelenberg            3  16.0   4.3   7  40.6%  43.5%
+20  Vinnie Adjahoungbeta            3   9.0  10.0   7  46.2%  16.7%
+21           Aidyn Boone            3  15.0   5.7   6  48.4%  43.8%
+22         Chris Ketchum            3   4.7   6.0   1  35.3%      -
+23           EJ Marshall            3   4.0   1.0   5  40.0%      -
+24            Luke Smith            3   3.3   1.3   8  22.2%  25.0%
+25           Andy Colvin            3   3.7   2.0   0  62.5%  33.3%
+54            DJ Jervier            3   4.3   0.3   1  71.4%      -
+55           Cooper Hasz            3   0.0   0.0   0      -      -
+
+===== cell 182 76_rebuild_player_comparisons_with_pbp =====
+LLM comparison skipped (use_llm=False) -- using tag-based similarity only.
+Rebuilt player comparisons for Olivet Comets using PBP-derived stats.
+  13 of 15 comparisons now have stat evidence (13 gained it in this rebuild -- those were size-and-position guesses before).
+
+  Still thin (15) -- the app labels these so they aren't read as real matches:
+    Brendan Ray -> Cooper Hasz (26% evidence) -- stats and size (no scouting notes for this player)
+    Caleb Betz -> Lucas Parker (63% evidence) -- stats and size (no scouting notes for this player)
+    Jamahr Motley -> Cooper Hasz (26% evidence) -- stats and size (no scouting notes for this player)
+    Kayden Neiderquill -> Lucas Parker (63% evidence) -- stats and size (no scouting notes for this player)
+    Levi Stambaugh -> Cai Joseph (26% evidence) -- stats and size (no scouting notes for this player)
+    Alex Genuise -> Sean Wesolek (63% evidence) -- stats and size (no scouting notes for this player)
+    Lee Hardy -> Drew Kolander (63% evidence) -- stats and size (no scouting notes for this player)
+    Sean Shenker -> EJ Marshall (63% evidence) -- stats and size (no scouting notes for this player)
+    Sam Howard -> EJ Marshall (63% evidence) -- stats and size (no scouting notes for this player)
+    Mike Okello -> Drew Kolander (63% evidence) -- stats and size (no scouting notes for this player)
+    Nathan Richardson -> Dominic Trelenberg (63% evidence) -- stats and size (no scouting notes for this player)
+    Conner Schipper -> Aidyn Boone (63% evidence) -- stats and size (no scouting notes for this player)
+    Porter Kretschman -> Vinnie Adjahoungbeta (63% evidence) -- stats and size (no scouting notes for this player)
+    Blake Schuch -> Lucas Parker (41% evidence) -- size and position only (no scouting notes, no stats)
+    Drew Floyd -> Lucas Parker (41% evidence) -- size and position only (no scouting notes, no stats)
+
+  Comparisons for players with no scouting-report entry:
+    Brendan Ray -> Cooper Hasz of Elmhurst Bluejays (score 3.5, 26% evidence)
+    Caleb Betz -> Lucas Parker of Carroll (WI) Pioneers (score 3.5, 63% evidence)
+    Jamahr Motley -> Cooper Hasz of Elmhurst Bluejays (score 3.5, 26% evidence)
+    Kayden Neiderquill -> Lucas Parker of Carroll (WI) Pioneers (score 3.5, 63% evidence)
+    Levi Stambaugh -> Cai Joseph of Carroll (WI) Pioneers (score 3.23, 26% evidence)
+    Alex Genuise -> Sean Wesolek of Hope Flying Dutchmen (score 3.0, 63% evidence)
+    Lee Hardy -> Drew Kolander of Gustavus Adolphus Golden Gusties (score 2.97, 63% evidence)
+    Sean Shenker -> EJ Marshall of Elmhurst Bluejays (score 2.6, 63% evidence)
+    Sam Howard -> EJ Marshall of Elmhurst Bluejays (score 2.58, 63% evidence)
+    Mike Okello -> Drew Kolander of Gustavus Adolphus Golden Gusties (score 2.47, 63% evidence)
+    Nathan Richardson -> Dominic Trelenberg of Elmhurst Bluejays (score 2.26, 63% evidence)
+    Conner Schipper -> Aidyn Boone of Elmhurst Bluejays (score 2.12, 63% evidence)
+    Porter Kretschman -> Vinnie Adjahoungbeta of Elmhurst Bluejays (score 2.11, 63% evidence)
+    Blake Schuch -> Lucas Parker of Carroll (WI) Pioneers (score 0.5, 41% evidence)
+    Drew Floyd -> Lucas Parker of Carroll (WI) Pioneers (score 0.5, 41% evidence)
+
+===== cell 183 77_rebuild_player_comparisons_with_pbp_2 =====
+Note-theme rebuild skipped (needs USE_LLM=True and REBUILD_NOTE_THEMES=True). The app keeps using the existing data/note_themes.json -- classification is unaffected.
+
+===== cell 184 78_rebuild_player_comparisons_with_pbp_3 =====
+Found 9 roster snapshot(s):
+ - Carroll (WI) Pioneers - Roster_2026.html
+ - Elmhurst Bluejays - Roster_2026.html
+ - Gustavus Adolphus Golden Gusties - Roster_2026.html
+ - Hope Flying Dutchmen - Roster (web).html
+ - Hope Flying Dutchmen - Roster_2026.html
+ - Olivet Comets - Roster_2026.html
+ - Ripon Red Hawks - Roster_2026.html
+ - UW-Stout Blue Devils - Roster_2023.html
+ - UW-Whitewater Warhawks - Roster_2025.html
+  Carroll (WI) Pioneers - Roster_2026.html: 0 player photo(s) referenced
+  Elmhurst Bluejays - Roster_2026.html: 0 player photo(s) referenced
+  Gustavus Adolphus Golden Gusties - Roster_2026.html: 0 player photo(s) referenced
+  Hope Flying Dutchmen - Roster (web).html: 17 player photo(s) referenced
+  Hope Flying Dutchmen - Roster_2026.html: 0 player photo(s) referenced
+  Olivet Comets - Roster_2026.html: 0 player photo(s) referenced
+  Ripon Red Hawks - Roster_2026.html: 0 player photo(s) referenced
+  UW-Stout Blue Devils - Roster_2023.html: 0 player photo(s) referenced
+  UW-Whitewater Warhawks - Roster_2025.html: 0 player photo(s) referenced
+
+Headshots: 0 saved, 0 already on disk, 17 failed.  ->  ../data\uww_player_pictures
+  Failed (no download and nothing embedded for them): Brady Miller, Avery Sanchez, Brendan Cargill, Tucker Walther, Drew Kozel, Charles Howell, Justin Fisher, Carter Bishop, Jared Ryg, Orion Yant, Kaden Grau, Johnny Lake, Carter Goodyke, Ben Mehendale, Jacob Van Hekken, Sean Wesolek, Kyle Blauch
+
+===== cell 186 79_head_to_head =====
+No previous meetings with Olivet Comets found (this season or the last 2).
+
+===== cell 187 80_head_to_head_2 =====
+                               table  rows  csv_bytes
+0                       uww_schedule    39      23162
+1                   uww_season_stats    21       2003
+2                     uww_pbp_events  2374     669200
+3                  uww_pbp_box_score   106      12570
+4                  uww_lineup_stints   246      61636
+5                 uww_coaching_flags    28       9480
+6               uww_opponent_rosters    44      11891
+7                uww_player_profiles    78      28910
+8            uww_opponent_game_plans    81      16874
+9                     uww_ktv_splits     7        453
+10           uww_ktv_game_categories    13        969
+11              uww_pbp_derived_keys     3       1025
+12          uww_opponent_team_totals     6        186
+13           uww_projected_box_score    19       4521
+14  uww_opponent_projected_box_score    15       2834
+  ... 71 more row(s) of 86 (SHOW_ROWS = 15)
+
+===== cell 189 81_extract_and_save_team_logos_from_pbp_mhtml =====
+Saved 1 team logos to ../data\logo:
+  - UW-Whitewater (145,562 bytes)
+
+===== cell 191 82_extract_player_headshots_from_scouting =====
+Processing 6 scout report(s) from scout_report_files...
+    [DIAG] Found 9 playerGroup tiles in PrintableNode
+    [DIAG] First playerGroup: has player-info-line=True, has img=True
+    [DIAG] First img src: https://stats-assets.fastmodelsports.com/images/personnel/Ripon/2026-2027/Seth Bunders/1792629334335
+    [DIAG] info_div found: True
+    [DIAG] info_text = '#30 • Seth Bunders • G • 6\'0" • 140 lbs • SR'
+    [DIAG] regex match: True
+    [DIAG] captured name: 'Seth Bunders'
+    [DIAG] Found 9 playerGroup tiles in PrintableNode
+    [DIAG] First playerGroup: has player-info-line=True, has img=True
+    [DIAG] First img src: https://stats-assets.fastmodelsports.com/images/personnel/Elmhurst/2026-2027/Jack Cherry/17921460688
+    [DIAG] info_div found: True
+    [DIAG] info_text = '#0 • Jack Cherry • G • 6\'2" • 190 lbs • JR'
+    [DIAG] regex match: True
+    [DIAG] captured name: 'Jack Cherry'
+    [DIAG] Found 9 playerGroup tiles in PrintableNode
+    [DIAG] First playerGroup: has player-info-line=True, has img=True
+    [DIAG] First img src: https://stats-assets.fastmodelsports.com/images/personnel/Hope/2026-2027/Avery Sanchez/1795372839425
+    [DIAG] info_div found: True
+    [DIAG] info_text = '#1 • Avery Sanchez • G • 6\'1" • 184 lbs • SO'
+    [DIAG] regex match: True
+    [DIAG] captured name: 'Avery Sanchez'
+    [DIAG] Found 9 playerGroup tiles in PrintableNode
+    [DIAG] First playerGroup: has player-info-line=True, has img=True
+    [DIAG] First img src: https://stats-assets.fastmodelsports.com/images/personnel/Gustavus Adolphus/2026-2027/Obinna Izuora/
+    [DIAG] info_div found: True
+    [DIAG] info_text = '#5 • Obinna Izuora • G • 6\'3" • SR'
+    [DIAG] regex match: True
+    [DIAG] captured name: 'Obinna Izuora'
+    [DIAG] Found 8 playerGroup tiles in PrintableNode
+    [DIAG] First playerGroup: has player-info-line=True, has img=True
+    [DIAG] First img src: https://stats-assets.fastmodelsports.com/images/personnel/Carroll (WI)/2026-2027/Dennis Estepp/17918
+    [DIAG] info_div found: True
+    [DIAG] info_text = '#33 • Dennis Estepp • G • 6\'0" • 170 lbs • SR'
+    [DIAG] regex match: True
+    [DIAG] captured name: 'Dennis Estepp'
+    [DIAG] Found 8 playerGroup tiles in PrintableNode
+    [DIAG] First playerGroup: has player-info-line=True, has img=True
+    [DIAG] First img src: https://stats-assets.fastmodelsports.com/images/personnel/Olivet/2026-2027/Nathan Richardson/1792768
+    [DIAG] info_div found: True
+    [DIAG] info_text = '#23 • Nathan Richardson • G • 6\'1" • 160 lbs'
+    [DIAG] regex match: True
+    [DIAG] captured name: 'Nathan Richardson'
+
+[INFO] No headshots required authenticated download.
+
+Extracted 0 new player headshot(s) to ../data\player_images
+Skipped 52 already-on-disk headshot(s)
+  [roster site] Hope Flying Dutchmen: 17 player(s) from athletics.hope.edu (saved page)
+  [roster site] 17 roster row(s) -> uww_opponent_web_rosters.csv (hometown, high school, class, height, weight)
+
+===== cell 193 83_assemble_every_key_to_victory_into_one =====
+  3-man combos: 139 ours, 100 Olivet Comets -> uww_three_man_combos.csv
+  (key not built -- the two sides disagree: Get a good look out of our timeouts)
+  42 key sentence(s) link to their plays in Synergy -> uww_ktv_clip_links.csv
+Wrote uww_ktv_keys.csv -- 29 key(s) for Olivet Comets: {'Defense': 16, 'Offense': 7, 'Personnel': 6}
+  Brief will show 7 of 29 (score >= 55, max 7); Bottom Line keys are added and re-ranked in the brief cell:
+   * 100.0  #21 Slow the game down
+   *  90.0  #2 Attack their weakest look: Cut to the basket
+   *  86.5  #7 Get the ball inside before shooting threes against the zone
+   *  83.5  #16 Take away their go-to play call: Motion
+   *  80.0  #11 Sprinting & Elite Communication in Transition defense
+   *  79.0  #23 Close out on Richardson and Schipper at the three-point line
+   *  77.3  #20 Defend the end of the shot clock
+      75.5  #9 Funnel them into their worst high-volume looks
+      74.8  #15 Don't allow Olivet to drive to the basket
+      74.3  #18 Be ready for their after-timeout plays
+      73.4  #19 Defend their sideline inbounds plays
+      73.0  #17 Know their best play call: Flow
+      72.8  #26 Attack Olivet's Hardy, Richardson, Kretschman combo
+      71.6  #28 Late in games: foul Hardy; don't foul Schipper or Richardson
+      71.4  #25 Counter with Madson, Robinson, McEwen, Rogers, Teague-Johnson
+      70.8  #8 Take away their most efficient high-volume actions
+      69.1  #6 Get a shot up before late in the shot clock
+      63.0  #24 Attack lineup of Hardy, Okello, Richardson, Kretschman, Howard
+      63.0  #5 Get a shot up early in the shot clock
+      62.0  #1 Feature our best look: Motion
+      59.0  #10 Pressure the actions they turn it over on
+      58.8  #22 Keep them off the free-throw line
+      56.7  #14 Opponent strength: Offensive Ball Movement (unselfish)
+      56.2  #29 End of halves: attack Schipper and Okello
+      51.1  #4 Crash the offensive glass
+      49.8  #27 Feature the Madson, Lukenbill, McEwen combo
+      49.5  #13 Opponent strength: Active 2-3 Zone Defense
+      49.5  #12 Opponent strength: TRANSITION!!!
+      48.5  #3 Go to our best play call: Zona
+
+===== cell 195 84_style_matchups =====
+Wrote uww_style_matchups.csv -- 6 matched team(s) for Olivet Comets: {'like_them': 3, 'like_us': 3}
+
+===== cell 197 85_scouting_notes_and_keys_to_defending =====
+Wrote uww_scouting_notes.csv -- 55 row(s) for Olivet Comets: {('lineup', 'Data-Driven'): 42, ('player', 'Data-Driven'): 13}
+Read check (Olivet Comets): 1 line(s) reworded, 0 dropped, 0 of the report's lines flagged -> uww_read_conflicts.csv
+    reword Porter Kretschman: "Driver — 100% of his shots at the rim, 61% there" (numbers) vs 2 drive(s) in 20 finishes; 25% cuts (film)
+
+===== cell 199 86_game_plan =====
+  opp_defense: real data for 2 item(s).
+  player_shot_profile: 10 of theirs, 12 of ours (rim / other 2 / three, from play-by-play).
+  defense_by_situation: real data for 3 situation(s).
+  ball_screen_coverage: 0 tagged clip(s) with a coverage call for Olivet Comets, none of which reached 3+ on any one coverage -- staying sample. (0 clips usually means opponent_plays.csv hasn't been re-tagged with the new Title format yet.)
+  trend_profile: only 2 tagged game(s) -- needs 4+ before an earlier-vs-recent split says anything. Staying sample.
+  rebound_tendencies: 339 misses across 4 game(s), 306 paired to a rebound, 145 of them Olivet Comets's -> 10 row(s).
+Wrote game-plan tables for Olivet Comets:
+  uww_late_game_foul_list        6 row(s)  [real]
+  uww_sample_size_warnings       5 row(s)  [real]
+  uww_opp_sets                   8 row(s)  [real]
+  uww_opp_defense                2 row(s)  [real]
+  uww_opp_personnel             13 row(s)  [real]
+  uww_opp_shot_zones             5 row(s)  [SAMPLE]
+  uww_opp_tendencies             5 row(s)  [SAMPLE]
+  uww_matchups                   5 row(s)  [SAMPLE]
+  uww_scout_team                 5 row(s)  [SAMPLE]
+  uww_uww_availability           5 row(s)  [SAMPLE]
+  uww_film_clips                 6 row(s)  [real]
+  uww_shot_clock_tendencies      3 row(s)  [real]
+  uww_defense_by_situation       3 row(s)  [real]
+  uww_ball_screen_coverage       5 row(s)  [SAMPLE]
+  uww_help_rotation_tendencies   4 row(s)  [SAMPLE]
+  uww_personnel_grouping         8 row(s)  [real]
+  uww_rebound_tendencies        10 row(s)  [real]
+  uww_game_situation_splits      1 row(s)  [real]
+  uww_shot_quality_by_contest    4 row(s)  [SAMPLE]
+  uww_double_team_tendencies     2 row(s)  [SAMPLE]
+  uww_offball_screen_navigation   3 row(s)  [SAMPLE]
+  uww_matchup_history            4 row(s)  [SAMPLE]
+  uww_play_counters              3 row(s)  [SAMPLE]
+  uww_practice_plan             47 row(s)  [SAMPLE]
+  uww_personnel_tiers           25 row(s)  [real]
+  uww_tempo_profile              4 row(s)  [real]
+  uww_trend_profile              1 row(s)  [SAMPLE]
+  uww_uww_lineup_season         56 row(s)  [real]
+  Staff input templates: F:\uwwmensbball\data\staff_input_templates
+
+===== cell 201 86b_two_for_one =====
+Two-for-one: possessions rebuilt -- our games 683, Olivet Comets's games 601. 2-for-1 chances (a possession starting with 35-60 sec left): 5 in our games, 4 in theirs.
+  Situation on our play-by-play rows: Half court 1,292, Transition 471, unknown 294, SLOB 81, BLOB 79, Offensive rebound 59, ATO 30, Opener 22, Opening set 8, Timeout 6, timeout 5, EOH (END OF HALF) 4, EOG 1  (coach tag on 1,667)
+  [Our 2-for-1 chances] Get a shot up by 0:33: we went for it in 1 of 1 (100%) of our chances, and got two shots to one in 1 of those
+  [Their late-half defense] Teams with a 2-for-1 chance against Olivet Comets scored 1.67 points per possession from there to the horn (their defense all game: 0.97; every team in this spot in our games: 0.56)
+  [Their late-half defense] Olivet Comets carried 5.0 team fouls into the 2-for-1 window on average: in the bonus 0 of 2 (0%), double bonus 0 of 2 (0%)
+  [When they have the chance] Olivet Comets went for the 2-for-1 in 1 of 2 (50%) of their chances and got two shots to one in 1
+  [Who to attack] Attack Conner Schipper (4.5 fouls/40), Mike Okello (6.6 fouls/40), Sam Howard (2.8 fouls/40, 1 in 2-for-1 spots) -- on the floor late in halves and the most foul-prone
+
+===== cell 203 87_build_html_scouting_brief_for_upcoming =====
+  Brief type: regular
+  Keys to victory: 8 key(s) folded into related ones (25 left) -- BRIEF_KTV_MERGE = False shows every key
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (212 on the branch; its newest commit: 2026-12-02 14:17:41 -0600  Play review: 2026-11-06|Franklin@OlivetCollege by Guest)
+Sample data left out of the brief (still in the app): uww_double_team_tendencies, uww_offball_screen_navigation, uww_opp_shot_zones, uww_opp_tendencies, uww_play_counters, uww_shot_quality_by_contest, uww_uww_availability
+Wrote F:\uwwmensbball\data\scouting_briefs\scouting_brief_Olivet_Comets.html (958,191 bytes) -- open it in a browser, or attach it to an email as-is.
+  10 methodology note(s) -> uww_brief_notes.csv (the brief links to these instead of printing them).
+  Opponent headshots: 13 found, 0 missing
+  UWW headshots: 14 found, 0 missing
+  Tables that were empty or missing (their sections were left out of the brief): uww_double_team_tendencies, uww_head_to_head, uww_offball_screen_navigation, uww_opp_shot_zones, uww_opp_tendencies, uww_play_counters, uww_shot_quality_by_contest, uww_uww_availability
+Brief check: 1 file(s) read, no problems (1 note(s)) -> uww_brief_check.csv
+     note: [roster] 13 Offense / Defense box(es) say "nothing on file yet"
+
+===== cell 205 88_tracking_review_export =====
+
+===== cell 207 46a_frame_archive =====
+
+===== cell 209 89_cleanup =====
+
+===== cell 211 90_model_versions =====
+Model versions: 17 model(s) -> ../data\uww_model_versions.csv (no new versions this run)
+
+===== cell 212  =====
+Run time: 17 min across 90 section(s) -- the slowest:
+     6.0 min  55f_play_videos
+     5.4 min  47_play_calls
+     1.2 min  02_parse_every_team_schedule_scrape_live_from
+     0.7 min  87_build_html_scouting_brief_for_upcoming
+     0.6 min  36_parse_play_by_play_mhtml_files_into
+     0.5 min  46_frame_capture
+     0.4 min  54_tracking_insights
+     0.4 min  46a_frame_archive
+     0.3 min  75_back_fill_past_scouted_opponents_player
+     0.3 min  78_rebuild_player_comparisons_with_pbp_3
+     0.2 min  82_extract_player_headshots_from_scouting
+     0.1 min  50_player_tracking

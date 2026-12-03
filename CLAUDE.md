@@ -3752,3 +3752,37 @@ grouped" (a table: Current Play Call -> Situation / Formation / Play Call / Play
   5 Out (and 5 Out Down Screen / DHO / Flare / Ball Screen / Zoom / Curl), Secondary, Set, P2, P4, 23, DHO,
   Motion-DS-Cobra-Punch, the BLOB / SLOB calls.
 
+
+**Play call summary rows (12/2, requested: "I need the subcategories to be available in here. And instead of a 'By Game'
+breakdown of each play call, maybe there should be a table that breaks down subcategory, result, player, etc.").** 87
+`_pcs_body` (every Play call / BLOB-SLOB row in both offense sections) now opens to ONE breakdown table -- by subcategory
+(only when the call has any), by player who finished it, by main action, by result -- with Poss, PPP and the purple play icon
+that opens exactly those plays in Synergy. Groups with only non-possessions are shown under By result only. The old per-game
+tables are gone; every single play (all games in one table, with a Subcategory column) is behind a closed "Every play (N)".
+Player names use the lineup spelling ("McEwen", not "Mcewen").
+
+## 2026-12-03 -- Film Tagging speed (review + items 1-4)
+
+Measured on the live app 12/3 (app awake): open app 15 s; Analytics 20.5 s; pick a Film Tagging game 18 s; pick a situation
+20 s to clip 1 (29 s to finish). Cause: Analytics drew all eight tabs on every rerun, so every pick paid for all of them.
+Corey: "Let's do 1-4". All in streamlit_app.py (backup: parser/Claude outputs/streamlit_app_before_speed_20261203.py):
+1. **Film Tagging is a fragment** (`render_film_tagging` -> `st.fragment(_ft_page)`; its reruns go through `_ft_rerun`,
+   scope="fragment"). A pick or a save reruns only Film Tagging.
+2. **Analytics draws only the open page**: `st.segmented_control` (radio fallback) replaces `st.tabs`. `_analytics_open_tab`
+   still selects a page (now popped once, the choice then stays); `?atab=film` (or previous/team/players/video/numbers/court/
+   diagrams) opens a page from the address.
+3. **The game and situation live in the address**: `?page=analytics&atab=film&ftg=<batch slug>&fts=<situation>`, so a
+   refresh / bookmark lands back on them. The situation still never defaults to All (Corey's 11/30 request).
+   `handle_brief_deeplink` returns early for these (they are not brief links).
+4. **Clip 1 first**: only clip 1 is fetched before drawing; clips 2-20 download in the background (8 at a time,
+   `_CLIP_PENDING` tracks them) and `_ft_clip_ready` draws each as its file lands. The one-clip-at-a-time script now runs
+   BEFORE the form and keeps hiding non-current clips for 3 minutes as they arrive.
+Not yet seen running: re-measure after the push.
+
+**Saved clips leave Film Tagging at once (12/3, requested: "Yes, let's hide saved clips right away").** A batch keeps every
+clip it was built with until the parser rebuilds it, so saved clips used to come round again (Franklin@Olivet: 138 of 204
+saved, still listed as "tag 204"). Now `_ft_page` drops saved and skipped clips from the batch before anything is drawn
+(not for REOPEN "fix" batches), the list reads "tag 66 of 204 play(s) left", and the Game list's values are batch slugs
+(a label that changes on every save would reset the pick). Every key on the page carries the hidden count (`_hsfx` in kp,
+the group-of-20 key, the clip script's id; `_ft_seed_from_saves` seeds per view), so when a save hides more clips and the
+list shortens, nothing typed for one clip can land on another -- the page starts fresh on what is left.
