@@ -1,5 +1,4 @@
 category,side,display_label,games,wins,losses,win_pct
-(no matched category),,: (no matched category),0,0,0,
 Ball Movement / Assists,UWW,UWW: Share the Ball,1,1,0,1.0
 Ball Security / Turnovers,UWW,UWW: Protect the Ball,1,0,1,0.0
 Free Throws,UWW,UWW: Get to the FT Line,1,1,0,1.0
