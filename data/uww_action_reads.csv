@@ -5,7 +5,7 @@ UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#21 Talen
 UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Pop,1,1,0.0,100.0
 Banked,Olivet Comets,Elmhurst University Bluejays,Elmhurst University Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Slip,1,1,3.0,100.0
 Opponent,Olivet Comets,Franklin Grizzlies,Franklin Grizzlies,Offense,Screener,#4 Justin Harrington,Ball Screen,Roll,1,1,2.0,100.0
-Banked,Olivet Comets,Gustavus Adolphus,Gustavus Adolphus,Offense,Screener,#5 Obinna Izuora,Ball Screen,Slip,1,1,0.0,100.0
+UWW,Olivet Comets,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gusties,Offense,Screener,#5 Obinna Izuora,Ball Screen,Slip,1,1,0.0,100.0
 Opponent,Olivet Comets,Hardin-Simmons Cowboys,Hardin-Simmons Cowboys,Offense,Screener,#2 Alec Belter,Ball Screen,Pop,1,1,0.0,100.0
 Opponent,Olivet Comets,Hardin-Simmons Cowboys,Hardin-Simmons Cowboys,Offense,Screener,#3 Asher Fleming,Ball Screen,Pop,2,1,0.0,100.0
 Opponent,Olivet Comets,Olivet Comets,Hardin-Simmons Cowboys,Defense,Off-ball defender,(no number),Ball Screen,Drop,1,1,,100.0
@@ -30,12 +30,11 @@ Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pi
 Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Nate Coen,Ball Screen,Roll,1,1,0.0,50.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#1 JR Lukenbill,Ball Screen,Slip,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#21 Brock Marino,Ball Screen,Roll,1,1,3.0,100.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#25 Taveon Vann,Ball Screen,Roll,2,1,1.5,100.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,33.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,1,1,0.0,33.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,33.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,2,2,0.0,50.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,25.0
+UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,25.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Down Screen,Pop,1,1,0.0,100.0
-Banked,Olivet Comets,Wisconsin-(Whitewater) Warhawks,Wisconsin-(Whitewater) Warhawks,Offense,Screener,#1 Agape Keyes Jr.,Ball Screen,Slip,1,1,0.0,100.0
-Banked,Olivet Comets,Wisconsin-(Whitewater) Warhawks,Wisconsin-(Whitewater) Warhawks,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,1,1,,100.0
