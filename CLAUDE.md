@@ -3992,3 +3992,36 @@ future opponents as well as our own offensive play calls." 47:
   Ball Screen -> Motion / sub Ball Screen, BLOB Motion -> Motion / Blob Motion, SLOB Motion -> sub Slob Motion; Hope's
   #1-#4 -> Set #1-#4; every "4-1 Motion" -> 41 Motion). Not seen in a run yet.
 Backups: parser/Claude outputs/47_before_feedback_20261203.py, play_call_remap_before_feedback_20261203.csv.
+
+
+## 2026-12-04 -- tagged plays kept when a game is skipped; play-call keys by LOOK; weakest look from the tags
+
+Corey (screenshots of "Attack Olivet's Hardy, Richardson, Kretschman combo" before / after): "why did the newest version of
+the scouting brief lose the bullet with the synergy edits. 'Attack their weakest look' and 'Take away their go-to play
+call' should both be related to the Play Calls, Play Call Subcategories, Actions and Players that are in the table below. I
+do not know where the 'Cut to the basket' comes from ... We also can't have just 'Motion'".
+* **CONFIRMED BUG (47 `_pl_apply_app_tags`):** "Skip this whole game" marked EVERY clip of the game skipped, tagged ones too,
+  and a skipped clip is out of every table. HardinSimmons@Olivet (144 tagged, 20 left) and HowardPayne@Olivet were skipped
+  12/3 20:11, so their tagged possessions vanished -- 922 skipped clips this season; Olivet's defensive sample fell from 260
+  to 63 and the combo key lost "Olivet allows 1.02 PPP". A whole-game skip now covers only clips still to tag (Untagged / no
+  Title, no answer, no Actions in the app). 55c's `_tq_fresh_game_skips` (12/3) still keeps the game out of Film Tagging.
+  Checked on a copy: the bullets come back (34 / 45 Poss). Backup: 47_before_gameskipkeep_20261204.py.
+* **83 LOOKS:** `_ktv_look(r)` = play call + coaches' subcategory ("Twins Left"); a generic call (`KTV_GENERIC_CALLS`:
+  Motion, Flow, No Play Call) is joined to its subcategory else its main action ("Motion – Spread", "Motion – Ball
+  Screen"); with neither it is not a look. Used by: J (their go-to / best play call -- now from their tagged half-court
+  possessions by look, `_ktv_look_table`), K (our best play call + "against zone we've scored ... best with <looks>"),
+  `_ktv_best_within` / `_ktv_best_shots` sentences, `_ktv_call_clips` (finds a look's plays for the Synergy links), and G
+  drops a generic series. Olivet on a copy: "Take away their go-to play call: Motion – Spread" (Sam Howard, 1.27 PPP vs
+  0.84), "Know their best play call: Flow – Ball Screen", "Go to our best play call: Motion – Zoom".
+* **83 H rewritten:** "Attack their weakest look" = the ACTION every team has scored best on against them (coaches' main
+  action; where none, Synergy's play type in our words: P&R handler/roll = Ball Screen, Hand Off = DHO, Off Screen =
+  Off-Ball Screen, Cut, Spot-up, Post-up, ISO = Isolation -- Synergy's own wording is never printed), `KTV_LOOK_MIN_POSS` 6+,
+  `KTV_LOOK_MIN_GAP_PPP` 0.10+ above their overall, shrunk 8 toward it; then OUR looks that run that action and our best
+  finisher on it, each sentence linked to its plays. No tagged data -> no key. Olivet on a copy: "Attack their weakest look:
+  the Post-up (Gold)" -- 1.12 PPP vs 0.75; Gold and 40 Back; Rashad Rogers 1.17.
+Backup: parser/Claude outputs/83_before_looks_20261204.py. Not seen in a run yet -- needs parser_brief.
+OPEN: "I want to be able to download these from the scouting brief" -- asked what "these" are.
+* 12/4 08:10 (requested: "Downloading question was about the play call table so that I can provide grouping feedback"):
+  87 puts the grouping sheet under each Play call summary (ours and theirs) as a "Download the play calls for grouping (N as
+  tagged, CSV)" data: link -- same rows/columns as the app's download, embedded in the brief so it works offline; the note
+  says to save it in parser\inputs\play_call_feedback\. Backup: parser/Claude outputs/87_before_pcdownload_20261204.py.

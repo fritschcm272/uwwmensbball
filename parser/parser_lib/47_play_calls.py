@@ -1802,7 +1802,15 @@ def _pl_apply_app_tags(out):
     _n_skip = _n_gskip = 0
     for idx, r in out.iterrows():
         _ck = _pl_ckey_norm(f"{r.get('game_date')}|{r.get('clip_number')}|{r.get('synergy_string')}")
-        if (_ck in _skipped or _gkey(r) in _gskipped) and not _pl_unskip_match(r):
+        # CONFIRMED BUG (fixed 12/4: the "Attack Olivet's Hardy, Richardson, Kretschman combo" key lost its "Olivet allows 1.04
+        # PPP" bullet). "Skip this whole game" marked EVERY clip of the game skipped -- the clips the coaches had already
+        # tagged too -- and a skipped clip is left out of every table. Coaches skip a game when they are DONE with it
+        # (HardinSimmons@Olivet: 144 plays tagged, 20 left), so its tagged plays vanished from the briefs. A whole-game skip
+        # now covers only the clips still to tag: no coach Title, no answer and no Actions saved in the app.
+        _gsk = (_gkey(r) in _gskipped and _ck not in _skipped
+                and (r.get("decode_quality") == "Untagged" or blank(r.get("play_title")))
+                and not by.get(_ck) and not acts_by.get(_ck))
+        if (_ck in _skipped or _gsk) and not _pl_unskip_match(r):
             out.at[idx, "skipped"] = True
             _n_skip += 1
             _n_gskip += int(_ck not in _skipped)

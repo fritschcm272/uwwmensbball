@@ -8175,10 +8175,55 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         _pcs_rows.append(f'<details class="pcs-r"><summary>{_head}</summary>{_body}</details>')
                     else:
                         _pcs_rows.append(f'<div class="pcs-r pcs-none"><div class="pcs-sum">{_head}</div></div>')
+                # CONFIRMED CHANGE (requested 12/4: "Downloading question was about the play call table so that I can provide
+                # grouping feedback"). Under the table: the same grouping sheet as the app's Play call summary download -- one
+                # row per play call as the coaches tagged it this season, in play_call_remap.csv's columns, with what the parser
+                # makes of it now -- embedded in the brief itself (a data: link), so it downloads with no app and no network.
+                _dl = ""
+                try:
+                    _gc = _pcc_all.copy() if isinstance(_pcc_all, pd.DataFrame) else pd.DataFrame()
+                    if not _gc.empty and {"play_call", "offense_team"} <= set(_gc.columns):
+                        _spc_ = globals().get("season_play_calls")
+                        if callable(_spc_):
+                            _gc = _spc_(_gc)
+                        _mn_ = _gc["offense_team"].astype(str) == _SB_UWW
+                        _gc = _gc[_mn_] if _us else _gc[(_gc["side"].astype(str) == "Opponent") & ~_mn_]
+                        if "possession_side" in _gc.columns:
+                            _gc = _gc[_gc["possession_side"].astype(str) != "Defense"]
+                        if "decode_quality" in _gc.columns:
+                            _gc = _gc[_gc["decode_quality"].astype(str) != "Untagged"]
+                        if "skipped" in _gc.columns:
+                            _gc = _gc[_gc["skipped"].astype(str).str.lower() != "true"]
+                        _tx = lambda v: str(v).strip() if isinstance(v, str) and v.strip() and v.strip().lower() != "nan" else ""
+                        _md = lambda ser: (ser[ser != ""].value_counts().index[0] if (ser != "").any() else "")
+                        _asis = _gc["play_call_as_tagged"].map(_tx) if "play_call_as_tagged" in _gc.columns else pd.Series("", index=_gc.index)
+                        _gc = _gc.assign(_cur=_asis.where(_asis != "", _gc["play_call"].map(_tx)))
+                        _gc = _gc[_gc["_cur"] != ""]
+                        _gr = []
+                        for (_tm_, _cu_), _g_ in _gc.groupby([_gc["offense_team"].map(_tx), "_cur"]):
+                            _gr.append({"Current Play Call": _cu_, "Situation": "", "Formation": "",
+                                        "Play Call": _md(_g_["play_call"].map(_tx)),
+                                        "Play Call Subcategory": _md(_g_["play_call_sub"].map(_tx)) if "play_call_sub" in _g_.columns else "",
+                                        "Actions": "", "Team": _tm_, "Uses": len(_g_),
+                                        "Main action now": _md(_g_["primary_action"].map(_tx)) if "primary_action" in _g_.columns else "",
+                                        "Situation now": _md(_g_["play_situation"].map(_tx)) if "play_situation" in _g_.columns else "",
+                                        "Formation now": _md(_g_["play_formation"].map(_tx)) if "play_formation" in _g_.columns else ""})
+                        if _gr:
+                            import base64 as _gb64
+                            _gdf = pd.DataFrame(_gr).sort_values(["Team", "Uses", "Current Play Call"], ascending=[True, False, True])
+                            _csv = "\ufeff" + _gdf.to_csv(index=False)
+                            _tn = re.sub(r"[^A-Za-z0-9]+", "_", _SB_UWW if _us else str(short)).strip("_")
+                            _fn = f"play_call_grouping_{_tn}_{datetime.now():%Y%m%d}.csv"
+                            _dl = ('<p class="mini"><a class="applink" download="' + _sb_esc(_fn) + '" href="data:text/csv;charset=utf-8;base64,'
+                                   + _gb64.b64encode(_csv.encode("utf-8")).decode() + '">Download the play calls for grouping ('
+                                   + str(len(_gdf)) + ' as tagged, CSV)</a> \u2014 fill in how each should be grouped and save it in '
+                                   'parser\\inputs\\play_call_feedback\\; the next parser run learns it for every team.</p>')
+                except Exception as _dle:
+                    print(f"  (play call grouping download not built: {type(_dle).__name__}: {_dle})", flush=True)
                 add('<details class="ob-det"><summary>Play call summary (' + str(len(_sg)) + ')</summary><div class="card pcs">'
                     '<div class="pcs-h"><span class="l">Play call <span class="mini">(click one to see its plays)</span></span>'
                     '<span class="t1">Poss</span><span class="t1">PPP</span></div>'
-                    + "".join(_pcs_rows) + '</div></details>')
+                    + "".join(_pcs_rows) + _dl + '</div></details>')
                 # CONFIRMED CHANGE (requested 11/25): BLOB / SLOB SUMMARY, laid out like the play call summary above -- for each
                 # of BLOB and SLOB an "All" row (every play call out of it, with its clips) and then each play call run out of it,
                 # possessions and PPP, every row opening to the plays behind it with the Synergy links.

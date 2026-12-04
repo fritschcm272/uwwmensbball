@@ -1,0 +1,1154 @@
+  [disk] scratch folder: F:\uwwmensbball_temp
+  [disk] data (F:): 1491.9 GB free
+  [disk] scratch (F:): 1491.9 GB free
+
+===== cell 1 <file> =====
+
+===== cell 2 00b_season_switch, 01_uw_whitewater_scouting_parser =====
+ANALYSIS: UW-River Falls -- every game they've played before 2026-12-04; written to F:\Backups\uwwmensbball_analysis\UW_River_Falls (the app's data is not touched) -- the full scouting brief, as parser_brief makes it
+Season: 2026-27 (last season 2025-26: F:\uwwmensbball\data_2025-26)
+EXTRA_GAMES is set: the run's date is 2026-11-29, the day after UWW's last game on file (11/28/26) -- every game on file counts as played, the extra game is next. (REFERENCE_DATE is ignored while EXTRA_GAMES is set.)
+Input directory: ./inputs
+Output directory: F:\Backups\uwwmensbball_analysis\UW_River_Falls
+LLM comparisons: disabled
+Reference date: 2026-11-29
+Before scout: no -- using every scouting report found
+APP_BASE_URL taken from UWW_APP_URL in .env
+Brief links -> https://uwwmensbball-new.streamlit.app
+
+===== cell 4  =====
+
+===== cell 5  =====
+
+===== cell 7 02_parse_every_team_schedule_scrape_live_from =====
+Found 12 schedule MHTML file(s) in ./inputs:
+ - Carroll (WI) Pioneers - Schedule_2026.html
+ - Elmhurst Bluejays - Schedule_2026.html
+ - Gustavus Adolphus Golden Gusties - Schedule_2026.html
+ - Hope Flying Dutchmen - Schedule_2026.html
+ - Olivet Comets - Schedule_2026.html
+ - Ripon Red Hawks - Schedule_2026.html
+ - UW-Stout Blue Devils - Schedule_2023.html
+ - UW-Stout Blue Devils - Schedule_2026.html
+ - UW-Whitewater - Schedule_2023.html
+ - UW-Whitewater - Schedule_2024.html
+ - UW-Whitewater - Schedule_2025.html
+ - UW-Whitewater - Schedule_2026.html
+Detected season 2026 from UWW's local schedule snapshot -- using FASTSCOUT_DOCS_SEASON='26' for any live-scrape URLs below (was hardcoded to '25').
+Skipping live scrape for UW-Whitewater's own schedule -- a local schedule file already exists: UW-Whitewater - Schedule_2026.html
+Excluding 18 game(s) scheduled beyond the next upcoming game -- not downloading those reports yet.
+    [login] navigating to https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26
+    [auth-retry] got redirected to identity.hudl.com while waiting on https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26 -- logging in and retrying
+    [auth-retry] login_to_fastscout returned, now at https://fastscout.fastmodelsports.com/#access_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjZaYjBkN0VpWG9TQ0FhUTdYaW90SCJ9.eyJodHRwczovL2lkZW50aXR5Lmh1ZGwuY29tL2Nvbm5lY3Rpb25fbmFtZSI6InByb2QtaHVkbC11c2Vycy10ZXJyYWZvcm0iLCJodHRwczovL2lkZW50aXR5Lmh1ZGwuY29tL3VzZXJfaWQiOiI2NDM1MDQ3IiwiaHR0cHM6Ly9pZGVudGl0eS5odWRsLmNvbS90b2siOiJpZCIsImh0dHBzOi8vaWRlbnRpdHkuaHVkbC5jb20vaXNfc3lzYWRtaW4iOmZhbHNlLCJodHRwczovL2lkZW50aXR5Lmh1ZGwuY29tL2ludGVybmFsX2lkX2h1ZGwiOiI2NDM1MDQ3IiwiZ2l2ZW5fbmFtZSI6IkNvcmV5IiwiZmFtaWx5X25hbWUiOiJGcml0c2NoIiwibmlja25hbWUiOiJmcml0c2NoY20yNyIsIm5hbWUiOiJmcml0c2NoY20yN0BnbWFpbC5jb20iLCJwaWN0dXJlIjoiaHR0cHM6Ly9zLmdyYXZhdGFyLmNvbS9hdmF0YXIvOTY3OWI2Mzk1N2E1ZTJmZmE2NjMyYWZhYjVmMGExYTU_cz00ODAmcj1wZyZkPWh0dHBzJTNBJTJGJTJGY2RuLmF1dGgwLmNvbSUyRmF2YXRhcnMlMkZmci5wbmciLCJ1cGRhdGVkX2F0IjoiMjAyNi0xMi0wNFQxNDo0Nzo0My44MDlaIiwiZW1haWwiOiJmcml0c2NoY20yN0BnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiaXNzIjoiaHR0cHM6Ly9pZGVudGl0eS5odWRsLmNvbS8iLCJhdWQiOiJ1UFJyRFVpWkZOU3d2RnJ0cnVsQ3lBWDBwaDZBckx6VSIsInN1YiI6ImF1dGgwfGh1ZGx8NjQzNTA0NyIsImlhdCI6MTc5NjM5NTY2NCwiZXhwIjoxNzk3NjA1MjY0LCJzaWQiOiJZUDJXY1VSZkNVVHNJeGhHalBlNUdNVmtRb1Y1LV84TCIsImNfaGFzaCI6IlVVZnNUWGY0Y2NLOHpwNXVfY2xVX0EiLCJub25jZSI6ImI1ZmJlMWJjLWVjYmMtNDk2Zi1iZTY2LTk4NTk3N2FkYzI2ZiJ9.qx1Goqk6dYkmowU7KSwQKr4hiDtdJ-rrQCtCf7rIdJ9_DGhVXLMSw1BZcd3_HU6l-ginwdPONlBbw5aABt3FzhXe-MBE1hHrdUukkl0Ps-RqxH2qJH7oa1ZiY9N0Qpie0jYvrVtIFh--1woK61siQNjbq74bcgFCFNb3D5Pznjfg7d2F_zJO_5c25vkcYIduWWSitNv6NIFAwMCsNtTgjaiLFhKlwv1eDREokGORC_gpGxbJI5ZYPM36S5Bp3X186FSMtCdHX_vLDT7bDk7A9CVrf3dFVGMK_-WDibO7gKOUE-eRF3r0Bj75gJcrApShur-xRPXCwAgefd0KrZr5JQ&token_type=Bearer&expires_at=1797605264 -- re-navigating to https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26
+    [auth-retry] re-navigated, now at https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26 -- waiting for 'text=SCHEDULE'
+    [login] confirmed logged in, landed on https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26
+    [save] myTeam analytics dashboard (diagnostic) -> myTeam - Analytics Dashboard.html
+  [Olivet Comets] scout report already exists in ./inputs -- skipping download: 12_5_26 Olivet Comets @ UW-Whitewater_scout.html (FastScout Last Modified: Dec 03, 2026)
+
+Every game already has a local scouting-report PDF, or is missing required data -- nothing to download from FastScout. (24 raw game(s) found; 0 missing opponent_url, 0 missing a parseable date.)
+  UW-Whitewater Warhawks (UW-Whitewater - Schedule_2026.html): 6 game(s) -- scouted opponents: ['Ripon Red Hawks', 'Elmhurst Bluejays', 'Hope Flying Dutchmen', 'Gustavus Adolphus Golden Gusties', 'Carroll (WI) Pioneers', 'Olivet Comets']
+  EXTRA_GAMES: UW-River Falls -- FastScout team page found on a saved schedule as 'UW-River Falls Falcons': https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg?league=NCAAB-III&season=26
+  EXTRA_GAMES: added UW-River Falls as the UPCOMING game (team analysis — no game scheduled), placed on Sun, Nov 29, 1 day(s) after UWW's last 2025-26 game
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/myTeam?league=NCAAB-III&season=27
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] FastScout opened season 26 and its season selector couldn't be switched to 2027-2028 (TimeoutError) -- this page is NOT used as 2027-2028
+  New-season check: UW-Whitewater's 2027-28 schedule not read (RuntimeError: Could not reach the schedule view from https://fastscout.fastmodelsports.com/teams/myTeam?league=NCAAB-III&season=27 (actual url=https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26, title='UW-Whitewater - Dashboard'): RuntimeError: FastScout showed season 26 instead of 27)
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg?league=NCAAB-III&season=27
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] FastScout opened season 26 and its season selector couldn't be switched to 2027-2028 (TimeoutError) -- this page is NOT used as 2027-2028
+  New-season check: UW-River Falls's 2027-28 schedule not read (RuntimeError: Could not reach the schedule view from https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg?league=NCAAB-III&season=27 (actual url=https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/analytics/dashboard?league=NCAAB-III&season=26, title='UW-River Falls - Dashboard'): RuntimeError: FastScout showed season 26 instead of 27)
+  New-season check (2027-28 on FastScout): couldn't be read
+  Scout report for the upcoming game: downloaded 12_5_26 UW-Whitewater @ UW-River Falls_scout.html from UW-River Falls's 2027-28 documents page
+
+Fetching 6 opponent schedule(s) (scrape opponent_url, MHTML backup on failure):
+  Skipping live scrape for Carroll (WI) Pioneers -- a local schedule file already exists.
+  Skipping live scrape for Ripon Red Hawks -- a local schedule file already exists.
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/wI_oq6BcQWaPN8iyk-64bw?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/wI_oq6BcQWaPN8iyk-64bw/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 22 elements. Proceeding with the first one: <div data-id="-dlF2pSvSk6iHjLWG4rvzg">Quintin Wiencek</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/wI_oq6BcQWaPN8iyk-64bw/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Elmhurst Bluejays - Schedule_2026.html
+  Skipping live scrape for Hope Flying Dutchmen -- a local schedule file already exists.
+  Skipping live scrape for Gustavus Adolphus Golden Gusties -- a local schedule file already exists.
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 22 elements. Proceeding with the first one: <div data-id="3n6AE3Z9Qp-XJaeTBF-1JA">Jumarion Zelee</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> UW-River Falls - Schedule_2026.html
+  Falling back to local backup MHTML for Carroll (WI) Pioneers: Carroll (WI) Pioneers - Schedule_2026.html
+  Carroll (WI) Pioneers (Carroll (WI) Pioneers - Schedule_2026.html): 6 game(s) -- all games before 2026-11-29
+  Falling back to local backup MHTML for Ripon Red Hawks: Ripon Red Hawks - Schedule_2026.html
+  Ripon Red Hawks: left out 1 exhibition game(s) (no D-III record on FastScout): Sun, Nov 8 Milwaukee Panthers
+  Ripon Red Hawks (Ripon Red Hawks - Schedule_2026.html): 6 game(s) -- all games before 2026-11-29
+  Elmhurst Bluejays (scraped live): 6 game(s) -- all games before 2026-11-29
+  Falling back to local backup MHTML for Hope Flying Dutchmen: Hope Flying Dutchmen - Schedule_2026.html
+  Hope Flying Dutchmen (Hope Flying Dutchmen - Schedule_2026.html): 5 game(s) -- all games before 2026-11-29
+  Falling back to local backup MHTML for Gustavus Adolphus Golden Gusties: Gustavus Adolphus Golden Gusties - Schedule_2026.html
+  Gustavus Adolphus Golden Gusties (Gustavus Adolphus Golden Gusties - Schedule_2026.html): 6 game(s) -- all games before 2026-11-29
+  UW-River Falls Falcons (scraped live): 6 game(s) -- all games before 2026-11-29
+Synergy game IDs: 5 of 5 played UWW game(s), 39 game row(s) in all
+           date                          opponent  \
+0    Sat, Nov 7             Carroll (WI) Pioneers   
+1   Sat, Nov 14                   Ripon Red Hawks   
+2   Wed, Nov 18                 Elmhurst Bluejays   
+3   Tue, Nov 24              Hope Flying Dutchmen   
+4   Sat, Nov 28  Gustavus Adolphus Golden Gusties   
+5   Sun, Nov 29                    UW-River Falls   
+6    Sat, Nov 7            UW-Whitewater Warhawks   
+7   Fri, Nov 13                     Loras Duhawks   
+8   Sat, Nov 14                Bethel (MN) Royals   
+9   Wed, Nov 18                   Edgewood Eagles   
+10  Sat, Nov 21               UW-La Crosse Eagles   
+11  Tue, Nov 24                      MSOE Raiders   
+12   Sat, Nov 7                 Elmhurst Bluejays   
+13  Wed, Nov 11         St. Norbert Green Knights   
+14  Sat, Nov 14            UW-Whitewater Warhawks   
+15  Wed, Nov 18                  Lakeland Muskies   
+16  Sat, Nov 21                 Beloit Buccaneers   
+17  Tue, Nov 24                Marian (WI) Sabres   
+18   Sat, Nov 7                   Ripon Red Hawks   
+19  Wed, Nov 11                     DePauw Tigers   
+20  Sat, Nov 14              Hope Flying Dutchmen   
+21  Wed, Nov 18            UW-Whitewater Warhawks   
+22  Sat, Nov 21                       Coe Kohawks   
+23  Tue, Nov 24             Hamilton Continentals   
+24   Fri, Nov 6              Anderson (IN) Ravens   
+25   Sat, Nov 7                Franklin Grizzlies   
+26  Sat, Nov 14                 Elmhurst Bluejays   
+27  Tue, Nov 17      North Central (IL) Cardinals   
+28  Tue, Nov 24            UW-Whitewater Warhawks   
+29   Fri, Nov 6             Transylvania Pioneers   
+30   Sat, Nov 7        Washington-St. Louis Bears   
+31  Fri, Nov 13       Howard Payne Yellow Jackets   
+32  Fri, Nov 20          Minnesota Morris Cougars   
+33  Tue, Nov 24               Buena Vista Beavers   
+34  Sat, Nov 28            UW-Whitewater Warhawks   
+35   Sun, Nov 8                  Carleton Knights   
+36  Fri, Nov 13                     St. Olaf Oles   
+37  Tue, Nov 17           North Central (MN) Rams   
+38  Fri, Nov 20                Central (IA) Dutch   
+39  Sat, Nov 21              Wheaton (IL) Thunder   
+40  Tue, Nov 24          Bethany Lutheran Vikings   
+
+                                team       location  \
+0             UW-Whitewater Warhawks           Away   
+1             UW-Whitewater Warhawks           Home   
+2             UW-Whitewater Warhawks           Away   
+3             UW-Whitewater Warhawks           Home   
+4             UW-Whitewater Warhawks           Away   
+5             UW-Whitewater Warhawks        Neutral   
+6              Carroll (WI) Pioneers           Home   
+7              Carroll (WI) Pioneers  Neutral Court   
+8              Carroll (WI) Pioneers           Away   
+9              Carroll (WI) Pioneers           Away   
+10             Carroll (WI) Pioneers           Home   
+11             Carroll (WI) Pioneers           Home   
+12                   Ripon Red Hawks           Home   
+13                   Ripon Red Hawks           Home   
+14                   Ripon Red Hawks           Away   
+15                   Ripon Red Hawks           Away   
+16                   Ripon Red Hawks           Away   
+17                   Ripon Red Hawks           Away   
+18                 Elmhurst Bluejays           Away   
+19                 Elmhurst Bluejays           Home   
+20                 Elmhurst Bluejays           Away   
+21                 Elmhurst Bluejays           Home   
+22                 Elmhurst Bluejays           Home   
+23                 Elmhurst Bluejays           Home   
+24              Hope Flying Dutchmen           Home   
+25              Hope Flying Dutchmen           Home   
+26              Hope Flying Dutchmen           Home   
+27              Hope Flying Dutchmen           Away   
+28              Hope Flying Dutchmen           Away   
+29  Gustavus Adolphus Golden Gusties  Neutral Court   
+30  Gustavus Adolphus Golden Gusties           Away   
+31  Gustavus Adolphus Golden Gusties  Neutral Court   
+32  Gustavus Adolphus Golden Gusties           Away   
+33  Gustavus Adolphus Golden Gusties           Home   
+34  Gustavus Adolphus Golden Gusties           Home   
+35            UW-River Falls Falcons           Away   
+36            UW-River Falls Falcons           Away   
+37            UW-River Falls Falcons           Away   
+38            UW-River Falls Falcons  Neutral Court   
+39            UW-River Falls Falcons           Away   
+40            UW-River Falls Falcons           Away   
+
+                                         opponent_url  \
+0   https://fastscout.fastmodelsports.com/teams/nk...   
+1   https://fastscout.fastmodelsports.com/teams/NY...   
+2   https://fastscout.fastmodelsports.com/teams/wI...   
+3   https://fastscout.fastmodelsports.com/teams/HR...   
+4   https://fastscout.fastmodelsports.com/teams/1P...   
+5   https://fastscout.fastmodelsports.com/teams/Jh...   
+6   https://fastscout.fastmodelsports.com/teams/YN...   
+7   https://fastscout.fastmodelsports.com/teams/aj...   
+8   https://fastscout.fastmodelsports.com/teams/5Y...   
+9   https://fastscout.fastmodelsports.com/teams/j2...   
+10  https://fastscout.fastmodelsports.com/teams/Ur...   
+11  https://fastscout.fastmodelsports.com/teams/Sp...   
+12  https://fastscout.fastmodelsports.com/teams/wI...   
+13  https://fastscout.fastmodelsports.com/teams/md...   
+14  https://fastscout.fastmodelsports.com/teams/YN...   
+15  https://fastscout.fastmodelsports.com/teams/2V...   
+16  https://fastscout.fastmodelsports.com/teams/em...   
+17  https://fastscout.fastmodelsports.com/teams/r8...   
+18  https://fastscout.fastmodelsports.com/teams/NY...   
+19  https://fastscout.fastmodelsports.com/teams/9I...   
+20  https://fastscout.fastmodelsports.com/teams/HR...   
+21  https://fastscout.fastmodelsports.com/teams/YN...   
+22  https://fastscout.fastmodelsports.com/teams/jX...   
+23  https://fastscout.fastmodelsports.com/teams/0x...   
+24  https://fastscout.fastmodelsports.com/teams/rb...   
+25  https://fastscout.fastmodelsports.com/teams/B1...   
+26  https://fastscout.fastmodelsports.com/teams/wI...   
+27  https://fastscout.fastmodelsports.com/teams/dS...   
+28  https://fastscout.fastmodelsports.com/teams/YN...   
+29  https://fastscout.fastmodelsports.com/teams/S1...   
+30  https://fastscout.fastmodelsports.com/teams/LU...   
+31  https://fastscout.fastmodelsports.com/teams/Ux...   
+32  https://fastscout.fastmodelsports.com/teams/BV...   
+33  https://fastscout.fastmodelsports.com/teams/Tf...   
+34  https://fastscout.fastmodelsports.com/teams/YN...   
+35  https://fastscout.fastmodelsports.com/teams/v5...   
+36  https://fastscout.fastmodelsports.com/teams/ay...   
+37  https://fastscout.fastmodelsports.com/teams/Q4...   
+38  https://fastscout.fastmodelsports.com/teams/bU...   
+39  https://fastscout.fastmodelsports.com/teams/iw...   
+40  https://fastscout.fastmodelsports.com/teams/LE...   
+
+                                             game_url  \
+0   https://fastscout.fastmodelsports.com/teams/YN...   
+1   https://fastscout.fastmodelsports.com/teams/YN...   
+2   https://fastscout.fastmodelsports.com/teams/YN...   
+3   https://fastscout.fastmodelsports.com/teams/YN...   
+4   https://fastscout.fastmodelsports.com/teams/YN...   
+5                                                None   
+6   https://fastscout.fastmodelsports.com/teams/nk...   
+7   https://fastscout.fastmodelsports.com/teams/nk...   
+8   https://fastscout.fastmodelsports.com/teams/nk...   
+9   https://fastscout.fastmodelsports.com/teams/nk...   
+10  https://fastscout.fastmodelsports.com/teams/nk...   
+11  https://fastscout.fastmodelsports.com/teams/nk...   
+12  https://fastscout.fastmodelsports.com/teams/NY...   
+13  https://fastscout.fastmodelsports.com/teams/NY...   
+14  https://fastscout.fastmodelsports.com/teams/NY...   
+15  https://fastscout.fastmodelsports.com/teams/NY...   
+16  https://fastscout.fastmodelsports.com/teams/NY...   
+17  https://fastscout.fastmodelsports.com/teams/NY...   
+18  https://fastscout.fastmodelsports.com/teams/wI...   
+19  https://fastscout.fastmodelsports.com/teams/wI...   
+20  https://fastscout.fastmodelsports.com/teams/wI...   
+21  https://fastscout.fastmodelsports.com/teams/wI...   
+22  https://fastscout.fastmodelsports.com/teams/wI...   
+23  https://fastscout.fastmodelsports.com/teams/wI...   
+24  https://fastscout.fastmodelsports.com/teams/HR...   
+25  https://fastscout.fastmodelsports.com/teams/HR...   
+26  https://fastscout.fastmodelsports.com/teams/HR...   
+27  https://fastscout.fastmodelsports.com/teams/HR...   
+28  https://fastscout.fastmodelsports.com/teams/HR...   
+29  https://fastscout.fastmodelsports.com/teams/1P...   
+30  https://fastscout.fastmodelsports.com/teams/1P...   
+31  https://fastscout.fastmodelsports.com/teams/1P...   
+32  https://fastscout.fastmodelsports.com/teams/1P...   
+33  https://fastscout.fastmodelsports.com/teams/1P...   
+34  https://fastscout.fastmodelsports.com/teams/1P...   
+35  https://fastscout.fastmodelsports.com/teams/Jh...   
+36  https://fastscout.fastmodelsports.com/teams/Jh...   
+37  https://fastscout.fastmodelsports.com/teams/Jh...   
+38  https://fastscout.fastmodelsports.com/teams/Jh...   
+39  https://fastscout.fastmodelsports.com/teams/Jh...   
+40  https://fastscout.fastmodelsports.com/teams/Jh...   
+
+                                            video_url  \
+0   https://editor-web.synergysports.com/video?pla...   
+1   https://editor-web.synergysports.com/video?pla...   
+2   https://editor-web.synergysports.com/video?pla...   
+3   https://editor-web.synergysports.com/video?pla...   
+4   https://editor-web.synergysports.com/video?pla...   
+5                                                None   
+6   https://editor-web.synergysports.com/video?pla...   
+7   https://editor-web.synergysports.com/video?pla...   
+8   https://editor-web.synergysports.com/video?pla...   
+9   https://editor-web.synergysports.com/video?pla...   
+10  https://editor-web.synergysports.com/video?pla...   
+11  https://editor-web.synergysports.com/video?pla...   
+12  https://editor-web.synergysports.com/video?pla...   
+13  https://editor-web.synergysports.com/video?pla...   
+14  https://editor-web.synergysports.com/video?pla...   
+15  https://editor-web.synergysports.com/video?pla...   
+16  https://editor-web.synergysports.com/video?pla...   
+17  https://editor-web.synergysports.com/video?pla...   
+18  https://editor-web.synergysports.com/video?pla...   
+19  https://editor-web.synergysports.com/video?pla...   
+20  https://editor-web.synergysports.com/video?pla...   
+21  https://editor-web.synergysports.com/video?pla...   
+22  https://editor-web.synergysports.com/video?pla...   
+23  https://editor-web.synergysports.com/video?pla...   
+24  https://editor-web.synergysports.com/video?pla...   
+25  https://editor-web.synergysports.com/video?pla...   
+26  https://editor-web.synergysports.com/video?pla...   
+27  https://editor-web.synergysports.com/video?pla...   
+28  https://editor-web.synergysports.com/video?pla...   
+29  https://editor-web.synergysports.com/video?pla...   
+30  https://editor-web.synergysports.com/video?pla...   
+31  https://editor-web.synergysports.com/video?pla...   
+32  https://editor-web.synergysports.com/video?pla...   
+33  https://editor-web.synergysports.com/video?pla...   
+34  https://editor-web.synergysports.com/video?pla...   
+35  https://editor-web.synergysports.com/video?pla...   
+36  https://editor-web.synergysports.com/video?pla...   
+37  https://editor-web.synergysports.com/video?pla...   
+38  https://editor-web.synergysports.com/video?pla...   
+39  https://editor-web.synergysports.com/video?pla...   
+40                                               None   
+
+             synergy_game_id  \
+0   6ac6ee2d34559f81e3ab11c7   
+1   6abc2667a50466db6de75139   
+2   6ac6ee2d34559f81e3ab11c8   
+3   6ab8194c211bee6ed9ce80bd   
+4   6abc2e9c5676e45fb3fa628b   
+5                       None   
+6   6ac6ee2d34559f81e3ab11c7   
+7   6ac863ffc96551d142afd4d1   
+8   6abc29ee707032b7a5178be9   
+9   6abffd9c594c73244baac890   
+10  6ac6e97b8b4c50fc4d0bdcaa   
+11  6ac00828752df664bceb4312   
+12  6abc2667a50466db6de75137   
+13  6abc2667a50466db6de75138   
+14  6abc2667a50466db6de75139   
+15  6abc2667a50466db6de7513a   
+16  6abc14d40a235528c9778e92   
+17  6abc2667a50466db6de7513b   
+18  6abc2667a50466db6de75137   
+19  6abeb580305bf1f84d1fca8a   
+20  6ab818207c04d5284e260159   
+21  6ac6ee2d34559f81e3ab11c8   
+22  6ac862d5782e5b131936e666   
+23  6abd40d556451d1dfdf7a449   
+24  6ab818207c04d5284e260157   
+25  6ab818207c04d5284e260158   
+26  6ab818207c04d5284e260159   
+27  6ab8194c211bee6ed9ce80bc   
+28  6ab8194c211bee6ed9ce80bd   
+29  6ab956e03064cdc0afa3f84e   
+30  6af13923a457001dbd2ab1d6   
+31  6abc2fc7de4f83758d0df1fa   
+32  6abc2fc7de4f83758d0df1fb   
+33  6abc2e9c5676e45fb3fa628a   
+34  6abc2e9c5676e45fb3fa628b   
+35  6abc2c43a32af70fb7db17b0   
+36  6abd2bbc717eaab3c31511c6   
+37  6ac4d1f01929187f2055eba1   
+38  6ac6ebd55f0868330fda44c5   
+39  6b01af32553d944f5d5bfdcb   
+40                      None   
+
+                                 synergy_boxscore_url outcome  team_score  \
+0   https://apps.synergysports.com/basketball/game...       W        78.0   
+1   https://apps.synergysports.com/basketball/game...       W        73.0   
+2   https://apps.synergysports.com/basketball/game...       L        65.0   
+3   https://apps.synergysports.com/basketball/game...       W        69.0   
+4   https://apps.synergysports.com/basketball/game...       L        60.0   
+5                                                None    None         NaN   
+6   https://apps.synergysports.com/basketball/game...       L        74.0   
+7   https://apps.synergysports.com/basketball/game...       L        74.0   
+8   https://apps.synergysports.com/basketball/game...       W        71.0   
+9   https://apps.synergysports.com/basketball/game...       L        57.0   
+10  https://apps.synergysports.com/basketball/game...       L        66.0   
+11  https://apps.synergysports.com/basketball/game...       W        86.0   
+12  https://apps.synergysports.com/basketball/game...       L        52.0   
+13  https://apps.synergysports.com/basketball/game...       L        68.0   
+14  https://apps.synergysports.com/basketball/game...       L        70.0   
+15  https://apps.synergysports.com/basketball/game...       W        84.0   
+16  https://apps.synergysports.com/basketball/game...       W        69.0   
+17  https://apps.synergysports.com/basketball/game...       L        59.0   
+18  https://apps.synergysports.com/basketball/game...       W        81.0   
+19  https://apps.synergysports.com/basketball/game...       W        75.0   
+20  https://apps.synergysports.com/basketball/game...       L        62.0   
+21  https://apps.synergysports.com/basketball/game...       W        73.0   
+22  https://apps.synergysports.com/basketball/game...       W        92.0   
+23  https://apps.synergysports.com/basketball/game...       W        72.0   
+24  https://apps.synergysports.com/basketball/game...       W        90.0   
+25  https://apps.synergysports.com/basketball/game...       W        79.0   
+26  https://apps.synergysports.com/basketball/game...       W        68.0   
+27  https://apps.synergysports.com/basketball/game...       L        69.0   
+28  https://apps.synergysports.com/basketball/game...       L        68.0   
+29  https://apps.synergysports.com/basketball/game...       W        87.0   
+30  https://apps.synergysports.com/basketball/game...       L        76.0   
+31  https://apps.synergysports.com/basketball/game...       W       118.0   
+32  https://apps.synergysports.com/basketball/game...       W        94.0   
+33  https://apps.synergysports.com/basketball/game...       W        88.0   
+34  https://apps.synergysports.com/basketball/game...       W        68.0   
+35  https://apps.synergysports.com/basketball/game...       W        81.0   
+36  https://apps.synergysports.com/basketball/game...       W        76.0   
+37  https://apps.synergysports.com/basketball/game...       W        87.0   
+38  https://apps.synergysports.com/basketball/game...       W        75.0   
+39  https://apps.synergysports.com/basketball/game...       L        56.0   
+40                                               None       W        84.0   
+
+    opponent_score  point_margin   season Upcoming  game_type  \
+0             74.0           4.0  2026-27       No       None   
+1             70.0           3.0  2026-27       No       None   
+2             73.0          -8.0  2026-27       No       None   
+3             68.0           1.0  2026-27       No       None   
+4             68.0          -8.0  2026-27       No       None   
+5              NaN           NaN  2026-27      Yes  scrimmage   
+6             78.0          -4.0  2026-27       No        NaN   
+7             80.0          -6.0  2026-27       No        NaN   
+8             65.0           6.0  2026-27       No        NaN   
+9             71.0         -14.0  2026-27       No        NaN   
+10            92.0         -26.0  2026-27       No        NaN   
+11            85.0           1.0  2026-27       No        NaN   
+12            81.0         -29.0  2026-27       No        NaN   
+13            74.0          -6.0  2026-27       No        NaN   
+14            73.0          -3.0  2026-27       No        NaN   
+15            79.0           5.0  2026-27       No        NaN   
+16            66.0           3.0  2026-27       No        NaN   
+17            61.0          -2.0  2026-27       No        NaN   
+18            52.0          29.0  2026-27       No        NaN   
+19            60.0          15.0  2026-27       No        NaN   
+20            68.0          -6.0  2026-27       No        NaN   
+21            65.0           8.0  2026-27       No        NaN   
+22            76.0          16.0  2026-27       No        NaN   
+23            57.0          15.0  2026-27       No        NaN   
+24            63.0          27.0  2026-27       No        NaN   
+25            59.0          20.0  2026-27       No        NaN   
+26            62.0           6.0  2026-27       No        NaN   
+27            74.0          -5.0  2026-27       No        NaN   
+28            69.0          -1.0  2026-27       No        NaN   
+29            59.0          28.0  2026-27       No        NaN   
+30            77.0          -1.0  2026-27       No        NaN   
+31            76.0          42.0  2026-27       No        NaN   
+32            67.0          27.0  2026-27       No        NaN   
+33            69.0          19.0  2026-27       No        NaN   
+34            60.0           8.0  2026-27       No        NaN   
+35            75.0           6.0  2026-27       No        NaN   
+36            58.0          18.0  2026-27       No        NaN   
+37            51.0          36.0  2026-27       No        NaN   
+38            71.0           4.0  2026-27       No        NaN   
+39            77.0         -21.0  2026-27       No        NaN   
+40            73.0          11.0  2026-27       No        NaN   
+
+                                 note     real_date  
+0                                None           NaN  
+1                                None           NaN  
+2                                None           NaN  
+3                                None           NaN  
+4                                None           NaN  
+5   team analysis — no game scheduled  Dec 05, 2026  
+6                                 NaN           NaN  
+7                                 NaN           NaN  
+8                                 NaN           NaN  
+9                                 NaN           NaN  
+10                                NaN           NaN  
+11                                NaN           NaN  
+12                                NaN           NaN  
+13                                NaN           NaN  
+14                                NaN           NaN  
+15                                NaN           NaN  
+16                                NaN           NaN  
+17                                NaN           NaN  
+18                                NaN           NaN  
+19                                NaN           NaN  
+20                                NaN           NaN  
+21                                NaN           NaN  
+22                                NaN           NaN  
+23                                NaN           NaN  
+24                                NaN           NaN  
+25                                NaN           NaN  
+26                                NaN           NaN  
+27                                NaN           NaN  
+28                                NaN           NaN  
+29                                NaN           NaN  
+30                                NaN           NaN  
+31                                NaN           NaN  
+32                                NaN           NaN  
+33                                NaN           NaN  
+34                                NaN           NaN  
+35                                NaN           NaN  
+36                                NaN           NaN  
+37                                NaN           NaN  
+38                                NaN           NaN  
+39                                NaN           NaN  
+40                                NaN           NaN  
+  [time] 02_parse_every_team_schedule_scrape_live_from: 4.1 min
+
+===== cell 9  =====
+
+===== cell 11  =====
+    jersey_number                  PLAYER GP-GS   MIN      FGM-A    FG%  \
+0            14.0            Mikey Wildes     -     -          -      -   
+1            25.0             Taveon Vann   2-0     6    0.5-0.5   100%   
+2            23.0          Mauryon Turner     -     -          -      -   
+3            12.0  Tyshawn Teague-Johnson   5-5    28    2.2-8.2  26.8%   
+4            35.0           Rashad Rogers   5-5    23    1.8-4.0    45%   
+5             5.0         Isaiah Robinson   5-5    28    2.0-5.0    40%   
+6            11.0            Luke Paddock   2-0     2    0.0-0.5     0%   
+7             2.0           Kelton McEwen   5-5    34    4.4-9.4  46.8%   
+8            21.0            Brock Marino   2-0    18    1.0-5.0    20%   
+9            15.0           Collin Madson   5-5    39   6.6-14.6  45.2%   
+10            1.0            JR Lukenbill   5-0    15    1.8-4.2  42.9%   
+11            0.0         Agape Keyes Jr.     -     -          -      -   
+12           20.0           Chris Johnson     -     -          -      -   
+13            3.0              Zay Howard     -     -          -      -   
+14           33.0         Trent Grunewald   3-0    18    1.7-4.0  41.7%   
+15           10.0         Darius Chestnut   4-0    15    1.2-2.8  45.5%   
+16           24.0         Zavier Castillo   4-0     7    0.5-0.8  66.7%   
+17           27.0          Jonathan Aluyi     -     -          -      -   
+18            NaN              Team Total     5  1025  21.8-53.0  41.1%   
+19            NaN                Opponent     5  1025  25.4-55.6  45.7%   
+
+       3PM-A    3P%   3P-R      FTM-A    FT%   PTS   ORB   DRB   REB   AST  \
+0          -      -      -          -      -     -     -     -     -     -   
+1    0.0-0.0      -     0%    1.5-2.0    75%   2.5   1.0   1.0   2.0   0.0   
+2          -      -      -          -      -     -     -     -     -     -   
+3    0.8-3.4  23.5%  41.5%    1.0-2.2  45.5%   6.2   1.4   5.6   7.0   1.0   
+4    0.2-1.2  16.7%    30%    0.8-2.2  36.4%   4.6   1.0   3.6   4.6   1.0   
+5    0.8-2.4  33.3%    48%    1.8-3.8  47.4%   6.6   1.0   1.8   2.8   2.4   
+6    0.0-0.5     0%   100%    0.0-0.0      -   0.0   0.0   0.0   0.0   0.0   
+7    1.8-5.4  33.3%  57.4%    1.0-1.0   100%  11.6   0.2   0.6   0.8   1.4   
+8    0.0-0.5     0%    10%    1.5-1.5   100%   3.5   2.0   1.5   3.5   0.5   
+9    1.2-4.6  26.1%  31.5%  10.8-12.6  85.7%  25.2   1.8   3.8   5.6   3.0   
+10   0.6-2.0    30%  47.6%    0.6-1.0    60%   4.8   1.0   2.2   3.2   0.2   
+11         -      -      -          -      -     -     -     -     -     -   
+12         -      -      -          -      -     -     -     -     -     -   
+13         -      -      -          -      -     -     -     -     -     -   
+14   1.7-3.0  55.6%    75%    0.7-0.7   100%   5.7   1.0   2.7   3.7   0.7   
+15   0.2-1.2    20%  45.5%    1.5-1.8  85.7%   4.2   0.5   1.5   2.0   0.2   
+16   0.0-0.0      -     0%    0.0-0.5     0%   1.0   0.0   0.0   0.0   0.0   
+17         -      -      -          -      -     -     -     -     -     -   
+18  6.6-22.2  29.7%  41.9%  18.8-26.4  71.2%  69.0  10.0  22.6  32.6   9.8   
+19  8.4-21.0    40%  37.8%  11.4-16.8  67.9%  70.6   9.2  23.6  32.8  11.8   
+
+      TO  STL  BLK    PF  
+0      -    -    -     -  
+1    1.0  0.0  0.0   1.0  
+2      -    -    -     -  
+3    1.8  1.6  1.2   2.4  
+4    2.0  0.4  1.2   2.6  
+5    2.4  2.6  0.0   3.4  
+6    0.5  0.0  0.0   0.0  
+7    1.0  0.6  0.0   1.8  
+8    2.5  0.0  0.0   1.5  
+9    1.0  1.2  0.2   1.6  
+10   0.8  0.2  0.4   2.4  
+11     -    -    -     -  
+12     -    -    -     -  
+13     -    -    -     -  
+14   0.3  0.0  0.0   1.0  
+15   1.2  0.8  0.0   1.5  
+16   0.0  0.0  0.0   0.2  
+17     -    -    -     -  
+18  13.0  7.2  3.0  17.2  
+19  13.6  6.6  3.4  21.2  
+
+===== cell 13 03_investigate_playerstattable_tile_widgets =====
+
+===== cell 15 04_investigate_myteam_analytics_dashboard =====
+
+===== cell 16 05_investigate_myteam_analytics_dashboard_2 =====
+
+===== cell 17 06_investigate_myteam_analytics_dashboard_3 =====
+
+===== cell 18 07_investigate_myteam_analytics_dashboard_4 =====
+
+===== cell 20  =====
+Overall record (W-L): 3-2
+outcome location  L  W  games
+0           Away  2  1      3
+1           Home  0  2      2
+  location  avg_point_margin
+0     Away              -4.0
+1     Home               2.0
+2  Neutral               NaN
+
+===== cell 22 08_parse_each_opponent_fastscout_scoutbuilder =====
+Found 0 PDF scout report(s) and 7 HTML scout report(s):
+ - 11_14_26 Ripon Red Hawks @ UW-Whitewater_scout.html
+ - 11_18_26 UW-Whitewater @ Elmhurst Bluejays_scout.html
+ - 11_24_26 Hope Flying Dutchmen @ UW-Whitewater_scout.html
+ - 11_28_26 UW-Whitewater @ Gustavus Adolphus Golden Gusties_scout.html
+ - 11_7_26 UW-Whitewater @ Carroll (WI) Pioneers_scout.html
+ - 12_5_26 Olivet Comets @ UW-Whitewater_scout.html
+ - 12_5_26 UW-Whitewater @ UW-River Falls_scout.html
+  !! UW-River Falls: the only scouting report on disk is '12_5_26 UW-Whitewater @ UW-River Falls_scout.html', written for 2026-12-05, and the upcoming game is Nov 29, 2026. It is NOT used as this game's plan (SCOUT_REPORT_MUST_MATCH_GAME). Download this game's report from FastScout, or set SCOUT_REPORT_MUST_MATCH_GAME = False to use the older one.
+  Parsed 'Carroll (WI) Pioneers' (.html): 121 elements, 1 tables
+  Parsed 'Ripon Red Hawks' (.html): 142 elements, 1 tables
+  Parsed 'Elmhurst Bluejays' (.html): 146 elements, 1 tables
+  Parsed 'Hope Flying Dutchmen' (.html): 142 elements, 1 tables
+  Parsed 'Gustavus Adolphus Golden Gusties' (.html): 140 elements, 1 tables
+  Parsed 'Olivet Comets' (.html): 121 elements, 1 tables
+  Parsed 'UW-River Falls' (.html): 121 elements, 1 tables
+
+===== cell 24 09_extract_each_opponent_roster =====
+                            opponent   game_date jersey_number  \
+0              Carroll (WI) Pioneers  2026-11-07           #33   
+1              Carroll (WI) Pioneers  2026-11-07           #12   
+2              Carroll (WI) Pioneers  2026-11-07           #34   
+3              Carroll (WI) Pioneers  2026-11-07            #4   
+4              Carroll (WI) Pioneers  2026-11-07           #25   
+5              Carroll (WI) Pioneers  2026-11-07            #3   
+6              Carroll (WI) Pioneers  2026-11-07           #23   
+7              Carroll (WI) Pioneers  2026-11-07           #42   
+8                    Ripon Red Hawks  2026-11-14           #30   
+9                    Ripon Red Hawks  2026-11-14            #0   
+10                   Ripon Red Hawks  2026-11-14            #3   
+11                   Ripon Red Hawks  2026-11-14           #35   
+12                   Ripon Red Hawks  2026-11-14           #34   
+13                   Ripon Red Hawks  2026-11-14           #11   
+14                   Ripon Red Hawks  2026-11-14            #2   
+15                   Ripon Red Hawks  2026-11-14           #42   
+16                   Ripon Red Hawks  2026-11-14            #4   
+17                 Elmhurst Bluejays  2026-11-18            #0   
+18                 Elmhurst Bluejays  2026-11-18           #21   
+19                 Elmhurst Bluejays  2026-11-18            #1   
+20                 Elmhurst Bluejays  2026-11-18           #15   
+21                 Elmhurst Bluejays  2026-11-18           #40   
+22                 Elmhurst Bluejays  2026-11-18           #10   
+23                 Elmhurst Bluejays  2026-11-18            #4   
+24                 Elmhurst Bluejays  2026-11-18            #2   
+25                 Elmhurst Bluejays  2026-11-18           #20   
+26              Hope Flying Dutchmen  2026-11-24            #1   
+27              Hope Flying Dutchmen  2026-11-24            #2   
+28              Hope Flying Dutchmen  2026-11-24            #3   
+29              Hope Flying Dutchmen  2026-11-24           #13   
+30              Hope Flying Dutchmen  2026-11-24           #44   
+31              Hope Flying Dutchmen  2026-11-24           #33   
+32              Hope Flying Dutchmen  2026-11-24           #11   
+33              Hope Flying Dutchmen  2026-11-24            #0   
+34              Hope Flying Dutchmen  2026-11-24           #12   
+35  Gustavus Adolphus Golden Gusties  2026-11-28            #5   
+36  Gustavus Adolphus Golden Gusties  2026-11-28           #13   
+37  Gustavus Adolphus Golden Gusties  2026-11-28           #10   
+38  Gustavus Adolphus Golden Gusties  2026-11-28           #22   
+39  Gustavus Adolphus Golden Gusties  2026-11-28           #35   
+40  Gustavus Adolphus Golden Gusties  2026-11-28           #11   
+41  Gustavus Adolphus Golden Gusties  2026-11-28           #31   
+42  Gustavus Adolphus Golden Gusties  2026-11-28           #14   
+43  Gustavus Adolphus Golden Gusties  2026-11-28           #23   
+
+                    name position height   weight class_year     role  \
+0          Dennis Estepp        G   6'0"  170 lbs         SR  Starter   
+1         Peyton McKenna        G   6'2"  175 lbs         JR  Starter   
+2           Cahlil Jones        G   6'2"     None         FR  Starter   
+3         Michael McNabb        G   6'5"  205 lbs         JR  Starter   
+4    Logan Steffensmeier        F   6'7"     None         SO  Starter   
+5           Lucas Parker        G   6'4"  185 lbs         SR    Bench   
+6           Jimmy Tarjan      G/F   6'3"  200 lbs         JR    Bench   
+7        Greg Smith, Jr.        F   6'7"  215 lbs         SO    Bench   
+8           Seth Bunders        G   6'0"  140 lbs         SR  Starter   
+9          Jose Gonzales        G   6'3"     None         SO  Starter   
+10           Keenan Rahn        G   6'5"     None         JR  Starter   
+11         Michael Asman        F   6'7"     None         JR  Starter   
+12       Jackson Flowers        F   6'6"     None         JR  Starter   
+13             Sam Leoni        G   6'1"     None         JR    Bench   
+14            Landon Lee        G  5'10"     None         SO    Bench   
+15            Jack Field        F   6'7"  195 lbs         SR    Bench   
+16             Joey Daun        G   6'2"     None         SO    Bench   
+17           Jack Cherry        G   6'2"  190 lbs         JR  Starter   
+18         Talen Pearson        G   6'5"  185 lbs         JR  Starter   
+19    Dominic Trelenberg        F   6'5"  205 lbs         GR  Starter   
+20  Vinnie Adjahoungbeta        F   6'5"  215 lbs         JR  Starter   
+21           Aidyn Boone        F   6'5"  245 lbs         SR  Starter   
+22         Chris Ketchum        G   6'5"  205 lbs         JR    Bench   
+23           EJ Marshall        G   6'0"  180 lbs         SR    Bench   
+24            Luke Smith        G   6'0"  185 lbs         SO    Bench   
+25           Andy Colvin        F   6'8"  200 lbs         SO    Bench   
+26         Avery Sanchez        G   6'1"  184 lbs         SO  Starter   
+27       Brendan Cargill        G  5'10"  180 lbs         SO  Starter   
+28        Tucker Walther      G/F   6'4"  185 lbs         SO  Starter   
+29            Orion Yant        F   6'6"  210 lbs         JR  Starter   
+30           Kyle Blauch        F   6'7"  270 lbs         JR  Starter   
+31          Sean Wesolek      F/C   6'6"  230 lbs         SO    Bench   
+32         Carter Bishop        G   6'3"  190 lbs         JR    Bench   
+33          Brady Miller        G   6'3"  180 lbs         JR    Bench   
+34             Jared Ryg        G  5'10"  185 lbs         JR    Bench   
+35         Obinna Izuora        G   6'3"     None         SR  Starter   
+36        Myles Barnette        G   6'1"  190 lbs         SR  Starter   
+37          Jake Schmitt        G   6'1"  175 lbs         SR  Starter   
+38         Landon Dimler        F   6'5"     None         JR  Starter   
+39           Andrew Quam        F   6'5"     None         JR  Starter   
+40           Ethan Sonju        G   6'3"     None         FR    Bench   
+41         Drew Kolander        F   6'7"     None         SO    Bench   
+42            Max Buslee        G   6'2"     None         JR    Bench   
+43          John Mueller        F   6'5"  200 lbs         SR    Bench   
+
+                                         player_notes  \
+0   PG - pushes tempo in transition | Driver/shoot...   
+1   Shooter! (213 of 254 shot attempts were 3's) |...   
+2   Driver/Shooter | Looking to score in transitio...   
+3   LH Driver/Shooter | Seeks contact on most fini...   
+4   Driver/Shooter | Likes to slash to basket | Cr...   
+5       Shooter!! | C&S 3's | Hunts 3's in transition   
+6                    Driver/Cutter | Crashes O-Boards   
+7         5 man | Screener & ball mover | Non-shooter   
+8   Shooter/Driver | Seeks contact on drives and j...   
+9             Driver | Looking to score in transition   
+10                Shooter (38% last season) | C&S 3's   
+11  C&S 3's, quick release | Screener/Cutter | LS/...   
+12                       Pick and pop 5 man | C&S 3's   
+13      Driver/Shooter | Likes to reject ball screens   
+14                                     Driver/Shooter   
+15                   Shooter/Driver | Hunts the C&S 3   
+16  Shooter | Leading scorer in last game (4 made ...   
+17  PG, looking to push in transition | Shooter/Dr...   
+18   Shooter/Driver | Moves the ball/looks for others   
+19  LH 3 level scorer, likes to post | Straight li...   
+20  3 level scorer (Shoots, drives, & posts) | RH ...   
+21  Shooter/Driver | Hunts Pick & Pop or Ghost scr...   
+22  Driver/Cutter | Good athlete and offensive reb...   
+23                            Drive 1st | Prefers RHD   
+24            Ball handler | Shooter/Driver | C&S 3's   
+25  Scores on drop-offs | Offensive rebounding threat   
+26        Shooter/Driver | Likes to pull up on drives   
+27  LH Driver/Shooter | Hunts 3's in transition | ...   
+28  Driver/Shooter | Runs the wing hard in transition   
+29  Driver, likes to spin | LS/RH in post | Great ...   
+30  Posts hard after ball screens (Non shooter) | ...   
+31                          C & S 3's | LS/RH in post   
+32                     Driver/Shooter | Active Cutter   
+33                         Driver/Shooter | C & S 3's   
+34                 Driver/Shooter | Pressure Defender   
+35  Driver/Shooter | Good in transition, prefers R...   
+36  DRIVER!!! Always attacking the rim | Likes to ...   
+37     Shooter (31 of 40 attempts from 3) | C & S 3's   
+38  Shooter/Driver (C & S 3's) | Very good cutter ...   
+39  Shooter/Driver (1 pass away 3's) | LS in post/...   
+40                SHOOTER! | C & S and transition 3's   
+41  Driver/Post (Non-Shooter) | LS in post | Crash...   
+42                               Shooter! | C & S 3's   
+43           Driver/Cutter | Runs floor in transition   
+
+                                    keys_to_defending  has_scouting_report  
+0   Stop him early in transition | No back cuts!!!...                 True  
+1   LOCK & TRAIL!!! | OVER EVERYTHING!!! | Pressur...                 True  
+2   Anticipate RHD | Keep out of the paint!! | Con...                 True  
+3   Show hands/don't foul on drives!! | Heavy gap ...                 True  
+4                 Box Out!! | No SLD! | No rhythm C&S                 True  
+5          NO C&S 3's!!! | Locate early in transition                 True  
+6         Box Out | Keep him in front | Be a Helper!!                 True  
+7                            Be a Helper!!! | Box out                 True  
+8   NO C&S 3's! | Wall up and force him to finish ...                 True  
+9   Pick up early in transition | Keep him in fron...                 True  
+10          No C&S 3's | Make him put it on the floor                 True  
+11  No C&S 3s!! (stunt v. pick & pop) | NLS in pos...                 True  
+12  No C&S 3s!! (stunt v. pick & pop) | No 1-pass ...                 True  
+13        Keep him in front. No rejects! | No C&S 3's                 True  
+14              Stop early in transition | No C&S 3's                 True  
+15                No C&S 3's | Stunt the pick and pop                 True  
+16                                         No C&S 3's                 True  
+17  Get him STOPPED in Transition | No C & S 3's |...                 True  
+18               Closeout with high hand | No C&S 3's                 True  
+19  Anticipate quick 1st step (LHD) | Be physical ...                 True  
+20           No C&S 3's | Anticipate LHD | BOX OUT!!!                 True  
+21  Expect pops after screens on & off ball | No C...                 True  
+22                  MUST BOX OUT!! | See ball and man                 True  
+23         Anticipate RHD | Cut him off in transition                 True  
+24  No Rhythm C&S 3's | Force tough finishes | Att...                 True  
+25                   Must box out | Attack him inside                 True  
+26        No C & S 3's | Anticipate pull up on drives                 True  
+27  STAY DOWN! | Anticipate spin w/ gap presence |...                 True  
+28  BE A HELPER!! | Anticipate Drive | Stop in tra...                 True  
+29  Win the closeout and anticipate spin | NLS in ...                 True  
+30  NLS | Physical BOX OUTS! | Recover high side a...                 True  
+31                     No C & S 3's | NLS | Box Out!!                 True  
+32   Win the closeout | See ball and man at all times                 True  
+33                   No C & S 3's | Contain the drive                 True  
+34                Contain the drive | Can be a helper                 True  
+35  Anticipate Drive | Anticipate post up on cuts ...                 True  
+36  Must stop early in transition | KEEP OUT OF TH...                 True  
+37                No C & S 3's | Locate in transition                 True  
+38                        No C & S 3's | Must Box Out                 True  
+39                    No C & S 3's | NLS | STAY DOWN!                 True  
+40                Locate in transition | No C & S 3's                 True  
+41                                 NLS | Must Box Out                 True  
+42                                       No C & S 3's                 True  
+43                                   Anticipate drive                 True  
+
+===== cell 26 10_extract_uw_whitewater_offensive_and =====
+!! UW-River Falls: dropping 13 game-plan topic(s) -- they come from '12_5_26 UW-Whitewater @ UW-River Falls_scout.html', written for 2026-12-05, and the upcoming game is 2026-11-29. The brief will have no staff keys for UW-River Falls until this game's report is downloaded from FastScout.
+                 opponent                                    category  \
+0   Carroll (WI) Pioneers                          Game Plan Overview   
+1   Carroll (WI) Pioneers                          Game Plan Overview   
+2   Carroll (WI) Pioneers  Offensive Game Plan (vs. Opponent Defense)   
+3   Carroll (WI) Pioneers  Offensive Game Plan (vs. Opponent Defense)   
+4   Carroll (WI) Pioneers  Offensive Game Plan (vs. Opponent Defense)   
+..                    ...                                         ...   
+76          Olivet Comets  Defensive Game Plan (vs. Opponent Offense)   
+77          Olivet Comets  Defensive Game Plan (vs. Opponent Offense)   
+78          Olivet Comets  Defensive Game Plan (vs. Opponent Offense)   
+79          Olivet Comets  Defensive Game Plan (vs. Opponent Offense)   
+80          Olivet Comets  Defensive Game Plan (vs. Opponent Offense)   
+
+                              topic  \
+0                   KEYS TO VICTORY   
+1                    TEAM STRENGTHS   
+2          Overall Defensive Scheme   
+3         Ball Screen & DHO Defense   
+4       Ball Screen Actions & Reads   
+..                              ...   
+76         Overall OFFENSIVE SCHEME   
+77  Ball Screen Actions & Personnel   
+78          Ball Screen Coverage(s)   
+79  Potential Adjustments (Offense)   
+80                      ELOB & SLOB   
+
+                                                                                                                                                    notes  \
+0                                        1. TRANSITION DEFENSE!!! | 2. SQUEEZE & LIMIT #4 (Guard 1 on 1 + Gap Help) | 3. DOMINATE THE PAINT OFFENSIVELY!!   
+1   1. Transition/Fast paced offense (quick ball movement & cutting) | 2. Main scorer #4 capable of carrying offense (22 ppg) | 3. Quick & aggressive ...   
+2   M2M Defense | Full/Deep help in Gaps | Protecting the basket first | Struggle to closeout & rotate after gap help | Full court 2 man press | Looki...   
+3            FH-Will switch when guard is late to recover | Will switch 1-4 | DHO vs shooter-Guard chases over. Big FH | DHO vs Driver- Open & go through   
+4                                                                                         Attack the big | Reject the screen! | Hit the pop or short roll   
+..                                                                                                                                                    ...   
+76  TRANSITION | Look to push on makes and misses | Trying to get to the BASKET | Chin Action w/ 5 at high post | back screens, flare screens, ball sc...   
+77                                                                                                                     Drag screens and high ball screens   
+78                                                                                                                                  14X-Strong | 14X-Easy   
+79                                                                                                                                              13X | 15X   
+80                                                                                     Box alignment- up screens, cross screens, or handoff for inbounder   
+
+   report_date  
+0   2026-11-07  
+1   2026-11-07  
+2   2026-11-07  
+3   2026-11-07  
+4   2026-11-07  
+..         ...  
+76  2026-12-05  
+77  2026-12-05  
+78  2026-12-05  
+79  2026-12-05  
+80  2026-12-05  
+
+[81 rows x 5 columns]
+
+===== cell 28  =====
+Team efficiency narrative (ORtg/DRtg/Pace/FASTINTELLIGENCE) is not captured in the PDF export -- it's a
+UI-only panel that isn't part of the printable ScoutBuilder report, and is no longer available now that
+scouting reports are sourced exclusively from PDFs.
+
+===== cell 30 11_cross_reference_each_scouted_opponent =====
+No schedule match found for scouted opponent 'Olivet Comets' -- skipping.
+                           opponent         date location outcome  \
+0             Carroll (WI) Pioneers   Sat, Nov 7     Away       W   
+1                   Ripon Red Hawks  Sat, Nov 14     Home       W   
+2                 Elmhurst Bluejays  Wed, Nov 18     Away       L   
+3              Hope Flying Dutchmen  Tue, Nov 24     Home       W   
+4  Gustavus Adolphus Golden Gusties  Sat, Nov 28     Away       L   
+5                    UW-River Falls  Sun, Nov 29  Neutral    None   
+
+  opp_season_avg_ppg  opp_actual_ppg opp_ppg_vs_average  uww_points  \
+0               None            74.0               None        78.0   
+1               None            70.0               None        73.0   
+2               None            73.0               None        65.0   
+3               None            68.0               None        69.0   
+4               None            68.0               None        60.0   
+5               None             NaN               None         NaN   
+
+  opp_season_avg_ppg_allowed uww_ppg_vs_opp_avg_allowed  point_margin  
+0                       None                       None           4.0  
+1                       None                       None           3.0  
+2                       None                       None          -8.0  
+3                       None                       None           1.0  
+4                       None                       None          -8.0  
+5                       None                       None           NaN  
+
+(opp_season_avg_ppg / opp_ppg_vs_average / opp_season_avg_ppg_allowed / uww_ppg_vs_opp_avg_allowed are always blank now -- team/player statistics from the scouting report are no longer used; see the blanking earlier in this cell.)
+
+Carroll (WI) Pioneers (Sat, Nov 7, Away): UWW 78.0 - Carroll (WI) Pioneers 74.0 (W, margin +4)
+  Pre-game keys to victory: 1. TRANSITION DEFENSE!!! | 2. SQUEEZE & LIMIT #4 (Guard 1 on 1 + Gap Help) | 3. DOMINATE THE PAINT OFFENSIVELY!!
+  No season-average PPG available for comparison (scouting-report statistics are not used).
+  No season-average points-allowed figure available for comparison (scouting-report statistics are not used).
+
+Ripon Red Hawks (Sat, Nov 14, Home): UWW 73.0 - Ripon Red Hawks 70.0 (W, margin +3)
+  Pre-game keys to victory: 1. REBOUNDING & TRANSITION DEFENSE | 2. COMMUNICATION ON SCREENING ACTION! | 3. EARLY BALL MOVEMENT & PAINT TOUCHES
+  No season-average PPG available for comparison (scouting-report statistics are not used).
+  No season-average points-allowed figure available for comparison (scouting-report statistics are not used).
+
+Elmhurst Bluejays (Wed, Nov 18, Away): UWW 65.0 - Elmhurst Bluejays 73.0 (L, margin -8)
+  Pre-game keys to victory: WIN THE GLASS & TURNOVER BATTLES! | BE STRONG & PHYSICAL V. THEIR PRESSURE | GUARD YOUR YARD - WIN THE 1V1'S DEFENSIVELY
+  No season-average PPG available for comparison (scouting-report statistics are not used).
+  No season-average points-allowed figure available for comparison (scouting-report statistics are not used).
+
+Hope Flying Dutchmen (Tue, Nov 24, Home): UWW 69.0 - Hope Flying Dutchmen 68.0 (W, margin +1)
+  Pre-game keys to victory: 1. PRESSURE & DISRUPT DEFENSIVELY | 2. ELITE COMMUNICATION DEFENSIVELY | 3. WIN REBOUNDING & FREE THROWS
+  No season-average PPG available for comparison (scouting-report statistics are not used).
+  No season-average points-allowed figure available for comparison (scouting-report statistics are not used).
+
+Gustavus Adolphus Golden Gusties (Sat, Nov 28, Away): UWW 60.0 - Gustavus Adolphus Golden Gusties 68.0 (L, margin -8)
+  Pre-game keys to victory: 1. BE STRONG WITH THE BALL V. PRESSURE | 2. GUARDING THE BALL 1 ON 1 | 3. WIN REBOUNDS AND FTS!!!
+  No season-average PPG available for comparison (scouting-report statistics are not used).
+  No season-average points-allowed figure available for comparison (scouting-report statistics are not used).
+
+UW-River Falls (Sun, Nov 29, Neutral): UWW nan - UW-River Falls nan (None, margin n/a)
+  Pre-game keys to victory: 1. Sprinting & Elite Communication in Transition defense | 2. Ball Movement & Inside Touches vs. Zone | 3. Win the Rebounding battle on both ends
+  No season-average PPG available for comparison (scouting-report statistics are not used).
+  No season-average points-allowed figure available for comparison (scouting-report statistics are not used).
+
+===== cell 32 12_win_loss_splits_by_keys_to_victory =====
+Per-game 'Keys to Victory' categories detected WITH SIDE ATTRIBUTION:
+  UWW = what Whitewater does proactively (attack, score, rebound, share)
+  OPP = what Whitewater does to contain the opponent (guard, force TOs, limit, pressure)
+                            opponent outcome  \
+0              Carroll (WI) Pioneers       W   
+1              Carroll (WI) Pioneers       W   
+2                    Ripon Red Hawks       W   
+3                    Ripon Red Hawks       W   
+4                  Elmhurst Bluejays       L   
+5                  Elmhurst Bluejays       L   
+6                  Elmhurst Bluejays       L   
+7               Hope Flying Dutchmen       W   
+8               Hope Flying Dutchmen       W   
+9               Hope Flying Dutchmen       W   
+10  Gustavus Adolphus Golden Gusties       L   
+11  Gustavus Adolphus Golden Gusties       L   
+12                    UW-River Falls    None   
+13                    UW-River Falls    None   
+
+                             category side  
+0   Perimeter Defense / Ball Pressure  OPP  
+1                      Scoring Inside  UWW  
+2             Ball Movement / Assists  UWW  
+3                          Rebounding  UWW  
+4           Ball Security / Turnovers  UWW  
+5   Perimeter Defense / Ball Pressure  OPP  
+6                          Rebounding  UWW  
+7                         Free Throws  UWW  
+8   Perimeter Defense / Ball Pressure  OPP  
+9                          Rebounding  UWW  
+10  Perimeter Defense / Ball Pressure  OPP  
+11                         Rebounding  UWW  
+12            Ball Movement / Assists  UWW  
+13                         Rebounding  UWW  
+
+Win/loss splits by category + side (UWW vs OPP emphasis):
+             display_label side                           category  games  \
+0      UWW: Share the Ball  UWW            Ball Movement / Assists      1   
+1    UWW: Protect the Ball  UWW          Ball Security / Turnovers      1   
+2  UWW: Get to the FT Line  UWW                        Free Throws      1   
+3     OPP: On-Ball Defense  OPP  Perimeter Defense / Ball Pressure      4   
+4    UWW: Crash the Boards  UWW                         Rebounding      4   
+5    UWW: Attack the Paint  UWW                     Scoring Inside      1   
+
+   wins  losses  win_pct  
+0     1       0      1.0  
+1     0       1      0.0  
+2     1       0      1.0  
+3     2       2      0.5  
+4     2       2      0.5  
+5     1       0      1.0  
+
+===== cell 34 13_keys_to_victory_category_reference =====
+                             category         stat_cols                                                        example_phrases                                                             why_chosen
+0           Ball Security / Turnovers                TO  ball security, turnover, protect/take care of the ball, limit turn...  Directly named -- "ball security"/"turnovers" have a 1:1 stat colu...
+1                          Rebounding     REB, ORB, DRB  own the paint, bully/dominate the glass, rebound, board, second ch...  "Glass"/"board"/"crash"/"own the paint" possession language in thi...
+2                Three-Point Shooting        3PM-A, 3P%  three, 3 pt, 3pt, perimeter shooting, spacing, shooting ability, s...  Direct stat match for perimeter shot volume/efficiency. Expanded w...
+3                         Free Throws        FTM-A, FT%                                     free throw, ft line, getting to ft  Direct stat match. Added "ft line" / "getting to ft" from Aurora (...
+4                  Fouls / Discipline                PF                                           foul, wall up, drawing fouls  Direct stat match for foul-discipline emphasis. Added "wall up" (A...
+5             Ball Movement / Assists               AST   assist, ball movement, share the ball, playmaking, playmaker, create  Direct stat match for offensive ball-sharing emphasis. Added "play...
+6           Paint Protection / Blocks               BLK                               block, protect the rim, paint protection                 Direct stat match for interior shot-blocking emphasis.
+7   Perimeter Defense / Ball Pressure               STL  steal, press capable, full court press, force turnovers, force to'...  Renamed from "Ball Pressure / Steals" once Aurora/Eureka/Elmhurst ...
+8                      Scoring Inside  FG2M, FG2A, FG2%  dominate the paint, attack the paint, live in the paint, attack th...  Interior-scoring emphasis -- uses derived 2PT FG stats (FGM-FG3M, ...
+9               Field Goal Efficiency        FGM-A, FG%                                                    limit their scoring  Overall shooting efficiency emphasis -- used when the scouting not...
+10           (intentionally unmapped)                 -  communication screening action / communicate screens & actions (Ri...  No corresponding stat exists in a season box score for screen-navi...
+
+===== cell 36 14_build_per_player_scouting_profiles =====
+Adding 49 box-score-only player(s) with no scouting writeup (defaulted to role=Bench):
+                 opponent jersey_number              name
+5   Carroll (WI) Pioneers           #22  Andrew Hollerich
+6   Carroll (WI) Pioneers           #10        Cai Joseph
+7   Carroll (WI) Pioneers           #11       Evan Oleson
+8   Carroll (WI) Pioneers           #24      Cale Buboltz
+9   Carroll (WI) Pioneers           #15   Hayden Stebbins
+10  Carroll (WI) Pioneers           #35     Matt Leonhard
+11  Carroll (WI) Pioneers           #30    Auggie Hoffman
+15        Ripon Red Hawks            #5  Christian Wilson
+19        Ripon Red Hawks           #20       Anton Kilde
+21        Ripon Red Hawks           #12  Domanic Rasberry
+29      Elmhurst Bluejays            #3        DJ Jervier
+34      Elmhurst Bluejays           #23       Cooper Hasz
+43   Hope Flying Dutchmen           #32  Jacob Van Hekken
+44   Hope Flying Dutchmen           #20        Kaden Grau
+46   Hope Flying Dutchmen           #10     Justin Fisher
+  ... 34 more row(s) of 49 (SHOW_ROWS = 15)
+Scouting-report player statistics are disabled by design (PDF reports are last-season data) -- player_profiles stat columns start blank and are only filled in by the PBP-derived override further down this notebook, from real current-season games.
+                 opponent jersey_number                 name     role  \
+0   Carroll (WI) Pioneers           #33        Dennis Estepp  Starter   
+1   Carroll (WI) Pioneers           #12       Peyton McKenna  Starter   
+2   Carroll (WI) Pioneers           #34         Cahlil Jones  Starter   
+3   Carroll (WI) Pioneers            #4       Michael McNabb  Starter   
+4   Carroll (WI) Pioneers           #25  Logan Steffensmeier  Starter   
+..                    ...           ...                  ...      ...   
+88         UW-River Falls            #0       Levi Stambaugh    Bench   
+89         UW-River Falls           #30           Caleb Betz    Bench   
+90         UW-River Falls           #32         Blake Schuch    Bench   
+91         UW-River Falls            #2          Brendan Ray    Bench   
+92         UW-River Falls            #5           Drew Floyd    Bench   
+
+                                notes_tags_display  \
+0              slasher_driver, three_point_shooter   
+1             catch_and_shoot, three_point_shooter   
+2              slasher_driver, three_point_shooter   
+3              slasher_driver, three_point_shooter   
+4   rebounder, slasher_driver, three_point_shooter   
+..                                             ...   
+88                                                   
+89                                                   
+90                                                   
+91                                                   
+92                                                   
+
+                         keys_tags_display   PTS   REB   AST   FG%   3P%  
+0            deny_cuts, transition_defense  None  None  None  None  None  
+1                         pressure_disrupt  None  None  None  None  None  
+2           anticipate_move, keep_in_front  None  None  None  None  None  
+3                             help_defense  None  None  None  None  None  
+4   box_out_priority, deny_catch_and_shoot  None  None  None  None  None  
+..                                     ...   ...   ...   ...   ...   ...  
+88                                          None  None  None  None  None  
+89                                          None  None  None  None  None  
+90                                          None  None  None  None  None  
+91                                          None  None  None  None  None  
+92                                          None  None  None  None  None  
+
+[93 rows x 11 columns]
+
+===== cell 38 15_break_out_keys_to_victory_categories_by =====
+Opponent production by role (Starter vs Bench) for the stat(s) behind each matched Keys-to-Victory category:
+Empty DataFrame
+Columns: [opponent, outcome, category, role, stat, players_with_data, avg_per_player, role_total]
+Index: []
+No count-type stats available yet to compare Starter vs Bench totals for the matched categories.
+
+===== cell 40 16_play_by_play_parsing_functions =====
+
+===== cell 42 17_classify_each_raw_play_by_play_text_string =====
+
+===== cell 44 18_turn_raw_4_column_play_by_play_table_into =====
+
+===== cell 46 19_extract_opponent_name_from_pbp_mhtml =====
+
+===== cell 48 20_identify_upcoming_opponent =====
+No scout report on file for the next scheduled opponent (UW-River Falls) -- using the schedule's own name for them as the short name, so their prior-game PBP (season leaders, team stats, lineups) is still built. Only the scouting-report-sourced output (game plan, keys to victory, player notes, tag-based comparisons) will be missing.
+
+===== cell 50 21_roster_pages =====
+Roster targets this run: ['UW-Whitewater Warhawks', 'Carroll (WI) Pioneers', 'Ripon Red Hawks', 'Elmhurst Bluejays', 'Hope Flying Dutchmen', 'Gustavus Adolphus Golden Gusties', 'UW-River Falls']
+  Skipping live roster scrape for UW-Whitewater Warhawks -- a local roster file already exists.
+  Skipping live roster scrape for Carroll (WI) Pioneers -- a local roster file already exists.
+  Skipping live roster scrape for Ripon Red Hawks -- a local roster file already exists.
+  Skipping live roster scrape for Elmhurst Bluejays -- a local roster file already exists.
+  Skipping live roster scrape for Hope Flying Dutchmen -- a local roster file already exists.
+  Skipping live roster scrape for Gustavus Adolphus Golden Gusties -- a local roster file already exists.
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'ROSTER' tab
+    [save] roster page -> UW-River Falls - Roster_2026.html
+
+live_rosters: 121 player(s) across 6 team(s).
+  Hope Flying Dutchmen: NO roster rows -- check the saved 'Hope Flying Dutchmen - Roster.html' in ./inputs to see what the page actually returned.
+                                  value
+team                                   
+Carroll (WI) Pioneers                20
+Elmhurst Bluejays                    20
+Gustavus Adolphus Golden Gusties     21
+Ripon Red Hawks                      22
+UW-River Falls                       20
+UW-Whitewater Warhawks               18
+
+Roster problems:
+  - Hope Flying Dutchmen: page loaded but no player lines matched the expected bullet pattern -- the live page's format likely differs from the PDF roster's; _ROSTER_LINE_RE needs adjusting once the real markup is visible.
+
+===== cell 52 22_locate_opponent_own_schedule_backup_file =====
+
+===== cell 54  =====
+
+===== cell 56 23_build_opp_schedule =====
+
+===== cell 58 24_find_opponent_games_before_they_played_uw =====
+UW-River Falls's games before facing UW-Whitewater on 2026-11-29:
+          date   game_date                  opponent outcome  team_score  \
+0   Sun, Nov 8  2026-11-08          Carleton Knights       W        81.0   
+1  Fri, Nov 13  2026-11-13             St. Olaf Oles       W        76.0   
+2  Tue, Nov 17  2026-11-17   North Central (MN) Rams       W        87.0   
+3  Fri, Nov 20  2026-11-20        Central (IA) Dutch       W        75.0   
+4  Sat, Nov 21  2026-11-21      Wheaton (IL) Thunder       L        56.0   
+5  Tue, Nov 24  2026-11-24  Bethany Lutheran Vikings       W        84.0   
+
+   opponent_score  \
+0            75.0   
+1            58.0   
+2            51.0   
+3            71.0   
+4            77.0   
+5            73.0   
+
+                                                                                                                                                                video_url  \
+0  https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2c43a32af70fb7db17b0%2ffullgamevideo%2fclips   
+1  https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abd2bbc717eaab3c31511c6%2ffullgamevideo%2fclips   
+2  https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac4d1f01929187f2055eba1%2ffullgamevideo%2fclips   
+3  https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ebd55f0868330fda44c5%2ffullgamevideo%2fclips   
+4  https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6b01af32553d944f5d5bfdcb%2ffullgamevideo%2fclips   
+5                                                                                                                                                                    None   
+
+            synergy_game_id  \
+0  6abc2c43a32af70fb7db17b0   
+1  6abd2bbc717eaab3c31511c6   
+2  6ac4d1f01929187f2055eba1   
+3  6ac6ebd55f0868330fda44c5   
+4  6b01af32553d944f5d5bfdcb   
+5                      None   
+
+                                                                synergy_boxscore_url  \
+0  https://apps.synergysports.com/basketball/games/6abc2c43a32af70fb7db17b0/boxscore   
+1  https://apps.synergysports.com/basketball/games/6abd2bbc717eaab3c31511c6/boxscore   
+2  https://apps.synergysports.com/basketball/games/6ac4d1f01929187f2055eba1/boxscore   
+3  https://apps.synergysports.com/basketball/games/6ac6ebd55f0868330fda44c5/boxscore   
+4  https://apps.synergysports.com/basketball/games/6b01af32553d944f5d5bfdcb/boxscore   
+5                                                                               None   
+
+                                                                                                                              game_url  \
+0  https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/games/tTAXwGsYRFeLsoRMj_Wiww/boxscore?league=NCAAB-III&season=26   
+1  https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/games/JkFTQaZ4R9CMRq5YqsewXw/boxscore?league=NCAAB-III&season=26   
+2  https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/games/ToG0jrnuSnySs0U53fUXmw/boxscore?league=NCAAB-III&season=26   
+3  https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/games/2MYfwsvbQoSP7AW8LyAvCQ/boxscore?league=NCAAB-III&season=26   
+4  https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/games/t0oj6SeCQUKZFxmQuHJlbg/boxscore?league=NCAAB-III&season=26   
+5  https://fastscout.fastmodelsports.com/teams/JhCOrVBFRO2E7-hIjHeICg/games/Qc--C-dSSsCtpJHYc4CfoQ/boxscore?league=NCAAB-III&season=26   
+
+        location  
+0           Away  
+1           Away  
+2           Away  
+3  Neutral Court  
+4           Away  
+5           Away  
+
+Video links for these games (raw full-game film, independent of any manually-tagged _video.mhtml export):
+  2026-11-08 vs Carleton Knights: https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2c43a32af70fb7db17b0%2ffullgamevideo%2fclips
+  2026-11-13 vs St. Olaf Oles: https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abd2bbc717eaab3c31511c6%2ffullgamevideo%2fclips
+  2026-11-17 vs North Central (MN) Rams: https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac4d1f01929187f2055eba1%2ffullgamevideo%2fclips
+  2026-11-20 vs Central (IA) Dutch: https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ebd55f0868330fda44c5%2ffullgamevideo%2fclips
+  2026-11-21 vs Wheaton (IL) Thunder: https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6b01af32553d944f5d5bfdcb%2ffullgamevideo%2fclips
+  2026-11-24 vs Bethany Lutheran Vikings: (no video_url)
+
+Missing _pbp or _video files for the following games before the Whitewater matchup:
+  2026-11-08 vs Carleton Knights: pbp_found=False, video_found=False
+  2026-11-13 vs St. Olaf Oles: pbp_found=False, video_found=False
+  2026-11-17 vs North Central (MN) Rams: pbp_found=False, video_found=False
+  2026-11-20 vs Central (IA) Dutch: pbp_found=False, video_found=False
+  2026-11-21 vs Wheaton (IL) Thunder: pbp_found=False, video_found=False
+  2026-11-24 vs Bethany Lutheran Vikings: pbp_found=False, video_found=False
+
+===== cell 60 25_live_scrape_any_missing_play_by_play_files =====
+    [save] scraped play-by-play -> 11_8_26 UW-River Falls @ Carleton Knights_pbp.html
+    [save] scraped play-by-play -> 11_13_26 UW-River Falls @ St. Olaf Oles_pbp.html
+    [save] scraped play-by-play -> 11_17_26 UW-River Falls @ North Central (MN) Rams_pbp.html
+    [save] scraped play-by-play -> 11_20_26 UW-River Falls @ Central (IA) Dutch_pbp.html
+    [save] scraped play-by-play -> 11_21_26 UW-River Falls @ Wheaton (IL) Thunder_pbp.html
