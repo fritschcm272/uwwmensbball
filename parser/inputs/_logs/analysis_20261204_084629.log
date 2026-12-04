@@ -1152,3 +1152,55 @@ Missing _pbp or _video files for the following games before the Whitewater match
     [save] scraped play-by-play -> 11_17_26 UW-River Falls @ North Central (MN) Rams_pbp.html
     [save] scraped play-by-play -> 11_20_26 UW-River Falls @ Central (IA) Dutch_pbp.html
     [save] scraped play-by-play -> 11_21_26 UW-River Falls @ Wheaton (IL) Thunder_pbp.html
+    [save] scraped play-by-play -> 11_24_26 UW-River Falls @ Bethany Lutheran Vikings_pbp.html
+  [time] 25_live_scrape_any_missing_play_by_play_files: 1.1 min
+
+===== cell 62 26_parse_play_by_play_events_for_opponent =====
+            opponent   game_date  event_order period time_remaining  time_remaining_seconds              team         event_type                                 raw_text  uww_score  opp_score           player  \
+0   Carleton Knights  2026-11-08            0   None           None                     NaN              None      period_marker                           Start 1st Half        NaN        NaN              NaN   
+1   Carleton Knights  2026-11-08            1     H1     19:58 (H1)                  1198.0  Carleton Knights      jump_ball_won              Sam Koelling Wins Jump Ball        0.0        0.0     Sam Koelling   
+2   Carleton Knights  2026-11-08            2     H1     19:58 (H1)                  1198.0    UW-River Falls     jump_ball_lost            Reid Tengblad Loses Jump Ball        0.0        0.0    Reid Tengblad   
+3   Carleton Knights  2026-11-08            3     H1     19:44 (H1)                  1184.0  Carleton Knights        missed_shot           Patrick Smith Misses 2PT Layup        0.0        0.0    Patrick Smith   
+4   Carleton Knights  2026-11-08            4     H1     19:41 (H1)                  1181.0    UW-River Falls  rebound_defensive            Owen Havlik Defensive Rebound        0.0        0.0      Owen Havlik   
+5   Carleton Knights  2026-11-08            5     H1     19:26 (H1)                  1166.0    UW-River Falls          made_shot           Micah Thompson Makes 2PT Layup        2.0        0.0   Micah Thompson   
+6   Carleton Knights  2026-11-08            6     H1     19:14 (H1)                  1154.0  Carleton Knights          made_shot         Sam Koelling Makes 3PT Jump Shot        2.0        3.0     Sam Koelling   
+7   Carleton Knights  2026-11-08            7     H1     19:14 (H1)                  1154.0  Carleton Knights             assist                   Josh Engelberg Assists        2.0        3.0   Josh Engelberg   
+8   Carleton Knights  2026-11-08            8     H1     18:59 (H1)                  1139.0    UW-River Falls          made_shot            Reid Tengblad Makes 2PT Layup        4.0        3.0    Reid Tengblad   
+9   Carleton Knights  2026-11-08            9     H1     18:59 (H1)                  1139.0    UW-River Falls             assist                    Reggie Postel Assists        4.0        3.0    Reggie Postel   
+10  Carleton Knights  2026-11-08           10     H1     18:59 (H1)                  1139.0  Carleton Knights               foul     Josh Engelberg Commits Personal Foul        4.0        3.0   Josh Engelberg   
+11  Carleton Knights  2026-11-08           11     H1     18:59 (H1)                  1139.0    UW-River Falls    free_throw_made  Reid Tengblad Makes Free Throw (1 of 1)        5.0        3.0    Reid Tengblad   
+12  Carleton Knights  2026-11-08           12     H1     18:39 (H1)                  1119.0  Carleton Knights          made_shot         Sam Koelling Makes 3PT Jump Shot        5.0        6.0     Sam Koelling   
+13  Carleton Knights  2026-11-08           13     H1     18:39 (H1)                  1119.0  Carleton Knights             assist                     Andrew Weber Assists        5.0        6.0     Andrew Weber   
+14  Carleton Knights  2026-11-08           14     H1     18:21 (H1)                  1101.0    UW-River Falls          made_shot      Arhan Bayramlar Makes 3PT Jump Shot        8.0        6.0  Arhan Bayramlar   
+15  Carleton Knights  2026-11-08           15     H1     18:21 (H1)                  1101.0    UW-River Falls             assist                    Reggie Postel Assists        8.0        6.0    Reggie Postel   
+16  Carleton Knights  2026-11-08           16     H1     18:07 (H1)                  1087.0    UW-River Falls               foul    Arhan Bayramlar Commits Personal Foul        8.0        6.0  Arhan Bayramlar   
+17  Carleton Knights  2026-11-08           17     H1     18:02 (H1)                  1082.0  Carleton Knights           turnover       Patrick Smith Turnover (Lost Ball)        8.0        6.0    Patrick Smith   
+18  Carleton Knights  2026-11-08           18     H1     18:02 (H1)                  1082.0    UW-River Falls              steal                     Reid Tengblad Steals        8.0        6.0    Reid Tengblad   
+19  Carleton Knights  2026-11-08           19     H1     17:43 (H1)                  1063.0    UW-River Falls        missed_shot           Reid Tengblad Misses 2PT Layup        8.0        6.0    Reid Tengblad   
+
+   shot_type  shot_desc      foul_type ft_num ft_total turnover_type ft_trip_note  
+0        NaN        NaN            NaN    NaN      NaN           NaN         None  
+1        NaN        NaN            NaN    NaN      NaN           NaN         None  
+2        NaN        NaN            NaN    NaN      NaN           NaN         None  
+3          2      Layup            NaN    NaN      NaN           NaN         None  
+4        NaN        NaN            NaN    NaN      NaN           NaN         None  
+5          2      Layup            NaN    NaN      NaN           NaN         None  
+6          3  Jump Shot            NaN    NaN      NaN           NaN         None  
+7        NaN        NaN            NaN    NaN      NaN           NaN         None  
+8          2      Layup            NaN    NaN      NaN           NaN         None  
+9        NaN        NaN            NaN    NaN      NaN           NaN         None  
+10       NaN        NaN  Personal Foul    NaN      NaN           NaN         None  
+11       NaN        NaN            NaN      1        1           NaN         None  
+12         3  Jump Shot            NaN    NaN      NaN           NaN         None  
+13       NaN        NaN            NaN    NaN      NaN           NaN         None  
+14         3  Jump Shot            NaN    NaN      NaN           NaN         None  
+15       NaN        NaN            NaN    NaN      NaN           NaN         None  
+16       NaN        NaN  Personal Foul    NaN      NaN           NaN         None  
+17       NaN        NaN            NaN    NaN      NaN     Lost Ball         None  
+18       NaN        NaN            NaN    NaN      NaN           NaN         None  
+19         2      Layup            NaN    NaN      NaN           NaN         None  
+  ... 2,826 more row(s) of 2,846 (SHOW_ROWS = 20)
+
+===== cell 64 27_shared_video_tagging_helper_functions =====
+
+===== cell 66 28_attach_video_tagging_clip_descriptions =====
