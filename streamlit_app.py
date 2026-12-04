@@ -8704,7 +8704,8 @@ def _ft_save_cb(d, kp, lo, hi, blk, nb, bk, bid):
     _n_none = len(out.get("skipped") or [])
     st.session_state["_ft_flash"] = (f"Saved clips {lo + 1}\u2013{hi}."
                                      + (f" {_n_none} had nothing on them (nothing to tag)." if _n_none else "")
-                                     + (f" Next {FT_SAVE_EVERY} below." if blk < nb - 1 else " That was the last group."))
+                                     + (f" Next {min(FT_SAVE_EVERY, len(d.get('plays', [])) - hi)} below." if blk < nb - 1
+                                        else " That was the last group."))
     if blk < nb - 1:
         st.session_state[bk] = blk + 1
     st.session_state["_ft_cb_done"] = bid
@@ -9169,7 +9170,8 @@ var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInter
     if _go:
         if _pr_commit(d, store, _coach, kp, "titles", _sfx, actions=True, only=set(range(_lo, _hi)), background=True):
             st.session_state["_ft_flash"] = (f"Saved clips {_lo + 1}\u2013{_hi}."
-                                             + (f" Next {FT_SAVE_EVERY} below." if _blk < _nb - 1 else " That was the last group."))
+                                             + (f" Next {min(FT_SAVE_EVERY, len(_all) - _hi)} below." if _blk < _nb - 1
+                                                else " That was the last group."))
             if _blk < _nb - 1:
                 st.session_state[_bk] = _blk + 1
             _ft_rerun()

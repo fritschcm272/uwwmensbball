@@ -3859,3 +3859,9 @@ Requested: "Let's try #1 and #2 and I'll have the coaches try it out." streamlit
   reach the store and the payload; a deleted row makes it stand down.
 * NOT seen live yet: needs a push. Check that the <video> survives st.markdown, the save, and the next 20 timing.
 Backup: parser/Claude outputs/streamlit_app_before_savecb_directvideo_20261203.py.
+* LIVE CHECK after the push (12/3 20:02, Franklin@Olivet, a blank test block -- Corey approved): clips load from
+  raw.githubusercontent.com and play; reload straight onto the game + All -> clip 1 playable at 3.7 s (was ~15 s), all 20 at
+  8.4 s. Save on clip 20: "Saved clips 1-20" 0.57 s after the click (was 4.2-5.6 s), next block (6 clips left) drawn by
+  2.5 s, first clip playable 2.6 s, all at 4.5 s (was 14.6 / 15.2 s for 20). The save reached the saves branch (02:02:45Z,
+  10 saves). After the save, changing the Situation kept the game picked -- the lost-second-save bug is fixed.
+  Wording fix after: "Next 20 below" now says how many really come next (it said 20 with 6 left).
