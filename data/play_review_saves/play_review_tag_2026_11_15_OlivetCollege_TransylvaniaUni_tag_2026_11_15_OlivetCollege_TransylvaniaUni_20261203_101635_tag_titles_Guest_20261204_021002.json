@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-15|OlivetCollege@TransylvaniaUni",
+ "run": "20261203_101635_tag",
+ "coach": "Guest",
+ "saved": "2026-12-04T02:10:02+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-15|70|3 Sam Howard > Transition > Turnover",
+  "2026-11-15|77|1 Drew Marshall > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-15|80|12 Porter Kretschman > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-15|84|2 Luke Idlett > Offensive Rebound > Long > Scoring Attempt > Long/3pt > Make 3 Pts",
+  "2026-11-15|87|3 Sam Howard > Transition > Right Wing > Turnover",
+  "2026-11-15|88|15 Sam Stone > Transition > Trailer > To Basket > Foul",
+  "2026-11-15|95|3 Sam Howard > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-15|96|23 Nathan Richardson > Offensive Rebound > Short > Run Offense",
+  "2026-11-15|108|13 Mike Okello > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-11-15|117|2 Luke Idlett > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-15|118|23 Nathan Richardson > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-15|125|23 Hunter Barr > Offensive Rebound > Short > Run Offense",
+  "2026-11-15|128|2 Luke Idlett > Transition > Left Wing > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-11-15|129|23 Hunter Barr > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-11-15|131|4 JC Walbert > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-15|140|3 Sam Howard > Transition > Right Wing > Turnover",
+  "2026-11-15|142|13 Cayden Lancaster > Offensive Rebound > Long > Run Offense",
+  "2026-11-15|144|4 JC Walbert > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Miss 2 Pts",
+  "2026-11-15|145|11 Sean Shenker > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-15|146|12 Porter Kretschman > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts"
+ ]
+}
