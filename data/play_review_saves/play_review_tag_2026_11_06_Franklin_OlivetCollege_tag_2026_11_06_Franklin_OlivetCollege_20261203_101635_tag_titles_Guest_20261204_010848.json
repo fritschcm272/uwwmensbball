@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-06|Franklin@OlivetCollege",
+ "run": "20261203_101635_tag",
+ "coach": "Guest",
+ "saved": "2026-12-04T01:08:48+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-06|4|0 Lebron Bennie-Powell > Offensive Rebound > Long > Run Offense",
+  "2026-11-06|10|23 Dylan Beverly > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-11-06|11|12 Porter Kretschman > Transition > Ballhandler > Turnover",
+  "2026-11-06|16|0 Lebron Bennie-Powell > Offensive Rebound > Long > Run Offense",
+  "2026-11-06|19|0 Lebron Bennie-Powell > Transition > Ballhandler > Turnover",
+  "2026-11-06|20|23 Nathan Richardson > Transition > Right Wing > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-11-06|21|24 Ledger Gelfius > Transition > Ballhandler > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
+  "2026-11-06|27|3 Sam Howard > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-06|35|23 Dylan Beverly > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-06|37|12 Porter Kretschman > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-11-06|38|0 Lebron Bennie-Powell > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-06|40|3 Rohan Pearson > Transition > Trailer > To Basket > Make 2 Pts",
+  "2026-11-06|44|11 Sean Shenker > Transition > Ballhandler > Turnover",
+  "2026-11-06|45|5 Zaryen Moore > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-06|46|13 Mike Okello > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-06|48|12 Porter Kretschman > Offensive Rebound > Short > Run Offense",
+  "2026-11-06|56|22 Terrence Nord > Offensive Rebound > Long > Run Offense",
+  "2026-11-06|62|3 Rohan Pearson > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-06|66|4 Justin Harrington > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-11-06|70|4 Justin Harrington > Transition > Right Wing > Dribble Jumper > Long/3pt > Miss 3 Pts"
+ ]
+}

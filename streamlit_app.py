@@ -6173,20 +6173,21 @@ def _vid_rel(path):
 
 @st.cache_data(ttl=300, show_spinner=False)
 def _vid_remote_list(token, repo, vb):
-    """Every file path on the videos branch -> set (one API call, cached 5 minutes)."""
+    """Every file path on the videos branch -> {path: git sha} (one API call, cached 5 minutes). (12/3: a dict instead of a
+    set -- `path in` works the same; the sha lets a clip be played straight from GitHub, see _ft_direct_url.)"""
     import requests
     if not (repo and vb):
-        return set()
+        return {}
     h = {"Accept": "application/vnd.github+json"}
     if token:
         h["Authorization"] = f"Bearer {token}"
     try:
         r = requests.get(f"https://api.github.com/repos/{repo}/git/trees/{vb}", params={"recursive": "1"}, headers=h, timeout=30)
         if r.status_code != 200:
-            return set()
-        return {t.get("path") for t in (r.json().get("tree") or []) if t.get("type") == "blob"}
+            return {}
+        return {t.get("path"): str(t.get("sha") or "") for t in (r.json().get("tree") or []) if t.get("type") == "blob"}
     except Exception:
-        return set()
+        return {}
 
 
 def _vid_on_branch(path):
@@ -6198,6 +6199,57 @@ def _vid_on_branch(path):
 
 
 _CLIP_PENDING = set()          # (12/3) clips a background download has been asked for and not finished yet
+
+
+# CONFIRMED CHANGE (requested 12/3, "Let's try #1 and #2"): Film Tagging clips play STRAIGHT FROM GITHUB. The repo is public,
+# so the browser can load a clip from raw.githubusercontent.com itself (measured 0.9 s for a 1.3 MB Franklin clip) instead of
+# the app downloading it from the videos branch, reading it and sending it on -- that was most of the wait for the next 20
+# clips after a save. The app no longer downloads or holds Film Tagging videos at all when this works. It falls back to the
+# old way (download, then st.video) when the repo is private, the clip isn't on the videos branch, or FT_DIRECT_VIDEO = False.
+FT_DIRECT_VIDEO = True
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def _gh_repo_public(token, repo):
+    """True when GitHub says the repo is public (cached an hour); False on any doubt."""
+    import requests
+    if not repo:
+        return False
+    h = {"Accept": "application/vnd.github+json"}
+    if token:
+        h["Authorization"] = f"Bearer {token}"
+    try:
+        r = requests.get(f"https://api.github.com/repos/{repo}", headers=h, timeout=15)
+        return r.status_code == 200 and r.json().get("private") is False
+    except Exception:
+        return False
+
+
+def _ft_direct_url(path):
+    """raw.githubusercontent.com address of a clip on the videos branch, or None (then the clip is served the old way). The
+    file's git sha rides along (?v=) so a clip rebuilt under the same name is never served stale from GitHub's cache."""
+    if not globals().get("FT_DIRECT_VIDEO", True):
+        return None
+    rel, vb = _vid_rel(path), _vid_branch()
+    if not rel or not vb:
+        return None
+    token, repo, _b, _sb, _f = _gh_cfg()
+    if not repo or not _gh_repo_public(token, repo):
+        return None
+    sha = _vid_remote_list(token, repo, vb).get(rel)
+    if not sha:
+        return None
+    from urllib.parse import quote
+    return f"https://raw.githubusercontent.com/{repo}/{quote(vb)}/{quote(rel)}?v={sha[:12]}"
+
+
+def _ft_video_html(url, rate=1.0, width_share=None):
+    """A Film Tagging clip as a plain <video> the browser loads from GitHub (same size and centering as _pr_video; the
+    page's Film Tagging script sets the starting speed from data-ftrate)."""
+    share = min(max(float(width_share if width_share is not None else PR_VIDEO_WIDTH_SHARE), 0.3), 1.0)
+    st.markdown(f'<div style="text-align:center"><video src="{html.escape(url, quote=True)}" controls preload="auto" '
+                f'playsinline data-ftrate="{float(rate):g}" style="width:{share * 100:.0f}%;max-width:100%"></video></div>',
+                unsafe_allow_html=True)
 
 
 def _clip_here(path):
@@ -7899,7 +7951,7 @@ def _ft_state_actions(state):
     return out
 
 
-def _ft_actions_editor(d, pi, store, kp):
+def _ft_actions_editor(d, pi, store, kp, ui=st):
     """CONFIRMED CHANGE (requested: "on some plays there are multiple actions ... record these as different actions"; then
     "split it into Offense and Defense"). Two tables per play, one row per action in the order it happened, row # the same
     action in both: OFFENSE -- Action, Trigger Player, Trigger Action, Screener, Screener Action; DEFENSE -- Coverage,
@@ -7964,28 +8016,28 @@ def _ft_actions_editor(d, pi, store, kp):
     # italic line with the unsure answers)
     _uns = _ft_auto_parts(pl)[1]
     if _uns:
-        st.caption("*Not sure enough to fill in (pick it if it's right): " + "; ".join(
+        ui.caption("*Not sure enough to fill in (pick it if it's right): " + "; ".join(
             f"{c} {g}" + (f" ({float(cf):.0%})" if cf is not None else "") for c, g, cf in _uns).replace("*", "\\*") + "*")
     # CONFIRMED CHANGE (requested: Motion in coordination with the play call -- recommendation 4): a play called "Motion" with
     # no action in the Offense table can only ever count as "Motion (no action tagged)" -- a reminder, never a block
     _pc_now = str(st.session_state.get(f"{kp}_pcnow_{run}_{pi}") or "")
     _has_act = any(str(r_.get("Action") or "").strip() not in ("", "None", "nan") for r_ in (cur.get("offense") or []))
     if re.search(r"\bmotion\b", _pc_now, re.I) and not _has_act:
-        st.warning("Motion with no action: add the first action below (Ball Screen, DHO, Down Screen, ...) so this play "
+        ui.warning("Motion with no action: add the first action below (Ball Screen, DHO, Down Screen, ...) so this play "
                    "shows up as which Motion it is -- otherwise it counts as \"Motion (no action tagged)\".")
     if _no5:
-        st.caption("Who was on the floor isn't known for this play (no play-by-play match), so the player lists show every "
+        ui.caption("Who was on the floor isn't known for this play (no play-by-play match), so the player lists show every "
                    "player in the game for: " + "; ".join(_no5) + ".")
     _df = lambda rows, cols: pd.DataFrame([{c: (r.get(c) if c == "#" else _ft_to_cell(r.get(c))) for c in cols}
                                            for r in (rows or [])], columns=cols).assign(
         **{"#": lambda x: pd.to_numeric(x["#"], errors="coerce")})
-    st.markdown("**Offense** <span style='color:#888;font-size:0.85em'>one row per action, in order</span>",
+    ui.markdown("**Offense** <span style='color:#888;font-size:0.85em'>one row per action, in order</span>",
                 unsafe_allow_html=True)
-    o_ed = st.data_editor(_df(cur.get("offense"), _FT_O_COLS), column_config=o_cfg, num_rows="dynamic", hide_index=True,
+    o_ed = ui.data_editor(_df(cur.get("offense"), _FT_O_COLS), column_config=o_cfg, num_rows="dynamic", hide_index=True,
                           use_container_width=True, key=f"{kp}_offed_{run}_{pi}")
-    st.markdown("**Defense** <span style='color:#888;font-size:0.85em'>row # = the same action as in Offense</span>",
+    ui.markdown("**Defense** <span style='color:#888;font-size:0.85em'>row # = the same action as in Offense</span>",
                 unsafe_allow_html=True)
-    d_ed = st.data_editor(_df(cur.get("defense"), _FT_D_COLS), column_config=d_cfg, num_rows="dynamic", hide_index=True,
+    d_ed = ui.data_editor(_df(cur.get("defense"), _FT_D_COLS), column_config=d_cfg, num_rows="dynamic", hide_index=True,
                           use_container_width=True, key=f"{kp}_defed_{run}_{pi}")
     new = {"offense": _ft_records(o_ed, _FT_O_COLS), "defense": _ft_records(d_ed, _FT_D_COLS)}
     if key not in store and _ft_state_clean(new) == _ft_state_clean(init):
@@ -7993,7 +8045,7 @@ def _ft_actions_editor(d, pi, store, kp):
     store[key] = new
 
 
-def _ft_field_widgets(d, pi, store, kp):
+def _ft_field_widgets(d, pi, store, kp, ui=st):
     """Film Tagging: one row of pick-lists, one per Title field. Each list offers the automatic answer first, then every
     answer already in use for that field, then "other (type it)". Stored with the same keys as the Play review grid, so
     the save is the same: the automatic answer = "right", anything else = "wrong" + that answer (the tag).
@@ -8016,7 +8068,7 @@ def _ft_field_widgets(d, pi, store, kp):
                    if f.get("field") not in _FT_ACTION_FIELDS and not (_merge and f.get("field") == "press")]
     if "ball_screen_coverage" in _fi_of:
         _play_level.append((_fi_of["ball_screen_coverage"], fields[_fi_of["ball_screen_coverage"]]))
-    cols = st.columns(max(1, len(_play_level)))
+    cols = ui.columns(max(1, len(_play_level)))
     for ci, (fi, f) in enumerate(_play_level):
         kv, kt = f"{kp}_v_{run}_{pi}_{fi}", f"{kp}_t_{run}_{pi}_{fi}"
         merged = _merge and f.get("field") == "defense"
@@ -8103,8 +8155,8 @@ def _ft_field_widgets(d, pi, store, kp):
             # a Title check (a clip the coach tagged in Synergy): his answer is shown with the field, so it can be compared
             _lab = ("Ball screen coverage" if f.get("field") == "ball_screen_coverage" else (f.get("label") or f.get("field"))) \
                 + (f" \u00b7 coach: {coach_v}" if coach_v else "")
-            ch = st.selectbox(_lab, opts, index=idx, key=f"{kv}_ft")
-            typed = st.text_input("or type", value=(cur_t if cur_t and cur_t not in known
+            ch = ui.selectbox(_lab, opts, index=idx, key=f"{kv}_ft")
+            typed = ui.text_input("or type", value=(cur_t if cur_t and cur_t not in known
                                                     and not (saved and _pr_norm(cur_t) == _pr_norm(saved)) else ""),
                                   key=f"{kt}_ft",
                                   label_visibility="collapsed", placeholder="or type another answer")
@@ -8558,6 +8610,106 @@ def _ft_bg_failures():
             st.session_state["_ft_bg_saves"].remove(fname)
 
 
+class _FtUnsure(Exception):
+    """The Save button's callback can't be sure it reads the form exactly as the page would (e.g. a table row was deleted):
+    it stands down and the save happens the old way, after the page is drawn."""
+
+
+class _FtHeadless:
+    """(12/3) Stand-in for `st` inside _ft_field_widgets / _ft_actions_editor when a Film Tagging block is saved in the Save
+    button's callback: every widget returns what the coach submitted (st.session_state) exactly as it would on the page, and
+    nothing is drawn. Anything it can't reproduce for certain raises _FtUnsure."""
+    class _Col:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def columns(self, spec, *a, **k):
+        return [self._Col() for _ in range(spec if isinstance(spec, int) else len(spec))]
+
+    def selectbox(self, label, options, index=0, key=None, **k):
+        opts = list(options)
+        v = st.session_state.get(key) if key else None
+        if v in opts:
+            return v
+        return opts[index] if opts and index is not None and 0 <= index < len(opts) else None
+
+    def text_input(self, label, value="", key=None, **k):
+        v = st.session_state.get(key) if key else None
+        return value if v is None else v
+
+    def data_editor(self, data, key=None, **k):
+        df = data.copy().astype(object)
+        stt = st.session_state.get(key) if key else None
+        if not stt:
+            return df
+        if not isinstance(stt, dict) or stt.get("deleted_rows"):
+            raise _FtUnsure("a table row was deleted")
+        for ri, ch in (stt.get("edited_rows") or {}).items():
+            ri = int(ri)
+            if ri < 0 or ri >= len(df):
+                raise _FtUnsure("an edit outside the table")
+            for c, v in (ch or {}).items():
+                if c not in df.columns:
+                    raise _FtUnsure(f"unknown column {c}")
+                df.iat[ri, df.columns.get_loc(c)] = v
+        add = [r for r in (stt.get("added_rows") or []) if isinstance(r, dict)]
+        if add:
+            df = pd.concat([df, pd.DataFrame([{c: r.get(c) for c in df.columns} for r in add], columns=df.columns)],
+                           ignore_index=True)
+        return df
+
+    def caption(self, *a, **k):
+        return None
+
+    warning = markdown = caption
+
+
+_FT_HEADLESS = _FtHeadless()
+
+
+def _ft_save_cb(d, kp, lo, hi, blk, nb, bk, bid):
+    """CONFIRMED CHANGE (requested 12/3, "Let's try #1 and #2"): the block is saved the moment Save is pressed. Streamlit runs
+    this before the page is drawn, so the save no longer waits for the whole block to be drawn again and then a second
+    refresh -- one refresh now shows "Saved" and the next 20. The form's answers are read from st.session_state by the same
+    two functions that draw them (with _FT_HEADLESS in place of st), into a COPY of the store that is kept only when the save
+    is on its way. Anything unexpected -> nothing is changed and the save happens the old way when the page is drawn."""
+    import copy
+    st.session_state.pop("_ft_cb_done", None)
+    try:
+        _cfg = _gh_cfg()
+        if not (_cfg[0] and _cfg[1]):
+            return                                         # no GitHub access: the old path offers the download
+        store = _pr_store(d.get("run"))
+        tmp = copy.deepcopy(store)
+        for pi in range(lo, hi):
+            _ft_field_widgets(d, pi, tmp, kp, ui=_FT_HEADLESS)
+            _ft_actions_editor(d, pi, tmp, kp, ui=_FT_HEADLESS)
+        out = _pr_payload(d, tmp, FT_GUEST_COACH, kp, part="titles", actions=True, only=set(range(lo, hi)))
+        fname = (f"play_review_{d.get('slug')}_{d.get('run')}_titles_{re.sub(r'[^A-Za-z0-9]+', '_', FT_GUEST_COACH).strip('_')}_"
+                 f"{pd.Timestamp.now(tz='UTC').strftime('%Y%m%d_%H%M%S')}.json")
+        import threading
+        _PR_JUST_SAVED[fname] = out
+        st.session_state.setdefault("_ft_bg_saves", []).append(fname)
+        threading.Thread(target=_pr_bg_save, args=(fname, out, _cfg), name=f"ft_save_{fname}", daemon=True).start()
+    except Exception as e:                                 # (incl. _FtUnsure) -- the old path saves it
+        st.session_state["_ft_cb_err"] = f"{type(e).__name__}: {e}"
+        return
+    store.clear()
+    store.update(tmp)
+    for k in [k for k in store if k.startswith(kp) and "_b_" not in k and "_act_" not in k]:
+        store.pop(k, None)                                 # (as _pr_commit does after a save; the Actions tables stay)
+    _n_none = len(out.get("skipped") or [])
+    st.session_state["_ft_flash"] = (f"Saved clips {lo + 1}\u2013{hi}."
+                                     + (f" {_n_none} had nothing on them (nothing to tag)." if _n_none else "")
+                                     + (f" Next {FT_SAVE_EVERY} below." if blk < nb - 1 else " That was the last group."))
+    if blk < nb - 1:
+        st.session_state[bk] = blk + 1
+    st.session_state["_ft_cb_done"] = bid
+
+
 def _ft_rerun():
     """Rerun only Film Tagging (it is a fragment) -- CONFIRMED CHANGE (requested 12/3, "Let's do 1-4" of the speed review): a
     pick or a save used to rerun every Analytics tab (18-20 s each on 12/3); now only this page reruns."""
@@ -8662,7 +8814,13 @@ def _ft_page():
     # (12/3) the list's values are the batches' slugs (shown with their label): the label changes as clips are saved
     # ("tag 66 of 204 left"), and a changing value would drop the coach back to "choose a game" after every save
     names = [str(d.get("slug")) for d in pkgs]
-    _lab_of = {str(d.get("slug")): label(d) for d in pkgs}
+    # CONFIRMED BUG (fixed 12/3, found re-timing the save on Franklin@Olivet): the list's TEXT must not change while a coach
+    # tags. Streamlit matches a picker's kept value against the options as they are shown, so when a save turned "tag 46 of 66
+    # left" into "tag 26 of 66 left", the next click anywhere on the page (the next block's Save included) found no match,
+    # dropped the coach back to "choose a game" and LOST that click -- the second block's save never happened. The picker now
+    # shows only the game and what kind of batch it is; how many are left is a caption under it.
+    _kind = lambda d: ("fix saved plays" if d.get("reopen") else "tag" if _is_tag(d) else "check Titles")
+    _lab_of = {str(d.get("slug")): f"{_pnt_game_label(d.get('game'))} \u2014 {_kind(d)}" for d in pkgs}
     # CONFIRMED CHANGE (requested 11/16: "it is kind of slow when you first click on the Film Tagging tab. Instead of
     # loading clips from a game right away, can you make it so you have to choose a game first"). The list starts on
     # "choose a game", so opening the tab draws nothing heavy -- no clip videos are fetched from the videos branch and no
@@ -8698,6 +8856,7 @@ def _ft_page():
             st.caption(f"\u2022 {label(_d_)}")
         return
     d = pkgs[names.index(pick)]
+    st.caption(label(d).split(" \u2014 ", 1)[-1].capitalize() + ".")
     _pr_show_save_history(d.get("game"), "titles")
     store = _pr_store(d.get("run"))
     kp = f"ft{d.get('slug')}"
@@ -8733,12 +8892,14 @@ def _ft_page():
         st.session_state.pop(_sit_key, None)
     _sit = "All"
     if len(_sit_opts) > 3:
+        # (12/3) no counts in the picker's text -- they change with every save and would reset the picker (see the Game
+        # list above); they are a caption under it instead
         _sit = st.selectbox("Situation", _sit_opts, key=_sit_key,
-                            format_func=lambda t: t if t in ("All", _SIT_PICK) else f"{t} ({_sit_n[t]})",
                             help="Tag only some of this game's clips. Half court / Transition / Offensive rebound / BLOB / SLOB "
                                  "come from what is already tagged, or the film itself where nothing is tagged yet (the "
                                  "BLOB / SLOB list is only as complete as the tagging); Clutch moments (last 5 min, margin 8 "
                                  "or less) and Leading / Trailing by 10+ come from the score and clock, so they are complete.")
+        st.caption("Clips left: " + " \u00b7 ".join(f"{t} {_sit_n[t]}" for t in _sit_opts[2:]))
     try:                                                   # (12/3) remember this game and situation in the address
         st.query_params.update({"page": "analytics", "atab": "film", "ftg": str(d.get("slug"))})
         if _sit == _SIT_PICK:
@@ -8827,13 +8988,16 @@ def _ft_page():
     # CONFIRMED CHANGE (requested 12/3, speed review item 4): only clip 1 is waited for. Clips 2-20 download in the background
     # (_ft_prefetch_next, 8 at a time) and each is drawn as soon as its file is in -- Streamlit sends the page as it is built,
     # so the coach is watching clip 1 while the rest arrive. Before, the page waited for all 20 videos.
-    _blk_paths = [os.path.join(d["_dir"], _all[i_]["clip"]) for i_ in range(_lo, _hi) if _all[i_].get("clip")]
+    _blk_paths = [os.path.join(d["_dir"], _all[i_]["clip"]) for i_ in range(_lo, _hi) if _all[i_].get("clip")
+                  and not (_all[i_].get("clip_kind") == "video" and _ft_direct_url(os.path.join(d["_dir"], _all[i_]["clip"])))]
     if _blk_paths:
         _clip_here(_blk_paths[0])
         _ft_prefetch_next(_blk_paths[1:], f"{d.get('slug')}_{d.get('run')}{_sit_sfx}{_hsfx}_{_blk}_cur")
     # this block is in hand; the next one downloads in the background while the coach tags this one
     _ft_prefetch_next([os.path.join(d["_dir"], _all[i_]["clip"]) for i_ in range(_hi, min(len(_all), _hi + FT_SAVE_EVERY))
-                       if _all[i_].get("clip")], f"{_bid}_next")
+                       if _all[i_].get("clip") and not (_all[i_].get("clip_kind") == "video"
+                                                        and _ft_direct_url(os.path.join(d["_dir"], _all[i_]["clip"])))],
+                      f"{_bid}_next")
     # the browser side: one clip shown at a time, a Previous / Next bar, Enter = next, space = play / pause, M = 2x, N = rewind
     try:
         import streamlit.components.v1 as _kv1
@@ -8842,7 +9006,8 @@ if(P.__ftBid!==BID){P.__ftBid=BID;P.__ftCur=0;P.__ftNeedScroll=true;}
 function boxes(){var o=[];for(var i=0;i<N;i++){var b=D.querySelector('.st-key-ftclip_'+i);if(b)o.push(b);}return o;}
 function saveBtn(){var bs=D.querySelectorAll('button');for(var i=0;i<bs.length;i++){if((bs[i].innerText||'').trim().indexOf('Save clips')===0)return bs[i];}return null;}
 function show(sc){var bx=boxes();if(!bx.length)return;if(P.__ftStopSpeed&&P.__ftSpdVid&&bx[P.__ftCur]&&!bx[P.__ftCur].contains(P.__ftSpdVid))P.__ftStopSpeed();P.__ftCur=Math.max(0,Math.min(P.__ftCur,bx.length-1));
-for(var i=0;i<bx.length;i++){bx[i].style.display=(i===P.__ftCur)?'':'none';if(i!==P.__ftCur){var v=bx[i].querySelector('video');if(v&&!v.paused)v.pause();}}
+for(var i=0;i<bx.length;i++){var _rv=bx[i].querySelector('video[data-ftrate]');if(_rv&&!_rv.dataset.rs){var _r=parseFloat(_rv.dataset.ftrate)||1;_rv.defaultPlaybackRate=_r;_rv.playbackRate=_r;_rv.dataset.rs='1';}
+bx[i].style.display=(i===P.__ftCur)?'':'none';if(i!==P.__ftCur){var v=bx[i].querySelector('video');if(v&&!v.paused)v.pause();}}
 var lab=D.getElementById('ftnav-lab');if(lab)lab.textContent='Clip '+(P.__ftCur+1)+' of '+bx.length;
 var nx=D.getElementById('ftnav-next');if(nx)nx.textContent=(P.__ftCur>=bx.length-1)?'Save these clips \u2714':'Next clip \u25b6';
 var pv=D.getElementById('ftnav-prev');if(pv)pv.disabled=(P.__ftCur===0);
@@ -8911,7 +9076,11 @@ var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInter
                     st.markdown(f"Automatic Title: `{pl['auto_title']}`")
                 if pl.get("film"):
                     st.caption(pl["film"])
-                if pl.get("clip") and _ft_clip_ready(os.path.join(d["_dir"], pl["clip"])):
+                _durl = (_ft_direct_url(os.path.join(d["_dir"], pl["clip"]))
+                         if pl.get("clip") and pl.get("clip_kind") == "video" else None)
+                if _durl:
+                    _ft_video_html(_durl, rate=FT_VIDEO_SPEED)
+                elif pl.get("clip") and _ft_clip_ready(os.path.join(d["_dir"], pl["clip"])):
                     if pl.get("clip_kind") == "video":
                         _pr_video(os.path.join(d["_dir"], pl["clip"]), rate=FT_VIDEO_SPEED)
                     else:
@@ -8939,7 +9108,8 @@ var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInter
                 _ft_field_widgets(d, pi, store, kp)
                 _ft_actions_editor(d, pi, store, kp)
         _go = st.form_submit_button(f"Save clips {_lo + 1}–{_hi}" + (f" and open the next {FT_SAVE_EVERY}" if _blk < _nb - 1 else ""),
-                                    type="primary", use_container_width=True)
+                                    type="primary", use_container_width=True, on_click=_ft_save_cb,
+                                    args=(d, kp, _lo, _hi, _blk, _nb, _bk, _bid))
     if _fill_pi:
         _run = d.get("run")
         _savedv = st.session_state.get(f"_ft_savedvals_{_run}") or {}
@@ -8993,6 +9163,9 @@ var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInter
                     _n_clr += 1
         st.session_state["_ft_flash"] = f"Cleared {_n_clr} automatic suggestion(s) on clip {_clr_pi[0] - _lo + 1} of these {FT_SAVE_EVERY}."
         _ft_rerun()
+    if _go and st.session_state.get("_ft_cb_done") == _bid:
+        st.session_state.pop("_ft_cb_done", None)          # saved in the button's callback (_ft_save_cb)
+        _go = False
     if _go:
         if _pr_commit(d, store, _coach, kp, "titles", _sfx, actions=True, only=set(range(_lo, _hi)), background=True):
             st.session_state["_ft_flash"] = (f"Saved clips {_lo + 1}\u2013{_hi}."

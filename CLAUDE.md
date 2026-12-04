@@ -3815,3 +3815,47 @@ streamlit_app.py (backup parser/Claude outputs/streamlit_app_before_savespeed_20
    Tracking, Title checks) still save in the foreground.
 4. Wording: "Next 20 below" (FT_SAVE_EVERY); the hidden line says saved-with-nothing clips are "nothing to tag".
 Not seen running yet -- re-time after the push (12/3 baseline above).
+
+
+## 2026-12-03 (evening) -- live save re-test, and a picker bug that lost the second block's save
+
+Re-timed on the live app after Corey pushed the save-speed changes (Franklin@Olivet, blank test saves approved by Corey):
+reload -> game list 3.6 s; pick game 1.0 s; pick All -> first clips playable ~5 s, all 20 at 6.7 s; each Next 15-50 ms.
+Save on clip 20: run starts 1.4 s, "Saved clips 1-20" at 4.2 s (was 5.6), next block drawn 8.6-13.3 s, playable 14.6 s,
+idle 15.2 s (was 13.9 / 15.1). The next-block wait did not shrink IN THIS TEST because the 20 clips were clicked through in
+~8 s, before the background download of the next block could finish; a coach spending minutes on a block gets them pre-loaded.
+
+**CONFIRMED BUG (introduced 12/3 with "tag X of Y left", fixed the same evening).** The second test (a block saved after
+waiting 80 s) went back to "choose a game" and did NOT save (still 9 saves; nothing reached the saves branch). Cause: the
+Game picker's TEXT changed after a save ("tag 46 of 66 left" -> "tag 26 of 66 left"), and the Situation picker's text
+carried counts ("Half court (12)") that also change with every save now that saved clips are hidden. Streamlit matches a
+picker's kept value against the options as shown, so the first click after a save found no match, reset the picker and
+dropped that click -- for a coach, the second block's Save button lost the whole block's answers. Making the list's values
+slugs (12/3) was not enough. Fix in streamlit_app.py: the Game picker shows only "<game> -- tag / check Titles / fix saved
+plays"; the count left is a caption under it; the Situation picker shows plain names with "Clips left: ..." as a caption.
+RULE: a selectbox's displayed text must not change between reruns while it holds a value -- put changing numbers in a caption.
+Backup: parser/Claude outputs/streamlit_app_before_stablelabels_20261203.py. Not seen live yet -- needs a push.
+
+
+## 2026-12-03 (night) -- Film Tagging: save in the button's callback (#1) and clips straight from GitHub (#2)
+
+Requested: "Let's try #1 and #2 and I'll have the coaches try it out." streamlit_app.py only.
+* **#2 clips from GitHub.** The repo is public, so `_ft_direct_url(path)` gives
+  `https://raw.githubusercontent.com/<repo>/<videos branch>/<data path>?v=<blob sha>` and `_ft_video_html` draws a plain
+  `<video preload="auto">` (st.markdown, unsafe HTML). The browser loads the clip itself (measured 0.9 s for a 1.3 MB clip);
+  the app no longer downloads, reads or holds Film Tagging videos, and skips `_clip_here` / `_ft_prefetch_next` for them.
+  `_vid_remote_list` now returns {path: sha} (the `?v=` keeps GitHub's 5-minute cache from serving a rebuilt clip stale).
+  `_gh_repo_public` (cached 1 h) must say public. Falls back to the old download + st.video when the repo is private, the
+  clip isn't on the branch, or `FT_DIRECT_VIDEO = False`. The page script sets the starting speed from `data-ftrate`.
+* **#1 save in the callback.** The Save button has `on_click=_ft_save_cb`: Streamlit runs it BEFORE drawing, so one refresh
+  shows "Saved" and the next 20 (it used to draw the old block again, save, then refresh a second time). The form's answers
+  are read by the same `_ft_field_widgets` / `_ft_actions_editor` (new `ui=` argument) with `_FT_HEADLESS` in place of `st`:
+  each widget returns st.session_state's submitted value exactly as the page would; tables get their edited / added rows
+  applied. Works on a COPY of the store, kept only once the background save is started. Anything it can't be sure of
+  (a deleted table row -> `_FtUnsure`, no GitHub secrets, any exception -> `st.session_state["_ft_cb_err"]`) changes
+  nothing and the old in-page save runs. `_ft_cb_done = <block id>` stops the page saving the same block twice.
+* Offline check (~/ftt/run.py on the Mac VM: the app exec'd against a stub streamlit, real Franklin batch): with no edits
+  the headless pass stores exactly what the page pass does; a picked option, a typed answer and an added Actions row all
+  reach the store and the payload; a deleted row makes it stand down.
+* NOT seen live yet: needs a push. Check that the <video> survives st.markdown, the save, and the next 20 timing.
+Backup: parser/Claude outputs/streamlit_app_before_savecb_directvideo_20261203.py.

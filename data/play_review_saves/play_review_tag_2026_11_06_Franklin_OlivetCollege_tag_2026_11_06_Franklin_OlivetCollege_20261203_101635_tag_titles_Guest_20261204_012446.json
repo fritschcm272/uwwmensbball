@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-06|Franklin@OlivetCollege",
+ "run": "20261203_101635_tag",
+ "coach": "Guest",
+ "saved": "2026-12-04T01:24:46+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-06|71|33 Alec Platipodis > Offensive Rebound > Short > Turnover",
+  "2026-11-06|72|11 Sean Shenker > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-11-06|75|4 Justin Harrington > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-06|78|13 Mike Okello > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-11-06|83|13 Mike Okello > Transition > Ballhandler > Turnover",
+  "2026-11-06|86|12 Porter Kretschman > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-06|91|13 Mike Okello > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-11-06|92|11 Sean Shenker > Offensive Rebound > Long > Run Offense",
+  "2026-11-06|100|3 Rohan Pearson > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-11-06|108|3 Sam Howard > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-06|112|21 Tommy WIlliams Jr. > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-11-06|113|11 Sean Shenker > Transition > Ballhandler > Turnover",
+  "2026-11-06|115|24 Ledger Gelfius > Offensive Rebound > Long > Scoring Attempt > Short to < 17' > Miss 2 Pts",
+  "2026-11-06|120|3 Rohan Pearson > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-06|122|0 Lebron Bennie-Powell > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 1 Pts",
+  "2026-11-06|125|23 Dylan Beverly > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-11-06|129|4 Justin Harrington > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-06|133|12 Porter Kretschman > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-11-06|135|21 Tommy WIlliams Jr. > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-06|143|0 Lebron Bennie-Powell > Transition > First Middle > To Basket > Foul"
+ ]
+}
