@@ -1,7 +1,7 @@
 {
  "game": "2026-11-30|HowardPayne@OlivetCollege",
  "slug": "tag_2026_11_30_HowardPayne_OlivetCollege",
- "run": "20261203_101635_tag",
+ "run": "20261203_201222_tag",
  "plays": [
   {
    "clip_key": "2026-11-30|1|50 Conner Schipper > Post-Up > Left Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 12 Porter Kretschman > Cut > Basket > Make 2 Pts",
@@ -36934,7 +36934,9 @@
    "1-2-1-1 Press",
    "1-2-2 Press",
    "2-2-1",
+   "2-2-1 Press",
    "5OUT",
+   "Diamond Press",
    "Full-court M2M Press",
    "None",
    "Press",
@@ -37054,6 +37056,7 @@
    "Justin Fisher",
    "Justin Harrington",
    "Justin McIllwain",
+   "Keegan Ladines",
    "Keenan Rahn",
    "Kelton Mcewen",
    "Khamari Accursio-Haris",
@@ -37061,6 +37064,7 @@
    "Kolden Vanlandingham",
    "Lamar Smith",
    "Landon Lee",
+   "Lijah Whitaker",
    "Logan Luxem",
    "Lucas Vogel",
    "Luke Bara",
@@ -37085,12 +37089,14 @@
    "Sam Howard",
    "Sam Leoni",
    "Sean Shenker",
+   "Sebestian Hill",
    "Semaj Roy",
    "Seth Bunders",
    "Seth Miron",
    "Silas Davis",
    "Talen Pearson",
    "Tre Davis",
+   "Tre Miller",
    "Tyson Helms",
    "Vinnie Adjahoungbeta",
    "Will Boser",
@@ -37139,5 +37145,5 @@
    "ZAVIER CASTILLO"
   ]
  },
- "built": "2026-12-03T11:20:31"
+ "built": "2026-12-03T21:35:33"
 }
