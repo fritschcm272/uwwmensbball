@@ -3865,3 +3865,7 @@ Backup: parser/Claude outputs/streamlit_app_before_savecb_directvideo_20261203.p
   2.5 s, first clip playable 2.6 s, all at 4.5 s (was 14.6 / 15.2 s for 20). The save reached the saves branch (02:02:45Z,
   10 saves). After the save, changing the Situation kept the game picked -- the lost-second-save bug is fixed.
   Wording fix after: "Next 20 below" now says how many really come next (it said 20 with 6 left).
+* 12/3 20:15 (requested: "Put this information on the bottom of that page"): the tagging scoreboard, the Motion-with-no-action
+  list and the "Skipped by a coach" / "Saved and waiting for the next parser run" lines now sit at the BOTTOM of Film Tagging
+  (`_ft_page_and_footer` -> `_ft_page(foot)` collects the two lines, `_ft_footer` draws them under a divider). The page opens
+  on the header, then the Game picker. Backup: parser/Claude outputs/streamlit_app_before_ftfooter_20261203.py.

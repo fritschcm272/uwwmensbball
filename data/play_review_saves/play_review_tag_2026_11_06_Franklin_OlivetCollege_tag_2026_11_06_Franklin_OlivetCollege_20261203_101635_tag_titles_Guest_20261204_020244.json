@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-06|Franklin@OlivetCollege",
+ "run": "20261203_101635_tag",
+ "coach": "Guest",
+ "saved": "2026-12-04T02:02:44+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-06|148|4 Alex Genuise > Offensive Rebound > Long > Run Offense",
+  "2026-11-06|151|23 Nathan Richardson > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-06|155|4 Justin Harrington > Offensive Rebound > Short > Run Offense",
+  "2026-11-06|159|23 Nathan Richardson > Offensive Rebound > Long > Scoring Attempt > Long/3pt > Miss 3 Pts",
+  "2026-11-06|161|21 Kayden Neiderquill > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-06|162|0 Lebron Bennie-Powell > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-06|166|3 Sam Howard > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-11-06|168|23 Nathan Richardson > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-11-06|170|23 Nathan Richardson > Transition > Turnover",
+  "2026-11-06|171|23 Dylan Beverly > Transition > First Middle > To Basket > Foul",
+  "2026-11-06|184|3 Rohan Pearson > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-06|187|50 Conner Schipper > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-06|194|3 Rohan Pearson > Transition > Ballhandler > Turnover",
+  "2026-11-06|195|23 Nathan Richardson > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 1 Pts",
+  "2026-11-06|217|3 Rohan Pearson > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-11-06|218|3 Sam Howard > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-11-06|219|4 Justin Harrington > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-06|220|50 Conner Schipper > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-06|222|11 Sean Shenker > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-11-06|225|3 Rohan Pearson > Transition > Left Wing > To Basket > Miss 2 Pts"
+ ]
+}

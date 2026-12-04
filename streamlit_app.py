@@ -8723,19 +8723,24 @@ def _ft_rerun():
 def render_film_tagging():
     """Analytics > Film Tagging, drawn as a fragment where Streamlit supports it (see _ft_rerun)."""
     if hasattr(st, "fragment"):
-        st.fragment(_ft_page)()
+        st.fragment(_ft_page_and_footer)()
     else:
-        _ft_page()
+        _ft_page_and_footer()
 
 
-def _ft_page():
-    """Analytics > Film Tagging (requested: coaches tag games in the app, not in Synergy's Title field). Every captured
-    clip with no tag yet, a batch per game (ours and the upcoming opponent's), in game order: watch the play, pick or type
-    each Title field, save. The parser uses the saved answers as the clip's tags in every play-call table, and they teach
-    the Tag model; the next batch for a game appears after the parser runs again."""
-    section_header("\U0001f3f7\ufe0f FILM TAGGING", "Tag each play here instead of in Synergy's Title field. Pick the automatic "
-                   "answer when it's right, another answer when it isn't. Saved tags go into every scouting table on the next "
-                   "parser run, and teach the automatic Title.")
+def _ft_page_and_footer():
+    """CONFIRMED CHANGE (requested 12/3: "Put this information on the bottom of that page"): the tagging scoreboard, the Motion
+    plays with no action, and the "skipped by a coach" / "saved and waiting for the parser" lines go UNDER the tagging, so the
+    game picker and the clips are the first thing on the page. _ft_page collects the two lines; they are drawn here, after it."""
+    foot = []
+    _ft_page(foot)
+    _ft_footer(foot)
+
+
+def _ft_footer(lines):
+    st.divider()
+    for ln in lines:
+        st.caption(ln)
     render_tag_model_scoreboard()
     # CONFIRMED CHANGE (requested: recommendation 4 -- the Motion plays already tagged with no action, to go back to)
     try:
@@ -8749,6 +8754,18 @@ def _ft_page():
             st.dataframe(_mna[_c].rename(columns={"game_date": "Date", "game_code": "Game", "clip_number": "Clip",
                                                   "period": "Half", "play_title": "Tag", "synergy_string": "Synergy"}),
                          hide_index=True, use_container_width=True)
+
+
+def _ft_page(_foot=None):
+    """Analytics > Film Tagging (requested: coaches tag games in the app, not in Synergy's Title field). Every captured
+    clip with no tag yet, a batch per game (ours and the upcoming opponent's), in game order: watch the play, pick or type
+    each Title field, save. The parser uses the saved answers as the clip's tags in every play-call table, and they teach
+    the Tag model; the next batch for a game appears after the parser runs again."""
+    section_header("\U0001f3f7\ufe0f FILM TAGGING", "Tag each play here instead of in Synergy's Title field. Pick the automatic "
+                   "answer when it's right, another answer when it isn't. Saved tags go into every scouting table on the next "
+                   "parser run, and teach the automatic Title.")
+    if _foot is None:                                      # (12/3) otherwise drawn at the bottom -- _ft_page_and_footer
+        _ft_footer([])
     _flash = st.session_state.pop("_ft_flash", None)
     if _flash:
         st.success(_flash)
@@ -8792,10 +8809,12 @@ def _ft_page():
         pkgs = [d for d in pkgs if str(d.get("game")) not in _skipped_games]
         waiting = [d for d in waiting if str(d.get("game")) not in _skipped_games]
         if _gone:
-            st.caption("Skipped by a coach (not tagged, and not coming back): " + "; ".join(_gone))
+            (_foot.append if _foot is not None else st.caption)(
+                "Skipped by a coach (not tagged, and not coming back): " + "; ".join(_gone))
     if waiting:
-        st.caption("Saved and waiting for the next parser run (it brings the next batch): "
-                   + "; ".join(sorted({_pnt_game_label(d.get("game")) for d in waiting})))
+        (_foot.append if _foot is not None else st.caption)(
+            "Saved and waiting for the next parser run (it brings the next batch): "
+            + "; ".join(sorted({_pnt_game_label(d.get("game")) for d in waiting})))
     if not pkgs:
         st.info("Nothing to tag right now. The parser's Play review cell builds a batch for every captured game that has plays "
                 "to tag; commit and push the data folder after it runs, then come back here.")

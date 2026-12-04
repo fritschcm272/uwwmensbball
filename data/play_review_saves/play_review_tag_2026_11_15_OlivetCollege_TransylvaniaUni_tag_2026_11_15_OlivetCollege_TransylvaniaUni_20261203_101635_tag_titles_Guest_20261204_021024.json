@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-15|OlivetCollege@TransylvaniaUni",
+ "run": "20261203_101635_tag",
+ "coach": "Guest",
+ "saved": "2026-12-04T02:10:24+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-15|147|12 Porter Kretschman > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-11-15|149|3 Sam Howard > Transition > First Middle > To Basket > Miss 2 Pts",
+  "2026-11-15|150|23 Hunter Barr > Transition > Right Wing > To Basket > Foul",
+  "2026-11-15|153|13 Mike Okello > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-11-15|157|11 Sean Shenker > Transition > Ballhandler > Turnover",
+  "2026-11-15|159|3 Sam Howard > Transition > Ballhandler > Dribble Jumper > Short to < 17' > Make 2 Pts",
+  "2026-11-15|163|3 Sam Howard > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-11-15|171|23 Hunter Barr > Offensive Rebound > Short > Run Offense",
+  "2026-11-15|174|23 Hunter Barr > Transition > Trailer > To Basket > Foul",
+  "2026-11-15|177|5 Jaxon Smith > Offensive Rebound > Short > Run Offense",
+  "2026-11-15|181|15 Sam Stone > Offensive Rebound > Short > Turnover",
+  "2026-11-15|185|13 Mike Okello > Transition > Ballhandler > To Basket > Turnover",
+  "2026-11-15|191|11 Sean Shenker > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-11-15|196|11 Sean Shenker > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-11-15|198|4 Alex Genuise > Transition > First Middle > To Basket > Miss 2 Pts",
+  "2026-11-15|199|1 Drew Marshall > Transition > Ballhandler > Foul",
+  "2026-11-15|204|35 Nate Coen > Offensive Rebound > Short > Run Offense",
+  "2026-11-15|206|4 Alex Genuise > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-15|213|3 Sam Howard > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-15|216|2 Luke Idlett > Transition > Ballhandler > Foul"
+ ]
+}

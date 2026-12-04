@@ -1,7 +1,7 @@
 {
  "game": "2026-11-15|OlivetCollege@TransylvaniaUni",
  "slug": "tag_2026_11_15_OlivetCollege_TransylvaniaUni",
- "run": "20261203_101635_tag",
+ "run": "20261203_201222_tag",
  "plays": [
   {
    "clip_key": "2026-11-15|2|1 Drew Marshall > Offensive Rebound > Short > Run Offense",
@@ -9637,7 +9637,9 @@
    "1-2-1-1 Press",
    "1-2-2 Press",
    "2-2-1",
+   "2-2-1 Press",
    "5OUT",
+   "Diamond Press",
    "Full-court M2M Press",
    "None",
    "Press",
@@ -9757,6 +9759,7 @@
    "Justin Fisher",
    "Justin Harrington",
    "Justin McIllwain",
+   "Keegan Ladines",
    "Keenan Rahn",
    "Kelton Mcewen",
    "Khamari Accursio-Haris",
@@ -9764,6 +9767,7 @@
    "Kolden Vanlandingham",
    "Lamar Smith",
    "Landon Lee",
+   "Lijah Whitaker",
    "Logan Luxem",
    "Lucas Vogel",
    "Luke Bara",
@@ -9788,12 +9792,14 @@
    "Sam Howard",
    "Sam Leoni",
    "Sean Shenker",
+   "Sebestian Hill",
    "Semaj Roy",
    "Seth Bunders",
    "Seth Miron",
    "Silas Davis",
    "Talen Pearson",
    "Tre Davis",
+   "Tre Miller",
    "Tyson Helms",
    "Vinnie Adjahoungbeta",
    "Will Boser",
@@ -9842,5 +9848,5 @@
    "ZAVIER CASTILLO"
   ]
  },
- "built": "2026-12-03T10:17:10"
+ "built": "2026-12-03T20:12:50"
 }
