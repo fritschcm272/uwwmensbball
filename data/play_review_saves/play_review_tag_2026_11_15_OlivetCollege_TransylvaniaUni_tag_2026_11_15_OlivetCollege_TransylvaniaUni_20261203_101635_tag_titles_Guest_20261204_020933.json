@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-15|OlivetCollege@TransylvaniaUni",
+ "run": "20261203_101635_tag",
+ "coach": "Guest",
+ "saved": "2026-12-04T02:09:33+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-15|2|1 Drew Marshall > Offensive Rebound > Short > Run Offense",
+  "2026-11-15|4|23 Nathan Richardson > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-15|6|0 Brandon Rowe > Offensive Rebound > Long > Run Offense",
+  "2026-11-15|8|23 Hunter Barr > Offensive Rebound > Short > Turnover",
+  "2026-11-15|9|23 Nathan Richardson > Transition > First Middle > To Basket > Miss 2 Pts",
+  "2026-11-15|20|11 Sean Shenker > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-15|27|40 Lee Hardy > Transition > Trailer > To Basket > Make 2 Pts",
+  "2026-11-15|29|23 Nathan Richardson > Transition > Ballhandler > Turnover",
+  "2026-11-15|31|3 Sam Howard > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-15|32|4 Alex Genuise > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-11-15|36|4 Alex Genuise > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-15|37|50 Conner Schipper > Offensive Rebound > Short > Run Offense",
+  "2026-11-15|39|3 Sam Howard > Offensive Rebound > Long > Scoring Attempt > Long/3pt > Make 3 Pts",
+  "2026-11-15|42|1 Drew Marshall > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-15|45|11 Sean Shenker > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-15|47|3 Sam Howard > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-15|53|23 Nathan Richardson > Transition > Right Wing > To Basket > Foul",
+  "2026-11-15|59|23 Nathan Richardson > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-11-15|65|5 Jaxon Smith > Offensive Rebound > Long > Turnover",
+  "2026-11-15|66|11 Sean Shenker > Transition > Right Wing > To Basket > Miss 2 Pts"
+ ]
+}
