@@ -8876,7 +8876,6 @@ def _ft_page(_foot=None):
             st.caption(f"\u2022 {label(_d_)}")
         return
     d = pkgs[names.index(pick)]
-    st.caption(label(d).split(" \u2014 ", 1)[-1].capitalize() + ".")
     _pr_show_save_history(d.get("game"), "titles")
     store = _pr_store(d.get("run"))
     kp = f"ft{d.get('slug')}"
@@ -8896,6 +8895,27 @@ def _ft_page(_foot=None):
             kp = kp + _hsfx
             st.caption(f"{_hid_n} clip(s) of this game already saved are hidden (tagged, skipped, or saved with nothing on "
                        f"them = nothing to tag). The tagged ones count in every table after the next parser run.")
+    # CONFIRMED CHANGE (requested: "Can we add a 'Skip this full game' option for coaches?"). Coaches don't want to tag
+    # every game. This skips the WHOLE game in one go -- same meaning as ticking "Skip this clip" on every clip of it:
+    # nothing is tagged, nothing of it reaches the play-call tables, and it never comes back.
+    with st.expander("Skip this whole game"):
+        st.caption(f"Leaves {_pnt_game_label(d.get('game'))} out of Film Tagging for good: {len(d.get('plays', []))} "
+                   f"clip(s) here, and any later batch of the same game. Nothing about the game is tagged -- it is simply "
+                   f"never offered again. It comes back only when it is named in the parser's PLAY_TAG_UNSKIP setting.")
+        _sg_sure = st.checkbox("Yes -- skip this whole game", key=f"ftskipg_ck_{d.get('slug')}")
+        if st.button("Skip this game", key=f"ftskipg_go_{d.get('slug')}", disabled=not _sg_sure,
+                     type="secondary"):
+            _ok, _msg, _fn, _out = _ft_skip_game_save(d, FT_GUEST_COACH, on=True)
+            if _ok:
+                st.session_state["_ft_flash"] = (f"{_pnt_game_label(d.get('game'))} is skipped ({_msg}). It leaves the list "
+                                                 f"now; the parser takes its batch out of the app when it next runs.")
+                _ft_rerun()
+            else:
+                st.warning(f"Couldn't save to GitHub ({_msg}). Download the file and put it in the repo's "
+                           f"data/play_review_saves folder.")
+                st.download_button("Download", json.dumps(_out, indent=1), file_name=_fn, mime="application/json",
+                                   key=f"ftskipg_dl_{d.get('slug')}")
+    # (12/3: "Skip this whole game" now comes BEFORE the Situation, as requested.)
     # (requested 11/30) the Situation dropdown: tag only some of the game's clips. The batch is narrowed to those clips
     # BEFORE anything else is drawn, so the groups of 20, the saved checks, Save and Fill-forward all work on the narrowed
     # list unchanged; the widget keys carry the situation so answers typed under one choice never land on another.
@@ -8951,26 +8971,6 @@ def _ft_page(_foot=None):
                 str(d.get("_dir", "")).replace(os.sep, "/") else
                 "Each field starts on the coach's answer (\u2713 = the automatic answer). ")
                + "Change only what's wrong; set a field to -- if you can't tell. Saving accepts the rest as they are.")
-    # CONFIRMED CHANGE (requested: "Can we add a 'Skip this full game' option for coaches?"). Coaches don't want to tag
-    # every game. This skips the WHOLE game in one go -- same meaning as ticking "Skip this clip" on every clip of it:
-    # nothing is tagged, nothing of it reaches the play-call tables, and it never comes back.
-    with st.expander("Skip this whole game"):
-        st.caption(f"Leaves {_pnt_game_label(d.get('game'))} out of Film Tagging for good: {len(d_full.get('plays', []))} "
-                   f"clip(s) here, and any later batch of the same game. Nothing about the game is tagged -- it is simply "
-                   f"never offered again. It comes back only when it is named in the parser's PLAY_TAG_UNSKIP setting.")
-        _sg_sure = st.checkbox("Yes -- skip this whole game", key=f"ftskipg_ck_{d.get('slug')}")
-        if st.button("Skip this game", key=f"ftskipg_go_{d.get('slug')}", disabled=not _sg_sure,
-                     type="secondary"):
-            _ok, _msg, _fn, _out = _ft_skip_game_save(d, FT_GUEST_COACH, on=True)
-            if _ok:
-                st.session_state["_ft_flash"] = (f"{_pnt_game_label(d.get('game'))} is skipped ({_msg}). It leaves the list "
-                                                 f"now; the parser takes its batch out of the app when it next runs.")
-                _ft_rerun()
-            else:
-                st.warning(f"Couldn't save to GitHub ({_msg}). Download the file and put it in the repo's "
-                           f"data/play_review_saves folder.")
-                st.download_button("Download", json.dumps(_out, indent=1), file_name=_fn, mime="application/json",
-                                   key=f"ftskipg_dl_{d.get('slug')}")
     _sfx = f"_ft_{d.get('slug')}{_sit_sfx}"
     # ---- ONE clip at a time, 10 clips loaded at once --------------------------------------------------------------------
     # CONFIRMED CHANGE (requested: one clip at a time with Next / Previous buttons, Enter = next, space = play, "I only want to

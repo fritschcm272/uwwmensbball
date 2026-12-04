@@ -3869,3 +3869,6 @@ Backup: parser/Claude outputs/streamlit_app_before_savecb_directvideo_20261203.p
   list and the "Skipped by a coach" / "Saved and waiting for the next parser run" lines now sit at the BOTTOM of Film Tagging
   (`_ft_page_and_footer` -> `_ft_page(foot)` collects the two lines, `_ft_footer` draws them under a divider). The page opens
   on the header, then the Game picker. Backup: parser/Claude outputs/streamlit_app_before_ftfooter_20261203.py.
+* 12/3 20:25 (requested): once a game is picked there is no "Tag N of M play(s) left" line (the list before picking still
+  shows the counts), and "Skip this whole game" now sits ABOVE the Situation picker. Backup:
+  parser/Claude outputs/streamlit_app_before_skipmove_20261203.py.
