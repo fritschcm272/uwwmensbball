@@ -1,0 +1,17 @@
+{
+ "game": "2026-11-06|Franklin@OlivetCollege",
+ "run": "20261203_101635_tag",
+ "coach": "Guest",
+ "saved": "2026-12-04T02:09:02+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-06|229|21 Tommy WIlliams Jr. > Offensive Rebound > Short > Run Offense",
+  "2026-11-06|233|25 Kaden Temple > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-06|234|7 Jace Birney > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-06|235|7 Jace Birney > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-06|236|10 Jamahr Motley > Transition > Ballhandler > Turnover",
+  "2026-11-06|237|21 Tommy WIlliams Jr. > Transition > Ballhandler > To Basket > Make 2 Pts"
+ ]
+}
