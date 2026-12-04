@@ -1479,7 +1479,7 @@ def _pl_decode_all(clips, roster_names):
                 out.loc[u, c] = None
             out.loc[u, "decode_quality"] = "Untagged"
             out.loc[u, "decode_note"] = "no Title yet -- clip captured from the film; tag it in the app's Play review"
-    return _pl_apply_app_tags(out)
+    return _pl_split_press_into(_pl_apply_app_tags(out))
 
 
 # ---- Tags typed in the app (Play review / Film Tagging) are the clip's tags ----------------------------------------------
@@ -1687,6 +1687,72 @@ def _pl_unskip_match(r):
         elif q.lower() in gc.lower():
             return True
     return False
+
+
+# CONFIRMED CHANGE (requested 12/3: "It is breaking apart currently '2-2-1 Press Into 2-3 Zone' and '2-3 Zone'. The first part
+# of that is the press that the team ran and the second part is the half-court defense that they ran"). A defense tagged
+# "<press> into <half-court defense>" (typed in a Title or picked / typed in Film Tagging's Defense list) is TWO answers: the
+# press is the clip's press (defense_press = True, defense_press_formation = "2-2-1 Press"), the half-court defense is its
+# defense ("2-3" -> "2-3 Zone", "Man" -> "Man-to-Man"). So "2-2-1 Press Into 2-3" counts as 2-3 Zone in every base-defense
+# number, and as a 2-2-1 press in every press number. The words as tagged are kept in `defense_as_tagged`.
+_PL_INTO_RX = re.compile(r"^\s*(.+?)\s+(?:into|in to|->|=>|>)\s+(.+?)\s*$", re.I)
+
+
+def _pl_half_court_name(v, known):
+    """'2-3' / '2-3 zone' / 'man' / 'M2M' -> the spelling the data already uses ('2-3 Zone', 'Man-to-Man')."""
+    t = re.sub(r"\s+", " ", str(v)).strip()
+    low = t.lower()
+    if re.fullmatch(r"(m2m|man|man to man|man-to-man|mtm)", low):
+        t = "Man-to-Man"
+    else:
+        m = re.fullmatch(r"(\d)\s*-\s*(\d)(?:\s*-\s*(\d))?(?:\s*zone)?", low)
+        if m:
+            t = "-".join(g for g in m.groups() if g) + " Zone"
+    k = re.sub(r"[^a-z0-9]+", "", t.lower())
+    return known.get(k, t)
+
+
+def _pl_split_press_into(df):
+    if df is None or df.empty or "defense_type" not in df.columns:
+        return df
+    src = df["defense_formation"] if "defense_formation" in df.columns else df["defense_type"]
+    hit = src.astype(str).str.contains(r"\b(?:into|in to)\b|->|=>", case=False, regex=True, na=False)
+    if not hit.any():
+        return df
+    df = df.copy()
+    for c in ("defense_as_tagged", "defense_press_formation"):
+        if c not in df.columns:
+            df[c] = None
+    known = {}
+    for v in pd.concat([df["defense_type"], src]).dropna().astype(str):
+        if not _PL_INTO_RX.match(v):
+            known.setdefault(re.sub(r"[^a-z0-9]+", "", v.lower()), v)
+    n = 0
+    for i in df.index[hit]:
+        raw = str(src.at[i])
+        m = _PL_INTO_RX.match(raw)
+        if not m:
+            continue
+        press, half = m.group(1).strip(), _pl_half_court_name(m.group(2), known)
+        if not re.search(r"\b(press|trap|run\s*&?\s*jump)\b", press, re.I):
+            press = press + " Press"
+        press = re.sub(r"\bpress\b", "Press", press, flags=re.I)
+        df.at[i, "defense_as_tagged"] = raw
+        df.at[i, "defense_type"] = half
+        if "defense_formation" in df.columns:
+            df.at[i, "defense_formation"] = half
+        df.at[i, "defense_press"] = True
+        _pf = df.at[i, "defense_press_formation"]
+        if not (isinstance(_pf, str) and _pf.strip() and _pf.lower() != "nan"):
+            df.at[i, "defense_press_formation"] = press
+        n += 1
+    if n:
+        print(f"  Press into a half-court defense: {n} clip(s) split into the press and the defense -- e.g. "
+              + ", ".join(f"'{a}' -> {b} + {c}" for a, b, c in
+                          df.loc[hit, ["defense_as_tagged", "defense_type", "defense_press_formation"]]
+                          .dropna().drop_duplicates("defense_as_tagged").head(4).itertuples(index=False, name=None)),
+              flush=True)
+    return df
 
 
 def _pl_apply_app_tags(out):
@@ -3769,6 +3835,8 @@ PLAY_CALL_COLS = [
     "exhibition",
     # (12/2) Play Call Subcategory -- "Twins" + "Left", "Ram" + "15" -- from Film Tagging or play_call_remap.csv
     "play_call_sub",
+    # (12/3) a "<press> into <defense>" tag as it was written, before 47 split it into the press and the defense
+    "defense_as_tagged",
 ]
 _pl_frames = []
 for _f in (_pl_uww, _pl_opp, _pl_other):

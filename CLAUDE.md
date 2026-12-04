@@ -3786,3 +3786,32 @@ saved, still listed as "tag 204"). Now `_ft_page` drops saved and skipped clips 
 (a label that changes on every save would reset the pick). Every key on the page carries the hidden count (`_hsfx` in kp,
 the group-of-20 key, the clip script's id; `_ft_seed_from_saves` seeds per view), so when a save hides more clips and the
 list shortens, nothing typed for one clip can land on another -- the page starts fresh on what is left.
+
+**"<press> into <defense>" is two tags (12/3, requested: "It is breaking apart currently '2-2-1 Press Into 2-3 Zone' and
+'2-3 Zone'. The first part of that is the press that the team ran and the second part is the half-court defense").** 47
+`_pl_split_press_into` (end of `_pl_decode_all`, so before the faced/played split, the play-by-play attach and every table)
+turns a defense tagged "2-2-1 Press Into 2-3" / "2-2-1 into 2-3" / "2-2-1 Press Into Man" / "Diamond into 2-3" (also "->")
+into defense_type = the half-court defense in the data's own spelling ("2-3" -> "2-3 Zone", "Man" -> "Man-to-Man") and
+defense_press = True with defense_press_formation = the press ("2-2-1 Press"; " Press" is added when the words don't say
+press / trap / run & jump; a press formation already tagged wins). The words as tagged stay in `defense_as_tagged`
+(PLAY_CALL_COLS). Olivet on the 12/2 data: 43 clips moved from "2-2-1 Press Into 2-3" to 2-3 Zone + 2-2-1 Press.
+
+**Keys rebuilt right before the brief (12/3 bug: the Base Defense card said 99% after the press-into fix, a key still said
+84%).** 83 runs before 86 / 86b, which write uww_opp_defense, uww_ball_screen_coverage, uww_late_game_foul_list and
+uww_two_for_one_attack -- so keys built from those always used the PREVIOUS run's tables. 87 now re-runs 83 first
+(`KTV_REBUILD_BEFORE_BRIEF`, default True). Rule for new keys: a table 83 reads must be written before 87, and if it is
+written after 83 this rebuild is what keeps the key current.
+
+**Film Tagging save speed (12/3; measured on the live app: save -> next 20 ready in 13.9 s; Corey: "Yes, do all of those").**
+streamlit_app.py (backup parser/Claude outputs/streamlit_app_before_savespeed_20261203.py):
+1. A save goes into `_PR_JUST_SAVED` (in memory, every session) instead of clearing the saves list and fetching it again;
+   `_pr_save_docs` merges it until the branch listing (2-minute cache) has the file. The deployed save files are read once
+   per set of files (`_pr_local_save_docs`, keyed by names/times/sizes), not three times a page.
+2. `load_table` caches a CSV until the FILE changes (path + mtime + size, `_load_table_file`) instead of 60 seconds -- the
+   28 MB uww_play_calls was re-parsed on almost every save.
+3. Film Tagging's save (`_pr_commit(..., background=True)`) counts at once and the GitHub write finishes on a thread
+   (`_pr_bg_save`, cfg passed in -- no Streamlit calls off the page thread). A failure takes the save back out (its clips
+   return) and `_ft_bg_failures` shows it at the top of Film Tagging with Try again / Download. Other saves (Player Number
+   Tracking, Title checks) still save in the foreground.
+4. Wording: "Next 20 below" (FT_SAVE_EVERY); the hidden line says saved-with-nothing clips are "nothing to tag".
+Not seen running yet -- re-time after the push (12/3 baseline above).

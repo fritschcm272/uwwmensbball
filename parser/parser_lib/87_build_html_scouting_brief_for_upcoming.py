@@ -19,6 +19,17 @@
 # -- a coach should never have to wonder whether data was missing or the brief was broken.
 import html as _sb_html
 
+# CONFIRMED BUG (fixed 12/3: the Base Defense card read "99% of the time" after the press-into fix, but a key still said
+# "Olivet plays 2-3 Zone 84% of the time" -- "it's still wrong in other places"). Section 83 builds the Keys to Victory BEFORE
+# sections 86 / 86b write four of the tables it reads (uww_opp_defense, uww_ball_screen_coverage, uww_late_game_foul_list,
+# uww_two_for_one_attack), so every key built from them used the PREVIOUS run's copy. The keys are rebuilt here, once those
+# tables are this run's, so the brief and the app read keys made from the same numbers as every card.
+# KTV_REBUILD_BEFORE_BRIEF = False skips it.
+if globals().get("KTV_REBUILD_BEFORE_BRIEF", True) and callable(globals().get("run_section")):
+    print("  Keys to Victory: rebuilt now that this run's defense, ball-screen, late-game and two-for-one tables are written",
+          flush=True)
+    run_section("83_assemble_every_key_to_victory_into_one")
+
 _SB_OUT_DIR = os.path.join(APP_DATA_DIR, "scouting_briefs")
 
 # ---- THE BOTTOM LINE: when a conditional sentence is printed ------------------------------------------

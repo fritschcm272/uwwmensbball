@@ -85,9 +85,25 @@ def _discover_available_seasons() -> dict:
     return seasons
 
 
-@st.cache_data(ttl=60)
 def load_table(name: str, season: str = None) -> pd.DataFrame:
-    """Loads a parser-exported CSV, cached for up to 60 seconds. A short TTL instead of the default
+    """CONFIRMED CHANGE (requested 12/3, Film Tagging save timing: "Yes, do all of those"). A table is now kept in memory until
+    its FILE changes (path + modification time + size), not for 60 seconds: the 28 MB uww_play_calls was parsed again on
+    almost every Film Tagging save. A new parser push still shows at once -- the file's time and size change with it."""
+    if season:
+        data_dir = _discover_available_seasons().get(season, DATA_DIR)
+    else:
+        data_dir = DATA_DIR
+    path = os.path.join(data_dir, f"{name}.csv")
+    try:
+        _st_ = os.stat(path)
+    except OSError:
+        return pd.DataFrame()
+    return _load_table_file(name, season, path, _st_.st_mtime, _st_.st_size)
+
+
+@st.cache_data(show_spinner=False, max_entries=400)
+def _load_table_file(name: str, season, path, mtime, size) -> pd.DataFrame:
+    """Loads a parser-exported CSV (see load_table: cached by the file's time and size). A short TTL instead of the default
     no-expiry cache: with no TTL, a re-run of the parser (new CSVs on disk) has NO EFFECT on an
     already-running Streamlit process until it's manually restarted -- st.cache_data has no idea the
     underlying file changed, since it's keyed only on this function's arguments, not the file's own
@@ -6831,14 +6847,42 @@ def _pr_payload(d, store, coach, kp, part=None, actions=False, only=None):
     return out
 
 
-def _pr_commit(d, store, coach, kp, part, key_suffix, actions=False, only=None):
+def _pr_bg_save(fname, out, cfg):
+    """(12/3) the GitHub write of a Film Tagging save, on its own thread. On failure the save leaves the in-memory list (its
+    clips come back) and is kept in _PR_SAVE_FAILED, where the Film Tagging page shows it with Try again / Download."""
+    try:
+        ok, msg = _pr_github_save(fname, out, cfg=cfg)
+    except Exception as e:
+        ok, msg = False, f"{type(e).__name__}: {e}"
+    if not ok:
+        _PR_JUST_SAVED.pop(fname, None)
+        _PR_SAVE_FAILED[fname] = (out, msg)
+
+
+def _pr_commit(d, store, coach, kp, part, key_suffix, actions=False, only=None, background=False):
     """Save one part of the review to GitHub (or offer the file). only = the plays (their positions) to save -- Film
-    Tagging saves a page at a time. -> True when it saved to GitHub."""
+    Tagging saves a page at a time. -> True when it saved to GitHub. background=True (Film Tagging, 12/3): the save counts
+    at once and the GitHub write finishes on its own thread; a failure is shown on the next page (see _ft_bg_failures)."""
     what = "Title checks" if part == "titles" else "player checks"
     out = _pr_payload(d, store, coach, kp, part=part, actions=actions, only=only)
     fname = (f"play_review_{d.get('slug')}_{d.get('run')}_{part}_{re.sub(r'[^A-Za-z0-9]+', '_', coach.strip()).strip('_')}_"
              f"{pd.Timestamp.now(tz='UTC').strftime('%Y%m%d_%H%M%S')}.json")
-    ok, msg = _pr_github_save(fname, out)
+    if background:
+        _cfg = _gh_cfg()
+        if _cfg[0] and _cfg[1]:
+            _PR_JUST_SAVED[fname] = out
+            st.session_state.setdefault("_ft_bg_saves", []).append(fname)
+            try:
+                import threading
+                threading.Thread(target=_pr_bg_save, args=(fname, out, _cfg), name=f"ft_save_{fname}", daemon=True).start()
+                ok, msg = True, "sending to GitHub in the background"
+            except Exception:
+                _PR_JUST_SAVED.pop(fname, None)
+                ok, msg = _pr_github_save(fname, out)
+        else:
+            ok, msg = _pr_github_save(fname, out)
+    else:
+        ok, msg = _pr_github_save(fname, out)
     n = len(out.get("answers", [])) if part == "titles" else len(out.get("checks", []))
     _n_none = len(out.get("skipped") or [])                # clips saved with nothing on them (see _pr_payload)
     if ok:
@@ -6854,10 +6898,7 @@ def _pr_commit(d, store, coach, kp, part, key_suffix, actions=False, only=None):
         # automatic answers under the coach's edits (and his next save would send the defaults)
         for k in [k for k in _st if k.startswith(kp) and (("_b_" in k) == (part == "players")) and "_act_" not in k]:
             _st.pop(k, None)
-        try:
-            _pr_remote_save_docs.clear()                 # the next page load sees this save (form reload, history)
-        except Exception:
-            pass
+        # (12/3) no re-fetch of every save: _pr_github_save / the background save put this one in _PR_JUST_SAVED
         return True
     st.warning(f"Couldn't save to GitHub ({msg}). Download the file instead and put it in the repo's data/play_review_saves folder.")
     st.download_button("Download", json.dumps(out, indent=1), file_name=fname, mime="application/json",
@@ -6981,24 +7022,54 @@ def _pr_remote_save_docs(token, repo, sb, folder, skip=()):
 _pr_remote_save_docs.clear = _pr_remote_save_list.clear
 
 
-def _pr_save_docs():
-    """Every saved review, as a list of documents: the files in data/play_review_saves (the deployed copy of the repo) PLUS the
-    ones on the saves branch that the deployed copy doesn't have yet. Same file name = same save (counted once)."""
-    docs, seen = [], set()
-    for f in glob.glob(os.path.join(DATA_DIR, "play_review_saves", "*.json")):
+# CONFIRMED CHANGE (requested 12/3, Film Tagging save timing): a save made in this app is put straight into this in-memory list
+# (every session of the app sees it), instead of throwing away the list of saves and fetching it again from GitHub. Once the
+# branch listing has the file (it refreshes every 2 minutes) the listing's copy is used and this one is ignored.
+_PR_JUST_SAVED = {}          # file name -> the saved document
+_PR_SAVE_FAILED = {}         # file name -> (document, GitHub's message) for a background save that didn't go through
+
+
+@st.cache_data(show_spinner=False, max_entries=4)
+def _pr_local_save_docs(sig):
+    """The deployed data/play_review_saves files -> [(file name, document)], read once per set of files (sig = names, times,
+    sizes) instead of on every call (Film Tagging called this three times a page)."""
+    out = []
+    for name, _mt, _sz in sig:
         try:
-            with open(f, encoding="utf-8") as fh:
-                docs.append(json.load(fh))
-            seen.add(os.path.basename(f))
+            with open(os.path.join(DATA_DIR, "play_review_saves", name), encoding="utf-8") as fh:
+                out.append((name, json.load(fh)))
         except Exception:
             continue
+    return out
+
+
+def _pr_save_docs():
+    """Every saved review, as a list of documents: the files in data/play_review_saves (the deployed copy of the repo) PLUS the
+    ones on the saves branch that the deployed copy doesn't have yet PLUS saves made in this app since (_PR_JUST_SAVED). Same
+    file name = same save (counted once)."""
+    docs, seen = [], set()
+    _sig = []
+    for f in glob.glob(os.path.join(DATA_DIR, "play_review_saves", "*.json")):
+        try:
+            _s = os.stat(f)
+            _sig.append((os.path.basename(f), _s.st_mtime, _s.st_size))
+        except OSError:
+            continue
+    for name, d in _pr_local_save_docs(tuple(sorted(_sig))):
+        docs.append(d)
+        seen.add(name)
     try:
         token, repo, _br, sb, folder = _gh_cfg()
         for name, d in _pr_remote_save_docs(token, repo, sb, folder, skip=seen).items():
             if name not in seen and isinstance(d, dict):
                 docs.append(d)
+                seen.add(name)
     except Exception:
         pass
+    for name, d in list(_PR_JUST_SAVED.items()):
+        if name not in seen:
+            docs.append(d)
+            seen.add(name)
     return docs
 
 
@@ -8461,6 +8532,32 @@ def _ft_skipped_clip_keys(d, docs=None):
     return {k for k, on in state.items() if on}
 
 
+def _ft_bg_failures():
+    """(12/3) A Film Tagging save whose background GitHub write failed: said plainly, with Try again and Download. Its clips
+    are back in the list until it goes through."""
+    for fname in list(st.session_state.get("_ft_bg_saves", [])):
+        if fname in _PR_SAVE_FAILED:
+            out, msg = _PR_SAVE_FAILED[fname]
+            st.error(f"A save didn't reach GitHub ({msg}). Its clips are back in the list -- try again, or download the file and "
+                     "put it in the repo's data/play_review_saves folder.")
+            c1, c2 = st.columns(2)
+            if c1.button("Try again", key=f"ftbg_retry_{fname}"):
+                ok, m2 = _pr_github_save(fname, out)
+                if ok:
+                    _PR_SAVE_FAILED.pop(fname, None)
+                    st.session_state["_ft_bg_saves"].remove(fname)
+                    st.session_state["_ft_flash"] = "Saved."
+                    _ft_rerun()
+                else:
+                    st.warning(f"Still couldn't save ({m2}).")
+            c2.download_button("Download", json.dumps(out, indent=1), file_name=fname, mime="application/json",
+                               key=f"ftbg_dl_{fname}")
+        elif fname in _PR_JUST_SAVED and fname not in _PR_SAVE_FAILED:
+            pass                                          # still going, or done
+        else:
+            st.session_state["_ft_bg_saves"].remove(fname)
+
+
 def _ft_rerun():
     """Rerun only Film Tagging (it is a fragment) -- CONFIRMED CHANGE (requested 12/3, "Let's do 1-4" of the speed review): a
     pick or a save used to rerun every Analytics tab (18-20 s each on 12/3); now only this page reruns."""
@@ -8502,6 +8599,7 @@ def _ft_page():
     _flash = st.session_state.pop("_ft_flash", None)
     if _flash:
         st.success(_flash)
+    _ft_bg_failures()
     # CONFIRMED CHANGE (requested: tagging ONLY here, and only games that have plays to tag right now). Two kinds of batch:
     #   * "Tag" -- untagged clips, a batch per game (Film Tagging queue)
     #   * "Title check" -- the Title part of a game's Play review (every game, ours too -- Previous Games no longer shows it),
@@ -8617,8 +8715,8 @@ def _ft_page():
             d = {**d, "plays": _keep_p}
             _hsfx = f"_h{_hid_n}"
             kp = kp + _hsfx
-            st.caption(f"{_hid_n} clip(s) of this game already saved are hidden. Their tags count in every table after the "
-                       f"next parser run.")
+            st.caption(f"{_hid_n} clip(s) of this game already saved are hidden (tagged, skipped, or saved with nothing on "
+                       f"them = nothing to tag). The tagged ones count in every table after the next parser run.")
     # (requested 11/30) the Situation dropdown: tag only some of the game's clips. The batch is narrowed to those clips
     # BEFORE anything else is drawn, so the groups of 20, the saved checks, Save and Fill-forward all work on the narrowed
     # list unchanged; the widget keys carry the situation so answers typed under one choice never land on another.
@@ -8896,9 +8994,9 @@ var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInter
         st.session_state["_ft_flash"] = f"Cleared {_n_clr} automatic suggestion(s) on clip {_clr_pi[0] - _lo + 1} of these {FT_SAVE_EVERY}."
         _ft_rerun()
     if _go:
-        if _pr_commit(d, store, _coach, kp, "titles", _sfx, actions=True, only=set(range(_lo, _hi))):
+        if _pr_commit(d, store, _coach, kp, "titles", _sfx, actions=True, only=set(range(_lo, _hi)), background=True):
             st.session_state["_ft_flash"] = (f"Saved clips {_lo + 1}\u2013{_hi}."
-                                             + (" Next 10 below." if _blk < _nb - 1 else " That was the last group."))
+                                             + (f" Next {FT_SAVE_EVERY} below." if _blk < _nb - 1 else " That was the last group."))
             if _blk < _nb - 1:
                 st.session_state[_bk] = _blk + 1
             _ft_rerun()
@@ -17300,10 +17398,11 @@ def _pr_github_diagnose(token, repo, branch):
         return f"couldn't reach GitHub to check ({type(e).__name__})"
 
 
-def _pr_github_save(filename, payload):
-    """Commit one new file to the repo (data/play_review_saves/<filename>) on the saves branch. Returns (ok, message)."""
+def _pr_github_save(filename, payload, cfg=None):
+    """Commit one new file to the repo (data/play_review_saves/<filename>) on the saves branch. Returns (ok, message).
+    cfg = _gh_cfg() worked out already (a background save passes it: no Streamlit calls off the page's own thread)."""
     import requests
-    token, repo, branch, sb, folder = _gh_cfg()
+    token, repo, branch, sb, folder = cfg or _gh_cfg()
     if not token or not repo:
         return False, "GitHub isn't set up in the app's secrets yet ([github] token and repo)"
     h = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
@@ -17323,10 +17422,9 @@ def _pr_github_save(filename, payload):
     except Exception as e:
         return False, f"{type(e).__name__}: {e}"
     if r.status_code in (200, 201):
-        try:
-            _pr_remote_save_docs.clear()                 # so "Already saved" and the metrics see it right away
-        except Exception:
-            pass
+        # (12/3) the save goes into the in-memory list -- "Already saved", the hidden clips and the metrics see it at once,
+        # with no new fetch of every save from GitHub
+        _PR_JUST_SAVED[filename] = payload
         return True, f"saved to {repo}/{path} on branch {target}"
     if r.status_code in (401, 403, 404, 422):
         return False, f"GitHub said {r.status_code}. What's wrong: " + _pr_github_diagnose(token, repo, branch)

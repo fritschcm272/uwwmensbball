@@ -27,7 +27,10 @@
   "Pj1-1xBEQz2He5dlv2td9w": "6abc2e9c5676e45fb3fa628a",
   "XWDiVtSRR22cBD9ouRrUGw": "6ad30069ab39d18c7c695219",
   "WPktvH_cQ16pvIg5GVdRog": "6aa4d15c802ef46f8304b3f2",
-  "2RnH6PePS329ZnXLmoOrzQ": "6abc2e9c5676e45fb3fa628b"
+  "2RnH6PePS329ZnXLmoOrzQ": "6abc2e9c5676e45fb3fa628b",
+  "WHFTvOlkS7irNqGDPZazOg": "6ab807b91605a5d96cca9064",
+  "eBILkDpdQuenv0RQT_u7iQ": "6ab808e56b01d67f9f75ecdc",
+  "rC7vgF2OS9Wt9ZH7vwg4pg": "6ab807ba1605a5d96cca906c"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -185,5 +188,23 @@
   "date": "2026-11-24",
   "label": "Alma Scots vs Wisconsin Lutheran Warriors",
   "for": ""
+ },
+ "6ab807ba1605a5d96cca906c": {
+  "starters": {
+   "Alma": [
+    "Luciano Guerrazzi",
+    "Joss Bradley",
+    "Adam Dugener",
+    "Dalton Dudas",
+    "Donovan Collins"
+   ],
+   "Rockford": [
+    "Nick Vuckovic",
+    "Jahki Gray",
+    "Robert Hutson Jr.",
+    "Camden Vine",
+    "Tre Miller"
+   ]
+  }
  }
 }
