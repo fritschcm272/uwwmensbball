@@ -3474,7 +3474,16 @@ def _pl_untagged_from_frames(tagged):
             n_timed += m is not None
             desc = str(r["description"])
             _team = r.get("team")
-            if (_team is None or (isinstance(_team, float) and pd.isna(_team)) or not str(_team).strip()) and m is not None:
+            # CONFIRMED BUG (fixed 12/3: "why these are being tagged as UWW offensive possessions" -- Ripon@UWWhitewater clips
+            # 88 / 95, "Joey Daun > Non Possession > Non Shooting Foul", came out as OUR offense). Synergy leaves the Team blank
+            # on its foul clips and names the player who DREW the foul, so his team had the ball. The play-by-play play matched
+            # to such a clip is the FOUL, whose team is the team that committed it -- the defense. So a foul clip with no Team
+            # is left blank here and _pl_fill_blank_team gives it the named player's own team (55 clips were flipped, Olivet's
+            # games included). Every other blank-Team clip still takes the matched play's team (the shooter's / ball handler's).
+            _foul_clip = bool(re.search(r"\bfoul\b", str(r.get("result") or ""), re.I)
+                              or "non possession" in desc.lower())
+            if (_team is None or (isinstance(_team, float) and pd.isna(_team)) or not str(_team).strip()) and m is not None \
+                    and not _foul_clip:
                 _team = m.get("team")                      # the clip page had no Team: the matched play's team
             # CONFIRMED BUG (fixed; Film Tagging: "it is always showing the UWW lineup in the screener options even though in
             # this clip UWW is on defense"). Synergy gives the team as a 3-4 letter code ("WAS", "WWW"); matched against the
@@ -4736,10 +4745,108 @@ play_calls = _pl_merge_spellings(play_calls)
 # "Dribble Drive" row); names match ignoring capitals, spaces, punctuation, a bracket note and "option" (as the renames do);
 # "No Formation" = no formation; the Situation is written the way the data already spells it ("Half Court" = "Half court");
 # a blank cell leaves that field alone. Add rows by editing the file; REMAP_PLAY_CALLS = False turns it off.
+# CONFIRMED CHANGE (requested 12/3: "When these are loaded back in for the play call groupings, I want you to learn from the
+# changes so they apply for future opponents as well as our own offensive play calls"). Corey downloads the play calls as
+# tagged (app: Play call summary > "Download the play calls for grouping"), fills in how each should be grouped, and drops
+# the file in parser\inputs\play_call_feedback\. Every run, each new or changed file there is merged into
+# play_call_remap.csv (backed up first to inputs\_backup\):
+#   * a row is learned for EVERY team (Team left blank), not just the team it was exported for -- so the next opponent that
+#     tags "Spread Motion" or "stagger-bs" gets the same grouping, and so does our own offense;
+#   * except where a UW-Whitewater row already exists for that call (a choice about OUR call, e.g. Over = Cheetah): an
+#     export of our own calls updates that row; another team's sheet never changes it;
+#   * field by field: a filled-in cell replaces the old answer, a blank one keeps it (blank Play Call = keep the call);
+#   * a row that only repeats what the parser does now (same call, nothing else filled in) teaches nothing and is skipped.
+# The patterns in those answers are then generalised in _pl_apply_remap (numbers, call-actions, "<call> - <X>").
+PLAY_CALL_FEEDBACK_DIR = globals().get("PLAY_CALL_FEEDBACK_DIR") or os.path.join(INPUT_DIR, "play_call_feedback")
+_PL_REMAP_COLS = ["Current Play Call", "Situation", "Formation", "Play Call", "Play Call Subcategory", "Actions", "Team"]
+
+
+def _pl_merge_grouping_feedback(remap_path):
+    import glob as _gl
+    import json as _js
+    fdir = globals().get("PLAY_CALL_FEEDBACK_DIR") or ""
+    if not fdir or not os.path.isdir(fdir):
+        return
+    done_p = os.path.join(fdir, "_merged.json")
+    try:
+        with open(done_p, encoding="utf-8") as fh:
+            done = _js.load(fh)
+    except Exception:
+        done = {}
+    files = [f for f in sorted(_gl.glob(os.path.join(fdir, "*.csv")))
+             if done.get(os.path.basename(f)) != int(os.path.getmtime(f))]
+    if not files:
+        return
+    if os.path.exists(remap_path):
+        t = pd.read_csv(remap_path, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+        t.columns = [str(c).strip() for c in t.columns]
+    else:
+        t = pd.DataFrame(columns=_PL_REMAP_COLS)
+    for c in _PL_REMAP_COLS:
+        if c not in t.columns:
+            t[c] = ""
+    _uwk = lambda v: "whitewater" in str(v).lower() or str(v).strip().upper() == "WWW"   # noqa: E731
+    n_new = n_upd = n_same = 0
+    for f in files:
+        try:
+            fb = pd.read_csv(f, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+        except Exception as e:
+            print(f"  !! Play-call feedback: couldn't read {os.path.basename(f)} ({type(e).__name__}: {e})", flush=True)
+            continue
+        fb.columns = [str(c).strip() for c in fb.columns]
+        if not {"Current Play Call", "Play Call"} <= set(fb.columns):
+            print(f"  !! Play-call feedback: {os.path.basename(f)} has no Current Play Call / Play Call column -- skipped", flush=True)
+            continue
+        for _, r in fb.iterrows():
+            cur = str(r.get("Current Play Call") or "").strip()
+            if not cur:
+                continue
+            ans = {c: str(r.get(c) or "").strip() for c in ("Situation", "Formation", "Play Call", "Play Call Subcategory", "Actions")}
+            if not any(ans[c] for c in ("Situation", "Formation", "Play Call Subcategory", "Actions")) \
+                    and _pl_name_key(ans["Play Call"] or cur) == _pl_name_key(cur):
+                n_same += 1
+                continue
+            k = _pl_name_key(cur)
+            same_call = t["Current Play Call"].map(_pl_name_key) == k
+            ours = same_call & t["Team"].map(_uwk)
+            if _uwk(r.get("Team")) and ours.any():
+                tgt = t.index[ours]
+            else:
+                gen = same_call & (t["Team"].astype(str).str.strip() == "")
+                if gen.any():
+                    tgt = t.index[gen]
+                else:
+                    t = pd.concat([t, pd.DataFrame([{c: "" for c in t.columns} | {"Current Play Call": cur}])], ignore_index=True)
+                    tgt = [t.index[-1]]
+                    n_new += 1
+                    n_upd -= 1
+            for i in tgt:
+                for c, v in ans.items():
+                    if v:
+                        t.at[i, c] = v
+            n_upd += 1
+        done[os.path.basename(f)] = int(os.path.getmtime(f))
+    if n_new or n_upd:
+        import shutil
+        if os.path.exists(remap_path):
+            bdir = os.path.join(os.path.dirname(remap_path), "_backup")
+            os.makedirs(bdir, exist_ok=True)
+            shutil.copy2(remap_path, os.path.join(bdir, "play_call_remap_" + pd.Timestamp.now().strftime("%Y%m%d_%H%M%S") + ".csv"))
+        t.to_csv(remap_path, index=False, encoding="utf-8-sig")
+    with open(done_p, "w", encoding="utf-8") as fh:
+        _js.dump(done, fh, indent=1)
+    print(f"  Play-call feedback ({', '.join(os.path.basename(f) for f in files)}): {n_new} new grouping(s) and {n_upd} "
+          f"changed in play_call_remap.csv, for every team; {n_same} row(s) only repeated the current grouping", flush=True)
+
+
 def _pl_apply_remap(df):
     if not globals().get("REMAP_PLAY_CALLS", True) or df is None or df.empty or "play_call" not in df.columns:
         return df
     _fp = globals().get("PLAY_CALL_REMAP_FILE") or os.path.join(INPUT_DIR, "play_call_remap.csv")
+    try:
+        _pl_merge_grouping_feedback(_fp)                  # (12/3) the coaches' grouping sheets, learned for every team
+    except Exception as _fbe:
+        print(f"  !! Play-call feedback not merged ({type(_fbe).__name__}: {_fbe})", flush=True)
     if not os.path.exists(_fp):
         return df
     try:
@@ -4789,6 +4896,7 @@ def _pl_apply_remap(df):
                 return _avocab[k2]
         return str(a).strip()
     _extra_of = {}
+    _subs_known = {_pl_name_key(x) for x in _xtra["Play Call Subcategory"] if str(x).strip()}
     _rules, _seen = [], {}
     _t = _t.assign(_team_first=[0 if ("Team" in _t.columns and str(x).strip()) else 1 for x in (_t["Team"] if "Team" in _t.columns else [""] * len(_t))])
     _t = _t.sort_values("_team_first", kind="stable")
@@ -4839,6 +4947,36 @@ def _pl_apply_remap(df):
                 if not (isinstance(_pa, str) and _pa.strip() and _pa.lower() != "nan"):
                     df.at[_ix, "primary_action"] = _acts_[0]
         if _call:
+            # CONFIRMED CHANGE (requested 12/3: "Motion - Zoom is still being left as it's own play call instead of Zoom being
+            # the main action in Motion"). A remap answer written "<Play Call> - <X>" ("Motion - Zoom", "Motion - Post",
+            # "Motion - Ricky") now means: the play call is the part before the dash, and X is the clip's MAIN action (put
+            # first in play_actions, in our own spelling; the coach's other actions stay after it). Any "<call> - <action>"
+            # row in play_call_remap.csv works the same way. REMAP_DASH_IS_ACTION = False keeps "Motion - Zoom" as one call.
+            _dash = re.match(r"^\s*(.+?)\s+-\s+(.+?)\s*$", _call) if globals().get("REMAP_DASH_IS_ACTION", True) else None
+            # (12/3, learned from the coaches' grouping sheet: post -> Motion / subcategory Post, Ricky -> Motion / Ricky)
+            # an X the coaches use as a SUBCATEGORY anywhere in the file is the subcategory ("Motion - Post" -> Motion, Post);
+            # any other X is the main action ("Motion - Zoom" -> Motion + Zoom)
+            if _dash and _pl_name_key(_dash.group(2)) in _subs_known:
+                _call = _dash.group(1).strip()
+                if "play_call_sub" not in df.columns:
+                    df["play_call_sub"] = None
+                _bl2 = _m & df["play_call_sub"].map(lambda v: not (isinstance(v, str) and v.strip()))
+                df.loc[_bl2, "play_call_sub"] = next((x for x in _xtra["Play Call Subcategory"] if _pl_name_key(x) == _pl_name_key(_dash.group(2))),
+                                                     _dash.group(2).strip())
+                _dash = None
+            if _dash:
+                _call, _dact = _dash.group(1).strip(), _act_canon(_dash.group(2))
+                for _c in ("play_actions", "primary_action"):
+                    if _c not in df.columns:
+                        df[_c] = None
+                _dk = re.sub(r"[^a-z]", "", _dact.lower())
+                for _ix in df.index[_m]:
+                    _have = [a for a in re.split(r"\s*\|\s*", str(df.at[_ix, "play_actions"] or ""))
+                             if a.strip() and a.lower() != "nan" and re.sub(r"[^a-z]", "", a.lower()) != _dk]
+                    df.at[_ix, "play_actions"] = " | ".join([_dact] + _have)
+                    df.at[_ix, "primary_action"] = _dact
+                _by_act = globals().setdefault("_PL_REMAP_DASH_ACTIONS", {})
+                _by_act[f"{_call} + {_dact}"] = _by_act.get(f"{_call} + {_dact}", 0) + int(_m.sum())
             _base = _call.split(" - ")[0].strip()
             for _c in ("play_call", "play_call_detail", "play_set", "play_call_base"):
                 if _c in df.columns:
@@ -4855,6 +4993,59 @@ def _pl_apply_remap(df):
                 df.loc[_m, "play_formation"] = None
             else:
                 df.loc[_m, "play_formation"] = _form_lc.get(_pl_name_key(_form), _form)
+    _da = globals().get("_PL_REMAP_DASH_ACTIONS") or {}
+    if _da:
+        print("  Play-call remap: \"<call> - <action>\" answers split into the call and its main action -- "
+              + ", ".join(f"{k} ({v})" for k, v in sorted(_da.items())), flush=True)
+        _da.clear()
+    # (12/3) PATTERNS learned from the answers, for calls that have no row of their own (a new opponent's, or a new one of ours):
+    #   * a bare number: when the coaches answered "1" -> "Set #1", every bare number is "Set #N";
+    #   * "<call>-<actions>": when they answered e.g. "stagger-bs" -> Stagger + Ball Screen, any "<call>-<known actions>"
+    #     is that call (as the file groups it, if it does) with those actions.
+    _pat_n = {}
+    if "play_call" in df.columns and len(_rules):
+        _gen_call = {_k: _c for _k, _tm, _cu, (_s, _f, _c) in _rules if not _tm and _c}
+        _num_ok = any(re.fullmatch(r"\d{1,2}", _cu.strip()) and _pl_name_key(_c) == "set#" + _cu.strip()
+                      for _k, _tm, _cu, (_s, _f, _c) in _rules)
+        _split_ok = any("-" in _cu and (_extra_of.get((_k, _tm)) or ("", []))[1] for _k, _tm, _cu, _ in _rules)
+        _vc = df["play_call"].dropna().astype(str).map(_pl_name_key).value_counts()
+        _known_calls = ({_pl_name_key(_c) for _k, _tm, _cu, (_s, _f, _c) in _rules if _c}
+                        | {k for k, n in _vc.items() if n >= 3})
+        for _ix in df.index[~_done]:
+            _pc = df.at[_ix, "play_call"]
+            if not isinstance(_pc, str) or not _pc.strip():
+                continue
+            _new, _acts2 = None, []
+            if _num_ok and (re.fullmatch(r"\s*#\s*\d{1,2}\s*", _pc) or re.fullmatch(r"\s*\d\s*", _pc)):     # "#12" or a single digit
+                _new = "Set #" + re.sub(r"\D", "", _pc)
+            elif _split_ok and "-" in _pc:
+                _pcs = [x.strip() for x in re.split(r"\s*-\s*", _pc) if x.strip()]
+                # the first piece must be a CALL the coaches already use (a remap answer, or a call run 3+ times) and nothing
+                # may carry a number ("BLOB 4-1 Motion" is a formation, not a call with actions)
+                if len(_pcs) >= 2 and not any(re.search(r"\d", x) for x in _pcs) \
+                        and _pl_name_key(_pcs[0]) in _known_calls:
+                    _a2 = [_pt_action(x)[0] for x in _pcs[1:]]
+                    if all(_a2) and not _pt_action(_pcs[0])[0]:
+                        _new = _gen_call.get(_pl_name_key(_pcs[0])) or (_pcs[0][:1].upper() + _pcs[0][1:])
+                        _new = _new.split(" - ")[0].strip()
+                        _acts2 = _a2
+            if not _new:
+                continue
+            df.at[_ix, "play_call_as_tagged"] = _pc
+            for _c in ("play_call", "play_call_detail", "play_set", "play_call_base"):
+                if _c in df.columns:
+                    df.at[_ix, _c] = _new
+            if _acts2 and "play_actions" in df.columns:
+                _have = [a for a in re.split(r"\s*\|\s*", str(df.at[_ix, "play_actions"] or "")) if a.strip() and a.lower() != "nan"]
+                df.at[_ix, "play_actions"] = " | ".join(dict.fromkeys(_have + _acts2))
+                if "primary_action" in df.columns and not (isinstance(df.at[_ix, "primary_action"], str) and df.at[_ix, "primary_action"].strip()
+                                                           and df.at[_ix, "primary_action"].lower() != "nan"):
+                    df.at[_ix, "primary_action"] = _acts2[0]
+            _pk = f"{_pc} -> {_new}" + (f" + {', '.join(_acts2)}" if _acts2 else "")
+            _pat_n[_pk] = _pat_n.get(_pk, 0) + 1
+    if _pat_n:
+        print("  Play-call remap, learned patterns (calls with no row of their own): "
+              + "; ".join(f"{k} ({v})" for k, v in list(_pat_n.items())[:10]), flush=True)
     if _hit_n:
         print(f"  Play-call remap (play_call_remap.csv): {_hit_n} clip(s) in {len(_by)} of {len(_rules)} listed call(s) now carry the "
               f"Situation / Formation / Play Call the coaches gave; the tagged call is kept in play_call_as_tagged", flush=True)

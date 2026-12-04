@@ -506,7 +506,17 @@ def _pm_analysis_setup(G, o):
     ref = str(o.get("REFERENCE_DATE") or "").strip() or _pm_pd.Timestamp.now().strftime("%Y-%m-%d")
     G["REFERENCE_DATE"] = ref
     nxt = (_pm_pd.Timestamp(ref) + _pm_pd.Timedelta(days=1)).strftime("%b %d, %Y")
+    # CONFIRMED CHANGE (requested 12/3: "I want both the Keys to Victory and Team Comparison to be in there. I want the entire
+    # brief to match"). ANALYSIS_FULL_BRIEF (default True) = the analysis brief is the WHOLE scouting brief, exactly as
+    # parser_brief makes it, for a game against this team that isn't on the schedule (Keys to Victory, Team Comparison, our
+    # own part -- everything). False = the old team-only report (no UW-Whitewater sections). The game stays a "scrimmage" to
+    # the parser (a real-game EXTRA_GAMES entry is dropped by the season switch); its note says it's an analysis.
+    full = o.get("ANALYSIS_FULL_BRIEF")
+    full = bool(G.get("ANALYSIS_FULL_BRIEF", True)) if full is None else bool(full)
+    G["ANALYSIS_FULL_BRIEF"] = full
     g = {"opponent": team, "location": "Neutral", "type": "scrimmage", "real_date": nxt}
+    if full:
+        g["note"] = "team analysis \u2014 no game scheduled"
     if o.get("TEAM_URL"):
         g["opponent_url"] = o["TEAM_URL"]
     G["EXTRA_GAMES"] = [g]
@@ -535,7 +545,8 @@ def _pm_analysis_setup(G, o):
             except Exception as _ce:
                 print(f"  (analysis copy: {n_} not copied -- {type(_ce).__name__}: {_ce})", flush=True)
     G["OUTPUT_DIR"] = G["APP_DATA_DIR"] = dst
-    print(f"ANALYSIS: {team} -- every game they've played before {ref}; written to {dst} (the app's data is not touched)",
+    print(f"ANALYSIS: {team} -- every game they've played before {ref}; written to {dst} (the app's data is not touched)"
+          + (" -- the full scouting brief, as parser_brief makes it" if full else " -- team-only report, no UW-Whitewater sections"),
           flush=True)
 
 

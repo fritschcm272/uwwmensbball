@@ -2086,7 +2086,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # UW-Whitewater information"). ANALYSIS_MODE: the banner and the matchup sections before the opponent's part are left out
     # (except the late-game foul list), the opponent's part is kept minus the sections about playing them, and everything
     # from the UW-WHITEWATER divider to the footer is left out.
-    _an = {"on": bool(globals().get("ANALYSIS_MODE")), "pre": True, "skip": bool(globals().get("ANALYSIS_MODE")), "ours": False}
+    # (12/3, requested: "I want the entire brief to match") parser_analysis now makes the WHOLE brief unless
+    # ANALYSIS_FULL_BRIEF = False -- then this team-only mode, with every UW-Whitewater section left out, applies.
+    _an_on = bool(globals().get("ANALYSIS_MODE")) and not bool(globals().get("ANALYSIS_FULL_BRIEF", True))
+    _an = {"on": _an_on, "pre": True, "skip": _an_on, "ours": False}
     _AN_DROP = re.compile(r"KEYS TO VICTORY|TEAM COMPARISON|FOUR FACTORS|WHEN WE'VE PLAYED|WHAT TO PLAY|TWO-FOR-ONE|NEEDS TAGGING|SELF-SCOUT|WHITEWATER|"
                           r"\bOUR\b|\bVS\.? UW", re.I)
 
@@ -3258,7 +3261,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         "come in transition", []))
         res = []
         for typ, why, roles in out[:3]:
-            fits = _our_fits(roles, name) if side == "Opponent" and roles else []
+            fits = _our_fits(roles, name) if side == "Opponent" and roles and not _an["on"] else []   # (12/3) no "Our fit" in a team analysis
             res.append(f"{typ} -- {why}" + (f". Our fit: {', '.join(fits)}" if fits else ""))
         return res
 
@@ -3755,7 +3758,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             u = u.assign(_q=u["role_basis"].astype(str).map(lambda b: q.get(b.split(" (")[0], 3)),
                          _r=u["offensive_role"].map(lambda r: _ATK_FIT[kind].index(r))).sort_values(["_r", "_q"])
             names = [f"{_sb_title(r['player'])} ({r['offensive_role']})" for _, r in u.head(2).iterrows()]
-            return (". Our fit: " + ", ".join(names)) if names else ""
+            return (". Our fit: " + ", ".join(names)) if names and not _an["on"] else ""
         except Exception:
             return ""
 
@@ -3892,7 +3895,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
 
     def _similar_of(name, side):
         try:
-            if side != "Opponent" or _sim_tbl.empty or "target_player" not in _sim_tbl.columns:
+            # (12/3) a team analysis has no "Plays like ... a team we have played / How we did / our best five" line: it is
+            # all about our games against a similar player
+            if side != "Opponent" or _an["on"] or _sim_tbl.empty or "target_player" not in _sim_tbl.columns:
                 return ""
             t = _sim_tbl
             if "target_opponent" in t.columns:
@@ -7628,7 +7633,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         ("Zone" if "zone" in str(r.get("defense_played") or "").lower() else
                          ("Man" if "man" in str(r.get("defense_played") or "").lower() else "")), axis=1)
                     _ours = _ours[_ours["_fam"] != ""]
-            _have_ours = not _ours.empty
+            _have_ours = not _ours.empty and not _an["on"]     # (12/3) no OUR DEFENSE columns in a team analysis
 
             add('<div class="tier-h">How they score against each defense</div>')
             add('<table class="compact dfam"><thead>'
@@ -8001,8 +8006,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _spc = globals().get("season_play_calls")
                     if callable(_spc):
                         _cl = _spc(_cl)
+                    # CONFIRMED BUG (fixed 12/3): "not us" took EVERY other team's possessions -- 47 stamps every clip of the
+                    # run with this opponent as scouted_opponent, so Olivet's "Motion" row listed 79 clips (Gustavus, Hope,
+                    # Elmhurst, Carroll, a banked UWW game ...) against its own 15. The opponent's list is now the scouted
+                    # team's own possessions only -- the same clips the row's Poss counts (_offense_rows: side "Opponent",
+                    # not a defensive possession; the possession_side filter just below).
                     _mine_ = _cl["offense_team"].astype(str) == _SB_UWW
-                    _cl = _cl[_mine_] if _us else _cl[~_mine_ & _cl["offense_team"].notna()]
+                    _cl = _cl[_mine_] if _us else _cl[(_cl["side"].astype(str) == "Opponent") & ~_mine_ & _cl["offense_team"].notna()]
                     if "possession_side" in _cl.columns:
                         _cl = _cl[_cl["possession_side"].astype(str) != "Defense"]
                     if "call_names_other_team" in _cl.columns:
@@ -8144,29 +8154,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     if _bk:
                         _gh.append('<table class="ob-tbl pcs-t pcs-bk"><thead><tr><th class="l"></th><th class="t1">Poss</th>'
                                    '<th class="t1">PPP</th><th class="l">Plays</th></tr></thead><tbody>' + _bk + '</tbody></table>')
-                    _tr_ = []
-                    for _, _c_ in _cl.iterrows():
-                        _no = pd.to_numeric(_c_.get("clip_number"), errors="coerce")
-                        _no_s = str(int(_no)) if pd.notna(_no) else "--"
-                        _pts = pd.to_numeric(_c_.get("points"), errors="coerce")
-                        _res = str(_c_.get("result") or "").strip()
-                        _res_s = _res + (f" ({int(_pts)} pt{'s' if int(_pts) != 1 else ''})" if pd.notna(_pts) and _res else "")
-                        if "non possession" in str(_c_.get("synergy_string") or "").lower():
-                            _res_s += " \u2014 not a possession"
-                        _opp = _sb_strip_mascot(str(_c_.get("opponent") or "").strip()) or str(_c_.get("game_code") or "")
-                        _tr_.append(
-                            f'<tr><td class="l">{_sb_esc(_opp)} <span class="mini">{_sb_esc(str(_c_.get("game_date") or ""))}</span></td>'
-                            f'<td class="t1">{_sb_esc(_no_s)}</td>'
-                            f'<td class="l">{_sb_esc(_pcs_clock(_c_.get("period"), _c_.get("time_remaining_seconds")))}</td>'
-                            f'<td class="l">{_sb_esc(_sb_clean(_c_.get("play_call_sub")).strip())}</td>'
-                            f'<td class="l">{_sb_esc(_nm_(_c_.get("player")))}</td>'
-                            f'<td class="l">{_sb_esc(_res_s)}</td>'
-                            f'<td class="l">{_sb_esc(_pcs_sur(_sb_clean(_c_.get("offense_lineup")) or _sb_clean(_c_.get("on_court_lineup"))))}</td></tr>')
-                    _gh.append(f'<details class="rosdet"><summary><span class="rd-open">Every play ({len(_cl)})</span>'
-                               '<span class="rd-sub">game, clip, subcategory, player, result, five on the floor</span></summary>'
-                               '<table class="ob-tbl pcs-t"><thead><tr><th class="l">Game</th><th class="t1">Clip</th><th class="l">When</th>'
-                               '<th class="l">Subcategory</th><th class="l">Player</th><th class="l">Result</th><th class="l">Five on the floor</th>'
-                               '</tr></thead><tbody>' + "".join(_tr_) + '</tbody></table></details>')
+                    # CONFIRMED CHANGE (requested 12/3: "I do not need these additional details in the briefs"): the
+                    # "Every play" table (game, clip, subcategory, player, result, five on the floor) is gone; the
+                    # breakdown above and its play icons (Synergy) stay.
                     return ('<div class="pcs-b">' + "".join(_gh)
                             + '<p class="mini">The play icon opens those plays in Synergy\u2019s video player (you must be signed in to Synergy).'
                               '</p></div>')
@@ -8305,7 +8295,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if _cl.empty:
                 return []
             _mine = _cl["offense_team"].astype(str) == _SB_UWW
-            _side = _cl[_mine] if for_us else _cl[~_mine]
+            # (12/3) the opponent's list: the scouted team's own possessions only (it showed a Wash U clip from our game)
+            _side = _cl[_mine] if for_us else _cl[(_cl["side"].astype(str) == "Opponent") & ~_mine
+                                                  & (_cl["possession_side"].astype(str) != "Defense" if "possession_side" in _cl.columns else True)]
             if _side.empty:
                 return []
 
@@ -8398,10 +8390,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             '<col style="width:10%"><col style="width:8%"><col style="width:8%"></colgroup><thead><tr><th colspan="4"></th>'
             '<th colspan="3" class="ob-b1">' + ("OUR OFFENSE" if _us else _sb_esc(OPP_UP) + " OFFENSE") + '</th>'
             '<th colspan="2" class="ob-b3">OPPONENTS\u2019 DEFENSE</th>'
-            '<th colspan="2" class="ob-b2">' + (_sb_esc(OPP_UP) + " DEFENSE IN IT" if _us else "OUR DEFENSE IN IT") + '</th></tr><tr>'
+            + ("" if (_an["on"] and not _us) else
+               '<th colspan="2" class="ob-b2">' + (_sb_esc(OPP_UP) + " DEFENSE IN IT" if _us else "OUR DEFENSE IN IT") + '</th>')
+            + '</tr><tr>'
             '<th class="l" colspan="2">Situation / formation</th><th class="l">Play call</th><th class="l">Action</th><th class="t1">Poss</th>'
             '<th class="t1">PPP</th><th class="t1 l">Runs it / scores</th><th class="t3 l">Ball screen coverage</th>'
-            '<th class="t3 l">Off-ball screen coverage</th><th class="t2">Poss</th><th class="t2">PPP allowed</th></tr></thead><tbody>')
+            '<th class="t3 l">Off-ball screen coverage</th>'
+            + ("" if (_an["on"] and not _us) else '<th class="t2">Poss</th><th class="t2">PPP allowed</th>')
+            + '</tr></thead><tbody>')
         _lv = ob["level"].astype(str).tolist()
         # CONFIRMED CHANGE (requested: "Collapse the bottom three rows into the total row above them and put the PPP next to
         # the three types of ball coverages in the same row"): EVERY coverage line folds into its play-call row -- each
@@ -8469,6 +8465,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             return '<td class="t3 l w"></td><td class="t3 l w"></td>'
 
         def _green(r, show):
+            if _an["on"] and not _us:
+                return ""                                  # (12/3) team analysis: no OUR DEFENSE IN IT columns
             un = _num(r.get("our_possessions"))
             if not show:
                 return '<td class="t2"></td><td class="t2"></td>'
@@ -10206,13 +10204,15 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     _trk_used = False
     try:
         if not _fq.empty and {"is_upcoming", "is_uww"} <= set(_fq.columns):
-            _fqu = _fq[(_fq["is_upcoming"].astype(str) == "True") | (_fq["is_uww"].astype(str) == "True")]
+            _fqu = _fq[(_fq["is_upcoming"].astype(str) == "True") | ((_fq["is_uww"].astype(str) == "True") & (not _an["on"]))]
             _trk_used = any(_fqu[c].astype(str).str.lower().eq("true").any() for c in ("names_ok", "court_ok") if c in _fqu.columns)
     except Exception:
         _trk_used = False
     try:
         _ptg = _sb_d("uww_player_tracking_games") if _trk_used else pd.DataFrame()
         _trr = _sb_d("uww_tracking_report") if _trk_used else pd.DataFrame()
+        if not _ptg.empty and "game" in _ptg.columns and _an["on"]:      # (12/3) team analysis: not our tracked games
+            _ptg = _ptg[~_ptg["game"].astype(str).str.contains(r"whitewater|\bWWW\b", case=False, regex=True)]
         if not _ptg.empty and "game" in _ptg.columns:
             _bits = []
             for _g in _ptg["game"].astype(str):
@@ -10236,7 +10236,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         pass
     try:
         if not _fq.empty and "team" in _fq.columns:
-            _rows_fq = _fq[(_fq.get("is_upcoming").astype(str) == "True") | (_fq.get("is_uww").astype(str) == "True")]
+            _rows_fq = _fq[(_fq.get("is_upcoming").astype(str) == "True") | ((_fq.get("is_uww").astype(str) == "True") & (not _an["on"]))]
             _bits = [f"{_sb_esc(r['team'])} \u2014 {_sb_esc(_sb_clean(r.get('film_line')))}" for _, r in _rows_fq.iterrows()
                      if _sb_clean(r.get("film_line"))]
             if _bits and _trk_used:               # (11/14) the tagged counts are in the lines below, split by what is used

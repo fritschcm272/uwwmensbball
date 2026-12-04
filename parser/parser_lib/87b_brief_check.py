@@ -197,7 +197,7 @@ try:
         if globals().get("_sb_strike") and os.path.exists(str(globals().get("_sb_path2") or "")):
             _bc_files.append((_sb_path2, True))
     for _bc_p, _bc_ns in _bc_files:
-        for _sev, _chk, _det in brief_check(_bc_p, _sb_short, APP_DATA_DIR, analysis=bool(globals().get("ANALYSIS_MODE")),
+        for _sev, _chk, _det in brief_check(_bc_p, _sb_short, APP_DATA_DIR, analysis=bool(globals().get("ANALYSIS_MODE")) and not bool(globals().get("ANALYSIS_FULL_BRIEF", True)),
                                             no_seniors=_bc_ns):
             _bc_rows.append({"opponent": str(_sb_short), "file": os.path.basename(_bc_p), "severity": _sev,
                              "check": _chk, "detail": _det})

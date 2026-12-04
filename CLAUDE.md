@@ -3872,3 +3872,123 @@ Backup: parser/Claude outputs/streamlit_app_before_savecb_directvideo_20261203.p
 * 12/3 20:25 (requested): once a game is picked there is no "Tag N of M play(s) left" line (the list before picking still
   shows the counts), and "Skip this whole game" now sits ABOVE the Situation picker. Backup:
   parser/Claude outputs/streamlit_app_before_skipmove_20261203.py.
+
+
+## 2026-12-03 (late) -- foul clips filed under the wrong team; "Every play" table out of the briefs
+
+**CONFIRMED BUG (fixed, 47 `_pl_untagged_from_frames`).** Corey: "why these are being tagged as UWW offensive possessions"
+(Ripon@UWWhitewater clips 88 / 95, "Joey Daun > Non Possession > Non Shooting Foul", coach-tagged "Ripon Motion #1").
+The coach was RIGHT -- Ripon had the ball (88 -> 89 is Ripon's BLOB after the foul; 95 -> 96 the same). Synergy leaves Team
+blank on its foul clips and names the player who DREW the foul. For captured (Export / clip-page) clips with a blank Team,
+47 took the matched play-by-play play's team -- and on a foul clip that play is the FOUL, whose team is the fouling team,
+i.e. the defense. So every such clip flipped: our five as "offense", their player as the man with the ball. Found 55 in
+uww_play_calls.csv where the named player was in the DEFENSIVE five (19 on UWW's side, 36 on Olivet's games: Saginaw Valley
+19, Howard Payne 13, Franklin 4; Hope 11/24 clip 66 Avery Sanchez is one). Fix: a foul clip (result says Foul, or the
+string says Non Possession) with no Team is left blank there, and `_pl_fill_blank_team` -- written for exactly these clips --
+gives it the named player's own team (369 of 372 from his other clips in the game, the rest from the play-by-play; Daun
+has no other clip and is in the play-by-play as Ripon). Other blank-Team clips still take the matched play's team. Coach
+answers are untouched (clip keys don't involve the team). This also clears the 11/19 "call names the other team" flag on
+88 / 95: it was the possession side that was wrong, not the call.
+**CONFIRMED CHANGE (requested: "I do not need these additional details in the briefs"):** 87 `_pcs_body` no longer draws
+the "Every play (N)" table (game, clip, subcategory, player, result, five on the floor) under each play call; the
+breakdown table and its Synergy play icons stay.
+Backups: parser/Claude outputs/47_before_foulteam_20261203.py, 87_before_noeveryplay_20261203.py. Not seen in a run yet.
+
+
+## 2026-12-03 (late) -- "Motion - Zoom" is Motion with Zoom as the main action
+
+Corey: "Motion - Zoom is still being left as it's own play call instead of Zoom being the main action in Motion." Cause: his
+play_call_remap.csv answers Zoom / Stagger-zoom with Play Call "Motion - Zoom" (also "Motion - Post" for post / Quick post /
+PT, "Motion - Ricky" for Ricky), and `_pl_apply_remap` wrote that text as the call. Fix (47, generalized): a remap Play Call
+written "<call> - <X>" sets the call to <call> and makes X the clip's MAIN action (first in play_actions, our spelling via
+`_act_canon`; the coach's other actions stay after it). Log line: 'Play-call remap: "<call> - <action>" answers split ...'.
+`REMAP_DASH_IS_ACTION = False` turns it off. Checked offline on uww_play_calls.csv: 7 Zoom, 6 Post, 2 Ricky clips -> Motion
+with that main action, no call with " - " left. NOT covered (no remap row): "Zoom flair", "Zoom-Sci", "Spread Zoom Motion",
+"5 Out Ricky" stay their own calls -- add remap rows if they should be Motion too.
+Backup: parser/Claude outputs/47_before_dashaction_20261203.py.
+
+
+## 2026-12-03 (late) -- parser_analysis briefs to match parser_brief
+
+Corey: "I need the scouting brief that is made with parser_analysis to match the ones that we are now making with
+parser_brief." The UW-Stout analysis on F: is from 11/12 (one game, Calvin 11/7; built on the old OneDrive repo with no
+live FastScout session), so it predates the card layout, the starters strip, the offense/defense cards, Expand all, etc.
+parser_analysis runs the SAME 87 (mode "analysis" = the brief's section set; `ANALYSIS_MODE` drops everything before the
+opponent divider except the late-game foul list, the sections in `_AN_DROP`, and everything after the UW-WHITEWATER divider
+up to MORE FROM THE APP + footer), so a re-run picks all of that up. What still carried UW-Whitewater into the team's own
+part, now off in ANALYSIS_MODE (87):
+* "Our fit: <our players>" in the player cards' Struggles-against lines (`_our_fits`) and `_atk_fit`.
+* The "Plays like X (..., a team we have played) / How we did / Against us / With X on the floor -- our best five" line
+  (`_similar_of` returns "").
+* "OUR DEFENSE when we play it" columns in How they score against each defense (`_have_ours`), and the OUR DEFENSE IN IT
+  columns of the full offense table (header + `_green`).
+* Footer: Film tracking / Player Number Tracking lines name only the team's own film (is_uww rows and games with
+  Whitewater / WWW in them dropped). The tagged-film lines already skipped us.
+**CONFIRMED BUG (fixed, every brief):** the play-call breakdown under each OPPONENT play call (`_pcs_clips`, built 12/2)
+took every non-UWW possession -- 47 stamps every clip of the run with scouted_opponent = this opponent -- so Olivet's
+"Motion" (15 Poss) listed 79 clips: Gustavus, Hope, Elmhurst, Carroll, Transylvania, a banked UWW@Gustavus game ... Its
+By subcategory / player / result counts were wrong. Now the same clips the row counts: side "Opponent", not a defensive
+possession (Olivet: 137 tagged clips, Motion 17 before the season / situation filters). Same fix for the opponent's
+"Possibly mis-tagged" list (it showed a Wash U clip from our own game).
+NOT done (offered): a team-only top section for analysis briefs in place of Keys to Victory + Team Comparison (their record,
+season averages and four factors against their own opponents, as cards). Not seen in a run yet.
+Backup: parser/Claude outputs/87_before_analysismatch_20261203.py.
+* 12/3 21:15 -- SUPERSEDES the "team-only" design above (requested: "I want both the Keys to Victory and Team Comparison to
+  be in there. I want the entire brief to match."): parser_analysis now makes the WHOLE brief, exactly as parser_brief does,
+  for a game against TEAM that isn't on the schedule. `ANALYSIS_FULL_BRIEF` (parser_analysis first cell: `FULL_BRIEF = True`,
+  passed as an option; 00 `_pm_analysis_setup` stores it) switches off 87's `_an` dropping (`_an_on = ANALYSIS_MODE and not
+  ANALYSIS_FULL_BRIEF`) and 87b's analysis checks. The EXTRA_GAMES entry stays type "scrimmage" (a real-game entry is dropped
+  by 00b's season switch) with note "team analysis -- no game scheduled" for the banner. FULL_BRIEF = False = the old
+  team-only report (the leak fixes above apply to it). Output still goes to F:\Backups\uwwmensbball_analysis\<Team>\ and is
+  never pushed. The brief's app links still open the app, which shows the real upcoming opponent's data.
+  Backups: parser/Claude outputs/00_before_analysisfull_20261203.py, 87b_before_analysisfull_20261203.py,
+  parser_analysis_before_full_20261203.ipynb. Not seen in a run yet.
+* 12/3 21:20 (requested): parser_analysis.ipynb's top cell now explains adding a game from a coach-tagged Synergy Export.csv
+  with no video (the STOUT / Cal@WST way, 47 `_pl_merge_exports` + 46 `_syn_export_lineups` in parser_models, FastScout
+  pbp fallback `_export_pbp_lineups`); its heading and output folder text were updated for the full-brief default.
+
+
+## 2026-12-03 (late) -- a game skipped while parser_models runs still got its batch
+
+Corey: "Why is parser_models doing this work right now? ... HowardPayne@OlivetCollege play videos made: 155 / 241". The run
+started 18:47; 47 read the saves at that point (newest 19:24). A coach skipped HowardPayne@OlivetCollege (and
+HardinSimmons@OlivetCollege) in the app at 20:11. 55c fetched the saves branch again when it started and HAD the skip files,
+but `tag_queue` only trusted 47's `skipped` column / `_title_review_game_skips`, so it built the 241-clip batch anyway.
+**CONFIRMED BUG (fixed, 55c):** `_tq_fresh_game_skips()` reads every whole-game skip / unskip from the saves folder as it is
+when tag_queue starts (latest save per game wins); a game in it gets no batch (and an existing batch folder is removed),
+unless PLAY_TAG_UNSKIP names it or "all". Checked against data/play_review_saves: 10 skipped games incl. HowardPayne and
+HardinSimmons @ Olivet. The run in progress keeps the old code; the app already hides a skipped game, the videos land in the
+clip cache, and the next run removes the batch. Backup: parser/Claude outputs/55c_before_freshskip_20261203.py.
+
+
+## 2026-12-03 (late) -- export the play calls for grouping feedback
+
+Requested: "I need a way to export the Play Call Summary main table (similar to attached) so I can provide feedback on how to
+do groupings." App: `_play_call_grouping_table(clips)` + a "Download the play calls for grouping (N as tagged, CSV)" button
+at the top of each Play call summary section (`render_play_call_section`, ours and the opponent's). One row per play call
+AS TAGGED (play_call_as_tagged, else play_call) per team, this season's tagged clips, in play_call_remap.csv's columns:
+Current Play Call, Situation, Formation, Play Call (what the parser makes of it now), Play Call Subcategory, Actions -- then
+Team, Uses, Main action now, Situation now, Formation now. Sorted by team then uses. Excel-friendly (UTF-8 BOM). The same
+files were made from the current data: parser/Claude outputs/play_call_grouping_UW_Whitewater_20261204.csv (48 calls) and
+..._Olivet_Comets_20261204.csv (25). Backup: parser/Claude outputs/streamlit_app_before_pcexport_20261203.py.
+
+
+## 2026-12-03 (late) -- grouping sheets are learned for every team
+
+Requested: "When these are loaded back in for the play call groupings, I want you to learn from the changes so they apply for
+future opponents as well as our own offensive play calls." 47:
+* `_pl_merge_grouping_feedback()` (called at the top of `_pl_apply_remap`): every new / changed CSV in
+  `parser\inputs\play_call_feedback\` (the app's grouping export, filled in) is merged into play_call_remap.csv, backed up to
+  inputs\_backup\ first; done files are tracked in that folder's `_merged.json` (file name -> mtime). Rows go in with Team
+  BLANK = every team, matched case/space/hyphen-insensitively (`_pl_name_key`, so "4-1 Motion" = "41 Motion"). A UW-Whitewater
+  row already in the file (e.g. Over = Cheetah) is only changed by a UWW sheet, never by an opponent's. Field-wise: a filled
+  cell replaces, a blank keeps (blank Play Call = keep the call). A row that only repeats the current call is skipped.
+* Learned patterns for calls with NO row: "#N" or a single digit -> "Set #N" (learned from 1 -> Set #1); "<known call>-<known
+  actions>" (no digits; the call must be a remap answer or a call run 3+ times) -> that call + those actions (learned from
+  stagger-bs -> Stagger + Ball Screen); "<call> - X" is call + SUBCATEGORY X when X is used as a subcategory anywhere in the
+  file (post / Ricky), else call + main action X (Zoom).
+* Corey's Olivet sheet is in play_call_feedback\play_call_grouping_Olivet_Comets_20261204_corey.csv; the next run that runs
+  47 merges it (offline on copies: 14 new rows, 7 changed, 4 no-ops; 168 clips change grouping across teams, incl. UWW's
+  Ball Screen -> Motion / sub Ball Screen, BLOB Motion -> Motion / Blob Motion, SLOB Motion -> sub Slob Motion; Hope's
+  #1-#4 -> Set #1-#4; every "4-1 Motion" -> 41 Motion). Not seen in a run yet.
+Backups: parser/Claude outputs/47_before_feedback_20261203.py, play_call_remap_before_feedback_20261203.csv.

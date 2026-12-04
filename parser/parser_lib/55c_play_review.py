@@ -1889,8 +1889,37 @@ def _tag_run_reason(gd, gc, g):
     return next((why for (cd, kind), why in cur.items() if abs((d - cd).days) <= 1 and need.get(kind)), None)
 
 
+def _tq_fresh_game_skips():
+    """CONFIRMED BUG (fixed 12/3: "Why is parser_models doing this work right now? ... HowardPayne@OlivetCollege play videos
+    made: 155 / 241"). A coach skipped HowardPayne@OlivetCollege in the app at 20:11, while parser_models was already
+    running: 47 had read the saves at 19:24, so the game was not marked skipped, and this step -- which fetches the saves
+    branch AGAIN when it starts -- still built its 241-clip batch (~35 minutes of play videos). The whole-game skips are now
+    read here from the saves just fetched (latest save per game wins; an "unskipped_game" save undoes it)."""
+    import glob, json as _j
+    d_ = os.path.join(globals().get("OUTPUT_DIR") or "../data", "play_review_saves")
+    last = {}
+    for f_ in glob.glob(os.path.join(d_, "*.json")):
+        try:
+            with open(f_, encoding="utf-8") as fh:
+                doc = _j.load(fh)
+        except Exception:
+            continue
+        if not isinstance(doc, dict) or not ("skipped_game" in doc or "unskipped_game" in doc):
+            continue
+        g_ = str(doc.get("game") or "").strip().lower()
+        on = bool(doc.get("skipped_game")) and not bool(doc.get("unskipped_game"))
+        when = str(doc.get("saved") or os.path.basename(f_))
+        if g_ and (g_ not in last or when >= last[g_][0]):
+            last[g_] = (when, on)
+    return {g_ for g_, (_w, on) in last.items() if on}
+
+
 def tag_queue():
     globals()["_tag_cur_run"] = None                     # worked out fresh each run (the upcoming opponent may have changed)
+    try:
+        _TQ_GAME_SKIPS = _tq_fresh_game_skips()          # (12/3) whole-game skips saved since 47 read the saves
+    except Exception:
+        _TQ_GAME_SKIPS = set()
     pc = play_calls.copy() if isinstance(globals().get("play_calls"), pd.DataFrame) else pd.DataFrame()
     if pc.empty:
         print("Film Tagging: no play calls yet.")
@@ -1971,7 +2000,12 @@ def tag_queue():
                    else pd.Series(False, index=g.index))
         # (11/16, requested) a coach skipped the WHOLE game in the app: its batch leaves the app and it is never offered
         # again (47 marks every clip of it skipped). PLAY_TAG_UNSKIP with the game's name brings it back.
-        if len(g) and bool(skipped.all()) and f"{gd}|{gc}".strip().lower() in (globals().get("_title_review_game_skips") or set()):
+        _gkey = f"{gd}|{gc}".strip().lower()
+        _unsk = [str(x).strip().lower() for x in (globals().get("PLAY_TAG_UNSKIP") or []) if str(x).strip()] \
+            if isinstance(globals().get("PLAY_TAG_UNSKIP"), (list, tuple)) else \
+            ([str(globals().get("PLAY_TAG_UNSKIP")).strip().lower()] if globals().get("PLAY_TAG_UNSKIP") else [])
+        _fresh_skip = (_gkey in _TQ_GAME_SKIPS and not any(u == "all" or u in _gkey for u in _unsk))
+        if len(g) and ((bool(skipped.all()) and _gkey in (globals().get("_title_review_game_skips") or set())) or _fresh_skip):
             if os.path.isdir(pkg):
                 shutil.rmtree(pkg, ignore_errors=True)
             print(f"Film Tagging: {gd} {gc} -- a coach skipped the whole game in the app, so it has no batch "

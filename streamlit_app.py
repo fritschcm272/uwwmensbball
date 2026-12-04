@@ -4741,6 +4741,43 @@ def _no_exhibitions(df):
     return df
 
 
+def _play_call_grouping_table(clips):
+    """CONFIRMED CHANGE (requested 12/3: "I need a way to export the Play Call Summary main table (similar to attached) so I
+    can provide feedback on how to do groupings"). One row per play call AS THE COACHES TAGGED IT (before the parser's
+    play_call_remap.csv grouping), in the remap file's own columns -- Current Play Call, Situation, Formation, Play Call,
+    Play Call Subcategory, Actions -- with what the parser makes of it now filled in (Play Call, Subcategory) and Situation /
+    Formation / Actions left blank to fill in. Team, Uses and the clip's current main action / situation / formation follow
+    as extra columns. This season's tagged clips only (exhibitions are already out)."""
+    if not isinstance(clips, pd.DataFrame) or clips.empty or "play_call" not in clips.columns:
+        return pd.DataFrame()
+    c = clips.copy()
+    if "decode_quality" in c.columns:
+        c = c[c["decode_quality"].astype(str) != "Untagged"]
+    if "game_date" in c.columns and len(c):
+        _d = pd.to_datetime(c["game_date"], errors="coerce")
+        _mx = _d.max()
+        if pd.notna(_mx):
+            _start = pd.Timestamp(_mx.year if _mx.month >= 8 else _mx.year - 1, 8, 1)
+            c = c[_d >= _start]
+    _txt = lambda s: s.map(lambda v: str(v).strip() if isinstance(v, str) and v.strip() and v.strip().lower() != "nan" else "")
+    _asis = _txt(c["play_call_as_tagged"]) if "play_call_as_tagged" in c.columns else pd.Series("", index=c.index)
+    c["_cur"] = _asis.where(_asis != "", _txt(c["play_call"]))
+    c = c[c["_cur"] != ""]
+    if c.empty:
+        return pd.DataFrame()
+    _mode = lambda s: (s[s != ""].value_counts().index[0] if (s != "").any() else "")
+    rows = []
+    for (tm, cur), g in c.groupby([_txt(c.get("offense_team", pd.Series("", index=c.index))), "_cur"]):
+        rows.append({"Current Play Call": cur, "Situation": "", "Formation": "",
+                     "Play Call": _mode(_txt(g["play_call"])),
+                     "Play Call Subcategory": _mode(_txt(g["play_call_sub"])) if "play_call_sub" in g.columns else "",
+                     "Actions": "", "Team": tm, "Uses": len(g),
+                     "Main action now": _mode(_txt(g["primary_action"])) if "primary_action" in g.columns else "",
+                     "Situation now": _mode(_txt(g["play_situation"])) if "play_situation" in g.columns else "",
+                     "Formation now": _mode(_txt(g["play_formation"])) if "play_formation" in g.columns else ""})
+    return pd.DataFrame(rows).sort_values(["Team", "Uses", "Current Play Call"], ascending=[True, False, True])
+
+
 def render_play_call_section(side: str, short_opponent: str, title: str, intro: str) -> None:
     """Play-call breakdown for one side, from the parser's uww_play_call_summary.csv (built from uww_plays.csv /
     opponent_plays.csv). Real data -- never a sample box."""
@@ -4766,6 +4803,19 @@ def render_play_call_section(side: str, short_opponent: str, title: str, intro: 
     section_header(title, "PPP counts what the play-by-play says was scored on the possession (free throws "
                           "included) when the clip matched an event, otherwise what its result tag implies. Clips "
                           "tagged Rewatch/TBD or with no call are left out of the rankings.")
+    try:                                                   # (12/3) the play calls as tagged, for grouping feedback
+        _grp = _play_call_grouping_table(clips)
+        if not _grp.empty:
+            _tn = re.sub(r"[^A-Za-z0-9]+", "_", str(_grp["Team"].iloc[0] or side)).strip("_")
+            st.download_button(f"Download the play calls for grouping ({len(_grp)} as tagged, CSV)",
+                               _grp.to_csv(index=False).encode("utf-8-sig"),
+                               file_name=f"play_call_grouping_{_tn}_{datetime.now():%Y%m%d}.csv", mime="text/csv",
+                               key=f"pcgrp_dl_{side}_{short_opponent}",
+                               help="One row per play call as the coaches tagged it, in the same columns as the parser's "
+                                    "play_call_remap.csv. Fill in Situation / Formation / Play Call / Play Call Subcategory "
+                                    "/ Actions where it should be grouped differently and send it back.")
+    except Exception:
+        pass
     # CONFIRMED CHANGE (requested: never just "Motion" -- every team runs it differently): how this side runs its Motion,
     # from the parser's uww_motion_breakdown (one row per Motion family)
     _mb = load_table("uww_motion_breakdown")
