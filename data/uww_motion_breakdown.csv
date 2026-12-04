@@ -1,30 +1,25 @@
 scouted_opponent,side,team,motion_family,uses,share_pct,ppp,actions,trigger,screener,finish,games
 Olivet Comets,Banked,Elmhurst University Bluejays,Motion,3,100,1.0,Motion (3),,,Post-Up (1) · Hand Off (1),1
-Olivet Comets,Banked,Gustavus Adolphus,Motion,5,38,1.4,Motion (5),,,Off Screen (2) · Spot-Up (1),1
-Olivet Comets,Banked,Gustavus Adolphus,Spread Motion,5,38,0.8,Spread Motion (5),,,P&R Ball Handler (2) · Hand Off (1),1
-Olivet Comets,Banked,Gustavus Adolphus,4-1 Motion,1,8,0.0,4-1 Motion (1),,,P&R Ball Handler (1),1
+Olivet Comets,Banked,Gustavus Adolphus,Motion,10,77,1.1,Motion Spread (5) · Motion (3) · Motion Blob Motion (2),,,P&R Ball Handler (3) · Spot-Up (2),1
+Olivet Comets,Banked,Gustavus Adolphus,41 Motion,1,8,0.0,41 Motion 41 Motion (1),,,P&R Ball Handler (1),1
 Olivet Comets,Banked,Gustavus Adolphus,5 Out Motion,1,8,0.0,5 Out Motion (1),,Obinna Izuora (1),P&R Ball Handler (1),1
 Olivet Comets,Banked,Gustavus Adolphus,SLOB 5 Out Motion,1,8,3.0,SLOB 5 Out Motion (1),,,Spot-Up (1),1
 Olivet Comets,Banked,Hope College Flying Dutchmen,Motion,6,67,1.5,Motion (6),,,P&R Ball Handler (4) · ISO (1),1
-Olivet Comets,Banked,Hope College Flying Dutchmen,4-1 Motion,3,33,1.0,4-1 Motion (3),,,Post-Up (2) · P&R Ball Handler (1),1
-Olivet Comets,Banked,Olivet Comets,4-1 Motion,7,18,0.4,4-1 Motion (7),,,Spot-Up (2) · Non Possession (2),1
-Olivet Comets,Banked,Olivet Comets,Motion,2,5,0.0,Motion (2),,,Hand Off (1) · P&R Ball Handler (1),1
+Olivet Comets,Banked,Hope College Flying Dutchmen,41 Motion,3,33,1.0,41 Motion 41 Motion (3),,,Post-Up (2) · P&R Ball Handler (1),1
+Olivet Comets,Banked,Olivet Comets,41 Motion,7,18,0.4,41 Motion 41 Motion (7),,,Spot-Up (2) · Non Possession (2),1
+Olivet Comets,Banked,Olivet Comets,Motion,3,8,0.67,Motion Spread (1) · Motion Blob Motion (1) · Motion (1),,,Cut (1) · Hand Off (1),1
 Olivet Comets,Banked,Olivet Comets,BLOB 4-1 Motion,1,2,0.0,BLOB 4-1 Motion (1),,,Post-Up (1),1
 Olivet Comets,Banked,Olivet Comets,Horns Motion,1,2,3.0,Horns Motion (1),,,Spot-Up (1),1
-Olivet Comets,Banked,Olivet Comets,Spread Motion,1,2,2.0,Spread Motion (1),,,Cut (1),1
 Olivet Comets,Banked,Transylvania University Pioneers,Motion,25,100,0.79,Motion (25),,Hunter Barr (4) · Nate Coen (2),P&R Ball Handler (24) · Hand Off (1),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion,14,64,0.23,Motion (14),,JR Lukenbill (1),Spot-Up (4) · P&R Ball Handler (3),1
-Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,SLOB Motion,4,18,0.0,SLOB Motion (4),,,P&R Ball Handler (4),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion,14,64,0.23,Motion (13) · Motion Blob Motion (1),,JR Lukenbill (1),Spot-Up (4) · P&R Ball Handler (3),1
+Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,SLOB Motion,4,18,0.0,SLOB Motion Slob Motion (4),,,P&R Ball Handler (4),1
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-DS-Cobra-Punch,2,9,0.0,Motion-DS-Cobra-Punch (2),,,Spot-Up (1) · Post-Up (1),1
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-DS-Cobra-Post,1,5,0.0,Motion-DS-Cobra-Post (1),,,ISO (1),1
 Olivet Comets,Banked,Wisconsin-(Whitewater) Warhawks,Motion-DS-Twist,1,5,3.0,Motion-DS-Twist (1),,,Spot-Up (1),1
-Olivet Comets,Opponent,Olivet Comets,Spread Motion,12,30,1.33,Spread Motion (12),,,Cut (5) · Spot-Up (3),1
-Olivet Comets,Opponent,Olivet Comets,Wheel Motion,9,22,0.67,Wheel Motion (9),,,P&R Ball Handler (4) · Post-Up (3),1
-Olivet Comets,Opponent,Olivet Comets,41 Motion,2,5,0.5,41 Motion (2),,,Post-Up (1) · Spot-Up (1),1
-Olivet Comets,Opponent,Olivet Comets,Chin Motion,2,5,1.5,Chin Motion (2),,,ISO (1) · Hand Off (1),2
-Olivet Comets,Opponent,Olivet Comets,Motion,2,5,0.5,Motion (2),,Mike Okello (1),P&R Ball Handler (1) · Hand Off (1),1
-Olivet Comets,Opponent,Olivet Comets,SLOB Motion,1,2,3.0,SLOB Motion (1),,,Off Screen (1),1
-Olivet Comets,UWW,UW-Whitewater,Motion,71,88,0.81,Motion (71),Collin Madson (1),Rashad Rogers (1),P&R Ball Handler (25) · Spot-Up (10),4
-Olivet Comets,UWW,UW-Whitewater,SLOB Motion,7,9,0.83,SLOB Motion (7),,Brock Marino (1),P&R Ball Handler (5) · Off Screen (2),3
-Olivet Comets,UWW,UW-Whitewater,Ripon Motion #1,2,2,0.0,Ripon Motion #1 (2),,,Non Possession (2),1
+Olivet Comets,Opponent,Olivet Comets,Motion,23,58,1.0,Motion Spread (12) · Motion Wheel (9) · Motion Blob Motion (2),,Mike Okello (1),P&R Ball Handler (6) · Post-Up (5),1
+Olivet Comets,Opponent,Olivet Comets,41 Motion,2,5,0.5,41 Motion 41 Motion (2),,,Post-Up (1) · Spot-Up (1),1
+Olivet Comets,Opponent,Olivet Comets,Chin Motion,2,5,1.5,Chin Motion Chin Motion (2),,,ISO (1) · Hand Off (1),2
+Olivet Comets,Opponent,Olivet Comets,SLOB Motion,1,2,3.0,SLOB Motion Slob Motion (1),,,Off Screen (1),1
+Olivet Comets,UWW,UW-Whitewater,Motion,71,90,0.83,Motion (65) · Motion Blob Motion (6),Collin Madson (1),Rashad Rogers (1),P&R Ball Handler (25) · Spot-Up (10),4
+Olivet Comets,UWW,UW-Whitewater,SLOB Motion,7,9,0.83,SLOB Motion Slob Motion (7),,Brock Marino (1),P&R Ball Handler (5) · Off Screen (2),3
 Olivet Comets,UWW,UW-Whitewater,Cheetah,1,1,0.0,Cheetah (1),,,ISO (1),1
