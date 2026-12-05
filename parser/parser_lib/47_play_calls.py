@@ -2019,7 +2019,7 @@ def _pl_apply_app_tags(out):
             put("decode_note", (note + "; " if note else "") + f"corrected in the app ({flds})")
     if _n_skip or (_skipped and globals().get("PLAY_TAG_UNSKIP")):
         _back = len(_skipped) - _n_skip
-        print(f"  Skipped in the app: {_n_skip} clip(s) the coaches marked \"skip\" -- not tagged, not offered again"
+        print(f"  Skipped in the app: {_n_skip} clip(s) the coaches marked \"skip\" -- not tagged and not offered again, but still counted as possessions in every table"
               + (f" ({_n_gskip} of them from {len(_gskipped)} whole game(s) skipped)" if _n_gskip else "")
               + (f"; {_back} put back by PLAY_TAG_UNSKIP" if _back > 0 else ""), flush=True)
     if n_new or n_fix:
@@ -3445,7 +3445,17 @@ def _pl_untagged_from_frames(tagged):
         hint = "Other" if _pg_other else _urls.get(str(_url))
         # a banked game (BANK_GAMES): its own date, and "Other" until its team is the upcoming opponent
         _bk = bank_game_for(gid=_sst_game_id_of(_url)) if "bank_game_for" in globals() and "_sst_game_id_of" in globals() else None
-        if _bk is not None:
+        # CONFIRMED BUG (fixed 12/4: "The first image is from the Olivet scouting brief and the second one is from River Falls
+        # analysis. Why are they different if they were both run today?"). Our own 11/28 game at Gustavus Adolphus was banked
+        # (BANK_GAMES, "for" Olivet), and a banked game was routed "Opponent"/"Other" by its "for" team -- so in the Olivet
+        # brief all 93 of OUR possessions from it were side "Banked" and left out of every UW-Whitewater table (Motion 76 Poss
+        # there, 96 in the River Falls analysis, where it routed as ours). A banked game that is one of OUR games is ours:
+        # it routes UWW and is matched to our play-by-play like any of our games.
+        if _bk is not None and _pg_uww:
+            hint = "UWW"
+            if e_.empty:
+                gd0 = _bk["date"].date()
+        elif _bk is not None:
             gd0, e_ = _bk["date"].date(), pd.DataFrame()
             e_by_n = {}                                    # (never another game's play-by-play)
             hint = "Opponent" if bank_is_current(_bk) else "Other"
@@ -3917,7 +3927,8 @@ if isinstance(globals().get("clip_frames"), pd.DataFrame) and not clip_frames.em
     # looked orphaned and this guard stopped a run that was working as asked. A game played AFTER the reference date
     # cannot be part of that run, so it is noted and skipped instead. Frames for games ON or BEFORE the date are still
     # checked exactly as before, which is what the guard is for.
-    _fr_ref = pd.to_datetime(globals().get("REFERENCE_DATE"), errors="coerce")
+    # (12/4) the run's own date (01's reference_date -- what the play calls above were cut at), else REFERENCE_DATE
+    _fr_ref = pd.to_datetime(globals().get("reference_date") or globals().get("REFERENCE_DATE"), errors="coerce")
 
     def _fr_game_date(lab, rows):
         """The captured game's own date: its label starts with it ("2026-11-14 Ripon Red Hawks"), else clip_date."""
@@ -5762,6 +5773,11 @@ def _pl_player_tendencies(pc):
                 d = P.setdefault(nm, {"use": 0, "types": {}, "pts": {}, "det": [], "pass_from": {}, "acts": {}, "act_pts": {},
                                       "trig": {}, "scr": {}, "did": {}})
                 fin = i == len(seq) - 1
+                # CONFIRMED BUG (fixed 12/4; requested: "a post player's passing out of the double counts too ... anything similar
+                # for non-post players"): every play he MADE -- his own shot or a pass out of it -- with its points, so a post-up
+                # or a ball screen he passed out of is part of his post-up / ball-screen numbers instead of only a count.
+                if pt not in ("Non Possession", "No Play Type", None):
+                    d.setdefault("made", []).append((pt, det, float(pts) if pd.notna(pts) else None, not fin))
                 if fin:
                     if pt in ("Non Possession", "No Play Type", None):
                         continue
@@ -5826,6 +5842,7 @@ def _pl_player_tendencies(pc):
                 for kk, vv in src[k].items():
                     dst[k].setdefault(kk, []).extend(vv)
             dst["det"] += src["det"]
+            dst.setdefault("made", []).extend(src.get("made", []))
             dst["use"] += src["use"]
         _MIN = int(globals().get("TENDENCY_MIN_PLAYS", 3))     # (requested: a line needs 3+ plays)
         for nm, d in P.items():
@@ -5864,12 +5881,22 @@ def _pl_player_tendencies(pc):
                 cc = pd.Series(cuts).value_counts()
                 lines.append("Cuts: " + ", ".join(f"{k.lower()} cut {v}" if k.lower() in ("basket", "flash") else f"{k.lower()} {v}"
                                                   for k, v in cc.items()))
-            po = [x for t, x in det if t == "Post-Up"]
+            made = d.get("made", [])
+            po_all = [(x, p, pas) for t, x, p, pas in made if t == "Post-Up"]     # (12/4) his post-ups, passes out included
+            po = [x for x, _p, _pas in po_all]
             if len(po) >= 3:
                 blk = pd.Series([y for x in po for y in x if "Block" in y or y in ("Flash Middle",)]).value_counts()
                 sh = pd.Series([y for x in po for y in x if "Shoulder" in y or y == "Face-up"]).value_counts()
+                _shp = []
+                for _lb in ("Left Shoulder", "Right Shoulder", "Face-up"):
+                    _g = [(p, pas) for x, p, pas in po_all if _lb in x]
+                    if len(_g) >= 2:
+                        _np = sum(1 for _p, pas in _g if pas)
+                        _shp.append(f"{_lb.lower()} {len(_g)} ({sum(p for p, _ in _g if p is not None) / len(_g):.2f} PPP"
+                                    + (f", passed out {_np}" if _np else "") + ")")
                 lines.append(f"Post-ups: {len(po)}" + (f", mostly {blk.index[0].lower()}" if len(blk) else "")
-                             + (f", {sh.index[0].lower()}" + (" turn" if "Shoulder" in sh.index[0] else "") if len(sh) else ""))
+                             + ((": " + ", ".join(_shp)) if _shp else
+                                (f", {sh.index[0].lower()}" + (" turn" if "Shoulder" in sh.index[0] else "") if len(sh) else "")))
             su = [x for t, x in det if t == "Spot-Up"]
             if len(su) >= 3:
                 cs = sum(1 for x in su if "No Dribble Jumper" in x)
@@ -5881,7 +5908,17 @@ def _pl_player_tendencies(pc):
                 tc = pd.Series(tr).value_counts().head(2)
                 lines.append("Transition: " + ", ".join(f"{k.lower()} {v}" for k, v in tc.items()))
             pf = sum(d["pass_from"].values())
-            if pf >= _MIN:
+            _cr = []
+            for k0, c0 in sorted(d["pass_from"].items(), key=lambda x: -x[1]):
+                _own = [p for t, _x, p, pas in made if t == k0 and not pas and p is not None]
+                _pas = [p for t, _x, p, pas in made if t == k0 and pas and p is not None]
+                if len(_pas) >= _MIN:
+                    _cr.append(f"{_TD_TYPES.get(k0, k0.lower())} {len(_own) + len(_pas)} -- shoots it {len(_own)}"
+                               + (f" ({sum(_own) / len(_own):.2f} PPP)" if len(_own) >= 2 else "")
+                               + f", passes out {len(_pas)} ({sum(_pas) / len(_pas):.2f} PPP)")
+            if _cr:
+                lines.append("Makes plays out of: " + " · ".join(_cr[:2]))
+            elif pf >= _MIN:
                 k0 = max(d["pass_from"], key=d["pass_from"].get)
                 lines.append(f"Creates: passed out of {_TD_TYPES.get(k0, k0.lower())} {d['pass_from'][k0]}x"
                              + (f" ({pf} plays made for others)" if pf > d["pass_from"][k0] else ""))
@@ -5894,7 +5931,7 @@ def _pl_player_tendencies(pc):
             # defender will the player struggle against")
             _sh = lambda k: round(d["types"].get(k, 0) / n, 3) if n else 0.0  # noqa: E731
             _su = [x for t, x in det if t == "Spot-Up"]
-            _po = [x for t, x in det if t == "Post-Up"]
+            _po = po
             _blk = pd.Series([y for x in _po for y in x if "Block" in y]).value_counts()
             _shd = pd.Series([y for x in _po for y in x if "Shoulder" in y]).value_counts()
             _ppp_pr = ppp("P&R Ball Handler")
@@ -5907,6 +5944,9 @@ def _pl_player_tendencies(pc):
                        "post_n": len(_po), "post_block": _blk.index[0] if len(_blk) else None,
                        "post_shoulder": _shd.index[0] if len(_shd) else None,
                        "rim_finishes": sum(1 for _t, x in det if "To Basket" in x)}
+            _mk = [x for x in lines if x.startswith("Makes plays out of")]
+            if _mk:                                      # (12/4) second, so the 6-line cut never drops it
+                lines = lines[:1] + _mk + [x for x in lines[1:] if x not in _mk]
             if lines:
                 rows.append({"scouted_opponent": opp, "side": side, "team": team, "player": nm, "possessions": n,
                              "tendencies": " | ".join(lines[:6]), **metrics})

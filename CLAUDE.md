@@ -4025,3 +4025,140 @@ OPEN: "I want to be able to download these from the scouting brief" -- asked wha
   87 puts the grouping sheet under each Play call summary (ours and theirs) as a "Download the play calls for grouping (N as
   tagged, CSV)" data: link -- same rows/columns as the app's download, embedded in the brief so it works offline; the note
   says to save it in parser\inputs\play_call_feedback\. Backup: parser/Claude outputs/87_before_pcdownload_20261204.py.
+
+
+## 2026-12-04 -- parser_analysis ran on the wrong date (FramesNotReady for River Falls)
+
+parser_analysis (TEAM UW-River Falls) stopped in 47: "banked game 6ab8bd5d... (banked): 241 clip(s) captured, none in
+uww_plays.csv" = HowardPayne@Olivet, 11/30. Cause: `_pm_analysis_setup` sets EXTRA_GAMES, and 01 then replaces the run's
+date with the day after UWW's last game (11/29) whenever EXTRA_GAMES is set -- so in every team analysis, games the team
+played after our last game were "future" and dropped from the play calls (`_pl_untagged_from_frames` `_fut`), while the
+frame check used REFERENCE_DATE (12/4) and called the dropped 11/30 game a gap. (HowardPayne is no longer banked -- skipped
+whole, no open batch -- so the banked exemption didn't save it.) Fixes: 01 -- in ANALYSIS_MODE with a REFERENCE_DATE, the
+run's date IS that date (prints "Team analysis: the run's date is ..."); 47 -- the frame check's `_fr_ref` is 01's
+`reference_date` first, so the two can never disagree again. Backups: parser/Claude outputs/01_before_analysisdate_20261204.py,
+47_before_frref_20261204.py. Not seen in a run yet.
+
+
+## 2026-12-04 -- "Feature our best look" by look, not series; the school's name
+
+Corey (River Falls analysis): "Feature our best look: BLOB -- We score 1.00 ... UW-River gives up 0.61 ... usually out of
+Motion. This doesn't make sense. BLOB can't be out of Motion and BLOBs are not a Play Call or Play Call Subcategory."
+* 83 G rewritten: our half-court LOOKS (`_ktv_look`; never inbounds, never a bare Motion) with KTV_BEST_LOOK_MIN_USES (5)+
+  possessions at or above our average, matched to them through the look's main ACTION (what every team scores against them
+  on it, KTV_LOOK_MIN_POSS 6+); the look whose action they defend worst, if at or above their overall. Headline "Feature our
+  best look: <look> (<action>)"; two linked sentences (ours, theirs). The old series G is behind KTV_BEST_LOOK_BY_SERIES.
+  Shared `_ktv_act_clips()` (coach main action, else Synergy play type in our words -- same mapping as H).
+* `_ktv_school(name)`: the school without its mascot (last word, or two for Blue Devils / Flying Dutchmen / Red Hawks ...;
+  bracketed state dropped); a name that starts a longer team name on file (analysis TEAM "UW-River Falls" vs "UW-River Falls
+  Falcons") is kept whole. Was "UW-River".
+* River Falls on a copy: "Feature our best look: Isolation (Ball Screen)" (1.12 PPP; they allow 1.01 on the ball screen vs
+  0.79), "Attack their weakest look: the Cut (Gold)", go-to "DHO", best "Snap".
+Backup: parser/Claude outputs/83_before_bestlook_20261204.py.
+
+
+## 2026-12-04 -- our own banked game was left out of our tables
+
+Corey: UW-WHITEWATER OFFENSE cards differ between the Olivet brief (08:52 run) and the River Falls analysis (09:32 run):
+Motion 0.84 on 76 vs 0.75 on 96, Gold 22 vs 40 possessions, BLOB 21 vs 26 ... Cause: UWWhitewater@GustavusAdolphus (11/28,
+93 of our possessions) was banked "for" Olivet; in the Olivet run a banked game routed "Opponent"/"Other" by its "for" team,
+so it was side "Banked" and out of every UWW table (log: "UWW 1971 clip(s) in 15 game(s)"); in the analysis it routed UWW
+("2145 in 16"). **CONFIRMED BUG (fixed, 47 `_pl_untagged_from_frames`):** a banked game whose page names UW-Whitewater is
+ours -- hint "UWW", matched to our play-by-play (bank date only when no play-by-play matches). Re-run parser_brief and the
+Olivet brief's UWW offense matches. Backup: parser/Claude outputs/47_before_bankuww_20261204.py.
+
+
+## 2026-12-04 -- "Key tendencies" on every roster card
+
+**CONFIRMED CHANGE (requested:** "Yes, let's build that" -- after a hand-written synthesis of Conner Schipper's card.)
+`87_build_html_scouting_brief_for_upcoming.py` (753,667 b). `_key_tendencies(name, side)` sits just above
+`_roster_player`, which now returns it as `ktend`; `_kt_html()` draws a purple-edged "KEY TENDENCIES" box at the top of
+the reads row of every roster card (table layout) and under the shot profile (stacked layout). Both teams; opponent
+lines end with what to do about it, ours only describe. Nothing names a player, team or set.
+
+Candidates, each with its own floor, ranked by a fixed importance; up to 3 offense + 1 defense + 1 late game, filled to
+`BRIEF_KT_MAX_LINES` (5) from what's left:
+- how he scores most (Synergy play type of his own possessions, 20%+ and `BRIEF_KT_MIN_POSS` (4)+), plus the next one at 15%+;
+  when that way isn't working (<= 0.80 PPP) the advice is "make him keep doing it"
+- most dangerous / struggles as (a play type 0.25 PPP above / below his own average, >= 1.00 / <= 0.80); post-ups add block + shoulder
+- the trigger / screener read he makes in his most-used action (uww_action_reads, 25%+ of those uses)
+- his most common set (a look: a generic call only with its subcategory), 3+ possessions
+- drive hand (70%+ of 5+ drives), shooting (real shooter 36%+ on 2+ a game / misses them / not a shooter)
+- fouls, blocks, steals per 40 (2+ games, 10+ min a game); team defense on / off (15+ each way, only possessions with a
+  five on file -- a blank lineup is not "off the floor"); the late-game foul call with makes-attempts
+- a real-shooter line demotes a spot-up "scores most" line, which would mostly repeat it
+
+Harness `~/kt/run.py` (device VM): exec's the functions against `data/` for the top 9 Olivet and 4 UWW players. Schipper
+comes out: real shooter 8 of 12 / screener pops 3 and slips 3 of 6 / post-ups 0.17 PPP left block, right shoulder /
+foul-prone 4.5 per 40 / don't foul late 83%. Not seen in a real `parser_brief` run yet.
+
+
+## 2026-12-04 -- a play he made and passed out of now counts as his (post-ups, ball screens, isolations ...)
+
+**CONFIRMED BUG (fixed; requested:** "change that line so a post player's passing out of the double counts too. Also change
+anything similar to that for non-post players.") A possession was a player's only when he was credited on the clip, i.e.
+he FINISHED it, so a post-up he kicked out of went to the shooter and every creator was judged on his own shots alone
+(Schipper's post-ups read 0.17 PPP; with his passes out of the post they score 1.33).
+- 87 (759,308 b): `_syn_chain()` / `_involved()` read every player in the Synergy string; each possession he was part of
+  carries his play type, `_passed`, his own details and the finisher's play type. `_stop_tokens()` now stops at the next
+  player, so a teammate's shot zone / defender distance is never read as his. Used by:
+  - **Key tendencies**: "Used most as a ... % of his possessions" (was "of his finishes"); a new split line for ANY play type
+    with 4+ possessions, 3+ passes, 2+ own shots, a 0.40 PPP gap and one half at 0.90+: "Out of the post (12 Poss): 0.17 PPP
+    when he shoots it (6), 1.33 when he passes out of it (6), mostly to spot-up shooters -- make him score it himself:
+    don't over-help, stay with spot-up shooters" (or "send help early and make him give it up" the other way). A play type
+    with a split line gets no blended "struggles" / "most dangerous" verdict, and the "used most" line drops its advice.
+    Post-up block / shoulder come from his own post-ups (passes included). "iso" is now known (Synergy writes ISO).
+  - **How to stop him**: built from every possession he was part of; a pass-out is not his shot, foul drawn or shot zone.
+- 47 (411,814 b) `_pl_player_tendencies`: `made` keeps every play he made with points and whether he passed;
+  "Makes plays out of: post-up 12 -- shoots it 5 (0.20 PPP), passes out 7 (1.71 PPP)" replaces "Creates: passed out of
+  ..." and is moved to the second line; "Post-ups:" counts his passes out of the post and splits by shoulder
+  ("left shoulder 3 (0.67 PPP, passed out 2), right shoulder 4 (1.75 PPP, passed out 2), face-up 3 ..."); post_n /
+  post_block / post_shoulder include them.
+- (Superseded by the next entry: skipped clips now count everywhere.)
+Harnesses: `~/kt/run.py` (87) and `~/kt/t47.py` (47) on the device VM.
+
+
+## 2026-12-04 -- a skipped clip still counts (it only means "don't make us tag this")
+
+**CONFIRMED CHANGE (requested:** "That's correct for everything that a skip was meant as 'don't make us tag this', not 'this
+didn't happen'".) This REPLACES the 11/15-11/16 rule that a skipped clip "is never in any table". A clip a coach skipped in
+Film Tagging -- one clip, a passed-over clip saved empty, or "Skip this whole game" -- is still a real possession:
+- it stays OUT of Film Tagging (55c `tag_queue`, PLAY_TAG_UNSKIP brings it back) and out of 46's "have the coaches
+  finished this game" gate -- unchanged;
+- it now counts in every table and key built from the clips: all 7 skip filters in 83 and all 7 in 87 go through
+  `_skip_drops()`, which is False unless `BRIEF_DROP_SKIPPED_CLIPS = True` (the way back). It has no coach tags, so the
+  tag-based tables (play calls, formations, coach actions) leave it out on their own; the Synergy-based ones (play types,
+  points, players, lineups, team PPP baselines, Key tendencies, How to stop him, the comparable-player lines) now use it.
+- 47's log line now says "not tagged and not offered again, but still counted as possessions in every table".
+Effect on Olivet: the 11/30 Howard Payne game (skipped whole) is back -- Schipper's card reads "Out of the post (15 Poss):
+0.14 PPP when he shoots it (7), 1.50 when he passes out of it (8)", matching the hand count. Sizes: 83 227,060 b,
+87 760,110 b.
+
+
+## 2026-12-04 -- Keys to Victory details: where each sentence comes from, and how the score adds up
+
+**CONFIRMED CHANGE (requested:** "I need the Keys to Victory details section to be much cleaner. I want to know where 'Olivet
+plays 2-3 Zone 99% of the time on defense and they are active.' and 'Get the ball inside before shooting threes against the
+zone' comes from as well as how they add to the overall score.")
+- 83 (233,137 b): new column `reasoning_sources` on uww_ktv_keys (JSON [{"s": sentence, "src": [sources]}]). Helpers register
+  what they write with `_ktv_src(text, label)`: the base-defense sentence ("Film Tagging: the defense coaches tagged on 141 of
+  Olivet's defensive possessions", from uww_opp_defense / 86), the Team-Strength clause ("Coaches' scouting report (Team
+  Strengths): ..."), the inside/outside shooting sentences and the player "shoots X% better" lines (box scores, with game
+  counts), _ktv_best_within lines (our tagged shots), team-stat sentences, and the "From the numbers:" link. Anything not
+  registered is guessed from its wording (`_ktv_src_guess`: lineup minutes / box scores / film), and a bare-number sentence
+  takes the source of the sentence next to it.
+- 83: a staff key with no reason now links the computed key whose HEADLINE shares its subject first (it had linked
+  "Funnel them into their worst high-volume looks" to "BALL MOVEMENT & PAINT TOUCHES v. ZONE"); `_KTV_LINK_TOPICS` gained
+  zone and "inside / touches" for paint; `ktv_topic` checks zone before paint (the staff zone key had given its coaches' bonus
+  to "Don't allow Olivet to drive to the basket").
+- 87 (771,068 b): an opened key row = "What it says" (each sentence + source chips), "Combined from N keys on the same
+  subject" (each key, its source, its own score, which one gives the title / the score), "How the score of N adds up" (the
+  parts of the key the score actually comes from: source, size of the edge, data behind it, instruction, the coaches' report
+  naming it, then +4 per key combined, capped at 100). Groups kept in `_KTV_MERGED` (not `_KTV_GROUPS`, which is the card
+  grouping). The old "Why / Also covers" lines remain only as a fallback if building the new one fails (printed).
+  87's merge `_topic` checks zone before paint and `_side` reads "touches / ball movement / v. zone" as our offense.
+- Harness: ~/brieftest/runboth.py (83 then 87 on ~/brieftest/data); preview `parser/Claude outputs/ktv_detail_preview.html`.
+- (12/4, same evening; requested: "on each of the COMBINED KEYS ON THE SAME SUBJECT, I want to be able to expand that to see how
+  the score adds up") each key under "Combined from" is a `<details class="kd-k">`: click it for that key's own score, part by
+  part (`_kd_own_table`, the same parts as the main table, "Its score" at the bottom; a game-plan context line says it is not
+  scored). Closed by default; "Expand all" and printing open them. 87 = 772,935 b.

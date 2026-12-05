@@ -36,10 +36,88 @@ import re
 #   * The app wraps each generator in try/except and moves on. Same here, but the failure is PRINTED
 #     rather than swallowed: a key silently missing from a coach's brief is the worse outcome.
 
+import json
 from itertools import combinations as _ktv_combos
 
+
+# CONFIRMED CHANGE (requested 12/4: a skip "was meant as 'don't make us tag this', not 'this didn't happen'" -- "That's correct
+# for everything"). A clip a coach skipped in Film Tagging (one clip, or a whole game) is still a real possession: its Synergy
+# play type, points, players and lineups count in every table and key. Skipping only keeps it out of Film Tagging (55c) and
+# out of 46's "have the coaches finished this game" gate; it has no coach tags, so tag-based tables leave it out anyway.
+# BRIEF_DROP_SKIPPED_CLIPS = True goes back to leaving skipped clips out of everything.
+def _skip_drops():
+    return bool(globals().get("BRIEF_DROP_SKIPPED_CLIPS", False))
+
+
 _KTV_COLS = ["opponent", "game_date", "category", "key_number", "icon", "headline",
-             "evidence", "reasoning", "source", "impact", "confidence", "brief_eligible", "staff_bonus", "priority_score"]
+             "evidence", "reasoning", "source", "impact", "confidence", "brief_eligible", "staff_bonus", "priority_score",
+             "reasoning_sources"]
+
+# CONFIRMED CHANGE (requested 12/4: "I want to know where 'Olivet plays 2-3 Zone 99% of the time on defense and they are
+# active.' and 'Get the ball inside before shooting threes against the zone' comes from as well as how they add to the overall
+# score"). Every sentence of a key's reasoning carries where it came from. The helpers that write a sentence register it here
+# with its source (_ktv_src); at the end each key's reasoning is split into sentences and every registered piece found in a
+# sentence names its source -- so one sentence can have two ("... 99% of the time on defense" is Film Tagging, "and they are
+# active" is the coaches' Team Strength). A sentence nobody registered gets a source from what it says (_ktv_src_guess).
+# Written to uww_ktv_keys.reasoning_sources as JSON: [{"s": sentence, "src": [source, ...]}, ...]; the brief prints it.
+_KTV_SRC_REG = []
+
+
+def _ktv_src(text, label):
+    t = str(text or "").strip().rstrip(".").strip()
+    if t and label:
+        _KTV_SRC_REG.append((t.lower(), str(label)))
+    return text
+
+
+_KTV_FILM_RX = (r"\bPPP\b|tagged|on film|play call|\bsets?\b|\blooks?\b|coverage|man-to-man|\bzone\b|\bpress|"
+                r"hand ?off|\bdho\b|ball screen|pick|spot-?up|post-?up|\bcuts?\b|isolation|\biso\b|off screen|transition|"
+                r"\bshots? \(|shot mix|finish(es|ing)? it|\bruns? it|possessions?\b(?! a game)|\battempts\b|% FG|\bon it\b")
+
+
+def _ktv_src_guess(sentence, source, strong=True):
+    """Where a sentence nobody registered most likely came from. strong=False: only a sure call, else None."""
+    s_ = str(sentence)
+    if re.search(r"per 40|minutes together|in \d+ min|net[- ]rating|lineups? with real minutes", s_, re.I):
+        return "Play-by-play: lineup minutes and margins"
+    if re.search(r"fastest games|slowest games|\b\d+-\d+ and [+-]", s_, re.I):
+        return "Box scores"
+    if re.search(_KTV_FILM_RX, s_, re.I):
+        return "Film: Synergy play types and Film Tagging"
+    if re.search(r"a game|per game|averag|free throws?|rebounds?|\bfrom three\b|inside the arc|possessions a game", s_, re.I):
+        return "Box scores"
+    if not strong:
+        return None
+    if re.search(r"\d", s_):
+        return "Box scores"
+    if source in ("Keys to Victory", "Coach Notes", "Team Strengths"):
+        return f"Coaches' scouting report ({source})"
+    return "Parser data"
+
+
+def _ktv_sentence_sources(reasoning, source):
+    r_ = str(reasoning or "").strip()
+    if not r_ or r_.lower() == "nan":
+        return "[]"
+    out = []
+    for sn in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", r_):
+        sn = sn.strip()
+        if not sn:
+            continue
+        low = sn.lower()
+        labs = []
+        for frag, lab in _KTV_SRC_REG:
+            if frag and frag in low and lab not in labs:
+                labs.append(lab)
+        if not labs and low.startswith("from the numbers:"):
+            labs = ["Linked from another key on the same subject"]
+        out.append({"s": sn, "src": labs or ([_ktv_src_guess(sn, source, strong=False)] if _ktv_src_guess(sn, source, strong=False) else [])})
+    # a sentence with no sure source of its own (a bare number) continues the sentence before it
+    for i_, x in enumerate(out):
+        if not x["src"]:
+            near = next((out[j]["src"][0] for j in list(range(i_ - 1, -1, -1)) + list(range(i_ + 1, len(out))) if out[j]["src"]), None)
+            x["src"] = [near or _ktv_src_guess(x["s"], source)]
+    return json.dumps(out)
 
 # (_KTV_STINT_EXCLUDE removed: the swapped-lineup game is now corrected upstream, where lineups are attached
 # to the play-by-play, so no opponent needs to be excluded here or in the app.)
@@ -571,6 +649,30 @@ _KTV_TWO_WORD = ("saint", "st.", "north", "south", "east", "west", "new", "mount
 _ktv_nm = (" ".join(str(_ktv_short).split()[:2]) if str(_ktv_short).split() and str(_ktv_short).split()[0].lower() in _KTV_TWO_WORD
            else (str(_ktv_short).split() or [""])[0])
 
+
+# CONFIRMED BUG (fixed 12/4: the River Falls analysis read "UW-River gives up 0.61"). The school is the name minus its mascot:
+# the last word, or the last two when the mascot is two words ("Blue Devils", "Flying Dutchmen", "Red Hawks"); a
+# bracketed state is dropped ("Carroll (WI) Pioneers" -> "Carroll"). Any team, no list of schools.
+def _ktv_school(name):
+    # a name that is the start of a longer team name on file ("UW-River Falls" / "UW-River Falls Falcons") has no mascot
+    try:
+        _sch = _ktv_load("uww_schedule")
+        _known = set(_sch.get("opponent", pd.Series(dtype=object)).dropna().astype(str)) | set(_sch.get("team", pd.Series(dtype=object)).dropna().astype(str))
+        if any(k.startswith(str(name).strip() + " ") for k in _known):
+            return re.sub(r"\s*\([^)]*\)", "", str(name)).strip()
+    except Exception:
+        pass
+    w = [x for x in re.sub(r"\s*\([^)]*\)", "", str(name or "")).split() if x]
+    if len(w) <= 1:
+        return " ".join(w) or str(name or "")
+    _two = {"red", "blue", "golden", "flying", "green", "yellow", "fighting", "purple", "black", "big", "sea", "war", "lady",
+            "mountain", "night", "silver", "scarlet", "crimson"}
+    cut = 2 if len(w) >= 3 and w[-2].lower() in _two else 1
+    return " ".join(w[:-cut]) or w[0]
+
+
+_ktv_nm = _ktv_school(_ktv_short) or _ktv_nm
+
 # CONFIRMED CHANGE (requested 12/1: "do something similar for all keys to victory that are created through data ... This
 # should be factored into the calculation for ranking"). A data key is about THIS matchup, so it is measured against
 # OUR OWN normal: their number is compared with what we usually get / allow, and the key's impact (the "edge size" in
@@ -718,7 +820,7 @@ def _ktv_season_clips():
         if not d.empty:
             if "possession_side" in d.columns:
                 d = d[d["possession_side"].astype(str) != "Defense"]
-            if "skipped" in d.columns:
+            if "skipped" in d.columns and _skip_drops():
                 d = d[d["skipped"].astype(str).str.lower() != "true"]
             if "call_names_other_team" in d.columns:
                 d = d[d["call_names_other_team"].isna()]
@@ -816,7 +918,7 @@ def _ktv_our_clips():
         d = d[d["offense_team"].astype(str).str.contains("Whitewater", case=False, na=False)].copy()
         d["_pts"] = pd.to_numeric(d["points"], errors="coerce")
         d = d[d["_pts"].notna()]
-        if "skipped" in d.columns:
+        if "skipped" in d.columns and _skip_drops():
             d = d[d["skipped"].astype(str).str.lower() != "true"]
         _gd = pd.to_datetime(d["game_date"], errors="coerce")
         _sy = re.match(r"(\d{4})", str(globals().get("SEASON") or globals().get("SEASON_NOW") or ""))
@@ -902,7 +1004,7 @@ def _ktv_best_shots(s, what="on it", top=3):
             if col == "play_call" and "synergy_iid" not in _sub.columns:
                 _sub = _ktv_call_clips(i, ours=True)          # the shots have no Synergy id: the call's plays do
             _ktv_link(_txt, _sub, f"{nm} {what}")
-            cand.append((100 * r["mean"] - base, _txt))
+            cand.append((100 * r["mean"] - base, _ktv_src(_txt, "Film: our tagged shots")))
     return [t for _, t in sorted(cand, key=lambda z: -z[0])[:top]]
 
 
@@ -929,7 +1031,18 @@ def _ktv_base_defense():
 def _ktv_base_def_sentence():
     """'Olivet plays 2-3 Zone 92% of the time on defense' (rule D6) -- '' when their defense is not tagged."""
     nm, pct = _ktv_base_defense()
-    return f"{_ktv_nm} plays {nm} {pct}% of the time on defense" if nm and pct is not None else ""
+    if not (nm and pct is not None):
+        return ""
+    _n = None
+    try:
+        od = _ktv_load("uww_opp_defense")
+        od = od[(od["opponent"].astype(str) == str(_ktv_short)) & od["item"].astype(str).str.contains("Base", case=False)]
+        _mn = re.search(r"\((\d+)\s*Poss", str(od["what_they_do"].iloc[0])) if len(od) else None
+        _n = int(_mn.group(1)) if _mn else None
+    except Exception:
+        pass
+    return _ktv_src(f"{_ktv_nm} plays {nm} {pct}% of the time on defense",
+                    "Film Tagging: the defense coaches tagged on " + (f"{_n} of " if _n else "") + f"{_ktv_nm}'s defensive possessions")
 
 
 def _ktv_def_family():
@@ -995,7 +1108,7 @@ def _ktv_all_poss():
     try:
         d = d[pd.to_numeric(d["points"], errors="coerce").notna()].copy()
         d["_pts"] = pd.to_numeric(d["points"], errors="coerce")
-        if "skipped" in d.columns:
+        if "skipped" in d.columns and _skip_drops():
             d = d[d["skipped"].astype(str).str.lower() != "true"]
     except Exception:
         d = pd.DataFrame()
@@ -1724,7 +1837,99 @@ def _ktv_glass_lines(pairs, ours_shooting, min_lineup=12, min_call=6):
     return out
 
 
+# The ACTION of every possession this season, for G and H: the coaches' main action, else Synergy's play type said in our
+# words (P&R handler / roll man = Ball Screen, Hand Off = DHO, Off Screen = Off-Ball Screen, Cut, Spot-up, Post-up, ISO =
+# Isolation). Synergy's own wording is never printed. (12/4)
+_KTV_SYN2ACT = {"prballhandler": "Ball Screen", "prrollman": "Ball Screen", "pickandroll": "Ball Screen", "handoff": "DHO",
+                "offscreen": "Off-Ball Screen", "cut": "Cut", "spotup": "Spot-up", "postup": "Post-up", "iso": "Isolation"}
+_KTV_BAD_ACT = {"offensiverebound", "putback", "transition", "noaction", "noactiontagged", "isolation"}
+_KTV_ACT_CLIPS = {}
+
+
+def _ktv_act_clips():
+    if "d" in _KTV_ACT_CLIPS:
+        return _KTV_ACT_CLIPS["d"]
+    d = _ktv_this_season(_ktv_load("uww_play_calls"))
+    try:
+        d = d[~d["decode_quality"].isin(["Needs review"])].copy()
+        if "skipped" in d.columns and _skip_drops():
+            d = d[d["skipped"].astype(str).str.lower() != "true"]
+        d["_pts"] = pd.to_numeric(d["points"], errors="coerce")
+        d = d[d["_pts"].notna()]
+        _sy = d["synergy_play_type"].map(lambda v: _KTV_SYN2ACT.get(_ktv_nk(v), "")) if "synergy_play_type" in d.columns \
+            else pd.Series("", index=d.index)
+        d["_act"] = d["primary_action"].map(_ktv_txt) if "primary_action" in d.columns else ""
+        d.loc[d["_act"] == "", "_act"] = _sy[d["_act"] == ""]
+    except Exception:
+        d = pd.DataFrame()
+    _KTV_ACT_CLIPS["d"] = d
+    return d
+
+
 # --- G. Feature our best look ----------------------------------------------------------------------------
+# CONFIRMED CHANGE (requested 12/4, River Falls analysis: "Feature our best look: BLOB ... usually out of Motion -- This
+# doesn't make sense. BLOB can't be out of Motion and BLOBs are not a Play Call or Play Call Subcategory"). It matched our
+# "series" names (BLOB, Motion ...) against the same names run against them, which mixes a situation, a play call and
+# another team's vocabulary. Now: OUR half-court LOOKS (play call + subcategory, see _ktv_look; never an inbounds play or a
+# bare Motion) that score at or above our average on KTV_BEST_LOOK_MIN_USES+ possessions, matched to them through the
+# look's main ACTION -- what every team has scored against them on that action (KTV_LOOK_MIN_POSS+). The look whose
+# action they defend worst is the one to feature. The older series version is below, switched off
+# (KTV_BEST_LOOK_BY_SERIES = True brings it back).
+_KTV_BEST_LOOK_MIN_USES = int(globals().get("KTV_BEST_LOOK_MIN_USES", 5))
+try:
+    _gc = _ktv_act_clips()
+    if _gc.empty or not {"offense_team", "defense_team"} <= set(_gc.columns):
+        raise ValueError("no tagged possessions yet")
+    _sitg = _gc["play_situation"].astype(str).str.replace(r"\s*\(ATO\)$", "", regex=True).str.strip().str.lower() \
+        if "play_situation" in _gc.columns else pd.Series("half court", index=_gc.index)
+    _ourg = _gc[_gc["offense_team"].astype(str).str.contains("Whitewater", case=False, na=False)
+                & (_gc["possession_side"].astype(str) != "Defense" if "possession_side" in _gc.columns else True)]
+    _ourg_avg = float(_ourg["_pts"].mean()) if len(_ourg) else None
+    _ourh = _ourg[(_sitg.reindex(_ourg.index) == "half court")
+                  & ~_ourg["decode_quality"].isin(["Untagged"])]
+    _ourh = _ourh.assign(_look=_ktv_looks(_ourh))
+    _ourh = _ourh[_ourh["_look"].notna() & ~_ourh["_look"].astype(str).str.match(r"(?i)^(blob|slob|elob)\b")]
+    _vsg = _gc[_gc["defense_team"].astype(str) == str(_ktv_short)]
+    _vsg_all = float(_vsg["_pts"].mean()) if len(_vsg) else None
+    _vsa = _vsg[(_vsg["_act"] != "") & ~_vsg["_act"].map(_ktv_nk).isin(_KTV_BAD_ACT)].groupby("_act")["_pts"].agg(["mean", "count"])
+    _vsa = _vsa[_vsa["count"] >= int(globals().get("KTV_LOOK_MIN_POSS", 6))]
+    if _ourh.empty or _vsa.empty or _ourg_avg is None or _vsg_all is None:
+        raise ValueError("not enough tagged possessions of ours, or run against them, to compare")
+    _cands = []
+    for _lk_, _g in _ourh.groupby("_look"):
+        if len(_g) < _KTV_BEST_LOOK_MIN_USES or float(_g["_pts"].mean()) < _ourg_avg:
+            continue
+        _ac = _g["_act"][_g["_act"] != ""].value_counts()
+        _ac = [a for a in _ac.index if a in _vsa.index]
+        if not _ac:
+            continue
+        _a = _ac[0]
+        _cands.append((float(_vsa.loc[_a, "mean"]), _lk_, _a, _g))
+    _cands = [c for c in _cands if c[0] >= _vsg_all]
+    if not _cands:
+        raise ValueError("none of our better looks runs an action they defend worse than their average")
+    _cands.sort(key=lambda c: (-c[0], -len(c[3])))
+    _them, _lk_, _a, _g = _cands[0]
+    _pl = _g["player"].map(_ktv_txt)
+    _pl = _pl[_pl != ""].value_counts()
+    _who = _pl.index[0] if len(_pl) and int(_pl.iloc[0]) >= 2 else None
+    _ka = (f" ({_a})" if _ktv_nk(_a) not in _ktv_nk(_lk_) else "")
+    _ktv_add("\U0001f3c0", f"Feature our best look: {_lk_}{_ka}",
+             "\n".join([f"Us: {_lk_} {_g['_pts'].mean():.2f} PPP ({len(_g)} Poss) vs our {_ourg_avg:.2f} average",
+                         f"Them: every team scores {_them:.2f} PPP against {_ktv_nm} on the {_a} "
+                         f"({int(_vsa.loc[_a, 'count'])} Poss) vs {_vsg_all:.2f} overall"]
+                        + [f"Also: {c[1]} -- they allow {c[0]:.2f} on the {c[2]}" for c in _cands[1:3]]),
+             _ktv_link(f"We score {_g['_pts'].mean():.2f} PPP on {_lk_} against {_ourg_avg:.2f} overall"
+                       + (f", with {_who} finishing it most" if _who else "") + ".", _g, f"{_lk_} - UW-Whitewater")
+             + " " + _ktv_link(f"It is built on the {_a}, and teams score {_them:.2f} PPP against {_ktv_nm} on the {_a} "
+                               f"({_vsg_all:.2f} overall).", _vsg[_vsg["_act"] == _a], f"{_a} against {_ktv_nm}"),
+             "Data-Driven", "Offense",
+             impact=_ktv_clip(0.3 + (float(_g["_pts"].mean()) - _ourg_avg) / 0.5 + (_them - _vsg_all) / 0.6),
+             confidence=min(len(_g), int(_vsa.loc[_a, "count"])) / 20)
+except Exception as _e:
+    _ktv_problems.append(f"Data-Driven (feature our best look): {_e}")
+
+# --- G (old). Feature our best look, by series -- off unless KTV_BEST_LOOK_BY_SERIES ------------------------------
 # Redesigned (requested): this used to rank our own shot MECHANICS in isolation (catch-and-shoot vs drive vs
 # putback etc., from the Synergy-style chain tags) and crown whichever had the best points-per-attempt, with
 # no check on whether the opponent is actually bad at stopping it, and no floor on real opportunity -- a hot
@@ -1738,6 +1943,8 @@ _G_MIN_OUR_USES = 6       # our own tagged possessions in a series before its PP
 _G_MIN_THEIR_ALLOWED = 5  # possessions run against them (by anyone) before their allowed-PPP is trusted
 
 try:
+    if not globals().get("KTV_BEST_LOOK_BY_SERIES", False):
+        raise StopIteration                                # (12/4) replaced by the look-based G above
     _pcs = _ktv_load("uww_play_call_summary")
     if not _pcs.empty and "possession_side" in _pcs.columns:
         _pcs = _pcs[_pcs["possession_side"].astype(str) != "Defense"]   # OUR offense only (see _ktv_offense_only)
@@ -1814,6 +2021,8 @@ try:
                      f"{_best['ppp_them']:.2f} defending it -- go to it early{_how_in}.",
                      "Data-Driven", "Offense",
                      impact=(0.3 + (_best['ppp_us'] - _our_avg_ppp) / 0.5) if _our_avg_ppp else 0.5, confidence=min(_best['uses_us'], _best['uses_them']) / 20)
+except StopIteration:
+    pass
 except Exception as _e:
     _ktv_problems.append(f"Data-Driven (feature our best look): {_e}")
 
@@ -1834,7 +2043,7 @@ try:
     if _hc.empty or not _need <= set(_hc.columns):
         raise ValueError("no tagged possessions with a main action yet")
     _hc = _hc[~_hc["decode_quality"].isin(["Needs review"])].copy()
-    if "skipped" in _hc.columns:
+    if "skipped" in _hc.columns and _skip_drops():
         _hc = _hc[_hc["skipped"].astype(str).str.lower() != "true"]
     _hc["_pts"] = pd.to_numeric(_hc["points"], errors="coerce")
     _hc = _hc[_hc["_pts"].notna()]
@@ -2045,7 +2254,7 @@ try:
             if "possession_side" in _x.columns:
                 _x = _x[_x["possession_side"].astype(str) != "Defense"]
             _x = _x[~_x["decode_quality"].isin(["Needs review", "Untagged"])] if "decode_quality" in _x.columns else _x
-            if "skipped" in _x.columns:
+            if "skipped" in _x.columns and _skip_drops():
                 _x = _x[_x["skipped"].astype(str).str.lower() != "true"]
             _x["_pts"] = pd.to_numeric(_x["points"], errors="coerce")
             _tp = float(_x["_pts"].mean()) if _x["_pts"].notna().any() else None
@@ -2447,7 +2656,7 @@ try:
     if not _mc.empty:
         _mc = _mc[pd.to_numeric(_mc["points"], errors="coerce").notna()].copy()
         _mc["_pts"] = pd.to_numeric(_mc["points"], errors="coerce")
-        if "skipped" in _mc.columns:
+        if "skipped" in _mc.columns and _skip_drops():
             _mc = _mc[_mc["skipped"].astype(str).str.lower() != "true"]
         _gd = pd.to_datetime(_mc["game_date"], errors="coerce")
         _sy = re.match(r"(\d{4})", str(globals().get("SEASON") or globals().get("SEASON_NOW") or ""))
@@ -2697,6 +2906,9 @@ try:
             _zone = {"zone": " against the zone", "man": " against man-to-man"}.get(_fam, "")
             _p3r_diff = abs(TH_A["p3r"] - US["p3r"]) >= _KTV_MATCHUP_GAP     # (12/2, rule A13) share of threes only when it differs
             _premise = (_ktv_base_def_sentence() + ". ") if _zone and _ktv_base_def_sentence() else ""
+            _ktv_src(f"Teams shoot {TH_A['p3']:.1f}% from three and {TH_A['p2']:.1f}% inside the arc against {_ktv_nm}",
+                     f"Box scores: {TH_A['games']} games of opponents against {_ktv_nm}")
+            _ktv_src(f"We shoot {US['p3']:.1f}% from three and {US['p2']:.1f}% inside", f"Box scores: our {US['games']} games")
             _rs = (_premise + f"Teams shoot {TH_A['p3']:.1f}% from three and {TH_A['p2']:.1f}% inside the arc against {_ktv_nm}"
                    + (f" ({TH_A['p3r']:.0f}% of their shots are threes)" if _p3r_diff else "")
                    + f". We shoot {US['p3']:.1f}% from three and {US['p2']:.1f}% inside"
@@ -2713,8 +2925,8 @@ try:
                 _pp["p2"] = 100 * _pp["m2"] / _pp["a2"]
                 _pp = _pp[_pp["p2"] >= US["p2"] + 5].sort_values("p2", ascending=False).head(3)
                 for i, r in _pp.iterrows():
-                    _in.append(f"{str(i).split()[-1]} shoots {r['p2'] - US['p2']:.0f}% better ({r['p2']:.0f}%) than our team "
-                               "average inside the arc")
+                    _in.append(_ktv_src(f"{str(i).split()[-1]} shoots {r['p2'] - US['p2']:.0f}% better ({r['p2']:.0f}%) than our "
+                                        "team average inside the arc", f"Box scores: our {US['games']} games"))
                 if _fam and not _mc.empty and "defense_faced" in _usO.columns:
                     _in += _ktv_best_within(_usO[_usO["defense_faced"].astype(str).str.contains(_fam, case=False, na=False)],
                                             {"zone": "against a zone", "man": "against man-to-man"}[_fam])
@@ -2930,8 +3142,11 @@ def ktv_topic(headline):
     other off the brief."""
     h = str(headline or "").lower().strip()
     t = None
-    for pat, name in ((r"drive to the (basket|rim)|\bpaint\b", "paint"), (r"rebound|box-?out|\bglass\b|crash", "rebounding"),
-                      (r"free[- ]throw|\bfts?\b", "free-throws"), (r"\bzone\b|shooting threes|let it fly", "zone"),
+    # (12/4) a headline that names the zone is about the zone first: "BALL MOVEMENT & PAINT TOUCHES v. ZONE" is how to attack
+    # their zone, not a paint key -- it had given the coaches' bonus to "Don't allow Olivet to drive to the basket"
+    for pat, name in ((r"\bzone\b|shooting threes|let it fly", "zone"),
+                      (r"drive to the (basket|rim)|\bpaint\b", "paint"), (r"rebound|box-?out|\bglass\b|crash", "rebounding"),
+                      (r"free[- ]throw|\bfts?\b", "free-throws"),
                       (r"close out|three-point|3-point|\bthrees?\b", "perimeter"), (r"shot clock|early offense", "shot-clock"),
                       (r"after-timeout|our timeouts|\bato\b", "timeouts"), (r"slow the game|\btempo\b|\bpace\b|transition", "tempo"),
                       (r"inbounds", "inbounds"), (r"high-volume (actions|looks)", "their-actions"),
@@ -3008,7 +3223,8 @@ _KTV_SET_KEYS = ("take away their go-to set:", "know their best set:", "call our
                   "take away their go-to play call:", "know their best play call:", "go to our best play call:")
 _KTV_LINK_TOPICS = (
     ("rebounding", r"rebound|\bglass\b|box[- ]?out|second[- ]chance|\bcrash"),
-    ("paint", r"\bpaint\b|\bbasket\b|\brim\b|\bdrives?\b"),
+    ("paint", r"\bpaint\b|\bbasket\b|\brim\b|\bdrives?\b|\binside\b|\btouches\b"),
+    ("zone", r"\bzones?\b|2-3|1-3-1|3-2"),
     ("transition", r"transition|\btempo\b|\bpace\b|fast ?break"),
     ("threes", r"\bthrees?\b|\b3'?s\b|3-point|perimeter|c&s|close ?outs?"),
     ("screens", r"screen|\bdho\b|hand-?offs?"),
@@ -3132,9 +3348,15 @@ try:
         if _row.get("source") not in KTV_BRIEF_RULES["staff_sources"] or str(_row.get("reasoning") or "").strip():
             continue
         _tp = _ktv_link_topics(_row.get("headline"))
-        _hit = next((d for d in _ktv_data
-                     if _tp & _ktv_link_topics(str(d["headline"]) + " " + str(d["reasoning"]))), None) if _tp else None
+        # (12/4) a data key whose HEADLINE is on the same subject first, then the one sharing the most subjects, then the score --
+        # "Ball movement & paint touches v. zone" took "Funnel them into their worst high-volume looks" because one word of
+        # its reasoning matched, over "Get the ball inside before shooting threes against the zone"
+        _cands = [(len(_tp & _ktv_link_topics(d["headline"])), len(_tp & _ktv_link_topics(str(d["headline"]) + " " + str(d["reasoning"]))),
+                   ktv_priority(d), _j, d) for _j, d in enumerate(_ktv_data)] if _tp else []
+        _cands = [c for c in _cands if c[1]]
+        _hit = max(_cands, key=lambda c: (c[0], c[1], c[2], -c[3]))[4] if _cands else None
         if _hit is not None:
+            _ktv_src(f"From the numbers: {str(_hit['headline']).rstrip('.')}", f"Linked from the computed key \"{str(_hit['headline']).rstrip('.')}\"")
             _row["reasoning"] = f"From the numbers: {str(_hit['headline']).rstrip('.')}. {_hit['reasoning']}"
             _row["evidence"] = f"Linked data key: {_hit['headline']}"
 except Exception as _e:
@@ -3182,6 +3404,10 @@ else:
                 _cl = _ktv_strength_clause(_strs[0], _p[0], topic_words=_KTV_TOPIC_WORDS.get(_tp(_kr["headline"]), ()),
                                            whole=str(_kr["headline"]) + " " + (_p[1] if len(_p) > 1 else ""))
                 if _cl:
+                    _st_nm = re.sub(r"(?i)^opponent strength:\s*", "", _strs[0]).strip()
+                    _st_lab = "Coaches' scouting report (Team Strengths): \"" + _st_nm + "\""
+                    _ktv_src(_cl.strip(), _st_lab)
+                    _ktv_src(re.sub(r"^and\s+", "", _cl.strip()), _st_lab)
                     # a first sentence that is about them only takes the clause; one that also talks about us ("...; we play
                     # at 70") gets it as its own sentence right after, so it can't read as being about us
                     if re.search(r";|\bwe\b|\bour\b|\bus\b", _p[0], re.I):
@@ -3254,7 +3480,7 @@ else:
                     _they_better = (t > u) == _hib
                     if _rel < _KTV_TS_MIN_REL or _they_better != (_want == "better"):
                         continue                      # too close, or it points the other way (rule A15)
-                    _sx = _ts_sentence(_st)
+                    _sx = _ktv_src(_ts_sentence(_st), f"Box scores (team stats): {_TS_TH['games']} of their games, {_TS_US['games']} of ours")
                     if _sx.lower() in str(_kr.get("reasoning") or "").lower():
                         continue
                     _add.append(_sx)
@@ -3277,6 +3503,7 @@ else:
     except Exception as _tse:
         _ktv_problems.append(f"Team stats on keys: {_tse}")
     ktv_keys["priority_score"] = ktv_keys.apply(ktv_priority, axis=1)
+    ktv_keys["reasoning_sources"] = [_ktv_sentence_sources(r_, s_) for r_, s_ in zip(ktv_keys["reasoning"], ktv_keys["source"])]
     ktv_keys = ktv_keys[_KTV_COLS]
 
 ktv_keys.to_csv(os.path.join(APP_DATA_DIR, "uww_ktv_keys.csv"), index=False)

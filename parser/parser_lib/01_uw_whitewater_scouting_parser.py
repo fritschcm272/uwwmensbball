@@ -84,7 +84,16 @@ def _auto_reference_after_last_game():
 
 
 reference_date_str = str(globals().get("REFERENCE_DATE") or "2026-1-7")
-if [g for g in (globals().get("EXTRA_GAMES") or []) if g and g.get("opponent")]:
+# CONFIRMED BUG (fixed 12/4, parser_analysis for UW-River Falls stopped with FramesNotReady on the 11/30 HowardPayne@Olivet
+# game): parser_analysis sets EXTRA_GAMES (the team as a game the day after ITS reference date, today by default), and this
+# rule then moved the run's date back to the day after UWW's last game (11/29) -- so every game the analyzed team played
+# after our last game was "in the future" and left out, and the frame check (which uses REFERENCE_DATE) disagreed with the
+# play calls (which use this date). A team analysis now runs on its own REFERENCE_DATE.
+_rd_analysis = bool(globals().get("ANALYSIS_MODE")) and str(globals().get("REFERENCE_DATE") or "").strip()
+if _rd_analysis:
+    print(f"Team analysis: the run's date is {reference_date_str} (parser_analysis' REFERENCE_DATE) -- every game played "
+          f"before it counts")
+if not _rd_analysis and [g for g in (globals().get("EXTRA_GAMES") or []) if g and g.get("opponent")]:
     _last_game = _auto_reference_after_last_game()
     if _last_game is not None:
         _ref = _last_game + timedelta(days=1)
