@@ -1,4 +1,42 @@
 scouted_opponent,side,team,action,possessions,pct,tagged_possessions,games,order
+Olivet Comets,Banked,Alma Scots,No action tagged,85,58.6,145,2,0
+Olivet Comets,Banked,Alma Scots,Ball screen (any),42,29.0,145,2,1
+Olivet Comets,Banked,Alma Scots,"DHO / handoff (incl. Zoom, Pistol, Give)",10,6.9,145,2,2
+Olivet Comets,Banked,Alma Scots,Swing / ball reversal,0,0.0,145,2,3
+Olivet Comets,Banked,Alma Scots,Pinch post (throw / pass to the pinch),0,0.0,145,2,4
+Olivet Comets,Banked,Alma Scots,Down screen,6,4.1,145,2,5
+Olivet Comets,Banked,Alma Scots,Isolation,0,0.0,145,2,6
+Olivet Comets,Banked,Alma Scots,Post entry / throw to the 5,0,0.0,145,2,7
+Olivet Comets,Banked,Alma Scots,Split action (incl. split scissors),0,0.0,145,2,8
+Olivet Comets,Banked,Alma Scots,Over,0,0.0,145,2,9
+Olivet Comets,Banked,Alma Scots,"Cuts (backdoor, slot, shallow, flash)",0,0.0,145,2,10
+Olivet Comets,Banked,Alma Scots,Flare,2,1.4,145,2,11
+Olivet Comets,Banked,Alma Scots,Stagger,0,0.0,145,2,12
+Olivet Comets,Banked,Alma Scots,Cross / back screen,0,0.0,145,2,13
+Olivet Comets,Banked,Alma Scots,Scissors,0,0.0,145,2,14
+Olivet Comets,Banked,Alma Scots,Pass to corner,0,0.0,145,2,15
+Olivet Comets,Banked,Alma Scots,Ghost,0,0.0,145,2,16
+Olivet Comets,Banked,Alma Scots,Rifle,0,0.0,145,2,17
+Olivet Comets,Banked,Alma Scots,Wide pin,0,0.0,145,2,18
+Olivet Comets,Banked,Earlham College Quakers,No action tagged,43,65.2,66,1,0
+Olivet Comets,Banked,Earlham College Quakers,Ball screen (any),16,24.2,66,1,1
+Olivet Comets,Banked,Earlham College Quakers,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,66,1,2
+Olivet Comets,Banked,Earlham College Quakers,Swing / ball reversal,0,0.0,66,1,3
+Olivet Comets,Banked,Earlham College Quakers,Pinch post (throw / pass to the pinch),0,0.0,66,1,4
+Olivet Comets,Banked,Earlham College Quakers,Down screen,3,4.5,66,1,5
+Olivet Comets,Banked,Earlham College Quakers,Isolation,0,0.0,66,1,6
+Olivet Comets,Banked,Earlham College Quakers,Post entry / throw to the 5,0,0.0,66,1,7
+Olivet Comets,Banked,Earlham College Quakers,Split action (incl. split scissors),0,0.0,66,1,8
+Olivet Comets,Banked,Earlham College Quakers,Over,0,0.0,66,1,9
+Olivet Comets,Banked,Earlham College Quakers,"Cuts (backdoor, slot, shallow, flash)",0,0.0,66,1,10
+Olivet Comets,Banked,Earlham College Quakers,Flare,4,6.1,66,1,11
+Olivet Comets,Banked,Earlham College Quakers,Stagger,0,0.0,66,1,12
+Olivet Comets,Banked,Earlham College Quakers,Cross / back screen,0,0.0,66,1,13
+Olivet Comets,Banked,Earlham College Quakers,Scissors,0,0.0,66,1,14
+Olivet Comets,Banked,Earlham College Quakers,Pass to corner,0,0.0,66,1,15
+Olivet Comets,Banked,Earlham College Quakers,Ghost,0,0.0,66,1,16
+Olivet Comets,Banked,Earlham College Quakers,Rifle,0,0.0,66,1,17
+Olivet Comets,Banked,Earlham College Quakers,Wide pin,0,0.0,66,1,18
 Olivet Comets,Banked,Elmhurst University Bluejays,No action tagged,17,68.0,25,1,0
 Olivet Comets,Banked,Elmhurst University Bluejays,Ball screen (any),4,16.0,25,1,1
 Olivet Comets,Banked,Elmhurst University Bluejays,"DHO / handoff (incl. Zoom, Pistol, Give)",2,8.0,25,1,2
@@ -75,6 +113,25 @@ Olivet Comets,Banked,Transylvania University Pioneers,Pass to corner,0,0.0,73,1,
 Olivet Comets,Banked,Transylvania University Pioneers,Ghost,0,0.0,73,1,16
 Olivet Comets,Banked,Transylvania University Pioneers,Rifle,0,0.0,73,1,17
 Olivet Comets,Banked,Transylvania University Pioneers,Wide pin,0,0.0,73,1,18
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,No action tagged,40,54.8,73,1,0
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Ball screen (any),31,42.5,73,1,1
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,"DHO / handoff (incl. Zoom, Pistol, Give)",2,2.7,73,1,2
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Swing / ball reversal,0,0.0,73,1,3
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Pinch post (throw / pass to the pinch),0,0.0,73,1,4
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Down screen,0,0.0,73,1,5
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Isolation,0,0.0,73,1,6
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Post entry / throw to the 5,0,0.0,73,1,7
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Split action (incl. split scissors),0,0.0,73,1,8
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Over,0,0.0,73,1,9
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,"Cuts (backdoor, slot, shallow, flash)",0,0.0,73,1,10
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Flare,0,0.0,73,1,11
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Stagger,0,0.0,73,1,12
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Cross / back screen,0,0.0,73,1,13
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Scissors,0,0.0,73,1,14
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Pass to corner,0,0.0,73,1,15
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Ghost,0,0.0,73,1,16
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Rifle,0,0.0,73,1,17
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Wide pin,0,0.0,73,1,18
 Olivet Comets,Opponent,Olivet Comets,No action tagged,101,73.7,137,2,0
 Olivet Comets,Opponent,Olivet Comets,Ball screen (any),25,18.2,137,2,1
 Olivet Comets,Opponent,Olivet Comets,"DHO / handoff (incl. Zoom, Pistol, Give)",7,5.1,137,2,2

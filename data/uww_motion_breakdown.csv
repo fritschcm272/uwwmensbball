@@ -1,4 +1,11 @@
 scouted_opponent,side,team,motion_family,uses,share_pct,ppp,actions,trigger,screener,finish,games
+Olivet Comets,Banked,Alma Scots,Motion,8,62,0.0,Motion (5) · Motion Blob Motion (3),,,P&R Ball Handler (6) · Off Screen (2),2
+Olivet Comets,Banked,Alma Scots,SLOB Motion,3,23,0.0,SLOB Motion Slob Motion (3),,,P&R Ball Handler (3),2
+Olivet Comets,Banked,Alma Scots,Knicks Motion,2,15,1.5,Knicks Motion (2),,,ISO (1) · P&R Ball Handler (1),1
+Olivet Comets,Banked,Earlham College Quakers,Motion,20,83,1.0,Motion (20),,Raphael Anyia (3),P&R Ball Handler (14) · Off Screen (6),1
+Olivet Comets,Banked,Earlham College Quakers,Chin Motion,2,8,1.5,Chin Motion Chin Motion (2),,,P&R Ball Handler (2),1
+Olivet Comets,Banked,Earlham College Quakers,Booty Motion,1,4,0.0,Booty Motion (1),,,Off Screen (1),1
+Olivet Comets,Banked,Earlham College Quakers,Ram Motion,1,4,,Ram Motion (1),,,Non Possession (1),1
 Olivet Comets,Banked,Elmhurst University Bluejays,Motion,3,100,1.0,Motion (3),,,Post-Up (1) · Hand Off (1),1
 Olivet Comets,Banked,Hope College Flying Dutchmen,Motion,6,67,1.5,Motion (6),,,P&R Ball Handler (4) · ISO (1),1
 Olivet Comets,Banked,Hope College Flying Dutchmen,41 Motion,3,33,1.0,41 Motion 41 Motion (3),,,Post-Up (2) · P&R Ball Handler (1),1
@@ -7,6 +14,9 @@ Olivet Comets,Banked,Olivet Comets,Motion,3,8,0.67,Motion Spread (1) · Motion B
 Olivet Comets,Banked,Olivet Comets,BLOB 4-1 Motion,1,2,0.0,BLOB 4-1 Motion (1),,,Post-Up (1),1
 Olivet Comets,Banked,Olivet Comets,Horns Motion,1,2,3.0,Horns Motion (1),,,Spot-Up (1),1
 Olivet Comets,Banked,Transylvania University Pioneers,Motion,25,100,0.79,Motion (25),,Hunter Barr (4) · Nate Coen (2),P&R Ball Handler (24) · Hand Off (1),1
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Motion,29,94,1.19,Motion (29),,Bryce Appel (5),P&R Ball Handler (27) · Hand Off (2),1
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,Horns Motion,1,3,0.0,Horns Motion (1),,Andrew Rocksvold (1),P&R Ball Handler (1),1
+Olivet Comets,Banked,Wisconsin Lutheran Warriors,SLOB Motion,1,3,2.0,SLOB Motion Slob Motion (1),,,P&R Ball Handler (1),1
 Olivet Comets,Opponent,Olivet Comets,Motion,23,58,1.0,Motion Spread (12) · Motion Wheel (9) · Motion Blob Motion (2),,Mike Okello (1),P&R Ball Handler (6) · Post-Up (5),1
 Olivet Comets,Opponent,Olivet Comets,41 Motion,2,5,0.5,41 Motion 41 Motion (2),,,Post-Up (1) · Spot-Up (1),1
 Olivet Comets,Opponent,Olivet Comets,Chin Motion,2,5,1.5,Chin Motion Chin Motion (2),,,ISO (1) · Hand Off (1),2

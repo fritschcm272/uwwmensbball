@@ -1,5 +1,11 @@
 side,scouted_opponent,offense_team,team,side_of_ball,role,player,action,read,uses,games,ppp,share_pct
+Banked,Olivet Comets,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Slip,2,2,0.0,67.0
+Banked,Olivet Comets,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Pop,1,1,0.0,33.0
+Banked,Olivet Comets,Alma Scots,Alma Scots,Offense,Screener,Dalton Dudas,Ball Screen,Slip,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,Carroll (WI) Pioneers,Defense,Off-ball defender,#23 Jimmy Tarjan,Flare,Through,1,1,0.0,100.0
+Banked,Olivet Comets,Earlham College Quakers,Earlham College Quakers,Offense,Screener,Raphael Anyia,Ball Screen,Pop,1,1,3.0,33.0
+Banked,Olivet Comets,Earlham College Quakers,Earlham College Quakers,Offense,Screener,Raphael Anyia,Ball Screen,Roll,1,1,0.0,33.0
+Banked,Olivet Comets,Earlham College Quakers,Earlham College Quakers,Offense,Screener,Raphael Anyia,Ball Screen,Slip,1,1,2.0,33.0
 UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#20 Andy Colvin,Ball Screen,Pop,1,1,0.0,100.0
 UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#21 Talen Pearson,Ball Screen,Pop,1,1,0.0,100.0
 UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Pop,1,1,0.0,100.0
@@ -38,3 +44,8 @@ UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,25.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0
 UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Down Screen,Pop,1,1,0.0,100.0
+Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Andrew Rocksvold,Ball Screen,Roll,1,1,,50.0
+Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Andrew Rocksvold,Ball Screen,Slip,1,1,0.0,50.0
+Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Roll,2,1,1.5,40.0
+Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Slip,2,1,2.0,40.0
+Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Pop,1,1,3.0,20.0
