@@ -1,2 +1,6 @@
 opponent,file,severity,check,detail
 Olivet Comets,scouting_brief_Olivet_Comets.html,problem,missing section,no ROSTER section in the brief
+Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,"""Schipper: Rim protector (3.1 blocks per 40 min)"" is on the brief but not in uww_ktv_keys.csv"
+Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,"""Schipper: Out of the post: his passes hurt more than his shots (1.50 v 0.14 PPP)"" is on the brief but not in uww_ktv_keys.csv"
+Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,"""Hardy: Mostly a post-up player (45% of his possessions, 0.70 PPP)"" is on the brief but not in uww_ktv_keys.csv"
+Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,"""Schipper: Screener in ball screens: pops and slips"" is on the brief but not in uww_ktv_keys.csv"
