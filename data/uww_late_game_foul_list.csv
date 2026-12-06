@@ -1,8 +1,9 @@
 opponent,player,call,ft_pct,ft_pct_adj,ftm,fta,games,note,is_sample
-Alma Scots,Luciano Guerrazzi,Foul,41.2,48.7,7,17,7,,False
+Alma Scots,Logan St. Martin,Foul,25.0,44.3,2,8,5,,False
 Alma Scots,Dalton Dudas,Foul,44.4,50.8,8,18,7,,False
-Alma Scots,Donovan Collins,Neutral,62.5,65.7,5,8,7,,False
-Alma Scots,Joss Bradley,Neutral,70.4,70.3,19,27,7,,False
-Alma Scots,Elijah Sykes,Neutral,76.9,74.7,10,13,5,,False
-Alma Scots,Adam Dugener,Do not foul,80.0,78.5,28,35,7,,False
-Alma Scots,Preston Malpass,Do not foul,100.0,82.0,4,4,7,"4-for-4 -- small sample, but no reason to put him on the line",False
+Alma Scots,Luciano Guerrazzi,Foul,52.2,55.9,12,23,8,,False
+Alma Scots,Donovan Collins,Neutral,61.5,64.2,8,13,8,,False
+Alma Scots,Joss Bradley,Neutral,67.9,68.2,19,28,8,,False
+Alma Scots,Adam Dugener,Neutral,72.7,72.4,32,44,8,,False
+Alma Scots,Elijah Sykes,Neutral,76.5,74.8,13,17,6,,False
+Alma Scots,Preston Malpass,Do not foul,100.0,82.0,4,4,8,"4-for-4 -- small sample, but no reason to put him on the line",False

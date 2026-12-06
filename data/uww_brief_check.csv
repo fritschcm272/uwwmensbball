@@ -1,6 +1,5 @@
 opponent,file,severity,check,detail
 Alma Scots,scouting_brief_Alma_Scots.html,problem,missing section,no ROSTER section in the brief
-Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Scoring/pace context"" is on the brief but not in uww_ktv_keys.csv"
-Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Williams: Mostly a spot-up shooter (50% of his possessions, 0.00 PPP)"" is on the brief but not in uww_ktv_keys.csv"
-Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Rodich: When in transition, they are trying to find him and he gets to the rim 100% of the"" is on the brief but not in uww_ktv_keys.csv"
-Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Collins: Mostly a spot-up shooter (37% of his possessions, 0.90 PPP)"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Martin: Foul-prone (6.5 fouls per 40 min)"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Dugener: His threes (8 of 20): catch-and-shoot 5 of 6 · off screens 0 of 3 (fouled 2) · pu"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Bradley: In ball screens (27, 0.96 PPP): passes out 13, rim 6, pull-up two 3"" is on the brief but not in uww_ktv_keys.csv"

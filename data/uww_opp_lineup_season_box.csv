@@ -1,98 +1,111 @@
 lineup,GP,MIN,+/-,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,REB,AST,STL,BLK,TO,PF,FG%,3P%,FT%
 "Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Luciano Guerrazzi",4,48.0,33.0,106,40,75,10,26,16,29,26,38,64,22,5,7,18,20,53.3,38.5,55.2
-"Adam Dugener, Donovan Collins, Joss Bradley, Logan St. Martin, Luciano Guerrazzi",3,26.0,14.0,66,23,42,9,17,11,12,9,19,28,10,5,0,10,13,54.8,52.9,91.7
-"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich",3,12.3,7.0,35,13,23,3,4,6,8,6,4,10,4,5,1,1,2,56.5,75.0,75.0
-"Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi",3,10.5,-6.0,14,6,18,1,10,1,5,7,6,13,4,2,1,2,5,33.3,10.0,20.0
+"Adam Dugener, Donovan Collins, Joss Bradley, Logan St. Martin, Luciano Guerrazzi",4,32.2,20.0,83,28,50,10,18,17,19,11,26,37,12,5,1,12,16,56.0,55.6,89.5
+"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich",4,15.3,7.0,39,14,30,3,5,8,10,8,7,15,5,5,1,1,5,46.7,60.0,80.0
+"Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi",4,14.0,-15.0,16,6,20,1,11,3,8,7,7,14,4,2,1,4,7,30.0,9.1,37.5
 "Derian Williams, Donovan Collins, Joss Bradley, Logan St. Martin, Luciano Guerrazzi",1,8.6,-5.0,6,2,14,1,9,1,2,3,9,12,1,2,0,3,6,14.3,11.1,50.0
+"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Preston Malpass",4,7.8,7.0,15,5,13,3,9,2,4,4,7,11,2,1,0,0,3,38.5,33.3,50.0
 "Adam Dugener, Derian Williams, Joss Bradley, Luciano Guerrazzi, Raine Rodich",3,7.2,-2.0,16,6,13,1,3,3,4,4,3,7,4,1,0,0,3,46.2,33.3,75.0
-"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Preston Malpass",3,6.4,7.0,13,4,11,3,8,2,4,4,7,11,2,0,0,0,3,36.4,37.5,50.0
 "Derian Williams, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Preston Malpass",2,6.0,5.0,12,5,8,0,2,2,2,0,3,3,3,3,1,1,2,62.5,0.0,100.0
 "Derian Williams, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,5.6,-6.0,2,1,7,0,5,0,0,0,6,6,0,0,1,2,1,14.3,0.0,
 "Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Logan St. Martin",1,5.3,-1.0,9,4,6,1,2,0,0,0,5,5,1,1,0,3,1,66.7,50.0,
 "Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi",1,5.2,-4.0,9,3,8,1,2,2,2,1,3,4,2,2,0,1,1,37.5,50.0,100.0
 "Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass",2,4.8,-3.0,2,1,6,0,1,0,0,2,5,7,0,0,0,3,2,16.7,0.0,
+"Adam Dugener, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Preston Malpass",3,4.8,-4.0,3,0,3,0,1,3,5,2,4,6,0,0,3,3,1,0.0,0.0,60.0
 "Adam Dugener, Dalton Dudas, Elijah Sykes, Joss Bradley, Logan St. Martin",1,4.7,-2.0,8,3,7,1,1,1,3,1,1,2,1,1,0,2,2,42.9,100.0,33.3
+"Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Preston Malpass",3,4.6,-1.0,10,4,8,1,2,1,3,5,1,6,1,1,0,1,1,50.0,50.0,33.3
 "Elijah Sykes, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,4.1,-1.0,6,3,6,0,0,0,0,0,3,3,1,1,0,2,0,50.0,,
 "Adam Dugener, Dalton Dudas, Derian Williams, Elijah Sykes, Preston Malpass",2,3.7,4.0,7,3,6,1,3,0,2,3,4,7,1,2,0,2,1,50.0,33.3,0.0
 "Derian Williams, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,3.5,-4.0,6,3,8,0,1,0,0,2,2,4,1,0,0,0,0,37.5,0.0,
 "Dalton Dudas, Derian Williams, Elijah Sykes, Joss Bradley, Luciano Guerrazzi",1,3.2,2.0,7,3,5,0,0,1,2,1,4,5,1,0,1,1,0,60.0,,50.0
-"Adam Dugener, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Preston Malpass",2,3.2,-2.0,2,0,2,0,1,2,2,0,3,3,0,0,3,1,0,0.0,0.0,100.0
+"Adam Dugener, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,3.1,0.0,9,4,5,1,2,0,0,1,1,2,2,2,0,0,1,80.0,50.0,
 "Adam Dugener, Elijah Sykes, Joss Bradley, Preston Malpass, Raine Rodich",1,3.0,4.0,6,3,6,0,0,0,0,2,3,5,1,0,0,1,3,50.0,,
+"Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin, Raine Rodich",1,3.0,-1.0,8,3,5,2,3,0,0,0,0,0,3,1,0,0,2,60.0,66.7,
 "Adam Dugener, Derian Williams, Elijah Sykes, Joss Bradley, Luciano Guerrazzi",1,2.9,3.0,8,4,8,0,2,0,0,3,2,5,1,0,0,0,0,50.0,0.0,
 "Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi, Raine Rodich",1,2.8,-5.0,5,2,5,1,3,0,0,0,2,2,1,0,0,1,1,40.0,33.3,
-"Adam Dugener, Donovan Collins, Elijah Sykes, Logan St. Martin, Preston Malpass",1,2.7,-1.0,6,3,5,0,2,0,0,0,1,1,0,0,0,0,1,60.0,0.0,
 "Dalton Dudas, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,2.7,1.0,9,3,6,1,1,2,3,1,2,3,0,0,0,0,0,50.0,100.0,66.7
-"Derian Williams, Jaxon Jurmu, Joss Bradley, Preston Malpass, Raine Rodich",1,2.7,3.0,9,3,6,1,1,2,2,2,2,4,1,0,0,0,2,50.0,100.0,100.0
-"Adam Dugener, Dalton Dudas, Derian Williams, Joss Bradley, Luciano Guerrazzi",2,2.7,-2.0,5,1,7,0,2,3,4,5,3,8,0,0,1,1,0,14.3,0.0,75.0
 "Adam Dugener, Dalton Dudas, Donovan Collins, Jaxon Jurmu, Luciano Guerrazzi",2,2.7,3.0,8,3,4,2,3,0,1,0,2,2,2,1,0,1,2,75.0,66.7,0.0
 "Derian Williams, Elijah Sykes, Jaxon Jurmu, Joshua Oziwele, Raine Rodich",1,2.7,1.0,6,3,5,0,1,0,0,1,3,4,1,0,1,1,3,60.0,0.0,
-"Adam Dugener, Dalton Dudas, Elijah Sykes, Jaxon Jurmu, Logan St. Martin",1,2.6,-3.0,2,1,5,0,1,0,0,1,3,4,0,0,0,1,1,20.0,0.0,
+"Adam Dugener, Donovan Collins, Elijah Sykes, Logan St. Martin, Preston Malpass",1,2.7,-1.0,6,3,5,0,2,0,0,0,1,1,0,0,0,0,1,60.0,0.0,
+"Adam Dugener, Dalton Dudas, Derian Williams, Joss Bradley, Luciano Guerrazzi",2,2.7,-2.0,5,1,7,0,2,3,4,5,3,8,0,0,1,1,0,14.3,0.0,75.0
+"Derian Williams, Jaxon Jurmu, Joss Bradley, Preston Malpass, Raine Rodich",1,2.7,3.0,9,3,6,1,1,2,2,2,2,4,1,0,0,0,2,50.0,100.0,100.0
 "Adam Dugener, Donovan Collins, Jaxon Jurmu, Luciano Guerrazzi, Preston Malpass",1,2.6,-1.0,2,1,6,0,4,0,1,1,3,4,0,2,1,0,0,16.7,0.0,0.0
 "Adam Dugener, Donovan Collins, Geo Cannon, Preston Malpass, Raine Rodich",1,2.6,2.0,4,2,5,0,1,0,0,1,2,3,0,1,1,0,0,40.0,0.0,
 "Adam Dugener, Donovan Collins, Geo Cannon, Joss Bradley, Luciano Guerrazzi",1,2.6,5.0,8,3,5,1,2,1,2,2,3,5,0,0,0,0,0,60.0,50.0,50.0
+"Adam Dugener, Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin",2,2.6,5.0,10,2,6,0,2,6,9,5,1,6,1,0,0,0,1,33.3,0.0,66.7
+"Adam Dugener, Dalton Dudas, Elijah Sykes, Jaxon Jurmu, Logan St. Martin",1,2.6,-3.0,2,1,5,0,1,0,0,1,3,4,0,0,0,1,1,20.0,0.0,
 "Dalton Dudas, Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi",2,2.5,2.0,8,3,5,1,3,1,2,1,5,6,2,0,1,1,3,60.0,33.3,50.0
+"Donovan Collins, Elijah Sykes, Luciano Guerrazzi, Preston Malpass, Raine Rodich",1,2.5,-1.0,4,2,4,0,1,0,0,1,0,1,0,0,0,1,1,50.0,0.0,
 "Dalton Dudas, Derian Williams, Elijah Sykes, Joss Bradley, Preston Malpass",1,2.4,2.0,3,1,4,1,1,0,0,0,4,4,1,1,0,2,1,25.0,100.0,
 "Adam Dugener, Dalton Dudas, Donovan Collins, Geo Cannon, Raine Rodich",1,2.4,-1.0,1,0,4,0,1,1,1,4,2,6,0,0,1,2,1,0.0,0.0,100.0
+"Adam Dugener, Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi",4,2.3,0.0,4,0,5,0,3,4,6,2,2,4,0,0,0,0,1,0.0,0.0,66.7
 "Dalton Dudas, Derian Williams, Donovan Collins, Geo Cannon, Raine Rodich",1,2.3,-2.0,6,3,4,0,0,0,0,0,1,1,0,0,0,0,2,75.0,,
 "Adam Dugener, Dalton Dudas, Elijah Sykes, Jaxon Jurmu, Preston Malpass",1,2.2,1.0,7,3,4,1,2,0,0,0,1,1,1,0,0,0,2,75.0,50.0,
 "Adam Dugener, Dalton Dudas, Donovan Collins, Geo Cannon, Luciano Guerrazzi",1,2.1,-7.0,0,0,5,0,1,0,0,2,0,2,0,0,0,0,2,0.0,0.0,
+"Adam Dugener, Derian Williams, Logan St. Martin, Luciano Guerrazzi, Raine Rodich",1,2.0,-3.0,2,0,3,0,2,2,4,3,1,4,0,0,0,1,1,0.0,0.0,50.0
+"Donovan Collins, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,2.0,1.0,3,1,2,1,1,0,0,1,0,1,1,0,0,1,1,50.0,100.0,
 "Derian Williams, Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass",1,2.0,7.0,11,4,4,1,1,2,2,0,1,1,3,2,0,0,1,100.0,100.0,100.0
 "Dalton Dudas, Derian Williams, Donovan Collins, Elijah Sykes, Luciano Guerrazzi",1,2.0,1.0,8,2,3,2,3,2,2,0,1,1,1,0,0,0,3,66.7,66.7,100.0
-"Adam Dugener, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Preston Malpass",1,1.8,4.0,5,2,4,1,2,0,0,1,2,3,0,0,0,0,1,50.0,50.0,
-"Adam Dugener, Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin",1,1.8,7.0,9,2,5,0,2,5,7,3,1,4,1,0,0,0,0,40.0,0.0,71.4
-"Adam Dugener, Dalton Dudas, Derian Williams, Donovan Collins, Raine Rodich",1,1.8,8.0,8,3,5,2,4,0,0,2,1,3,2,0,0,0,0,60.0,50.0,
 "Adam Dugener, Dalton Dudas, Donovan Collins, Elijah Sykes, Luciano Guerrazzi",1,1.8,5.0,6,3,3,0,0,0,0,0,0,0,1,0,0,0,1,100.0,,
-"Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Preston Malpass",2,1.7,2.0,4,2,3,0,1,0,0,1,1,2,0,0,0,1,1,66.7,0.0,
+"Adam Dugener, Dalton Dudas, Derian Williams, Donovan Collins, Raine Rodich",1,1.8,8.0,8,3,5,2,4,0,0,2,1,3,2,0,0,0,0,60.0,50.0,
+"Adam Dugener, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Preston Malpass",1,1.8,4.0,5,2,4,1,2,0,0,1,2,3,0,0,0,0,1,50.0,50.0,
 "Adam Dugener, Dalton Dudas, Donovan Collins, Elijah Sykes, Preston Malpass",1,1.7,0.0,4,2,4,0,2,0,0,0,0,0,0,0,0,0,1,50.0,0.0,
 "Jayden Hanson, Jody Jackson, Michael Lindquist, Ryan Mossburg, Tyler Pangborn",1,1.7,-3.0,3,1,3,1,3,0,0,0,0,0,1,0,0,0,2,33.3,33.3,
 "Carlos Williams, Geo Cannon, Jaxon Jurmu, Joshua Oziwele, Liam Adams",1,1.6,1.0,4,2,3,0,0,0,0,0,2,2,1,1,0,0,0,66.7,,
+"Adam Dugener, Elijah Sykes, Luciano Guerrazzi, Preston Malpass, Raine Rodich",1,1.6,0.0,2,1,3,0,1,0,0,1,2,3,0,0,0,0,0,33.3,0.0,
+"Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Raine Rodich",1,1.6,-2.0,3,1,2,0,0,1,2,2,0,2,1,1,0,1,0,50.0,,50.0
 "Adam Dugener, Dalton Dudas, Geo Cannon, Jaxon Jurmu, Joshua Oziwele",1,1.5,4.0,5,2,3,1,1,0,0,1,2,3,1,0,0,0,1,66.7,100.0,
 "Adam Dugener, Jaxon Jurmu, Joss Bradley, Logan St. Martin, Preston Malpass",1,1.5,-3.0,0,0,2,0,1,0,0,1,1,2,0,0,0,1,0,0.0,0.0,
 "Adam Dugener, Donovan Collins, Jaxon Jurmu, Logan St. Martin, Luciano Guerrazzi",1,1.5,-7.0,0,0,1,0,0,0,0,0,1,1,0,0,0,1,1,0.0,,
-"Adam Dugener, Derian Williams, Elijah Sykes, Luciano Guerrazzi, Preston Malpass",1,1.4,-2.0,2,1,3,0,0,0,0,0,0,0,1,1,0,1,1,33.3,,
-"Carlos Williams, Jody Jackson, Joshua Oziwele, Parker Sundman, Ryan Mossburg",1,1.4,2.0,6,2,2,2,2,0,0,0,1,1,1,0,0,1,1,100.0,100.0,
-"Dalton Dudas, Derian Williams, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,1.4,-5.0,0,0,2,0,0,0,0,0,1,1,0,0,0,0,0,0.0,,
 "Dalton Dudas, Donovan Collins, Geo Cannon, Jaxon Jurmu, Raine Rodich",1,1.4,-2.0,2,1,3,0,1,0,1,1,0,1,1,0,0,0,0,33.3,0.0,0.0
+"Carlos Williams, Jody Jackson, Joshua Oziwele, Parker Sundman, Ryan Mossburg",1,1.4,2.0,6,2,2,2,2,0,0,0,1,1,1,0,0,1,1,100.0,100.0,
+"Adam Dugener, Derian Williams, Elijah Sykes, Luciano Guerrazzi, Preston Malpass",1,1.4,-2.0,2,1,3,0,0,0,0,0,0,0,1,1,0,1,1,33.3,,
+"Dalton Dudas, Derian Williams, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,1.4,-5.0,0,0,2,0,0,0,0,0,1,1,0,0,0,0,0,0.0,,
 "Adam Dugener, Elijah Sykes, Geo Cannon, Joss Bradley, Luciano Guerrazzi",2,1.3,-6.0,0,0,1,0,0,0,1,0,1,1,0,0,0,1,2,0.0,,0.0
-"Adam Dugener, Donovan Collins, Joss Bradley, Logan St. Martin, Preston Malpass",1,1.3,0.0,3,1,2,1,1,0,2,1,2,3,1,0,0,0,1,50.0,100.0,0.0
 "Adam Dugener, Derian Williams, Joss Bradley, Logan St. Martin, Luciano Guerrazzi",1,1.3,0.0,0,0,2,0,1,0,0,0,2,2,0,0,0,1,0,0.0,0.0,
+"Adam Dugener, Donovan Collins, Joss Bradley, Logan St. Martin, Preston Malpass",1,1.3,0.0,3,1,2,1,1,0,2,1,2,3,1,0,0,0,1,50.0,100.0,0.0
 "Adam Dugener, Dalton Dudas, Donovan Collins, Jaxon Jurmu, Raine Rodich",1,1.2,0.0,0,0,1,0,0,0,0,1,2,3,0,0,0,2,0,0.0,,
 "Adam Dugener, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,1.2,-2.0,0,0,3,0,1,0,1,2,0,2,0,0,0,0,0,0.0,0.0,0.0
 "Adam Dugener, Derian Williams, Donovan Collins, Joss Bradley, Luciano Guerrazzi",1,1.2,-2.0,3,1,1,1,1,0,0,0,1,1,1,0,0,1,2,100.0,100.0,
 "Adam Dugener, Derian Williams, Geo Cannon, Preston Malpass, Raine Rodich",1,1.2,-1.0,2,1,1,0,0,0,0,0,0,0,0,0,0,1,1,100.0,,
-"Adam Dugener, Derian Williams, Joss Bradley, Luciano Guerrazzi, Preston Malpass",1,1.2,1.0,5,2,3,1,2,0,0,1,0,1,0,0,0,0,0,66.7,50.0,
 "Dalton Dudas, Derian Williams, Donovan Collins, Joss Bradley, Luciano Guerrazzi",1,1.2,-1.0,0,0,2,0,1,0,0,0,1,1,0,0,0,0,1,0.0,0.0,
-"Adam Dugener, Donovan Collins, Luciano Guerrazzi, Preston Malpass, Raine Rodich",1,1.1,-4.0,0,0,0,0,0,0,0,0,1,1,0,0,0,2,0,,,
+"Adam Dugener, Derian Williams, Joss Bradley, Luciano Guerrazzi, Preston Malpass",1,1.2,1.0,5,2,3,1,2,0,0,1,0,1,0,0,0,0,0,66.7,50.0,
 "Dalton Dudas, Elijah Sykes, Jaxon Jurmu, Joss Bradley, Preston Malpass",1,1.1,4.0,4,0,3,0,0,4,4,1,2,3,0,1,1,0,0,0.0,,100.0
 "Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass",1,1.1,0.0,2,0,0,0,0,2,3,0,1,1,0,0,0,0,0,,,66.7
-"Adam Dugener, Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi",3,1.1,1.0,3,0,3,0,2,3,4,0,1,1,0,0,0,0,1,0.0,0.0,75.0
+"Adam Dugener, Donovan Collins, Luciano Guerrazzi, Preston Malpass, Raine Rodich",1,1.1,-4.0,0,0,0,0,0,0,0,0,1,1,0,0,0,2,0,,,
 "Derian Williams, Elijah Sykes, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi",1,1.1,1.0,2,1,1,0,0,0,2,1,1,2,1,0,0,0,2,100.0,,0.0
 "Carlos Williams, Geo Cannon, Jody Jackson, Joshua Oziwele, Ryan Mossburg",1,1.0,-2.0,0,0,2,0,1,0,1,0,1,1,0,1,0,0,0,0.0,0.0,0.0
-"Adam Dugener, Donovan Collins, Logan St. Martin, Preston Malpass, Raine Rodich",1,0.9,2.0,3,1,1,1,1,0,0,0,0,0,1,0,0,0,1,100.0,100.0,
-"Adam Dugener, Elijah Sykes, Jaxon Jurmu, Logan St. Martin, Preston Malpass",1,0.9,-4.0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0.0,
+"Adam Dugener, Donovan Collins, Jaxon Jurmu, Luciano Guerrazzi, Raine Rodich",2,1.0,2.0,2,1,2,0,0,0,1,0,2,2,0,0,0,0,1,50.0,,0.0
 "Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Preston Malpass",1,0.9,2.0,5,2,2,0,0,1,1,0,0,0,2,1,0,0,1,100.0,,100.0
 "Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Raine Rodich",1,0.9,0.0,2,1,2,0,1,0,0,1,1,2,0,0,0,0,0,50.0,0.0,
-"Adam Dugener, Dalton Dudas, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi",1,0.8,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,,,
-"Dalton Dudas, Donovan Collins, Geo Cannon, Luciano Guerrazzi, Raine Rodich",1,0.8,0.0,2,1,1,0,0,0,0,0,0,0,1,0,0,0,0,100.0,,
-"Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass, Raine Rodich",1,0.8,2.0,2,0,2,0,1,2,2,2,0,2,0,1,1,1,0,0.0,0.0,100.0
-"Adam Dugener, Dalton Dudas, Donovan Collins, Geo Cannon, Joss Bradley",1,0.8,3.0,5,1,1,1,1,2,2,0,0,0,0,0,0,0,1,100.0,100.0,100.0
-"Darrion Sardo, Isaac Oyet, Jody Jackson, Korbin Heitzman, Parker Sundman",1,0.8,0.0,0,0,1,0,0,0,0,0,2,2,0,0,0,1,0,0.0,,
+"Adam Dugener, Elijah Sykes, Jaxon Jurmu, Logan St. Martin, Preston Malpass",1,0.9,-4.0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0.0,
+"Adam Dugener, Donovan Collins, Logan St. Martin, Preston Malpass, Raine Rodich",1,0.9,2.0,3,1,1,1,1,0,0,0,0,0,1,0,0,0,1,100.0,100.0,
 "Adam Dugener, Donovan Collins, Elijah Sykes, Joshua Oziwele, Raine Rodich",1,0.8,-3.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,
+"Darrion Sardo, Isaac Oyet, Jody Jackson, Korbin Heitzman, Parker Sundman",1,0.8,0.0,0,0,1,0,0,0,0,0,2,2,0,0,0,1,0,0.0,,
+"Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass, Raine Rodich",1,0.8,2.0,2,0,2,0,1,2,2,2,0,2,0,1,1,1,0,0.0,0.0,100.0
+"Adam Dugener, Dalton Dudas, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi",1,0.8,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,,,
+"Adam Dugener, Dalton Dudas, Donovan Collins, Geo Cannon, Joss Bradley",1,0.8,3.0,5,1,1,1,1,2,2,0,0,0,0,0,0,0,1,100.0,100.0,100.0
+"Dalton Dudas, Donovan Collins, Geo Cannon, Luciano Guerrazzi, Raine Rodich",1,0.8,0.0,2,1,1,0,0,0,0,0,0,0,1,0,0,0,0,100.0,,
+"Adam Dugener, Joss Bradley, Logan St. Martin, Preston Malpass, Raine Rodich",1,0.7,0.0,2,0,0,0,0,2,2,0,1,1,0,0,0,2,1,,,100.0
+"Donovan Collins, Jaxon Jurmu, Joss Bradley, Logan St. Martin, Raine Rodich",1,0.7,2.0,2,1,1,0,0,0,0,0,1,1,1,0,0,0,0,100.0,,
 "Derian Williams, Joss Bradley, Luciano Guerrazzi, Preston Malpass, Raine Rodich",1,0.7,4.0,4,1,1,0,0,2,2,0,1,1,0,0,0,0,0,100.0,,100.0
-"Donovan Collins, Geo Cannon, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,0.6,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,,,
-"Adam Dugener, Derian Williams, Joss Bradley, Preston Malpass, Raine Rodich",1,0.6,0.0,2,1,1,0,0,0,0,0,1,1,0,0,0,0,1,100.0,,
 "Adam Dugener, Dalton Dudas, Elijah Sykes, Joss Bradley, Preston Malpass",1,0.6,-4.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0.0,,
+"Adam Dugener, Derian Williams, Joss Bradley, Preston Malpass, Raine Rodich",1,0.6,0.0,2,1,1,0,0,0,0,0,1,1,0,0,0,0,1,100.0,,
+"Adam Dugener, Donovan Collins, Joshua Oziwele, Joss Bradley, Raine Rodich",1,0.6,0.0,2,1,1,0,0,0,0,0,0,0,0,0,0,1,0,100.0,,
+"Donovan Collins, Geo Cannon, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,0.6,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,,,
 "Adam Dugener, Derian Williams, Donovan Collins, Luciano Guerrazzi, Raine Rodich",1,0.4,0.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,
 "Derian Williams, Geo Cannon, Joshua Oziwele, Joss Bradley, Raine Rodich",1,0.3,2.0,2,1,1,0,0,0,0,0,1,1,0,0,0,0,0,100.0,,
+"Adam Dugener, Derian Williams, Jaxon Jurmu, Luciano Guerrazzi, Raine Rodich",1,0.3,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
 "Derian Williams, Geo Cannon, Joss Bradley, Luciano Guerrazzi, Raine Rodich",1,0.2,0.0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,
-"Adam Dugener, Donovan Collins, Elijah Sykes, Geo Cannon, Joss Bradley",1,0.2,-4.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,,,
 "Adam Dugener, Donovan Collins, Elijah Sykes, Luciano Guerrazzi, Preston Malpass",1,0.2,0.0,2,0,0,0,0,2,2,0,0,0,0,0,0,0,1,,,100.0
-"Adam Dugener, Donovan Collins, Jaxon Jurmu, Luciano Guerrazzi, Raine Rodich",1,0.2,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
+"Adam Dugener, Donovan Collins, Elijah Sykes, Geo Cannon, Joss Bradley",1,0.2,-4.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,,,
 "Adam Dugener, Derian Williams, Donovan Collins, Elijah Sykes, Geo Cannon",1,0.1,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
-"Adam Dugener, Elijah Sykes, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi",1,0.0,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,,,
-"Derian Williams, Geo Cannon, Joshua Oziwele, Joss Bradley, Logan St. Martin",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
-"Adam Dugener, Dalton Dudas, Elijah Sykes, Jaxon Jurmu, Joss Bradley",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
-"Elijah Sykes, Geo Cannon, Joshua Oziwele, Joss Bradley, Logan St. Martin",1,0.0,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
-"Adam Dugener, Carlos Williams, Joshua Oziwele, Joss Bradley, Ryan Mossburg",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"Adam Dugener, Donovan Collins, Elijah Sykes, Luciano Guerrazzi, Raine Rodich",1,0.1,2.0,2,1,1,0,0,0,2,1,0,1,0,0,0,0,0,100.0,,0.0
 "Adam Dugener, Elijah Sykes, Geo Cannon, Joss Bradley, Logan St. Martin",1,0.0,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
+"Adam Dugener, Dalton Dudas, Elijah Sykes, Jaxon Jurmu, Joss Bradley",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"Derian Williams, Geo Cannon, Joshua Oziwele, Joss Bradley, Logan St. Martin",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"Adam Dugener, Carlos Williams, Joshua Oziwele, Joss Bradley, Ryan Mossburg",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"Elijah Sykes, Geo Cannon, Joshua Oziwele, Joss Bradley, Logan St. Martin",1,0.0,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"Adam Dugener, Elijah Sykes, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi",1,0.0,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,1,,,
+"Adam Dugener, Elijah Sykes, Logan St. Martin, Luciano Guerrazzi, Raine Rodich",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
 "Adam Dugener, Carlos Williams, Geo Cannon, Joshua Oziwele, Ryan Mossburg",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
