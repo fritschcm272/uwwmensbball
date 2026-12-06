@@ -51,6 +51,8 @@ def _gp_pick(seed, options):
 
 
 def _gp_last(name):
+    if callable(globals().get("uww_surname")):          # (12/6) "St. Martin", not "Martin" (47 defines it)
+        return globals()["uww_surname"](name) or str(name)
     parts = str(name).split()
     return parts[-1] if parts else str(name)
 
@@ -158,12 +160,44 @@ if not _gp_opp.empty:
 # shooter while still landing on the right side of the line; the raw makes-attempts pair is what's displayed.
 _GP_FOUL_BAD_PCT = 62
 _GP_FOUL_GOOD_PCT = 75
-_GP_FOUL_SMALL_FTA = 4
+# CONFIRMED CHANGE (12/6, item 38: Malpass "Don't foul late" on 4-for-4, and he plays 0% of their late possessions): the
+# clean-small-sample floor is 6 attempts (was 4), and every call -- foul or don't foul -- needs him to actually play late:
+# on the floor for _GP_FOUL_LATE_MIN_SHARE (10%) of their tagged possessions in the last 5 minutes of close games, when
+# there are _GP_FOUL_LATE_MIN_POSS (8)+ of them on film. With fewer on film the minutes rule is not applied.
+_GP_FOUL_SMALL_FTA = int(globals().get("GP_FOUL_SMALL_FTA", 6))
+_GP_FOUL_LATE_MIN_SHARE = float(globals().get("GP_FOUL_LATE_MIN_SHARE", 0.10))
+_GP_FOUL_LATE_MIN_POSS = int(globals().get("GP_FOUL_LATE_MIN_POSS", 8))
 _GP_FOUL_SMALL_PCT = 85
 _GP_FOUL_SHRINK_N = 6      # prior weight, in attempts
 _GP_FOUL_PRIOR_PCT = 70.0  # roughly the D3 men's free-throw average
 
 _foul_rows = []
+
+
+def _gp_late_share():
+    """{player key: share of their clutch possessions with him on the floor} -- {} when too few are on film."""
+    try:
+        _pc = _gp_load("uww_play_calls")
+        if _pc.empty or not {"game_situation", "offense_team", "offense_lineup"} <= set(_pc.columns):
+            return {}
+        _c = _pc[_pc["game_situation"].astype(str).str.startswith("Clutch")
+                 & (_pc["offense_team"].astype(str).str.strip() == str(_gp_short).strip())]
+        if "possession_side" in _c.columns:
+            _c = _c[_c["possession_side"].astype(str) == "Offense"]
+        _c = _c[_c["offense_lineup"].astype(str).str.count(",") >= 4]
+        if len(_c) < _GP_FOUL_LATE_MIN_POSS:
+            return {}
+        _k = lambda n: re.sub(r"[^a-z]", "", str(n).lower())  # noqa: E731
+        _cnt = {}
+        for _l in _c["offense_lineup"].astype(str):
+            for _p in _l.split(","):
+                _cnt[_k(_p)] = _cnt.get(_k(_p), 0) + 1
+        return {k: v / len(_c) for k, v in _cnt.items()}
+    except Exception:
+        return {}
+
+
+_gp_late = _gp_late_share()
 if not _gp_opp.empty and "FTA" in _gp_opp.columns:
     _ft = _gp_opp[_gp_opp["FTA"] >= min(_GP_FOUL_MIN_FTA, _GP_FOUL_SMALL_FTA)].copy()
     _ft["ft_pct"] = (100 * _ft["FTM"] / _ft["FTA"]).round(1)
@@ -180,6 +214,8 @@ if not _gp_opp.empty and "FTA" in _gp_opp.columns:
             _call = "Neutral"
         else:
             continue  # too few attempts to say anything either way
+        if _gp_late and _gp_late.get(re.sub(r"[^a-z]", "", str(r["player"]).lower()), 0.0) < _GP_FOUL_LATE_MIN_SHARE:
+            continue  # (12/6, item 38) he isn't on the floor late, so there is no late-game call to make about him
         _thin_ft = _gp_team_games > 1 and r["games"] < _GP_THIN_GAME_SHARE * _gp_team_games
         _note = f"Only {int(r['games'])} of {_gp_team_games} games on film" if _thin_ft else ""
         if _clean_small and r["FTA"] < _GP_FOUL_MIN_FTA:
@@ -992,6 +1028,13 @@ if not _gp_pc.empty and "on_court_lineup" in _gp_pc.columns:
     _named_calls = _gp_pc[_gp_pc["play_call"].notna()
                           & ~_gp_pc["play_call"].astype(str).str.contains("unspecified", na=False)
                           & (~_gp_pc["decode_quality"].isin(["Needs review", "Untagged"]))]
+    # CONFIRMED BUG (fixed 12/6: "Ripon Motion #1 (8x)" under what OUR most-used five runs). The unit's DEFENSIVE clips were
+    # counted too, so the other team's calls showed as ours. Only the unit's own possessions with the ball count, and a call
+    # that names the other team (47 call_names_other_team) never does.
+    if "possession_side" in _named_calls.columns:
+        _named_calls = _named_calls[_named_calls["possession_side"].astype(str) == "Offense"]
+    if "call_names_other_team" in _named_calls.columns:
+        _named_calls = _named_calls[~_named_calls["call_names_other_team"].astype(str).str.lower().isin(["true", "1"])]
     for (_side_val, _lu), _grp in _named_calls.groupby(["side", "on_court_lineup"]):
         _vc = _grp["play_call"].value_counts().head(3)
         _pts = pd.to_numeric(_grp["points"], errors="coerce")
@@ -1123,7 +1166,36 @@ _sq_sample = [
     [_gp_short, "Contested (hand up, on time)", 40, 33, "Team average drops hard here"],
     [_gp_short, "Tightly contested (late or rushed)", 15, 19, "Mostly late-clock possessions"],
 ]
-shot_quality_by_contest = _gp_write("shot_quality_by_contest", _sq_cols, _sq_sample)
+# CONFIRMED CHANGE (12/6, item 49 of the Alma review: "Shot quality by contest. The real version comes from Synergy's
+# 'Guarded/Open' tags, which we already parse. The table in the app is placeholder data"). Real rows whenever their shots on film
+# carry Synergy's own contest tag (20+ shots): for Open and Guarded, the share of their shots, FG%, eFG% and how many are threes,
+# and what we allow on the same kind of shot. Staff input still wins; the sample rows only show when there is no film.
+_sq_real = []
+try:
+    if not _gp_pc.empty and {"offense_team", "defense_team", "synergy_string", "result"} <= set(_gp_pc.columns):
+        def _sq_shots(d):
+            _last = d["synergy_string"].astype(str).map(lambda s: re.split(r"\s*>\s*(?=\d+ [A-Z][^>]*>)", s)[-1])
+            _r = d["result"].astype(str).str.lower()
+            _lv = _last.map(lambda t: "Open" if re.search(r"\bopen\b", t, re.I) else ("Guarded" if re.search(r"\bguarded\b|contested", t, re.I) else ""))
+            _df = pd.DataFrame({"lvl": _lv, "three": _last.str.contains("Long/3pt", case=False, na=False), "make": _r.str.startswith("make")})
+            return _df[_r.str.match(r"^(make|miss) [23] pts") & (_lv != "")]
+        _sq_th = _sq_shots(_gp_pc[_gp_pc["offense_team"].astype(str) == str(_gp_short)])
+        _sq_us = _sq_shots(_gp_pc[_gp_pc["defense_team"].astype(str).str.contains("Whitewater", case=False, na=False)])
+        if len(_sq_th) >= 20:
+            for _lv in ("Open", "Guarded"):
+                _x = _sq_th[_sq_th["lvl"] == _lv]
+                if not len(_x):
+                    continue
+                _efg = 100 * (_x["make"].sum() + 0.5 * (_x["make"] & _x["three"]).sum()) / len(_x)
+                _u = _sq_us[_sq_us["lvl"] == _lv]
+                _note = f"{len(_x)} shots, {_efg:.0f}% eFG, {100 * _x['three'].mean():.0f}% of them threes"
+                if len(_u) >= 10:
+                    _efu = 100 * (_u["make"].sum() + 0.5 * (_u["make"] & _u["three"]).sum()) / len(_u)
+                    _note += f"; we allow {_efu:.0f}% eFG on {_lv.lower()} shots ({len(_u)})"
+                _sq_real.append([_gp_short, f"{_lv} (Synergy's tag)", round(100 * len(_x) / len(_sq_th)), round(100 * _x["make"].mean()), _note])
+except Exception as _sqe:
+    print(f"  (shot quality by contest not built from film: {type(_sqe).__name__}: {_sqe})", flush=True)
+shot_quality_by_contest = _gp_write("shot_quality_by_contest", _sq_cols, _sq_sample, real_rows=_sq_real)
 
 _dt_cols = ["opponent", "trigger", "from_where", "escape_read", "note"]
 _dt_sample = [

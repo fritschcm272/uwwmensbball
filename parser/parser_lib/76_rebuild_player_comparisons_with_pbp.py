@@ -22,6 +22,42 @@ if target_opponent is None or not previous_opponents:
 else:
     _pre_rebuild = best_matches.copy() if isinstance(best_matches, pd.DataFrame) else pd.DataFrame()
 
+    # CONFIRMED BUG (fixed 12/6, the Alma brief: Dudas, a 6-8 center, "plays like" a guard; Rodich, a guard, like a center;
+    # every Alma player listed as "Bench"). With no scouting report on file, the upcoming opponent's players had no position,
+    # no height and role "Bench", so the match was made on stats alone. They now take position and height from the team's
+    # own roster page (uww_live_rosters) and Starter / Bench from the box scores (started half their games or more).
+    try:
+        _cmp_k = lambda s: re.sub(r"[^a-z]", "", str(s).lower())          # noqa: E731
+        _cmp_lr = globals().get("live_rosters")
+        _cmp_m = player_profiles["opponent"] == upcoming_opponent_short
+        _cmp_fill = 0
+        if isinstance(_cmp_lr, pd.DataFrame) and not _cmp_lr.empty and {"name", "position", "height"} <= set(_cmp_lr.columns):
+            _cmp_w = str(upcoming_opponent_short).split()[0].lower()
+            _cmp_ros = _cmp_lr[_cmp_lr["team"].astype(str).str.lower().str.contains(_cmp_w, regex=False)]
+            _cmp_by = {_cmp_k(r_["name"]): r_ for _, r_ in _cmp_ros.iterrows()}
+            for _ci in player_profiles.index[_cmp_m]:
+                _r = _cmp_by.get(_cmp_k(player_profiles.at[_ci, "name"]))
+                if _r is None:
+                    continue
+                if not str(player_profiles.at[_ci, "position"] or "").strip() or str(player_profiles.at[_ci, "position"]) == "nan":
+                    player_profiles.at[_ci, "position"] = _r["position"]
+                    player_profiles.at[_ci, "position_group"] = normalize_position(_r["position"])
+                    _cmp_fill += 1
+                if pd.isna(pd.to_numeric(player_profiles.at[_ci, "height_inches"], errors="coerce")) and str(_r["height"]).strip():
+                    player_profiles.at[_ci, "height"] = _r["height"]
+                    player_profiles.at[_ci, "height_inches"] = parse_height_inches(_r["height"])
+        _cmp_box = globals().get("pbp_box_score_upcoming")
+        if isinstance(_cmp_box, pd.DataFrame) and not _cmp_box.empty and {"player", "started", "team"} <= set(_cmp_box.columns):
+            _cmp_bx = _cmp_box[_cmp_box["team"].astype(str) == str(upcoming_opponent_short)]
+            _cmp_st = _cmp_bx.assign(_s=_cmp_bx["started"].astype(bool)).groupby(_cmp_bx["player"].map(_cmp_k))["_s"].mean()
+            for _ci in player_profiles.index[_cmp_m]:
+                _sv = _cmp_st.get(_cmp_k(player_profiles.at[_ci, "name"]))
+                if _sv is not None and not bool(player_profiles.at[_ci, "has_scouting_report"]):
+                    player_profiles.at[_ci, "role"] = "Starter" if _sv >= 0.5 else "Bench"
+        print(f"  Comparisons: {_cmp_fill} {upcoming_opponent_short} player(s) given a position and height from their roster page")
+    except Exception as _cmp_e:
+        print(f"  Comparisons: roster positions not filled in ({type(_cmp_e).__name__}: {_cmp_e})")
+
     _rebuilt = build_player_comparison_artifacts(
         schedule=schedule,
         scout_reports=scout_reports,

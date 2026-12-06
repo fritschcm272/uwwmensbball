@@ -8915,7 +8915,7 @@ def _ft_page(_foot=None):
         st.session_state.pop("ft_game", None)              # a game that has gone (tagged, or skipped whole) is not kept
     pick = st.selectbox("Game", _opts, key="ft_game", format_func=lambda v: _lab_of.get(v, v))
     if pick == _FT_PICK:
-        for _qk in ("ftg", "fts"):
+        for _qk in ("ftg", "fts", "ftc"):
             try:
                 if _qk in st.query_params:
                     del st.query_params[_qk]
@@ -8969,6 +8969,41 @@ def _ft_page(_foot=None):
     # (requested 11/30) the Situation dropdown: tag only some of the game's clips. The batch is narrowed to those clips
     # BEFORE anything else is drawn, so the groups of 20, the saved checks, Save and Fill-forward all work on the narrowed
     # list unchanged; the widget keys carry the situation so answers typed under one choice never land on another.
+    # CONFIRMED CHANGE (12/6, requested: on the scouting brief, a red arrow "that takes the coach to the application to film_tagging
+    # that has those specific plays ready to tag"). ?page=analytics&atab=film&ftg=<this game>&ftc=<clip numbers> narrows the batch to
+    # exactly those clips (the saved ones are already hidden above), skips the Situation picker and says so. Picking another game,
+    # or "Show the whole game", drops it.
+    # The link's game and clips are remembered when it is opened, so choosing another game in the picker (which rewrites ftg)
+    # can never apply these clip numbers to the wrong game.
+    _ftc_ = None
+    try:
+        _ftq_ = str(st.query_params.get("ftc") or "")
+        if _ftq_ and (st.session_state.get("_ftc_for") or ("", ""))[1] != _ftq_:
+            st.session_state["_ftc_for"] = (str(st.query_params.get("ftg") or ""), _ftq_)
+        _ff_ = st.session_state.get("_ftc_for")
+        if _ff_ and _ftq_ and _ff_[0] == str(d.get("slug")):
+            _ftc_ = {int(x) for x in re.findall(r"\d+", _ff_[1])}
+        elif _ff_ and _ftq_:
+            del st.query_params["ftc"]
+            st.session_state.pop("_ftc_for", None)
+    except Exception:
+        _ftc_ = None
+    if _ftc_:
+        _keep_c = [p_ for p_ in d.get("plays", []) if int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1) in _ftc_]
+        if _keep_c:
+            d = {**d, "plays": _keep_c}
+            kp = kp + "_c" + str(sum(_ftc_) % 100000) + "_" + str(len(_ftc_))
+            st.session_state[f"ft_sit_{d.get('slug')}"] = "All"
+            st.caption(f"Opened from the scouting brief: the {len(_keep_c)} clip(s) it asked to have tagged.")
+            if st.button("Show the whole game", key=f"ftc_clear_{d.get('slug')}"):
+                try:
+                    del st.query_params["ftc"]
+                except Exception:
+                    pass
+                st.session_state.pop("_ftc_for", None)
+                _ft_rerun()
+        else:
+            st.caption("The clips the brief linked to are already saved, or no longer in this game's batch.")
     d_full = d
     _sit_tags = _ft_situation_tags(d)
     _sit_n = {t: sum(1 for p_ in d.get("plays", []) if t in _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set()))

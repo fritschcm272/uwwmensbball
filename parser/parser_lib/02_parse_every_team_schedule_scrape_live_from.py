@@ -726,7 +726,33 @@ def _schedule_fresh(path):
         return False
     if not globals().get("LAST_SEASON"):
         return True
+    if _schedule_has_unscored_past_game(path):
+        return False
     return (time.time() - os.path.getmtime(path)) < 3600 * float(globals().get("SCHEDULE_REFRESH_HOURS", 12))
+
+
+def _schedule_has_unscored_past_game(path):
+    """CONFIRMED BUG (fixed 12/6, the Alma brief): a schedule saved the morning of a game was reused for 12 hours, so the
+    banner said 3-2 / 4-3 the night both teams played (UWW beat Olivet, Alma lost to Ohio Northern on 12/5). A saved
+    schedule that lists a game dated before today with no result is now read live again, whatever its age."""
+    try:
+        html = load_html_snapshot(path)
+        tbl = BeautifulSoup(html, "lxml").find("table")
+        if tbl is None:
+            return False
+        raw = pd.read_html(StringIO(str(tbl)))[0]
+        if not {"Date", "Result"} <= set(raw.columns):
+            return False
+        syear = extract_season_start_year(BeautifulSoup(html, "lxml"), fallback=_DEFAULT_SEASON_START_YEAR)
+        today = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
+        for d, res in zip(raw["Date"], raw["Result"]):
+            pd_ = parse_schedule_date(str(d), syear)
+            if pd_ is not None and pd_ < today and split_result(res)[0] is None:
+                print(f"  {os.path.basename(path)}: {str(d).strip()} has no result yet -- reading the schedule live again")
+                return True
+    except Exception:
+        return False
+    return False
 
 
 def find_backup_mhtml(opponent_name, schedules_dir):

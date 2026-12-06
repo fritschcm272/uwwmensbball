@@ -2205,6 +2205,18 @@ def _tag_reopen(pc, vocab, min_c):
         if ql.startswith("action:"):
             a = ql.split(":", 1)[1].strip()
             want |= acts.str.contains(_REOPEN_ACTION_RX.get(a, re.escape(a)), regex=True)
+        elif ql in ("coverage-missing", "coverage missing"):
+            # CONFIRMED CHANGE (12/6, requested: the brief's "7 coverages untagged" -- "we need to be able to see them in the film
+            # tagging section of the app"). Every saved ball-screen / handoff play with no coverage in the upcoming opponent's
+            # games (their offense or their defense) is reopened, so the coach adds the coverage on the play he already tagged.
+            _bsr = (tagged.get("synergy_string", pd.Series("", index=tagged.index)).astype(str).str.contains(r"P&R|Hand Off", case=False, na=False)
+                    | acts.str.contains(r"ball\s*screen|\bdho\b|hand\s*off", regex=True))
+            _cvr = tagged.reindex(columns=["coach_ball_screen_coverage", "coverage_faced", "defense_coverage", "coverage_played"]) \
+                .fillna("").astype(str).apply(lambda r: any(c.strip() and c.strip().lower() not in ("nan", "none") for c in r), axis=1)
+            _opp = str(globals().get("upcoming_opponent_short") or "").strip()
+            _isopp = ((tagged.get("offense_team", pd.Series("", index=tagged.index)).astype(str) == _opp)
+                      | (tagged.get("defense_team", pd.Series("", index=tagged.index)).astype(str) == _opp)) if _opp else False
+            want |= _bsr & ~_cvr & _isopp
         elif ql in ("motion-no-action", "motion no action"):
             if "play_call_family" in tagged.columns:
                 want |= tagged["play_call_family"].astype(str).eq("no action tagged")
@@ -2214,8 +2226,8 @@ def _tag_reopen(pc, vocab, min_c):
                 want |= (tagged["game_code"].astype(str).str.contains(m.group(1).strip(), case=False, regex=False)
                          & (pd.to_numeric(tagged["clip_number"], errors="coerce") == int(m.group(2))))
             else:
-                print(f"  [fix saved plays] didn't understand {q!r} -- use \"action:split\", \"motion-no-action\" or "
-                      f"\"<game> <clip #>\"", flush=True)
+                print(f"  [fix saved plays] didn't understand {q!r} -- use \"action:split\", \"motion-no-action\", "
+                      f"\"coverage-missing\" or \"<game> <clip #>\"", flush=True)
     pick_all = tagged[want]
     keep = set()
     for (gd, gc), g in (pick_all.groupby(["game_date", "game_code"]) if not pick_all.empty else []):

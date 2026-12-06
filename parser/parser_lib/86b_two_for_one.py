@@ -582,8 +582,16 @@ if _TF_SHORT:
                 * min(1.0, _sh / 0.6) + 0.5 * _late_fouls.get(_p, 0)
             _cands.append([_p, _sh, _f40, _late_fouls.get(_p, 0), _role, _score])
         _cands.sort(key=lambda x: -x[5])
+        # CONFIRMED CHANGE (12/6, item 42: "'End of halves: attack Bradley and Guerrazzi' at 3.2 and 3.1 fouls per 40, against
+        # 3.0 for their rotation. That's no edge"). "Attack" needs a real edge: TWO_FOR_ONE_ATTACK_MIN_GAP (1.0) more fouls per 40
+        # than their late-half rotation's average, or 2+ fouls already committed defending 2-for-1 possessions; "Avoid" needs a
+        # strong defensive role AND a foul rate at or under that average. Everyone else gets no call.
+        _gap = float(globals().get("TWO_FOR_ONE_ATTACK_MIN_GAP", 1.0))
+        _mean_f = (sum(c[2] for c in _cands) / len(_cands)) if _cands else 0.0
         for i, (_p, _sh, _f40, _lfc, _role, _score) in enumerate(_cands):
-            _verdict = "Attack" if i < 3 else ("Avoid" if _role in _strong_roles and i >= len(_cands) - 2 else "")
+            _edge = _f40 >= _mean_f + _gap or _lfc >= 2
+            _verdict = ("Attack" if i < 3 and _edge else
+                        "Avoid" if _role in _strong_roles and i >= len(_cands) - 2 and _f40 <= _mean_f else "")
             _why_txt = f"{_f40:.1f} fouls per 40 min"
             if _lfc:
                 _why_txt += f", {_lfc} foul(s) defending 2-for-1 possessions"
@@ -591,8 +599,8 @@ if _TF_SHORT:
                 _why_txt += f"; defensive role {_role}"
             _tf_attack.append([_TF_SHORT, _p, _verdict, round(100 * min(_sh, 1.0)), round(_f40, 1), int(_lfc),
                                _role, _why_txt, _share_basis])
-        if _cands:
-            _top = [c for c in _cands[:3]]
+        _top = [c for c in _cands[:3] if c[2] >= _mean_f + _gap or c[3] >= 2] if _cands else []
+        if _top:
             _tf_plan_row("Who to attack",
                          "Attack " + ", ".join(f"{c[0]} ({c[2]:.1f} fouls/40" + (f", {c[3]} in 2-for-1 spots" if c[3] else "")
                                                + ")" for c in _top)

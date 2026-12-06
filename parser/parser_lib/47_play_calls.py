@@ -1,6 +1,53 @@
 # 47_play_calls.py -- code for the notebook section "Play calls: uww_plays.csv (every tagged clip, all games), decoded and joined onto the play"
 # Runs inside the notebook via run_section("47_play_calls"); its settings are in that notebook cell.
 
+import re
+
+# CONFIRMED BUG (fixed 12/6: the Alma brief's key "Martin: Foul-prone" and "Runs it: ...Martin..." were Logan St. Martin --
+# every short name was the last word of the full name). uww_surname() keeps a surname particle ("St. Martin",
+# "Van Dyke", "De La Cruz") and a suffix ("Smith Jr."). The same function is defined in 47, 83 and 87 (whichever runs
+# first wins), so a section run on its own still has it.
+if "uww_surname" not in globals():
+    _UWW_NAME_PARTICLES = {"st", "st.", "ste", "ste.", "saint", "van", "von", "der", "den", "de", "del", "della", "da",
+                           "di", "du", "la", "le", "dos", "das", "ten", "ter", "el", "al", "bin", "abu"}
+    _UWW_NAME_SUFFIX = re.compile(r"(?i)^(jr|sr|ii|iii|iv|v)\.?$")
+
+    def uww_surname(name):
+        """The name a coach says out loud: "Logan St. Martin" -> "St. Martin", "Greg Smith, Jr." -> "Smith Jr."."""
+        w = str(name if name is not None else "").replace(",", " ").split()
+        if not w:
+            return ""
+        suf = ""
+        if len(w) > 1 and _UWW_NAME_SUFFIX.match(w[-1]):
+            suf = " " + w.pop()
+        i = len(w) - 1
+        while i > 1 and w[i - 1].lower() in _UWW_NAME_PARTICLES:
+            i -= 1
+        return " ".join(w[i:]) + suf
+
+# CONFIRMED CHANGE (12/6, Corey: "the coaches need tendencies and not all games will be tagged"). ONE rule for what a
+# possession is, used by 47 (summaries, baselines), 83 (keys) and 87 (cards, tables) -- Zona printed 1.29, 1.12 and 1.22
+# because each counted possessions its own way. A clip is a possession when its points are known and it is not a Synergy
+# "Non Possession" -- unless that non-possession still put points up (bonus free throws after a non-shooting foul).
+# Defined (guarded) in 47, 83 and 87; whichever runs first wins.
+if "uww_is_possession" not in globals():
+    def uww_is_possession(df):
+        if df is None or len(df) == 0:
+            return pd.Series(dtype=bool)
+        pts = pd.to_numeric(df["points"], errors="coerce") if "points" in df.columns else pd.Series(float("nan"), index=df.index)
+        s = df["synergy_string"].astype(str).str.lower() if "synergy_string" in df.columns else pd.Series("", index=df.index)
+        r = df["result"].astype(str).str.lower() if "result" in df.columns else pd.Series("", index=df.index)
+        nonp = s.str.contains("non possession") | r.str.contains("non possession|non shooting foul|no violation|kicked ball")
+        return pts.notna() & (~nonp | (pts > 0))
+
+    def uww_is_transition(df):
+        """Transition by either tag -- the coaches' situation or Synergy's play type (most of the film is only Synergy's)."""
+        a = df["play_situation"].astype(str).str.contains("transition", case=False, na=False) if "play_situation" in df.columns \
+            else pd.Series(False, index=df.index)
+        b = df["synergy_play_type"].astype(str).str.lower().eq("transition") if "synergy_play_type" in df.columns \
+            else pd.Series(False, index=df.index)
+        return a | b
+
 # --- Play calls: uww_plays.csv (every tagged clip, all games), decoded and joined onto the play-by-play ------
 # CONFIRMED CHANGE (requested): play-call data now comes from exactly two files in INPUT_DIR --
 #   uww_plays.csv        UW-Whitewater's own tagged offensive possessions, every game this season
@@ -1223,6 +1270,7 @@ def _pl_match(clips, events, offense_label_for):
     ev = (events[events["team"].notna() & events["player"].notna()].copy() if not events.empty
           else pd.DataFrame(columns=list(events.columns) + ["team", "player"]))
     ev["_desc"] = ev["video_description"].apply(_pl_norm) if "video_description" in ev.columns else ""
+    _ft_rates = _pl_ft_rates(events)     # (12/5) free-throw rates for the shooting fouls the play-by-play didn't match
     by_game = {g: grp for g, grp in ev.groupby("game_date")} if not ev.empty else {}
     used = set()
     for i, c in clips.iterrows():
@@ -1328,7 +1376,59 @@ def _pl_match(clips, events, offense_label_for):
             if p is not None:
                 clips.at[i, "points"] = p
                 clips.at[i, "points_source"] = "result tag"
+            else:
+                # CONFIRMED BUG (fixed 12/5, requested: "Yes, build all 4" -- the free-throw fix): a shooting foul whose free
+                # throws never matched the play-by-play had NO points, so it counted as 0 in every PPP (271 of 376 "Foul" clips
+                # on 12/5) and every player who gets to the line read worse than he is. Now: the free throws he would shoot --
+                # 2, 3 on a fouled three, 1 after a make ("Make 2 Pts Foul") -- at HIS free-throw rate from the play-by-play on
+                # file (PL_FT_MIN_ATTEMPTS, 5+), else his team's, else PL_FT_PCT_DEFAULT (0.70). points_source says so.
+                est = _pl_ft_estimate(c, _ft_rates)
+                if est is not None:
+                    clips.at[i, "points"] = est[0]
+                    clips.at[i, "points_source"] = est[1]
     return clips
+
+
+def _pl_ft_rates(events):
+    """{("player", normalised name): FT%, ("team", team): FT%} from the play-by-play's free throws."""
+    out = {}
+    if events is None or events.empty or "event_type" not in events.columns:
+        return out
+    ft = events[events["event_type"].isin(["free_throw_made", "free_throw_missed"])]
+    if ft.empty:
+        return out
+    made = ft["event_type"].eq("free_throw_made")
+    mn = int(globals().get("PL_FT_MIN_ATTEMPTS", 5))
+    for key, col in (("player", "player"), ("team", "team")):
+        if col not in ft.columns:
+            continue
+        g = made.groupby(ft[col].astype(str).map(lambda x: _pl_norm(x) if key == "player" else x)).agg(["sum", "count"])
+        for k, r in g.iterrows():
+            if r["count"] >= (mn if key == "player" else 10):
+                out[(key, k)] = float(r["sum"]) / float(r["count"])
+    return out
+
+
+def _pl_ft_estimate(c, rates):
+    """(points, source) for a shooting foul with no play-by-play points, or None when the clip is not one."""
+    t = re.sub(r"\s+", " ", str(c.get("result") or "")).strip().lower()
+    if "non shooting" in t or "foul" not in t:
+        return None
+    m = re.match(r"make (\d) pts", t)
+    if m:
+        base, n_ft = int(m.group(1)), 1
+    elif t in ("foul", "shooting foul"):
+        sy = str(c.get("synergy_string") or "").lower()
+        own = re.split(r" > \d+ [a-z]", sy)[0] if sy else ""
+        base, n_ft = 0, (3 if re.search(r"long/3pt|3 ?pt|three", own) else 2)
+    else:
+        return None
+    pct, how = rates.get(("player", _pl_norm(c.get("player")))), "his"
+    if pct is None:
+        pct, how = rates.get(("team", c.get("team"))), "his team's"
+    if pct is None:
+        pct, how = float(globals().get("PL_FT_PCT_DEFAULT", 0.70)), "a default"
+    return round(base + n_ft * pct, 2), f"estimated free throws ({n_ft} at {how} {100 * pct:.0f}%)"
 
 
 def _pl_lineup_for(clips, events, lineup_col):
@@ -4535,6 +4635,86 @@ try:
     play_calls = _export_pbp_lineups(play_calls)
 except Exception as _ele:
     print(f"  [export lineups] skipped ({type(_ele).__name__}: {_ele})", flush=True)
+
+
+def _pl_check_fives(df):
+    """CONFIRMED BUG (fixed 12/6, the Alma brief): Alma's clutch table showed Dugener finishing clip 203 with five deep-bench
+    players on the floor, Hope's overtime clips listed four players, and 25 Rockford@Alma clips had a five that did not
+    include the man who took the shot -- the play-by-play's substitutions (or a clip's clock) were off. A five is only kept
+    when it has five names and the player Synergy credits with the play is in one of the two fives; otherwise both fives
+    are cleared (lineup_source says why), so no lineup table, clutch table or "Runs it" line is built on a wrong five."""
+    if df is None or df.empty or not {"player", "offense_lineup", "defense_lineup"} <= set(df.columns):
+        return df
+    _k = lambda s: re.sub(r"[^a-z]", "", str(s).lower())            # noqa: E731
+    _names = lambda v: [_k(x) for x in str(v).split(",") if _k(x)] if isinstance(v, str) else []   # noqa: E731
+    if "lineup_source" not in df.columns:
+        df["lineup_source"] = None
+    df["lineup_source"] = df["lineup_source"].astype(object)
+    bad = []
+    for i, r in df.iterrows():
+        ol, dl = _names(r.get("offense_lineup")), _names(r.get("defense_lineup"))
+        if not ol and not dl:
+            continue
+        who = _k(r.get("player"))
+        short = (ol and len(ol) != 5) or (dl and len(dl) != 5)
+        missing = bool(who) and who not in ol and who not in dl
+        if short or missing:
+            bad.append((i, "not five names" if short else "the player on the play is in neither five"))
+    for i, why in bad:
+        for c in ("offense_lineup", "defense_lineup", "on_court_lineup"):
+            if c in df.columns:
+                df.at[i, c] = None
+        df.at[i, "lineup_source"] = f"dropped: {why}"
+    if bad:
+        _bg = df.loc[[i for i, _ in bad]].groupby("game_code").size().sort_values(ascending=False)
+        print(f"  [lineups] {len(bad)} clip(s) had a five that can't be right (four names, or the man on the play not in "
+              f"either five) -- left blank: " + ", ".join(f"{g} {n}" for g, n in _bg.items()), flush=True)
+    return df
+
+
+def _pl_name_spellings(df):
+    """CONFIRMED BUG (fixed 12/6: the brief printed Synergy's "Kelton Mcewen" and "Jr Lukenbill" next to the box score's
+    "Kelton McEwen" and "JR Lukenbill"). A clip's player takes the play-by-play's spelling of the same name -- only when the
+    letters are identical and only the capitals differ, so no name is ever changed into another player's."""
+    if df is None or df.empty or "player" not in df.columns:
+        return df
+    _k = lambda s: re.sub(r"[^a-z]", "", str(s).lower())             # noqa: E731
+    canon = {}
+    for _ev in (globals().get("pbp_events"), globals().get("pbp_events_upcoming")):
+        if isinstance(_ev, pd.DataFrame) and "player" in _ev.columns:
+            for n_ in _ev["player"].dropna().astype(str).unique():
+                if n_.strip() and not n_.isupper():
+                    canon.setdefault(_k(n_), n_.strip())
+    if not canon:
+        return df
+    new = df["player"].map(lambda v: canon.get(_k(v), v) if isinstance(v, str) and v.strip() else v)
+    n_ = int((new.astype(str) != df["player"].astype(str)).sum())
+    df["player"] = new
+    if n_:
+        print(f"  Player names: {n_} clip(s) given the play-by-play's capitals (e.g. 'Mcewen' = 'McEwen')", flush=True)
+    return df
+
+
+try:
+    play_calls = _pl_name_spellings(play_calls)
+except Exception as _nse:
+    print(f"  Player names: spellings not matched ({type(_nse).__name__}: {_nse})", flush=True)
+
+try:
+    play_calls = _pl_check_fives(play_calls)
+    # a cleared clip gets Synergy's own five for that possession when the game's Synergy lineups are saved (Rockford@Alma:
+    # the play-by-play gave 112 of its clips Earlham's players), and is checked again
+    if play_calls["lineup_source"].astype(str).str.startswith("dropped").any():
+        play_calls = _syn_attach_lineups(play_calls)
+        _refilled = play_calls["lineup_source"].astype(str).str.startswith("dropped") & play_calls["offense_lineup"].notna()
+        play_calls.loc[_refilled, "lineup_source"] = "Synergy (play-by-play five was wrong)"
+        if "on_court_lineup" in play_calls.columns and "possession_side" in play_calls.columns:   # the file's own team's five
+            _own_off = play_calls["possession_side"].astype(str) == "Offense"
+            play_calls.loc[_refilled & _own_off, "on_court_lineup"] = play_calls.loc[_refilled & _own_off, "offense_lineup"]
+            play_calls.loc[_refilled & ~_own_off, "on_court_lineup"] = play_calls.loc[_refilled & ~_own_off, "defense_lineup"]
+        play_calls = _pl_check_fives(play_calls)
+except Exception as _cfe:
+    print(f"  [lineups] five check skipped ({type(_cfe).__name__}: {_cfe})", flush=True)
 play_calls_other = play_calls[play_calls["side"] == "Other"].reset_index(drop=True)
 play_calls = play_calls[play_calls["side"] != "Other"].reset_index(drop=True)
 
@@ -4653,6 +4833,57 @@ def _pl_merge_spellings(df, cols=("play_call", "play_call_detail", "play_formati
                 _old = [x for x in str(df.at[_i, "play_actions"] or "").split(" | ") if x.strip() and x != "nan"]
                 df.at[_i, "play_actions"] = " | ".join(dict.fromkeys(_old + _acts))
             n_ch += 1
+    # CONFIRMED BUG (fixed 12/6: our play-call table listed "Motion-DS-Cobra-Punch", "Gold-Flip", "Gold-Twist" and "Twins
+    # Right-Twist" as play calls of their own). A call typed "<call>-<piece>-<piece>" is the call before the first dash when
+    # that name is a play call on its own elsewhere in the film (or Motion / Flow); every piece after it joins the play's
+    # actions (a known action by its name, anything else as typed). A digits-only name ("4-1", "1-3-1") is left alone.
+    if "play_call" in df.columns:
+        _known = {_pl_name_key(v) for v in df["play_call"].dropna().astype(str) if "-" not in v and v.strip()}
+        _known |= {_pl_name_key(v) for v in _PT_PLAY_CALL_NAMES.values()}
+        _n_dash = 0
+        for _i, _v in df["play_call"].items():
+            if not isinstance(_v, str) or "-" not in _v or re.fullmatch(r"[\d\s\-#]+", _v):
+                continue
+            _pcs = [x.strip() for x in re.split(r"\s*-\s*", _v) if x.strip()]
+            _bk = _pl_name_key(_pcs[0])
+            # the call itself, or a known call it starts with ("Twins Right" when only "Twins" is on file)
+            if len(_pcs) < 2 or not (_bk in _known or any(len(k_) >= 4 and _bk.startswith(k_) for k_ in _known)):
+                continue
+            _acts = [_pt_action(x)[0] or x.strip().title() for x in _pcs[1:]]
+            for _c in ("play_call", "play_call_detail", "play_set", "play_series", "play_call_base"):
+                if _c in df.columns and isinstance(df.at[_i, _c], str) and df.at[_i, _c].strip().lower() == _v.strip().lower():
+                    df.at[_i, _c] = _pcs[0]
+            if "play_actions" in df.columns:
+                _old = [x for x in str(df.at[_i, "play_actions"] or "").split(" | ") if x.strip() and x != "nan"]
+                df.at[_i, "play_actions"] = " | ".join(dict.fromkeys(_old + _acts))
+            if "primary_action" in df.columns:
+                _pa = df.at[_i, "primary_action"]
+                if not isinstance(_pa, str) or not _pa.strip() or _pa.strip().lower() == "nan":
+                    df.at[_i, "primary_action"] = _acts[0]
+            _n_dash += 1
+            n_ch += 1
+        if _n_dash:
+            print(f"  Play calls: {_n_dash} clip(s) typed '<call>-<action>' split into the call and its actions "
+                  f"(e.g. 'Motion-DS-Cobra' = Motion + Down Screen, Cobra)", flush=True)
+    # (12/6) actions written only in different capitals ("cobra" / "Cobra", "RHINO" / "Rhino") are one action: each takes
+    # the most-used spelling, a mixed-case one winning over all-capitals or all-lowercase
+    _acols = [c for c in ("primary_action", "play_actions") if c in df.columns]
+    if _acols:
+        _tok = pd.Series([x.strip() for c in _acols for v in df[c].dropna().astype(str) for x in v.split(" | ")
+                          if x.strip() and x.strip().lower() != "nan"], dtype=object)
+        if len(_tok):
+            _canon_a = {}
+            for _k_, _g in _tok.groupby(_tok.str.lower()):
+                _vc = _g.value_counts()
+                _canon_a[_k_] = max(_vc.index, key=lambda sp: (not (sp.isupper() or sp.islower()), _vc[sp]))
+            _fix1 = lambda v: _canon_a.get(v.strip().lower(), v) if isinstance(v, str) else v                   # noqa: E731
+            if "primary_action" in df.columns:
+                _new = df["primary_action"].map(_fix1)
+                n_ch += int((_new.astype(str) != df["primary_action"].astype(str)).sum())
+                df["primary_action"] = _new
+            if "play_actions" in df.columns:
+                df["play_actions"] = df["play_actions"].map(
+                    lambda v: " | ".join(dict.fromkeys(_fix1(x.strip()) for x in v.split(" | "))) if isinstance(v, str) else v)
     # CONFIRMED CHANGE (requested 11/18: '"Twins Right Twirl" is really "Twins Right" play call with "Twirl" as the
     # trigger action'). A call that ENDS in one of these words is split: the word leaves the name and joins the play's
     # actions, so "Twins Right" and "Twins Right Twirl" stop being two different calls in every table that groups by
@@ -5096,6 +5327,57 @@ if len(play_calls) != len(_pc_all_seasons):
           f"brief's and the app's play-call tables (last season's {len(_pc_all_seasons) - len(play_calls)} stay for Film "
           f"Tagging / tracking -- BRIEF_THIS_SEASON_ONLY = False uses them too)", flush=True)
 
+# ---- Team baselines: every "overall" in the brief ---------------------------------------------------------
+# CONFIRMED CHANGE (12/6, items 17-22 of the Alma review: Alma's "overall" was 0.77, 0.80, 0.88, 0.89 or 0.92 depending on
+# the section -- each counted a different pool). One table, this season, ALL FILM (tagged or not), uww_is_possession:
+#   end = offense (the team with the ball) / defense (what the team allows); pool = all / half court / transition.
+# team_baseline(team, end, pool) is what every key, card and table compares against.
+def _pl_team_baselines(df):
+    rows = []
+    if df is None or df.empty or not {"offense_team", "defense_team", "points"} <= set(df.columns):
+        return pd.DataFrame(columns=["team", "end", "pool", "poss", "ppp", "games"])
+    d = df[uww_is_possession(df)].copy()
+    if "skipped" in d.columns:
+        d = d[d["skipped"].astype(str).str.lower() != "true"]
+    d["_pts"] = pd.to_numeric(d["points"], errors="coerce")
+    d["_tr"] = uww_is_transition(d)
+    teams = sorted(set(d["offense_team"].dropna().astype(str)) | set(d["defense_team"].dropna().astype(str)))
+    for t in teams:
+        for end, col in (("offense", "offense_team"), ("defense", "defense_team")):
+            x = d[d[col].astype(str) == t]
+            for pool, m in (("all", pd.Series(True, index=x.index)), ("half court", ~x["_tr"]), ("transition", x["_tr"])):
+                y = x[m]
+                if len(y):
+                    rows.append({"team": t, "end": end, "pool": pool, "poss": len(y), "ppp": round(float(y["_pts"].mean()), 3),
+                                 "games": int(y["game_date"].nunique()) if "game_date" in y.columns else None})
+    return pd.DataFrame(rows, columns=["team", "end", "pool", "poss", "ppp", "games"])
+
+
+team_baselines = _pl_team_baselines(play_calls)
+
+
+def team_baseline(team, end="offense", pool="all", n=False):
+    """The team's all-film PPP (and possessions with n=True). team matches on its first word ("Alma" = "Alma Scots")."""
+    tb = globals().get("team_baselines")
+    if not isinstance(tb, pd.DataFrame) or tb.empty:
+        return (None, 0) if n else None
+    w = str(team or "").split()[0].lower() if str(team or "").strip() else ""
+    m = tb[(tb["end"] == end) & (tb["pool"] == pool) & tb["team"].astype(str).str.lower().str.startswith(w)] if w else tb.iloc[0:0]
+    if m.empty:
+        return (None, 0) if n else None
+    r = m.sort_values("poss", ascending=False).iloc[0]
+    return (float(r["ppp"]), int(r["poss"])) if n else float(r["ppp"])
+
+
+try:
+    team_baselines.to_csv(os.path.join(globals().get("APP_DATA_DIR") or OUTPUT_DIR, "uww_team_baselines.csv"), index=False)
+    _tb_show = team_baselines[team_baselines["pool"] == "all"]
+    print("  Team baselines (all film, this season): " + "; ".join(
+        f"{r.team} {r.end} {r.ppp:.2f} ({r.poss} poss)" for r in _tb_show.itertuples()
+        if "whitewater" in r.team.lower() or str(upcoming_opponent_short).split()[0].lower() in r.team.lower()), flush=True)
+except Exception as _tbe:
+    print(f"  (team baselines not written: {_tbe})", flush=True)
+
 # ---- Summaries: one row per (side, level, name) --------------------------------------------------------
 # Built here so the brief and the app read the same numbers. A clip flagged Rewatch/TBD or with no call is
 # counted in the totals but never ranked as a set.
@@ -5128,7 +5410,7 @@ _PL_LEVELS = [("play_call", "Play call"), ("play_call_detail", "Play call detail
               ("defense_played", "Defense played"), ("coverage_played", "Ball screen coverage played")]
 
 
-def _pl_summarize(df, side):
+def _pl_summarize(df, side, base=None):
     rows = []
     # clips with no tag yet have no play call / situation -- the play-call summaries are about tagged clips
     if not df.empty and "decode_quality" in df.columns:
@@ -5145,8 +5427,15 @@ def _pl_summarize(df, side):
     df["_to"] = res.str.contains("turnover|violation|kicked", regex=True)
     df["_fd"] = res.str.contains("foul")
     df = df[df["decode_quality"] != "Needs review"]
+    # (12/6) uses / PPP / shooting count possessions only (uww_is_possession -- the same rule as the brief's tables and keys);
+    # fouls drawn still count every clip, since a non-shooting foul is not a possession but is something they drew
+    df["_poss"] = uww_is_possession(df)
+    _all_clips = df
+    df = df[df["_poss"]]
     total_known = df["_pts"].notna().sum()
-    team_ppp = (df["_pts"].sum() / total_known) if total_known else None
+    # the yardstick every row is read against is the team's ALL-FILM average (team_baselines), not the tagged clips' --
+    # half the film is untagged and the coaches need the tendency, not the tagging coverage
+    team_ppp = base if base is not None else ((df["_pts"].sum() / total_known) if total_known else None)
     for col, level in _PL_LEVELS:
         g = df[df[col].notna() & (df[col].astype(str).str.strip() != "")]
         for name, grp in g.groupby(col):
@@ -5162,7 +5451,8 @@ def _pl_summarize(df, side):
                 "fgm": int(grp["_fgm"].sum()), "fga": fga,
                 "fg_pct": round(100 * grp["_fgm"].sum() / fga, 1) if fga else None,
                 "fg3m": int(grp["_3pm"].sum()), "fg3a": int(grp["_3pa"].sum()),
-                "turnovers": int(grp["_to"].sum()), "fouls_drawn": int(grp["_fd"].sum()),
+                "turnovers": int(grp["_to"].sum()),
+                "fouls_drawn": int(_all_clips.loc[_all_clips[col].astype(str) == str(name), "_fd"].sum()),
                 "top_player": top.index[0] if len(top) else None,
                 "top_player_uses": int(top.iloc[0]) if len(top) else 0,
                 # Which series this set belongs to (mode) -- lets the brief nest sets under their series
@@ -5235,7 +5525,15 @@ if not play_calls.empty:
             _part = df[_ps.astype(str) == _poss] if _ps is not None else (df if _poss == "Offense" else df.iloc[0:0])
             if _part.empty:
                 continue
-            for _r in _pl_summarize(_part, side_label):
+            # (12/6) the side's own offense is read against that team's all-film offense; its defensive rows (the other
+            # team's offense) against what that defense allows on all film
+            _bt = None
+            try:
+                _team_ = (upcoming_opponent_short if side_label == "Opponent" else "UW-Whitewater")
+                _bt = team_baseline(_team_, "offense" if _poss == "Offense" else "defense")
+            except Exception:
+                _bt = None
+            for _r in _pl_summarize(_part, side_label, base=_bt):
                 _r["possession_side"] = _poss
                 rows.append(_r)
         return rows
@@ -5969,6 +6267,7 @@ def _pl_offense_breakdown(pc):
     if pc is None or pc.empty or "offense_team" not in pc.columns:
         return pd.DataFrame()
     t = pc[pc["decode_quality"].astype(str) != "Untagged"].copy() if "decode_quality" in pc.columns else pc.copy()
+    t = t[uww_is_possession(t)]                     # (12/6) the shared possession rule -- the table's counts = the cards' / keys'
     t["_P"] = pd.to_numeric(t["points"], errors="coerce")
     t["_SIT"] = t["play_situation"].fillna("(none tagged)").astype(str).str.replace(r"\s*\(ATO\)$", "", regex=True)
     t["_FORM"] = t["play_formation"].fillna("").astype(str).str.strip().str.title().replace({"": "(none tagged)"})
@@ -6105,9 +6404,8 @@ def _pl_offense_breakdown(pc):
     # runs it most and any players that are best at scoring off of it"). On every situation / formation / play-call row:
     # top_lineup = the five on the floor most often (last names, its possessions and PPP); top_scorers = the players who
     # score most on it (the Synergy-named finisher on possessions that scored: points, and on how many possessions).
-    _last = lambda nm: str(nm).strip().split()[-1] if str(nm).strip() else ""  # noqa: E731
-    _short_last = lambda nm: (" ".join(str(nm).split()[-2:]) if re.match(r"(?i)^(jr\.?|sr\.?|ii|iii|iv)$",
-                                                                        str(nm).split()[-1]) else _last(nm))  # noqa: E731
+    _last = lambda nm: uww_surname(str(nm)) if str(nm).strip() else ""  # noqa: E731
+    _short_last = lambda nm: uww_surname(nm)  # noqa: E731   (12/6: keeps "St." and "Jr.")
 
     def _top_lineup(g):
         if "offense_lineup" not in g.columns:

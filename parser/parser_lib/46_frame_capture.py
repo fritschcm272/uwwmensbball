@@ -2555,7 +2555,10 @@ def _bank_starters_fetch(page, gid):
         for x in _ev:
             nm = lambda L: ", ".join(str(p_.get("name") or "").strip() for p_ in (L or []) if p_.get("name"))
             c_ = _clk.get(x.get("iid"))
-            _rows.append({"period": x.get("period"), "clock_s": (c_ / 10.0) if c_ is not None else None, "utc": x.get("utc"),
+            # CONFIRMED BUG (fixed 12/5, Alma: "These need synergy edits" -- no "watch in Synergy" links on Set #1 or Dugener's
+            # threes): this writer (every banked / ADD_GAMES game, every run) wrote the file WITHOUT the "iid" column and so
+            # erased the play ids _syn_backfill_iids had saved -- Alma@Earlham and WisLutheran@Alma had none. It keeps them now.
+            _rows.append({"iid": x.get("iid"), "period": x.get("period"), "clock_s": (c_ / 10.0) if c_ is not None else None, "utc": x.get("utc"),
                           "description": x.get("description"), "offense": (x.get("offense") or {}).get("name"),
                           "defense": (x.get("defense") or {}).get("name"),
                           "offense_lineup": nm(x.get("offensiveLineup")), "defense_lineup": nm(x.get("defensiveLineup"))})

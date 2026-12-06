@@ -1032,6 +1032,8 @@ def _trk_fill_lineups(pc):
                 team = pc.at[i, f"{side}_team"]
                 if has(pc.at[i, f"{side}_lineup"]) or not isinstance(team, str):
                     continue
+                if str(pc.at[i, "lineup_source"]).startswith("dropped"):     # (12/6) 47 found this clip's five wrong
+                    continue
                 prev = next((five_of(j, team) for j in reversed(order[:x]) if five_of(j, team)), None)
                 nxt = next((five_of(j, team) for j in order[x + 1:] if five_of(j, team)), None)
                 same = lambda a, b: a and b and sorted(p.strip() for p in a.split(",")) == sorted(p.strip() for p in b.split(","))

@@ -296,7 +296,11 @@ def _sm_card_fields(rank_row, profiles, target_row, target_label):
     rather than trusting the score."""
     cats = {c.split("::", 1)[1]: rank_row[c] for c in rank_row.index
             if str(c).startswith("cat::") and pd.notna(rank_row.get(c))}
-    alike = sorted(cats, key=cats.get)[:2]
+    # CONFIRMED BUG (fixed 12/6: Ripon's offense was called "alike" Alma's with 22.6% offensive rebounding against 33.0%,
+    # because "alike" was simply the two closest categories however far apart they were). A category is only "alike" when
+    # its distance is STYLE_ALIKE_MAX (0.6, robust-scaled units) or less; none qualifying = nothing listed as alike.
+    _amax = float(globals().get("STYLE_ALIKE_MAX", 0.6))
+    alike = [c for c in sorted(cats, key=cats.get) if cats[c] <= _amax][:2]
     differs = sorted(cats, key=cats.get, reverse=True)[:1]
     gaps = []
     for key, label, _, _ in _SM_FEATURE_SPEC:

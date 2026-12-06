@@ -83,8 +83,8 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
     want = ("ROSTER",) if analysis else ("KEYS TO VICTORY", "ROSTER")
     for w in want:
         # (12/1) the roster has had no section header since 11/22 -- the starters strip is what marks it
-        if w == "ROSTER" and 'class="sfive"' in body:
-            continue
+        if w == "ROSTER" and ('class="sfive"' in body or '<div class="lc-lab">Starters</div>' in body):
+            continue                 # (12/6) the starters block is a "Starters" card with the pc2 table since 12/4
         if not any(w in t.upper() for t in titles):
             add("problem", "missing section", f"no {w} section in the brief")
     if short and _bc_text(str(short)).split()[0].lower() not in text.lower():
@@ -147,9 +147,51 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
             except Exception:
                 have = set()
             norm = lambda s: re.sub(r"\W+", "", re.sub(r"</?s>", "", s)).lower()     # noqa: E731
+            # CONFIRMED BUG (fixed 12/6): the player-tendency keys (12/5) are added by the brief itself, so they are never in
+            # uww_ktv_keys.csv -- 87 hands their headlines over and they are counted as present
+            have |= {norm(str(h)) for h in (globals().get("_SB_BRIEF_ONLY_KEYS") or ())}
             for h in shown:
                 if have and not any(norm(h) == x or norm(h).startswith(x) or x.startswith(norm(h)) for x in have):
                     add("problem", "keys", f'"{h[:90]}" is on the brief but not in uww_ktv_keys.csv')
+
+    # ---- one thing, one number (12/6, items 17-29 of the Alma review) --------------------------------------------
+    # CONFIRMED CHANGE (12/6): Zona printed 1.29, 1.12 and 1.22; Alma's "overall" 0.77, 0.80, 0.88, 0.89 and 0.92. Two checks on
+    # the finished page: (1) a play call quoted anywhere with the SAME possession count as its row in a play-call summary table
+    # but a PPP more than 0.05 away; (2) a team's "overall" average for one end of the floor printed as more than one value.
+    try:
+        _rows = {}
+        for m in re.finditer(r'<details class="pcs-r"><summary><span class="l">(.*?)</span><span class="t1">(\d+)</span>'
+                             r'<span class="t1">([\d.]+|--)</span>', body, flags=re.S):
+            nm_, n_, p_ = _bc_text(m.group(1)), int(m.group(2)), m.group(3)
+            if p_ != "--" and len(nm_) >= 3 and not nm_.lower().startswith(("all ", "no play")):
+                _rows.setdefault(nm_, (n_, float(p_)))
+        _seen_pc = set()
+        for nm_, (n_, p_) in _rows.items():
+            _r1 = re.escape(nm_) + r"\b(?:(?![.;:]\s).){0,40}?(\d\.\d\d) PPP(?: \((\d+) Poss\))?"
+            _r2 = r"(\d\.\d\d) PPP(?: \((\d+) Poss\))? on " + re.escape(nm_) + r"\b"
+            for m in list(re.finditer(_r1, text)) + list(re.finditer(_r2, text)):
+                v, nn = float(m.group(1)), (int(m.group(2)) if m.group(2) else None)
+                if abs(v - p_) > 0.05 and nn == n_ and (nm_, v) not in _seen_pc:
+                    _seen_pc.add((nm_, v))
+                    add("problem", "numbers", f'{nm_}: {v:.2f} PPP on {nn} possessions here, {p_:.2f} on {n_} in its table: {_bc_ctx(text, m)}')
+        _opp1 = re.escape(str(short).split()[0]) if str(short).strip() else "THEM"
+        _pat = {"our offense": r"(?:\bWe score (?:(?!\.\s).)*?against (\d\.\d\d) overall|against our (\d\.\d\d) (?:overall|average))",
+                "our defense": r"\bWe allow (?:(?!\.\s).)*?against (\d\.\d\d) overall",
+                "their offense": r"(?:" + _opp1 + r"\w* scores? (?:(?!\.\s).)*?against (?:their )?(\d\.\d\d) overall|against their (\d\.\d\d) overall)",
+                "their defense": r"(?:" + _opp1 + r"\w* (?:allows|holds)|Teams score (?:(?!\.\s).)*?against " + _opp1 + r")(?:(?!\.\s).)*?\((?:against )?(\d\.\d\d) overall\)|"
+                                 + _opp1 + r"\w* (?:allows|holds) (?:(?!\.\s).)*?against (\d\.\d\d) overall"}
+        for end_, rx_ in _pat.items():
+            vals = sorted({float(g) for m in re.finditer(rx_, text) for g in m.groups() if g})
+            if len(vals) > 1:
+                add("problem", "numbers", f"{end_}: the team average is printed as " + ", ".join(f"{v:.2f}" for v in vals)
+                    + " -- every 'overall' should be the one all-film average (uww_team_baselines)")
+    except Exception as e:
+        add("note", "numbers", f"number check did not run: {type(e).__name__}: {e}")
+
+    # (12/6, item 33) one unit per number: a shot is said as eFG%, a possession as PPP -- "1.20 a shot" next to "1.19 PPP" on the
+    # same ball screen read as two numbers for one thing
+    for m in re.finditer(r"\b\d?\.\d\d (?:points )?(?:a|per) shot\b", text):
+        add("problem", "numbers", f"a shot's value in points (say it as eFG%): {_bc_ctx(text, m)}")
 
     # ---- roster ---------------------------------------------------------------------------------------------
     cards = [_bc_text(m.group(1)).rstrip("*").strip() for m in re.finditer(r'<div class="pc-nm">(.*?)</div>', body, flags=re.S)]

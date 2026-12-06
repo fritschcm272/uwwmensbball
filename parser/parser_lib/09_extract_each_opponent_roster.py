@@ -94,6 +94,18 @@ def game_date_for(opponent_short):
             _gdf_season_start_year = None
     return parse_schedule_date(_gdf_row["date"], _gdf_season_start_year)
 
+# CONFIRMED BUG (fixed 12/5): Olivet's 12/5 report has no class year (and some players no weight) -- the player line is
+# "#23 • Nathan Richardson • G • 6'1" • 160 lbs • " -- and the notebook's PLAYER_LINE_RE requires a class at the end, so NOT
+# ONE Olivet player was read: no Player Notes, no Keys to Defending reached the brief or the app. A line the notebook's
+# pattern misses is tried against this looser one (any field after the name may be blank); the groups are the same six.
+_PLAYER_LINE_LOOSE = re.compile(r"^#(\d+)\s*\u2022\s*(.+?)\s*\u2022\s*([A-Z/]*)\s*\u2022\s*(\d+'\d+\"?|)\s*\u2022\s*(.*?)\s*\u2022\s*([A-Z]*)$")
+
+
+def _player_line(text):
+    t = str(text or "").strip()
+    return PLAYER_LINE_RE.match(t) or _PLAYER_LINE_LOOSE.match(t)
+
+
 def extract_roster_from_pdf(elements_df, opponent):
     elements = elements_df.to_dict("records")
     n = len(elements)
@@ -109,7 +121,7 @@ def extract_roster_from_pdf(elements_df, opponent):
     while i < n:
         el = elements[i]
         if el["element_type"] == "text":
-            m = PLAYER_LINE_RE.match(el["element_content"].strip())
+            m = _player_line(el["element_content"])
             if m:
                 jersey, name, pos, height, weight, cls = m.groups()
                 player_seq += 1
@@ -125,7 +137,7 @@ def extract_roster_from_pdf(elements_df, opponent):
                 j = i + 1
                 while j < n:
                     nel = elements[j]
-                    if nel["element_type"] == "text" and PLAYER_LINE_RE.match(nel["element_content"].strip()):
+                    if nel["element_type"] == "text" and _player_line(nel["element_content"]):
                         break
                     if nel["element_type"] == "section_header" and nel["element_content"].strip() in ("STARTERS", "BENCH"):
                         break
@@ -164,7 +176,7 @@ def extract_roster_from_pdf(elements_df, opponent):
                     "position": pos,
                     "height": height,
                     "weight": (weight.strip() or None),
-                    "class_year": cls,
+                    "class_year": (cls or None),
                     "role": role,
                     "player_notes": notes_text,
                     "keys_to_defending": keys_text,

@@ -1,2 +1,10 @@
 url,label,error,failed_at
 https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f68dc8154c5675505f18412f3%2ffullgamevideo%2fclips,Occidental Tigers,StopIteration: ,2026-10-10T11:05:26
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab807b91605a5d96cca9065%2ffullgamevideo%2fclips,Ohio Northern Polar Bears,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-05T17:47:59
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8be88d87a12f99c5b7186%2ffullgamevideo%2fclips,Olivet Comets,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-05T17:49:43

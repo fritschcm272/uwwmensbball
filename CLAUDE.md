@@ -4162,3 +4162,895 @@ zone' comes from as well as how they add to the overall score.")
   the score adds up") each key under "Combined from" is a `<details class="kd-k">`: click it for that key's own score, part by
   part (`_kd_own_table`, the same parts as the main table, "Its score" at the bottom; a game-plan context line says it is not
   scored). Closed by default; "Expand all" and printing open them. 87 = 772,935 b.
+- (12/4, 9:19 pm; requested: "I don't think we need this link because everything should be within the brief") the "All N keys
+  with evidence and reasoning" app link under the keys table is off; `BRIEF_KTV_APP_LINK = True` brings it back. 87 = 773,359 b.
+- (12/4, 9:21 pm; requested: 'The top section needs a header that says "FOUR FACTORS" similar to "SEASON AVERAGES, PER GAME"')
+  TEAM COMPARISON's four-factors table now has its own `pc-sub` header "Four factors" (same style, shown in capitals) above
+  its card. 87 = 773,478 b.
+
+
+## 2026-12-04 -- the four factors are Keys to Victory
+
+**CONFIRMED CHANGE (requested:** "Each of the FOUR FACTORS should be part of the keys to victory whether they are a main key or
+included in the 'Also Covers' part of a different key to victory. The score for each of the four different factors should be
+related to how big of a PPG difference it has.")
+- 83 (239,418 b) `ktv_four_factors()`: the brief's Four Factors model (87 `_wm_what_matters`: midpoints of each team's rate and
+  the other's matching defensive rate, average pace, possession identity, worth = points lost playing it at their rate). One
+  key per factor ("Close the shot-quality gap (eFG%)", "Win the turnover battle (TOV%)", "Win the offensive-rebounding battle
+  (ORB%)", "Win the free-throw battle (free-throw rate)" -- "Win" when the PPG difference is ours, "Close the gap" when it is
+  theirs), category General, reasoning = the table's numbers + "worth +x points a game, the Nth of the four", sources
+  registered as the four-factor model. impact = |PPG difference| / `KTV_FF_FULL_PPG` (6.0), confidence 1.0, so the score is
+  50 + 40 x that share (+ the coaches' bonus when their report names the subject). Results in `_KTV_FF`.
+- 87 (773,974 b): after its own table is computed, prints "!! Four Factors: the keys to victory and this table disagree on
+  ..." if `_KTV_FF` and the table differ by more than 0.05 PPG -- the two copies of the model must stay the same.
+- Olivet (harness): shot quality -8.6 -> its own key, 90; ORB +1.4 -> folded into "WIN REBOUNDS & TURNOVERS"; TOV +1.2 -> into
+  "Pressure the actions they turn it over on"; FTR +0.7 -> into "Keep them off the free-throw line". Matches the table exactly.
+
+
+## 2026-12-04 -- the "What we do better" / "What they do better" season averages are Keys to Victory too
+
+**CONFIRMED CHANGE (requested:** "Do a similar thing with these two cards.") 83 (245,294 b) `ktv_season_edges()` rebuilds
+87's season-average strip (`_sb_team_line`: per game from the box scores, points against from the other side of the same games)
+with the cards' ranking (gap / the larger number). The cards' three per side (`KTV_TS_KEYS_PER_SIDE` = 3) become keys:
+"Lean on our edge in <stat>" / "Neutralize their edge in <stat>", reasoning = both numbers, the gap, and "the biggest / second /
+third edge we (they) have in the season averages". Size of the edge = relative gap / `KTV_TS_FULL_REL` (0.40), data behind it
+1.0, so the score rises with the gap. Category from whose stat it is and which way it points (their blocks / steals / points
+allowed = our Offense; their scoring, shooting, assists = our Defense; rebounds General). Results in `_KTV_TS`.
+- 87 (775,224 b): prints "!! Team Comparison: the keys to victory and the season-average cards disagree on ..." if `_KTV_TS`
+  and the strip's rows ever differ; merge topics gained "shooting" (shot quality / field-goal / eFG -- the eFG four factor and
+  the FG% average fold together), blocks / rim protection -> paint, steals -> pressure, assists / ball movement ->
+  ball-movement (83's ktv_topic the same); a Data-Driven key with no side cue in its wording takes its side from its category,
+  so "Neutralize their edge in blocks" (our offense) no longer folds into "Don't allow Olivet to drive to the basket".
+- Olivet (harness): blocks 3.0 v 5.2 -> 90 (own key, Offense); assists 9.8 v 15.8 -> 88 (own key, Defense); FG% 41.1 v 49.6
+  -> 67.1, folded into "Close the shot-quality gap (eFG%)"; our turnovers 13.0 v 14.0 -> 57; points allowed 70.6 v 72.5 -> 53.
+- (12/4, 9:35 pm; requested: "These cards can now be removed and just have the expander say 'Show the Team Comparison
+  Details'") TEAM COMPARISON shows only its header and one bar, "Show the Team Comparison Details", with the Four Factors table,
+  the season averages and the comparable-opponents tables behind it. `_sb_collapse` now reads a headline that is only
+  `<span data-label="...">` as the bar's label. `BRIEF_TEAM_COMPARISON_CARDS = True` brings the four cards back. The
+  season-average keys' reasoning says "(Team Comparison)" instead of naming the removed cards. 87 = 776,173 b, 83 = 245,243 b.
+- (12/4, 9:37 pm; requested: "I don't even need the header, just move the 'Show the Team Comparison Details' right under the
+  'All 25 Keys' expander") no TEAM COMPARISON section header: `_wm_what_matters` opens `<details class="rosdet tcdet">` ("Show
+  the Team Comparison Details", the methodology footnote inside it) instead of calling section(), and closes it at its end.
+  Its chunks ride in KEYS TO VICTORY (a fixed section), so the bar sits straight under "All N keys". The header comes back
+  with BRIEF_TEAM_COMPARISON_CARDS = True, in the level layout (_LV), and in a no-UWW analysis (_an on, where it is dropped).
+  87 = 776,694 b. (The `data-label` support added to `_sb_collapse` an hour earlier stays, unused.)
+
+
+## 2026-12-04 -- "tells us what to do" only when it names something; turnover keys fold together
+
+**CONFIRMED CHANGE (requested:** "I would argue that these two do not actually 'Tell us what to do'. I believe that those need to
+be held for when there is a specific play call, action, player to use, etc. instead of just telling us something like 'take
+better shots'.") 83 (249,898 b) `ktv_action_points(row)`: an instruction (staff key or action verb) gets +15 only when its
+headline or reasoning names a player (surnames / full names from the rosters and box scores, with their capitals), a play call
+on film (2+ uses, not a generic call), an action (ball screen, handoff, post-up, cut, drive, spot-up, iso, off-ball / down /
+back screens, stagger, flare, roll man), a lineup / combo / "Counter with", or a specific situation or scheme (inbounds, BLOB /
+SLOB, after timeouts, zone, 2-3, 1-3-1, press, trap, man-to-man, hedge, switch) -- `_KTV_SPEC_RX`, `ktv_names_something`.
+Otherwise "A general instruction -- no player, play call or action named" (+8), like a description. Applies to staff keys
+too (e.g. "WIN REBOUNDS & TURNOVERS" 80 -> 73). `ktv_priority` and 87's score breakdown (776,866 b) both use it, and the
+breakdown names what it found ("It tells us what to do, and names it (Richardson)"). Verbs gained "go to", "funnel", "know".
+**CONFIRMED CHANGE (requested:** "the first 2 and the 4th keys here are all very related to turnover battle") the season-average
+Turnovers key is General (a battle at both ends, like rebounds), so "Pressure the actions they turn it over on", "Win the
+turnover battle (TOV%)" and "Lean on our edge in turnovers" are one key now.
+- (12/4, 10:10 pm; asked "Why is the 'Four factors, offensive rebounding ...' not actually one of the keys, but just a bullet
+  point being referenced in WHAT IT SAYS?") It is a key ("Win the offensive-rebounding battle (ORB%)"), combined into the
+  coaches' key; its reasoning is what WHAT IT SAYS shows because the coaches' key had none (83's "From the numbers" link). The
+  note now says so ("... the reason from the key "X", which is combined into this one below") and that key carries a
+  "gives the reason" tag under Combined from. 87 = 777,443 b.
+- (12/4, 10:14 pm; requested: 'tag those with "computed from our data - four factors"') 87 `_kd_src_name(row)`: a Data-Driven
+  key whose evidence starts "Team Comparison, Four Factors" is named "computed from our data - four factors" in the Combined-from
+  chips and on the score's Source line. 87 = 777,823 b.
+- (12/4, 10:18 pm; requested: "I think we are double counting when we use the Four Factors and the Season Averages for
+  statistics that are extremely similar. I would remove the Season Averages from being keys for these ones.") 83 (250,577 b):
+  season averages a four-factor key already covers are not keys -- `KTV_TS_FOUR_FACTOR_TWINS` = Field Goal % (eFG%),
+  Turnovers (TOV%), Rebounds (ORB%); the next average on that side takes the slot. Olivet now: ours = points allowed only;
+  theirs = blocks, assists, three-point % (which replaced FG%).
+
+
+## 2026-12-04 -- Key tendencies are scored like Keys to Victory
+
+**CONFIRMED CHANGE (requested:** "I would like a scoring system so that the top pieces of information (currently Key Tendencies)
+can be provided for each player similar to the Keys To Victory.") 87 (784,584 b) `_key_tendencies` now returns every
+candidate as a dict (group, text, score, parts), best first; `_kt_html` shows the `BRIEF_KT_MAX_LINES` (5) best with their score
+chip, each line opening to how its score adds up, and the rest behind "N more tendencies, lower scores". Score, like a key:
+source (`_KT_SRC_PTS`: Film Tagging reads 24, Synergy play types 20, late-game foul list 18, box scores 16, team defense on /
+off 14) + 40 x size of the edge + 15 x data behind it + 15 when the line ends with something specific to do (8 for general
+advice -- "make him keep doing it", "make him guard in every action", "a win for us" -- or none; our own cards only describe).
+Edges and their full marks are in each `_add(...)` call (share of his possessions of 50%, PPP from his own average of 1.0,
+drives one way, 3P% from 33 of 15 points, fouls per 40 from 3 of 3, blocks of 4, steals of 5, on/off of 0.50, FT% from 70 of
+25). Small samples are shrunk first (`_kt_shrink`: 5 even drives, 10 threes at 33%, 10 FTs at 70%, 5 possessions at his own
+average), so "5 of 5 drives right" counts as 75%. The old fixed priorities and the 3-offense / 1-defense / 1-late quota are
+gone. Olivet: Schipper's top five = post split 88, real shooter 77, rim protection 74, screener pop/slip 68, used most as a
+post-up player 64; foul-prone 63, drives right 61, ..., don't foul late 54 are behind the expander.
+- (12/4, 11:19 pm; requested: "Similar to the Keys To Victory, I need to have simple to understand headers for each of these so
+  that we can group similar ones together") 87 (788,624 b): `_kt_topic` gives every tendency a header from the subject named
+  first in it (`_KT_TOPICS`: Post game, Shooting, Coming off screens, Ball screens with the ball, Setting screens, Transition,
+  Cutting, Isolation, Handoffs, Offensive rebounding, Driving, His sets, Foul trouble, Rim protection, Steals, Team defense with
+  him on, Late-game fouling). `_kt_group` makes one entry per header: the best line shows after the header, the others open under
+  it ("+ ..."), and the entry scores best + KTV_MERGE_BONUS (4) per other line, at most 12, capped at 100 -- the KTV rule. The
+  top BRIEF_KT_MAX_LINES entries (5) show; the rest are behind "N more, lower scores". Olivet: Schipper = Post game 92 (post split
+  + used most as a post-up player), Shooting 81, Rim protection 74, Setting screens 68, Foul trouble 63.
+- (12/4, 11:27 pm; requested: "Those are too simple of headers. I need information about what will be in the key.") 87
+  (792,957 b): each line's header is now a short headline of what it says, with its number (`_kt_head`, built from the line
+  itself): "Out of the post: his passes hurt more than his shots (1.50 v 0.14 PPP)", "Real three-point shooter (67%)", "Screener
+  in ball screens: pops and slips", "Mostly a transition player (51% of his possessions, 1.03 PPP)", "Drives right (5 of 5)",
+  "Don't foul him late (83% from the line)". The card shows headline + what to do (opponent) + score; opening it shows the full
+  line, the other lines in its group and the score table. The topic (`_kt_topic`) still decides the grouping but is not shown.
+  "a" -> "an" before a vowel in every line.
+
+
+## 2026-12-04 (late) -- everything on the player card below "Plays like" is a scored Key tendency; role types explained
+
+**CONFIRMED CHANGE (requested:** "Everything below the Plays Like section should be included in the players Key Tendencies. Group
+similar Key Tendencies and adjust the scoring system accordingly similar to the Keys to Victory.") 87 (810,061 b):
+- `_kt_ingest(r, name, side)` turns every line the card printed under "Plays like" into a candidate: the Offense / Defense reads
+  and keys (coaches' report lines 30 when the notes row is source "Coach", computed keys 18, box-score reads 16, coaching flags
+  20, player tracking 20), roles 12, Tendencies from the film (Film Tagging reads 24, 47 tendencies 20), Struggles against 18,
+  the clutch 18, How he defends (box 16 / team on-off 14), How to attack him 18, How to stop him (its summary and every line,
+  20; "His overall" is context and skipped). `_kt_cand` scores each one like `_add`: edge 0.50 unless the line has two PPP
+  numbers to compare, data from its own count (possessions 15, post-ups 10, drives 12, shots / threes 30, games 6, minutes 150),
+  +15 only for an instruction that names something specific (`_KT_INSTR_RX` + `_KT_SPEC_EXTRA` / 83's `_KTV_SPEC_RX`).
+- Topics: `_KT_TOPICS_FIRST` (clutch, end of halves, late-game fouling, role, who should guard him, how teams have guarded him,
+  weaker / stronger, lineups when he struggles, our players against him, drawing fouls) win outright; the rest
+  (`_KT_TOPICS`, extended with foul trouble, rim protection, steals, shooting, scoring, screens, post, rebounding, playmaking,
+  team defense, attacking him, role and minutes, sets, driving, cutting, transition) go by the earliest match in the line.
+- `_kt_dedupe`: a line whose words are 60% inside another line of the same topic is dropped (no double bonus for one fact said
+  twice); groups then score like combined keys (`_kt_group`, +4 a line, max +12, cap 100).
+- `_kt_head` fallback is now the whole line clipped at ~110 characters (a clause cut lost the numbers).
+- The card's Offense / Defense columns (rd2, with the clutch, Tendencies, Struggles, How to stop him, How he defends, How to
+  attack him blocks) are no longer printed; `BRIEF_KT_ALL_IN = False` brings them back. "Plays like" and the lead lines stay.
+  Stacked layout unchanged.
+**CONFIRMED CHANGE (requested:** 'Add a section to the "How this brief was built" that explains each of the offensive and
+defensive role types') "Offensive roles" (the 12, in 41b's decision order, cut-offs read from ROLE_* settings) and "Defensive
+roles" (the 7, 55d's order, DROLE_* settings) lists follow "What the numbers mean", each with "How it is decided" and "When
+nothing stands out" lines.
+- (12/4, 11:42 pm; requested: "Prioritize Key Tendencies that are related to their offensive and defensive roles.") 87
+  (812,947 b) `_kt_role_bonus`: a tendency whose topic is one his role is built on (`_KT_ROLE_TOPICS`, all 12 offensive and 7
+  defensive roles -- e.g. Versatile Big: post game, shooting, setting screens; Anchor Big: rim protection, team defense with him
+  on, foul trouble, attacking him on defense, rebounding) gets `BRIEF_KT_ROLE_BONUS` (10), shown as "Fits his role (<role>:
+  <topic>)"; offensive lines are matched to his offensive role, defensive lines to his defensive role, capped at 100. "Used
+  most: ball screen (handler) ..." now files under Ball screens with the ball. Harness with roles: ~/brieftest/runrole.py
+  (injects offensive_role_for / defensive_role_for from the role CSVs -- runboth.py has no roles).
+
+
+## 2026-12-05 -- Key tendencies tuned after the review of Schipper's card
+
+**CONFIRMED CHANGE (requested:** "Yes, let's make all of those changes" -- the four from the review: sample weight, grouping by
+adjustment, five-man numbers, label / context lines.) 87 (819,198 b), all players:
+1. Sample counts more: a tendency's edge is worth up to `BRIEF_KT_EDGE_POINTS` (30, was 40) and its sample up to
+   `BRIEF_KT_DATA_POINTS` (25, was 15); shrinkage is stronger (20 threes at 33%, 8 drives, 8 possessions, 5 per half of a
+   shoot-or-pass split). Keys to Victory keep 40 / 15. A line that only gives "N of M" (a read used 1 of 1) uses M as its sample.
+2. Grouped by the adjustment (`_kt_adj`): pops as a screener -> Shooting; "most aggressive out of" a ball screen / handoff, for a
+   big -> his screens (Shooting when he pops); post-defender matchups -> Post game; hand-to-force matchups -> Driving; late-half
+   foul lines -> Foul trouble; drawing fouls -> Late-game fouling; "run at him" -> Rim protection when he is a rim protector.
+   "Makes plays out of: X" files under X. "Attack him early -- two quick ones" is Foul trouble. "our fit:" no longer makes a line
+   a matchup. The Late-game fouling group always leads with the call. Dedupe also catches a line whose first 50 letters match one
+   already in its group, and compares word overlap against the smaller line.
+3. Five-man numbers (with him on, his team's five, run at him / scored on most with him in, team defense, the five he was in,
+   our players / defenders on the floor) have their edge AND sample halved, say so in the score, and get no role bonus.
+4. Not tendencies, no longer added: his role line, "Per 40 minutes ...", "His overall", "No Play Type" parts, a single coverage
+   ("Defense (31 of 44 tagged): Man-to-Man") with nothing to compare, "positions are on file for only ...", 47's "Used most: ...",
+   and 47's reads / drives / post-ups / plays-made lines when the card's own line on that subject exists.
+Schipper's top five now: Post game 100, Rim protector 96 (with "run at him: cut"), Screener pops and slips 91 (with the real
+three-point shooter line), Foul-prone 79 (with the 2-for-1 window), Don't foul him late 72 (with drawing fouls); 7 more behind
+the expander.
+- (12/5, 10:03 am; requested: '"Drives right (5 of 5)" ... should be ranked higher because it is 100% of the time') 87
+  (820,264 b): a habit with no exception on film -- every drive one way, or the same read every time, with
+  `BRIEF_KT_EVERY_TIME_MIN` (5)+ tries -- is not pulled toward even: full edge, and the score says "every one of his N drives
+  went right -- not pulled toward even". One exception or fewer than 5 tries -> shrunk as before. Schipper: Drives right 57 -> 75,
+  now 5th (above Don't foul him late, 72).
+
+
+## 2026-12-05 -- the roster: starters' full cards on the page, stats in the header bar, number badges
+
+**CONFIRMED CHANGE (requested:** "Let's remove the 5 starters cards and instead just show the starters from the full roster.
+Move the season stats into the gray bar above it. Add the player number badges to the player images.") 87 (824,558 b):
+- `_roster_card`: the five-card starters row (`_starter_strip`) is gone; the starters' full cards (`bench_table(..., bullets=
+  True)`) are always on the page under "Starters", and the bar under them is "Bench -- every bench player's card" (the bench
+  tiers, notes and links that were in "Full roster"). `BRIEF_STARTER_STRIP = True` brings back the row and the old "Full
+  roster" bar.
+- `bench_table` header bar (`pc-top-in`): photo with the jersey number badge (`pc-phw` / `pc-num`, from the bio or the "#N" in
+  the bio line), name, bio, his two roles (`pc-roles`: Off ... · Def ... -- they lived on the old row and in the removed
+  Offense / Defense columns), the eight season stats (`pc-hst`), then the late-game foul call. The separate stat row is gone
+  (`BRIEF_CARD_STATS_ROW = True` puts it back). A player with no box score says so in the bar.
+
+
+## 2026-12-05 -- Key tendencies at 75+, minutes credit, tendencies into the keys, KTV 2x2, "Plays like" closed
+
+All in `87_build_html_scouting_brief_for_upcoming.py` (backup `parser/Claude outputs/87_before_kt_minutes_ktv_20261205.py`).
+Requested: "Put the 'Plays Like' in an expander ... Only show Key Tendencies that are 75 or higher ... give some additional
+credit to players that play a lot ... Any player tendencies that are 95 or higher should make it up into the Keys to Victory.
+Make the Keys to Victory into 2 columns ... 'Offense' and 'Defense' ... 'Intangibles' and 'Personnel and Rotations'."
+
+- **"Plays like"** is `<details class="rosdet simdet">` (`_sim_det`), closed, its summary naming the comparable player.
+- **Shown on the card = score >= `BRIEF_KT_SHOW_MIN` (75)**, not a count; the rest are under "N more, lower scores (under 75)".
+- **Minutes credit**: every tendency of a player at `BRIEF_KT_STARTER_MPG` (20)+ min a game gets `BRIEF_KT_STARTER_BONUS`
+  (+8), at `BRIEF_KT_BACKUP_MPG` (12)+ `BRIEF_KT_BACKUP_BONUS` (+4); shown in the score table as "Plays a lot: ...".
+- **Tendencies into the keys**: before the KTV merge, every opponent player with a box-score line is built and each grouped
+  tendency scoring `BRIEF_KT_TO_KTV_MIN` (95)+ becomes a key -- "<surname>: <headline>", source "Player Tendencies" (green
+  badge), score = the tendency's own score, category: his offense -> our Defense, his defense -> our Offense, late-game ->
+  Personnel. The opened key shows the tendency's own score parts (`_kd_parts` reads `_KT_KTV`). `BRIEF_KT_TO_KTV = False`
+  turns it off. Olivet: 7 added (Hardy post-ups, Schipper post passing / rim protection / screener, Richardson spot-ups ...).
+  NOTE: these are built before THE FILM section exists, so they use `_roster_player_build` WITHOUT the film line and are NOT
+  cached (`_RP_CACHE`); the roster card is built later with it. A film-only tendency therefore can't reach the keys.
+- **KTV cards**: four groups in a 2-column grid (`.lcards.ktv-cards { display: grid; grid-template-columns: 1fr 1fr }`):
+  Offense, Defense / Intangibles (General and anything else), Personnel and Rotations (`personnel`).
+- Not seen in a real parser_brief run yet (harness only).
+
+
+## 2026-12-05 -- distill + readability pass on the roster cards; DESIGN.md
+
+Requested after reviewing pbakaus/impeccable ("Yes, let's do your suggestion": a distill / audit pass on the roster cards and
+a DESIGN.md). Backup: `parser/Claude outputs/87_before_distill_20261205.py`. New file: **`DESIGN.md`** (repo root) -- the
+brief's visual rules: layers, tokens, the readability floor, components, the rules earlier fixes taught.
+- Distill: (1) the late-game foul call is no longer repeated as a Key tendency line when the card's header already shows it
+  (`_kt_html(rows, foul_shown=...)`; it goes under "more"); (2) the "a player we have played ..." subtitle is gone from
+  every "Plays like" bar -- said once in a roster note with what Key tendencies show; (3) "N more, lower scores (under 75)"
+  -> "N more"; (4) "Plays like" is a plain line inside the card (`details.simdet` has no border / background).
+- Readability: stat labels, Off/Def labels, the jersey badge, tendency labels and scores, flags raised to 0.64-0.68rem;
+  `#888` greys on the header bars -> `#5f5f5f` (3.2:1 -> 5.75:1); the "Game Plan" badge #FF6B6B -> #c2410c (was 2.6:1).
+- The check used: open every <details>, then per text element compare computed font size and contrast with the nearest
+  painted background (playwright, in the cloud container, on a staged brief). Roster text is now all >= 10.2px and >= 4.5:1.
+
+
+## 2026-12-05 -- the same pass on the whole brief; player-tendency keys on the Personnel card
+
+Requested: "Yes, do the same pass on the entire brief." and, mid-pass, "All of the Player Tendencies should be in the Personnel
+Area." All in 87; backup of the roster-only pass is `87_before_distill_20261205.py`.
+- Readability, whole stylesheet: every font-size under 0.66rem raised to 0.66rem (15 rules: card labels `.lc-t`, `.hs-l`,
+  `.kd-tag`, the defense-family band, `.ktvline .src`, `.rd-h`, `.pc-src`, `.photo-note`, ...; `sup.fn` left alone), and every
+  `color: #888 / #999 / #aaa` -> #6b6b6b, #777 -> #666 (12 rules). Olivet test brief: zero text elements under 10.2px or under
+  4.5:1 contrast with every <details> open.
+- Key tendency headlines (`_kt_head`): "Weaker:/Stronger: X (category) -- n PPP" -> "Weakest spot: x (n PPP)" / "Best spot: x
+  (n PPP) -- take it away"; "Their defense is worse with him on the floor (...)" -> "(0.77 v 0.52 PPP)"; otherwise the first
+  sentence / first item before " · " or "; " when that is 30+ characters, and a 95+ character line's first " -- " clause.
+- `_kt_topic`: a Weaker/Stronger line groups with his other lines on the subject its FIRST item names (transition, shooting
+  ...), else stays in "Where he is weaker and stronger".
+- Lineup cards: `_lu_dedupe` -- a shooters / glass line already printed on an earlier card in the row becomes "Who takes threes
+  and who is on the glass: same as the 'Best +/-' card."
+- Player-tendency keys (95+) are all category Personnel now (they fill the Personnel and Rotations card; with 3 keys a card,
+  the staff's personnel keys -- the 3-man combo, the late-game foul list -- moved to the All keys table).
+
+
+## 2026-12-05 -- what the coaches look for in a post player (from the Olivet report) -- NOT built yet
+
+Corey: "compare your key tendencies for Conner to what the coaches have said about him. Make sure to note what they were
+interested in because it should be given added importance in the scores for all future players of the same type. For all post
+players, they want to know which shoulder they turn to and what shot type they use when they turn that way."
+The coaches' Olivet report (inputs/12_5_26 Olivet Comets @ UW-Whitewater_scout.html), the bigs:
+- Schipper: notes "Pick and pop 3's | RHD | LS Jump Hook / RS turn around jumper"; keys "Stunt 1 pass away!! | Extend his catches
+  off the block | Win bumps & KEEP HIM LEFT!!"
+- Kretschman: "LH Driver/Post/Cutter | RS/LH in post | CRASHES GLASS HARD"; keys "NRS | Anticipate LHD | MUST BOX OUT ON EVERY SHOT!!!"
+- Okello: "Physical screener and roller | Prefers LS/RH"; keys "Win bumps!! | Extend his catches"
+What they ask about a big, every time: (1) which shoulder he turns to, and the shot he uses each way; (2) his driving hand
+(RHD / LHD); (3) the screener read (pop / roll); (4) where he catches (extend catches off the block, win bumps); (5) the glass.
+Schipper's film (Synergy strings, 20 post-ups incl. the skipped 11/30 game): left shoulder 7 -- 0 of 4 shooting (hook 2,
+jumper 1, drop step 1), 3 passes out, 0.29 PPP; right shoulder 8 -- 1 of 5 + a foul (jumper 3, drop step 1 make, up-and-under 1,
+to basket 1 foul), 2 passes out (both made threes), 1.13 PPP; face-up / no move 5. Matches the coaches on shot type per shoulder
+and supports "keep him left". Catch depth and bumps are not in our data.
+
+
+## 2026-12-05 -- BUILT: post shoulders + the coaches' focus bonus for bigs
+
+Requested: "Yes, let's build this out." (after the note above). All in 87; backup `87_before_post_shoulders_20261205.py`.
+- `_kt_post_shoulders(m, name)` (called in `_key_tendencies`): every post-up HE started (Synergy string "<#> <name> > Post-Up >
+  <block> > Left|Right Shoulder > ..."), per shoulder: turns, each shot type with makes / fouls (`_KT_SHOT_NAMES`: hook ->
+  jump hook, jumper, drop step, up-and-under, to the basket, layup, dunk, spin, fadeaway), passes out, PPP. Needs
+  BRIEF_KT_SHOULDER_MIN (4) turns. With 3+ each way and BRIEF_KT_SHOULDER_GAP (0.30) PPP apart: "keep him to his <weaker>
+  shoulder" (specific, +15); otherwise "know his move each way". Edge = the PPP gap pulled toward even (k / (k + 3), k = the
+  thinner side); one-sided = the share one way x 0.5. Headline: "Right shoulder 5: to the basket / up-and-under · left
+  shoulder 5: jumper / jump hook (1.40 v 0.40 PPP)" (the most-used shot each way, two when tied). Topic "Post shoulders"
+  (its own group; in `_KT_ROLE_TOPICS` for Versatile Big, Post Scorer, Roll & Cut Big). It replaces 47's short
+  "Post-ups: N, mostly left block: right shoulder N" line when both exist.
+- `_kt_focus_bonus`: a player whose role names a Big / Post gets BRIEF_KT_COACH_FOCUS_BONUS (+10, "What the coaches ask
+  about every big: ...") on post shoulders, post game, driving, setting screens and rebounding lines. `BRIEF_KT_COACH_FOCUS`
+  (role word -> topics) adds other player types.
+- CORRECTION to the note above: the 11/20 Saginaw Valley game is an EXHIBITION, so it counts nowhere. Without it Schipper is
+  right shoulder 5 (1.40 PPP: to the basket fouled, up-and-under 0/1, jumper 0/1, 2 passes out for made threes) and left
+  shoulder 5 (0.40: jumper 0/1, jump hook 0/1, 3 passes out). The "keep him left" call still holds; the shot types are 1 each.
+- Olivet: Schipper 100 (in his top five and a Key to Victory), Kretschman 81 (right shoulder 5 of 6 -- the coaches wrote
+  "RS/LH in post"), Hardy 77 (jump hook both ways). Okello has too few post-ups on film.
+
+
+## 2026-12-05 -- what the coaches look for in a guard (Olivet report) -- NOT built yet
+
+Corey: "Now let's do the same thing for their guards. Compare our key tendencies for Nathan Richardson to what the coaches are
+asking about." The coaches' notes on the Olivet guards / wings:
+- Richardson: "Driver/Shooter & creator | Super Aggressive in transition & on defense | Prefers RHD, likes to pull up on drives";
+  keys "Stop early in transition | KEEP OUT OF THE PAINT | Anticipate RHD"
+- Shenker: "Shooter/Driver (took 15 3's in last game) | Leaks out every possession | Transition threat"; keys "Get back & stop
+  in transition | No C & S 3's"
+- Howard: "LH Shooter/Driver (43% last season) | Prefers LHD | Leaks out/sprints floor in transition"; keys "No C&S 3's |
+  Anticipate LHD | Must stop in transition"
+- Genuise: "LH Shooter/Driver | Runs the floor hard in transition"; keys "No C & S 3's | Stop in transition"
+What they ask about a guard, every time: (1) shooter or driver, and catch-and-shoot threes; (2) his driving hand and what he
+does off the drive (pull up / rim / pass); (3) transition -- does he leak out / run the floor, what he does in it; (4) keep
+him out of the paint; (5) how aggressive he is on defense.
+Richardson's film (no exhibitions): drives right 4 of 4 (2 off a catch, 1 spot-up, 1 isolation), pulls up on 3 of the 4 (1 of
+2 + a foul); 24 transition trips (43% of his possessions): to the rim 14 (6 made, 4 fouled), jumpers 0 of 5, turnovers 5,
+1 leak-out; catch-and-shoot threes 4 of 6; ball screens 11, passes out of 9 (0.45 PPP). DATA GAP: 271 of 376 "Foul" results
+in uww_play_calls have no points (free throws not matched to the play-by-play), so every PPP that includes fouls drawn is low.
+
+
+## 2026-12-05 -- BUILT: guards (off the drive, in transition, the coaches' focus for guards) + free throws on shooting fouls
+
+Requested: "Yes, build all 4." Backups: `87_before_guards_20261205.py`, `47_before_ft_estimate_20261205.py`.
+1. **47 `_pl_match`: free throws on an unmatched shooting foul.** `_pl_ft_estimate`: result "Foul" -> 2 FTs (3 when his part of
+   the Synergy string is a three), "Make N Pts Foul" -> N + 1 FT, at HIS FT% from the play-by-play on file
+   (`_pl_ft_rates`, PL_FT_MIN_ATTEMPTS 5+), else his team's (10+), else PL_FT_PCT_DEFAULT 0.70. points become fractional
+   (e.g. 1.7); points_source = "estimated free throws (2 at his 85%)". "Non Shooting Foul" is untouched. Fills the 271 of 376
+   "Foul" clips that had no points. Changes uww_play_calls.csv for every team on the next run (Film Tagging batches untouched).
+2. **87 `_kt_drive_line`** (4+ drives, BRIEF_KT_DRIVE_MIN): from his own part of every Synergy string (`_kt_segments` splits a
+   string at each "<#> <Name> >"), each "Drives Right/Left" and what followed (`_kt_finish`: pull-up / rim / catch-and-shoot /
+   pass / turnover, with makes and fouls). "Off the drive (4 drives): right 4 of 4 -- pull-up 3 (1 of 2, fouled), rim 1 (1 of 1)
+   -- anticipate the right hand, contest the pull-up". Headline "Drives right 4 of 4: pull-up 3, rim 1". Replaces the
+   uww_player_tendencies drive count and 47's "Drives right: N of N" line when it exists; leads the Driving group.
+3. **87 `_kt_transition_line`** (6+ trips): lanes (with the ball / wings / leak-outs / middle / trailer, `_KT_LANES`), what he does
+   (rim, pull-up, catch-and-shoot three, turnovers), PPP. Advice: rim 40%+ -> "stop the ball early and build a wall"; 3+ (or 20%)
+   leak-outs -> "someone gets back with him -- he leaks out"; turnovers 20%+ -> "pressure him in the open floor". It "splits"
+   transition, so "Mostly a transition player" no longer says "make him keep doing it"; leads the Transition group.
+4. **Coaches' focus for guards / wings** (`_KT_COACH_FOCUS`): ball handler, shooter, slasher, shot creator, finisher -> driving,
+   transition, shooting (+ ball screens / off screens / isolation / fouls by role); point of attack, wing stopper -> steals.
+   "What the coaches ask about every guard or wing: ...", +10.
+Olivet (test copy with the FT fix applied): Richardson -- spot-up 100, In transition 24 trips (0.67 PPP: rim 14, turnovers 5,
+pull-ups 0 of 3) 100, active hands 93, drives right 4 of 4 71 (under 75: four drives, the every-time rule needs 5); Shenker --
+transition 36 trips with 7 leak-outs (coaches: "leaks out every possession"); Howard -- drives RIGHT 5 of 8 (coaches: "Prefers
+LHD"); Genuise -- spot-up line still says "make him keep doing it" (0.60 PPP) where the coaches say "No C & S 3's".
+Player-tendency keys at 95+: 12 for Olivet now (was 8).
+
+
+## 2026-12-05 -- "Film and the coaches disagree" flag; Olivet's report notes were never read (fixed)
+
+Requested: "I want you to add a flag if the film and the coaches disagree."
+- **CONFIRMED BUG (fixed, 09):** Olivet's 12/5 report has no class year (some players no weight either), so every player line
+  ("#23 • Nathan Richardson • G • 6'1" • 160 lbs • ") failed the notebook's PLAYER_LINE_RE (it requires a class) and NOT ONE
+  Olivet player's Player Notes / Keys to Defending reached the brief or the app (`has_scouting_report` False for all of them).
+  09 now tries `_PLAYER_LINE_LOOSE` (every field after the name may be blank) when the notebook's pattern misses
+  (`_player_line`). Backup `parser/Claude outputs/09_before_noclass_20261205.py`. Seen only offline -- the next parser_brief
+  brings the notes in (and with them the coaches' lines into Key tendencies, source "The coaches' scouting report").
+- **87 `_coach_film_flags(name, side)`** (opponent players): reads the coaches' notes + keys (`_cf_text`: uww_player_profiles,
+  else uww_opponent_rosters, else the Coach rows of uww_scouting_notes) for claims the film can test, by their shorthand
+  (`_CF_RX`): RHD / LHD (v his drives, 4+, that hand 40% or less), LS / RS / NLS / NRS when ONE shoulder is named (v his shoulder
+  turns), "leaks out" (v 6+ transition trips with no leak-out), "pull up" (v 4+ drives with no pull-up), "pick and pop" /
+  "roller" (v his roll-man plays), "non-shooter" (v 8+ threes at 36%+), "shooter" (v 10+ threes under 28%), "crashes the glass"
+  (v under 1.0 offensive board per 40, 4+ games). Each flag quotes the coaches' line and states the film. Shown as an orange
+  "⚑ Film and the coaches disagree -- check it on film" box above Key tendencies (`_cf_html`, `.cf-flag`); the log prints
+  "Film v coaches (<player>): ...". The coaches' words are never changed. BRIEF_CF_FLAGS = False / BRIEF_CF_SHARE (0.40) /
+  BRIEF_CF_MIN (4). `_KT_FILM_M` keeps each player's clips from `_key_tendencies`; `_kt_post_shoulders` returns nl / nr.
+- Olivet (test, with the report's notes put into the test data by hand): Howard -- "Prefers LHD" v drives right 5 of 8, and
+  "LH Shooter/Driver (43% last season)" v 2 of 13 from three; Shenker -- "Shooter/Driver" v 4 of 15. Agreeing (no flag):
+  Kretschman RS / NRS (right shoulder 5 of 6), LHD (left 4 of 4), crashes the glass (5.1 per 40); Hardy LS / NLS (left 6 of 9);
+  Richardson RHD (right 4 of 4), pulls up (3 of 4); Shenker leaks out (7).
+
+
+## 2026-12-05 -- STL and BLK on every card; the team leader in each stat in bold
+
+Requested: "I would like blocks and steals per game added to the list for each player. Also, bold each of the stats for the
+player when they lead their team in that category." 87 (backup `87_before_stl_blk_20261205.py`):
+- Header stats are now GP, MIN, PTS, REB, AST, STL, BLK, FG%, 3P%, FT% (both layouts; grids 10 columns).
+- `_team_leaders(stats_df)`: per team, the leader in each stat except GP (not a race); ties share it. A per-game leader needs half
+  the team's games (BRIEF_LEADER_MIN_GAMES_SHARE 0.5); FG% needs 2+ attempts a game, 3P% 1+ a game, FT% 1+ a game and 5+ in all
+  (BRIEF_LEADER_MIN_FGA / _3PA / _FTA). players_for now also returns FGA_total and FG3A_total for that.
+- The leader's number and label are bold purple (`.pc-lead`); `table.pc2 .pc-lead b` is the one exception to the cards'
+  "no bold" rule (`table.pc2 * { font-weight: 400 !important }`, requested earlier).
+
+
+## 2026-12-05 -- the transition line rewritten: what HE finished, why it rates high, where his rim trips come from
+
+Requested after Sam Howard's line ("29 trips ... rim 20, turnovers 5"): "Can you tell me if he has the ball on these 29 trips"
+-- no: Synergy credits a possession to the man who ENDS it; Howard pushed it himself on 9, ran the wings on 13, leaked out on 3,
+filled the middle on 2. Then "Yes, make those changes ... I need to know why this one is rated so high ... just mention that he
+gets to the rim 65% of the time ... if he is one of the players that finishes the most in transition, say 'When in transition,
+they are trying to find him and he tries to get to the rim 65% of the time'". 87 `_kt_transition_line(m, name, team)` (backup
+`87_before_transition2_20261205.py`):
+- Headline = the main takeaway: "In transition he gets to the rim 69% of the time (29 trips, 0.97 PPP)", or, when he is a top-two
+  transition finisher on his team with 15%+ of its trips, "When in transition, they are trying to find him and he gets to the rim
+  69% of the time ...". The verb follows his most common finish (`_KT_TR_VERB`: rim / turns it over / pulls up / spots up for a
+  three). The body: "Finished N transition trips: <lanes incl. left / right wing> -- <outcomes>".
+- Edge = the BEST of four reasons, each 0-1, pulled toward even by n / (n + 5), all four printed in the score: one thing (his top
+  finish 40% -> 0 ... 80% -> 1), not the team (that finish v his team's rate in transition, +30 points = 1), leans on it (his
+  transition share of possessions v the team's, +25 points = 1), their target (his share of the team's transition finishes,
+  20% = 1). The team side comes from the same clips table (`_KT_TEAM_OFF`, filled in `_key_tendencies`; `_kt_first_seg`).
+- Advice: rim trips mostly WITH the ball -> "stop the ball early and build a wall"; mostly running the lanes -> "sprint back and
+  match up -- he finishes running <the left wing / the right wing / the wings>" (a side when it has 2x the other); leak-outs /
+  turnovers as before.
+- Howard: 50% of his possessions are transition (team 32%), rim 69% (team 59%), 19% of the team's transition finishes (2nd to
+  Shenker 24%) -> "When in transition, they are trying to find him ..."; advice "sprint back and match up -- he finishes running
+  the wings, someone gets back with him -- he leaks out". Richardson (with the ball 13 of 24) keeps "stop the ball early".
+
+
+## 2026-12-05 -- transition score: teammates who finish more, and transition v half-court efficiency
+
+Requested (Richardson): "I don't believe this should have a score of 100 then since there are 2 other players that could be on
+the court that they could be looking for more in transition. Also should be decreased because he is not very good at finishing in
+transitions compared to the rest of his half court game." 87 (backup `87_before_transition3_20261205.py`):
+- "Their target" is multiplied by his trips / the team's top transition finisher's trips (Richardson 24 / Shenker 36): only the man
+  they look for most gets the full reason. Richardson's edge 0.80 -> 0.53.
+- New score part: his transition PPP v his half-court PPP (possessions he finished, 8+), +/- BRIEF_KT_TR_HC_PTS (12) at a 0.40 PPP
+  gap, pulled toward even for a small sample: "He finishes worse in transition than in the half court (0.65 v 1.24 PPP on 29)"
+  -10. Negative parts now print "-10" (`{p_:+.0f}`).
+- CONFIRMED BUG (fixed): `_kt_group` lifted a preferred lead line to the group's top score -- right for the late-game call, wrong
+  for transition / driving: Richardson's line was carried back to 100 by "Used most as a transition player" (96). Only the
+  Late-game fouling group inherits now.
+- Richardson: transition 100 -> 88 (3rd, after spot-up 100 and active hands 93). Shenker (the most) and Howard (2nd, better in
+  transition than in the half court) stay at 100.
+
+
+## 2026-12-05 -- four Key tendency fixes after Richardson's card
+
+Requested: "Yes, make all of those changes". 87 (backup `87_before_four_fixes_20261205.py`):
+1. **No double bonus**: `_kt_focus_bonus` skips a line that already has "Fits his role" -- one +10 for role OR coaches' focus.
+2. **A "who should guard him" line joins the subject it is about** (`_kt_adj`): transition / sprint back / leaks out -> Transition;
+   closeout / threes -> Shooting; box out / glass -> Rebounding; ball screens / hedge / switch -> Ball screens with the ball (post /
+   hand as before). In `_kt_group` such a folded line rides along and adds NO merge points ("nadd"; the score table says so).
+3. **Film agrees with the coaches: +10** (BRIEF_KT_COACH_AGREE_BONUS). `_coach_film_flags` now also fills `_CF_AGREE[(side, name)]`
+   with (topic, the coaches' words, the film) for each claim the film confirms -- hand (60%+ that way), one shoulder (60%+),
+   leaks out (2+), pulls up (half his drives+), pop (half+) / roll (40% pops or less), shooter (10+ threes at 36%+), non-shooter,
+   crashes the glass (2.5+ per 40) -- and every line of that topic gets "Film agrees with the coaches: '<words>' -- <film>". It
+   runs before the topics / adjustments in the `_rp` block; `_rp["cfflags"]` is the same call's disagreements.
+4. "p&r ball handler" added to the "Ball screens with the ball" topic, so "Weakest spot: P&R ball handler" groups with the other
+   ball-screen lines.
+Richardson now: spot-up 100 (role +10, film agrees with "Driver/Shooter" 7 of 16 +10), active hands 93, transition 88, drives right
+4 of 4 81 (coaches' focus +10, film agrees with "Prefers RHD, likes to pull up on drives" +10); "Defenders who sprint back" is
+inside the transition line. Seen: with the 09 fix in, the coaches' own lines now compete too and some score high on source alone
+(Genuise "LH Shooter/Driver" 100, Hardy "LS/RH" 90) -- worth a look.
+
+
+## 2026-12-05 -- the coaches' lines in Key tendencies: scored like the rest, folded into the film's line
+
+Requested: "Yes, do that" (after: the coaches' own lines scored high on their source alone -- Genuise "LH Shooter/Driver" 100,
+Hardy "LS/RH" 90). 87 (backup `87_before_coachlines_20261205.py`):
+- `_kt_cand`: a coaches' line's "data behind it" is 0.50 ("the coaches' own call, not a count"), not 1.0. Its headline spells
+  out their shorthand (`_KT_SHORTHAND`): "LS/RH (LS = left shoulder, RH = right hand)". Candidates carry "coach": True.
+- `_rp` block: a coaches' line the film confirms gets +10 "Film agrees with it: <film>"; one it contradicts gets -10 "Film
+  disagrees with it: <film>" (matched to `_CF_AGREE` / the flags by the line's text).
+- It then FOLDS into the film's line on the same subject (`_kt_coach_topics` / `_KT_COACH_TOPICS`, the first subject it names
+  that has a film line: post shoulders / post game, driving, transition, setting screens, shooting, rebounding): c["fold"] =
+  c["adj"]. In `_kt_group` a folded coaches' line never leads the group and adds no merge points; with no film line on its
+  subject it stays on its own (Okello "Win bumps!!").
+- Olivet: Hardy's "LS/RH" and "NLS" ride under his shoulder line, "Physical post (Non-shooter)" under his post-up line;
+  Shenker's "Transition threat" / "Leaks out every possession" under his transition line; Genuise's "LH Shooter/Driver" under his
+  spot-up line. Richardson's top four unchanged (100 / 93 / 88 / 81).
+
+
+## 2026-12-05 -- a Key tendency group is headed by a line about its own subject
+
+Requested (Schipper): "His headlines of the key tendencies don't even say that he is a good 3pt shooter." His shooting group was
+led by "Screener in ball screens: pops and slips" (97, moved into Shooting by `_kt_adj` because the pop is a shot), so "Real
+three-point shooter: 8 of 12 (67%)" (84) was hidden under it. `_kt_group` (backup `87_before_native_lead_20261205.py`): when the
+top line was moved INTO the group from another subject and the group has a line of its own subject, that line leads, keeps the
+higher score ("lifted"; the score table adds "Grouped with ... -- the higher score is kept"), and the headline names the other:
+"Real three-point shooter (67%) · also: Screener in ball screens: pops and slips". Not for the preferred-lead groups (late game,
+transition, driving) or coaches' folded lines. The Keys to Victory copy carries the same headline and the lift row.
+Also: "free-throw shooter" lines are their own topic ("Free throws"), not "Shooting" -- Rogers' "Below-average free-throw shooter"
+had become the lead of his shooting group.
+Schipper's threes on film (asked: "Does he only shoot 3's off of the ball screen pop?"): no -- 10 on film: spot-up 5 (3 made),
+pick-and-pop 2 (1), handoff 2 (1), transition 1 (0). Box score 8 of 12 in 4 games.
+
+
+## 2026-12-05 -- Key tendency grouping review
+
+Requested: "Yes, make that change. And find any other groupings that might need to be changed as well." 87 (backups
+`87_before_grouping_review_20261205.py`, `87_before_grouping_review2_20261205.py`). Found by dumping every group on both teams:
+1. **Pops -> Shooting only for a popper** (`_kt_pop_share`): the screener line joins Shooting only when he pops on 2/3+
+   (BRIEF_KT_POP_SHARE) of 3+ screens. Schipper (pop 3 / slip 3) now has "Screener in ball screens: pops and slips -- get a hand up
+   on the pop, guard the slip before the screen is set" and "Real three-point shooter (67%) -- close out hard" as two lines. A
+   second read on 40%+ of his screens adds its own advice. Robinson's "Pop 1 of 1" no longer joined his shooting.
+2. **One end of the floor per group**: the group key is (subject, offense/defense, direction). Madson's "As a point of attack"
+   (defense) had headed his shooting; Robinson's "As a helper", Rogers' "As a mobile big", the clutch defense line under the clutch
+   offense one -- all split.
+3. **One direction per group** (`_kt_dir`, `_KT_WEAK_RX` / `_KT_STRONG_RX`): a strength and a weakness on one subject are two groups
+   (Howard: "Most dangerous as a spot-up shooter (1.30)" and "Takes threes but misses them (15%)"; "Weakest spot: guarded" v "Best
+   spot: open"). Neutral lines join the stronger-scoring side. A bare count ("Spot-ups: ...", "Cuts: ...", "Most aggressive out
+   of: ...") gives way to the line that says the strength / weakness (Shenker: "Weakest as a spot-up shooter (0.58 PPP)"), keeping the
+   higher score. Not for late game / transition / driving.
+4. **"Other" never groups** (Chestnut's "Solid season field-goal percentage" + "Most aggressive out of" + his weakest clock). New
+   topics: "two quick ones / foul trouble" -> Foul trouble (it was under Rim protection), "Driver -- % at the rim" -> Driving,
+   "Poor at the line" / "Free throws: N%" / "free-throw shooter" -> Late-game fouling, "field-goal percentage" -> Scoring.
+5. **"Don't attack him late in a half"** no longer joins Foul trouble (only "attack him" does).
+6. **Drawing fouls** no longer folds into the late-game call (that group is hidden when the header shows the call); its edge is now
+   his rate (pulled toward 8% by 10 possessions) above 8%, +10 points = 1 -- 4% scores nothing, 16% (Madson, Marino) a lot.
+7. A "who should guard him" or coaches' folded line never heads a group, and can't be the "also:".
+
+
+## 2026-12-05 -- Alma: Adam Dugener's card review (two bugs fixed, two lines proposed)
+
+Corey: "Let's look at their best player. Tell me if you think this is going to give the coaches what they need to stop him."
+- CONFIRMED BUG (fixed): a late-game group headed by an offense-tagged line ("Free throws: 80% on 35 attempts -- Do not foul") was
+  labelled Offense and not hidden when the header shows the call -- `_kt_group` now sets g = "late" for Late-game fouling.
+- CONFIRMED BUG (fixed): "His weakest spot: no play type (0.32 PPP, 5 Poss)" -- Synergy's "No Play Type" bucket is dropped from the
+  weaker / stronger dimensions (and from the stop sentence).
+- Found: Alma's film covers 3 of Dugener's 7 games (11/21 Rockford, 11/22 Earlham, 11/24 Wis. Lutheran); the 11/13, 11/14, 11/18
+  games have _video pages in inputs but no clips in uww_play_calls; his 41-point game (11/9 Heidelberg) has none. No coaches'
+  report for Alma in inputs yet (no Player Notes).
+- His threes on film (22): spot-up catch-and-shoot 6 (5 made), off screens 5 (0 made, fouled twice; 4 of 5 "to shooter's left"),
+  pull-up off a ball screen 4 (2 made), handoffs 3 (1), transition 2 (0). Ball screens 16: passes out 6, pull-up three 4, rim 4,
+  mid-range 1, turnover 1. Proposed (not built): a "how he gets his threes" line and a "with the ball in ball screens" line.
+
+
+## 2026-12-05 -- BUILT: "His threes" and "In ball screens" Key tendency lines
+
+Requested: "Yes build all of those." (after Dugener's card). 87 (backup `87_before_threes_pnr_20261205.py`):
+- `_kt_segments_next(m, name)`: his part of each Synergy string, the NEXT player's part (who he passed to) and the points.
+- `_kt_three_line` (8+ threes on film, BRIEF_KT_THREES_MIN): by source (`_KT_3SRC`) -- catch-and-shoot (a spot-up that dribbles
+  first is "attacks the closeout"), off screens (+ the side, "To Shooter's Left/Right", when 2x the other), off handoffs, pull-up off
+  ball screens, on the pop, in transition, pull-up in isolation -- makes, fouls drawn on threes. Headline "His threes (8 of 20):
+  catch-and-shoot 5 of 6 · off screens 0 of 3 (fouled 2) · pull-up off ball screens 2 of 4". Advice: the source he makes (4+, 60%+),
+  the one he uses most (30%+), "contest without fouling him" at 2+ fouls; "live with his threes" at 30% or worse on 10+. Edge =
+  best of concentration (top source share) and the hot source's make rate.
+- `_kt_pnr_line` (6+ ball screens, BRIEF_KT_PNR_MIN): passes out (to the roller / a spot-up / a cutter), pull-up three, pull-up two,
+  rim, turnovers, rejects. Advice: pull-up three 25%+ -> "go over the screen -- he pulls up"; rim 35%+ -> "keep him out of the
+  middle and wall up"; passes 40%+ -> "tag the roll" / "stay home on his kick-outs"; turnovers 20%+ -> "show or trap"; rejects
+  30%+ -> "take away the reject".
+- Both lead their group (Shooting / Ball screens with the ball) and keep its top score (`lifted`).
+- Two bugs from the review: a late-game group headed by an offense-tagged line is g = "late" (hidden with the header call); "No
+  Play Type" is never a weaker / stronger spot.
+Dugener: "His threes (8 of 20): catch-and-shoot 5 of 6 · off screens 0 of 3 (fouled 2) · pull-up off ball screens 2 of 4 -- don't
+leave him on the catch, contest without fouling him" (100); "In ball screens (16, 0.94 PPP): passes out 7, pull-up three 4, rim 3 --
+go over the screen -- he pulls up, stay home on his kick-outs" (89).
+
+
+## 2026-12-05 -- "Draws a shooting foul" is a key tendency only when it is a lot
+
+Requested: "What do you think coaches are supposed to do with 'Draws a shooting foul on XX% of his possessions'. Unless a player
+draws an absorbent amount of shooting fouls, I don't think it needs to be a key tendency." 87 `_rp` block: the line is DROPPED when
+his rate, pulled toward a typical 8% by 10 possessions, is under BRIEF_KT_FOUL_DRAW_MIN (15%); at or above it an opponent's line
+gets "hands back and wall up -- he gets to the line" (+15, it says what to do). Olivet and Alma now have none; on our side only
+Madson (41 of 254) and Marino (16 of 101) keep it.
+
+
+## 2026-12-05 -- "Get the ball inside before shooting threes" needs a real gap; otherwise "Against their <defense>: ..."
+
+Requested (Alma): "I don't think that the header and bullet points 2,3 and 4 are actually important because I'm not sure that we do
+anything different than what their previous opponents have done. And I'm not sure that we are much better inside than outside.
+Alma plays Man-to-Man 99% of the time on defense, Twins Right and Grunewald are the important bullet points here." 83 (backup
+`parser/Claude outputs/83_before_inside_key_20261205.py`):
+- The inside / outside key ("Get the ball inside ..." / "Let it fly from three ...") is written only when BOTH points-per-shot gaps
+  are at least KTV_INSIDE_MIN_GAP (10 points per 100 shots): against them AND for us. Alma: 15 against them, 9.7 for us -> not
+  written.
+- Otherwise, when they have a base defense and our film has plays / players that beat it: `_ktv_def_key` writes "Against their
+  man-to-man: run Twins Right, get Grunewald shots" -- the base-defense sentence and the `_ktv_best_within` bullets against that
+  defense only (no shooting splits, no "X shoots better inside"). Headline = the best play or action + the best player ("run X",
+  "use the X", "get X shots"). Impact 0.15 + best PPP edge / 2, confidence = our possessions against it / 60. Alma: 66.8.
+- `_ktv_best_within`: a play call and an action on the very same possessions ("Motion -- Zoom" and "the Zoom") are one bullet.
+
+
+## 2026-12-05 -- "Feature our best look" picked Twins Left on a tie-break (fixed)
+
+Corey (Alma): "Is this really our best play call?" -- "Feature our best look: Twins Left (Ball Screen)", 0.82 PPP v our 0.80. 83
+section G (backup `83_before_best_look_20261205.py`): looks were sorted by what THEY allow on the look's action only; Twins Left,
+Zona and Isolation all run the Ball Screen (Alma allow 1.19), so the tie went to the most possessions (Twins Left 11). Now each look
+scores our edge + their edge, each pulled toward even by KTV_LOOK_SHRINK (6) possessions; ours must be positive after the pull, and
+a look whose action they have too few possessions on (KTV_LOOK_MIN_POSS) counts 0 on their side instead of being dropped. The
+reasoning ends "Next best: <look>, <PPP>". Alma: Zona (1.29 PPP on 7, built on the Ball Screen) 80.2; then Isolation (1.13 on 8),
+Motion -- Zoom (1.50 on 6, their side untested). Twins Right (1.67 against man-to-man) has under KTV_BEST_LOOK_MIN_USES (5)
+half-court uses, so it is not a candidate here (it leads "Against their man-to-man").
+
+
+## 2026-12-05 -- "Funnel them into their worst high-volume looks" -> one coverage call per look, players named
+
+Corey (Alma): "How are we actually supposed to make the opponent run these things?" -> "Yes, build that." 83 (backup
+`83_before_funnel_20261205.py`): the section-30 key is split into one key PER LOOK (KTV_FUNNEL_PER_LOOK = False restores it), each
+headed by a coverage call (`_KTV_FUNNEL`, by play type) that names the players who miss on it (2+ shots, at or under the look's
+rate + 5) and the exception who makes it (4+ shots, 5+ points over the team's overall shooting) -- `_funnel_head`:
+"Live with the roll man: hedge or trap the ball, let Guerrazzi (2 of 7) and Malpass (0 of 2) finish" (75.5); "Switch or go under
+handoffs to Sykes (1 of 6) and Bradley (1 of 4) -- except Dugener (6 of 11): stay attached to him" (75.9). Calls for ball handler
+(go under / make him shoot), spot-up (help off), isolation (no help), post-up (play behind, no double), off screen (go under), cut
+(stay home). The reasoning (who, shot mix, who feeds it, against us this season) and the "left out when our own defense points the
+other way" rule are unchanged (`_act_key` per look). `_act_detail` now also returns the per-player dict.
+
+
+## 2026-12-05 -- a minimum sample before a player tendency becomes a Key to Victory
+
+Requested: "Yes." (to requiring a minimum before a player tendency is promoted -- Alma's "Williams: Mostly a spot-up shooter (50% of
+his possessions, 0.00 PPP)" at ~10 minutes a game, "Rodich: ... gets to the rim 100% of the time" on 8 trips). 87, the
+player-tendency injection before the KTV merge: the player must average BRIEF_KT_KTV_MIN_MPG (15)+ minutes; the line's own "Data
+behind it" must be BRIEF_KT_KTV_MIN_DATA (0.60)+ of 1; and it must say what to do (a line with no instruction -- Collins' "His
+threes (5 of 15)" -- stays on his card only; the late-game call is exempt). Alma: 2 player keys remain (Bradley's ball screens,
+Dugener's threes). Note: the test data on F: is now Alma's, so an Olivet test run has no opponent box scores.
+
+
+## 2026-12-05 -- Alma's Intangibles card: four-factor keys get an end of the floor; empty context keys stay off the cards
+
+Corey (screenshot of Alma's Intangibles card: "Close the shot-quality gap (eFG%)", "Win the free-throw battle", and "Scoring/pace
+context" with nothing under it): "Look at these:".
+- CONFIRMED BUG (fixed, 87): the KTV cards were built from every key, including ones the parser marked brief_eligible False
+  ("Scoring/pace context", a synthesized Game Plan line) and ones with no reasoning and no evidence. They never go on a card now.
+- CONFIRMED CHANGE (83 four-factor keys, backup `83_before_ff_category_20261205.py`): category is Offense or Defense, not General:
+  our side of the gap is our offense against their defense (midpoint EU), theirs is their offense against our defense (ET); the one
+  further from a typical rate (KTV_FF_NORMS: eFG 50, TOV 17, ORB 29, FTR 32 -- not the matchup's own mean, which sits exactly
+  halfway between EU and ET) in the direction of the gap decides. The reasoning adds the four raw rates:
+  "We shoot 47.4% eFG and Alma allow 45.1; Alma shoot 51.6 and we allow 53.2." (`ktv_four_factors` returns "_raw".)
+  Alma: shot quality -> Offense (Alma's defense holds teams to 45.1% eFG and we shoot 47.4%), offensive rebounding ->
+  Offense, free-throw rate -> Offense, turnovers -> Defense.
+
+
+## 2026-12-05 -- the shot-quality four factor becomes specific shot keys (or no key)
+
+Requested: "It can be a key if there are specific things you can tell coaches about how to take better quality shots against their
+defense or to make them take less quality shots when they're on offense. That's the main goal of this whole scouting report." 83
+(backup `83_before_shot_quality_20261205.py`): the eFG four factor no longer writes "Close the shot-quality gap". `ktv_shot_quality_keys`
+reads the Synergy string of every shot on file (uww_opponent_prior_games_pbp: their shots and every team's shots against them;
+uww_pbp_events: ours) and classifies each (`_ktv_shot_kinds`): zone (rim / short / mid / three), open or guarded three,
+catch-and-shoot or pull-up, the play type. A kind counts with KTV_SQ_MIN_SHOTS (10)+ shots and KTV_SQ_GAP (0.15)+ points per shot
+from the overall, ranked by gap x sqrt(shots), one per family (`_ktv_shot_edges`). Wording per kind in `_KTV_SQ_LAB`.
+- Offense: "Better shots against Alma's defense: attack the ball screen, find the roller" -- teams score 1.20 / 1.38 / 1.12 points a
+  shot against them on the ball-screen handler / roll man / cuts (0.90 overall), with our own number on each.
+- Defense: "Make Alma take worse shots: get back in transition, give them shots off screens" -- their best (transition 1.22,
+  putbacks 1.38) and worst (off screens 0.27, guarded threes 0.76) against their 1.03.
+Neither has anything specific -> no shot-quality key (Team Comparison still shows the gap). KTV_SHOT_QUALITY_KEYS = False -> neither.
+
+
+## 2026-12-05 -- the shot-quality keys are their own subject in the KTV merge
+
+Corey: "This is kind of a weirdly combined Key to Victory" -- 87's `_ktv_merge_related` folded "Slow the game down" (pace, both
+teams' fast / slow games, transition PPP) into "Make Alma take worse shots: get back in transition, ..." because the word
+"transition" put both on the "tempo" subject. Both 87's merge topics and 83's `ktv_topic` now give "better shots against" /
+"take worse shots" headlines their own subject ("shot-selection", Offense / Defense side), checked first. Alma: the two keys are
+separate again ("Make Alma take worse shots ..." 90, "Slow the game down" 71).
+
+
+## 2026-12-05 -- Synergy links: banked games lost their play ids; the close-out key gets links
+
+Corey: "These need synergy edits:" (Alma's "Take away their go-to play call: Set #1" and "Close out on Dugener at the three-point
+line" had no "watch in Synergy" arrows).
+- CONFIRMED BUG (fixed, 46 ~2557, backup `46_before_bank_iid_20261205.py`): the banked-game writer (every BANK_GAMES / ADD_GAMES
+  game, every run) rebuilt inputs/_bank/<gid>_lineups.csv WITHOUT the "iid" column, erasing the play ids `_syn_backfill_iids` had
+  saved -- so 47 `_syn_attach_iids` gave Alma@Earlham (11/22) and WisLutheran@Alma (11/24) no synergy_iid, and Set #1 (all 19 of
+  its clips there) had nothing to open. It writes "iid" now. The two files were repaired in place from their saved
+  _boxscore_data.json (222 and 244 play ids); the next parser_brief / parser_models run attaches them to the clips.
+- 83 close-out key: "Dugener 50% on 52 threes, against Alma's 33.9% as a team." links to his threes on film, and "Teams shoot X%
+  from three against us." to every three taken against us (`_ktv_link`, matched on the clip's last Synergy segment).
+
+
+## 2026-12-06 -- Alma brief review, items #1-16 fixed
+
+Corey asked for a full read of the Alma brief; items #1-16 (wrong / bugs) were then fixed. #6 ("Alma clutch table missing rows")
+was a misread on my side (my text dump filtered out the result rows) -- the table was complete.
+
+- **#1 stale records** (banner 3-2 / 4-3 the night both teams played). 02 `_schedule_fresh` now re-reads a saved schedule
+  live whenever it lists a game dated before today with no result (`_schedule_has_unscored_past_game`), whatever its age.
+  87 `_sb_fill_results` also fills any still-missing result from the box score (uww_pbp_box_score / opponent prior-games box)
+  before the record, streak, recent games and "Teams like us" are built -- prints `[schedule] result filled from the box score`.
+  Neutral-site games print "N: Rockford" and count as neutral, not away.
+- **#2 surnames**: `uww_surname()` (defined, guarded, in 47 / 83 / 87) keeps particles and suffixes ("St. Martin",
+  "De La Cruz", "Smith Jr."). Every `.split()[-1]` surname in 47/83/87 now calls it; 86 `_gp_last`, 87 `_pcs_sur` / `_sur`
+  too. Sentence splitters in 83/87 no longer break after "St." / "Jr." / "Sr." / "Mt." / "vs." (that is what turned
+  "St. Martin shoots..." into "Martin shoots...").
+- **#3 last-season film on player cards**: 87 `_pcc_all` is this season only (BRIEF_THIS_SEASON_ONLY, same rule as 47
+  season_play_calls); `_pcc_all_seasons` keeps every season for the head-to-head film. Madson: 14 of 48 -> 6 of 23.
+- **#4 / #5 wrong fives**: 47 `_pl_check_fives` (after the export lineups) clears both fives on a clip when a five does not
+  have five names or the player on the play is in neither five, then tries Synergy's own possession five for that clip
+  (`_syn_attach_lineups`) and checks again. On the 12/5 data: 178 cleared, 138 refilled correctly from Synergy (Rockford@Alma had
+  Earlham's players as Rockford's five on 112 clips -- root cause in the pbp lineup attach NOT found; this guard catches it),
+  ~40 left blank (Earlham's Synergy lineup file is empty). lineup_source says "dropped: ..." / "Synergy (play-by-play five was
+  wrong)"; 50 `_trk_fill_lineups` skips "dropped" clips. 87 `_clutch_tbl` drops a "clutch" clip whose own clock says first
+  half or > 5:00 (Hope clip 185 "H2 7:29"), and the clutch table is in game order (half, clock), not clip number.
+- **#7 Plays like / Comparable players**: 76 fills the upcoming opponent's position / height (live roster page) and
+  Starter / Bench (box-score starts) before the comparison rebuild. 87 `_cmp_ok`: a comparison is printed only with evidence
+  0.7+ (BRIEF_COMPARE_MIN_EVIDENCE) and positions that aren't opposite (G vs F/C); the table shows their player's position.
+- **#8 / #9 definitions**: Min/G (lineups) = minutes / team games on file (what the code always did); PPG difference = what
+  one factor is worth a game in this matchup.
+- **#10 Teams like**: 84 "alike" only for categories at distance <= STYLE_ALIKE_MAX (0.6); 87 lists a team only at
+  BRIEF_STYLE_MATCH_MIN (50)+ match, else "None is a close match yet (the closest ... is 44 of 100)". No empty card.
+- **#11** late-game FT lines: "shoots 25% from the line (2-8), 38 points worse than ..." with source "Box scores: season free
+  throws" (`_ktv_src`).
+- **#12** 83 `rebound_pairs`: a missed free throw that is not the last of the trip (ft_num < ft_total) is not a rebound
+  chance (it was pairing with the dead-ball team rebound: "50% offensive rebound on missed free throws"). The by-kind line
+  now says whose rate it is ("By the kind of miss, we secure ...").
+- **#13 names**: 47 `_pl_merge_spellings` splits "<call>-<piece>-..." into the call + actions when the first piece (or a call it
+  starts with) is a play call on its own ("Motion-DS-Cobra-Punch", "Gold-Flip", "Twins Right-Twist"); actions that differ
+  only in capitals take one spelling (mixed case wins). 47 `_pl_name_spellings` gives clip players the play-by-play's
+  capitals when the letters are identical ("Mcewen" -> "McEwen", "Jr Lukenbill" -> "JR Lukenbill"). 87: more two-word mascots
+  ("Polar Bears", "Student Princes", ...); Synergy's "1 Pts" / "0 Pts" results print as "Free throws (N made)".
+- **#14** 86 `lineup_play_calls` ("What they run") counts only the unit's own possessions with the ball (it counted defensive
+  clips -- "Ripon Motion #1" under our five) and never a call naming the other team; 87 `_unit_clips` skips those calls too.
+- **#15** Built from: codes for the same team on the same date print as one game (label only; clips and Film Tagging untouched).
+- **#16** 87b: the starters card ("Starters" + pc2 table) counts as the roster section; the player-tendency keys 87 adds
+  (`_SB_BRIEF_ONLY_KEYS`) count as present.
+
+Verified offline (harness ~/brieftest/runrolea.py + 87b; extracted-function tests for 47's five check, Synergy refill,
+dash split, action capitals and name spellings). 47 / 76 / 84 / 86 changes need a parser_brief run to reach the data:
+"Runs it" names, the rebound table's free-throw row and the "What they run" column update then. Film Tagging: saved answers
+are untouched; an open batch may show corrected / blank lineups after the next models or tagging run.
+Files: 02, 47, 50, 76, 83, 84, 86, 87, 87b, CLAUDE.md (backups in parser/Claude outputs/*_20261206.py).
+
+
+## 2026-12-06 -- Alma review items #17-29: one possession rule, one baseline, one number per thing
+
+Corey's decision rule: "the coaches need tendencies and not all games will be tagged" -> every yardstick is ALL FILM.
+
+- **One possession rule** `uww_is_possession(df)` (guarded copies in 47 / 83 / 87): points known and not a Synergy "Non
+  Possession" -- unless that non-possession still scored (bonus free throws). `uww_is_transition(df)`: the coaches' situation
+  OR Synergy's play type. Used by 47's summaries and offense breakdown, every 83 pool (_mc, _ktv_act_clips, _ktv_all_poss,
+  _hc) and 87's tables/cards (play-call table `_nonp`, lineup clips, points-allowed cards).
+- **One baseline** 47 `uww_team_baselines.csv` (team x end offense/defense x pool all/half court/transition, this season, all
+  film) + `team_baseline(team, end, pool)`. 47 summary `team_ppp` = that all-film value (was the tagged pool: Alma 0.77);
+  summary `uses`/`ppp` count possessions only (fouls_drawn still every clip). 87 `_tb()` reads the table (rebuilds it from
+  _pcc_all when missing) for the offense cards' average, the Tempo card's transition line ("1.00 PPP in transition (49 Poss)"),
+  and the lineup cards' "team" numbers (they were the tagged-and-five-known pool, not crossed teams as first reported).
+  Lineup PPP now uses every possession on film with the five known, tagged or not.
+- **83**: "Feature our best look" says the look is counted in the half court ("1.29 PPP (7 Poss) on Zona in the half court");
+  the shot-quality keys speak eFG% ("Teams shoot 60% eFG against Alma on the ball-screen handler"), never "points a shot";
+  "against man-to-man we have scored" = every possession against it; "Attack their weakest look" uses the all-film averages.
+- **#20 tempo**: no separate "Push the ball in transition"; one key (category Intangibles) from both ends -- both teams gain
+  -> "Transition decides it: run after our stops, sprint back after our misses"; only us -> push; only them -> slow it down
+  (pace reasons only ride with that one). KTV_TEMPO_MIN_GAIN 0.05.
+- **#21** the full situation > formation > play call table is labelled "tagged possessions only".
+- **#23 press**: verdict by PPP, turnovers included -- Alma: "turnover rate +11.0 ... but they score 0.88 PPP against it and
+  0.75 without it -- don't press them for turnovers". Card adds "0.88 PPP pressed v 0.75 not". Best/worst defense family on the
+  good-at / struggle cards must be 0.05+ off the same tagged pool's average (UWW's "struggle with Press 0.82" is gone).
+- **#24** More keys: a row is dropped when any action it names is already a key's subject (letters match: Hand Off = handoffs).
+- **#25** "Counter with" needs the five to be even or better season-wide and says both numbers; the 3-man table picks from the
+  same numbers as the cards (no garbage-time / Feature-bar filter -- the Feature key keeps its own bar in 83).
+- **#26 rebounding**: team rates in the box-out / crash keys are box-score ORB% (`_ktv_box_orb`, the four-factor number);
+  `rebound_pairs` leaves a dead-ball team rebound unpaired (pairing rate 36% -> 33.5%, box 33.0%). For Alma the box-out key no
+  longer fires (33% < REBOUND_RULES crash_rate 35).
+- **#27** "What Alma will play against us" ball-screen line reads the same uww_screen_coverage_summary rows as their Defense
+  section (per screen).
+- **#28** the ball-screen line carries where they were set ("27, 0.96 PPP; high 17, side 10") and the partial "Ball screens:
+  side/high" and "Most aggressive out of: ball screen" lines are not added when it exists.
+- **#29 / #40** season-average keys are off (KTV_SEASON_AVG_KEYS = True brings them back); Team Comparison keeps the table.
+- **Safety net** 87b "numbers": a play call quoted with the SAME possession count as its table row but a PPP 0.05+ away, or a
+  team's "overall" for one end printed as more than one value -> problem. Run on the 12/5 brief it flags Alma's offense
+  (0.77, 0.88); on the harness build only the stale 0.77 from the old summary remains (goes on the next parser_brief).
+
+Verified with the harness (83+87+87b) and extracted-function tests of 47 (_pl_team_baselines, _pl_summarize: Zona 8 poss,
+1.12, team 0.85 = the table). 47 needs a parser_brief run before its numbers reach the CSVs.
+Files: 47, 83, 87, 87b, CLAUDE.md (backups parser/Claude outputs/*_20261206.py).
+
+
+## 2026-12-06 -- Alma review items #30-37 (confusing wording, two scoring scales)
+
+Corey: "Do all of the recommendations". All general rules, no opponent-specific code. Files: 83, 87, 87b (backups
+parser/Claude outputs/*_p30*_20261206.py).
+
+- **#30 headlines say the conclusion** (87 `_kt_head`): threes -> best split (3+ tries, 45%+) and worst (3+, 34% or less):
+  "Three-point threat on the catch (5 of 6) · 0 of 3 off screens", else "Misses threes on the catch (2 of 8; 5 of 15 in all)";
+  ball screens -> "Ball screens (27, 0.96 PPP): a passer first (13 of 27 passed out), then 6 to the rim"; drives -> "Drives left
+  (9 of 12), mostly to the rim (8 of 12 drives)". Counts now go IN FRONT of their label in the lines themselves (`_kt_cnt`,
+  `_kt_kind`): "3 pull-up twos (0 of 3)", "6 at the rim", "13 passes out" -- "pull-up two 3" read like "two-three".
+- **#31** clutch card (offense sections, both teams): number = every clutch possession; "Most-run: Set #1, 2.00 PPP (4 Poss)" on
+  its own line with that play's own numbers.
+- **#32** KTV detail: "The coaches' own words" only for a staff source (Keys to Victory / Coach Notes / Team Strengths); a
+  computed line says "Built from <source>, not the coaches' words". A key with no score says "Not scored on its own" once (no
+  "Score: --" with a 61 under it).
+- **#33** 83's inside/outside key evidence is eFG% (was points per shot). 87b flags any "<n.nn> (points) a/per shot".
+- **#34 our players in our voice** (87 `_attack_him`, `_kt_head`, `_stop_him`; `_KT_CTX["opp"]` set by `_kt_ingest` /
+  `_key_tendencies` so `_kt_cand` knows the side): on a UWW card "Best spot ... -- get him there", "Teams score most on him",
+  "Our defense is worse with him on ... expect teams to make him part of every action", "Foul-prone ... expect teams to go at
+  him", "As a helper: teams pull him off ...", "Stronger:" (no "don't give him these"), and never "Our fit".
+- **#35 merges**: 87 `_side` reads "crash the / offensive glass / offensive rebound" as OUR offense (the word "crash" had made
+  "Crash the offensive glass" a defense key and folded it into the box-out key); a player-tendency key merges only with keys
+  naming the same player. 83 close-out key: "Teams shoot X% from three against us" moved from its reasoning to its evidence.
+  83 `_ktv_shot_edges` ranks by gap x shots (was gap x sqrt(shots)) -> "Make Alma take worse shots: get back in transition,
+  give them guarded threes" (0.76 on 63) instead of shots off screens (11).
+- **#36 one scale**: a player tendency on the KTV list is scored like every key (83 ktv_priority shape): source 20
+  ("Player Tendencies" added to KTV_BRIEF_RULES source_points) + 40 x edge + 15 x data + 15 (says what to do) / 8; the card's
+  role / focus / grouping bonuses stay on the roster card (`_KT_KTV_PARTS` shows the parts when opened). At most
+  BRIEF_KTV_PLAYER_PER_CARD (1) player-tendency key per KTV card. Alma: Dugener 82 (+merge 86), St. Martin 86, Bradley 65 (were
+  100 / 100 / 100); Personnel card = combo 92, Dugener, late-game fouls 82.
+- **#37** the "Four Factors ranking" definition now describes Team Comparison (priced for this matchup) and points to the app's
+  dialog for Oliver's fixed 40/25/20/15.
+
+Verified with the harness (~/brieftest, 83 + 87 + 87b): no errors; brief check only flags the stale 0.77 (clears on parser_brief).
+
+
+## 2026-12-06 -- Alma review items #38-53 (sample sizes, non-advice lines, repeats, our defense, nine new pieces)
+
+Corey: "Fix 38-44 as well" / "Also do 45-53, but make sure that they are general rules and not just hard coded for Alma."
+Files: 83, 86, 86b, 87, 87b (backups parser/Claude outputs/*_p38*..p49*_20261206.py). 86 / 86b output reaches the brief on the
+next parser_brief run (the harness doesn't run them; 86's foul list and contest rows were checked on their own).
+
+**#38 sample sizes**
+- 87 `_kt_group`: a Key-tendency group's score stops at 40 + 60 x the data behind its lead line (BRIEF_KT_CAP_BASE), shown in the
+  breakdown ("Small sample ... the score stops at 64"); coaches' lines are exempt. "Used most as a ..." uses that play type's own
+  possessions (Williams 100 -> 64). Unmeasured edge / count = 0.25 (BRIEF_KT_UNMEASURED; coaches' lines stay 0.50). "2 clutch
+  possessions" now reads as a count. Lines ending "-- Neutral" are not tendencies.
+- 86 foul list: clean small sample needs 6 attempts (GP_FOUL_SMALL_FTA, was 4), and any foul / don't-foul call needs the player on
+  the floor for 10% of their clutch possessions when 8+ are on film (GP_FOUL_LATE_MIN_SHARE / _POSS). Malpass drops off.
+- 87 clutch flag: 8+ clutch possessions (BRIEF_CLUTCH_FLAG_MIN_POSS), pick on PPP pulled 5 possessions toward the team.
+- 87 lineup "Best points per possession" card: 12+ possessions (BRIEF_LU_PPP_MIN_POSS), 10%+ of floor time (BRIEF_LU_PPP_MIN_SHARE),
+  ranked on PPP pulled 8 possessions toward the team's offense.
+- 83: "Know their best play call" needs 6 uses (KTV_BEST_CALL_MIN_USES); situation keys print our PPP only with 5+ possessions
+  ("We have only 3 tagged possessions after timeouts on defense so far"); "best with" calls need 3+ (_KTV_WITHIN_MIN).
+
+**#39 lines that aren't advice** (87): weaker/stronger spots only by play type, shot zone, drive (shot clock only as weaker);
+"His team's five when he finished" only when one shape is 0.15+ worse on 10+ possessions; "Defense they played with him on" only
+when two can be compared; "(no jersey)" never printed as a defender. 86b / 83 / 87 2-for-1 "Attack" needs 1.0+ fouls per 40 over
+their late-half rotation or 2+ fouls in 2-for-1 spots (TWO_FOR_ONE_ATTACK_MIN_GAP); "Avoid" needs a foul rate at or under it.
+
+**#40** 83 bare four-factor keys need 1.0+ PPG (KTV_FF_MIN_PPG); free-throw keys 5+ FT per 100 shots apart (KTV_FT_MIN_GAP) or a
+named player; "Force turnovers" 2+ points (KTV_TOV_MIN_GAP). **#41** 87 good-at / struggle cards name a defense family only when
+the OTHER team plays it 15%+ (BRIEF_OTHER_DEF_MIN_SHARE, 20+ tagged). **#42** = the 2-for-1 gap above.
+
+**#43** 87 `_ktv_one_per_subject` (after the merge): one key per subject (ball screen, roll man, handoff, transition, post-up, cuts,
+off-ball screens, isolation, putbacks -- named in the headline outside brackets) per end; a listing key loses the item (and its
+sentences), a single-subject key folds into the owner, a key that LEADS with the subject keeps it. Changed headlines go to
+_SB_BRIEF_ONLY_KEYS. BRIEF_KTV_ONE_KEY_PER_SUBJECT = False turns it off.
+
+**#44** our Defense section: best / worst by Synergy play type with 10+ possessions (BRIEF_OUR_DEF_MIN_POSS); the detail now has
+"What scores on us, and how much <opp> uses it" (PPP allowed v our average, and the share of THEIR possessions of that kind) and
+"How we have guarded screens".
+
+**#45-53**
+- 83 new keys (each with its own bar): **Break their press** (25%+ of their TAGGED defensive possessions pressed; types, our TO%
+  pressed v not, who held on to it) -- replaces "Handle their press"; **Beat their <coverage>** (one coverage 30%+ of 8+ tagged ball
+  screens; PPP allowed, their big on the floor for it, how we do against it, our screener reads 3+, a coverage -> answer table
+  _KTV_COV_ANSWER); **When <scorer> sits** (15+ possessions each way, 0.10+ apart); **End of halves** from uww_two_for_one_plan
+  (4+ chances; team fouls only when they are in the bonus most of the time); **Go at their bigs early** (a big at 5.0+ fouls per
+  40 in 10+ minutes; our post-up / roll-man PPP and finisher). 83 / 87 side cues know "break their press / beat their / go at their bigs".
+- 86 **shot quality by contest**: real rows from Synergy's Open / Guarded tags (20+ shots) with eFG% and what we allow; the brief's
+  table shows the detail.
+- 87 **"Before you read"** block under the banner (not in a team analysis): film coverage (a warning under half their games
+  tagged: untagged games on file, games not exported), recent form (last 3, scoring change 5+, rotation changes: new / lost
+  starter, 6+ minute moves, a 10-minute player missing the last 2), last meeting within a season (result, % of points still on
+  each roster, tagged possessions).
+- Not built (no data yet): #54-60 as listed.
+
+Verified with the harness (83 + 87 + 87b): no errors; the brief check flags only the stale 0.77.
+
+## 2026-12-06 -- late-game foul key: header only on the card
+Corey: "When this is a Key To Victory, do not include any of those bullet points in the card. Instead, just put their FT% after
+their names in the header." 83 writes "Late in games: foul St. Martin (25%), Dudas (44%) and Guerrazzi (52%); don't foul X (90%)";
+87 prints no reasoning under a "Late in games:" key on the KTV card (it stays in the All-keys table and the app).
+
+## 2026-12-06 -- "Attack their combo / lineup" keys say what the unit is bad at and how to attack it
+Corey: "When we are recommending attacking a combo, we need to talk about what they have been bad at and how we can actually attack
+them." 83 `_ktv_attack_unit(players, label)` (used by "Attack <opp>'s <trio> combo" and "Attack lineup of <five>"; replaces
+_ktv_lineup_bullets there): with every one of them on the floor -- their defense (PPP allowed v their average, play types teams score
+0.15+ over it on, KTV_UNIT_MIN 3+ Poss, turnovers they don't force) and their offense (PPP, turnover rate 5+ points over, worst play
+types, the defense family that hurt them most); then how we attack: each weak play type with OUR PPP on it (5+) and our finisher,
+the defense that hurt them when we play it (5%+ of our defense), pressure when they turn it over. The headline carries up to two of
+those ("Attack Alma's Dugener, Sykes, Bradley combo: go at the ball screen, play man-to-man").
+
+## 2026-12-06 -- player-tendency keys: three short lines on the KTV card
+Corey (Dugener's card): "This again is too much information in the Keys To Victory card. Just say his overall 3PT %, what plays and
+actions he is best at." 87 `_ktv_player_lines(player, topic)` replaces the card body of a Player Tendencies key (the full tendency
+and anything merged into it stay on the roster card and in the All-keys table): (1) his season number for the subject -- shooting
+3PT M of A (%), attempts a game; foul trouble fouls per 40; late-game FT%; otherwise PPG and FG%; (2) "Best plays" and (3) "Best
+actions" he finishes, BRIEF_KTV_PLAYER_MIN_POSS (3)+ possessions, by PPP, two each. `_KT_KTV_META` keeps headline -> (player, topic).
+- (12/6, follow-up: "Are those the best plays and actions where he gets his 5 of 6 catch 3's from?") When the headline names a KIND
+  of three ("Three-point threat on the catch"), lines 2-3 count only those threes (same source rules as _kt_three_line), makes of
+  attempts by play call and by action, and say how many of them have a play / action tagged.
+
+## 2026-12-06 -- player-tendency KTV cards in Corey's format, untagged flags + red arrow to Film Tagging
+Corey's example: "Dugener is a three-point threat (49%, 28/57) and very good with catch-and-shoot threes (83%, 5/6)" / "Be aware of
+when they run Horns #1 (1/1), Knicks Motion (1/1) and Stagger (0/1)." [3 plays untagged] / "Be aware of when he is catching off a
+ball screen (1/1)" [5 actions untagged] -- flags, not brackets, and a red arrow to Film Tagging with those plays ready to tag.
+- 87 `_ktv_player_card(player, topic, head)` -> (sentence, bullets): shooting = season 3PT (threat at 36%+) + the headline's kind
+  of three (very good 45%+, struggles 34%-); foul trouble = fouls per 40; late call = FT%; else "<surname>: <headline>". Bullets:
+  plays and actions over those threes (makes/attempts) or over his finished possessions (PPP, 3+), then `_ktv_untag_flag`: a red
+  pc-flag "N plays/actions untagged" (tooltip says how many can be opened) and an a.ktvtag red arrow per Film Tagging batch
+  (data/play_tag/*/review.json "game" = "<date>|<game_code>") linking ?page=analytics&atab=film&ftg=<slug>&ftc=<clip numbers>.
+  The card sentence is registered in _SB_BRIEF_ONLY_KEYS.
+- streamlit_app.py Film Tagging: `ftc` narrows the chosen batch to those clips (saved ones already hidden), sets Situation to All,
+  "Show the whole game" clears it; the link's (game, clips) are remembered in session_state["_ftc_for"] so picking another game
+  never applies them to it; choosing "choose a game" drops ftc too.
+- (12/6, "put a purple arrow right after (49%, 28/57) and (83%, 5/6) and take them to Synergy edit for those") the card sentence is
+  HTML: a.ktvclip (_ktv_watch on synergy_iid) after his season 3PT -- every three of his on film this season -- and after the kind of
+  three -- exactly those shots. The plain-text sentence goes to _SB_BRIEF_ONLY_KEYS.
+
+## 2026-12-06 -- "Attack their combo / lineup" cards in Corey's format
+Corey: "Alma's Dugener, Sykes, Bradley combo struggles on offense. * They are the worst of Alma's 3-man combinations (-30 +/- in 46
+minutes) because of their offense scores 0.49 PPP less than the team average. * They struggle most when they run the ball screen
+(0.00 PPP in 7 Poss), especially when teams did ____." -- no line about the end they are good at, no "play man-to-man"; "tell them
+what previous teams did to Alma to defend their ball screens".
+- 83 writes unit_players / unit_pm / unit_min / unit_kind on the combo and five keys (_KTV_COLS; the csv is reindexed to it) and no
+  longer suggests "play <defense>".
+- 87 `_ktv_unit_card(row)` builds the KTV card: sentence by weak end (0.10+ PPP worse than the team, 5+ Poss); "worst of ... because
+  ..."; the worst play type on the weak end (3+, 0.15+) with "especially when teams ..." (tagged coverage 2+, else Synergy's "Defense
+  Commits" split for ball screens); for a ball screen, what every team did against ALL their ball screens (second defender v stayed
+  home, tagged coverages) + red flag "N coverages untagged" with the Film Tagging arrow; a turnover bullet; on a weak defense, the
+  play type it defends worst and what we score on it.
+- (12/6, follow-up) the team-wide ball-screen line left the combo card ("related to how the entire Alma team handles ball screen
+  coverages ... that should be it's own key"). 83 new Defense key "Send a second defender at their ball screens" / "Stay home on
+  their ball screens" (their P&R / handoff possessions on film, 20+; Synergy "Defense Commits" v not, 8+ each, 0.15+ apart; tagged
+  coverages; who finishes most), card_flag = "bs_coverage" -> 87 adds the untagged-coverage flag + arrow to its card. The combo
+  card's untagged flag now counts only the unit's own possessions of that play ("only include the untagged flag if there are some
+  ball screens that are untagged with these 3 on the court").
+- (12/6, "How do we still have 7 coverages untagged? ... we need to be able to see them in the film tagging section of the app (if
+  available) or in a synergy edit") The 7 are WisLutheran@Alma (11/24) ball screens the coaches saved with play call + action and
+  the Actions table's coverage left blank. Every untagged flag now also has the purple Synergy-editor arrow on exactly those plays;
+  the red Film Tagging arrow still only for clips in a batch; the tooltip says how many were saved without the field and how to
+  reopen them. 55c REOPEN_PLAYS accepts "coverage-missing": every saved ball-screen / handoff play with no coverage in the upcoming
+  opponent's games goes into the game's fix batch.

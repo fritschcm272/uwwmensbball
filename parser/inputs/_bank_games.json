@@ -30,7 +30,8 @@
   "2RnH6PePS329ZnXLmoOrzQ": "6abc2e9c5676e45fb3fa628b",
   "WHFTvOlkS7irNqGDPZazOg": "6ab807b91605a5d96cca9064",
   "eBILkDpdQuenv0RQT_u7iQ": "6ab808e56b01d67f9f75ecdc",
-  "rC7vgF2OS9Wt9ZH7vwg4pg": "6ab807ba1605a5d96cca906c"
+  "rC7vgF2OS9Wt9ZH7vwg4pg": "6ab807ba1605a5d96cca906c",
+  "FikRB5o3RaGH677OJHGS3A": "6ac2b5b64f3523dd1cc0e357"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -187,7 +188,7 @@
  "6ab807b91605a5d96cca9064": {
   "date": "2026-11-24",
   "label": "Alma Scots vs Wisconsin Lutheran Warriors",
-  "for": ""
+  "for": "Alma Scots"
  },
  "6ab807ba1605a5d96cca906c": {
   "starters": {
@@ -208,11 +209,11 @@
   },
   "date": "2026-11-21",
   "label": "Alma Scots vs Rockford Regents",
-  "for": ""
+  "for": "Alma Scots"
  },
  "6ab808e56b01d67f9f75ecdc": {
   "date": "2026-11-22",
   "label": "Alma Scots vs Earlham College Quakers",
-  "for": ""
+  "for": "Alma Scots"
  }
 }
