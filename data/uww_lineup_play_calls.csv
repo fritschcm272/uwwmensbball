@@ -1,78 +1,76 @@
 scouted_opponent,side,lineup,top_calls,tagged_possessions,ppp,grouping
 Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Derian Williams, Joss Bradley, Luciano Guerrazzi","Pins (1x), Horns #2 (1x), Motion (1x)",3,0.0,3G-1W-1B
-Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Donovan Collins, Geo Cannon, Luciano Guerrazzi","SLOB Motion (1x), Horns #3 (1x), Set #1 (1x)",4,0.0,3G-1W-1B
-Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Donovan Collins, Jaxon Jurmu, Raine Rodich","Motion (1x), Flow (1x), Set #4 (1x)",3,0.0,4G-1B
-Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Luciano Guerrazzi","Motion (22x), Set #1 (5x), 77 (4x)",53,0.94,3G-1W-1B
-Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Raine Rodich","Motion (2x), Set #1 (1x)",3,1.33,4G-1B
+Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Donovan Collins, Geo Cannon, Luciano Guerrazzi","SLOB Motion (1x), Horns #3 (1x), Set #1 (1x)",3,0.0,3G-1W-1B
+Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Luciano Guerrazzi","Set #1 (5x), Motion (4x), 77 (4x)",27,1.12,3G-1W-1B
+Alma Scots,Opponent,"Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Raine Rodich","Set #1 (1x), Motion (1x)",2,1.0,4G-1B
 Alma Scots,Opponent,"Adam Dugener, Derian Williams, Geo Cannon, Preston Malpass, Raine Rodich","Horns #1 (1x), Flow (1x), 77 (1x)",3,1.0,4G-1W
 Alma Scots,Opponent,"Adam Dugener, Derian Williams, Joss Bradley, Logan St. Martin, Luciano Guerrazzi","Flow (1x), Horns #2 (1x)",2,0.0,Two-big lineup
-Alma Scots,Opponent,"Adam Dugener, Derian Williams, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Knicks (1x), Motion (1x), Knicks Motion (1x)",5,1.6,4G-1W
-Alma Scots,Opponent,"Adam Dugener, Derian Williams, Joss Bradley, Preston Malpass, Raine Rodich",Motion (1x),1,2.0,4G-1W
+Alma Scots,Opponent,"Adam Dugener, Derian Williams, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Knicks (1x), Motion (1x), Knicks Motion (1x)",3,1.67,4G-1W
 Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi",Motion (2x),2,0.0,4G-1W
 Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Geo Cannon, Preston Malpass, Raine Rodich","Knicks #1 (1x), 77 (1x)",2,0.0,4G-1W
-Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Preston Malpass","Motion (1x), SLOB Motion (1x), 77 (1x)",3,0.67,3G-2W
-Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Set #1 (4x), Motion (4x), SLIP (1x)",11,1.27,4G-1W
-Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Luciano Guerrazzi, Preston Malpass, Raine Rodich","Pins (1x), Motion (1x), Backdoor (1x)",4,0.67,3G-2W
-Alma Scots,Opponent,"Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi","Set #1 (2x), Motion (2x), Flow (1x)",9,0.33,Two-big lineup
-Alma Scots,Opponent,"Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass","Knicks #1 (2x), Knicks #2 (1x), Pins (1x)",5,1.0,Base five (one big)
-Alma Scots,Opponent,"Adam Dugener, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Knicks (1x), Motion (1x), Set #1 (1x)",3,0.67,4G-1W
-Alma Scots,Opponent,"Dalton Dudas, Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi","Set #1 (1x), Motion (1x), Pin (1x)",3,2.67,3G-1W-1B
-Alma Scots,Opponent,"Dalton Dudas, Donovan Collins, Geo Cannon, Luciano Guerrazzi, Raine Rodich",Motion (1x),1,2.0,3G-1W-1B
-Alma Scots,Opponent,"Dalton Dudas, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Motion (4x), Spain (1x), Set #1 (1x)",7,1.71,3G-1W-1B
-Alma Scots,Opponent,"Derian Williams, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Motion (2x), Set #1 (2x), Spain (1x)",9,0.22,4G-1W
-Alma Scots,Opponent,"Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi","Motion (7x), Set #2 (2x), Spain (2x)",14,0.86,Two-big lineup
-Alma Scots,Opponent,"Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass","Motion (2x), SLOB Motion (1x), Knicks #1 (1x)",4,1.0,Base five (one big)
-Alma Scots,Opponent,"Donovan Collins, Geo Cannon, Joss Bradley, Luciano Guerrazzi, Raine Rodich",Motion (1x),1,0.0,4G-1W
-Alma Scots,Opponent,"Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi, Raine Rodich","Motion (3x), Flow (1x), 77 (1x)",6,1.33,Two-big lineup
+Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Preston Malpass","SLOB Motion (1x), 77 (1x)",2,1.0,3G-2W
+Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Set #1 (3x), SLIP (1x), Spain (1x)",6,1.17,4G-1W
+Alma Scots,Opponent,"Adam Dugener, Donovan Collins, Luciano Guerrazzi, Preston Malpass, Raine Rodich","Pins (1x), Backdoor (1x), Horns #1 (1x)",3,0.0,3G-2W
+Alma Scots,Opponent,"Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi","Set #1 (2x), Flow (1x), SLOB Motion (1x)",7,0.29,Two-big lineup
+Alma Scots,Opponent,"Adam Dugener, Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass","Knicks #1 (2x), Knicks #2 (1x), Pins (1x)",4,0.5,Base five (one big)
+Alma Scots,Opponent,"Adam Dugener, Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Knicks (1x), Set #1 (1x)",2,0.0,4G-1W
+Alma Scots,Opponent,"Dalton Dudas, Donovan Collins, Elijah Sykes, Joss Bradley, Luciano Guerrazzi","Set #1 (1x), Pin (1x)",2,2.5,3G-1W-1B
+Alma Scots,Opponent,"Dalton Dudas, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Motion (1x), Spain (1x), Set #1 (1x)",4,1.5,3G-1W-1B
+Alma Scots,Opponent,"Derian Williams, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Raine Rodich","Set #1 (2x), Spain (1x), Knicks #1 (1x)",6,0.0,4G-1W
+Alma Scots,Opponent,"Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi","Set #2 (2x), Spain (2x), Knicks #1 (1x)",7,0.71,Two-big lineup
+Alma Scots,Opponent,"Donovan Collins, Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass","Motion (1x), Knicks #1 (1x)",2,1.0,Base five (one big)
+Alma Scots,Opponent,"Elijah Sykes, Joss Bradley, Logan St. Martin, Luciano Guerrazzi, Raine Rodich","Flow (1x), 77 (1x), Knicks #2 (1x)",3,0.0,Two-big lineup
 Alma Scots,Opponent,"Elijah Sykes, Joss Bradley, Logan St. Martin, Preston Malpass, Raine Rodich",Flow (1x),1,0.0,Base five (one big)
-Alma Scots,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald","Motion (2x), Set #1 (1x), Set #3 (1x)",6,0.5,
-Alma Scots,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson","Motion (2x), 41 Motion (2x), Hawkeye (1x)",9,1.44,
-Alma Scots,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen","Motion (2x), Diamond Motion (1x), Clear (1x)",6,0.67,
-Alma Scots,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald","Motion (4x), SLOB Motion (2x), Gold (2x)",10,0.6,
-Alma Scots,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson","Gold (7x), Motion (3x), ISO (2x)",18,0.64,
-Alma Scots,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Motion (1x), SLOB Motion (1x)",2,1.0,
-Alma Scots,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (4x), Gold (1x), Booty (1x)",6,1.33,
-Alma Scots,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (4x), rescreen (1x), Gold (1x)",10,0.44,
-Alma Scots,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","ISO (1x), SLOB Stagger (1x), SLOB 5 Out Motion (1x)",5,1.0,
-Alma Scots,UWW,"Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo","Set #2 (1x), 5 Out Motion (1x), Hawkeye (1x)",3,1.0,
-Alma Scots,UWW,"Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo","Motion (2x), Set #1 (1x), Snap (1x)",4,1.25,
-Alma Scots,UWW,"Brock Marino, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Zavier Castillo","Post Iso (1x), Motion (1x)",2,0.0,
+Alma Scots,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald","Motion (2x), Hawk (1x)",3,1.0,
+Alma Scots,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson","Motion (2x), Hawkeye (1x), Pistol (1x)",5,1.2,
+Alma Scots,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen",Motion (2x),2,1.0,
+Alma Scots,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald","Gold (2x), SLOB Motion (1x), Twins (1x)",6,0.5,
+Alma Scots,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson","Gold (7x), Flow (1x), BLOB 20s (1x)",11,0.45,
+Alma Scots,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Trent Grunewald",SLOB Motion (1x),1,0.0,
+Alma Scots,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (2x), Gold (1x)",3,1.67,
+Alma Scots,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (4x), Gold (1x), SLOB Motion (1x)",6,0.33,
+Alma Scots,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","Motion (1x), BLOB Isolation (1x)",2,0.0,
+Alma Scots,UWW,"Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo",Hawkeye (1x),1,0.0,
+Alma Scots,UWW,"Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo","Motion (1x), Snap (1x)",2,0.0,
 Alma Scots,UWW,"Brock Marino, Isaiah Robinson, Luke Paddock, Trent Grunewald, Zavier Castillo",Gold (1x),1,0.0,
 Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Kelton McEwen",Isolation (3x),3,0.0,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers","Ripon Motion #1 (1x), Motion (1x), Stagger (1x)",3,2.33,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers",Motion (1x),1,3.0,
 Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Taveon Vann",Motion (2x),2,1.0,
 Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Trent Grunewald",Motion (1x),1,0.0,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson","Motion (3x), Cheetah (1x), Ripon Motion #1 (1x)",11,0.5,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald","Motion (2x), BLOB Diamond (1x)",3,1.67,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","Motion (5x), SLOB Motion (3x), Zona (2x)",17,1.2,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo","Motion (3x), Gold (1x), STS (1x)",5,1.25,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson","Set (2x), Motion (1x), Stagger (1x)",4,0.0,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers","Ripon Motion #1 (4x), Motion (2x), Stagger (2x)",17,0.71,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann","Motion (5x), Stagger (5x), SLOB (2x)",18,0.89,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent Grunewald","41 Motion (1x), Motion (1x), Stagger (1x)",4,2.0,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (3x), Spread Zoom Motion (1x), Cheetah (1x)",6,0.67,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson","Ripon Motion #1 (2x), Motion (2x)",4,1.0,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (4x), Hawkeye (1x), Flex Set (1x)",8,1.42,
-Alma Scots,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (2x), 5 Out Motion (1x)",3,0.67,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers","Motion (2x), Zona (1x), Ripon Motion #1 (1x)",10,0.62,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Taveon Vann","Stagger (1x), Flow (1x), Ripon Motion #1 (1x)",3,0.0,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Motion (3x), Twins (1x), Ricky Set (1x)",10,0.59,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (9x), SLOB (2x), Gold (2x)",23,0.64,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Zavier Castillo","77 BS (1x), Hawk (1x), Go cut-Ball Screen (1x)",3,1.33,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Trent Grunewald","Booty (2x), Motion (2x)",4,1.25,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (33x), Gold (11x), Ripon Motion #1 (8x)",111,0.68,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson","Motion (2x), SLOB Motion (1x), Twins (1x)",5,0.6,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (8x), Set #1 (1x), Flow (1x)",13,0.67,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (6x), Gold (2x), Post Iso (2x)",15,0.47,
-Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","Zona (3x), Motion (2x), Stagger (2x)",15,0.93,
-Alma Scots,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Stagger (1x), Gold (1x), Ram (1x)",3,0.67,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson","Cheetah (1x), Pistol (1x), Snap (1x)",5,0.4,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald",Motion (2x),2,2.5,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","Motion (2x), Zona (2x), SLOB Motion (2x)",9,1.38,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo","Motion (2x), Gold (1x)",3,0.0,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",Motion (1x),1,0.0,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers","Motion (2x), Twins (1x), Snap (1x)",8,0.75,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann","Motion (5x), SLOB (2x), Snap (1x)",11,1.0,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent Grunewald","Motion (1x), Cheetah (1x)",2,1.5,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",Motion (2x),2,0.0,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",Motion (1x),1,3.0,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (2x), Hawkeye (1x), Twins (1x)",4,2.34,
+Alma Scots,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",Motion (2x),2,0.0,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers","Zona (1x), Motion (1x), Gold (1x)",6,0.5,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Taveon Vann",Flow (1x),1,0.0,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Twins (1x), Motion (1x), Gold (1x)",3,0.67,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (6x), Gold (2x), Cheetah (1x)",11,1.0,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Zavier Castillo",Hawk (1x),1,2.0,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Trent Grunewald",Motion (2x),2,1.5,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (24x), Gold (12x), Twins (7x)",66,0.67,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson","SLOB Motion (1x), Twins (1x), Secondary (1x)",3,0.33,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Flow (1x), Cheetah (1x)",6,0.4,
+Alma Scots,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (4x), Gold (2x)",6,0.0,
+Alma Scots,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Gold (1x), Ram (1x)",2,0.0,
 Alma Scots,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo","Zona (3x), Gold (1x), Motion (1x)",7,1.17,
-Alma Scots,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","Motion (2x), BLOB (1x)",3,0.67,
-Alma Scots,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (4x), Booty (3x), Gold (2x)",24,0.8,
-Alma Scots,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (3x), Motion (3x), floppy (1x)",8,0.5,
-Alma Scots,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","SLOB (2x), Motion (2x)",4,1.75,
+Alma Scots,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",Motion (2x),2,1.0,
+Alma Scots,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Gold (3x), Twins (1x)",13,0.64,
+Alma Scots,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (3x), Motion (1x)",4,1.0,
+Alma Scots,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","SLOB (2x), Motion (1x)",3,1.33,
 Alma Scots,UWW,"Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",Isolation (2x),2,3.0,
-Alma Scots,UWW,"Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson","Ripon Motion #1 (1x), Twins (1x), Stagger (1x)",4,1.36,
-Alma Scots,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo","STS (1x), Gold (1x), Motion (1x)",3,0.0,
+Alma Scots,UWW,"Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson","Twins (1x), Motion (1x)",2,1.72,
+Alma Scots,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (1x), Motion (1x)",2,0.0,
 Alma Scots,UWW,"Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Cheetah (1x), Motion (1x)",2,0.0,
-Alma Scots,UWW,"Isaiah Robinson, Luke Paddock, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Gold (1x), ISO (1x), Flow (1x)",4,0.75,
+Alma Scots,UWW,"Isaiah Robinson, Luke Paddock, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Gold (1x), Flow (1x), Motion (1x)",3,1.0,
+Alma Scots,UWW,"Kelton Mcewen, Darius Chestnut, Trent Grunewald, Collin Madson, Brock Marino",Motion (1x),1,0.0,
+Alma Scots,UWW,"Kelton Mcewen, Isaiah Robinson, Brock Marino, Tyshawn Teague-Johnson, Collin Madson","Zona (1x), Motion (1x)",2,0.5,
+Alma Scots,UWW,"Kelton Mcewen, Isaiah Robinson, Trent Grunewald, Brock Marino, Collin Madson",Zona (2x),2,2.0,
+Alma Scots,UWW,"Kelton Mcewen, Isaiah Robinson, Tyshawn Teague-Johnson, Collin Madson, Brock Marino","Motion (1x), Wing (1x), Hawk (1x)",5,0.8,

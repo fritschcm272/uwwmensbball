@@ -1,7 +1,7 @@
 category,side,display_label,games,wins,losses,win_pct
-Ball Movement / Assists,UWW,UWW: Share the Ball,1,1,0,1.0
-Ball Security / Turnovers,UWW,UWW: Protect the Ball,1,0,1,0.0
+Ball Movement / Assists,UWW,UWW: Share the Ball,2,2,0,1.0
+Ball Security / Turnovers,UWW,UWW: Protect the Ball,2,1,1,0.5
 Free Throws,UWW,UWW: Get to the FT Line,1,1,0,1.0
 Perimeter Defense / Ball Pressure,OPP,OPP: On-Ball Defense,4,2,2,0.5
-Rebounding,UWW,UWW: Crash the Boards,4,2,2,0.5
+Rebounding,UWW,UWW: Crash the Boards,5,3,2,0.6
 Scoring Inside,UWW,UWW: Attack the Paint,1,1,0,1.0

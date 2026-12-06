@@ -1,5 +1,7 @@
 opponent,file,severity,check,detail
-Alma Scots,scouting_brief_Alma_Scots.html,problem,missing section,no ROSTER section in the brief
-Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Martin: Foul-prone (6.5 fouls per 40 min)"" is on the brief but not in uww_ktv_keys.csv"
-Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Dugener: His threes (8 of 20): catch-and-shoot 5 of 6 · off screens 0 of 3 (fouled 2) · pu"" is on the brief but not in uww_ktv_keys.csv"
-Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Bradley: In ball screens (27, 0.96 PPP): passes out 13, rim 6, pull-up two 3"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,leftover,"""nan"" in: ...H2 2:01 Set #1 DHO Adam Dugener Foul (2 pts) nan 207 H2 1:46 Flow DHO Adam Dugener Make 3 Pts..."
+Alma Scots,scouting_brief_Alma_Scots.html,problem,leftover,"""nan"" in: ...:46 Flow DHO Adam Dugener Make 3 Pts (3 pts) nan 209 H2 0:58 Spain -- Luciano Guerrazzi Miss ..."
+Alma Scots,scouting_brief_Alma_Scots.html,problem,leftover,"""nan"" in: ...on Ball Screen Joss Bradley Turnover (0 pts) nan 219 H2 0:07 Motion Down Screen Adam Dugener ..."
+Alma Scots,scouting_brief_Alma_Scots.html,problem,leftover,"""nan"" in: ...ay call -- Collin Madson No Violation (1 pt) nan 192 OT 3:39 Motion Ball Screen Collin Madson..."
+Alma Scots,scouting_brief_Alma_Scots.html,problem,empty section,"""🔬 NEEDS TAGGING OR STAFF INPUT"" has nothing under it"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,numbers,"their offense: the team average is printed as 0.77, 0.90 -- every 'overall' should be the one all-film average (uww_team_baselines)"

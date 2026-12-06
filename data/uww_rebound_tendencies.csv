@@ -1,11 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
-Alma Scots,Their missed layup / dunk,40,"Luciano Guerrazzi (8), Joss Bradley (8), Logan St. Martin (5)",40% offensive rebound on 96 of 96 misses (0 unpaired),False
-Alma Scots,Their missed two-point jumper,40,"Luciano Guerrazzi (7), Joss Bradley (6), Raine Rodich (4)",40% offensive rebound on 67 of 67 misses (0 unpaired),False
-Alma Scots,Their missed three,39,"Luciano Guerrazzi (14), Joss Bradley (5), Logan St. Martin (5)",39% offensive rebound on 119 of 119 misses (0 unpaired),False
-Alma Scots,Their missed free throw,50,,50% offensive rebound on 54 of 61 misses (7 unpaired),False
-Alma Scots,All their misses,41,"Luciano Guerrazzi (29), Joss Bradley (19), Logan St. Martin (10)",41% offensive rebound on 336 of 343 misses (7 unpaired),False
-Alma Scots,Opponent missed layup / dunk,67,"Luciano Guerrazzi (15), Joss Bradley (11), Logan St. Martin (8)",They secure 67% of 102 opponent misses (0 unpaired),False
-Alma Scots,Opponent missed two-point jumper,57,"Luciano Guerrazzi (7), Adam Dugener (6), Logan St. Martin (3)",They secure 57% of 46 opponent misses (0 unpaired),False
-Alma Scots,Opponent missed three,70,"Joss Bradley (22), Luciano Guerrazzi (22), Adam Dugener (12)",They secure 70% of 148 opponent misses (0 unpaired),False
-Alma Scots,Opponent missed free throw,40,"Joss Bradley (10), Luciano Guerrazzi (4), Donovan Collins (2)",They secure 40% of 58 opponent misses (9 unpaired),False
-Alma Scots,All opponent misses,62,"Luciano Guerrazzi (48), Joss Bradley (45), Adam Dugener (24)",They secure 62% of 354 opponent misses (9 unpaired),False
+Alma Scots,Their missed layup / dunk,35,"Luciano Guerrazzi (8), Joss Bradley (8), Logan St. Martin (5)",35% offensive rebound on 86 of 96 misses (10 unpaired),False
+Alma Scots,Their missed two-point jumper,36,"Luciano Guerrazzi (7), Joss Bradley (6), Raine Rodich (4)",36% offensive rebound on 59 of 67 misses (8 unpaired),False
+Alma Scots,Their missed three,39,"Luciano Guerrazzi (14), Joss Bradley (5), Logan St. Martin (5)",39% offensive rebound on 109 of 119 misses (10 unpaired),False
+Alma Scots,Their missed free throw,0,,0% offensive rebound on 26 of 34 misses (8 unpaired),False
+Alma Scots,All their misses,34,"Luciano Guerrazzi (29), Joss Bradley (19), Logan St. Martin (10)",34% offensive rebound on 280 of 316 misses (36 unpaired),False
+Alma Scots,Opponent missed layup / dunk,70,"Luciano Guerrazzi (15), Joss Bradley (11), Logan St. Martin (8)",They secure 70% of 91 opponent misses (11 unpaired),False
+Alma Scots,Opponent missed two-point jumper,60,"Luciano Guerrazzi (7), Adam Dugener (6), Logan St. Martin (3)",They secure 60% of 43 opponent misses (3 unpaired),False
+Alma Scots,Opponent missed three,71,"Joss Bradley (22), Luciano Guerrazzi (22), Adam Dugener (12)",They secure 71% of 136 opponent misses (12 unpaired),False
+Alma Scots,Opponent missed free throw,74,"Joss Bradley (10), Luciano Guerrazzi (4), Donovan Collins (2)",They secure 74% of 31 opponent misses (9 unpaired),False
+Alma Scots,All opponent misses,70,"Luciano Guerrazzi (48), Joss Bradley (45), Adam Dugener (24)",They secure 70% of 301 opponent misses (35 unpaired),False
