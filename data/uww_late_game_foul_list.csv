@@ -1,7 +1,8 @@
 opponent,player,call,ft_pct,ft_pct_adj,ftm,fta,games,note,is_sample
-Olivet Comets,Lee Hardy,Foul,50.0,58.6,4,8,2,,False
-Olivet Comets,Sam Howard,Neutral,58.3,62.2,7,12,4,,False
-Olivet Comets,Sean Shenker,Neutral,66.7,68.0,6,9,4,,False
-Olivet Comets,Porter Kretschman,Neutral,69.2,69.5,9,13,4,,False
-Olivet Comets,Conner Schipper,Do not foul,83.3,78.9,10,12,4,,False
-Olivet Comets,Nathan Richardson,Do not foul,85.0,81.5,17,20,4,,False
+Alma Scots,Luciano Guerrazzi,Foul,41.2,48.7,7,17,7,,False
+Alma Scots,Dalton Dudas,Foul,44.4,50.8,8,18,7,,False
+Alma Scots,Donovan Collins,Neutral,62.5,65.7,5,8,7,,False
+Alma Scots,Joss Bradley,Neutral,70.4,70.3,19,27,7,,False
+Alma Scots,Elijah Sykes,Neutral,76.9,74.7,10,13,5,,False
+Alma Scots,Adam Dugener,Do not foul,80.0,78.5,28,35,7,,False
+Alma Scots,Preston Malpass,Do not foul,100.0,82.0,4,4,7,"4-for-4 -- small sample, but no reason to put him on the line",False

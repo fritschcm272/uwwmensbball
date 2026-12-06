@@ -1,11 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
-Olivet Comets,Their missed layup / dunk,39,"Porter Kretschman (8), Nathan Richardson (2), Alex Genuise (2)",39% offensive rebound on 44 of 44 misses (0 unpaired),False
-Olivet Comets,Their missed two-point jumper,23,"Nathan Richardson (2), Conner Schipper (1), Alex Genuise (1)",23% offensive rebound on 30 of 31 misses (1 unpaired),False
-Olivet Comets,Their missed three,26,"Porter Kretschman (3), Nathan Richardson (2), Alex Genuise (1)",26% offensive rebound on 46 of 47 misses (1 unpaired),False
-Olivet Comets,Their missed free throw,11,,11% offensive rebound on 9 of 23 misses (14 unpaired),False
-Olivet Comets,All their misses,29,"Porter Kretschman (12), Nathan Richardson (6), Alex Genuise (4)",29% offensive rebound on 129 of 145 misses (16 unpaired),False
-Olivet Comets,Opponent missed layup / dunk,63,"Conner Schipper (7), Porter Kretschman (6), Mike Okello (6)",They secure 63% of 38 opponent misses (2 unpaired),False
-Olivet Comets,Opponent missed two-point jumper,57,"Porter Kretschman (7), Nathan Richardson (4), Conner Schipper (4)",They secure 57% of 47 opponent misses (2 unpaired),False
-Olivet Comets,Opponent missed three,67,"Conner Schipper (13), Porter Kretschman (10), Mike Okello (6)",They secure 67% of 73 opponent misses (7 unpaired),False
-Olivet Comets,Opponent missed free throw,63,"Porter Kretschman (4), Alex Genuise (2), Conner Schipper (2)",They secure 63% of 19 opponent misses (6 unpaired),False
-Olivet Comets,All opponent misses,63,"Porter Kretschman (27), Conner Schipper (26), Mike Okello (17)",They secure 63% of 177 opponent misses (17 unpaired),False
+Alma Scots,Their missed layup / dunk,39,"Luciano Guerrazzi (7), Joss Bradley (6), Logan St. Martin (3)",39% offensive rebound on 84 of 84 misses (0 unpaired),False
+Alma Scots,Their missed two-point jumper,39,"Luciano Guerrazzi (5), Raine Rodich (4), Joss Bradley (4)",39% offensive rebound on 57 of 57 misses (0 unpaired),False
+Alma Scots,Their missed three,38,"Luciano Guerrazzi (10), Joss Bradley (5), Logan St. Martin (5)",38% offensive rebound on 109 of 109 misses (0 unpaired),False
+Alma Scots,Their missed free throw,46,,46% offensive rebound on 41 of 47 misses (6 unpaired),False
+Alma Scots,All their misses,40,"Luciano Guerrazzi (22), Joss Bradley (15), Logan St. Martin (8)",40% offensive rebound on 291 of 297 misses (6 unpaired),False
+Alma Scots,Opponent missed layup / dunk,68,"Luciano Guerrazzi (15), Joss Bradley (11), Logan St. Martin (7)",They secure 68% of 95 opponent misses (0 unpaired),False
+Alma Scots,Opponent missed two-point jumper,58,"Luciano Guerrazzi (7), Adam Dugener (6), Logan St. Martin (2)",They secure 58% of 40 opponent misses (0 unpaired),False
+Alma Scots,Opponent missed three,71,"Luciano Guerrazzi (22), Joss Bradley (17), Adam Dugener (10)",They secure 71% of 129 opponent misses (0 unpaired),False
+Alma Scots,Opponent missed free throw,40,"Joss Bradley (8), Luciano Guerrazzi (4), Donovan Collins (2)",They secure 40% of 52 opponent misses (9 unpaired),False
+Alma Scots,All opponent misses,63,"Luciano Guerrazzi (48), Joss Bradley (37), Adam Dugener (22)",They secure 63% of 316 opponent misses (9 unpaired),False

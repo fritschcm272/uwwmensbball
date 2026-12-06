@@ -43,20 +43,43 @@ Gustavus Adolphus Golden Gusties,2026-11-28,#11,Ethan Sonju,G,"6'3""",,FR,Bench,
 Gustavus Adolphus Golden Gusties,2026-11-28,#31,Drew Kolander,F,"6'7""",,SO,Bench,Driver/Post (Non-Shooter) | LS in post | Crashes the glass,NLS | Must Box Out,True,Versatile Big,Synergy clips (low sample),Anchor Big,play-by-play only
 Gustavus Adolphus Golden Gusties,2026-11-28,#14,Max Buslee,G,"6'2""",,JR,Bench,Shooter! | C & S 3's,No C & S 3's,True,Off Screen Shooter,Synergy clips (low sample),Low Activity,play-by-play only
 Gustavus Adolphus Golden Gusties,2026-11-28,#23,John Mueller,F,"6'5""",200 lbs,SR,Bench,Driver/Cutter | Runs floor in transition,Anticipate drive,True,Post Scorer,Synergy clips (low sample),Mobile Big,play-by-play only
-Olivet Comets,2026-12-05,#23,Nathan Richardson,G,"6'1""",160 lbs,,Starter,"Driver/Shooter & creator | Super Aggressive in transition & on defense | Prefers RHD, likes to pull up on drives",Stop early in transition | KEEP OUT OF THE PAINT | Anticipate RHD,True,Stationary Shooter,Synergy play types,Helper,play-by-play only
-Olivet Comets,2026-12-05,#11,Sean Shenker,G,"6'2""",,,Starter,Shooter/Driver (took 15 3's in last game) | Leaks out every possession | Transition threat,Get back & stop in transition | No C & S 3's,True,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
-Olivet Comets,2026-12-05,#3,Sam Howard,G,"6'4""",,,Starter,LH Shooter/Driver (43% last season) | Prefers LHD | Leaks out/sprints floor in transition,No C&S 3's | Anticipate LHD | Must stop in transition,True,Stationary Shooter,Synergy play types,Point of Attack,play-by-play only
-Olivet Comets,2026-12-05,#12,Porter Kretschman,F,"6'5""",,,Starter,LH Driver/Post/Cutter | RS/LH in post | CRASHES GLASS HARD,NRS | Anticipate LHD | MUST BOX OUT ON EVERY SHOT!!!,True,Post Scorer,Synergy play types,Mobile Big,play-by-play only
-Olivet Comets,2026-12-05,#50,Conner Schipper,C,"6'10""",255 lbs,,Starter,Pick and pop 3's | RHD | LS Jump Hook/RS turn around jumper,Stunt 1 pass away!! | Extend his catches off the block | Win bumps & KEEP HIM LEFT!!,True,Versatile Big,Synergy play types,Anchor Big,play-by-play only
-Olivet Comets,2026-12-05,#13,Mike Okello,C,"6'8""",,,Bench,Physical screener and roller | Prefers LS/RH,Win bumps!! | Extend his catches,True,Roll & Cut Big,Synergy play types (low sample),Anchor Big,play-by-play only
-Olivet Comets,2026-12-05,#40,Lee Hardy,C,"6'7""",215 lbs,,Bench,Physical post (Non-shooter) | LS/RH,NLS | Win bumps!,True,Post Scorer,Synergy play types (low sample),Anchor Big,play-by-play only
-Olivet Comets,2026-12-05,#4,Alex Genuise,F,"6'3""",,,Bench,LH Shooter/Driver | Runs the floor hard in transition,No C & S 3's | Stop in transition,True,Stationary Shooter,Synergy play types (low sample),Wing Stopper,play-by-play only
-UW-River Falls,,#23,Nathan Richardson,G,"6'1""",160 lbs,,Starter,"Driver/Shooter | Super Aggressive in transition & on defense | Prefers RHD, likes to pull up on drives",Stop early in transition | KEEP OUT OF THE PAINT | Anticipate RHD,True,Stationary Shooter,Synergy play types,Helper,play-by-play only
-UW-River Falls,,#11,Sean Shenker,G,"6'2""",,,Starter,Shooter/Driver (took 15 3's in last game) | Leaks out every possession | Transition,Get back & stop in transition | No C & S 3's,True,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
-UW-River Falls,,#3,Sam Howard,G,"6'4""",,,Starter,LH Driver/Shooter | Prefers LHD | Leaks out/sprints floor in transition,Anticipate LHD | Must stop in transition,True,Stationary Shooter,Synergy play types,Point of Attack,play-by-play only
-UW-River Falls,,#12,Porter Kretschman,F,"6'5""",,,Starter,LH Driver/Post | RS/LH in post | CRASHES GLASS HARD,NRS | Anticipate LHD | MUST BOX OUT ON EVERY SHOT!,True,Post Scorer,Synergy play types,Mobile Big,play-by-play only
-UW-River Falls,,#50,Conner Schipper,C,"6'10""",255 lbs,,Starter,Pick and pop 3's | RHD | LS Jump Hook/RS turn around jumper,Stunts 1 pass away! | Extend his catches off the block | Win bumps,True,Versatile Big,Synergy play types,Anchor Big,play-by-play only
-UW-River Falls,,#13,Mike Okello,C,"6'8""",,,Bench,Physical screener and roller | Prefers LS/RH,Win bumps!! | Extend his catches,True,Roll & Cut Big,Synergy play types (low sample),Anchor Big,play-by-play only
-UW-River Falls,,#40,Lee Hardy,C,"6'7""",215 lbs,,Bench,Physical post (Non-shooter) | LS/RH,NLS | Win bumps!,True,Post Scorer,Synergy play types (low sample),Anchor Big,play-by-play only
-UW-River Falls,,#4,Alex Genuise,F,"6'3""",,,Bench,LH Shooter/Driver | Runs the floor hard in transition,No C & S 3's | Stop in transition,True,Stationary Shooter,Synergy play types (low sample),Wing Stopper,play-by-play only
-Olivet Comets,2026-12-05,,Brendan Ray,,,,,Bench,,,False,,,,
+Olivet Comets,2026-12-05,#23,Nathan Richardson,G,"6'1""",160 lbs,,Starter,"Driver/Shooter & creator | Super Aggressive in transition & on defense | Prefers RHD, likes to pull up on drives",Stop early in transition | KEEP OUT OF THE PAINT | Anticipate RHD,True,Secondary Ball Handler,position only,Point of Attack,position only
+Olivet Comets,2026-12-05,#11,Sean Shenker,G,"6'2""",,,Starter,Shooter/Driver (took 15 3's in last game) | Leaks out every possession | Transition threat,Get back & stop in transition | No C & S 3's,True,Secondary Ball Handler,position only,Point of Attack,position only
+Olivet Comets,2026-12-05,#3,Sam Howard,G,"6'4""",,,Starter,LH Shooter/Driver (43% last season) | Prefers LHD | Leaks out/sprints floor in transition,No C&S 3's | Anticipate LHD | Must stop in transition,True,Secondary Ball Handler,position only,Point of Attack,position only
+Olivet Comets,2026-12-05,#12,Porter Kretschman,F,"6'5""",,,Starter,LH Driver/Post/Cutter | RS/LH in post | CRASHES GLASS HARD,NRS | Anticipate LHD | MUST BOX OUT ON EVERY SHOT!!!,True,Roll & Cut Big,position only,Mobile Big,position only
+Olivet Comets,2026-12-05,#50,Conner Schipper,C,"6'10""",255 lbs,,Starter,Pick and pop 3's | RHD | LS Jump Hook/RS turn around jumper,Stunt 1 pass away!! | Extend his catches off the block | Win bumps & KEEP HIM LEFT!!,True,Roll & Cut Big,position only,Anchor Big,position only
+Olivet Comets,2026-12-05,#13,Mike Okello,C,"6'8""",,,Bench,Physical screener and roller | Prefers LS/RH,Win bumps!! | Extend his catches,True,Roll & Cut Big,position only,Anchor Big,position only
+Olivet Comets,2026-12-05,#40,Lee Hardy,C,"6'7""",215 lbs,,Bench,Physical post (Non-shooter) | LS/RH,NLS | Win bumps!,True,Roll & Cut Big,position only,Anchor Big,position only
+Olivet Comets,2026-12-05,#4,Alex Genuise,F,"6'3""",,,Bench,LH Shooter/Driver | Runs the floor hard in transition,No C & S 3's | Stop in transition,True,Roll & Cut Big,position only,Mobile Big,position only
+UW-River Falls,,#23,Nathan Richardson,G,"6'1""",160 lbs,,Starter,"Driver/Shooter | Super Aggressive in transition & on defense | Prefers RHD, likes to pull up on drives",Stop early in transition | KEEP OUT OF THE PAINT | Anticipate RHD,True,Secondary Ball Handler,position only,Point of Attack,position only
+UW-River Falls,,#11,Sean Shenker,G,"6'2""",,,Starter,Shooter/Driver (took 15 3's in last game) | Leaks out every possession | Transition,Get back & stop in transition | No C & S 3's,True,Secondary Ball Handler,position only,Point of Attack,position only
+UW-River Falls,,#3,Sam Howard,G,"6'4""",,,Starter,LH Driver/Shooter | Prefers LHD | Leaks out/sprints floor in transition,Anticipate LHD | Must stop in transition,True,Secondary Ball Handler,position only,Point of Attack,position only
+UW-River Falls,,#12,Porter Kretschman,F,"6'5""",,,Starter,LH Driver/Post | RS/LH in post | CRASHES GLASS HARD,NRS | Anticipate LHD | MUST BOX OUT ON EVERY SHOT!,True,Roll & Cut Big,position only,Mobile Big,position only
+UW-River Falls,,#50,Conner Schipper,C,"6'10""",255 lbs,,Starter,Pick and pop 3's | RHD | LS Jump Hook/RS turn around jumper,Stunts 1 pass away! | Extend his catches off the block | Win bumps,True,Roll & Cut Big,position only,Anchor Big,position only
+UW-River Falls,,#13,Mike Okello,C,"6'8""",,,Bench,Physical screener and roller | Prefers LS/RH,Win bumps!! | Extend his catches,True,Roll & Cut Big,position only,Anchor Big,position only
+UW-River Falls,,#40,Lee Hardy,C,"6'7""",215 lbs,,Bench,Physical post (Non-shooter) | LS/RH,NLS | Win bumps!,True,Roll & Cut Big,position only,Anchor Big,position only
+UW-River Falls,,#4,Alex Genuise,F,"6'3""",,,Bench,LH Shooter/Driver | Runs the floor hard in transition,No C & S 3's | Stop in transition,True,Roll & Cut Big,position only,Mobile Big,position only
+Alma Scots,2026-12-12,,Adam Dugener,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Carlos Williams,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Dalton Dudas,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Darrion Sardo,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Derian Williams,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Donovan Collins,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Elijah Sykes,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Geo Cannon,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Isaac Oyet,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Jaxon Jurmu,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Jayden Hanson,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Jody Jackson,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Joshua Oziwele,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Joss Bradley,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Korbin Heitzman,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Liam Adams,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Logan St. Martin,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Luciano Guerrazzi,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Michael Lindquist,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Parker Sundman,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Preston Malpass,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Raine Rodich,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Ryan Mossburg,,,,,Bench,,,False,,,,
+Alma Scots,2026-12-12,,Tyler Pangborn,,,,,Bench,,,False,,,,

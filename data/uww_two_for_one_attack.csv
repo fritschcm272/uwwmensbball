@@ -1,8 +1,6 @@
 opponent,player,verdict,late_share_pct,fouls_per_40,late_fouls,defensive_role,why,basis
-Olivet Comets,Conner Schipper,Attack,67,4.5,0,Anchor Big,4.5 fouls per 40 min; defensive role Anchor Big,on the floor for that share of their 12 end-of-half defensive possessions
-Olivet Comets,Mike Okello,Attack,33,6.6,0,Anchor Big,6.6 fouls per 40 min; defensive role Anchor Big,on the floor for that share of their 12 end-of-half defensive possessions
-Olivet Comets,Sam Howard,Attack,58,2.8,1,Point of Attack,"2.8 fouls per 40 min, 1 foul(s) defending 2-for-1 possessions; defensive role Point of Attack",on the floor for that share of their 12 end-of-half defensive possessions
-Olivet Comets,Porter Kretschman,,33,3.5,0,Mobile Big,3.5 fouls per 40 min; defensive role Mobile Big,on the floor for that share of their 12 end-of-half defensive possessions
-Olivet Comets,Alex Genuise,,75,2.8,0,Wing Stopper,2.8 fouls per 40 min; defensive role Wing Stopper,on the floor for that share of their 12 end-of-half defensive possessions
-Olivet Comets,Sean Shenker,Avoid,42,2.2,1,Point of Attack,"2.2 fouls per 40 min, 1 foul(s) defending 2-for-1 possessions; defensive role Point of Attack",on the floor for that share of their 12 end-of-half defensive possessions
-Olivet Comets,Nathan Richardson,,83,0.3,0,Helper,0.3 fouls per 40 min; defensive role Helper,on the floor for that share of their 12 end-of-half defensive possessions
+Alma Scots,Joss Bradley,Attack,67,3.1,0,Helper,3.1 fouls per 40 min; defensive role Helper,on the floor for that share of their 33 end-of-half defensive possessions
+Alma Scots,Adam Dugener,Attack,55,3.4,1,Point of Attack,"3.4 fouls per 40 min, 1 foul(s) defending 2-for-1 possessions; defensive role Point of Attack",on the floor for that share of their 33 end-of-half defensive possessions
+Alma Scots,Luciano Guerrazzi,Attack,58,2.8,0,Mobile Big,2.8 fouls per 40 min; defensive role Mobile Big,on the floor for that share of their 33 end-of-half defensive possessions
+Alma Scots,Elijah Sykes,Avoid,45,3.5,0,Point of Attack,3.5 fouls per 40 min; defensive role Point of Attack,on the floor for that share of their 33 end-of-half defensive possessions
+Alma Scots,Donovan Collins,Avoid,52,1.9,0,Point of Attack,1.9 fouls per 40 min; defensive role Point of Attack,on the floor for that share of their 33 end-of-half defensive possessions

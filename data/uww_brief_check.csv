@@ -1,5 +1,6 @@
 opponent,file,severity,check,detail
-Olivet Comets,scouting_brief_Olivet_Comets.html,problem,missing section,no ROSTER section in the brief
-Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,"""Schipper: Screener in ball screens: pops and slips"" is on the brief but not in uww_ktv_keys.csv"
-Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,"""Schipper: Drives right 5 of 5: rim 3, pull-up 2"" is on the brief but not in uww_ktv_keys.csv"
-Olivet Comets,scouting_brief_Olivet_Comets.html,problem,keys,"""Schipper: Out of the post: his passes hurt more than his shots (1.50 v 0.14 PPP)"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,missing section,no ROSTER section in the brief
+Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Scoring/pace context"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Williams: Mostly a spot-up shooter (50% of his possessions, 0.00 PPP)"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Rodich: When in transition, they are trying to find him and he gets to the rim 100% of the"" is on the brief but not in uww_ktv_keys.csv"
+Alma Scots,scouting_brief_Alma_Scots.html,problem,keys,"""Collins: Mostly a spot-up shooter (37% of his possessions, 0.90 PPP)"" is on the brief but not in uww_ktv_keys.csv"

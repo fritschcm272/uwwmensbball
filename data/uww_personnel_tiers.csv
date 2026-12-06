@@ -1,26 +1,37 @@
 scouted_opponent,side,team,player,tier,tier_order,games,mpg,recent_count,missed_recent,starts_recent,recent_n,starter_basis,last_game_min,last_game_rank,tier_note,offensive_role,offensive_role_basis,defensive_role,defensive_role_basis
-Olivet Comets,Opponent,Olivet Comets,Alex Genuise,Bench — rotation,1,4,21.6,3,0,1,3,scouting report role,21.4,6.0,,Stationary Shooter,Synergy play types (low sample),Wing Stopper,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Conner Schipper,Starter,0,4,28.8,3,0,3,3,scouting report role,23.5,4.0,,Versatile Big,Synergy play types,Anchor Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Kayden Neiderquill,Bench — limited minutes,2,2,5.3,1,2,0,3,scouting report role,,,,Athletic Finisher,Synergy clips (low sample),Low Activity,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Levi Stambaugh,Bench — limited minutes,2,2,4.0,1,2,0,3,scouting report role,,,,Off Screen Shooter,Synergy clips (low sample),Low Activity,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Mike Okello,Bench — rotation,1,4,18.2,3,0,2,3,scouting report role,10.3,8.0,,Roll & Cut Big,Synergy play types (low sample),Anchor Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Nathan Richardson,Starter,0,4,34.0,3,0,3,3,scouting report role,35.3,1.0,,Stationary Shooter,Synergy play types,Helper,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Porter Kretschman,Starter,0,4,25.5,3,0,3,3,scouting report role,22.7,5.0,,Post Scorer,Synergy play types,Mobile Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Sam Howard,Starter,0,4,24.7,3,0,0,3,scouting report role,26.2,3.0,,Stationary Shooter,Synergy play types,Point of Attack,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Sean Shenker,Starter,0,4,27.4,3,0,3,3,scouting report role,33.9,2.0,,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Brendan Ray,Bench — no minutes,3,1,1.8,0,3,0,3,scouting report role,,,,Secondary Ball Handler,position only,Low Activity,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Caleb Betz,Bench — no minutes,3,1,1.8,0,3,0,3,scouting report role,,,,Roll & Cut Big,position only,Anchor Big,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Jamahr Motley,Bench — no minutes,3,1,1.8,0,3,0,3,scouting report role,,,,Slasher,play-by-play only (low sample),Low Activity,play-by-play only
-Olivet Comets,Opponent,Olivet Comets,Lee Hardy,Bench — rotation,1,2,20.8,2,0,1,3,scouting report role,20.8,7.0,,Post Scorer,Synergy play types (low sample),Anchor Big,play-by-play only
-Olivet Comets,UWW,UW-Whitewater,Collin Madson,Starter,0,5,38.2,3,0,3,3,started 2+ of the last 3 game(s),36.9,1.0,,Primary Ball Handler,Synergy play types,Point of Attack,coach tags + film
-Olivet Comets,UWW,UW-Whitewater,Darius Chestnut,Bench — rotation,1,4,14.4,2,1,0,3,started 2+ of the last 3 game(s),,,,Movement Shooter,Synergy play types (low sample),Low Activity,film tracking (low sample)
-Olivet Comets,UWW,UW-Whitewater,Isaiah Robinson,Starter,0,5,27.7,3,0,3,3,started 2+ of the last 3 game(s),24.2,4.0,,Stationary Shooter,Synergy play types (low sample),Helper,film tracking
-Olivet Comets,UWW,UW-Whitewater,JR Lukenbill,Bench — rotation,1,5,14.8,3,0,0,3,started 2+ of the last 3 game(s),2.7,9.0,,Stationary Shooter,Synergy play types (low sample),Low Activity,play-by-play only
-Olivet Comets,UWW,UW-Whitewater,Kelton McEwen,Starter,0,5,32.6,3,0,3,3,started 2+ of the last 3 game(s),36.2,2.0,,Off Screen Shooter,Synergy play types,Low Activity,play-by-play only
-Olivet Comets,UWW,UW-Whitewater,Rashad Rogers,Starter,0,5,23.8,3,0,3,3,started 2+ of the last 3 game(s),20.7,6.0,,Versatile Big,Synergy play types (low sample),Mobile Big,coach tags (low sample)
-Olivet Comets,UWW,UW-Whitewater,Taveon Vann,Bench — no minutes,3,2,5.9,0,3,0,3,started 2+ of the last 3 game(s),,,,Roll & Cut Big,Synergy clips (low sample),Mobile Big,film tracking (low sample)
-Olivet Comets,UWW,UW-Whitewater,Tyshawn Teague-Johnson,Starter,0,5,28.1,3,0,3,3,started 2+ of the last 3 game(s),33.9,3.0,,Movement Shooter,Synergy play types,Wing Stopper,play-by-play only
-Olivet Comets,UWW,UW-Whitewater,Zavier Castillo,Bench — limited minutes,2,4,6.8,3,0,0,3,started 2+ of the last 3 game(s),3.1,8.0,,Slasher,play-by-play only (low sample),Low Activity,play-by-play only
-Olivet Comets,UWW,UW-Whitewater,Trent Grunewald,Bench — rotation,1,3,17.8,3,0,0,3,started 2+ of the last 3 game(s),23.7,5.0,,Stationary Shooter,Synergy play types (low sample),Low Activity,play-by-play only
-Olivet Comets,UWW,UW-Whitewater,Brock Marino,Bench — rotation,1,2,15.2,2,0,0,3,started 2+ of the last 3 game(s),14.2,7.0,,Post Scorer,Synergy play types (low sample),Mobile Big,play-by-play only
-Olivet Comets,UWW,UW-Whitewater,Luke Paddock,Bench — limited minutes,2,2,1.6,1,0,0,3,started 2+ of the last 3 game(s),1.9,10.0,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Adam Dugener,Starter,0,7,28.4,3,0,3,3,started 2+ of the last 3 game(s),27.9,3.0,,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
+Alma Scots,Opponent,Alma Scots,Dalton Dudas,Starter,0,7,15.6,3,0,3,3,started 2+ of the last 3 game(s),14.5,7.0,,Post Scorer,Synergy play types,Anchor Big,play-by-play only
+Alma Scots,Opponent,Alma Scots,Derian Williams,Bench — rotation,1,7,10.2,3,0,0,3,started 2+ of the last 3 game(s),3.2,10.0,,Slasher,Synergy play types (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Donovan Collins,Starter,0,7,24.5,3,0,3,3,started 2+ of the last 3 game(s),24.3,4.0,,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
+Alma Scots,Opponent,Alma Scots,Elijah Sykes,Bench — rotation,1,5,18.2,1,0,0,3,started 2+ of the last 3 game(s),20.5,6.0,,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
+Alma Scots,Opponent,Alma Scots,Geo Cannon,Bench — limited minutes,2,6,3.8,2,1,0,3,started 2+ of the last 3 game(s),,,,Athletic Finisher,Synergy play types (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Jaxon Jurmu,Bench — limited minutes,2,6,6.5,2,1,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,Synergy play types (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Joshua Oziwele,Bench — limited minutes,2,3,3.1,1,2,0,3,started 2+ of the last 3 game(s),,,,Athletic Finisher,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Joss Bradley,Starter,0,7,31.5,3,0,3,3,started 2+ of the last 3 game(s),37.5,1.0,,Primary Ball Handler,Synergy play types,Helper,play-by-play only
+Alma Scots,Opponent,Alma Scots,Logan St. Martin,Bench — rotation,1,4,21.6,1,0,0,3,started 2+ of the last 3 game(s),20.6,5.0,,Post Scorer,Synergy play types (low sample),Mobile Big,play-by-play only
+Alma Scots,Opponent,Alma Scots,Luciano Guerrazzi,Starter,0,7,28.6,3,0,3,3,started 2+ of the last 3 game(s),33.0,2.0,,Post Scorer,Synergy play types,Mobile Big,play-by-play only
+Alma Scots,Opponent,Alma Scots,Preston Malpass,Bench — rotation,1,7,9.3,3,0,0,3,started 2+ of the last 3 game(s),9.9,8.0,,Versatile Big,Synergy play types (low sample),Mobile Big,play-by-play only
+Alma Scots,Opponent,Alma Scots,Carlos Williams,Bench — limited minutes,2,3,1.3,1,2,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Jayden Hanson,Bench — no minutes,3,1,1.7,0,5,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Jody Jackson,Bench — limited minutes,2,3,1.6,1,2,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Liam Adams,Bench — no minutes,3,1,1.6,0,5,0,3,started 2+ of the last 3 game(s),,,,Slasher,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Michael Lindquist,Bench — no minutes,3,1,1.7,0,5,0,3,started 2+ of the last 3 game(s),,,,,,Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Ryan Mossburg,Bench — limited minutes,2,3,1.4,1,2,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Tyler Pangborn,Bench — no minutes,3,1,1.7,0,5,0,3,started 2+ of the last 3 game(s),,,,,,Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Raine Rodich,Bench — rotation,1,4,17.6,3,0,0,3,started 2+ of the last 3 game(s),6.0,9.0,,Slasher,Synergy play types (low sample),Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Darrion Sardo,Bench — limited minutes,2,1,0.8,1,2,0,3,started 2+ of the last 3 game(s),,,,Secondary Ball Handler,position only,Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Isaac Oyet,Bench — limited minutes,2,1,0.8,1,2,0,3,started 2+ of the last 3 game(s),,,,Stationary Shooter,position only,Low Activity,play-by-play only
+Alma Scots,Opponent,Alma Scots,Korbin Heitzman,Bench — limited minutes,2,1,0.8,1,2,0,3,started 2+ of the last 3 game(s),,,,Roll & Cut Big,play-by-play only (low sample),Mobile Big,play-by-play only
+Alma Scots,Opponent,Alma Scots,Parker Sundman,Bench — limited minutes,2,1,2.2,1,2,0,3,started 2+ of the last 3 game(s),,,,Slasher,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,UWW,UW-Whitewater,Collin Madson,Starter,0,5,38.2,3,0,3,3,started 2+ of the last 3 game(s),36.9,1.0,,Primary Ball Handler,Synergy play types,Point of Attack,coach tags + film
+Alma Scots,UWW,UW-Whitewater,Darius Chestnut,Bench — rotation,1,4,14.4,2,1,0,3,started 2+ of the last 3 game(s),,,,Movement Shooter,Synergy play types (low sample),Low Activity,film tracking (low sample)
+Alma Scots,UWW,UW-Whitewater,Isaiah Robinson,Starter,0,5,27.7,3,0,3,3,started 2+ of the last 3 game(s),24.2,4.0,,Stationary Shooter,Synergy play types (low sample),Helper,film tracking
+Alma Scots,UWW,UW-Whitewater,JR Lukenbill,Bench — rotation,1,5,14.8,3,0,0,3,started 2+ of the last 3 game(s),2.7,9.0,,Stationary Shooter,Synergy play types (low sample),Low Activity,play-by-play only
+Alma Scots,UWW,UW-Whitewater,Kelton McEwen,Starter,0,5,32.6,3,0,3,3,started 2+ of the last 3 game(s),36.2,2.0,,Off Screen Shooter,Synergy play types,Low Activity,play-by-play only
+Alma Scots,UWW,UW-Whitewater,Rashad Rogers,Starter,0,5,23.8,3,0,3,3,started 2+ of the last 3 game(s),20.7,6.0,,Versatile Big,Synergy play types (low sample),Mobile Big,coach tags (low sample)
+Alma Scots,UWW,UW-Whitewater,Taveon Vann,Bench — no minutes,3,2,5.9,0,3,0,3,started 2+ of the last 3 game(s),,,,Roll & Cut Big,Synergy clips (low sample),Mobile Big,film tracking (low sample)
+Alma Scots,UWW,UW-Whitewater,Tyshawn Teague-Johnson,Starter,0,5,28.1,3,0,3,3,started 2+ of the last 3 game(s),33.9,3.0,,Movement Shooter,Synergy play types,Wing Stopper,play-by-play only
+Alma Scots,UWW,UW-Whitewater,Zavier Castillo,Bench — limited minutes,2,4,6.8,3,0,0,3,started 2+ of the last 3 game(s),3.1,8.0,,Slasher,play-by-play only (low sample),Low Activity,play-by-play only
+Alma Scots,UWW,UW-Whitewater,Trent Grunewald,Bench — rotation,1,3,17.8,3,0,0,3,started 2+ of the last 3 game(s),23.7,5.0,,Stationary Shooter,Synergy play types (low sample),Low Activity,play-by-play only
+Alma Scots,UWW,UW-Whitewater,Brock Marino,Bench — rotation,1,2,15.2,2,0,0,3,started 2+ of the last 3 game(s),14.2,7.0,,Post Scorer,Synergy play types (low sample),Mobile Big,play-by-play only
+Alma Scots,UWW,UW-Whitewater,Luke Paddock,Bench — limited minutes,2,2,1.6,1,0,0,3,started 2+ of the last 3 game(s),1.9,10.0,,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only

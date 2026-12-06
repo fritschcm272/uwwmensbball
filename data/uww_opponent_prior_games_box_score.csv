@@ -1,89 +1,179 @@
 opponent,game_date,team,player,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,AST,STL,BLK,TO,PF,REB,FG%,3P%,FT%,MIN,started
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Aden Daugherty,0,0,1,0,0,0,0,1,1,1,0,0,1,1,2,0.0,,,11.0,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Brevon Burns,5,2,7,1,3,0,0,2,4,1,2,1,0,4,6,28.6,33.3,,19.9,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Bryce Williams,25,11,22,3,9,0,0,2,6,6,1,0,2,2,8,50.0,33.3,,35.3,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Cole Duncan,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,,,,2.2,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Jacob Scruggs,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,7.7,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Nolan Swan,3,1,8,1,8,0,0,0,3,3,1,0,3,3,3,12.5,12.5,,24.8,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Patrick Hardimon,4,2,4,0,0,0,1,1,2,0,2,0,1,5,3,50.0,,0.0,16.9,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Randy Smith,10,5,9,0,3,0,0,0,1,1,1,1,1,3,1,55.6,0.0,,28.1,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Rob Davidson,20,7,11,1,3,5,7,3,6,2,0,0,5,3,9,63.6,33.3,71.4,31.5,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Will Jamison,8,3,5,2,4,0,0,0,1,0,0,0,2,0,1,60.0,50.0,,19.7,False
-Anderson (IN) Ravens,2026-11-07,Anderson (IN) Ravens,Worthy Ebiringa,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.1,False
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Alex Genuise,9,3,8,1,4,2,2,1,0,1,0,0,1,0,1,37.5,25.0,100.0,27.4,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Conner Schipper,25,9,14,3,4,4,4,1,8,1,0,2,2,4,9,64.3,75.0,100.0,35.0,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Kayden Neiderquill,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,,2.8,False
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Levi Stambaugh,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0.0,0.0,,2.9,False
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Mike Okello,4,2,2,0,0,0,0,0,4,0,1,1,2,2,4,100.0,,,11.5,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Nathan Richardson,16,5,12,1,3,5,6,2,3,5,5,0,0,1,5,41.7,33.3,83.3,35.6,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Porter Kretschman,16,7,13,0,0,2,4,7,6,2,2,0,1,1,13,53.8,,50.0,30.1,True
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sam Howard,7,1,7,1,5,4,8,0,1,1,0,0,1,0,1,14.3,20.0,50.0,19.8,False
-Anderson (IN) Ravens,2026-11-07,Olivet Comets,Sean Shenker,10,2,6,2,4,4,4,0,0,2,2,0,1,0,0,33.3,50.0,100.0,31.6,True
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Alec Platipodis,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,,,,2.4,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,David Streitmatter,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0.0,0.0,,6.0,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Dylan Beverly,4,1,7,0,2,2,2,1,1,1,1,0,0,0,2,14.3,0.0,100.0,26.8,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Eli Zahm,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Isaac Richardson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Jace Birney,2,0,4,0,0,2,2,1,0,0,0,0,0,0,1,0.0,,100.0,5.8,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Justin Harrington,12,4,13,3,8,1,2,1,2,2,1,0,0,2,3,30.8,37.5,50.0,28.1,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Kaden Temple,0,0,1,0,0,0,2,0,1,0,0,0,0,0,1,0.0,,0.0,6.6,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,LeBron Bennie-Powell,11,4,11,0,5,3,4,2,5,2,1,1,3,2,7,36.4,0.0,75.0,24.3,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Ledger Gelfius,0,0,3,0,1,0,0,1,1,0,0,0,2,0,2,0.0,0.0,,1.8,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Parker Doolin,5,1,4,0,1,3,4,0,0,0,1,0,0,1,0,25.0,0.0,75.0,10.1,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Rohan Pearson,16,6,16,1,6,3,4,2,2,1,4,0,2,3,4,37.5,16.7,75.0,29.3,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Terrence Nord,3,1,2,1,1,0,0,1,1,1,0,0,0,2,2,50.0,100.0,,6.5,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Tommy Williams Jr.,10,4,7,2,3,0,0,4,0,1,1,0,1,3,4,57.1,66.7,,24.0,False
-Franklin Grizzlies,2026-11-06,Franklin Grizzlies,Zaryen Moore,7,3,10,1,5,0,0,1,5,4,2,0,0,2,6,30.0,20.0,,23.9,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Alex Genuise,3,1,3,1,3,0,0,1,4,2,1,1,2,0,5,33.3,33.3,,21.5,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Brendan Ray,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.8,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Caleb Betz,0,0,0,0,0,0,0,0,1,0,0,1,0,1,1,,,,1.8,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Conner Schipper,19,7,13,2,3,3,4,1,8,4,2,4,3,1,9,53.8,66.7,75.0,30.9,True
-Franklin Grizzlies,2026-11-06,Olivet Comets,Jamahr Motley,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,1.8,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Kayden Neiderquill,0,0,1,0,0,0,0,1,1,0,0,0,0,0,2,0.0,,,7.8,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Levi Stambaugh,0,0,2,0,1,0,0,0,0,1,0,0,1,0,0,0.0,0.0,,5.1,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Mike Okello,4,2,3,0,0,0,0,0,7,5,0,0,2,4,7,66.7,,,23.7,True
-Franklin Grizzlies,2026-11-06,Olivet Comets,Nathan Richardson,24,8,12,5,8,3,4,1,2,5,1,2,1,0,3,66.7,62.5,75.0,30.8,True
-Franklin Grizzlies,2026-11-06,Olivet Comets,Porter Kretschman,13,4,6,0,0,5,6,2,8,2,0,0,2,4,10,66.7,,83.3,20.4,True
-Franklin Grizzlies,2026-11-06,Olivet Comets,Sam Howard,16,8,11,0,3,0,0,0,0,0,1,2,4,1,0,72.7,0.0,,28.2,False
-Franklin Grizzlies,2026-11-06,Olivet Comets,Sean Shenker,6,3,8,0,5,0,0,0,1,3,0,0,3,4,1,37.5,0.0,,23.4,True
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Alec Belter,0,0,3,0,3,0,0,1,0,0,0,0,2,0,1,0.0,0.0,,5.5,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Andrew Messenger,12,5,12,2,6,0,0,0,3,2,3,0,1,0,3,41.7,33.3,,21.2,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Asher Fleming,13,4,14,0,3,5,6,2,4,2,0,0,1,1,6,28.6,0.0,83.3,34.1,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Chris Bryant,13,4,6,0,0,5,7,2,2,0,1,0,1,5,4,66.7,,71.4,14.1,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Gavin Davis,0,0,2,0,1,0,0,1,0,1,0,0,0,0,1,0.0,0.0,,8.8,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Jabari Parker,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,2.9,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Jared Cox,5,2,4,0,1,1,2,1,1,0,2,1,0,3,2,50.0,0.0,50.0,12.8,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Myles Amason,24,8,15,0,3,8,10,3,2,1,0,0,0,5,5,53.3,0.0,80.0,32.4,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Silas Davis,7,3,11,1,5,0,0,1,5,2,0,0,2,2,6,27.3,20.0,,37.0,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Theo Ohnell,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,2.0,False
-Hardin-Simmons Cowboys,2026-11-28,Hardin-Simmons Cowboys,Tyler Williams,0,0,5,0,1,0,0,3,2,1,0,1,2,4,5,0.0,0.0,,23.2,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Alex Genuise,12,5,10,2,4,0,0,2,4,3,0,0,0,4,6,50.0,50.0,,21.4,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Conner Schipper,15,5,10,2,3,3,4,0,7,1,0,2,1,4,7,50.0,66.7,75.0,23.5,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Lee Hardy,6,2,4,0,0,2,4,1,5,2,0,0,2,2,6,50.0,,50.0,20.8,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Mike Okello,6,2,4,0,0,2,4,1,2,0,0,0,0,2,3,50.0,,50.0,10.3,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Nathan Richardson,16,5,9,1,1,5,6,1,3,3,2,1,3,0,4,55.6,100.0,83.3,35.3,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Porter Kretschman,8,3,5,0,0,2,3,3,8,1,2,0,2,4,11,60.0,,66.7,22.7,True
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sam Howard,11,4,9,0,2,3,4,0,1,4,1,1,2,2,1,44.4,0.0,75.0,26.2,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,Sean Shenker,15,6,9,1,3,2,5,0,0,3,1,1,2,0,0,66.7,33.3,40.0,33.9,True
-Transylvania Pioneers,2026-11-15,Olivet Comets,Alex Genuise,2,1,5,0,2,0,0,0,2,0,2,0,0,2,2,20.0,0.0,,16.0,False
-Transylvania Pioneers,2026-11-15,Olivet Comets,Conner Schipper,7,3,9,1,2,0,0,1,3,2,2,1,3,4,4,33.3,50.0,,25.7,True
-Transylvania Pioneers,2026-11-15,Olivet Comets,Lee Hardy,10,4,5,0,1,2,4,0,1,0,0,2,2,2,1,80.0,0.0,50.0,20.8,False
-Transylvania Pioneers,2026-11-15,Olivet Comets,Mike Okello,9,4,6,1,1,0,0,1,4,3,1,0,3,4,5,66.7,100.0,,27.5,True
-Transylvania Pioneers,2026-11-15,Olivet Comets,Nathan Richardson,10,3,9,0,4,4,4,2,3,2,2,0,0,0,5,33.3,0.0,100.0,34.2,True
-Transylvania Pioneers,2026-11-15,Olivet Comets,Porter Kretschman,6,3,4,0,0,0,0,1,5,1,2,0,2,0,6,75.0,,,28.9,True
-Transylvania Pioneers,2026-11-15,Olivet Comets,Sam Howard,11,5,13,1,3,0,0,1,1,3,1,0,4,4,2,38.5,33.3,,24.6,False
-Transylvania Pioneers,2026-11-15,Olivet Comets,Sean Shenker,7,3,9,1,3,0,0,0,0,0,2,0,2,2,0,33.3,33.3,,20.5,True
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Brandon Rowe,0,0,0,0,0,0,0,1,1,0,0,0,0,0,2,,,,14.2,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Cameron Bischoff,3,1,4,1,3,0,0,0,3,2,0,1,0,3,3,25.0,33.3,,14.9,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Cayden Lancaster,4,1,2,0,0,2,2,2,3,0,0,0,3,1,5,50.0,,100.0,10.8,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Colby Wilburn,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.8,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Drew Marshall,13,4,11,2,5,3,7,1,2,2,3,1,5,3,3,36.4,40.0,42.9,26.0,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Hunter Barr,14,5,12,0,1,4,8,4,8,0,0,1,5,0,12,41.7,0.0,50.0,31.9,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Ian Reesor,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,0.7,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,J.C. Walbert,2,0,3,0,1,2,2,1,0,1,0,0,0,0,1,0.0,0.0,100.0,7.6,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Jaxon Smith,6,2,2,2,2,0,0,2,0,2,1,0,1,0,2,100.0,100.0,,24.2,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Luke Idlett,19,5,10,5,10,4,4,1,1,3,1,1,1,0,2,50.0,50.0,100.0,31.7,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Nate Coen,7,3,5,0,0,1,2,1,3,3,0,0,0,2,4,60.0,,50.0,21.8,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,Sam Stone,3,1,3,0,0,1,2,1,1,1,1,0,2,1,2,33.3,,50.0,12.6,False
-Hardin-Simmons Cowboys,2026-11-28,Olivet Comets,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-Transylvania Pioneers,2026-11-15,Transylvania Pioneers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Adam Dugener,26,9,14,6,7,2,4,1,2,1,2,0,3,4,3,64.3,85.7,50.0,34.3,True
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Dalton Dudas,12,4,8,0,0,4,6,1,2,0,0,1,1,1,3,50.0,,66.7,17.6,False
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Derian Williams,2,1,4,0,2,0,0,0,2,0,0,0,1,0,2,25.0,0.0,,6.8,False
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Donovan Collins,2,0,1,0,1,2,2,1,1,1,2,0,3,1,2,0.0,0.0,100.0,17.8,True
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Elijah Sykes,11,4,11,1,6,2,4,0,3,1,2,0,1,0,3,36.4,16.7,50.0,23.4,False
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Geo Cannon,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,,0.2,False
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Jaxon Jurmu,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,,,,4.6,False
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Joshua Oziwele,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.0,False
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Joss Bradley,21,6,12,0,2,9,12,1,6,6,2,0,1,1,7,50.0,0.0,75.0,32.5,True
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Logan St. Martin,4,2,6,0,0,0,2,2,5,0,1,0,0,4,7,33.3,,0.0,28.9,True
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Luciano Guerrazzi,4,2,3,0,0,0,0,2,2,0,1,0,1,5,4,66.7,,,16.1,True
+Concordia Chicago Cougars,2026-11-14,Alma Scots,Preston Malpass,0,0,4,0,1,0,0,2,4,2,1,0,3,1,6,0.0,0.0,,13.2,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,AJ Willard,13,4,6,3,5,2,3,0,0,2,3,0,0,2,0,66.7,60.0,66.7,31.4,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Aaron Brown,11,4,10,2,4,1,4,3,5,0,0,1,0,4,8,40.0,50.0,25.0,19.8,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Adonys Christo,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,,2.5,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Cameron Chandler,0,0,1,0,0,0,0,0,0,0,0,1,1,2,0,0.0,,,4.9,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Carson Brownfield,10,3,8,0,1,4,4,2,4,5,2,0,6,0,6,37.5,0.0,100.0,25.5,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Carson Knoll,3,1,1,1,1,0,0,1,0,1,0,0,0,0,1,100.0,100.0,,6.4,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Honore Yangoua,1,0,1,0,0,1,2,1,3,2,0,0,2,0,4,0.0,,50.0,9.1,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Jacob Robinson,22,8,12,3,4,3,4,1,3,6,2,0,0,2,4,66.7,75.0,75.0,33.1,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Knyle Lundy,4,1,8,1,4,1,4,0,0,2,0,0,2,2,0,12.5,25.0,25.0,15.8,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Matthew Guthrie,21,8,11,0,0,5,8,2,11,5,2,0,2,3,13,72.7,,62.5,25.7,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Ryker Johnson,6,1,3,0,1,4,4,1,4,2,3,2,1,3,5,33.3,0.0,100.0,18.4,False
+Concordia Chicago Cougars,2026-11-14,Concordia Chicago Cougars,Rylan Jean-Baptiste,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,3.1,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Adam Dugener,10,4,6,2,4,0,0,0,0,1,1,0,2,1,0,66.7,50.0,,23.5,True
+Dominican (IL) Stars,2026-11-13,Alma Scots,Carlos Williams,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,1.6,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Dalton Dudas,6,3,4,0,0,0,2,1,1,0,0,1,2,5,2,75.0,,0.0,11.8,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Derian Williams,2,1,5,0,0,0,0,0,1,1,1,0,2,2,1,20.0,,,11.9,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Donovan Collins,6,2,5,2,5,0,0,0,0,0,0,0,0,0,0,40.0,40.0,,18.8,True
+Dominican (IL) Stars,2026-11-13,Alma Scots,Elijah Sykes,12,4,7,2,4,2,2,0,0,5,2,0,1,1,0,57.1,50.0,100.0,19.2,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Geo Cannon,4,2,2,0,0,0,0,1,2,2,0,0,0,0,3,100.0,,,3.1,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Jaxon Jurmu,3,1,1,1,1,0,0,0,0,0,1,0,0,1,0,100.0,100.0,,5.9,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Jayden Hanson,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0.0,,1.7,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Jody Jackson,0,0,1,0,1,0,0,0,0,1,0,0,0,1,0,0.0,0.0,,1.7,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Joshua Oziwele,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,,,,3.1,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Joss Bradley,11,4,7,0,1,3,4,0,4,6,4,0,3,1,4,57.1,0.0,75.0,28.6,True
+Dominican (IL) Stars,2026-11-13,Alma Scots,Liam Adams,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,,1.6,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Logan St. Martin,8,4,8,0,0,0,0,3,5,2,0,0,0,3,8,50.0,,,17.5,True
+Dominican (IL) Stars,2026-11-13,Alma Scots,Luciano Guerrazzi,18,9,11,0,1,0,0,3,12,2,0,2,3,0,15,81.8,0.0,,29.4,True
+Dominican (IL) Stars,2026-11-13,Alma Scots,Michael Lindquist,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.7,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Preston Malpass,2,1,3,0,0,0,0,0,4,0,0,0,1,2,4,33.3,,,11.7,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Ryan Mossburg,3,1,1,1,1,0,0,0,0,0,0,0,0,0,0,100.0,100.0,,1.7,False
+Dominican (IL) Stars,2026-11-13,Alma Scots,Tyler Pangborn,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.7,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Aidin Custovic,11,4,7,1,2,2,2,4,1,0,1,0,2,1,5,57.1,50.0,100.0,17.7,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Blaise Brown,1,0,5,0,1,1,2,1,1,1,1,0,3,1,2,0.0,0.0,50.0,11.9,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Braydon Murphy,13,4,7,0,0,5,7,1,8,0,0,1,1,2,9,57.1,,71.4,23.7,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Dean O'Brien,0,0,0,0,0,0,0,2,0,0,0,0,0,1,2,,,,6.6,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Frank Paszkowski,4,2,8,0,5,0,0,0,1,2,1,0,1,0,1,25.0,0.0,,24.6,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Gabe Mobley,0,0,1,0,0,0,0,0,2,0,0,0,1,1,2,0.0,,,5.6,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Ismael Ndiaye,0,0,3,0,2,0,0,0,0,2,0,0,1,0,0,0.0,0.0,,25.1,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,James Clay,2,1,3,0,2,0,1,1,0,0,1,0,3,0,1,33.3,0.0,0.0,6.7,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Jeremiah Carter,4,1,1,0,0,2,4,1,1,2,0,0,0,0,2,100.0,,50.0,5.6,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Joseph Jones,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.8,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Kaden Dawson,7,3,5,0,2,1,2,1,0,1,2,0,0,2,1,60.0,0.0,50.0,13.6,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Luke Nelson,7,3,6,1,3,0,0,0,4,1,0,0,2,0,4,50.0,33.3,,12.1,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Marshaun Russell,1,0,2,0,0,1,2,0,0,0,0,0,0,0,0,0.0,,50.0,5.6,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Max Justic,2,0,5,0,3,2,2,0,1,3,2,0,1,0,1,0.0,0.0,100.0,23.4,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,Mike Massey,6,2,5,1,2,1,2,1,0,0,0,0,0,2,1,40.0,50.0,50.0,12.3,False
+Earlham Quakers,2026-11-22,Alma Scots,Adam Dugener,8,2,10,2,5,2,2,0,4,3,2,1,2,3,4,20.0,40.0,100.0,29.2,True
+Earlham Quakers,2026-11-22,Alma Scots,Dalton Dudas,2,1,3,0,0,0,2,0,2,0,0,3,2,1,2,33.3,,0.0,19.4,True
+Earlham Quakers,2026-11-22,Alma Scots,Derian Williams,0,0,2,0,1,0,0,1,1,1,0,0,0,1,2,0.0,0.0,,10.9,False
+Earlham Quakers,2026-11-22,Alma Scots,Donovan Collins,13,4,9,3,8,2,4,1,4,2,0,0,0,3,5,44.4,37.5,50.0,32.7,True
+Earlham Quakers,2026-11-22,Alma Scots,Geo Cannon,2,1,2,0,1,0,0,0,0,0,1,0,0,1,0,50.0,0.0,,7.6,False
+Earlham Quakers,2026-11-22,Alma Scots,Jaxon Jurmu,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,2.5,False
+Earlham Quakers,2026-11-22,Alma Scots,Joss Bradley,18,7,11,2,4,2,4,3,6,3,4,2,4,2,9,63.6,50.0,50.0,31.1,True
+Earlham Quakers,2026-11-22,Alma Scots,Luciano Guerrazzi,14,6,10,0,0,2,4,2,4,1,0,0,1,2,6,60.0,,50.0,32.7,True
+Earlham Quakers,2026-11-22,Alma Scots,Preston Malpass,0,0,1,0,0,0,0,0,1,0,0,1,0,1,1,0.0,,,4.4,False
+Earlham Quakers,2026-11-22,Alma Scots,Raine Rodich,12,6,12,0,2,0,1,3,4,0,0,0,1,2,7,50.0,0.0,0.0,25.4,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Andrew Shipman,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,4.3,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Caden Deneve,0,0,2,0,0,0,0,1,4,0,0,0,0,2,5,0.0,,,8.4,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Chase Newton,4,2,5,0,2,0,0,1,0,0,1,0,2,5,1,40.0,0.0,,21.4,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Connor Smith,13,4,12,2,6,3,3,2,7,4,0,0,1,2,9,33.3,33.3,100.0,31.2,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Dylan Bena,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0.0,0.0,,4.7,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Jake Kolbay,11,4,9,3,8,0,0,0,2,0,1,1,0,1,2,44.4,37.5,,31.0,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Keegan Ladines,16,5,7,1,1,5,7,0,2,5,1,0,6,0,2,71.4,100.0,71.4,29.0,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Lijah Whitaker,2,1,4,0,1,0,0,0,4,1,0,3,1,2,4,25.0,0.0,,30.1,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Manny Smith,0,0,2,0,2,0,0,0,2,0,1,1,0,1,2,0.0,0.0,,4.9,False
+Earlham Quakers,2026-11-22,Earlham Quakers,Raphael Ayia,22,8,15,1,1,5,11,5,4,0,3,0,1,3,9,53.3,100.0,45.5,30.8,False
+Heidelberg Student Princes,2026-11-09,Alma Scots,Adam Dugener,41,14,26,7,15,6,7,0,5,0,0,0,0,1,5,53.8,46.7,85.7,28.0,False
+Heidelberg Student Princes,2026-11-09,Alma Scots,Dalton Dudas,4,2,3,0,0,0,1,0,2,0,0,0,0,3,2,66.7,,0.0,9.8,False
+Heidelberg Student Princes,2026-11-09,Alma Scots,Derian Williams,2,1,5,0,3,0,0,0,1,0,0,0,1,2,1,20.0,0.0,,11.7,True
+Heidelberg Student Princes,2026-11-09,Alma Scots,Donovan Collins,12,4,14,3,11,1,2,1,3,1,3,0,1,2,4,28.6,27.3,50.0,31.1,True
+Heidelberg Student Princes,2026-11-09,Alma Scots,Elijah Sykes,9,2,6,1,5,4,4,0,0,0,0,0,0,3,0,33.3,20.0,100.0,12.3,False
+Heidelberg Student Princes,2026-11-09,Alma Scots,Geo Cannon,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,0.3,False
+Heidelberg Student Princes,2026-11-09,Alma Scots,Jaxon Jurmu,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,,,,10.4,False
+Heidelberg Student Princes,2026-11-09,Alma Scots,Joss Bradley,2,1,8,0,3,0,0,1,3,3,1,1,2,4,4,12.5,0.0,,26.1,True
+Heidelberg Student Princes,2026-11-09,Alma Scots,Logan St. Martin,0,0,0,0,0,0,0,1,5,0,0,0,0,5,6,,,,19.5,True
+Heidelberg Student Princes,2026-11-09,Alma Scots,Luciano Guerrazzi,1,0,3,0,1,1,3,2,9,2,1,0,2,3,11,0.0,0.0,33.3,31.0,True
+Heidelberg Student Princes,2026-11-09,Alma Scots,Preston Malpass,0,0,2,0,2,0,0,0,2,2,0,3,1,2,2,0.0,0.0,,18.3,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Christopher Tackett,2,1,3,0,1,0,2,2,5,0,0,1,0,4,7,33.3,0.0,0.0,27.8,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Connor Flood,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,,,,1.9,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Dennis Pettis Jr.,5,1,9,0,4,3,4,2,2,3,1,0,3,3,4,11.1,0.0,75.0,18.4,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Deven Fielden,5,1,6,1,4,2,2,2,1,2,1,0,1,1,3,16.7,25.0,100.0,18.5,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Jackson Beasley,5,2,5,1,4,0,0,0,4,0,0,0,0,1,4,40.0,25.0,,16.6,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Jarveil Gainey,13,3,13,1,6,6,8,0,9,0,1,2,1,3,9,23.1,16.7,75.0,30.2,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,LyDell Sewell,5,1,5,1,1,2,2,0,2,1,0,0,0,0,2,20.0,100.0,100.0,13.7,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Markell Johnson-Nichols,22,5,7,0,1,12,15,1,1,2,1,0,3,1,2,71.4,0.0,80.0,34.1,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Rayshawn Hubbard,15,3,4,2,2,7,12,4,7,0,1,0,1,1,11,75.0,100.0,58.3,26.2,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Ryan Routson,0,0,2,0,2,0,0,0,0,1,1,0,0,1,0,0.0,0.0,,6.7,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,Xzander Ream,0,0,2,0,1,0,0,1,1,0,0,0,0,0,2,0.0,0.0,,4.4,False
+Manchester Spartans,2026-11-18,Alma Scots,Adam Dugener,25,9,13,3,6,4,6,2,5,4,0,0,1,1,7,69.2,50.0,66.7,30.8,True
+Manchester Spartans,2026-11-18,Alma Scots,Carlos Williams,0,0,1,0,1,0,1,0,1,0,0,0,0,0,1,0.0,0.0,0.0,1.0,False
+Manchester Spartans,2026-11-18,Alma Scots,Dalton Dudas,4,1,3,0,0,2,3,1,1,0,0,1,2,2,2,33.3,,66.7,14.1,True
+Manchester Spartans,2026-11-18,Alma Scots,Derian Williams,2,1,2,0,0,0,0,0,0,3,0,1,1,0,0,50.0,,,10.2,False
+Manchester Spartans,2026-11-18,Alma Scots,Donovan Collins,8,3,6,2,5,0,0,0,0,1,2,0,0,0,0,50.0,40.0,,23.8,True
+Manchester Spartans,2026-11-18,Alma Scots,Elijah Sykes,4,2,7,0,2,0,0,0,1,1,0,0,4,3,1,28.6,0.0,,15.6,False
+Manchester Spartans,2026-11-18,Alma Scots,Geo Cannon,1,0,2,0,1,1,2,0,0,0,0,0,0,0,0,0.0,0.0,50.0,4.5,False
+Manchester Spartans,2026-11-18,Alma Scots,Jaxon Jurmu,0,0,1,0,1,0,0,0,3,1,0,0,0,0,3,0.0,0.0,,8.0,False
+Manchester Spartans,2026-11-18,Alma Scots,Jody Jackson,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,,,,1.0,False
+Manchester Spartans,2026-11-18,Alma Scots,Joshua Oziwele,2,1,2,0,0,0,0,0,0,0,0,0,0,1,0,50.0,,,4.5,False
+Manchester Spartans,2026-11-18,Alma Scots,Joss Bradley,9,4,5,1,2,0,1,2,7,3,1,0,1,4,9,80.0,50.0,0.0,33.0,True
+Manchester Spartans,2026-11-18,Alma Scots,Luciano Guerrazzi,19,9,18,0,0,1,4,3,5,0,0,1,2,2,8,50.0,,25.0,30.4,True
+Manchester Spartans,2026-11-18,Alma Scots,Preston Malpass,2,1,1,0,0,0,0,0,0,0,0,0,0,2,0,100.0,,,3.0,False
+Manchester Spartans,2026-11-18,Alma Scots,Raine Rodich,6,3,5,0,0,0,0,2,2,1,0,0,0,1,4,60.0,,,17.6,False
+Manchester Spartans,2026-11-18,Alma Scots,Ryan Mossburg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.0,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Caden Rice,1,0,0,0,0,1,2,0,0,0,1,0,2,3,0,,,50.0,5.3,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Chris Hardy,15,5,12,0,2,5,5,3,1,0,1,0,5,2,4,41.7,0.0,100.0,21.0,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Ethan Young,3,1,1,1,1,0,0,0,2,0,0,0,0,0,2,100.0,100.0,,4.7,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Ladarius Wallace,2,1,4,0,2,0,0,2,3,2,0,0,0,1,5,25.0,0.0,,31.5,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Mike Fountain,1,0,2,0,2,1,2,1,1,1,1,0,1,2,2,0.0,0.0,50.0,15.6,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Nate Luce,0,0,1,0,1,0,0,0,2,1,0,0,1,1,2,0.0,0.0,,8.2,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Noah Enyeart,24,11,23,1,2,1,5,7,5,2,1,1,4,4,12,47.8,50.0,20.0,36.1,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Silas Smith,5,2,8,1,7,0,1,0,2,0,1,1,0,0,2,25.0,14.3,0.0,22.1,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Talan Boehler,13,4,11,3,9,2,2,2,8,0,3,0,0,3,10,36.4,33.3,100.0,36.8,False
+Manchester Spartans,2026-11-18,Manchester Spartans,Wyatt Weaver,6,2,7,0,0,2,2,4,0,0,0,0,1,2,4,28.6,,100.0,17.4,False
+Rockford Regents,2026-11-21,Alma Scots,Adam Dugener,17,4,12,3,7,6,6,2,1,3,0,0,0,3,3,33.3,42.9,100.0,25.1,True
+Rockford Regents,2026-11-21,Alma Scots,Carlos Williams,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,1.4,False
+Rockford Regents,2026-11-21,Alma Scots,Dalton Dudas,14,6,11,0,0,2,4,3,1,2,0,0,0,1,4,54.5,,50.0,22.2,True
+Rockford Regents,2026-11-21,Alma Scots,Darrion Sardo,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,0.8,False
+Rockford Regents,2026-11-21,Alma Scots,Derian Williams,7,3,6,1,3,0,0,0,3,0,0,0,0,0,3,50.0,33.3,,17.0,False
+Rockford Regents,2026-11-21,Alma Scots,Donovan Collins,5,2,5,1,4,0,0,1,5,0,2,1,1,2,6,40.0,25.0,,22.9,True
+Rockford Regents,2026-11-21,Alma Scots,Geo Cannon,0,0,1,0,0,0,0,0,1,1,0,0,1,2,1,0.0,,,7.3,False
+Rockford Regents,2026-11-21,Alma Scots,Isaac Oyet,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.8,False
+Rockford Regents,2026-11-21,Alma Scots,Jaxon Jurmu,2,1,7,0,2,0,0,0,1,0,0,0,0,0,1,14.3,0.0,,7.6,False
+Rockford Regents,2026-11-21,Alma Scots,Jody Jackson,6,2,2,2,2,0,0,0,0,0,0,0,0,1,0,100.0,100.0,,2.2,False
+Rockford Regents,2026-11-21,Alma Scots,Joshua Oziwele,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,,,,1.8,False
+Rockford Regents,2026-11-21,Alma Scots,Joss Bradley,17,6,13,1,4,4,4,3,5,5,1,0,2,2,8,46.2,25.0,100.0,31.4,True
+Rockford Regents,2026-11-21,Alma Scots,Korbin Heitzman,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,0.8,False
+Rockford Regents,2026-11-21,Alma Scots,Luciano Guerrazzi,18,9,15,0,0,0,0,7,6,2,0,2,0,0,13,60.0,,,27.5,True
+Rockford Regents,2026-11-21,Alma Scots,Parker Sundman,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,,,,2.2,False
+Rockford Regents,2026-11-21,Alma Scots,Preston Malpass,4,1,2,0,0,2,2,3,0,0,0,0,0,1,3,50.0,,100.0,4.7,False
+Rockford Regents,2026-11-21,Alma Scots,Raine Rodich,15,7,8,0,0,1,2,2,1,2,0,0,0,1,3,87.5,,50.0,21.6,False
+Rockford Regents,2026-11-21,Alma Scots,Ryan Mossburg,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.4,False
+Rockford Regents,2026-11-21,Rockford Regents,Cam Vine,9,4,7,1,1,0,2,1,1,0,0,0,1,3,2,57.1,100.0,0.0,21.0,False
+Rockford Regents,2026-11-21,Rockford Regents,Da'Qwon Hargrove,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,,,,1.2,False
+Rockford Regents,2026-11-21,Rockford Regents,Genesis English,0,0,3,0,0,0,0,1,2,1,0,0,1,2,3,0.0,,,13.7,False
+Rockford Regents,2026-11-21,Rockford Regents,Harrison Long,3,1,5,0,3,1,2,0,2,1,0,0,1,0,2,20.0,0.0,50.0,19.1,False
+Rockford Regents,2026-11-21,Rockford Regents,Isaac Cambero,0,0,0,0,0,0,0,1,1,0,1,0,0,0,2,,,,0.8,False
+Rockford Regents,2026-11-21,Rockford Regents,Jahki Gray,11,3,10,1,7,4,4,0,3,2,1,0,3,3,3,30.0,14.3,100.0,25.4,False
+Rockford Regents,2026-11-21,Rockford Regents,Nick Vuckovic,26,11,18,2,6,2,2,2,2,2,1,1,0,0,4,61.1,33.3,100.0,35.4,False
+Rockford Regents,2026-11-21,Rockford Regents,Robert Hutson,9,2,8,2,4,3,4,2,1,1,0,0,0,1,3,25.0,50.0,75.0,23.3,False
+Rockford Regents,2026-11-21,Rockford Regents,Sebastian Hill,13,6,11,1,5,0,0,0,3,2,1,0,0,1,3,54.5,20.0,,29.6,False
+Rockford Regents,2026-11-21,Rockford Regents,Tank Grady,5,2,4,1,3,0,0,0,0,1,0,1,0,2,0,50.0,33.3,,9.8,False
+Rockford Regents,2026-11-21,Rockford Regents,Tre Miller,6,2,5,0,1,2,2,1,1,3,1,0,2,1,2,40.0,0.0,100.0,19.1,False
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Adam Dugener,19,4,9,3,8,8,10,0,5,0,0,0,4,4,5,44.4,37.5,80.0,27.9,True
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Dalton Dudas,0,0,2,0,0,0,0,2,2,1,0,0,3,3,4,0.0,,,14.5,True
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Derian Williams,0,0,3,0,1,0,0,0,0,0,0,0,1,0,0,0.0,0.0,,3.2,False
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Donovan Collins,3,1,4,1,3,0,0,1,2,3,1,0,1,0,3,25.0,33.3,,24.3,True
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Elijah Sykes,10,3,10,2,7,2,3,0,2,2,3,0,1,1,2,30.0,28.6,66.7,20.5,False
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Geo Cannon,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.0,False
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Joshua Oziwele,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.0,False
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Joss Bradley,10,4,10,1,3,1,2,5,8,4,0,1,3,3,13,40.0,33.3,50.0,37.5,True
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Logan St. Martin,2,1,2,0,1,0,0,2,1,0,0,0,0,2,3,50.0,0.0,,20.6,False
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Luciano Guerrazzi,10,3,10,1,1,3,6,3,11,1,0,0,3,2,14,30.0,100.0,50.0,33.0,True
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Preston Malpass,5,1,4,1,2,2,2,0,1,0,0,1,0,2,1,25.0,50.0,100.0,9.9,False
+Wisconsin Lutheran Warriors,2026-11-24,Alma Scots,Raine Rodich,4,1,2,0,0,2,2,1,0,0,1,0,2,0,1,50.0,,100.0,6.0,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Andrew Rocksvold,11,4,13,0,7,3,4,2,7,1,1,1,0,3,9,30.8,0.0,75.0,35.5,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Bryce Appel,18,7,17,2,5,2,3,2,10,0,1,2,4,4,12,41.2,40.0,66.7,32.1,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Cade Kohnen,14,5,9,1,3,3,4,1,1,1,2,0,0,3,2,55.6,33.3,75.0,14.3,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Danny Staskunas,17,4,9,4,8,5,7,1,3,3,0,0,1,0,4,44.4,50.0,71.4,34.9,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Isaiah Mellock,4,2,7,0,2,0,0,0,1,4,2,1,0,1,1,28.6,0.0,,19.5,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Pierce Arenz,1,0,1,0,1,1,2,1,0,2,2,0,0,1,1,0.0,0.0,50.0,13.5,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Riley Mueller,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,,2.3,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Theo Traeder,4,1,3,1,3,1,3,0,0,1,1,0,0,1,0,33.3,33.3,33.3,12.2,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Trey Luehring,6,2,4,0,2,2,2,0,1,2,2,0,1,4,1,50.0,0.0,100.0,21.8,False
+Wisconsin Lutheran Warriors,2026-11-24,Wisconsin Lutheran Warriors,Trey Raabe,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,,,,11.4,False
+Dominican (IL) Stars,2026-11-13,Dominican (IL) Stars,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
+Heidelberg Student Princes,2026-11-09,Heidelberg Student Princes,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False

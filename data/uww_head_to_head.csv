@@ -1,1 +1,2 @@
-season,date,location,outcome,team_score,opponent_score,opponent_as_listed,game_url,source
+season,date,location,outcome,team_score,opponent_score,opponent_as_listed,game_url,source,margin,home_away,game_date,uww_leader,opp_leader
+2025-26,"Sat, Dec 20",Away,W,90,61,Alma Scots,https://fastscout.fastmodelsports.com/teams/YNoIeSV6SVujUWWWZIKOxw/games/NslPODcBQbWHO4wddwCXGA/boxscore?league=NCAAB-III&season=25,2025-26 schedule,29,Away,2025-12-20,,
