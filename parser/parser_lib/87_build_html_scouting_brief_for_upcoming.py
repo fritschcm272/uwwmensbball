@@ -7825,6 +7825,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     #             untagged" with a red arrow per game that opens those clips in the app's Film Tagging (?ftg=<batch>&ftc=<clips>),
     #             only for clips still in a Film Tagging batch.
     _FT_BATCH = {}
+    # CONFIRMED CHANGE (12/6, requested: "Is there an easy way to put those clips back into the app when they are flagged as something
+    # to fix in a scouting report?" -> "build the recommendation ... put in a print statement that says if I need to run the
+    # parser_models notebook"). Every clip an untagged flag counts that the coaches already SAVED (so it is in no Film Tagging
+    # batch) is written to uww_brief_retag.csv (game, clip, the missing field); the next parser_models run (55c, BRIEF_RETAG_AUTO)
+    # puts them into the game's "fix saved plays" batch with the saved answers filled in. The brief prints "!! Run parser_models"
+    # when there are any.
+    globals()["_SB_RETAG_ROWS"] = []     # reset every build (written at the end of the brief, another scope)
+    _SB_RETAG = globals()["_SB_RETAG_ROWS"]
 
     def _ft_batches():
         if not _FT_BATCH:
@@ -7850,10 +7858,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         by = {}
         bm = _ft_batches()
         for _, r in rows.iterrows():
-            b_ = bm.get(f"{str(r.get('game_date'))[:10]}|{r.get('game_code')}")
+            _gk = f"{str(r.get('game_date'))[:10]}|{r.get('game_code')}"
             cn = int(pd.to_numeric(r.get("clip_number"), errors="coerce") or -1)
-            if b_ and cn in b_[1]:
-                by.setdefault(b_[0], set()).add(cn)
+            _in = [(b_[0]) for g_, b_ in bm.items() if g_ != "_" and isinstance(b_, tuple) and g_ == _gk and cn in b_[1]]
+            if _in:
+                by.setdefault(_in[0], set()).add(cn)
+            elif str(r.get("decode_quality") or "") not in ("Untagged", "Needs review", "", "nan"):
+                _SB_RETAG.append({"opponent": str(short), "game_date": str(r.get("game_date"))[:10], "game_code": str(r.get("game_code")),
+                                  "clip_number": cn, "field": what})
         arrows = ""
         for slug, cns in by.items():
             href = app_href(page="analytics", atab="film", ftg=slug, ftc=",".join(str(c) for c in sorted(cns)))
@@ -14177,6 +14189,19 @@ else:
                                  "opponent": str(_sb_short),
                                  "text": _sb_notes_report})
     _sb_notes_df.to_csv(os.path.join(APP_DATA_DIR, "uww_brief_notes.csv"), index=False)
+    # (12/6) the fix list for parser_models -- written every run, so a clip tagged since stops coming back
+    try:
+        _rt = pd.DataFrame(globals().get("_SB_RETAG_ROWS") or [], columns=["opponent", "game_date", "game_code", "clip_number", "field"]).drop_duplicates()
+        _rt.to_csv(os.path.join(APP_DATA_DIR, "uww_brief_retag.csv"), index=False)
+        if len(_rt):
+            _rtn = _rt.drop_duplicates(["game_date", "game_code", "clip_number"])
+            print(f"  !! Run parser_models: {len(_rtn)} saved clip(s) the brief flags as untagged ("
+                  + ", ".join(f"{int(n)} {f}" for f, n in _rt["field"].value_counts().items())
+                  + ") go back into Film Tagging ('fix saved plays') on its next run -- uww_brief_retag.csv", flush=True)
+        else:
+            print("  Fix list: nothing the brief flags needs reopening (uww_brief_retag.csv is empty)", flush=True)
+    except Exception as _rte:
+        print(f"  (fix list not written: {type(_rte).__name__}: {_rte})", flush=True)
     print(f"  {len(_sb_notes_df)} methodology note(s) -> uww_brief_notes.csv (the brief links to these "
           f"instead of printing them).")
     if not str(globals().get("APP_BASE_URL") or os.environ.get("UWW_APP_URL") or "").strip():

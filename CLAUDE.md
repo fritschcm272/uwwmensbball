@@ -5054,3 +5054,15 @@ what previous teams did to Alma to defend their ball screens".
   the red Film Tagging arrow still only for clips in a batch; the tooltip says how many were saved without the field and how to
   reopen them. 55c REOPEN_PLAYS accepts "coverage-missing": every saved ball-screen / handoff play with no coverage in the upcoming
   opponent's games goes into the game's fix batch.
+
+## 2026-12-06 -- flagged clips go back into Film Tagging automatically (brief -> parser_models)
+Corey: "Is there an easy way to put those clips back into the app when they are flagged as something to fix in a scouting report?"
+-> build the fix-list version; "put in a print statement that says if I need to run the parser_models notebook".
+- 87 `_ktv_untag_flag` records every flagged clip the coaches already SAVED (in no batch, decode_quality not Untagged) in
+  globals()["_SB_RETAG_ROWS"] (reset each build); the end of the brief writes uww_brief_retag.csv (opponent, game_date, game_code,
+  clip_number, field = plays / actions / coverages) every run and prints "!! Run parser_models: N saved clip(s) ... go back into
+  Film Tagging" (or "Fix list: nothing ...").
+- 55c `_tag_reopen` (parser_models / parser_tagging): with BRIEF_RETAG_AUTO (True) each listed clip whose field is STILL blank joins
+  its game's "fix saved plays" batch (the REOPEN_PLAYS machinery; saved answers prefilled); prints "Fix saved plays: N clip(s) the
+  scouting brief flagged ..." (00 models quiet_show shows it). Once saved, the field is filled, the next brief drops it, and the
+  saved fix batch is removed as before. The next brief's red arrow points at the fix batch (?ftg=fix_...&ftc=...).

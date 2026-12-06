@@ -43,7 +43,8 @@ PARSER_MODES = {
         "quiet": True,
         # (+ the tracking scorecard and the jersey-vote test -- requested: compare the new tracking with the old)
         "quiet_show": r"!!|\[synergy-login\] Synergy emailed|\[export\]|\[court\]|\[starters\]|\[scorecard\]|jersey vote \(|Starters to validate|calibrat|STOP"
-                      r"|\[videos\] (\d+ new|pushing|push failed|\d+ of \d+|.*nothing to push)|\[clip cache\]|\[play review\] copied",
+                      r"|\[videos\] (\d+ new|pushing|push failed|\d+ of \d+|.*nothing to push)|\[clip cache\]|\[play review\] copied"
+                      r"|Fix saved plays",          # (12/6) the brief's fix list reopening clips shows as it happens
         # the one updating status line: each section's steps and progress (see _PmQuietBuf)
         "quiet_status": r"\[(tracking|court|play review|tag model[^\]]*|recognizer|jersey|outfit|reid|frame archive|frame capture|saves)\]|min left|so far|step \d|clip videos written|Frame capture"
                         r"|\[videos\]|\[clip cache\]|\[film tagging\]|Film Tagging:|\[play review\]|\[disk\]",

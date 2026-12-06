@@ -2228,6 +2228,35 @@ def _tag_reopen(pc, vocab, min_c):
             else:
                 print(f"  [fix saved plays] didn't understand {q!r} -- use \"action:split\", \"motion-no-action\", "
                       f"\"coverage-missing\" or \"<game> <clip #>\"", flush=True)
+    # CONFIRMED CHANGE (12/6, requested: put the clips a scouting brief flags as untagged back into the app). uww_brief_retag.csv
+    # (written by the brief, 87) lists saved clips with a field still blank -- "plays" (play call), "actions" (action), "coverages"
+    # (ball-screen coverage). Each one still blank is added to its game's fix batch; one tagged since is left alone.
+    # BRIEF_RETAG_AUTO = False turns it off.
+    if globals().get("BRIEF_RETAG_AUTO", True):
+        try:
+            _rp = os.path.join(_pr_app_dir(), "uww_brief_retag.csv")
+            _bl = pd.read_csv(_rp) if os.path.exists(_rp) else pd.DataFrame()
+            if not _bl.empty and {"game_date", "game_code", "clip_number", "field"} <= set(_bl.columns):
+                _opp = str(globals().get("upcoming_opponent_short") or "").strip()
+                if "opponent" in _bl.columns and _opp:
+                    _bl = _bl[_bl["opponent"].astype(str) == _opp]
+                _blank = lambda cols: tagged.reindex(columns=cols).fillna("").astype(str).apply(  # noqa: E731
+                    lambda r: not any(c.strip() and c.strip().lower() not in ("nan", "none", "--", "no play call") for c in r), axis=1)
+                _miss = {"plays": _blank(["play_call"]), "actions": _blank(["primary_action", "play_actions"]),
+                         "coverages": _blank(["coach_ball_screen_coverage", "coverage_faced", "defense_coverage", "coverage_played"])}
+                _gk = tagged["game_date"].astype(str).str[:10] + "|" + tagged["game_code"].astype(str) + "|" \
+                    + pd.to_numeric(tagged["clip_number"], errors="coerce").fillna(-1).astype(int).astype(str)
+                _bw = pd.Series(False, index=tagged.index)
+                for _f, _g in _bl.groupby("field"):
+                    _ks = set(_g["game_date"].astype(str).str[:10] + "|" + _g["game_code"].astype(str) + "|"
+                              + pd.to_numeric(_g["clip_number"], errors="coerce").fillna(-1).astype(int).astype(str))
+                    _bw |= _gk.isin(_ks) & _miss.get(str(_f), pd.Series(True, index=tagged.index))
+                if _bw.any():
+                    want |= _bw
+                    print(f"Fix saved plays: {int(_bw.sum())} clip(s) the scouting brief flagged as untagged go back into Film "
+                          f"Tagging (uww_brief_retag.csv; BRIEF_RETAG_AUTO = False turns it off)", flush=True)
+        except Exception as _bre:
+            print(f"  [fix saved plays] the brief's fix list was not read: {type(_bre).__name__}: {_bre}", flush=True)
     pick_all = tagged[want]
     keep = set()
     for (gd, gc), g in (pick_all.groupby(["game_date", "game_code"]) if not pick_all.empty else []):
