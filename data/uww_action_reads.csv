@@ -1,51 +1,49 @@
 side,scouted_opponent,offense_team,team,side_of_ball,role,player,action,read,uses,games,ppp,share_pct
-Banked,Olivet Comets,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Slip,2,2,0.7,67.0
-Banked,Olivet Comets,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Pop,1,1,0.0,33.0
-Banked,Olivet Comets,Alma Scots,Alma Scots,Offense,Screener,Dalton Dudas,Ball Screen,Slip,1,1,0.0,100.0
-UWW,Olivet Comets,UW-Whitewater,Carroll (WI) Pioneers,Defense,Off-ball defender,#23 Jimmy Tarjan,Flare,Through,1,1,0.0,100.0
-Banked,Olivet Comets,Earlham College Quakers,Earlham College Quakers,Offense,Screener,Raphael Anyia,Ball Screen,Pop,1,1,3.0,33.0
-Banked,Olivet Comets,Earlham College Quakers,Earlham College Quakers,Offense,Screener,Raphael Anyia,Ball Screen,Roll,1,1,0.0,33.0
-Banked,Olivet Comets,Earlham College Quakers,Earlham College Quakers,Offense,Screener,Raphael Anyia,Ball Screen,Slip,1,1,2.0,33.0
-UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#20 Andy Colvin,Ball Screen,Pop,1,1,0.0,100.0
-UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#21 Talen Pearson,Ball Screen,Pop,1,1,0.0,100.0
-UWW,Olivet Comets,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Pop,1,1,0.0,100.0
-Banked,Olivet Comets,Elmhurst University Bluejays,Elmhurst University Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Slip,1,1,3.0,100.0
-Opponent,Olivet Comets,Franklin Grizzlies,Franklin Grizzlies,Offense,Screener,#4 Justin Harrington,Ball Screen,Roll,1,1,2.0,100.0
-UWW,Olivet Comets,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gusties,Offense,Screener,#5 Obinna Izuora,Ball Screen,Slip,1,1,0.0,100.0
-Opponent,Olivet Comets,Hardin-Simmons Cowboys,Hardin-Simmons Cowboys,Offense,Screener,#2 Alec Belter,Ball Screen,Pop,1,1,0.0,100.0
-Opponent,Olivet Comets,Hardin-Simmons Cowboys,Hardin-Simmons Cowboys,Offense,Screener,#3 Asher Fleming,Ball Screen,Pop,2,1,0.0,100.0
-Opponent,Olivet Comets,Olivet Comets,Hardin-Simmons Cowboys,Defense,Off-ball defender,(no number),Ball Screen,Drop,1,1,,100.0
-Opponent,Olivet Comets,Olivet Comets,Hardin-Simmons Cowboys,Defense,On-ball defender,(no number),Ball Screen,Over,1,1,,100.0
-UWW,Olivet Comets,Hope Flying Dutchmen,Hope Flying Dutchmen,Offense,Screener,#24 Carter Goodyke,Ball Screen,Roll,1,1,2.0,100.0
-UWW,Olivet Comets,UW-Whitewater,Hope Flying Dutchmen,Defense,Off-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
-UWW,Olivet Comets,UW-Whitewater,Hope Flying Dutchmen,Defense,On-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
-Banked,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Roll,1,1,2.0,33.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Pop,1,1,2.0,33.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Slip,1,1,1.0,33.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Slip,3,1,1.0,50.0
-Opponent,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Pop,2,2,1.5,33.0
-Banked,Olivet Comets,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Pop,1,1,0.0,17.0
-UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#34 Jackson Flowers,Ball Screen,Slip,2,1,0.0,100.0
-UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Pop,2,1,0.0,50.0
-UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Roll,1,1,0.0,25.0
-UWW,Olivet Comets,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Slip,1,1,2.0,25.0
-Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Hunter Barr,Ball Screen,Pop,3,1,0.67,75.0
-Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Hunter Barr,Ball Screen,Roll,1,1,2.0,25.0
-Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Ian Reesor,Ball Screen,Roll,1,1,0.0,100.0
-Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Nate Coen,Ball Screen,Pop,1,1,2.0,50.0
-Banked,Olivet Comets,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Nate Coen,Ball Screen,Roll,1,1,0.0,50.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#1 JR Lukenbill,Ball Screen,Slip,1,1,0.0,100.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#21 Brock Marino,Ball Screen,Roll,1,1,3.0,100.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#25 Taveon Vann,Ball Screen,Roll,2,1,1.5,100.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,2,2,0.0,50.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,25.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,25.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0
-UWW,Olivet Comets,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Down Screen,Pop,1,1,0.0,100.0
-Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Andrew Rocksvold,Ball Screen,Roll,1,1,1.4,50.0
-Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Andrew Rocksvold,Ball Screen,Slip,1,1,0.0,50.0
-Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Roll,2,1,1.5,40.0
-Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Slip,2,1,2.0,40.0
-Banked,Olivet Comets,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Pop,1,1,3.0,20.0
+Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Slip,2,2,0.5,67.0
+Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Pop,1,1,0.0,33.0
+Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#40 Dalton Dudas,Ball Screen,Slip,1,1,0.0,100.0
+UWW,Alma Scots,UW-Whitewater,Carroll (WI) Pioneers,Defense,Off-ball defender,#23 Jimmy Tarjan,Flare,Through,1,1,0.0,100.0
+Opponent,Alma Scots,Earlham Quakers,Earlham Quakers,Offense,Screener,#23 Raphael Anyia,Ball Screen,Pop,1,1,3.0,33.0
+Opponent,Alma Scots,Earlham Quakers,Earlham Quakers,Offense,Screener,#23 Raphael Anyia,Ball Screen,Roll,1,1,0.0,33.0
+Opponent,Alma Scots,Earlham Quakers,Earlham Quakers,Offense,Screener,#23 Raphael Anyia,Ball Screen,Slip,1,1,2.0,33.0
+UWW,Alma Scots,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#20 Andy Colvin,Ball Screen,Pop,1,1,0.0,100.0
+UWW,Alma Scots,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#21 Talen Pearson,Ball Screen,Pop,1,1,0.0,100.0
+UWW,Alma Scots,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Pop,1,1,0.0,100.0
+Banked,Alma Scots,Elmhurst University Bluejays,Elmhurst University Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Slip,1,1,3.0,100.0
+UWW,Alma Scots,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gusties,Offense,Screener,#5 Obinna Izuora,Ball Screen,Slip,1,1,0.0,100.0
+Banked,Alma Scots,Hardin-Simmons Cowboys,Hardin-Simmons Cowboys,Offense,Screener,Alec Belter,Ball Screen,Pop,1,1,0.0,100.0
+Banked,Alma Scots,Hardin-Simmons Cowboys,Hardin-Simmons Cowboys,Offense,Screener,Asher Fleming,Ball Screen,Pop,2,1,0.0,100.0
+Banked,Alma Scots,Olivet Comets,Hardin-Simmons Cowboys,Defense,Off-ball defender,(no number),Ball Screen,Drop,1,1,,100.0
+Banked,Alma Scots,Olivet Comets,Hardin-Simmons Cowboys,Defense,On-ball defender,(no number),Ball Screen,Over,1,1,,100.0
+UWW,Alma Scots,Hope Flying Dutchmen,Hope Flying Dutchmen,Offense,Screener,#24 Carter Goodyke,Ball Screen,Roll,1,1,2.0,100.0
+UWW,Alma Scots,UW-Whitewater,Hope Flying Dutchmen,Defense,Off-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
+UWW,Alma Scots,UW-Whitewater,Hope Flying Dutchmen,Defense,On-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
+Banked,Alma Scots,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Pop,1,1,2.0,33.0
+Banked,Alma Scots,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Roll,1,1,2.0,33.0
+Banked,Alma Scots,Olivet Comets,Olivet Comets,Offense,Screener,#13 Mike Okello,Ball Screen,Slip,1,1,1.4,33.0
+Banked,Alma Scots,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Slip,3,1,1.13,60.0
+Banked,Alma Scots,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Pop,2,2,1.5,40.0
+UWW,Alma Scots,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#34 Jackson Flowers,Ball Screen,Slip,2,1,0.0,100.0
+UWW,Alma Scots,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Pop,2,1,0.0,50.0
+UWW,Alma Scots,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Roll,1,1,0.0,25.0
+UWW,Alma Scots,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Slip,1,1,2.0,25.0
+Banked,Alma Scots,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Hunter Barr,Ball Screen,Pop,3,1,0.67,75.0
+Banked,Alma Scots,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Hunter Barr,Ball Screen,Roll,1,1,2.0,25.0
+Banked,Alma Scots,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Ian Reesor,Ball Screen,Roll,1,1,0.0,100.0
+Banked,Alma Scots,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Nate Coen,Ball Screen,Pop,1,1,2.0,50.0
+Banked,Alma Scots,Transylvania University Pioneers,Transylvania University Pioneers,Offense,Screener,Nate Coen,Ball Screen,Roll,1,1,0.0,50.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#1 JR Lukenbill,Ball Screen,Slip,1,1,0.0,100.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#21 Brock Marino,Ball Screen,Roll,1,1,3.0,100.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#25 Taveon Vann,Ball Screen,Roll,2,1,1.5,100.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,2,2,0.0,50.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,25.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,25.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0
+UWW,Alma Scots,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Down Screen,Pop,1,1,0.0,100.0
+Opponent,Alma Scots,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,#10 Darius Chestnut,Ball Screen,Roll,1,1,2.0,50.0
+Opponent,Alma Scots,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,#10 Darius Chestnut,Ball Screen,Slip,1,1,0.0,50.0
+Opponent,Alma Scots,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,#42 Bryce Appel,Ball Screen,Roll,2,1,2.5,40.0
+Opponent,Alma Scots,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,#42 Bryce Appel,Ball Screen,Slip,2,1,2.0,40.0
+Opponent,Alma Scots,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,#42 Bryce Appel,Ball Screen,Pop,1,1,3.0,20.0
