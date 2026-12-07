@@ -767,3 +767,4 @@ Player comparison,v2026.11.27,2026-11-27,rules + code,dd0611319a7d,tag-based sim
 Defensive roles,v2026.12.02,2026-12-02,rules + code,191ecad7f055,"7 BBall Index-style roles, Division III cut-offs",2026-12-02T09:35:54
 Player tracking,v2026.12.06,2026-12-06,pretrained + code,1ba6f62cc747,"detector yolo11s.pt, pose yolo11n-pose.pt, appearance facebook/dinov2-small (none retrained)",2026-12-06T13:51:23
 Player comparison,v2026.12.06,2026-12-06,rules + code,67345b3b5c91,tag-based similarity; LLM blend off,2026-12-06T13:51:23
+Player comparison,v2026.12.07,2026-12-07,rules + code,17054a790b17,tag-based similarity; LLM blend off,2026-12-06T20:28:13
