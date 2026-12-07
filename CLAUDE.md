@@ -5158,3 +5158,204 @@ expander." `.pc-roles` is 0.8rem / 600 / near-black with uppercase OFF / DEF / P
 The full block (how we did against him, who was on the floor) is the first thing inside the Key tendencies "N more" expander
 (`_kt_html(..., extra=)`, which counts it as one more, and makes a "1 more" expander when there are no other lines). The
 separate "Plays like" expander (`_sim_det`) is no longer drawn on the table layout.
+
+## 2026-12-07 -- CONFIRMED BUG: play videos saved one a run (55f)
+The 12/6 21:15 models run: "!! [play videos] not saved -- <play>: TimeoutError: Locator.click: Timeout 10000ms exceeded" for
+29 of 36 plays. Every run since 11/30 saved exactly ONE new video (7 on file now), then every row click timed out: the video
+player the last play opened stayed over the list. And because the index was rewritten, the next 24 h of runs skipped the
+section ("checked less than 24 h ago"), so it crept forward one video a day.
+- `_pv_clear()` closes the player (Escape twice, the <video> removed) after every play and before every row click.
+- `_pv_click_row()`: if a click still can't land, the list URL is opened again and the row clicked once more; a second
+  failure says Playwright's own reason (its last log line, e.g. "... intercepts pointer events").
+- A run with failures leaves `data/play_videos/_retry`, which lifts the 24 h skip until a run saves them all.
+Not seen in a real run yet -- the selector for the player itself was never seen (no screenshot of the page), so if it still
+fails, the new message says what is in the way.
+
+## 2026-12-07 -- "Better shots against <opp>'s defense": compared with every other defense, and our plays for it (83)
+Corey: "This is really hard to understand as a coach. Can you tell me if it's actually important information compared to other
+teams that Alma played? If we really are good at ball screens and finding the roller, then you need to list the plays that we do
+that on."
+- A kind of shot counts only if their opponents beat BOTH their own average and what every OTHER defense on file allows on it
+  (`_ktv_shot_table_others`: their own shots in their games + both teams' shots in ours, a game v them left out) by
+  `KTV_SQ_GAP_OTHERS` 0.10 points a shot (5 eFG points). Alma: handler 60% (others 47%), roll man 69% (others 31%) stay;
+  cuts 56% (others 59%) drop.
+- Handler + roll man are one sentence ("Their ball-screen defense is the weak spot ...").
+- `_ktv_sq_our_plays(kinds)`: our possessions ending in those Synergy play types -- PPP v everything else, "Run them in"
+  the looks (3+ Poss, at or above that average, ranked shrunk toward it; no "No play call", inbounds or isolation), our
+  most-used look named when it is 0.15+ below, and the two best finishers (5+ Poss, shrunk). Each line opens its plays.
+  Alma: our ball screens 0.90 PPP (71) v 0.85; Gold 1.75 (4); Motion - Ball Screen only 0.56 (16); Madson 1.08 (31).
+- `_ktv_and` moved up (it was defined after this function's call).
+
+## 2026-12-07 -- "Attack them with ball screens, looking for the roller" + arrows inside a sentence (83, 87)
+Corey: 'Make the key header "Attack them with ball screens, looking for the roller". The first bullet point should say "Their
+ball-screen defense is the weak spot. Possessions that end with the handler have 15% higher eFG (45 shots ▶) and the roll man have
+24% higher eFG (16 ▶), compared to Alma's average eFG allowed (45%)." Remove the second bullet point.'
+- When the ball-screen handler and/or roll man pass the shot-quality test, the key's headline is "Attack them with ball screens"
+  (+ ", looking for the roller" when the roll man is one of them); other kinds keep "Better shots against <opp>'s defense: ...".
+- The sentence is against THEIR average (the other-defenses test still decides whether it is written; those numbers moved to
+  the evidence). It uses a colon, not a period, so the brief keeps it one bullet.
+- "Our ball screens score X PPP ..." is no longer printed.
+- NEW: `_ktv_link_at(sentence, anchor, clips)` registers an arrow INSIDE a sentence after `anchor` (uww_ktv_clip_links.csv has
+  an `anchor` column); 87 `_ktv_bullet` draws each one right after its phrase ("(45 shots▶)", "(16▶)") and the `seen`
+  rule still applies. The arrows open the shots that matched a tagged clip with Synergy video (28 of 45, 7 of 16 for Alma).
+
+## 2026-12-07 -- arrows inside sentences, throughout the Keys to Victory (83, 87)
+Corey: "Include those other arrows throughout our current keys to victory."
+- 83 `_ktv_links_at(sentence_or_fragment, [(anchor, rows), ...])`: one arrow per item a sentence lists, right after the item's
+  text. The registered text can be a FRAGMENT of the final sentence (87 matches it inside the bullet). Now on: the press key
+  ("(46 of 98 tagged▶)", "Token Press (22▶)", "Mcewen 0 in 5▶"), the coverage key ("(15 of 48▶)", "(13 of 15▶)", our screener
+  reads), the second-defender key (each side's possessions, each coverage, the finisher), bigs ("post-ups (30 Poss▶)", "finishing
+  most (8▶)"), the action keys ("on 25 attempts▶", each "Dugener 11 shots (6 made▶)", "Against us ... on 7 attempts▶"), unit keys
+  ("Where they struggle" items, the family line, "Attack it with" + finisher), "Attack their weakest look" (each look), drives
+  ("(36 of their 162▶)", each next driver), "best with" against their defense, "Make <them> take worse shots" ("(13 shots▶)", their
+  own shots of that kind), the ball-screen key (each look, each finisher), late and close (each finisher, each look / action / play
+  type), and the 2-for-1 key (each call / action / play type -- 86b's possessions matched to clips by game, half, offense, clock).
+- 87 `_ktv_bullet`: draws every registered inline arrow, then the sentence's own arrow -- right after its sample when it quotes
+  exactly one ("(44 Poss▶)", "(13 shots▶)", else "2 in 8▶"), otherwise at the end. The `seen` rule (no two arrows in a key on the same
+  plays) still applies, so e.g. "Madson scores ... against a press" has none: it is the same 12 plays as "Madson 1 in 12▶".
+- 87 cards built in 87: `_ktv_rows_arrow(rows, title)`; the combo / five card has arrows after "(0.41 v 0.90▶)", "(... in 7 Poss▶)",
+  the coverage clause and the defensive line; the player card's "Horns #1 (1/1▶)" items each open their own shots.
+Alma brief: 50 arrows on the KTV cards (was ~25). An item with no Synergy video gets none (e.g. "Bradley 4 shots (1 made)").
+
+## 2026-12-07 -- the press key rebuilt: "Be prepared for when they run a Run & Jump press" (83)
+Corey asked for an analysis of "Break their press: bring it up with McEwen and Madson", then: "Yes, build all of this. The only
+thing that I want to highlight more is when the press really does hurt. A good key to victory for Alma would be 'Be prepared for
+when they run a Run & Jump press (0.43 PPP, 11 Poss)' with a bullet point that shows each press type and a bullet point on how
+we've handled Run & Jump."
+What the analysis found (Alma): teams scored MORE against their press (0.83 PPP, 10.9% TO) than against their un-pressed defense
+(0.73, 13.5%); only 98 of 244 defensive possessions had the press field tagged; Token Press 22 poss 0.95 / 4.5% TO, Full-court M2M
+13 poss 0.96 / 15%, Run & Jump 11 poss 0.43 / 18%. Our pressed TO gap (18.2 v 14.4) was ~1.7 turnovers on 44; we score MORE
+pressed (0.91 v 0.83). "bring it up with" came from who ENDED the possession, not who brought it up; the "scores more" lines
+rested on 3-12 possessions.
+New block #45 (every opponent), against their own UN-pressed defense (press field tagged both ways):
+- A type HURTS with `KTV_PRESS_TYPE_MIN_POSS` 8+ possessions and `KTV_PRESS_HURT_PPP` 0.20 less PPP or `KTV_PRESS_HURT_TO` 5 more
+  turnover points -> "Be prepared for when they run a <type> press (PPP, Poss)", Offense, weighted up (impact 0.4 + 2 x gap,
+  confidence n/12; Alma 81.8). Bullets: every press type (the hurting one first; PPP, TO%, Poss, each with an arrow) against
+  "when they don't press"; how we have handled that type (+ every press when our sample is under 5, or "not faced it yet").
+- Otherwise, pressing on 25%+ of 20+ tagged possessions: "Break their press" if it costs teams `KTV_PRESS_WHOLE_GAP` 0.10 PPP or 5 TO
+  points, "Attack their press" if teams do better against it, nothing in between. Bullets: the types; our pressed v not (TO gap only
+  at 2+ points and 15+ Poss); a finisher only with 8+ pressed possessions ("finished", not "bring it up"); `_ktv_best_within`
+  lines with `min_n=5, show_n=True` ("(1.42, 12 Poss)"), the finisher not repeated.
+- `ktv_topic`: "be prepared for when they run" is an offense key.
+
+## 2026-12-07 -- "Contest every three" and the rebuilt "Make <them> take worse shots" (83)
+Corey, on "Make Alma take worse shots: give them guarded threes": "Analyze this key and tell me a better way to explain this in
+clear language for coaches that don't fully understand technical metrics. Is the guarded 3's information that different than their
+overall average?" -> "Build all of those", with his wording: "Contest every three * They make 37% of open threes, but that drops to
+29% when guarded * They get most of their open threes from XXX play calls * We currently give up XXX open threes per game and it
+happens most often when XXX."
+Finding: Alma 21/73 guarded threes (29%) = every other team on our film (29%); the old line set a three's eFG (43%) against ALL
+their shots (51%); cuts 60% = others 61%; off screens 1 of 11. Real: open threes 22/60 (37%) v others 34%; 35% on all threes v 32%.
+Rules (every opponent), replacing the defense half of `ktv_shot_quality_keys`:
+1. plain numbers ("They make 24 of 40 shots on cuts (60%)"), no eFG on one kind of shot; nouns in `_KTV_SQ_NOUN`.
+2. every kind against the SAME kind by every other offense on our film (`_ktv_shot_events_others_off`).
+3/4. written only at `KTV_SQ_DEF_GAP` 5+ points apart on `KTV_SQ_DEF_MIN` 20+ shots each.
+5. "Contest every three" (Defense) when open beat guarded by `KTV_CONTEST_GAP` 6+ (20+ each) and their open threes are at least
+   as good as other teams'. Bullets: open v guarded (arrows on each %); where their open threes come from -- the coaches' looks
+   when half or more are tagged, else how the play started (`_ktv_open3_source`: in transition, off ball movement, when the
+   defense helps on a ball screen, ...) plus the few tagged calls; our open threes allowed per game and how they start (two
+   most common, "when we help on a ball screen"). It owns the three-point kinds.
+Labels fixed for a kind they are GOOD at: "pressure the pull-up" (was "live with pull-ups"), "close out on the mid-range jumper".
+Alma: "Contest every three" (77.8, 6th of the Defense keys, so in the All-keys table, not on the card) and "Make Alma take worse
+shots: pressure the pull-up" (33/83 pull-ups 40% v 30%; 12/32 isolation 38% v 23%).
+
+## 2026-12-07 -- shot-quality defense keys compare the opponent with what WE allow (83)
+Corey: "Who are the other teams?" (answer: every team on our film but Alma -- 15 teams, and 59 of the 158 pull-ups were OURS at
+24%) -> "These types of comparisons need to be upcoming opponent (Alma) compared to what we have given up on defense this year."
+- "Make <them> take worse shots": each kind is their shots v our opponents' shots AGAINST US this season (a game v them left out),
+  `KTV_SQ_DEF_MIN` 20+ of theirs, `KTV_SQ_DEF_MIN_US` 10+ against us, 5+ points apart; worded "They make 31 of 67 shots by the
+  ball-screen handler (46%); we allow 36% on them (14 of 39▶)".
+- A kind is "take away" only if they also make it better than their own average, "give them" only if worse (Alma's transition --
+  56%, we allow 64% -- had come out as "give them transition").
+- With "Contest every three" written, threes, catch-and-shoot and spot-ups can't be "give them" (Alma spot-ups 37% v our 47%
+  allowed had produced "give them spot-ups" beside "Contest every three").
+- "Contest every three" no longer needs their open threes to beat anyone's: the open-v-guarded gap is the finding; what we allow on
+  open threes (21/55, 38%) is in its evidence and its last bullet.
+Alma: "Make Alma take worse shots: take away the ball screen" (one line). Not changed: the OFFENSE key ("Attack them with ball
+screens") still tests Alma's defense against the other defenses on film -- asked Corey whether to mirror it (against what our
+offense gets).
+
+## 2026-12-07 -- matchup engine: attack / counter / stop by kind of play (83 `_ktv_matchup_kind_keys`)
+Corey: "You do what you think is best for these comparisons. We are trying to find tendencies that we are offensively good at and
+they are bad at, so that we can take advantage of them. We are also trying to find things that they are good at defending, but we
+do often. We are also trying to find out what they are good at offensively and we are bad at defensively. All of these things matter."
+One engine over every Synergy play type and kind of shot (open / guarded threes left out -- that is how the defense played it),
+by POSSESSION PPP (turnovers and free throws count), each team against ITS OWN average (a play type v all its possessions, a kind of
+shot v all its possessions that ended in a shot), `KTV_MK_MIN` 15+ possessions on each side of every comparison:
+1 ATTACK (Offense) "Attack them with <X>": ours `KTV_MK_GOOD` 0.10+ over our average AND theirs allowed 0.10+ over their average.
+  Bullets per kind: "Their weak spot: teams score 1.48 PPP on cuts against Alma (28 Poss▶), 0.95 on everything else." / "Our
+  strength: we score ..." / `_ktv_sq_our_plays` (looks, most-used warning, finishers). Up to two kinds of different families.
+2 COUNTER (Offense) "They take away <X> -- have a counter ready": theirs allowed `KTV_MK_TAKES` 0.15+ under their average AND it is
+  `KTV_MK_OFTEN` 10%+ of our possessions; + "Lean on <attack kinds> instead".
+3 STOP (Defense) "Take away their <X>": theirs 0.10+ over their average AND ours allowed 0.10+ over our average; + who finishes them.
+It replaces the old shot-quality Offense key ("Attack them with ball screens ..." / "Better shots against ...") and the "Make <them>
+take worse shots" Defense key; "Contest every three" stays. `KTV_MATCHUP_KINDS = False` brings the old ones back.
+Alma: "Attack them with cuts and drives to the rim" (85.5), "They take away catch-and-shoot jumpers -- have a counter ready" (67.7),
+"Take away their transition and cuts" (70.0). The ball-screen key is gone for Alma: they allow +0.14 PPP on ball screens but ours
+are only +0.03 over our average -- not a strength of ours.
+
+## 2026-12-07 -- CONFIRMED BUG: roster card stats ran together (87 CSS)
+Corey's screenshot of Bradley's card: the ten stats read "31.62.88.24.22.0..." -- the roles line with "Plays like ..." made the
+name block so wide the stat grid was squeezed to nothing. `.pc-who` is now `flex: 1 1 260px` (its lines wrap), each roles item
+is a no-wrap `.pc-ri` span (a line breaks between items, never inside one), and `.pc-hst` keeps `flex: 1 0 400px` with columns of
+at least 38px. Checked with a screenshot of the rebuilt Alma brief: "Plays like" drops to a second line, stats are readable.
+
+## 2026-12-07 -- newer wording on more keys; no statistics in headlines (83, 87)
+Corey: "I need this to read closer to what we've been building lately" (Attack them with cuts...), "Same with this one" (the press
+key), "And I think we should remove any of the statistics from the headlines. Keep those as the first bullet points.", "Also check
+these 3" (Transition decides it, Get a shot up early in the shot clock, End of halves).
+Style: a short headline with no numbers; one sentence per point with BOTH teams in it ("They give up 1.48 PPP on cuts (28 Poss▶),
+well above their 0.95 average, and we score 1.20 on ours (44 Poss▶)"); then plays / finishers.
+- Matchup engine: attack / counter / stop sentences in that form; `_ktv_sq_our_plays(kinds, noun=)` -> "Madson finishes our cuts
+  best (1.86 PPP, 10 Poss▶)". Transition is no longer an engine kind (the tempo key owns it; "Take away their transition and cuts"
+  had been merged into "Transition decides it" by 87).
+- Press: "Be ready for their Run & Jump press" + "Their Run & Jump holds teams to 0.43 PPP with 18% turnovers (11 Poss▶), far below
+  the 0.73 ... (52 Poss▶)" / "Their other presses don't hurt: ..." / "We have seen it only 3 times ...". Its topic is "their-press" in
+  83 AND 87's `_topic` (87 had folded "Pressure the actions they turn it over on" into it through the word "press").
+- Transition: two sentences, one per end ("We score ... and Alma give up ...", "Alma score ... and we give up ..."), + their top
+  finisher.
+- Shot clock: the early and late keys of one end are ONE key (offense: "Get a shot up early in the shot clock"; defense: "Keep them
+  out of early offense"), a sentence per part of the clock, + "Our best early in the clock: ..." from `_ktv_best_list` (5+ Poss,
+  0.15+ over the slice, one arrow per item; `_ktv_best_line`).
+- End of halves: "End of halves: be ready for their 2-for-1" / "go for the 2-for-1"; "What they run: ..." is one bullet (play
+  calls when half or more are tagged, else Synergy play types + the tagged calls named).
+- Headlines without numbers: second defender ("Send a second defender at their ball screens"), late and close ("Late and close,
+  take Guerrazzi away" -- "Guerrazzi finishes 6 of their 17 clutch possessions ..." is now the first bullet; ours "Late and close, go
+  to X"), funnel keys ("... let Guerrazzi and Malpass finish" + first bullet "Finishing as the roll man, Guerrazzi makes 3 of 8 ..."),
+  starts / runs / bonus / rest, late-game foul ("Late in games: foul St. Martin, Dudas and Guerrazzi"; the card now shows ONE line,
+  "From the line: St. Martin 25% (2 of 8), ... -- Alma shoot 62% as a team." -- this reverses the 12/6 "FT% in the header"), and the
+  87 player card ("Dugener is a three-point threat and very good with catch-and-shoot threes" + "49% from three (28 of 57▶), 71% on
+  catch-and-shoot threes (5 of 7▶)." as its first bullet; foul trouble and FT the same way).
+- `_ktv_and` moved to the top of 83 (the press block runs before its old place).
+
+
+## 2026-12-07 -- every Key to Victory in the newer wording
+
+**CONFIRMED CHANGE (requested: "Yes, do it for all of them.")** after the cuts / press / no-stats-in-headlines work. Every key
+the parser builds for Alma now reads: a short instruction headline with no numbers, then one sentence per point with both
+teams in it, the sample in brackets with its Synergy arrow, compared against that team's own average ("They give up 1.62 PPP
+on the Cut (20 Poss▶), well above their 0.95 average, and we score 1.08 on ours (35 Poss▶), above our 0.86 average").
+`83_assemble_every_key_to_victory_into_one.py` (432 KB), `87_build_html_scouting_brief_for_upcoming.py`.
+
+New helpers in 83 (beside `_ktv_links_at`): `_ktv_vs(v, base, who)` -> "well above their 0.95 average" ("well" at 0.25+),
+and `_KTV_ACT_NOUN` (cut -> "on cuts", hand off -> "on handoffs", p&r roll man -> "as the roll man", ...).
+`_ktv_mu_add(..., links=False)` for keys that register their own inline arrows. `_ktv_best_list` now drops an item that is
+the same possessions as one already listed ("Motion - Rhino" and "the Rhino" were the same 3).
+
+Keys rewritten: Feature our best look; Attack their weakest look; Go to our best play call (now uses the all-film 0.86, not
+the play-call summary's 0.80, and leaves its own call out of "our other best"); after timeouts / BLOB / SLOB (both ends, plus
+"Our best after timeouts: ..."); Beat their high hedge; Go at their bigs early; Against their man-to-man (headline and
+reasoning now come from the same best list -- "run Motion - Rhino and Motion - Zoom"); Take away their most efficient
+actions and the funnel keys ("Each is 5+ points...", "Who:", "Shot mix" gone; one both-teams sentence per action, then who
+takes and makes them -- the funnel keys skip that, their first line names them); Pressure the actions they turn it over on;
+Don't allow them to drive (the "don't point to any one player" sentence is gone); Set #1 (all-film 0.91 -- clears 87b's
+"[numbers] 0.77, 0.91" warning); Close out on Dugener (makes and arrow); Late and close (one "They go to Set #1 (4) and Spain
+(3), mostly off the ball screen (6 of 17)" line instead of Looks / Actions / Play types lists); Late in games (the per-player
+free-throw sentences repeated "From the line" -- removed; the on-floor lines are one sentence); the lineup and combo keys
+(worst five / trio lead, "NOT matchup-specific" gone, our unit's numbers first and its best list last, and a combo is no
+longer told to "go at" a spot we score below our own average on -- Alma's offensive glass at 0.69).
+87: the unit card ("... combo struggles at both ends") reads the same way, and **CONFIRMED BUG (fixed)**: the late-game card
+cut "From the line: St. Martin ..." at "St." -- its sentence split had no St./Jr. guard.
+Checked with the brief harness on Alma: 31 keys, the only brief-check items are the five that were there before (four "nan"
+leftovers in a play list, the empty NEEDS TAGGING section). Backup:
+`parser/Claude outputs/83_assemble_every_key_to_victory_into_one_before_allstyle_20261207.py`.

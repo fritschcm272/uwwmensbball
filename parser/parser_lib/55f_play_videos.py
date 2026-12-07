@@ -60,7 +60,49 @@ def _pv_rows_ready(page, timeout_s=30):
     return False
 
 
-def _pv_one(page, idx, name, want_file):
+def _pv_clear(page):
+    """Close whatever the last play opened (its video player / detail panel) so the list can be clicked again."""
+    for _ in range(2):
+        try:
+            page.keyboard.press("Escape")
+        except Exception:
+            pass
+        page.wait_for_timeout(200)
+    try:
+        page.evaluate("() => document.querySelectorAll('video').forEach(v => { try { v.pause(); } catch (e) {} v.remove(); })")
+    except Exception:
+        pass
+
+
+def _pv_click_row(page, idx, list_url):
+    """CONFIRMED BUG (fixed 12/7, the 12/6 21:15 models run: "!! [play videos] not saved -- Specials / Wizard: TimeoutError:
+    Locator.click: Timeout 10000ms exceeded" for 29 of 36 plays). Each run saved ONE new video and then every later row's click
+    timed out: the video player the last play opened stayed over the list. Now the player is closed first (Escape, the video
+    removed); if the click still can't land, the list is opened again and the row clicked once more."""
+    _tag = ("(i) => { document.querySelectorAll('[data-pvi]').forEach(e => e.removeAttribute('data-pvi'));"
+            " const rs = [...document.querySelectorAll('tr')].filter(r => r.querySelectorAll('td').length >= 4);"
+            " if (rs[i]) rs[i].setAttribute('data-pvi', String(i)); }")
+    for attempt in (1, 2):
+        if attempt == 2:
+            page.goto(list_url, wait_until="domcontentloaded", timeout=60000)
+            if not _pv_rows_ready(page, 40):
+                raise RuntimeError("the play list did not load again after a click failed")
+            page.wait_for_timeout(1500)
+        _pv_clear(page)
+        page.evaluate(_tag, idx)
+        row = page.locator(f'tr[data-pvi="{idx}"]').first
+        try:
+            row.scroll_into_view_if_needed(timeout=10000)
+            row.click(timeout=10000)
+            return
+        except Exception as e:
+            if attempt == 2:
+                # the reason Playwright gave ("... intercepts pointer events", "element is not visible") is the last line
+                _why = [x.strip() for x in str(e).splitlines() if x.strip()]
+                raise RuntimeError(f"the row could not be clicked: {_why[-1][:160] if _why else type(e).__name__}")
+
+
+def _pv_one(page, idx, name, want_file, list_url=None):
     """Click row idx, open its video, save it. -> (bytes written or 0, message).
     CONFIRMED BUG (fixed 11/30): the first version clicked the row with JavaScript (tr.click()). That synthetic click makes the
     FastScout page replace itself with a 404, so only the first play ever worked and every later row failed. A real mouse click
@@ -69,13 +111,7 @@ def _pv_one(page, idx, name, want_file):
         page.reload()
         if not _pv_rows_ready(page, 40):
             return 0, "the play list did not load (page reloaded once)"
-    page.evaluate("() => document.querySelectorAll('video').forEach(v => v.remove())")
-    page.evaluate("(i) => { document.querySelectorAll('[data-pvi]').forEach(e => e.removeAttribute('data-pvi'));"
-                  " const rs = [...document.querySelectorAll('tr')].filter(r => r.querySelectorAll('td').length >= 4);"
-                  " if (rs[i]) rs[i].setAttribute('data-pvi', String(i)); }", idx)
-    row = page.locator(f'tr[data-pvi="{idx}"]').first
-    row.scroll_into_view_if_needed(timeout=10000)
-    row.click(timeout=10000)
+    _pv_click_row(page, idx, list_url or page.url)
     # the detail heading ends with the play's name; wait for it so a stale thumbnail from the last play is never used
     want = name.strip().lower()
     ok = False
@@ -106,6 +142,7 @@ def _pv_one(page, idx, name, want_file):
         return _pv_save(page, src, seen, want_file)
     finally:
         page.remove_listener("response", _cb)
+        _pv_clear(page)                    # (12/7) close the player before the next row
 
 
 def _pv_save(page, src, seen, want_file):
@@ -137,7 +174,7 @@ def _pv_save(page, src, seen, want_file):
     return 0, err or "the video could not be saved"
 
 
-def _pv_run(page, rows, out_dir, refresh, limit):
+def _pv_run(page, rows, out_dir, refresh, limit, list_url=None):
     done, errs = [], []
     wanted = [r for r in rows if r["vid"]]
     for r in wanted[:limit] if limit else wanted:
@@ -151,7 +188,7 @@ def _pv_run(page, rows, out_dir, refresh, limit):
             done.append({**r, "key": key, "key2": key2, "file": fn, "bytes": got})
             continue
         try:
-            n, msg = _pv_one(page, r["i"], r["name"], path)
+            n, msg = _pv_one(page, r["i"], r["name"], path, list_url)
         except Exception as e:
             n, msg = 0, f"{type(e).__name__}: {str(e)[:160]}"
         if n:
@@ -175,7 +212,10 @@ def _pv_section():
     refresh = bool(globals().get("PLAY_VIDEOS_REFRESH", False))
     hours = float(globals().get("PLAY_VIDEOS_RECHECK_HOURS", 24))
     limit = globals().get("PLAY_VIDEOS_MAX")
-    if os.path.exists(idx_path) and not refresh and (time.time() - os.path.getmtime(idx_path)) < hours * 3600:
+    # (12/7) a run that missed some videos leaves _retry behind, so the next run tries again instead of waiting 24 hours
+    retry_path = os.path.join(out_dir, "_retry")
+    if os.path.exists(idx_path) and not refresh and not os.path.exists(retry_path) \
+            and (time.time() - os.path.getmtime(idx_path)) < hours * 3600:
         try:
             have = pd.read_csv(idx_path)
             if len(have) and all(os.path.exists(os.path.join(out_dir, str(f))) for f in have["file"]):
@@ -194,7 +234,7 @@ def _pv_section():
         rows = page.evaluate(_PV_ROWS_JS)
         n_vid = sum(1 for r in rows if r["vid"])
         print(f"[play videos] {len(rows)} play(s) listed, {n_vid} with a video")
-        return _pv_run(page, rows, out_dir, refresh, limit)
+        return _pv_run(page, rows, out_dir, refresh, limit, url)
 
     try:
         done, errs = run_in_fastscout_session(_job)
@@ -210,6 +250,14 @@ def _pv_section():
         print(f"[play videos] {len(df)} play video(s) in {out_dir} ({mb:.1f} MB; biggest {df['bytes'].max() / 1e6:.1f} MB)")
     for e in errs:
         print(f"!! [play videos] not saved -- {e}")
+    try:
+        if errs:
+            with open(retry_path, "w") as fh:
+                fh.write("\n".join(errs))
+        elif os.path.exists(retry_path):
+            os.remove(retry_path)
+    except Exception:
+        pass
     if not done and not errs:
         print("!! [play videos] the page listed no play with a video")
 

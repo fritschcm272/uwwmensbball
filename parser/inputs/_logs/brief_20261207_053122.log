@@ -1,0 +1,723 @@
+  [disk] scratch folder: F:\uwwmensbball_temp
+  [disk] data (F:): 1464.9 GB free
+  [disk] scratch (F:): 1464.9 GB free
+
+===== cell 1 <file> =====
+
+===== cell 2 00b_season_switch, 01_uw_whitewater_scouting_parser =====
+Season: 2026-27 (last season 2025-26: F:\uwwmensbball\data_2025-26)
+Input directory: ./inputs
+Output directory: ../data
+LLM comparisons: disabled
+Reference date: 2026-12-06
+Before scout: no -- using every scouting report found
+APP_BASE_URL taken from UWW_APP_URL in .env
+Brief links -> https://uwwmensbball-new.streamlit.app
+
+===== cell 4  =====
+
+===== cell 5  =====
+
+===== cell 7 02_parse_every_team_schedule_scrape_live_from =====
+Found 14 schedule MHTML file(s) in ./inputs:
+ - Alma Scots - Schedule_2026.html
+ - Carroll (WI) Pioneers - Schedule_2026.html
+ - Elmhurst Bluejays - Schedule_2026.html
+ - Gustavus Adolphus Golden Gusties - Schedule_2026.html
+ - Hope Flying Dutchmen - Schedule_2026.html
+ - Olivet Comets - Schedule_2026.html
+ - Ripon Red Hawks - Schedule_2026.html
+ - UW-River Falls - Schedule_2026.html
+ - UW-Stout Blue Devils - Schedule_2023.html
+ - UW-Stout Blue Devils - Schedule_2026.html
+ - UW-Whitewater - Schedule_2023.html
+ - UW-Whitewater - Schedule_2024.html
+ - UW-Whitewater - Schedule_2025.html
+ - UW-Whitewater - Schedule_2026.html
+Detected season 2026 from UWW's local schedule snapshot -- using FASTSCOUT_DOCS_SEASON='26' for any live-scrape URLs below (was hardcoded to '25').
+    [login] navigating to https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26
+    [auth-retry] got redirected to identity.hudl.com while waiting on https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26 -- logging in and retrying
+    [auth-retry] login_to_fastscout returned, now at https://fastscout.fastmodelsports.com/#access_token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjZaYjBkN0VpWG9TQ0FhUTdYaW90SCJ9.eyJodHRwczovL2lkZW50aXR5Lmh1ZGwuY29tL2Nvbm5lY3Rpb25fbmFtZSI6InByb2QtaHVkbC11c2Vycy10ZXJyYWZvcm0iLCJodHRwczovL2lkZW50aXR5Lmh1ZGwuY29tL3VzZXJfaWQiOiI2NDM1MDQ3IiwiaHR0cHM6Ly9pZGVudGl0eS5odWRsLmNvbS90b2siOiJpZCIsImh0dHBzOi8vaWRlbnRpdHkuaHVkbC5jb20vaXNfc3lzYWRtaW4iOmZhbHNlLCJodHRwczovL2lkZW50aXR5Lmh1ZGwuY29tL2ludGVybmFsX2lkX2h1ZGwiOiI2NDM1MDQ3IiwiZ2l2ZW5fbmFtZSI6IkNvcmV5IiwiZmFtaWx5X25hbWUiOiJGcml0c2NoIiwibmlja25hbWUiOiJmcml0c2NoY20yNyIsIm5hbWUiOiJmcml0c2NoY20yN0BnbWFpbC5jb20iLCJwaWN0dXJlIjoiaHR0cHM6Ly9zLmdyYXZhdGFyLmNvbS9hdmF0YXIvOTY3OWI2Mzk1N2E1ZTJmZmE2NjMyYWZhYjVmMGExYTU_cz00ODAmcj1wZyZkPWh0dHBzJTNBJTJGJTJGY2RuLmF1dGgwLmNvbSUyRmF2YXRhcnMlMkZmci5wbmciLCJ1cGRhdGVkX2F0IjoiMjAyNi0xMi0wN1QxMTozMjowOS4xNzZaIiwiZW1haWwiOiJmcml0c2NoY20yN0BnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiaXNzIjoiaHR0cHM6Ly9pZGVudGl0eS5odWRsLmNvbS8iLCJhdWQiOiJ1UFJyRFVpWkZOU3d2RnJ0cnVsQ3lBWDBwaDZBckx6VSIsInN1YiI6ImF1dGgwfGh1ZGx8NjQzNTA0NyIsImlhdCI6MTc5NjY0MzEyOSwiZXhwIjoxNzk3ODUyNzI5LCJzaWQiOiI2X25TQ0cyUS1GUjNqb2ZSUThuS2xybC1kLXlxOU93OSIsImNfaGFzaCI6IkU2aElpYVpxTVlxeGpFMTktZGpOcFEiLCJub25jZSI6ImRiMDQ2ODQyLTFmMmQtNDBkYy1hNWUxLTkyYjUzZmJmMDQ5ZiJ9.NGsW9wb_MfzOW5Kb__SBdFN6DrN5BpG7xPmaQo8t6x0vQAa0UyXTAahnjBux6eIqd762zL4qY5dk4VNuAG0C-uEkj5-fDfLyqYysRqqBITlGBj7m_6J95qOu0AQaP8kDs-MoYZM82vuSEQdnBKJDkbKLuMmatuhZVSpMVSgk3Ztjc-Tb2k4Lv8nBAQkCxh1aaLcyFIKuQnXvjCc7oA16bjv6keCdKXvOuKJgy3kT3OPbJ4nLFtft2kuQ6iXxwh6nzK44GsXWxI3HmMOrRRpnn9wh620mTEvpVP6XJAGQFRYf8KQvvZnJRAjP4KvYH-Jd9Zz9u99TcANVPJSV8fyWhw&token_type=Bearer&expires_at=1797852729 -- re-navigating to https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26
+    [auth-retry] re-navigated, now at https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26 -- waiting for 'text=SCHEDULE'
+    [login] confirmed logged in, landed on https://fastscout.fastmodelsports.com/teams/myTeam/analytics/dashboard?league=NCAAB-III&season=26
+    [save] myTeam analytics dashboard (diagnostic) -> myTeam - Analytics Dashboard.html
+    [scrape] clicking 'SCHEDULE' tab
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/myTeam/games?league=NCAAB-III&season=26
+    [save] UW-Whitewater's own scraped schedule -> UW-Whitewater - Schedule_2026.html
+Scraped UW-Whitewater's own schedule live from FastScout (teams/myTeam/games).
+Excluding 17 game(s) scheduled beyond the next upcoming game -- not downloading those reports yet.
+
+Downloading 1 missing scouting-report PDF(s) from FastScout:
+  [Alma Scots] could not download scouting report: RuntimeError: No row matched game date Dec 12 on https://fastscout.fastmodelsports.com/teams/UMJyLr8NTpmVKEBFoJpxNA/documents?league=NCAAB-III&season=26 -- 'Game Date' values seen on the page: ['', 'Dec 20, 2025']
+  UW-Whitewater Warhawks (scraped live (myTeam)): 7 game(s) -- scouted opponents: ['Ripon Red Hawks', 'Elmhurst Bluejays', 'Hope Flying Dutchmen', 'Gustavus Adolphus Golden Gusties', 'Carroll (WI) Pioneers', 'Olivet Comets', 'UW-River Falls']
+
+Fetching 7 opponent schedule(s) (scrape opponent_url, MHTML backup on failure):
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/nkIaCaMjQNOs1x2nMHrryw?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/nkIaCaMjQNOs1x2nMHrryw/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 22 elements. Proceeding with the first one: <div data-id="bXPBwcvPQDiXi5Q8DXd6Bg">Jimmy Tarjan</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/nkIaCaMjQNOs1x2nMHrryw/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Carroll (WI) Pioneers - Schedule_2026.html
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/NYQ5dX1lTj2qPTiYSf_8EQ?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/NYQ5dX1lTj2qPTiYSf_8EQ/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 35 elements. Proceeding with the first one: <div data-id="lcle882sTQuX-MAGyZMMSg">Christian Wilson</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/NYQ5dX1lTj2qPTiYSf_8EQ/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Ripon Red Hawks - Schedule_2026.html
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/wI_oq6BcQWaPN8iyk-64bw?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/wI_oq6BcQWaPN8iyk-64bw/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 22 elements. Proceeding with the first one: <div data-id="-dlF2pSvSk6iHjLWG4rvzg">Quintin Wiencek</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/wI_oq6BcQWaPN8iyk-64bw/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Elmhurst Bluejays - Schedule_2026.html
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/HRFCusfbR4OnaX09Q5O0XQ?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/HRFCusfbR4OnaX09Q5O0XQ/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 19 elements. Proceeding with the first one: <div data-id="lzPhVO6iQduz4RF23ilw3g">Orion Yant</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/HRFCusfbR4OnaX09Q5O0XQ/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Hope Flying Dutchmen - Schedule_2026.html
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/1PsWyF01QLKdWZ9gzEg5DQ?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/1PsWyF01QLKdWZ9gzEg5DQ/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 23 elements. Proceeding with the first one: <div data-id="Rn7AAvqcR6am1R7IRefDLg">Ryker Van Nostrand</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/1PsWyF01QLKdWZ9gzEg5DQ/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Gustavus Adolphus Golden Gusties - Schedule_2026.html
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/s7w06AgATpyyazjne5MiIQ?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/s7w06AgATpyyazjne5MiIQ/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 19 elements. Proceeding with the first one: <div data-id="Ko60YdErQ3e9DyE-_fpj0Q">Levi Stambaugh</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/s7w06AgATpyyazjne5MiIQ/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Olivet Comets - Schedule_2026.html
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/UMJyLr8NTpmVKEBFoJpxNA?league=NCAAB-III&season=26
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/UMJyLr8NTpmVKEBFoJpxNA/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 30 elements. Proceeding with the first one: <div data-id="rMnBWf-5SG-cJ6hLwORj5Q">Derian Williams</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/UMJyLr8NTpmVKEBFoJpxNA/games?league=NCAAB-III&season=26
+    [save] scraped opponent schedule -> Alma Scots - Schedule_2026.html
+  Carroll (WI) Pioneers (scraped live): 8 game(s) -- all games before 2026-12-06
+  Ripon Red Hawks: left out 1 exhibition game(s) (no D-III record on FastScout): Sun, Nov 8 Milwaukee Panthers
+  Ripon Red Hawks (scraped live): 8 game(s) -- all games before 2026-12-06
+  Elmhurst Bluejays (scraped live): 8 game(s) -- all games before 2026-12-06
+  Hope Flying Dutchmen (scraped live): 6 game(s) -- all games before 2026-12-06
+  Gustavus Adolphus Golden Gusties (scraped live): 8 game(s) -- all games before 2026-12-06
+  Olivet Comets: left out 1 exhibition game(s) (no D-III record on FastScout): Fri, Nov 20 Saginaw Valley Cardinals
+  Olivet Comets (scraped live): 7 game(s) -- all games before 2026-12-06
+  Alma Scots: left out 1 exhibition game(s) (no D-III record on FastScout): Fri, Nov 6 Central Michigan Chippewas
+  Alma Scots (scraped live): 8 game(s) -- all games before 2026-12-06
+Synergy game IDs: 6 of 6 played UWW game(s), 60 game row(s) in all
+           date                          opponent  \
+0    Sat, Nov 7             Carroll (WI) Pioneers   
+1   Sat, Nov 14                   Ripon Red Hawks   
+2   Wed, Nov 18                 Elmhurst Bluejays   
+3   Tue, Nov 24              Hope Flying Dutchmen   
+4   Sat, Nov 28  Gustavus Adolphus Golden Gusties   
+5    Sat, Dec 5                     Olivet Comets   
+6   Sat, Dec 12                        Alma Scots   
+7    Sat, Nov 7            UW-Whitewater Warhawks   
+8   Fri, Nov 13                     Loras Duhawks   
+9   Sat, Nov 14                Bethel (MN) Royals   
+10  Wed, Nov 18                   Edgewood Eagles   
+11  Sat, Nov 21               UW-La Crosse Eagles   
+12  Tue, Nov 24                      MSOE Raiders   
+13   Wed, Dec 2                North Park Vikings   
+14   Sat, Dec 5          Illinois Wesleyan Titans   
+15   Sat, Nov 7                 Elmhurst Bluejays   
+16  Wed, Nov 11         St. Norbert Green Knights   
+17  Sat, Nov 14            UW-Whitewater Warhawks   
+18  Wed, Nov 18                  Lakeland Muskies   
+19  Sat, Nov 21                 Beloit Buccaneers   
+20  Tue, Nov 24                Marian (WI) Sabres   
+21   Tue, Dec 1                      Luther Norse   
+22   Sat, Dec 5                  Lawrence Vikings   
+23   Sat, Nov 7                   Ripon Red Hawks   
+24  Wed, Nov 11                     DePauw Tigers   
+25  Sat, Nov 14              Hope Flying Dutchmen   
+26  Wed, Nov 18            UW-Whitewater Warhawks   
+27  Sat, Nov 21                       Coe Kohawks   
+28  Tue, Nov 24             Hamilton Continentals   
+29   Wed, Dec 2          Illinois Wesleyan Titans   
+30   Sat, Dec 5                North Park Vikings   
+31   Fri, Nov 6              Anderson (IN) Ravens   
+32   Sat, Nov 7                Franklin Grizzlies   
+33  Sat, Nov 14                 Elmhurst Bluejays   
+34  Tue, Nov 17      North Central (IL) Cardinals   
+35  Tue, Nov 24            UW-Whitewater Warhawks   
+36   Sat, Dec 5           UW-Platteville Pioneers   
+37   Fri, Nov 6             Transylvania Pioneers   
+38   Sat, Nov 7        Washington-St. Louis Bears   
+39  Fri, Nov 13       Howard Payne Yellow Jackets   
+40  Fri, Nov 20          Minnesota Morris Cougars   
+41  Tue, Nov 24               Buena Vista Beavers   
+42  Sat, Nov 28            UW-Whitewater Warhawks   
+43   Wed, Dec 2                  Augsburg Auggies   
+44   Sat, Dec 5                  Macalester Scots   
+45   Fri, Nov 6                Franklin Grizzlies   
+46   Sat, Nov 7              Anderson (IN) Ravens   
+47  Sun, Nov 15             Transylvania Pioneers   
+48  Sat, Nov 28            Hardin-Simmons Cowboys   
+49  Mon, Nov 30       Howard Payne Yellow Jackets   
+50   Fri, Dec 4           UW-Platteville Pioneers   
+51   Sat, Dec 5            UW-Whitewater Warhawks   
+52   Mon, Nov 9        Heidelberg Student Princes   
+53  Fri, Nov 13              Dominican (IL) Stars   
+54  Sat, Nov 14         Concordia Chicago Cougars   
+55  Wed, Nov 18               Manchester Spartans   
+56  Sat, Nov 21                  Rockford Regents   
+57  Sun, Nov 22                   Earlham Quakers   
+58  Tue, Nov 24       Wisconsin Lutheran Warriors   
+59   Sat, Dec 5         Ohio Northern Polar Bears   
+
+                                team       location  \
+0             UW-Whitewater Warhawks           Away   
+1             UW-Whitewater Warhawks           Home   
+2             UW-Whitewater Warhawks           Away   
+3             UW-Whitewater Warhawks           Home   
+4             UW-Whitewater Warhawks           Away   
+5             UW-Whitewater Warhawks           Home   
+6             UW-Whitewater Warhawks           Home   
+7              Carroll (WI) Pioneers           Home   
+8              Carroll (WI) Pioneers  Neutral Court   
+9              Carroll (WI) Pioneers           Away   
+10             Carroll (WI) Pioneers           Away   
+11             Carroll (WI) Pioneers           Home   
+12             Carroll (WI) Pioneers           Home   
+13             Carroll (WI) Pioneers           Away   
+14             Carroll (WI) Pioneers           Home   
+15                   Ripon Red Hawks           Home   
+16                   Ripon Red Hawks           Home   
+17                   Ripon Red Hawks           Away   
+18                   Ripon Red Hawks           Away   
+19                   Ripon Red Hawks           Away   
+20                   Ripon Red Hawks           Away   
+21                   Ripon Red Hawks           Home   
+22                   Ripon Red Hawks           Away   
+23                 Elmhurst Bluejays           Away   
+24                 Elmhurst Bluejays           Home   
+25                 Elmhurst Bluejays           Away   
+26                 Elmhurst Bluejays           Home   
+27                 Elmhurst Bluejays           Home   
+28                 Elmhurst Bluejays           Home   
+29                 Elmhurst Bluejays           Home   
+30                 Elmhurst Bluejays           Away   
+31              Hope Flying Dutchmen           Home   
+32              Hope Flying Dutchmen           Home   
+33              Hope Flying Dutchmen           Home   
+34              Hope Flying Dutchmen           Away   
+35              Hope Flying Dutchmen           Away   
+36              Hope Flying Dutchmen           Away   
+37  Gustavus Adolphus Golden Gusties  Neutral Court   
+38  Gustavus Adolphus Golden Gusties           Away   
+39  Gustavus Adolphus Golden Gusties  Neutral Court   
+40  Gustavus Adolphus Golden Gusties           Away   
+41  Gustavus Adolphus Golden Gusties           Home   
+42  Gustavus Adolphus Golden Gusties           Home   
+43  Gustavus Adolphus Golden Gusties           Away   
+44  Gustavus Adolphus Golden Gusties           Home   
+45                     Olivet Comets           Home   
+46                     Olivet Comets           Home   
+47                     Olivet Comets           Away   
+48                     Olivet Comets           Home   
+49                     Olivet Comets           Home   
+50                     Olivet Comets           Away   
+51                     Olivet Comets           Away   
+52                        Alma Scots           Away   
+53                        Alma Scots           Away   
+54                        Alma Scots           Away   
+55                        Alma Scots           Home   
+56                        Alma Scots  Neutral Court   
+57                        Alma Scots           Away   
+58                        Alma Scots           Home   
+59                        Alma Scots           Home   
+
+                                         opponent_url  \
+0   https://fastscout.fastmodelsports.com/teams/nk...   
+1   https://fastscout.fastmodelsports.com/teams/NY...   
+2   https://fastscout.fastmodelsports.com/teams/wI...   
+3   https://fastscout.fastmodelsports.com/teams/HR...   
+4   https://fastscout.fastmodelsports.com/teams/1P...   
+5   https://fastscout.fastmodelsports.com/teams/s7...   
+6   https://fastscout.fastmodelsports.com/teams/UM...   
+7   https://fastscout.fastmodelsports.com/teams/YN...   
+8   https://fastscout.fastmodelsports.com/teams/aj...   
+9   https://fastscout.fastmodelsports.com/teams/5Y...   
+10  https://fastscout.fastmodelsports.com/teams/j2...   
+11  https://fastscout.fastmodelsports.com/teams/Ur...   
+12  https://fastscout.fastmodelsports.com/teams/Sp...   
+13  https://fastscout.fastmodelsports.com/teams/23...   
+14  https://fastscout.fastmodelsports.com/teams/jB...   
+15  https://fastscout.fastmodelsports.com/teams/wI...   
+16  https://fastscout.fastmodelsports.com/teams/md...   
+17  https://fastscout.fastmodelsports.com/teams/YN...   
+18  https://fastscout.fastmodelsports.com/teams/2V...   
+19  https://fastscout.fastmodelsports.com/teams/em...   
+20  https://fastscout.fastmodelsports.com/teams/r8...   
+21  https://fastscout.fastmodelsports.com/teams/Z-...   
+22  https://fastscout.fastmodelsports.com/teams/Ml...   
+23  https://fastscout.fastmodelsports.com/teams/NY...   
+24  https://fastscout.fastmodelsports.com/teams/9I...   
+25  https://fastscout.fastmodelsports.com/teams/HR...   
+26  https://fastscout.fastmodelsports.com/teams/YN...   
+27  https://fastscout.fastmodelsports.com/teams/jX...   
+28  https://fastscout.fastmodelsports.com/teams/0x...   
+29  https://fastscout.fastmodelsports.com/teams/jB...   
+30  https://fastscout.fastmodelsports.com/teams/23...   
+31  https://fastscout.fastmodelsports.com/teams/rb...   
+32  https://fastscout.fastmodelsports.com/teams/B1...   
+33  https://fastscout.fastmodelsports.com/teams/wI...   
+34  https://fastscout.fastmodelsports.com/teams/dS...   
+35  https://fastscout.fastmodelsports.com/teams/YN...   
+36  https://fastscout.fastmodelsports.com/teams/D9...   
+37  https://fastscout.fastmodelsports.com/teams/S1...   
+38  https://fastscout.fastmodelsports.com/teams/LU...   
+39  https://fastscout.fastmodelsports.com/teams/Ux...   
+40  https://fastscout.fastmodelsports.com/teams/BV...   
+41  https://fastscout.fastmodelsports.com/teams/Tf...   
+42  https://fastscout.fastmodelsports.com/teams/YN...   
+43  https://fastscout.fastmodelsports.com/teams/4k...   
+44  https://fastscout.fastmodelsports.com/teams/k8...   
+45  https://fastscout.fastmodelsports.com/teams/B1...   
+46  https://fastscout.fastmodelsports.com/teams/rb...   
+47  https://fastscout.fastmodelsports.com/teams/S1...   
+48  https://fastscout.fastmodelsports.com/teams/J7...   
+49  https://fastscout.fastmodelsports.com/teams/Ux...   
+50  https://fastscout.fastmodelsports.com/teams/D9...   
+51  https://fastscout.fastmodelsports.com/teams/YN...   
+52  https://fastscout.fastmodelsports.com/teams/l6...   
+53  https://fastscout.fastmodelsports.com/teams/JS...   
+54  https://fastscout.fastmodelsports.com/teams/3A...   
+55  https://fastscout.fastmodelsports.com/teams/D-...   
+56  https://fastscout.fastmodelsports.com/teams/o6...   
+57  https://fastscout.fastmodelsports.com/teams/W3...   
+58  https://fastscout.fastmodelsports.com/teams/5N...   
+59  https://fastscout.fastmodelsports.com/teams/l8...   
+
+                                             game_url  \
+0   https://fastscout.fastmodelsports.com/teams/YN...   
+1   https://fastscout.fastmodelsports.com/teams/YN...   
+2   https://fastscout.fastmodelsports.com/teams/YN...   
+3   https://fastscout.fastmodelsports.com/teams/YN...   
+4   https://fastscout.fastmodelsports.com/teams/YN...   
+5   https://fastscout.fastmodelsports.com/teams/YN...   
+6   https://fastscout.fastmodelsports.com/teams/YN...   
+7   https://fastscout.fastmodelsports.com/teams/nk...   
+8   https://fastscout.fastmodelsports.com/teams/nk...   
+9   https://fastscout.fastmodelsports.com/teams/nk...   
+10  https://fastscout.fastmodelsports.com/teams/nk...   
+11  https://fastscout.fastmodelsports.com/teams/nk...   
+12  https://fastscout.fastmodelsports.com/teams/nk...   
+13  https://fastscout.fastmodelsports.com/teams/nk...   
+14  https://fastscout.fastmodelsports.com/teams/nk...   
+15  https://fastscout.fastmodelsports.com/teams/NY...   
+16  https://fastscout.fastmodelsports.com/teams/NY...   
+17  https://fastscout.fastmodelsports.com/teams/NY...   
+18  https://fastscout.fastmodelsports.com/teams/NY...   
+19  https://fastscout.fastmodelsports.com/teams/NY...   
+20  https://fastscout.fastmodelsports.com/teams/NY...   
+21  https://fastscout.fastmodelsports.com/teams/NY...   
+22  https://fastscout.fastmodelsports.com/teams/NY...   
+23  https://fastscout.fastmodelsports.com/teams/wI...   
+24  https://fastscout.fastmodelsports.com/teams/wI...   
+25  https://fastscout.fastmodelsports.com/teams/wI...   
+26  https://fastscout.fastmodelsports.com/teams/wI...   
+27  https://fastscout.fastmodelsports.com/teams/wI...   
+28  https://fastscout.fastmodelsports.com/teams/wI...   
+29  https://fastscout.fastmodelsports.com/teams/wI...   
+30  https://fastscout.fastmodelsports.com/teams/wI...   
+31  https://fastscout.fastmodelsports.com/teams/HR...   
+32  https://fastscout.fastmodelsports.com/teams/HR...   
+33  https://fastscout.fastmodelsports.com/teams/HR...   
+34  https://fastscout.fastmodelsports.com/teams/HR...   
+35  https://fastscout.fastmodelsports.com/teams/HR...   
+36  https://fastscout.fastmodelsports.com/teams/HR...   
+37  https://fastscout.fastmodelsports.com/teams/1P...   
+38  https://fastscout.fastmodelsports.com/teams/1P...   
+39  https://fastscout.fastmodelsports.com/teams/1P...   
+40  https://fastscout.fastmodelsports.com/teams/1P...   
+41  https://fastscout.fastmodelsports.com/teams/1P...   
+42  https://fastscout.fastmodelsports.com/teams/1P...   
+43  https://fastscout.fastmodelsports.com/teams/1P...   
+44  https://fastscout.fastmodelsports.com/teams/1P...   
+45  https://fastscout.fastmodelsports.com/teams/s7...   
+46  https://fastscout.fastmodelsports.com/teams/s7...   
+47  https://fastscout.fastmodelsports.com/teams/s7...   
+48  https://fastscout.fastmodelsports.com/teams/s7...   
+49  https://fastscout.fastmodelsports.com/teams/s7...   
+50  https://fastscout.fastmodelsports.com/teams/s7...   
+51  https://fastscout.fastmodelsports.com/teams/s7...   
+52  https://fastscout.fastmodelsports.com/teams/UM...   
+53  https://fastscout.fastmodelsports.com/teams/UM...   
+54  https://fastscout.fastmodelsports.com/teams/UM...   
+55  https://fastscout.fastmodelsports.com/teams/UM...   
+56  https://fastscout.fastmodelsports.com/teams/UM...   
+57  https://fastscout.fastmodelsports.com/teams/UM...   
+58  https://fastscout.fastmodelsports.com/teams/UM...   
+59  https://fastscout.fastmodelsports.com/teams/UM...   
+
+                                            video_url  \
+0   https://editor-web.synergysports.com/video?pla...   
+1   https://editor-web.synergysports.com/video?pla...   
+2   https://editor-web.synergysports.com/video?pla...   
+3   https://editor-web.synergysports.com/video?pla...   
+4   https://editor-web.synergysports.com/video?pla...   
+5   https://editor-web.synergysports.com/video?pla...   
+6   https://editor-web.synergysports.com/video?pla...   
+7   https://editor-web.synergysports.com/video?pla...   
+8   https://editor-web.synergysports.com/video?pla...   
+9   https://editor-web.synergysports.com/video?pla...   
+10  https://editor-web.synergysports.com/video?pla...   
+11  https://editor-web.synergysports.com/video?pla...   
+12  https://editor-web.synergysports.com/video?pla...   
+13  https://editor-web.synergysports.com/video?pla...   
+14  https://editor-web.synergysports.com/video?pla...   
+15  https://editor-web.synergysports.com/video?pla...   
+16  https://editor-web.synergysports.com/video?pla...   
+17  https://editor-web.synergysports.com/video?pla...   
+18  https://editor-web.synergysports.com/video?pla...   
+19  https://editor-web.synergysports.com/video?pla...   
+20  https://editor-web.synergysports.com/video?pla...   
+21  https://editor-web.synergysports.com/video?pla...   
+22  https://editor-web.synergysports.com/video?pla...   
+23  https://editor-web.synergysports.com/video?pla...   
+24  https://editor-web.synergysports.com/video?pla...   
+25  https://editor-web.synergysports.com/video?pla...   
+26  https://editor-web.synergysports.com/video?pla...   
+27  https://editor-web.synergysports.com/video?pla...   
+28  https://editor-web.synergysports.com/video?pla...   
+29  https://editor-web.synergysports.com/video?pla...   
+30  https://editor-web.synergysports.com/video?pla...   
+31  https://editor-web.synergysports.com/video?pla...   
+32  https://editor-web.synergysports.com/video?pla...   
+33  https://editor-web.synergysports.com/video?pla...   
+34  https://editor-web.synergysports.com/video?pla...   
+35  https://editor-web.synergysports.com/video?pla...   
+36  https://editor-web.synergysports.com/video?pla...   
+37  https://editor-web.synergysports.com/video?pla...   
+38  https://editor-web.synergysports.com/video?pla...   
+39  https://editor-web.synergysports.com/video?pla...   
+40  https://editor-web.synergysports.com/video?pla...   
+41  https://editor-web.synergysports.com/video?pla...   
+42  https://editor-web.synergysports.com/video?pla...   
+43  https://editor-web.synergysports.com/video?pla...   
+44  https://editor-web.synergysports.com/video?pla...   
+45  https://editor-web.synergysports.com/video?pla...   
+46  https://editor-web.synergysports.com/video?pla...   
+47  https://editor-web.synergysports.com/video?pla...   
+48  https://editor-web.synergysports.com/video?pla...   
+49  https://editor-web.synergysports.com/video?pla...   
+50  https://editor-web.synergysports.com/video?pla...   
+51  https://editor-web.synergysports.com/video?pla...   
+52  https://editor-web.synergysports.com/video?pla...   
+53  https://editor-web.synergysports.com/video?pla...   
+54  https://editor-web.synergysports.com/video?pla...   
+55  https://editor-web.synergysports.com/video?pla...   
+56  https://editor-web.synergysports.com/video?pla...   
+57  https://editor-web.synergysports.com/video?pla...   
+58  https://editor-web.synergysports.com/video?pla...   
+59  https://editor-web.synergysports.com/video?pla...   
+
+             synergy_game_id  \
+0   6ac6ee2d34559f81e3ab11c7   
+1   6abc2667a50466db6de75139   
+2   6ac6ee2d34559f81e3ab11c8   
+3   6ab8194c211bee6ed9ce80bd   
+4   6abc2e9c5676e45fb3fa628b   
+5   6ab8be88d87a12f99c5b7186   
+6   6ab808e56b01d67f9f75ecdd   
+7   6ac6ee2d34559f81e3ab11c7   
+8   6ac863ffc96551d142afd4d1   
+9   6abc29ee707032b7a5178be9   
+10  6abffd9c594c73244baac890   
+11  6ac6e97b8b4c50fc4d0bdcaa   
+12  6ac00828752df664bceb4312   
+13  6ac85e25db530ec6c142e2a1   
+14  6ac862d5782e5b131936e663   
+15  6abc2667a50466db6de75137   
+16  6abc2667a50466db6de75138   
+17  6abc2667a50466db6de75139   
+18  6abc2667a50466db6de7513a   
+19  6abc14d40a235528c9778e92   
+20  6abc2667a50466db6de7513b   
+21  6abc2667a50466db6de7513c   
+22  6abc1e34b57b8cec75e8596a   
+23  6abc2667a50466db6de75137   
+24  6abeb580305bf1f84d1fca8a   
+25  6ab818207c04d5284e260159   
+26  6ac6ee2d34559f81e3ab11c8   
+27  6ac862d5782e5b131936e666   
+28  6abd40d556451d1dfdf7a449   
+29  6ac862d5782e5b131936e662   
+30  6ac85e25db530ec6c142e2a2   
+31  6ab818207c04d5284e260157   
+32  6ab818207c04d5284e260158   
+33  6ab818207c04d5284e260159   
+34  6ab8194c211bee6ed9ce80bc   
+35  6ab8194c211bee6ed9ce80bd   
+36  6ab8194c211bee6ed9ce80be   
+37  6ab956e03064cdc0afa3f84e   
+38  6af13923a457001dbd2ab1d6   
+39  6abc2fc7de4f83758d0df1fa   
+40  6abc2fc7de4f83758d0df1fb   
+41  6abc2e9c5676e45fb3fa628a   
+42  6abc2e9c5676e45fb3fa628b   
+43  6adf6dfa952c150e4117ab36   
+44  6abc2e9c5676e45fb3fa628c   
+45  6ab8bd5d0414c244b2d5973e   
+46  6ab8bd5d0414c244b2d5973d   
+47  6ab8be88d87a12f99c5b7184   
+48  6aa4d15c802ef46f8304b3f2   
+49  6ab8bd5d0414c244b2d5973c   
+50  6ab8be88d87a12f99c5b7185   
+51  6ab8be88d87a12f99c5b7186   
+52  6ab808e56b01d67f9f75ecd9   
+53  6ab808e56b01d67f9f75ecda   
+54  6ab808e56b01d67f9f75ecdb   
+55  6ab807b91605a5d96cca9063   
+56  6ab807ba1605a5d96cca906c   
+57  6ab808e56b01d67f9f75ecdc   
+58  6ab807b91605a5d96cca9064   
+59  6ab807b91605a5d96cca9065   
+
+                                 synergy_boxscore_url outcome  team_score  \
+0   https://apps.synergysports.com/basketball/game...       W        78.0   
+1   https://apps.synergysports.com/basketball/game...       W        73.0   
+2   https://apps.synergysports.com/basketball/game...       L        65.0   
+3   https://apps.synergysports.com/basketball/game...       W        69.0   
+4   https://apps.synergysports.com/basketball/game...       L        60.0   
+5   https://apps.synergysports.com/basketball/game...       W        69.0   
+6   https://apps.synergysports.com/basketball/game...    None         NaN   
+7   https://apps.synergysports.com/basketball/game...       L        74.0   
+8   https://apps.synergysports.com/basketball/game...       L        74.0   
+9   https://apps.synergysports.com/basketball/game...       W        71.0   
+10  https://apps.synergysports.com/basketball/game...       L        57.0   
+11  https://apps.synergysports.com/basketball/game...       L        66.0   
+12  https://apps.synergysports.com/basketball/game...       W        86.0   
+13  https://apps.synergysports.com/basketball/game...       L        48.0   
+14  https://apps.synergysports.com/basketball/game...       L        51.0   
+15  https://apps.synergysports.com/basketball/game...       L        52.0   
+16  https://apps.synergysports.com/basketball/game...       L        68.0   
+17  https://apps.synergysports.com/basketball/game...       L        70.0   
+18  https://apps.synergysports.com/basketball/game...       W        84.0   
+19  https://apps.synergysports.com/basketball/game...       W        69.0   
+20  https://apps.synergysports.com/basketball/game...       L        59.0   
+21  https://apps.synergysports.com/basketball/game...       L        63.0   
+22  https://apps.synergysports.com/basketball/game...       W        60.0   
+23  https://apps.synergysports.com/basketball/game...       W        81.0   
+24  https://apps.synergysports.com/basketball/game...       W        75.0   
+25  https://apps.synergysports.com/basketball/game...       L        62.0   
+26  https://apps.synergysports.com/basketball/game...       W        73.0   
+27  https://apps.synergysports.com/basketball/game...       W        92.0   
+28  https://apps.synergysports.com/basketball/game...       W        72.0   
+29  https://apps.synergysports.com/basketball/game...       W        68.0   
+30  https://apps.synergysports.com/basketball/game...       W        73.0   
+31  https://apps.synergysports.com/basketball/game...       W        90.0   
+32  https://apps.synergysports.com/basketball/game...       W        79.0   
+33  https://apps.synergysports.com/basketball/game...       W        68.0   
+34  https://apps.synergysports.com/basketball/game...       L        69.0   
+35  https://apps.synergysports.com/basketball/game...       L        68.0   
+36  https://apps.synergysports.com/basketball/game...       W        77.0   
+37  https://apps.synergysports.com/basketball/game...       W        87.0   
+38  https://apps.synergysports.com/basketball/game...       L        76.0   
+39  https://apps.synergysports.com/basketball/game...       W       118.0   
+40  https://apps.synergysports.com/basketball/game...       W        94.0   
+41  https://apps.synergysports.com/basketball/game...       W        88.0   
+42  https://apps.synergysports.com/basketball/game...       W        68.0   
+43  https://apps.synergysports.com/basketball/game...       W        92.0   
+44  https://apps.synergysports.com/basketball/game...       W        93.0   
+45  https://apps.synergysports.com/basketball/game...       W        85.0   
+46  https://apps.synergysports.com/basketball/game...       W        87.0   
+47  https://apps.synergysports.com/basketball/game...       L        62.0   
+48  https://apps.synergysports.com/basketball/game...       W        89.0   
+49  https://apps.synergysports.com/basketball/game...       W        97.0   
+50  https://apps.synergysports.com/basketball/game...       W        77.0   
+51  https://apps.synergysports.com/basketball/game...       L        62.0   
+52  https://apps.synergysports.com/basketball/game...       L        71.0   
+53  https://apps.synergysports.com/basketball/game...       W        87.0   
+54  https://apps.synergysports.com/basketball/game...       L        82.0   
+55  https://apps.synergysports.com/basketball/game...       W        82.0   
+56  https://apps.synergysports.com/basketball/game...       W       105.0   
+57  https://apps.synergysports.com/basketball/game...       W        69.0   
+58  https://apps.synergysports.com/basketball/game...       L        63.0   
+59  https://apps.synergysports.com/basketball/game...       L        75.0   
+
+    opponent_score  point_margin   season Upcoming  
+0             74.0           4.0  2026-27       No  
+1             70.0           3.0  2026-27       No  
+2             73.0          -8.0  2026-27       No  
+3             68.0           1.0  2026-27       No  
+4             68.0          -8.0  2026-27       No  
+5             62.0           7.0  2026-27       No  
+6              NaN           NaN  2026-27      Yes  
+7             78.0          -4.0  2026-27       No  
+8             80.0          -6.0  2026-27       No  
+9             65.0           6.0  2026-27       No  
+10            71.0         -14.0  2026-27       No  
+11            92.0         -26.0  2026-27       No  
+12            85.0           1.0  2026-27       No  
+13            81.0         -33.0  2026-27       No  
+14            64.0         -13.0  2026-27       No  
+15            81.0         -29.0  2026-27       No  
+16            74.0          -6.0  2026-27       No  
+17            73.0          -3.0  2026-27       No  
+18            79.0           5.0  2026-27       No  
+19            66.0           3.0  2026-27       No  
+20            61.0          -2.0  2026-27       No  
+21            72.0          -9.0  2026-27       No  
+22            57.0           3.0  2026-27       No  
+23            52.0          29.0  2026-27       No  
+24            60.0          15.0  2026-27       No  
+25            68.0          -6.0  2026-27       No  
+26            65.0           8.0  2026-27       No  
+27            76.0          16.0  2026-27       No  
+28            57.0          15.0  2026-27       No  
+29            52.0          16.0  2026-27       No  
+30            67.0           6.0  2026-27       No  
+31            63.0          27.0  2026-27       No  
+32            59.0          20.0  2026-27       No  
+33            62.0           6.0  2026-27       No  
+34            74.0          -5.0  2026-27       No  
+35            69.0          -1.0  2026-27       No  
+36            54.0          23.0  2026-27       No  
+37            59.0          28.0  2026-27       No  
+38            77.0          -1.0  2026-27       No  
+39            76.0          42.0  2026-27       No  
+40            67.0          27.0  2026-27       No  
+41            69.0          19.0  2026-27       No  
+42            60.0           8.0  2026-27       No  
+43            72.0          20.0  2026-27       No  
+44            61.0          32.0  2026-27       No  
+45            70.0          15.0  2026-27       No  
+46            75.0          12.0  2026-27       No  
+47            71.0          -9.0  2026-27       No  
+48            74.0          15.0  2026-27       No  
+49            62.0          35.0  2026-27       No  
+50            65.0          12.0  2026-27       No  
+51            69.0          -7.0  2026-27       No  
+52            72.0          -1.0  2026-27       No  
+53            58.0          29.0  2026-27       No  
+54            91.0          -9.0  2026-27       No  
+55            70.0          12.0  2026-27       No  
+56            82.0          23.0  2026-27       No  
+57            68.0           1.0  2026-27       No  
+58            75.0         -12.0  2026-27       No  
+59            88.0         -13.0  2026-27       No  
+  [time] 02_parse_every_team_schedule_scrape_live_from: 6.2 min
+
+===== cell 9  =====
+
+===== cell 11  =====
+    jersey_number                  PLAYER GP-GS   MIN      FGM-A    FG%  \
+0            14.0            Mikey Wildes     -     -          -      -   
+1            25.0             Taveon Vann   2-0     6    0.5-0.5   100%   
+2            23.0          Mauryon Turner     -     -          -      -   
+3            12.0  Tyshawn Teague-Johnson   6-6    29    2.7-8.8  30.2%   
+4            35.0           Rashad Rogers   6-6    25    2.3-5.3  43.8%   
+5             5.0         Isaiah Robinson   6-6    28    1.8-5.0  36.7%   
+6            11.0            Luke Paddock   2-0     2    0.0-0.5     0%   
+7             2.0           Kelton McEwen   6-6    34    4.7-9.5  49.1%   
+8            21.0            Brock Marino   3-0    14    0.7-3.3    20%   
+9            15.0           Collin Madson   6-6    39   6.2-14.0    44%   
+10            1.0            JR Lukenbill   5-0    15    1.8-4.2  42.9%   
+11            0.0         Agape Keyes Jr.     -     -          -      -   
+12           20.0           Chris Johnson     -     -          -      -   
+13            3.0              Zay Howard     -     -          -      -   
+14           33.0         Trent Grunewald   4-0    15    1.2-3.5  35.7%   
+15           10.0         Darius Chestnut   5-0    14    1.2-3.0    40%   
+16           24.0         Zavier Castillo   4-0     7    0.5-0.8  66.7%   
+17           27.0          Jonathan Aluyi     -     -          -      -   
+18            NaN              Team Total     6  1225  21.8-53.5  40.8%   
+19            NaN                Opponent     6  1225  24.7-55.3  44.6%   
+
+       3PM-A    3P%   3P-R      FTM-A    FT%   PTS   ORB   DRB   REB   AST  \
+0          -      -      -          -      -     -     -     -     -     -   
+1    0.0-0.0      -     0%    1.5-2.0    75%   2.5   1.0   1.0   2.0   0.0   
+2          -      -      -          -      -     -     -     -     -     -   
+3    0.7-2.8  23.5%  32.1%    1.3-2.5  53.3%   7.3   1.7   5.7   7.3   1.3   
+4    0.2-1.0  16.7%  18.8%    2.2-3.5  61.9%   7.0   1.5   3.7   5.2   1.0   
+5    0.8-2.5  33.3%    50%    1.5-3.2  47.4%   6.0   1.0   2.0   3.0   2.7   
+6    0.0-0.5     0%   100%    0.0-0.0      -   0.0   0.0   0.0   0.0   0.0   
+7    2.5-6.2  40.5%  64.9%    0.8-0.8   100%  12.7   0.3   0.7   1.0   1.3   
+8    0.0-0.3     0%    10%    1.0-1.7    60%   2.3   1.7   1.3   3.0   0.3   
+9    1.2-4.5  25.9%  32.1%   9.8-11.7  84.3%  23.3   1.8   4.0   5.8   2.7   
+10   0.6-2.0    30%  47.6%    0.6-1.0    60%   4.8   1.0   2.2   3.2   0.2   
+11         -      -      -          -      -     -     -     -     -     -   
+12         -      -      -          -      -     -     -     -     -     -   
+13         -      -      -          -      -     -     -     -     -     -   
+14   1.2-2.5    50%  71.4%    0.5-0.5   100%   4.2   0.8   2.0   2.8   0.5   
+15   0.2-1.2  16.7%    40%    1.2-1.4  85.7%   3.8   0.8   1.4   2.2   0.4   
+16   0.0-0.0      -     0%    0.0-0.5     0%   1.0   0.0   0.0   0.0   0.0   
+17         -      -      -          -      -     -     -     -     -     -   
+18  6.8-21.7  31.5%  40.5%  18.5-25.8  71.6%  69.0  11.0  23.0  34.0  10.0   
+19  8.2-21.2  38.6%  38.3%  11.7-16.5  70.7%  69.2   8.8  22.8  31.7  10.8   
+
+      TO  STL  BLK    PF  
+0      -    -    -     -  
+1    1.0  0.0  0.0   1.0  
+2      -    -    -     -  
+3    2.0  1.5  1.3   2.2  
+4    2.5  0.5  1.2   2.7  
+5    2.2  2.3  0.0   3.5  
+6    0.5  0.0  0.0   0.0  
+7    1.0  0.7  0.0   1.7  
+8    1.7  0.0  0.0   1.3  
+9    1.2  1.2  0.2   1.5  
+10   0.8  0.2  0.4   2.4  
+11     -    -    -     -  
+12     -    -    -     -  
+13     -    -    -     -  
+14   0.2  0.0  0.0   1.0  
+15   1.2  1.0  0.0   1.4  
+16   0.0  0.0  0.0   0.2  
+17     -    -    -     -  
+18  13.2  7.2  3.0  16.5  
+19  13.0  6.8  4.0  20.5  
+
+===== cell 13 03_investigate_playerstattable_tile_widgets =====
+
+===== cell 15 04_investigate_myteam_analytics_dashboard =====
+
+===== cell 16 05_investigate_myteam_analytics_dashboard_2 =====
+
+===== cell 17 06_investigate_myteam_analytics_dashboard_3 =====
+
+===== cell 18 07_investigate_myteam_analytics_dashboard_4 =====
+
+===== cell 20  =====
+Overall record (W-L): 4-2
+outcome location  L  W  games
+0           Away  2  1      3
+1           Home  0  3      3
+  location  avg_point_margin
+0     Away              -4.0
+1     Home               3.7
+
+===== cell 22 08_parse_each_opponent_fastscout_scoutbuilder =====
+Found 0 PDF scout report(s) and 7 HTML scout report(s):
+ - 11_14_26 Ripon Red Hawks @ UW-Whitewater_scout.html
+ - 11_18_26 UW-Whitewater @ Elmhurst Bluejays_scout.html
+ - 11_24_26 Hope Flying Dutchmen @ UW-Whitewater_scout.html
+ - 11_28_26 UW-Whitewater @ Gustavus Adolphus Golden Gusties_scout.html
+ - 11_7_26 UW-Whitewater @ Carroll (WI) Pioneers_scout.html
+ - 12_5_26 Olivet Comets @ UW-Whitewater_scout.html
+ - 12_5_26 UW-Whitewater @ UW-River Falls_scout.html
+  Parsed 'Carroll (WI) Pioneers' (.html): 121 elements, 1 tables

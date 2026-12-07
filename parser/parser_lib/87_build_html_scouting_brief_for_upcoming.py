@@ -1324,7 +1324,11 @@ table.pc2 td { padding: 0; border: none; text-align: left; white-space: normal; 
 table.pc2 .p-hd-nm { display: none; }
 .pc-top-in { display: flex; align-items: center; gap: 10px; padding: 6px 10px; background: #f4f2f8; }
 .pc-top-in .photo-thumb { width: 46px; height: 46px; margin: 0; flex: none; }
-.pc-who { flex: 0 1 auto; min-width: 150px; }
+/* CONFIRMED BUG (fixed 12/7, Bradley's card: the stat numbers ran into each other -- "31.62.88.24.22.0"). The longer roles
+   line (with "Plays like ...") made the name block wide enough to crush the ten stat columns. The name block now wraps its
+   lines and the stats keep room for ten readable columns. */
+.pc-who { flex: 1 1 260px; min-width: 150px; }
+.pc-roles .pc-ri { white-space: nowrap; }
 .pc-phw { position: relative; flex: none; }
 /* (12/6, "Make the Offensive and Defensive roles a little more prevalent") bigger and darker than the bio above them */
 .pc-roles { font-size: 0.8rem; font-weight: 600; color: #1f1f1f; margin-top: 3px; line-height: 1.35; }
@@ -1335,7 +1339,7 @@ table.pc2 .p-hd-nm { display: none; }
 .pc-num { position: absolute; right: -9px; bottom: -2px; background: var(--warhawk-purple, #4E2A84); color: #fff;
           font-size: 0.68rem; font-weight: 800; line-height: 1; padding: 2px 5px; border-radius: 9px;
           border: 1.5px solid #fff; font-variant-numeric: tabular-nums; }
-.pc-hst { flex: 1; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); text-align: center; margin: 0 6px; }
+.pc-hst { flex: 1 0 400px; display: grid; grid-template-columns: repeat(10, minmax(38px, 1fr)); text-align: center; margin: 0 6px; }
 .pc-hst > div { padding: 0 2px; }
 .pc-hst b { display: block; font-size: 0.86rem; font-weight: 400; font-variant-numeric: tabular-nums; }
 /* (12/5) the team leader in a stat */
@@ -6394,6 +6398,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 # Like' to the right of the defensive role with a small amount of information next to the plays like name. Then
                 # put the rest of the info in the '14 more' expander.")
                 + ('<div class="pc-roles">' + " &middot; ".join(
+                    f'<span class="pc-ri">{x_}</span>' for x_ in
                     [f'<span class="pc-rk">{k_}</span> {h_.replace("Role: ", "", 1)}' for k_, h_ in (("Off", r.get("role_off")), ("Def", r.get("role_def"))) if h_]
                     + ([_sim_short(r.get("similar"))] if _sim_short(r.get("similar")) else []))
                    + "</div>" if (r.get("role_off") or r.get("role_def") or _sim_short(r.get("similar"))) else "")
@@ -7872,6 +7877,18 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 print(f"  [brief] Film Tagging batches not read ({type(_fbe).__name__}: {_fbe})", flush=True)
         return _FT_BATCH
 
+    def _ktv_rows_arrow(rows, title):
+        """(12/7, "Include those other arrows throughout") a purple arrow to Synergy on exactly these clips ('' when none has video)."""
+        try:
+            _ids = [str(x) for x in pd.to_numeric(rows.get("synergy_iid", pd.Series(dtype=float)), errors="coerce").dropna()
+                    .astype("int64").drop_duplicates()] if rows is not None and "synergy_iid" in rows.columns else []
+        except Exception:
+            _ids = []
+        if not _ids:
+            return ""
+        _st = (f"Opens these {len(_ids)} plays in Synergy" + (f" ({len(rows) - len(_ids)} more have no Synergy video)" if len(rows) > len(_ids) else ""))
+        return f'<a class="ktvclip" href="{_sb_esc(_ktv_watch(_ids, title))}"{_SB_NEWTAB} title="{_sb_esc(_st)}" aria-label="{_sb_esc(_st)}"></a>'
+
     def _ktv_untag_flag(rows, what):
         n = len(rows)
         if not n:
@@ -7972,27 +7989,34 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         f'aria-label="{tip}"></a>')
             _l3 = ("catch-and-shoot threes" if _3k == "catch-and-shoot" else f"threes {_KT_3PH.get(_3k, '')}") if _3k else ""
             # --- the sentence ---
+            _stat1 = None
             if topic == "Shooting" and s_("FG3A"):
                 p3 = 100 * s_("FG3M") / s_("FG3A")
                 _a1 = _syn_arrow(m.loc[_all3] if _all3 else None, f"{sur} threes - {short}")
-                t = (f"{_sb_esc(sur)} is a three-point threat ({p3:.0f}%, {s_('FG3M'):.0f}/{s_('FG3A'):.0f}){_a1}" if p3 >= 36 else
-                     f"{_sb_esc(sur)} shoots {p3:.0f}% from three ({s_('FG3M'):.0f}/{s_('FG3A'):.0f}){_a1}")
+                # CONFIRMED CHANGE (requested 12/7: "remove any of the statistics from the headlines. Keep those as the first bullet
+                # points."): the card's sentence keeps the words, its numbers (with their arrows) are the first bullet
+                t = (f"{_sb_esc(sur)} is a three-point threat" if p3 >= 36 else f"{_sb_esc(sur)} is not a three-point threat")
+                _stat1 = f"{p3:.0f}% from three ({s_('FG3M'):.0f} of {s_('FG3A'):.0f}{_a1})"
                 if len(shots):
                     km, ka = int(shots["_mk"].sum()), len(shots)
                     kp = 100 * km / ka
                     _a2 = _syn_arrow(shots, f"{sur} {_l3} - {short}")
-                    t += (f" and very good with {_l3} ({kp:.0f}%, {km}/{ka}){_a2}" if kp >= 45 else
-                          f" and struggles with {_l3} ({kp:.0f}%, {km}/{ka}){_a2}" if kp <= 34 else f" -- {_l3} {kp:.0f}% ({km}/{ka}){_a2}")
+                    t += (f" and very good with {_l3}" if kp >= 45 else f" and struggles with {_l3}" if kp <= 34 else "")
+                    _stat1 += f", {kp:.0f}% on {_l3} ({km} of {ka}{_a2})"
+                _stat1 += "."
             elif topic == "Foul trouble" and s_("MIN"):
-                t = f"{_sb_esc(sur)} is foul-prone ({40 * s_('PF') / s_('MIN'):.1f} fouls per 40 in {s_('MIN') / gp:.0f} minutes a game)"
+                t = f"{_sb_esc(sur)} is foul-prone"
+                _stat1 = f"{40 * s_('PF') / s_('MIN'):.1f} fouls per 40 minutes, in {s_('MIN') / gp:.0f} minutes a game."
             elif topic == "Late-game fouling" and s_("FTA"):
-                t = f"{_sb_esc(sur)} shoots {100 * s_('FTM') / s_('FTA'):.0f}% from the line ({s_('FTM'):.0f}/{s_('FTA'):.0f})"
+                t = f"{_sb_esc(sur)} at the free-throw line"
+                _stat1 = f"{100 * s_('FTM') / s_('FTA'):.0f}% from the line ({s_('FTM'):.0f} of {s_('FTA'):.0f})."
             else:
                 t = _sb_esc(f"{sur}: {head}")          # (12/6) the sentence is HTML now (it can carry Synergy arrows)
             # --- the bullets ---
             base = shots if len(shots) else m
+            _first = [_stat1] if _stat1 else []
             if not len(base):
-                return t, []
+                return t, _first
             _blank = lambda col: base[col].fillna("").astype(str).str.strip().str.lower().isin(  # noqa: E731
                 {"", "nan", "none", "--", "no play call", "no action"}) if col in base.columns else pd.Series(True, index=base.index)
             _mn = int(globals().get("BRIEF_KTV_PLAYER_MIN_POSS", 3))
@@ -8001,14 +8025,16 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 x = base[~_blank(col)]
                 if not len(x):
                     return []
+                # (12/7, "Include those other arrows throughout") each item carries its own Synergy arrow
+                _ar = lambda k: _syn_arrow(x[x[col].astype(str).str.strip() == k], f"{sur} {k} - {short}")  # noqa: E731
                 if len(shots):
                     g = x.groupby(x[col].astype(str).str.strip())["_mk"].agg(["sum", "count"]).sort_values(["sum", "count"], ascending=False)
-                    return [(k, f"{int(r['sum'])}/{int(r['count'])}") for k, r in g.head(3).iterrows()]
+                    return [(k, f"{int(r['sum'])}/{int(r['count'])}{_ar(k)}") for k, r in g.head(3).iterrows()]
                 x = x[x["_p"].notna()]
                 g = x.groupby(x[col].astype(str).str.strip())["_p"].agg(["mean", "count"])
                 g = g[g["count"] >= _mn].sort_values(["mean", "count"], ascending=False)
-                return [(k, f"{r['mean']:.2f} PPP, {int(r['count'])} Poss") for k, r in g.head(2).iterrows()]
-            out = []
+                return [(k, f"{r['mean']:.2f} PPP, {int(r['count'])} Poss{_ar(k)}") for k, r in g.head(2).iterrows()]
+            out = list(_first)
             pl = _stats("play_call")
             l1 = (f"Be aware of when they run {_ktv_and([f'{_sb_esc(_sb_clean(k))} ({v})' for k, v in pl])}." if pl else
                   "No play calls tagged on these yet.")
@@ -8087,13 +8113,15 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                  + ("at both ends" if weak_o and weak_d else "on offense" if weak_o else "on defense" if weak_d else "")).rstrip()
             if not (weak_o or weak_d):
                 t = f"{_sb_esc(opp_display)}'s {_sb_esc(names)} {unit} has been outscored ({pm:+.0f} in {mins:.0f} minutes)"
-            why = []
+            # CONFIRMED CHANGE (requested 12/7: "Yes, do it for all of them." -- the newer wording on the unit card too)
+            _vs = lambda a_, b_: (f"{'well ' if abs(a_ - b_) >= 0.25 else ''}{'above' if a_ >= b_ else 'below'} "  # noqa: E731
+                                  f"{_sb_esc(opp_display)}'s {b_:.2f} average")
+            out = [f"They are {pm:+.0f} in {mins:.0f} minutes together, the worst of {_sb_esc(opp_display)}'s "
+                   f"{'3-man combinations' if kind == 'combo' else 'five-man lineups'}."]
             if weak_o:
-                why.append(f"their offense scores {v0 - v:.2f} PPP less than the team average ({v:.2f} v {v0:.2f})")
+                out.append(f"On offense they score {v:.2f} PPP ({len(on_o)} Poss" + _ktv_rows_arrow(on_o, f"{names} on offense") + f"), {_vs(v, v0)}.")
             if weak_d:
-                why.append(f"their defense allows {w - w0:.2f} PPP more than the team average ({w:.2f} v {w0:.2f})")
-            out = [f"They are the worst of {_sb_esc(opp_display)}'s {'3-man combinations' if kind == 'combo' else 'five-man lineups'} "
-                   f"({pm:+.0f} +/- in {mins:.0f} minutes)" + (" because " + " and ".join(why) if why else "") + "."]
+                out.append(f"On defense they give up {w:.2f} PPP ({len(on_d)} Poss" + _ktv_rows_arrow(on_d, f"{names} on defense") + f"), {_vs(w, w0)}.")
             covc = ["coach_ball_screen_coverage", "coverage_faced", "defense_coverage"]
             _cov = lambda x: x.reindex(columns=covc).fillna("").astype(str).apply(  # noqa: E731
                 lambda r: next((c for c in r if c.strip() and c.strip().lower() not in ("nan", "none")), ""), axis=1) if len(x) else pd.Series(dtype=object)
@@ -8110,17 +8138,19 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     cg = cg[cg["count"] >= 2].sort_values(["mean", "count"], ascending=[True, False])
                     _bs = bool(re.search(_UNIT_BS, str(k).lower()))
                     if len(cg):
-                        clause = f", especially when teams played {cg.index[0]} ({cg.iloc[0]['mean']:.2f} PPP in {int(cg.iloc[0]['count'])} Poss)"
+                        clause = (f", lowest when teams played {cg.index[0]} ({cg.iloc[0]['mean']:.2f} PPP, {int(cg.iloc[0]['count'])} Poss"
+                                  + _ktv_rows_arrow(x[cv == cg.index[0]], f"{names} v {cg.index[0]}") + ")")
                     elif _bs:
                         cm = x["synergy_string"].astype(str).str.contains("Defense Commits", na=False)
                         if cm.sum() >= 2 and (~cm).sum() >= 2:
                             lo = cm if x[cm]["_p"].mean() <= x[~cm]["_p"].mean() else ~cm
-                            clause = (", especially when teams " + ("sent a second defender to the ball" if lo is cm or lo.equals(cm)
-                                                                    else "stayed home and did not send a second defender")
-                                      + f" ({x[lo]['_p'].mean():.2f} PPP in {int(lo.sum())} Poss)")
+                            clause = (", lowest when teams " + ("sent a second defender to the ball" if lo is cm or lo.equals(cm)
+                                                                 else "stayed home and did not send a second defender")
+                                      + f" ({x[lo]['_p'].mean():.2f} PPP, {int(lo.sum())} Poss" + _ktv_rows_arrow(x[lo], f"{names} ball screens") + ")")
                     # (12/6, requested: "only include the untagged flag if there are some ball screens that are untagged with these 3
                     # on the court") the flag counts THIS unit's possessions of that play with no coverage tagged
-                    out.append(f"They struggle most when they run {_sb_esc(_say(k))} ({r['mean']:.2f} PPP in {int(r['count'])} Poss){clause}."
+                    out.append(f"They score {r['mean']:.2f} PPP on {_sb_esc(_say(k))} ({int(r['count'])} Poss"
+                               + _ktv_rows_arrow(x, f"{names} {k}") + f"){clause}."
                                + (_ktv_untag_flag(x[_cov(x) == ""], "coverages") if _bs else ""))
                     if False:    # (12/6, requested) what every team did against ALL their ball screens is its own key now (83)
                         # what every team has done against ALL of their ball screens
@@ -8141,7 +8171,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _tf, _ta = (100 * on_o["result"].astype(str).str.contains("turnover", case=False).mean(),
                             100 * all_o["result"].astype(str).str.contains("turnover", case=False).mean()) if "result" in on_o.columns else (0, 0)
                 if _tf - _ta >= 5:
-                    out.append(f"They turn it over on {_tf:.0f}% of possessions together ({_ta:.0f}% for the team) -- pressure the ball.")
+                    out.append(f"They turn it over on {_tf:.0f}% of possessions together, against {_ta:.0f}% for {_sb_esc(opp_display)} overall.")
             if weak_d and "synergy_string" in on_d.columns:
                 pt = _pt(on_d)
                 g = on_d.assign(_k=pt)[pt != ""].groupby("_k")["_p"].agg(["mean", "count"])
@@ -8153,9 +8183,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     tail = ""
                     if len(ox) >= 5:
                         fw = ox["player"].dropna().astype(str).value_counts() if "player" in ox.columns else pd.Series(dtype=int)
-                        tail = (f" -- we score {ox['_p'].mean():.2f} PPP on it ({len(ox)} Poss)"
-                                + (f", {_sb_esc(uww_surname(fw.index[0]))} finishing most" if len(fw) else ""))
-                    out.append(f"They struggle most defending {_sb_esc(_say(k))} ({r['mean']:.2f} PPP allowed in {int(r['count'])} Poss){tail}.")
+                        _o0 = float(ours["_p"].mean())
+                        tail = (f", and we score {ox['_p'].mean():.2f} on ours ({len(ox)} Poss), "
+                                f"{'above' if ox['_p'].mean() >= _o0 else 'below'} our {_o0:.2f} average"
+                                + (f", with {_sb_esc(uww_surname(fw.index[0]))} finishing the most" if len(fw) else ""))
+                    if tail:
+                        tail = tail.replace(f"({len(ox)} Poss)", f"({len(ox)} Poss" + _ktv_rows_arrow(ox, f"Our {k}") + ")", 1)
+                    out.append(f"Teams score {r['mean']:.2f} PPP on {_sb_esc(_say(k))} against them ({int(r['count'])} Poss"
+                               + _ktv_rows_arrow(on_d[pt == k], f"{names} defending {k}") + f"){tail}.")
             return t, out
         except Exception as _uce:
             print(f"  [brief] unit card skipped ({type(_uce).__name__}: {_uce})", flush=True)
@@ -8338,6 +8373,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             # paint key into them. They are their own subject.
             if re.search(r"better shots against|take worse shots", h):
                 return "shot-selection"
+            # (12/7) the press key is about THEIR press (our offense) -- "Pressure the actions they turn it over on" (our defense)
+            # had been folded into "Be ready for their Run & Jump press" through the word "press"
+            if re.search(r"^be ready for their .*press$|^break their press|^attack their press", h):
+                return "their-press"
             if re.search(r"\bzone\b|shooting threes|let it fly", h):     # (12/4) before paint: "PAINT TOUCHES v. ZONE" is a zone key
                 return "zone"
             if re.search(r"shot-quality|shot quality|field-goal|\befg", h):   # (12/4) the eFG four factor + the FG% average
@@ -8845,7 +8884,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         # the bullet point and open the synergy edit that shows those plays"). 83 records, for every sentence it builds from a
         # known set of plays, the Synergy play ids behind it (uww_ktv_clip_links.csv); a bullet that matches one is a link to
         # Synergy's video player on exactly those plays (the same editor-web playlist the Play Call Summary rows use).
-        _kcl = {}
+        _kcl, _kcl_in = {}, {}
         try:
             _kcl_df = _sb_d("uww_ktv_clip_links")
             if _kcl_df is not None and not _kcl_df.empty and {"sentence", "iids"} <= set(_kcl_df.columns):
@@ -8854,7 +8893,12 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 for _, _kr_ in _kcl_df.iterrows():
                     _ids_ = str(_kr_["iids"]).split()
                     if _ids_:
-                        _kcl[re.sub(r"\s+", " ", str(_kr_["sentence"])).strip().rstrip(".!?;:").strip().lower()] = _kr_
+                        _sk_ = re.sub(r"\s+", " ", str(_kr_["sentence"])).strip().rstrip(".!?;:").strip().lower()
+                        _anc_ = _sb_clean(_kr_.get("anchor")) if "anchor" in _kcl_df.columns else ""
+                        if _anc_:            # (12/7) an arrow inside the sentence, after this phrase
+                            _kcl_in.setdefault(_sk_, []).append(_kr_)
+                        else:
+                            _kcl[_sk_] = _kr_
         except Exception as _kce:
             print(f"  (key play links not read: {type(_kce).__name__}: {_kce})", flush=True)
 
@@ -8874,20 +8918,47 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             earlier bullet's gets no arrow, so every arrow in a key opens something different."""
             _t = str(x).strip().rstrip(".")
             _k = re.sub(r"\s+", " ", _t).strip().rstrip(".!?;:").strip().lower()
+
+            def _arrow(ids, title, pn):
+                _tip = (f"Opens these {len(ids)} plays in Synergy"
+                        + (f" ({pn - len(ids)} more {'has' if pn - len(ids) == 1 else 'have'} no Synergy video)" if pn > len(ids) else ""))
+                return (f'<a class="ktvclip" href="{_sb_esc(_ktv_watch(ids, title or _t))}"{_SB_NEWTAB} '
+                        f'title="{_sb_esc(_tip)}" aria-label="{_sb_esc(_tip)}"></a>')
+
+            def _fresh(ids):
+                if not ids:
+                    return False
+                if seen is not None:
+                    if frozenset(ids) in seen:
+                        return False
+                    seen.add(frozenset(ids))
+                return True
+
+            _h = _sb_esc(_t)
+            # CONFIRMED CHANGE (requested 12/7: "Include those other arrows throughout our current keys to victory"). 1) arrows INSIDE
+            # the sentence, one after each item 83 registered (the registered text may be a fragment of this sentence); 2) the
+            # sentence's own arrow goes right after its sample ("(44 Poss" / "(13 shots") when it quotes exactly one, else at the end.
+            for _frag, _lst in _kcl_in.items():
+                if _frag != _k and _frag not in _k:
+                    continue
+                for _ir in _lst:
+                    _ids = str(_ir["iids"]).split()
+                    _a = _sb_esc(_sb_clean(_ir.get("anchor")))
+                    if not _a or _a not in _h or _a + '<a class="ktvclip"' in _h or not _fresh(_ids):
+                        continue
+                    _h = _h.replace(_a, _a + _arrow(_ids, _ir.get("title"), int(pd.to_numeric(_ir.get("possessions"), errors="coerce") or len(_ids))), 1)
             _hit = _kcl.get(_k)
             if _hit is None:          # a sentence the staff-match step extended ("... and they are active"): its start still matches
                 _hit = next((v for kk, v in _kcl.items() if len(kk) >= 25 and _k.startswith(kk)), None)
-            if _hit is None:
-                return f"{_sb_esc(_t)}."
-            _ids = str(_hit["iids"]).split()
-            if seen is not None:
-                if frozenset(_ids) in seen:
-                    return f"{_sb_esc(_t)}."
-                seen.add(frozenset(_ids))
-            _n, _p = len(_ids), int(pd.to_numeric(_hit.get("possessions"), errors="coerce") or len(_ids))
-            _tip = (f"Opens these {_n} plays in Synergy" + (f" ({_p - _n} more {'has' if _p - _n == 1 else 'have'} no Synergy video)" if _p > _n else ""))
-            return (f'{_sb_esc(_t)}.<a class="ktvclip" href="{_sb_esc(_ktv_watch(_ids, _hit.get("title") or _t))}"{_SB_NEWTAB} '
-                    f'title="{_sb_esc(_tip)}" aria-label="{_sb_esc(_tip)}"></a>')
+            if _hit is not None:
+                _ids = str(_hit["iids"]).split()
+                if _fresh(_ids):
+                    _ar = _arrow(_ids, _hit.get("title"), int(pd.to_numeric(_hit.get("possessions"), errors="coerce") or len(_ids)))
+                    _sm = list(re.finditer(r"\(\d+ (?:Poss|possessions?|shots?)\b", _h)) or list(re.finditer(r"\b\d+ (?:in|of) \d+\b", _h))
+                    if len(_sm) == 1 and not _h[_sm[0].end():].startswith('<a class="ktvclip"'):
+                        return _h[:_sm[0].end()] + _ar + _h[_sm[0].end():] + "."
+                    return _h + "." + _ar
+            return _h + "."
 
         _ktv_on_card = set()
         if _ktv_cards:
@@ -8929,7 +9000,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     # (12/6, requested) the late-game foul key is its header on the card -- the names carry their FT% (83);
                     # the shooting and late-minutes lines stay in the All-keys table below
                     if re.match(r"(?i)late in games:", _sb_clean(_kr.get("headline"))):
-                        _kw = ""
+                        # (12/7, "remove any of the statistics from the headlines. Keep those as the first bullet points")
+                        # the FT% left the header: the card shows the key's first line ("From the line: ...") and nothing else
+                        _kw = re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z])", _kw)[0] if _kw.startswith("From the line") else ""   # CONFIRMED BUG (fixed 12/7): split on "St." of "St. Martin"
                     # (12/6, requested) a player-tendency key: one sentence and two bullets with untagged flags (_ktv_player_card)
                     _pm_ = _KT_KTV_META.get(_sb_clean(_kr.get("headline")))
                     _pc_ = None
