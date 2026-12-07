@@ -1,8 +1,36 @@
 play_name,key,key2,series,season,file,bytes
 Gold,gold,specialsgold,Specials,2026-27,specialsgold_202627.mp4,2732889
-Gold 30 back,gold30back,specialsgold30back,Specials,2026-27,specialsgold30back_202627.mp4,2092217
 Gold 40 Back,gold40back,specialsgold40back,Specials,2026-27,specialsgold40back_202627.mp4,2573796
 Hawk,hawk,specialshawk,Specials,2026-27,specialshawk_202627.mp4,2823043
 Hawkeye,hawkeye,specialshawkeye,Specials,2026-27,specialshawkeye_202627.mp4,699980
 Secondary,secondary,specialssecondary,Specials,2026-27,specialssecondary_202627.mp4,2227238
 Secondary- RAM,secondaryram,specialssecondaryram,Specials,2026-27,specialssecondaryram_202627.mp4,1386280
+Wizard,wizard,specialswizard,Specials,2026-27,specialswizard_202627.mp4,289516
+Zona,zona,specialszona,Specials,2026-27,specialszona_202627.mp4,4791427
+Gold 30 back,gold30back,specialsgold30back,Specials,2026-27,specialsgold30back_202627.mp4,2092217
+Twins Pitch,twinspitch,twinstwinspitch,Twins,2025-26,twinstwinspitch_202526.mp4,716212
+Snap,,slobsnap,SLOB,2025-26,slobsnap_202526.mp4,64060
+Swirl (No Fist),swirl,overswirl,Over,2025-26,overswirl_202526.mp4,106416
+Top Smash,topsmash,twinstopsmash,Twins,2025-26,twinstopsmash_202526.mp4,1821971
+Twins,,slobtwins,SLOB,2025-26,slobtwins_202526.mp4,218584
+Twins Up,twinsup,twinstwinsup,Twins,2025-26,twinstwinsup_202526.mp4,1469094
+Twins Pitch Keep,twinspitchkeep,twinstwinspitchkeep,Twins,2025-26,twinstwinspitchkeep_202526.mp4,2708537
+Twins Pitch Pistol,twinspitchpistol,twinstwinspitchpistol,Twins,2025-26,twinstwinspitchpistol_202526.mp4,4223128
+Twins Pitch Wrap,twinspitchwrap,twinstwinspitchwrap,Twins,2025-26,twinstwinspitchwrap_202526.mp4,2479713
+Pitch,pitch,transitionpitch,Transition,2025-26,transitionpitch_202526.mp4,67032
+Wildcat,wildcat,specialswildcat,Specials,2025-26,specialswildcat_202526.mp4,2422047
+Rhino,rhino,burstsrhino,Bursts,2025-26,burstsrhino_202526.mp4,820872
+Kentucky,kentucky,specialskentucky,Specials,2025-26,specialskentucky_202526.mp4,760994
+Pistol,pistol,entriespistol,Entries,2025-26,entriespistol_202526.mp4,72765
+"Panther ""P""",pantherp,specialspantherp,Specials,2025-26,specialspantherp_202526.mp4,45818
+"Panther-4 ""P4""",panther4p4,specialspanther4p4,Specials,2025-26,specialspanther4p4_202526.mp4,3616343
+"Panther 2 ""P2""",panther2p2,specialspanther2p2,Specials,2025-26,specialspanther2p2_202526.mp4,3778405
+Get,get,transitionget,Transition,2025-26,transitionget_202526.mp4,133457
+Fox,fox,burstsfox,Bursts,2025-26,burstsfox_202526.mp4,198559
+Cobra,cobra,burstscobra,Bursts,2025-26,burstscobra_202526.mp4,326086
+Cheetah,cheetah,overcheetah,Over,2025-26,overcheetah_202526.mp4,67505
+40 Snap,40snap,snap40snap,Snap,2025-26,snap40snap_202526.mp4,484960
+30 (flip),30,snap30,Snap,2025-26,snap30_202526.mp4,3312258
+20 Snap (flip),20snap,snap20snap,Snap,2025-26,snap20snap_202526.mp4,700577
+"""20""",,elob20,ELOB,2025-26,elob20_202526.mp4,71490
+Zebra,zebra,burstszebra,Bursts,2025-26,burstszebra_202526.mp4,234799
