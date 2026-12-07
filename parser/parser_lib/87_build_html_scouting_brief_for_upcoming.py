@@ -1326,8 +1326,11 @@ table.pc2 .p-hd-nm { display: none; }
 .pc-top-in .photo-thumb { width: 46px; height: 46px; margin: 0; flex: none; }
 .pc-who { flex: 0 1 auto; min-width: 150px; }
 .pc-phw { position: relative; flex: none; }
-.pc-roles { font-size: 0.68rem; margin-top: 1px; }
-.pc-roles .pc-rk { font-size: 0.66rem; font-weight: 800; letter-spacing: 0.4px; color: var(--warhawk-purple); }
+/* (12/6, "Make the Offensive and Defensive roles a little more prevalent") bigger and darker than the bio above them */
+.pc-roles { font-size: 0.8rem; font-weight: 600; color: #1f1f1f; margin-top: 3px; line-height: 1.35; }
+.pc-roles .pc-rk { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.4px; color: var(--warhawk-purple); text-transform: uppercase; }
+.pc-roles .pc-like { font-weight: 500; color: #4a4a4a; }
+.ktend .kt-sim { margin: 4px 0 6px; font-size: 0.74rem; }
 .pc-phw .photo-thumb { width: 46px; height: 46px; margin: 0; }
 .pc-num { position: absolute; right: -9px; bottom: -2px; background: var(--warhawk-purple, #4E2A84); color: #fff;
           font-size: 0.68rem; font-weight: 800; line-height: 1; padding: 2px 5px; border-radius: 9px;
@@ -5962,11 +5965,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             print(f"  [brief] key tendencies skipped for {name} ({type(_ke).__name__}: {_ke})", flush=True)
             return []
 
-    def _kt_html(rows, foul_shown=False):
+    def _kt_html(rows, foul_shown=False, extra=""):
         # foul_shown (12/5 distill pass): the card's header already carries the late-game foul call, so the same call is
         # not repeated as a Key tendency line; it waits under "lower scores", where its numbers still are.
+        # extra (12/6): the full "Plays like" block, first thing inside the "N more" expander (it counts as one more)
         if not rows:
-            return ""
+            return (f'<div class="ktend"><details class="kt-more"><summary>1 more</summary><div class="kt-sim">{extra}</div>'
+                    "</details></div>") if extra else ""
         lab = {"off": "Offense", "def": "Defense", "late": "Late game"}
 
         def _tbl(c):
@@ -6007,8 +6012,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _up = lambda e: e["score"] >= _min and not (foul_shown and e["g"] == "late")  # noqa: E731
         top, rest = [e for e in ents if _up(e)], [e for e in ents if not _up(e)]
         return ('<div class="ktend"><span class="kt-h">Key tendencies</span><ul>' + "".join(_li(e) for e in top) + "</ul>"
-                + (f'<details class="kt-more"><summary>{len(rest)} more</summary><ul>' + "".join(_li(e) for e in rest)
-                   + "</ul></details>" if rest else "") + "</div>")
+                + (f'<details class="kt-more"><summary>{len(rest) + (1 if extra else 0)} more</summary>'
+                   + (f'<div class="kt-sim">{extra}</div>' if extra else "")
+                   + "<ul>" + "".join(_li(e) for e in rest)
+                   + "</ul></details>" if (rest or extra) else "") + "</div>")
 
     _RP_CACHE = {}
 
@@ -6264,6 +6271,17 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                    if (p.get("FTA") or 0) and p["FTA"] < 10
                    and round(float(p.get("FT%") or 0), 1) != 100.0 else "") + "</td>")
 
+    def _sim_short(html):
+        """(12/6) 'Plays like <b>Sam Howard</b> (G · Slasher, Olivet)' for the roles line: the name and his position / role and
+        team, from _similar_of's first sentence (its date dropped)."""
+        _t = re.sub(r"<[^>]+>", "", str(html or ""))
+        _m = re.search(r"Plays like (.+?) \((.+?)\) —", _sb_html.unescape(_t))
+        if not _m:
+            return ""
+        _info = re.sub(r",\s*(?:\d{4}-\d{2}-\d{2}|(?:[A-Z][a-z]{2},\s*)?[A-Z][a-z]{2,8}\.? \d{1,2})\s*$", "", _m.group(2)).replace("position n/a, ", "")
+        return (f'<span class="pc-rk">Plays like</span> {_sb_esc(_m.group(1).strip())} '
+                f'<span class="pc-like">({_sb_esc(_info)})</span>')
+
     def _sim_det(html):
         """(12/5, requested: 'Put the "Plays Like" in an expander for each player and keep it closed by default')."""
         if not html:
@@ -6372,9 +6390,13 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 + ('<span class="thin-ast" title="Too few attempts for a read">*</span>' if r.get("thin") else "")
                 + f'</div><div class="pc-bio">{r.get("bits_bio") or "No roster-page details on file"}</div>'
                 # (12/5) his two roles under the bio -- they were on the old starters row and in the Offense / Defense columns
+                # (12/6, requested: "Make the Offensive and Defensive roles a little more prevalent on the bottom. Add the 'Plays
+                # Like' to the right of the defensive role with a small amount of information next to the plays like name. Then
+                # put the rest of the info in the '14 more' expander.")
                 + ('<div class="pc-roles">' + " &middot; ".join(
-                    f'<span class="pc-rk">{k_}</span> {h_.replace("Role: ", "", 1)}' for k_, h_ in (("Off", r.get("role_off")), ("Def", r.get("role_def"))) if h_)
-                   + "</div>" if (r.get("role_off") or r.get("role_def")) else "")
+                    [f'<span class="pc-rk">{k_}</span> {h_.replace("Role: ", "", 1)}' for k_, h_ in (("Off", r.get("role_off")), ("Def", r.get("role_def"))) if h_]
+                    + ([_sim_short(r.get("similar"))] if _sim_short(r.get("similar")) else []))
+                   + "</div>" if (r.get("role_off") or r.get("role_def") or _sim_short(r.get("similar"))) else "")
                 + (f'<div class="pc-chips">{_chips}</div>' if _chips else "") + f'</div>{_hstats}{_foul}</div></td></tr>')
             if not _stats_row:
                 pass
@@ -6392,8 +6414,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             add(f'<tr class="pc-rd"><td>{_hid}'
                 + "".join(f'<div class="rd-lead">{_sb_esc(x)}</div>' for x in r.get("lead") or [] if not x.startswith("Transfer from"))
                 + _cf_html(r.get("cfflags"))
-                + _kt_html(r.get("ktend"), foul_shown=("pc-foul yes" in _foul or "pc-foul no" in _foul))
-                + _sim_det(r.get("similar"))
+                + _kt_html(r.get("ktend"), foul_shown=("pc-foul yes" in _foul or "pc-foul no" in _foul), extra=r.get("similar") or "")
                 + ("" if _KT_ALL_IN else (f'<div class="rd2"><div class="rd-o"><span class="rd-h">Offense</span>'
                 + (f'<div class="rd-role">{r["role_off"]}</div>' if r.get("role_off") else "") + f'{_li(r.get("off"))}'
                 + ('<div class="rd-tend"><span class="rd-sub">In the clutch (last 5 min, margin &le; 8)</span><ul>'
@@ -8846,8 +8867,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             return ("https://editor-web.synergysports.com/video?playlistUrl=" + _up.quote(_api, safe="")
                     + "&title=" + _up.quote(str(title)))
 
-        def _ktv_bullet(x):
-            """One sentence of a key, escaped, with its trailing period -- a link to its plays when 83 registered them."""
+        def _ktv_bullet(x, seen=None):
+            """One sentence of a key, escaped, with its trailing period -- a link to its plays when 83 registered them.
+            CONFIRMED CHANGE (requested 12/6: "These 3 should have separate synergy edits, or only 2 separate ones on the first 2
+            and not one on the third"). seen = the play sets already linked in this key: a bullet whose plays are exactly an
+            earlier bullet's gets no arrow, so every arrow in a key opens something different."""
             _t = str(x).strip().rstrip(".")
             _k = re.sub(r"\s+", " ", _t).strip().rstrip(".!?;:").strip().lower()
             _hit = _kcl.get(_k)
@@ -8856,6 +8880,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if _hit is None:
                 return f"{_sb_esc(_t)}."
             _ids = str(_hit["iids"]).split()
+            if seen is not None:
+                if frozenset(_ids) in seen:
+                    return f"{_sb_esc(_t)}."
+                seen.add(frozenset(_ids))
             _n, _p = len(_ids), int(pd.to_numeric(_hit.get("possessions"), errors="coerce") or len(_ids))
             _tip = (f"Opens these {_n} plays in Synergy" + (f" ({_p - _n} more {'has' if _p - _n == 1 else 'have'} no Synergy video)" if _p > _n else ""))
             return (f'{_sb_esc(_t)}.<a class="ktvclip" href="{_sb_esc(_ktv_watch(_ids, _hit.get("title") or _t))}"{_SB_NEWTAB} '
@@ -8923,7 +8951,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _kw_s = [x.strip().rstrip(".") for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z0-9])",
                              re.sub(r"(?i)^from the numbers:\s*", "", _kw)) if x.strip().rstrip(".")]
                     if len(_kw_s) >= 2:
-                        _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{_ktv_bullet(x)}</li>" for x in _kw_s) + "</ul>")
+                        _sn_ = set()
+                        _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{_ktv_bullet(x, _sn_)}</li>" for x in _kw_s) + "</ul>")
                     else:
                         _kw_html = f'<div class="lc-s ktv-why">{_ktv_bullet(_kw)}</div>' if _kw else ""
                     if _pc_:
@@ -8957,7 +8986,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                            + (f'<div class="lc-s ktv-why1">{_sb_esc(_lw_s[0])}.</div>' if _lw_s else ""))
                     _det = ""
                     if len(_lw_s) > 1:
-                        _det += '<ul class="ktv-bul">' + "".join(f"<li>{_ktv_bullet(x)}</li>" for x in _lw_s[1:]) + "</ul>"
+                        _sn_ = set()
+                        _det += '<ul class="ktv-bul">' + "".join(f"<li>{_ktv_bullet(x, _sn_)}</li>" for x in _lw_s[1:]) + "</ul>"
                     _det += "".join(_kb[1:])
                     _how = []
                     for _, _kr in _shown.iterrows():
@@ -9165,6 +9195,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 why = _sb_clean(k.get("reasoning")) or _sb_clean(k.get("evidence"))
                 sents = [x_.strip() for x_ in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z0-9])", why) if x_.strip()] if why else []
                 intro, items, linked = "", [], ""
+                _sn_ = set()
                 for sn in sents:
                     mlink = re.match(r"From the numbers:\s*(.+?)\.?$", sn)
                     if mlink:
@@ -9180,7 +9211,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     if src is None:
                         src = next((v for kk, v in smap.items() if kk and (kk in key_ or key_ in kk)), [])
                     chips = "".join(f'<span class="kd-src">{_sb_esc(x_)}</span>' for x_ in src)
-                    items.append(f"<li>{_ktv_bullet(sn)}{chips}</li>")
+                    items.append(f"<li>{_ktv_bullet(sn, _sn_)}{chips}</li>")
                 html_ = ""
                 if items or intro:
                     html_ += '<div class="kd-sec"><div class="kd-h">What it says</div>' + intro + '<ul class="kd-ul">' + "".join(items) + "</ul></div>"
@@ -9259,7 +9290,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _also_txt = ("" if str(k.get("merged_keys") or "").strip().lower() in ("", "nan")
                              else str(k.get("merged_keys")).replace(" | ", " \u00b7 "))
                 # (12/2) each sentence built from known plays opens them in Synergy here too
-                _why_h = " ".join(_ktv_bullet(x) for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z0-9])", _why) if x.strip()) if _why else ""
+                _sn_ = set()
+                _why_h = " ".join(_ktv_bullet(x, _sn_) for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z0-9])", _why) if x.strip()) if _why else ""
                 try:
                     _body = _ktv_detail_html(_ki, k, _psv)
                 except Exception as _kde:

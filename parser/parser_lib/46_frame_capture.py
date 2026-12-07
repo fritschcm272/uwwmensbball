@@ -3270,9 +3270,14 @@ if RUN_FRAME_CAPTURE and not (SYNERGY_EDITOR_TEST and SYNERGY_EDITOR_TEST_ONLY):
         else:
             print(f"Frame capture: VISION_ALSO_GAMES {_nm!r} -- already captured, or not one of the games in the window", flush=True)
     _rank = lambda u: 0 if u not in _vis_kind else (1 if _vis_kind[u] == _first else 2)   # hand-listed, chosen side, other
+    # CONFIRMED BUG (fixed 12/6, "Why is parser_models not bringing in our latest game? Is it because it did 2 of the banked
+    # games first?" -- yes: Caltech@CalLutheran and CalLutheran@Whittier took both VISION_MAX_GAMES_PER_RUN slots and UWW v
+    # Olivet waited). A banked game (BANK_GAMES / ADD_GAMES) is not in _vis_kind, so it sorted ahead of every UWW and upcoming-
+    # opponent game. Now: VISION_ALSO_GAMES first, then UWW's and the upcoming opponent's games (VISION_CAPTURE_FIRST's side
+    # first, newest first), then banked games with whatever slots are left.
+    _tier = lambda u: 0 if u in _force else (1 if u in _vis_kind else 2)                    # noqa: E731
     _vis_sources = sorted({u: (l, u, d) for l, u, d in _vis_sources}.values(),
-                          key=lambda x: (0 if x[1] not in _vis_kind or x[1] in _force else 1, _vis_recent_idx.get(x[1], 0),
-                                         _rank(x[1]), -x[2].value))
+                          key=lambda x: (_tier(x[1]), _vis_recent_idx.get(x[1], 0), _rank(x[1]), -x[2].value))
     _captured_urls = set(clip_frames["source_url"].dropna()) if not clip_frames.empty and "source_url" in clip_frames.columns else set()
     # CONFIRMED CHANGE (requested: "it should be the most previous unfinished UWW game and most previous unfinished opponent's
     # game"). Each side works on ONE game at a time: its most recent game that the coaches haven't finished. That game is
@@ -3337,8 +3342,7 @@ if RUN_FRAME_CAPTURE and not (SYNERGY_EDITOR_TEST and SYNERGY_EDITOR_TEST_ONLY):
                           f"{'UWW' if _side == 'uww' else 'opponent'} game is finished by the coaches.", flush=True)
                 break
         _vis_sources = sorted({x[1]: x for x in _keep}.values(),
-                              key=lambda x: (0 if x[1] not in _vis_kind or x[1] in _force else 1, _vis_recent_idx.get(x[1], 0),
-                                             _rank(x[1]), -x[2].value))
+                              key=lambda x: (_tier(x[1]), _vis_recent_idx.get(x[1], 0), _rank(x[1]), -x[2].value))
     _n_by = {k: sum(1 for x in _vis_sources if _vis_kind.get(x[1]) == k) for k in ("opponent", "uww")}
     print(f"Frame capture: game pages still to capture -- {_n_by['opponent']} of the upcoming opponent's "
           f"({globals().get('upcoming_opponent_short') or '?'}), {_n_by['uww']} of UWW's; "

@@ -2639,7 +2639,14 @@ try:
             # (12/2) every sentence of this key is about the one call: each opens its plays in Synergy
             _tcl = _ktv_call_clips(_t["name"], ours=False)
             for _sx in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+", _reason.strip()):
-                _ktv_link(_sx, _tcl, f"{_t['name']} - {_ktv_nm}")
+                # CONFIRMED CHANGE (requested 12/6: "These 3 should have separate synergy edits, or only 2 separate ones on the
+                # first 2 and not one on the third"). The finisher's sentence opens only HIS possessions of the call; the
+                # brief drops a link that repeats an earlier bullet's plays (87 _ktv_bullet), so the PPP line has none.
+                if _who and _sx.startswith(str(_who)) and "player" in _tcl.columns:
+                    _ktv_link(_sx, _tcl[_tcl["player"].astype(str).str.strip() == str(_who).strip()],
+                              f"{_t['name']} - {uww_surname(str(_who))} - {_ktv_nm}")
+                else:
+                    _ktv_link(_sx, _tcl, f"{_t['name']} - {_ktv_nm}")
             _second = _theirs_half.iloc[1] if len(_theirs_half) > 1 else None
             _ev_lines = [
                 f"{int(_t['uses'])} uses in {int(_t['games'])} games"
@@ -2672,8 +2679,9 @@ try:
                          + (f"\nFinished most by {_e['top_player']}" if _ew else ""),
                          _ktv_link(f"Their most productive play call: {_e['ppp']:.2f} PPP against their {_e['team_ppp']:.2f} overall.",
                                    _ktv_call_clips(_e["name"], ours=False), f"{_e['name']} - {_ktv_nm}")
-                         + (" " + _ktv_link(f"{_ew} finishes it most.", _ktv_call_clips(_e["name"], ours=False),
-                                            f"{_e['name']} - {_ktv_nm}") if _ew else ""),
+                         + (" " + _ktv_link(f"{_ew} finishes it most.", (lambda c_: c_[c_["player"].astype(str).str.strip() == str(_ew).strip()]
+                                                                             if "player" in c_.columns else c_)(_ktv_call_clips(_e["name"], ours=False)),
+                                            f"{_e['name']} - {uww_surname(str(_ew))} - {_ktv_nm}") if _ew else ""),
                          "Data-Driven", "Defense",
                          impact=(_e['ppp'] - _e['team_ppp']) / 0.5, confidence=_e['uses'] / 20)
 

@@ -5133,3 +5133,28 @@ uww_player_profiles' role as the staff's word ("scouting report role"), so uww_p
 app all had six. Fixed both ends: 86 only takes a role from a row with has_scouting_report true (otherwise its starts /
 minutes rule decides: started 2+ of the last 3, top five), and 76 marks at most five starters (most starts, then share).
 For Alma that is Dugener, Collins, Bradley, Guerrazzi, Dudas; St. Martin (1 start in the last 3) goes to the bench.
+
+## 2026-12-06 -- CONFIRMED BUG: banked games jumped ahead of our latest game (46)
+Corey: "Why is parser_models not bringing in our latest game? Is it because it did 2 of the banked games first?" Yes. The 12/6
+17:29 models run listed "1 of the upcoming opponent's, 1 of UWW's" still to capture, then spent both
+VISION_MAX_GAMES_PER_RUN (2) slots on banked games (Caltech@CalLutheran 12/5, CalLutheran@Whittier 12/2): the sort put any
+page not in `_vis_kind` (hand-listed / banked) first. New order (`_tier`): VISION_ALSO_GAMES / PLAYER_TRACKING_GAMES, then
+UWW's and the upcoming opponent's games (VISION_CAPTURE_FIRST side first, newest first), then banked games.
+
+## 2026-12-06 -- one Synergy arrow per different set of plays in a key (83 + 87)
+Corey, on "Take away their go-to play call: Set #1" (three bullets, three arrows, all the same 19 plays): "These 3 should
+have separate synergy edits, or only 2 separate ones on the first 2 and not one on the third."
+- 83: the finisher sentence ("Joss Bradley finishes it most ...") links only HIS possessions of that call (6), in the go-to
+  key and in "Know their best play call".
+- 87 (general, every key): `_ktv_bullet(x, seen)` -- each key's bullets share a `seen` set of play-id sets; a bullet whose
+  plays are exactly an earlier bullet's gets no arrow. Applied on the KTV cards, the level-2 details, the All-keys table and
+  the detail breakdown. Set #1 now: 19 plays / Bradley's 6 / no arrow on the PPP line.
+
+## 2026-12-06 -- roster card: roles line bigger, "Plays like" beside it, the rest in "N more" (87)
+Corey: "Make the Offensive and Defensive roles a little more prevalent on the bottom. Add the 'Plays Like' to the right of the
+defensive role with a small amount of information next to the plays like name. Then put the rest of the info in the '14 more'
+expander." `.pc-roles` is 0.8rem / 600 / near-black with uppercase OFF / DEF / PLAYS LIKE labels; `_sim_short()` adds
+"PLAYS LIKE Michael McNabb (G · Starter, Carroll (WI))" (name, position · role, team; the game date dropped) after the Def role.
+The full block (how we did against him, who was on the floor) is the first thing inside the Key tendencies "N more" expander
+(`_kt_html(..., extra=)`, which counts it as one more, and makes a "1 more" expander when there are no other lines). The
+separate "Plays like" expander (`_sim_det`) is no longer drawn on the table layout.
