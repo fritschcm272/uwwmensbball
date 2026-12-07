@@ -1,10 +1,10 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,265,0.902,3
-Alma Scots,offense,half court,216,0.88,3
-Alma Scots,offense,transition,49,1.0,3
-Alma Scots,defense,all,244,0.916,3
-Alma Scots,defense,half court,204,0.888,3
-Alma Scots,defense,transition,40,1.061,3
+Alma Scots,offense,all,347,0.909,4
+Alma Scots,offense,half court,289,0.891,4
+Alma Scots,offense,transition,58,1.0,4
+Alma Scots,defense,all,325,0.951,4
+Alma Scots,defense,half court,276,0.926,4
+Alma Scots,defense,transition,49,1.09,4
 Cal Lutheran Kingsmen,offense,all,162,0.928,2
 Cal Lutheran Kingsmen,offense,half court,123,0.885,2
 Cal Lutheran Kingsmen,offense,transition,39,1.067,2
@@ -47,6 +47,18 @@ Hope Flying Dutchmen,offense,transition,18,1.222,1
 Hope Flying Dutchmen,defense,all,87,0.839,1
 Hope Flying Dutchmen,defense,half court,69,0.783,1
 Hope Flying Dutchmen,defense,transition,18,1.054,1
+Ohio Northern Polar Bears,offense,all,81,1.057,1
+Ohio Northern Polar Bears,offense,half court,72,1.036,1
+Ohio Northern Polar Bears,offense,transition,9,1.222,1
+Ohio Northern Polar Bears,defense,all,82,0.932,1
+Ohio Northern Polar Bears,defense,half court,73,0.924,1
+Ohio Northern Polar Bears,defense,transition,9,1.0,1
+Olivet Comets,offense,all,71,0.915,1
+Olivet Comets,offense,half court,53,0.887,1
+Olivet Comets,offense,transition,18,1.0,1
+Olivet Comets,defense,all,81,0.852,1
+Olivet Comets,defense,half court,72,0.833,1
+Olivet Comets,defense,transition,9,1.0,1
 Ripon Red Hawks,offense,all,74,0.908,1
 Ripon Red Hawks,offense,half court,62,0.874,1
 Ripon Red Hawks,offense,transition,12,1.083,1
@@ -59,12 +71,12 @@ Rockford Regents,offense,transition,13,1.308,1
 Rockford Regents,defense,all,98,1.075,1
 Rockford Regents,defense,half court,83,1.04,1
 Rockford Regents,defense,transition,15,1.267,1
-UW-Whitewater,offense,all,380,0.849,5
-UW-Whitewater,offense,half court,313,0.819,5
-UW-Whitewater,offense,transition,67,0.991,5
-UW-Whitewater,defense,all,370,0.867,5
-UW-Whitewater,defense,half court,307,0.814,5
-UW-Whitewater,defense,transition,63,1.127,5
+UW-Whitewater,offense,all,461,0.849,6
+UW-Whitewater,offense,half court,385,0.821,6
+UW-Whitewater,offense,transition,76,0.992,6
+UW-Whitewater,defense,all,441,0.875,6
+UW-Whitewater,defense,half court,360,0.825,6
+UW-Whitewater,defense,transition,81,1.099,6
 Whittier College Poets,offense,all,82,0.873,1
 Whittier College Poets,offense,half court,57,0.863,1
 Whittier College Poets,offense,transition,25,0.896,1
