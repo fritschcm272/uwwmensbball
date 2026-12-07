@@ -5,6 +5,18 @@ Alma Scots,offense,transition,49,1.0,3
 Alma Scots,defense,all,244,0.916,3
 Alma Scots,defense,half court,204,0.888,3
 Alma Scots,defense,transition,40,1.061,3
+Cal Lutheran Kingsmen,offense,all,162,0.928,2
+Cal Lutheran Kingsmen,offense,half court,123,0.885,2
+Cal Lutheran Kingsmen,offense,transition,39,1.067,2
+Cal Lutheran Kingsmen,defense,all,161,0.749,2
+Cal Lutheran Kingsmen,defense,half court,124,0.748,2
+Cal Lutheran Kingsmen,defense,transition,37,0.751,2
+Caltech Beavers,offense,all,79,0.62,1
+Caltech Beavers,offense,half court,67,0.651,1
+Caltech Beavers,offense,transition,12,0.45,1
+Caltech Beavers,defense,all,80,1.052,1
+Caltech Beavers,defense,half court,54,1.067,1
+Caltech Beavers,defense,transition,26,1.023,1
 Carroll (WI) Pioneers,offense,all,89,0.82,1
 Carroll (WI) Pioneers,offense,half court,68,0.735,1
 Carroll (WI) Pioneers,offense,transition,21,1.095,1
@@ -53,6 +65,12 @@ UW-Whitewater,offense,transition,67,0.991,5
 UW-Whitewater,defense,all,370,0.867,5
 UW-Whitewater,defense,half court,307,0.814,5
 UW-Whitewater,defense,transition,63,1.127,5
+Whittier College Poets,offense,all,82,0.873,1
+Whittier College Poets,offense,half court,57,0.863,1
+Whittier College Poets,offense,transition,25,0.896,1
+Whittier College Poets,defense,all,82,0.807,1
+Whittier College Poets,defense,half court,69,0.742,1
+Whittier College Poets,defense,transition,13,1.154,1
 Wisconsin Lutheran Warriors,offense,all,80,0.945,1
 Wisconsin Lutheran Warriors,offense,half court,68,0.973,1
 Wisconsin Lutheran Warriors,offense,transition,12,0.786,1
