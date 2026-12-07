@@ -12829,6 +12829,76 @@
    "away": "Caltech Beavers",
    "away_short": "Caltech",
    "away_id": "54457dd7300969b132fd01f1"
+  },
+  "6ad7a107d6233fed84ab18c3": {
+   "date": "2026-12-06",
+   "name": "Vanderbilt@California",
+   "home": "California Golden Bears",
+   "home_short": "California",
+   "home_id": "54457dd3300969b132fcfeaa",
+   "away": "Vanderbilt Commodores",
+   "away_short": "Vanderbilt",
+   "away_id": "54457dd3300969b132fcfee4"
+  },
+  "6ad7a107d6233fed84ab18c2": {
+   "date": "2026-12-06",
+   "name": "Tulsa@MissouriState",
+   "home": "Missouri State Bears",
+   "home_short": "MissouriState",
+   "home_id": "54457dd4300969b132fcff38",
+   "away": "Tulsa Golden Hurricane",
+   "away_short": "Tulsa",
+   "away_id": "54457dd4300969b132fcffba"
+  },
+  "6ad7a107d6233fed84ab18c1": {
+   "date": "2026-12-06",
+   "name": "NorthCarolinaState@Tennessee",
+   "home": "Tennessee Volunteers",
+   "home_short": "Tennessee",
+   "home_id": "54457dd3300969b132fcfe98",
+   "away": "North Carolina State Wolfpack",
+   "away_short": "NorthCarolinaState",
+   "away_id": "54457dd3300969b132fcfea5"
+  },
+  "6abd432c310387b4c1f9155a": {
+   "date": "2026-12-06",
+   "name": "MiddleBury@CarnegieMellon",
+   "home": "Carnegie Mellon Tartans",
+   "home_short": "CarnegieMellon",
+   "home_id": "54457dd9300969b132fd0355",
+   "away": "Middlebury College",
+   "away_short": "MiddleBury",
+   "away_id": "54457dd9300969b132fd0369"
+  },
+  "6adef2204e2bc89482a53aa7": {
+   "date": "2026-12-06",
+   "name": "Biola@Chaminade",
+   "home": "Chaminade Swords",
+   "home_short": "Chaminade",
+   "home_id": "54457dd4300969b132fcff30",
+   "away": "Biola Eagles",
+   "away_short": "Biola",
+   "away_id": "54457dd7300969b132fd020a"
+  },
+  "6ad7a1070b11c4d393421d4a": {
+   "date": "2026-12-05",
+   "name": "UMKC@Duquesne",
+   "home": "Duquesne Dukes",
+   "home_short": "Duquesne",
+   "home_id": "54457dd3300969b132fcfef0",
+   "away": "UMKC Kangaroos",
+   "away_short": "UMKC",
+   "away_id": "54457dd4300969b132fcff81"
+  },
+  "6ad44ae2b418d06029d56460": {
+   "date": "2026-12-05",
+   "name": "AlaskaAnchorage@AlaskaFairbanks",
+   "home": "Alaska-(Fairbanks) Nanooks",
+   "home_short": "AlaskaFairbanks",
+   "home_id": "54457dd7300969b132fd0289",
+   "away": "Alaska-(Anchorage) Seawolves",
+   "away_short": "AlaskaAnchorage",
+   "away_id": "54457dd4300969b132fcfff9"
   }
  },
  "teams": {
@@ -14943,6 +15013,8 @@
   "Bellevue (NE) Bruins": "54457dd7300969b132fd028f",
   "Bellevue": "54457dd7300969b132fd028f",
   "Ohio Northern Polar Bears": "54457dd6300969b132fd01ae",
-  "OhioNorthern": "54457dd6300969b132fd01ae"
+  "OhioNorthern": "54457dd6300969b132fd01ae",
+  "Carnegie Mellon Tartans": "54457dd9300969b132fd0355",
+  "CarnegieMellon": "54457dd9300969b132fd0355"
  }
 }
