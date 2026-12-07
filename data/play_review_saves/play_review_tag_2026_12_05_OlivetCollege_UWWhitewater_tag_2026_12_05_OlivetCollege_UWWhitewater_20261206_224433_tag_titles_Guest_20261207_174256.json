@@ -1,0 +1,17 @@
+{
+ "game": "2026-12-05|OlivetCollege@UWWhitewater",
+ "run": "20261206_224433_tag",
+ "coach": "Guest",
+ "saved": "2026-12-07T17:42:56+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-05|185|11 Sean Shenker > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-12-05|192|4 Alex Genuise > Transition > Ballhandler > To Basket > Foul",
+  "2026-12-05|200|15 Collin Madson > Transition > Ballhandler > Foul",
+  "2026-12-05|208|4 Alex Genuise > Transition > Left Wing > Dribble Jumper > Long/3pt > Make 3 Pts",
+  "2026-12-05|209|35 Rashad Rogers > Transition > Ballhandler > Foul",
+  "2026-12-05|212|0 Levi Stambaugh > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts"
+ ]
+}
