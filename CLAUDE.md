@@ -5066,3 +5066,70 @@ Corey: "Is there an easy way to put those clips back into the app when they are 
   its game's "fix saved plays" batch (the REOPEN_PLAYS machinery; saved answers prefilled); prints "Fix saved plays: N clip(s) the
   scouting brief flagged ..." (00 models quiet_show shows it). Once saved, the field is filled, the next brief drops it, and the
   saved fix batch is removed as before. The next brief's red arrow points at the fix batch (?ftg=fix_...&ftc=...).
+
+## 2026-12-06 -- End-of-halves key only when a team is really good at 2-for-1s
+Corey: "This should probably only be included if one of the teams is really good at 2 for 1 possessions. If one team is, list out
+what play calls and actions they have used during these situations."
+- 86b: possessions carry primary_action (column added); uww_two_for_one_calls has an "Action" kind; new
+  uww_two_for_one_summary.csv (team UWW / Opponent: chances, went, got, net_per_chance).
+- 83 #50 rewritten: a team is "really good" with KTV_2FOR1_MIN_CHANCES (4)+ chances and KTV_2FOR1_GOOD_NET (+1.0)+ net points a
+  chance; otherwise no key. Headline "End of halves: go for the 2-for-1 -- we are +x a chance" / "be ready for theirs -- <opp> are
+  +x a chance"; reasoning = their 2-for-1 numbers + every play call / action / Synergy play type used in those possessions
+  (uww_two_for_one_possessions, any count) with points and finisher, and how many have none tagged. Alma: +1.60 on 5 -> key (72).
+
+
+## 2026-12-06 -- Intangibles: both-ends keys moved, seven situation keys added (83)
+
+Corey: "Anything related to both offense and defense should be moved to intangibles. Tempo would be a good example. Add all
+7 of these. #2, 3, 4, 5 and 7 should be Intangibles. #1 and 6 should be Offense if it's related to our Offense or Defense if
+it's related to their Defense."
+
+**Moved.** Every shot-clock key (`_KTV_TEMPO_CAT` in the shot-clock block) is now Intangibles. Staff free-text keys test a new
+`Intangibles` pattern FIRST in `_ktv_categorize` (tempo, pace, both ends, battles, effort, energy, tough, physical, compete,
+communicat, hustle, loose balls, 50/50, discipline, poise, composure, momentum, bonus). `_KTV_CATEGORY_ORDER` gained
+"Intangibles". Left where they are on purpose: after-timeout (one end), late-game foul list and end-of-halves attack
+(Personnel), "When <scorer> sits" (Personnel -- it is about who is on the floor).
+
+**Added** (`_ktv_situation_keys()`, a function so its working names never overwrite the module-level names other
+generators use -- the first version did and broke `_ktv_look` through `_ktv_txt`). Each has its own bar and is silent
+for a team that doesn't clear it:
+1. Late and close (tagged clutch possessions, 47's definition). Defense: "Late and close, take <X> away: he finishes N of
+   <opp>'s M clutch possessions" when one finisher (4+, 30%+) or one look has them, else when they score 0.15+ better
+   than overall; lists looks / actions / play types. Offense: "Late and close, go to <X>" -- a finisher / look / action
+   with `KTV_CLUTCH_BEST_MIN` (5)+ clutch possessions and 0.15+ above our clutch PPP. Needs `KTV_CLUTCH_MIN_POSS` (10).
+2. Starts of halves (play-by-play, first `KTV_START_SECONDS` 240 of each half): `KTV_START_MIN_MARGIN` 2.0 a half (one
+   half on its own needs 1.5x that). "Jump on them early" / "Weather their start" / "Start faster".
+3. Runs of `KTV_RUN_MIN_POINTS` (8)+ unanswered: `KTV_RUNS_PER_GAME` 1.0 and `KTV_RUNS_MIN_GAP` 0.5 apart from the other
+   direction. Who scores them, and whether a timeout by the team being run on stopped it.
+4. Up or down 10+ (their own games, so the margin is theirs): threes / quick shots / ball screens / press / zone, each
+   share over the possessions where that field is TAGGED (Alma's 50 possessions up 10+ had nothing tagged and first
+   read "0% press"); `KTV_MARGIN_MIN_POSS` 12, `KTV_MARGIN_MIN_SHIFT` 15 points.
+5. Bonus: seconds left when the 7th / 10th team foul of a half came; this game's bonus time for each team = the midpoint of
+   one side's fouling and the other's drawing. `KTV_BONUS_MIN_GAP` 2.0 minutes a half. "Get into the bonus" (with their
+   foul-prone players) / "Stay out of the bonus".
+6. Inbounds (BLOB + SLOB v the half court): Defense "Defend their inbounds plays: watch <set>" (go-to = 25%+, 3+ uses) or on
+   a 0.10+ PPP gap; Offense "Score out of inbounds: run <set>" (3+ uses, 0.15+ above our inbounds). If the older
+   BLOB / SLOB situation key already exists for that end, it gets the go-to sentences instead of a second key.
+7. Rest (schedules, "Sat, Nov 7" dated into the season): back-to-back or `KTV_REST_TIRED_GAMES` (3rd)+ game in 5 days for one
+   team only, or a `KTV_REST_LAYOFF_DAYS` (10)+ layoff 4+ days longer than the other team's.
+All need `KTV_SITUATION_MIN_GAMES` (4) games a side. Play-by-play and schedules drop exhibitions (`_ktv_is_exh`,
+inputs/_exhibition_games.csv); the running score rebuilt from the pbp matched every final for both teams.
+`ktv_topic` gives each its own subject (clutch|def, clutch|off, starts, runs, margin, bonus, rest, inbounds|def/off).
+
+Alma, 12/6: only "Late and close, take Guerrazzi away" (Defense) clears its bar. Alma are +1.7 a half-start, 1.0 runs a
+game v 0.8 given up, 0.9 minutes of bonus apart, 7 days' rest each, and their up-10+ film is untagged. With the bars
+lowered in a test, all seven wrote correct sentences (rest tested with two fake Alma games on 12/9 and 12/11).
+
+## 2026-12-06 -- "Before you read" moved into "How this brief was built" (87)
+Corey: "Remove the Before You Read section from the top and put it into the 'How this brief was built' section". `_ctx_strip()`
+now fills `_CTX_LINES` instead of adding a card under the banner; the footer prints them after the "Prepared ahead..."
+paragraph as "The film, recent form and last meeting behind this brief". Same three lines, same rules; still skipped in
+analysis mode. The brief now goes banner -> Keys to Victory.
+
+## 2026-12-06 -- CONFIRMED BUG: six Alma starters (76 + 86)
+Corey: "I also have 6 starters listed." With no scouting report, 76 (my 12/6 change) set every Alma profile that started
+half its games or more to "Starter" -- six players (St. Martin started 3 of 5) -- and 86's `_pt_report_starters` read
+uww_player_profiles' role as the staff's word ("scouting report role"), so uww_personnel_tiers, the brief's roster and the
+app all had six. Fixed both ends: 86 only takes a role from a row with has_scouting_report true (otherwise its starts /
+minutes rule decides: started 2+ of the last 3, top five), and 76 marks at most five starters (most starts, then share).
+For Alma that is Dugener, Collins, Bradley, Guerrazzi, Dudas; St. Martin (1 start in the last 3) goes to the bench.

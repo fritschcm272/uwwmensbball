@@ -49,11 +49,15 @@ else:
         _cmp_box = globals().get("pbp_box_score_upcoming")
         if isinstance(_cmp_box, pd.DataFrame) and not _cmp_box.empty and {"player", "started", "team"} <= set(_cmp_box.columns):
             _cmp_bx = _cmp_box[_cmp_box["team"].astype(str) == str(upcoming_opponent_short)]
-            _cmp_st = _cmp_bx.assign(_s=_cmp_bx["started"].astype(bool)).groupby(_cmp_bx["player"].map(_cmp_k))["_s"].mean()
+            _cmp_g = _cmp_bx.assign(_s=_cmp_bx["started"].astype(bool)).groupby(_cmp_bx["player"].map(_cmp_k))["_s"]
+            _cmp_st = _cmp_g.mean()
+            # (12/6, "I also have 6 starters listed") five starters at most: the most starts, then the highest share
+            _cmp_five = set(pd.DataFrame({"m": _cmp_st, "n": _cmp_g.sum()})[lambda x: x["m"] >= 0.5]
+                            .sort_values(["n", "m"], ascending=False).head(5).index)
             for _ci in player_profiles.index[_cmp_m]:
                 _sv = _cmp_st.get(_cmp_k(player_profiles.at[_ci, "name"]))
                 if _sv is not None and not bool(player_profiles.at[_ci, "has_scouting_report"]):
-                    player_profiles.at[_ci, "role"] = "Starter" if _sv >= 0.5 else "Bench"
+                    player_profiles.at[_ci, "role"] = "Starter" if _cmp_k(player_profiles.at[_ci, "name"]) in _cmp_five else "Bench"
         print(f"  Comparisons: {_cmp_fill} {upcoming_opponent_short} player(s) given a position and height from their roster page")
     except Exception as _cmp_e:
         print(f"  Comparisons: roster positions not filled in ({type(_cmp_e).__name__}: {_cmp_e})")

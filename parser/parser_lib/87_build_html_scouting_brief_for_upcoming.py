@@ -8733,10 +8733,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         out.append(_t)
         except Exception as _lme:
             print(f"  [brief] last-meeting line skipped ({type(_lme).__name__}: {_lme})", flush=True)
-        if out:
-            add('<div class="card ctx-strip"><div class="pc-sub">Before you read</div><ul class="mini">'
-                + "".join(f"<li>{x}</li>" for x in out) + "</ul></div>")
+        # CONFIRMED CHANGE (requested 12/6: "Remove the Before You Read section from the top and put it into the 'How this
+        # brief was built' section"). The lines are kept here and printed in that footer section, not under the banner.
+        _CTX_LINES.extend(out)
 
+    _CTX_LINES = []
     if not _an["on"]:
         _ctx_strip()
 
@@ -13629,6 +13630,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # lists them ("Tables that were empty or missing").
     add("<p>Prepared ahead of the staff's own scouting reports. Numbers will move as more film is "
         "tagged.</p>")
+    # (12/6) the film / recent form / last meeting lines that used to sit under the banner as "Before you read"
+    if _CTX_LINES:
+        add('<div class="ctx-strip"><div class="pc-sub">The film, recent form and last meeting behind this brief</div><ul class="mini">'
+            + "".join(f"<li>{x}</li>" for x in _CTX_LINES) + "</ul></div>")
     add("<!--FNLIST-->")
     # CONFIRMED CHANGE (requested 11/18: "add a part in 'How this brief was built' that shows our metric definitions").
     # Every number here is OUR definition, written from the constants the code actually uses -- the Four Factors weights

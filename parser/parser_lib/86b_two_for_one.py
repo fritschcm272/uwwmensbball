@@ -131,7 +131,7 @@ def tf_possessions(events, lineup_cols=()):
                     cur = {"pid": len(rows), "keys": keys, "period": period, "team": owner, "start": start,
                            "first_action": None, "end": None, "end_kind": None, "ended": False, "points": 0,
                            "fga": 0, "fg3a": 0, "fta": 0, "to": 0, "oreb": 0, "finisher": None, "first_shooter": None,
-                           "types": [], "play_call": None, "play_situation": None, "events": [],
+                           "types": [], "play_call": None, "play_situation": None, "primary_action": None, "events": [],
                            "first_idx": idx, "fouls_before": fb, "score_before": dict(score)}
                     for c in lineup_cols:
                         cur[c] = r.get(c)
@@ -147,7 +147,7 @@ def tf_possessions(events, lineup_cols=()):
             t = _tf_play_type(r.get("video_description"))
             if t and t not in _TF_NOT_A_TYPE:
                 cur["types"].append(t)
-            for c in ("play_call", "play_situation"):
+            for c in ("play_call", "play_situation", "primary_action"):     # (12/6) the action too
                 if cur[c] is None and isinstance(r.get(c), str) and r.get(c).strip():
                     cur[c] = r.get(c).strip()
             if owner is None or owner != cur["team"]:
@@ -202,7 +202,7 @@ def tf_possessions(events, lineup_cols=()):
                    finisher=p["finisher"], first_shooter=p["first_shooter"],
                    play_type=(p["types"][0] if p["types"] else None),
                    all_types=" / ".join(dict.fromkeys(p["types"])) or None,
-                   play_call=p["play_call"], play_situation=p["play_situation"],
+                   play_call=p["play_call"], play_situation=p["play_situation"], primary_action=p.get("primary_action"),
                    n_events=len(p["events"]), first_event_index=p["first_idx"],
                    fouls_before=p["fouls_before"],
                    margin_before=(p["score_before"].get(p["team"], 0)
@@ -333,7 +333,7 @@ pbp_situations.to_csv(os.path.join(APP_DATA_DIR, "uww_pbp_situations.csv"), inde
 # ---- every 2-for-1 possession, both sides --------------------------------------------------------------------
 _tf_cols = ["side", "scouted_opponent"] + _TF_KEYS + [
     "period", "seq_id", "seq_owner", "seq_role", "team", "start", "first_action", "end", "points", "result",
-    "first_shooter", "finisher", "play_type", "all_types", "play_call", "situation", "fga", "fg3a", "fta",
+    "first_shooter", "finisher", "play_type", "all_types", "play_call", "primary_action", "situation", "fga", "fg3a", "fta",
     "turnovers", "oreb", "defense_team_fouls", "seq_went", "seq_got", "seq_owner_pts", "seq_other_pts",
     "offense_lineup", "defense_lineup"]
 
@@ -406,6 +406,10 @@ _tfp = two_for_one_possessions
 _tf_u = _tfp[_tfp["side"] == "UWW"]
 _tf_o = _tfp[_tfp["side"] == "Opponent"]
 _tf_plan, _tf_calls, _tf_attack = [], [], []
+# (12/6) one row per team: its 2-for-1 chances, how often it went for it / got two shots to one, and the net points a chance
+# (its points minus the other team's from that possession to the horn) -- 83 writes an end-of-halves key only for a team that is
+# really good at them (KTV_2FOR1_GOOD_NET)
+_tf_summary = []
 
 
 def _tf_plan_row(part, headline, detail, n):
@@ -420,6 +424,7 @@ if len(_c_us):
     _net = _tf_net(_c_us)
     _w_net = _net[_went].mean() if _went.any() else None
     _n_net = _net[~_went].mean() if (~_went).any() else None
+    _tf_summary.append([_TF_SHORT, "UWW", len(_c_us), int(_went.sum()), int((_got & _went).sum()), round(float(_net.mean()), 2)])
     _tf_plan_row(
         "Our 2-for-1 chances",
         f"Get a shot up by 0:{int(TWO_FOR_ONE_SHOOT_BY):02d}: we went for it in {_tf_rate(int(_went.sum()), len(_c_us))} "
@@ -471,6 +476,7 @@ if _TF_SHORT:
         _shooters = _quick["first_shooter"].dropna().value_counts()
         _last_t = _tf_o[(_tf_o["seq_role"] == "Last shot") & (_tf_o["team"] == _TF_SHORT)]
         _last_sh = _last_t["finisher"].dropna().value_counts()
+        _tf_summary.append([_TF_SHORT, "Opponent", len(_c_them), int(_went.sum()), int(_got.sum()), round(float(_tf_net(_c_them).mean()), 2)])
         _tf_plan_row(
             "When they have the chance",
             f"{_TF_SHORT} went for the 2-for-1 in {_tf_rate(int(_went.sum()), len(_c_them))} of their chances "
@@ -490,7 +496,9 @@ def _tf_calls_for(df, who):
     if df.empty:
         return
     d = df.assign(moment=df["seq_role"].map(_TF_MOMENTS))
-    for kind, col in (("Play call", "play_call"), ("Synergy play type", "play_type")):
+    for kind, col in (("Play call", "play_call"), ("Action", "primary_action"), ("Synergy play type", "play_type")):
+        if col not in d.columns:
+            continue
         dd = d[d[col].notna() & (d[col].astype(str).str.strip() != "")]
         for (moment, name), g in dd.groupby(["moment", col]):
             if len(g) < TWO_FOR_ONE_MIN_USES:
@@ -613,8 +621,9 @@ if _TF_SHORT:
 two_for_one_plan = pd.DataFrame(_tf_plan, columns=["opponent", "part", "order", "headline", "detail", "sample_n"])
 two_for_one_attack = pd.DataFrame(_tf_attack, columns=["opponent", "player", "verdict", "late_share_pct",
                                                        "fouls_per_40", "late_fouls", "defensive_role", "why", "basis"])
+two_for_one_summary = pd.DataFrame(_tf_summary, columns=["opponent", "team", "chances", "went", "got", "net_per_chance"])
 for _name, _df in (("uww_two_for_one_plan", two_for_one_plan), ("uww_two_for_one_calls", two_for_one_calls),
-                   ("uww_two_for_one_attack", two_for_one_attack)):
+                   ("uww_two_for_one_attack", two_for_one_attack), ("uww_two_for_one_summary", two_for_one_summary)):
     _df.to_csv(os.path.join(APP_DATA_DIR, f"{_name}.csv"), index=False)
 
 # ---- what the run found ---------------------------------------------------------------------------------------

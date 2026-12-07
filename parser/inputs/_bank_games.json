@@ -31,7 +31,9 @@
   "WHFTvOlkS7irNqGDPZazOg": "6ab807b91605a5d96cca9064",
   "eBILkDpdQuenv0RQT_u7iQ": "6ab808e56b01d67f9f75ecdc",
   "rC7vgF2OS9Wt9ZH7vwg4pg": "6ab807ba1605a5d96cca906c",
-  "FikRB5o3RaGH677OJHGS3A": "6ac2b5b64f3523dd1cc0e357"
+  "FikRB5o3RaGH677OJHGS3A": "6ac2b5b64f3523dd1cc0e357",
+  "MulS96g4QjutMxnjPuA0GQ": "6ab807b91605a5d96cca9065",
+  "Gh3Od7-9RhG440_vsabtqg": "6ac2b48a1a5fa629f21d6137"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -215,5 +217,47 @@
   "date": "2026-11-22",
   "label": "Alma Scots vs Earlham College Quakers",
   "for": "Alma Scots"
+ },
+ "6ac2b48a1a5fa629f21d6137": {
+  "starters": {
+   "Caltech": [
+    "Stuart Florescu",
+    "Finnegan Fancher",
+    "Josh Balami",
+    "Ido Geffen",
+    "Chase Williamson"
+   ],
+   "CalLutheran": [
+    "Josh DeVore",
+    "Matthew Verkamp",
+    "Aidan Crawford",
+    "Jaden Young",
+    "Hunter Marumoto"
+   ]
+  },
+  "date": "2026-12-05",
+  "label": "Cal Lutheran Kingsmen vs Caltech Beavers",
+  "for": ""
+ },
+ "6ac2b5b64f3523dd1cc0e357": {
+  "starters": {
+   "Whittier": [
+    "Jonathan Duley",
+    "Tochi Onyeador",
+    "Sean Cervantes",
+    "Amari Gray",
+    "Peyton Guerrero"
+   ],
+   "CalLutheran": [
+    "Matthew Verkamp",
+    "Josh DeVore",
+    "Cade Collins",
+    "Jaden Young",
+    "Kayden Lamebull-Ingram"
+   ]
+  },
+  "date": "2026-12-02",
+  "label": "Whittier College Poets vs Cal Lutheran Kingsmen",
+  "for": ""
  }
 }

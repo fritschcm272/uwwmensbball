@@ -1529,6 +1529,12 @@ _pt_report_starters = []
 for _pt_src_name in ("uww_opponent_rosters", "uww_player_profiles"):
     _pt_src = _gp_load(_pt_src_name)
     if not _pt_src.empty and {"opponent", "name", "role"}.issubset(_pt_src.columns):
+        # CONFIRMED BUG (fixed 12/6, "I also have 6 starters listed" -- Alma: Dugener, Dudas, Collins, Bradley, St. Martin,
+        # Guerrazzi). With no scouting report, 76 sets a profile's role from the box scores (started half his games or more),
+        # and this read it as the staff's word, so all six were starters and the brief drew six. Only a role that came from
+        # a scouting report (has_scouting_report) is the staff's call; otherwise the starts / minutes rule below decides.
+        if "has_scouting_report" in _pt_src.columns:
+            _pt_src = _pt_src[_pt_src["has_scouting_report"].astype(str).str.strip().str.lower().isin(["true", "1", "yes"])]
         _pt_report_starters = list(_pt_src[(_pt_src["opponent"].astype(str) == str(_gp_short))
                                            & (_pt_src["role"].astype(str).str.lower() == "starter")]["name"])
         if _pt_report_starters:

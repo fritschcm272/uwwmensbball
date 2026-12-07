@@ -206,8 +206,13 @@ _KTV_LOOK_LINEUP_MIN_ATTEMPTS = 5 # a lineup's attempts on a look before "gets i
 # Only the staff's free-text keys have to be classified from words, and those fall back to "General" rather
 # than being forced into one of the three. A misfiled key is worse than an unfiled one: a defensive
 # instruction sitting in the offensive section is an instruction a coach reads at the wrong moment.
-_KTV_CATEGORY_ORDER = ["Offense", "Defense", "Personnel", "General"]
+_KTV_CATEGORY_ORDER = ["Offense", "Defense", "Personnel", "Intangibles", "General"]
 _KTV_CATEGORY_KEYWORDS = {
+    # CONFIRMED CHANGE (requested 12/6: "Anything related to both offense and defense should be moved to intangibles. Tempo
+    # would be a good example."). A staff key about both ends -- tempo, effort, toughness, the battles, the bonus -- is tested
+    # first and filed under Intangibles.
+    "Intangibles": (r"\btempo\b|\bpace\b|both ends|\bbattles?\b|\beffort\b|\benergy\b|tough(?:ness)?\b|\bphysical|\bcompete"
+                    r"|communicat|hustle|loose balls?|50[/-]50|discipline|\bpoise|composure|momentum|\bbonus\b"),
     "Defense": (r"defen[sc]|guard|deny|contest|close ?out|help|rotate|box ?out|defensive (?:glass|rebound)"
                 r"|take away|shut|stop|force|contain|transition d|get back|protect the (?:rim|paint)"
                 r"|pack|switch|trap|press|steal|turnover(?:s)? (?:we|forced)|no (?:middle|baseline)"),
@@ -227,7 +232,7 @@ def _ktv_categorize(text):
     instruction. Matching defense first stops the more specific reading losing to the more generic one.
     """
     low = str(text or "").lower()
-    for category in ("Defense", "Offense", "Personnel"):
+    for category in ("Intangibles", "Defense", "Offense", "Personnel"):
         if re.search(_KTV_CATEGORY_KEYWORDS[category], low):
             return category
     return "General"
@@ -3096,6 +3101,9 @@ try:
         pass
 
     # ---- 5. Shot clock: the part of the clock to avoid, or to use, on each end ----
+    # CONFIRMED CHANGE (requested 12/6: "Anything related to both offense and defense should be moved to intangibles. Tempo
+    # would be a good example."). The shot clock is tempo: every shot-clock key is filed under Intangibles.
+    _KTV_TEMPO_CAT = "Intangibles"
     if not _mc.empty and "shot_clock_situation" in _mc.columns:
         def _clk(d, b):
             return _ppp(d[d["shot_clock_situation"].astype(str).str.startswith(b)]) if len(d) else (None, 0)
@@ -3119,7 +3127,7 @@ try:
                                      f"We score {_fmt(a, na_)} {_lab} against {a0:.2f} overall."
                                      # (12/2) late: what scores best BEFORE the late clock
                                      + _bw,
-                                f"Tagged film, this season", "Offense", (b0 - _ktv_shr(b, nb, b0)) * 50, (a0 - _ktv_shr(a, na_, a0)) * 50, min(na_, nb),
+                                f"Tagged film, this season", _KTV_TEMPO_CAT, (b0 - _ktv_shr(b, nb, b0)) * 50, (a0 - _ktv_shr(a, na_, a0)) * 50, min(na_, nb),
                                 alone=(f"{_ktv_nm} holds teams to {_fmt(b, nb)} {_THEIR_D[_b]}, against {b0:.2f} overall. "
                                        + _OUR_GET[_b].format(p=_keep(na_, _usO), q=_keep(nb, _thD), nm=_ktv_nm) + _bw), n_them=nb)
                 else:
@@ -3127,7 +3135,7 @@ try:
                         _usO[_usO["shot_clock_situation"].astype(str).str.startswith(_b)], _lab))
                     _ktv_mu_add(_oh, f"{_ktv_nm} allows {_fmt(b, nb)} {_lab} against {b0:.2f} overall. "
                                      f"We score {_fmt(a, na_)} {_lab} against {a0:.2f} overall." + _bw,
-                                f"Tagged film, this season", "Offense", (_ktv_shr(b, nb, b0) - b0) * 50, (_ktv_shr(a, na_, a0) - a0) * 50, min(na_, nb),
+                                f"Tagged film, this season", _KTV_TEMPO_CAT, (_ktv_shr(b, nb, b0) - b0) * 50, (_ktv_shr(a, na_, a0) - a0) * 50, min(na_, nb),
                                 alone=(f"{_ktv_nm} allows {_fmt(b, nb)} {_lab} against {b0:.2f} overall. "
                                        + _OUR_GET[_b].format(p=_share(na_, _usO), q=_share(nb, _thD), nm=_ktv_nm) + _bw), n_them=nb)
             c_, nc = _clk(_thO, _b); c0, _ = _ppp(_thO)
@@ -3135,7 +3143,7 @@ try:
             if None not in (c_, c0, d_, d0) and min(nc, nd) >= _KTV_MU_MIN_CLIPS:
                 _ktv_mu_add(_dh, f"{_ktv_nm} scores {_fmt(c_, nc)} {_lab} against {c0:.2f} overall. "
                                  f"We allow {_fmt(d_, nd)} {_lab} against {d0:.2f} overall.",
-                            f"Tagged film, this season", "Defense", (_ktv_shr(c_, nc, c0) - c0) * 50, (_ktv_shr(d_, nd, d0) - d0) * 50, min(nc, nd),
+                            f"Tagged film, this season", _KTV_TEMPO_CAT, (_ktv_shr(c_, nc, c0) - c0) * 50, (_ktv_shr(d_, nd, d0) - d0) * 50, min(nc, nd),
                             alone=(f"{_ktv_nm} scores {_fmt(c_, nc)} {_lab} against {c0:.2f} overall. "
                                    + _THEY_GET[_b].format(p=_share(nd, _usD), q=_share(nc, _thO), nm=_ktv_nm)), n_them=nc)
 
@@ -3356,33 +3364,56 @@ try:
                          "Those minutes are the time to press up, push the pace and attack.", "Data-Driven", "Personnel",
                          impact=min(1.0, (_p_on - _p_off) / 0.4), confidence=min(1.0, min(_on.sum(), (~_on).sum()) / 40))
 
-    # ---- 50. end of halves: the 2-for-1 plan ----
-    _tfp = _ktv_load("uww_two_for_one_plan")
-    if not _tfp.empty and {"opponent", "part", "headline"} <= set(_tfp.columns):
-        _tfp = _tfp[_tfp["opponent"].astype(str) == str(_ktv_short)]
-        _n_ch = int(pd.to_numeric(_tfp.get("sample_n"), errors="coerce").fillna(0)[_tfp["part"].astype(str).isin(
-            ["Our 2-for-1 chances", "When they have the chance"])].sum()) if len(_tfp) else 0
-        if _n_ch >= int(globals().get("KTV_EOH_MIN_CHANCES", 4)):
-            _hl_bits, _rs_bits = [], []
-            for _, _r in _tfp.iterrows():
-                _h, _d = str(_r["headline"]), str(_r.get("detail") or "")
-                _m1 = re.match(r"Get a shot up by (\d+:\d+)", _h)
-                if _m1:
-                    _hl_bits.append(f"get our shot up by {_m1.group(1)}")
-                    _rs_bits.append(_h.rstrip(".") + ".")
-                _m2 = re.search(r"carried ([\d.]+) team fouls", _h)
-                _mb = re.search(r"in the bonus (\d+) of (\d+)", _h)
-                if _m2 and _mb and int(_mb.group(2)) and int(_mb.group(1)) / int(_mb.group(2)) >= 0.5:   # in the bonus most of the time
-                    _hl_bits.append("attack the rim for free throws -- they carry " + _m2.group(1) + " team fouls into it")
-                    _rs_bits.append(_h.rstrip(".") + ".")
-                _m3 = re.search(r"quick shot most often goes to ([^(]+?) \((\d+)x\)", _h)
-                if _m3:
-                    _hl_bits.append(f"expect {uww_surname(_m3.group(1).strip())} to take their quick shot")
-                    _rs_bits.append(_h.rstrip(".") + "." + (" " + _d.split(". ")[-1].rstrip(".") + "." if "last shot" in _d else ""))
-            if _hl_bits:
-                _ktv_add("⌛", "End of halves: " + "; ".join(_hl_bits[:3]), "Two-for-one plan (uww_two_for_one_plan)",
-                         " ".join(_rs_bits), "Data-Driven", "Intangibles",
-                         impact=0.5, confidence=min(1.0, _n_ch / 15))
+    # ---- 50. end of halves: only when a team is really good at 2-for-1 possessions ----
+    # CONFIRMED CHANGE (12/6, requested: "This should probably only be included if one of the teams is really good at 2 for 1
+    # possessions. If one team is, list out what play calls and actions they have used during these situations"). A team is
+    # really good at them with KTV_2FOR1_MIN_CHANCES (4)+ chances on film and a net of KTV_2FOR1_GOOD_NET (+1.0)+ points a chance
+    # (its points minus the other team's from that possession to the horn; 86b uww_two_for_one_summary). For each such team the
+    # key lists the play calls, actions and Synergy play types it used in those possessions (uww_two_for_one_calls, every moment:
+    # the quick shot, the last shot, answering one), with uses, points and who finished most. No good team, no key.
+    _tfs = _ktv_load("uww_two_for_one_summary")
+    _tfc = _ktv_load("uww_two_for_one_calls")
+    if not _tfs.empty and {"opponent", "team", "chances", "net_per_chance"} <= set(_tfs.columns):
+        _tfs = _tfs[_tfs["opponent"].astype(str) == str(_ktv_short)]
+        _good = _tfs[(pd.to_numeric(_tfs["chances"], errors="coerce") >= int(globals().get("KTV_2FOR1_MIN_CHANCES", 4)))
+                     & (pd.to_numeric(_tfs["net_per_chance"], errors="coerce") >= float(globals().get("KTV_2FOR1_GOOD_NET", 1.0)))]
+        _hl, _rs = [], []
+        for _, _r in _good.iterrows():
+            _us = str(_r["team"]) == "UWW"
+            _who_nm = "We" if _us else _ktv_nm
+            _rs.append(f"{_who_nm} went for the 2-for-1 in {int(_r['went'])} of {int(_r['chances'])} chances, got two shots to one in "
+                       f"{int(_r['got'])}, and {'are' if _us else 'are'} {float(_r['net_per_chance']):+.2f} points a chance.")
+            _hl.append("go for the 2-for-1 -- we are " + f"{float(_r['net_per_chance']):+.2f} a chance" if _us
+                       else f"be ready for theirs -- {_ktv_nm} are {float(_r['net_per_chance']):+.2f} a chance")
+            # every possession of theirs in those sequences (86b uww_two_for_one_possessions), every play call / action / play type
+            # used -- one use is enough here, the situation is rare -- and how many have none tagged
+            _tpo = _ktv_load("uww_two_for_one_possessions")
+            if not _tpo.empty and {"team", "seq_role", "points"} <= set(_tpo.columns):
+                if "scouted_opponent" in _tpo.columns:
+                    _tpo = _tpo[_tpo["scouted_opponent"].astype(str) == str(_ktv_short)]
+                _own = _tpo["team"].astype(str).str.contains("Whitewater", case=False, na=False) if _us else (_tpo["team"].astype(str) == str(_ktv_short))
+                _c = _tpo[_own & _tpo["seq_role"].notna()]
+                for _col, _lab in (("play_call", "Play calls"), ("primary_action", "Actions"), ("play_type", "Synergy play types")):
+                    if _col not in _c.columns or _c.empty:
+                        continue
+                    _v = _c[_col].fillna("").astype(str).str.strip()
+                    _x = _c[_v != ""]
+                    _nt = int((_v == "").sum())
+                    if _x.empty:
+                        _rs.append(f"No {_lab.lower()} tagged on {'our' if _us else 'their'} {len(_c)} end-of-half possessions yet.")
+                        continue
+                    _g = _x.assign(_p=pd.to_numeric(_x["points"], errors="coerce").fillna(0)).groupby(_col).agg(
+                        u=("_p", "size"), p=("_p", "sum"), who=("finisher", lambda s: s.dropna().astype(str).value_counts().index[0] if s.notna().any() else ""))
+                    _g = _g.sort_values(["u", "p"], ascending=False)
+                    _rs.append(f"{_lab} {'we' if _us else 'they'} used: " + ", ".join(
+                        f"{n} ({int(r['u'])}x, {int(r['p'])} pts" + (f", {uww_surname(str(r['who']))}" if str(r["who"]).strip() else "") + ")"
+                        for n, r in _g.head(4).iterrows())
+                        + ((f" ({_nt} of {len(_c)} with no play type)" if _col == "play_type" else f" ({_nt} of {len(_c)} with none tagged)") if _nt else "") + ".")
+        if _hl:
+            _ktv_add("⌛", "End of halves: " + "; ".join(_hl), "Two-for-one summary and calls (uww_two_for_one_summary, uww_two_for_one_calls)",
+                     " ".join(_rs), "Data-Driven", "Intangibles",
+                     impact=min(1.0, float(pd.to_numeric(_good["net_per_chance"], errors="coerce").max()) / 2.0),
+                     confidence=min(1.0, float(pd.to_numeric(_good["chances"], errors="coerce").sum()) / 15))
 
     # ---- 52. their bigs in foul trouble ----
     if not _k45_box.empty and {"player", "PF", "MIN", "game_date"} <= set(_k45_box.columns) and _bigs:
@@ -3908,6 +3939,14 @@ def ktv_topic(headline):
     t = None
     # (12/4) a headline that names the zone is about the zone first: "BALL MOVEMENT & PAINT TOUCHES v. ZONE" is how to attack
     # their zone, not a paint key -- it had given the coaches' bonus to "Don't allow Olivet to drive to the basket"
+    # (12/6) the seven situation keys are their own subjects, with their side where it has one
+    for pat, name in ((r"^late and close, (take|be ready|.* get better)", "clutch|def"), (r"^late and close, go to", "clutch|off"),
+                      (r"in the first \d+ minutes of|^start faster", "starts"), (r"runs of \d+\+ unanswered", "runs"),
+                      (r"fall behind by|get up by", "margin"), (r"\bbonus\b", "bonus"),
+                      (r"^rest edge|^manage our legs|have not played in|shake off the layoff", "rest"),
+                      (r"^defend their inbounds", "inbounds|def"), (r"^score out of inbounds", "inbounds|off")):
+        if re.search(pat, h):
+            return name
     for pat, name in ((r"better shots against|take worse shots", "shot-selection"),    # (12/5) their own subject
                       (r"\bzone\b|shooting threes|let it fly", "zone"),
                       (r"shot-quality|shot quality|field-goal|\befg", "shooting"),
@@ -4444,6 +4483,640 @@ try:
 except Exception as _tse2:
     _ktv_problems.append(f"Season-average keys: {type(_tse2).__name__}: {_tse2}")
 
+
+# =====================================================================================================================
+# CONFIRMED CHANGE (requested 12/6: "Anything related to both offense and defense should be moved to intangibles. Tempo
+# would be a good example. Add all 7 of these. #2, 3, 4, 5 and 7 should be Intangibles. #1 and 6 should be Offense if it's
+# related to our Offense or Defense if it's related to their Defense."). Seven keys, each a general rule with its own bar --
+# none is written for a team whose numbers don't clear it:
+#   1 Late and close    tagged clutch possessions (47's clutch: 2nd half / OT, last 5:00, within 8). Their go-to finisher or
+#                       look -> Defense; our best finisher or look -> Offense
+#   2 Starts of halves  the margin in the first KTV_START_SECONDS (240) of each half, play-by-play       -> Intangibles
+#   3 Runs              KTV_RUN_MIN_POINTS (8)+ unanswered points: how often made / given up, who scores
+#                       them, and whether a timeout stopped them                                          -> Intangibles
+#   4 Up or down 10+    what a team changes on offense and defense 10+ ahead or behind (tagged film, the
+#                       team's own games)                                                                 -> Intangibles
+#   5 Bonus             how long each team's fouls put the other in the bonus (7th team foul of a half)  -> Intangibles
+#   6 Inbounds          BLOB + SLOB against the half-court offense, with the go-to set. Theirs -> Defense, ours -> Offense
+#   7 Rest              days since the last game, games in the last 5 days, from the schedules; written
+#                       only when one team's rest is unusual                                              -> Intangibles
+# Exhibitions never count (rule C4): film through _ktv_this_season, play-by-play and schedules through _ktv_is_exh.
+# =====================================================================================================================
+import numpy as np
+_KTV_INT = "Intangibles"
+_KTV_PBP_CACHE = {}
+_KTV_HALF_SECONDS = 1200
+
+
+def _ktv_mmss(s):
+    s = int(round(float(s)))
+    return f"{s // 60}:{s % 60:02d}"
+
+
+def _ktv_exh_list():
+    if "exh" in _KTV_PBP_CACHE:
+        return _KTV_PBP_CACHE["exh"]
+    out = []
+    try:
+        _p = os.path.join(str(globals().get("INPUT_DIR") or ""), "_exhibition_games.csv")
+        if os.path.exists(_p):
+            for _, _r in pd.read_csv(_p).iterrows():
+                out.append((str(_r["game_date"])[:10], str(_r["team"]), str(_r["opponent"])))
+    except Exception:
+        pass
+    _KTV_PBP_CACHE["exh"] = out
+    return out
+
+
+def _ktv_is_exh(date, *teams):
+    """An exhibition on inputs/_exhibition_games.csv (02): same date, and the non-D-III opponent's first distinctive word in
+    one of the team names (the same match 47's _pl_exhibition_mask uses)."""
+    _skip = {"university", "college", "state", "the", "of", "saint", "univ"}
+    _txt = " ".join(str(t).lower() for t in teams)
+    for _d, _t, _o in _ktv_exh_list():
+        if _d != str(date)[:10]:
+            continue
+        _w = next((x for x in re.findall(r"[a-z]+", _o.lower()) if len(x) >= 4 and x not in _skip), None)
+        if _w and _w in _txt:
+            return True
+    return False
+
+
+def _ktv_pbp_games(ours):
+    """This season's games for one side from the play-by-play, oldest first: [{date, foe, ev}]. ev has period, half (H1 / H2,
+    an overtime counted with the second half -- team fouls carry over), secs (seconds left in the period), me (the side's own
+    event), pts, et, raw, player. ours=True is UW-Whitewater (uww_pbp_events), False the scouted opponent's own games."""
+    k = "us" if ours else "them"
+    if k in _KTV_PBP_CACHE:
+        return _KTV_PBP_CACHE[k]
+    out = []
+    try:
+        ev = _ktv_this_season(_ktv_load("uww_pbp_events" if ours else "uww_opponent_prior_games_pbp"))
+        if ev is not None and not ev.empty and {"game_date", "opponent", "team", "event_type", "period"} <= set(ev.columns):
+            for (gd, foe), g in ev.groupby(["game_date", "opponent"], sort=True):
+                g = g.sort_values("event_order") if "event_order" in g.columns else g
+                tm = g["team"].astype(str)
+                me = (tm.str.contains("Whitewater", case=False, na=False) if ours
+                      else tm.str.contains(re.escape(str(_ktv_nm)), case=False, na=False))
+                if not me.any() or _ktv_is_exh(gd, "UW-Whitewater" if ours else _ktv_short, foe):
+                    continue
+                per = g["period"].astype(str).str.strip()
+                et = g["event_type"].astype(str)
+                raw = g["raw_text"].astype(str) if "raw_text" in g.columns else pd.Series("", index=g.index)
+                st = pd.to_numeric(g["shot_type"], errors="coerce") if "shot_type" in g.columns else pd.Series(np.nan, index=g.index)
+                three = (st == 3) | raw.str.contains(r"\b3PT\b|three", case=False, na=False)
+                pts = np.where(et == "made_shot", np.where(three, 3, 2), np.where(et == "free_throw_made", 1, 0))
+                half = np.where(per == "H1", "H1", np.where(per.str.contains(r"H2|OT", case=False), "H2", None))
+                x = pd.DataFrame({"period": per.values, "half": half, "me": me.values, "pts": pts, "et": et.values,
+                                  "raw": raw.values, "team": tm.values,
+                                  "player": g["player"].values if "player" in g.columns else None,
+                                  "secs": pd.to_numeric(g["time_remaining_seconds"], errors="coerce").values
+                                  if "time_remaining_seconds" in g.columns else np.nan})
+                x = x[x["half"].notna()].reset_index(drop=True)
+                if not x.empty:
+                    out.append({"date": str(gd)[:10], "foe": str(foe), "ev": x})
+    except Exception as e_:
+        _ktv_problems.append(f"Play-by-play for the situation keys: {e_}")
+    _KTV_PBP_CACHE[k] = out
+    return out
+
+
+def _ktv_team_timeout(e):
+    return (e["et"] == "timeout") & ~e["raw"].str.contains(r"official|\btv\b|media", case=False, na=False)
+
+
+def _ktv_who(counts, n=2, unit=""):
+    """'Dugener (14) and Sykes (9)' from a Series of player -> count, biggest first; unit is added inside the brackets."""
+    c = counts[counts.index.astype(str).str.strip().str.lower().isin({"", "nan", "none"}) == False]  # noqa: E712
+    c = c.sort_values(ascending=False).head(n)
+    return _ktv_and([f"{uww_surname(str(p))} ({v:g}{' ' + unit if unit else ''})" for p, v in c.items()]) if len(c) else ""
+
+
+def _ktv_and(items):
+    items = [str(x) for x in items if str(x)]
+    return items[0] if len(items) == 1 else (", ".join(items[:-1]) + " and " + items[-1]) if items else ""
+
+
+KTV_START_SECONDS = int(globals().get("KTV_START_SECONDS", 240))
+KTV_SITUATION_MIN_GAMES = int(globals().get("KTV_SITUATION_MIN_GAMES", 4))
+KTV_START_MIN_MARGIN = float(globals().get("KTV_START_MIN_MARGIN", 2.0))
+KTV_RUN_MIN_POINTS = int(globals().get("KTV_RUN_MIN_POINTS", 8))
+KTV_RUNS_PER_GAME = float(globals().get("KTV_RUNS_PER_GAME", 1.0))
+KTV_RUNS_MIN_GAP = float(globals().get("KTV_RUNS_MIN_GAP", 0.5))
+KTV_BONUS_FOUL = int(globals().get("KTV_BONUS_FOUL", 7))             # NCAA men: the 7th team foul of a half (1-and-1)
+KTV_DOUBLE_BONUS_FOUL = int(globals().get("KTV_DOUBLE_BONUS_FOUL", 10))
+KTV_BONUS_MIN_GAP = float(globals().get("KTV_BONUS_MIN_GAP", 2.0))  # minutes of bonus a half, this game's two teams apart
+KTV_MARGIN_MIN_POSS = int(globals().get("KTV_MARGIN_MIN_POSS", 12))
+KTV_MARGIN_MIN_SHIFT = float(globals().get("KTV_MARGIN_MIN_SHIFT", 15.0))
+KTV_CLUTCH_MIN_POSS = int(globals().get("KTV_CLUTCH_MIN_POSS", 10))
+KTV_CLUTCH_GO_TO_SHARE = float(globals().get("KTV_CLUTCH_GO_TO_SHARE", 0.30))
+KTV_IB_MIN_POSS = int(globals().get("KTV_IB_MIN_POSS", 10))
+KTV_IB_MIN_GAP = float(globals().get("KTV_IB_MIN_GAP", 0.10))
+KTV_REST_TIRED_GAMES = int(globals().get("KTV_REST_TIRED_GAMES", 3))  # this game is their 3rd+ in 5 days
+KTV_REST_LAYOFF_DAYS = int(globals().get("KTV_REST_LAYOFF_DAYS", 10))
+_KTV_SIT_MIN = f"{KTV_START_SECONDS // 60} minutes"
+
+def _ktv_situation_keys():
+    """Keys 1-7 above. A function, so its working names never touch the module-level names other generators use."""
+    # ---- 2. Starts of halves ---------------------------------------------------------------------------------------------
+    try:
+        def _ktv_starts(games):
+            rows = []
+            for gm in games:
+                e = gm["ev"]
+                for h in ("H1", "H2"):
+                    if not (e["period"] == h).any():
+                        continue
+                    s = e[(e["period"] == h) & (e["secs"] >= _KTV_HALF_SECONDS - KTV_START_SECONDS)]
+                    rows.append({"date": gm["date"], "half": h,
+                                 "margin": int(s.loc[s["me"], "pts"].sum() - s.loc[~s["me"], "pts"].sum()),
+                                 "sc": s[s["me"] & (s["pts"] > 0)][["player", "pts"]]})
+            if not rows:
+                return None
+            df = pd.DataFrame([{k: r[k] for k in ("date", "half", "margin")} for r in rows])
+            sc = pd.concat([r["sc"] for r in rows]) if rows else pd.DataFrame(columns=["player", "pts"])
+            return {"games": int(df["date"].nunique()), "n": len(df), "avg": float(df["margin"].mean()),
+                    "H1": float(df.loc[df["half"] == "H1", "margin"].mean()), "H2": float(df.loc[df["half"] == "H2", "margin"].mean()),
+                    "won": int((df["margin"] > 0).sum()), "lost": int((df["margin"] < 0).sum()),
+                    "scorers": sc.groupby("player")["pts"].sum() / max(1, df["date"].nunique())}
+
+        def _ktv_start_story(S):
+            """(value, phrase) of the stretch that stands out: every half, or one of them clearly more than the other."""
+            if not S:
+                return None
+            c = []
+            if abs(S["avg"]) >= KTV_START_MIN_MARGIN and (S["H1"] * S["H2"] >= 0 or abs(S["avg"]) >= 1.5 * KTV_START_MIN_MARGIN):
+                c.append((S["avg"], "each half"))
+            for h, ph in (("H1", "games"), ("H2", "the second half")):
+                if pd.notna(S[h]) and abs(S[h]) >= 1.5 * KTV_START_MIN_MARGIN:
+                    c.append((S[h], ph))
+            return max(c, key=lambda t: abs(t[0])) if c else None
+
+        _ST_T, _ST_U = _ktv_starts(_ktv_pbp_games(False)), _ktv_starts(_ktv_pbp_games(True))
+        if _ST_T and _ST_U and min(_ST_T["games"], _ST_U["games"]) >= KTV_SITUATION_MIN_GAMES:
+            _vt, _vu = _ktv_start_story(_ST_T), _ktv_start_story(_ST_U)
+            _hd = None
+            if _vt and _vt[0] < 0:
+                _hd = f"Jump on them early: {_ktv_nm} are outscored by {abs(_vt[0]):.1f} in the first {_KTV_SIT_MIN} of {_vt[1]}"
+                _v = abs(_vt[0]) + max(0.0, _ST_U["avg"])
+            elif _vt and _vt[0] > 0:
+                _hd = f"Weather their start: {_ktv_nm} outscore teams by {_vt[0]:.1f} in the first {_KTV_SIT_MIN} of {_vt[1]}"
+                _v = _vt[0] + max(0.0, -_ST_U["avg"])
+            elif _vu and _vu[0] < 0:
+                _hd = f"Start faster: we are outscored by {abs(_vu[0]):.1f} in the first {_KTV_SIT_MIN} of {_vu[1]}"
+                _v = abs(_vu[0])
+            if _hd:
+                _bits = [f"In the first {_KTV_SIT_MIN} of a half, {_ktv_nm} are {_ST_T['avg']:+.1f} ({_ST_T['H1']:+.1f} to start games, "
+                         f"{_ST_T['H2']:+.1f} out of halftime) and win {_ST_T['won']} of those {_ST_T['n']} stretches.",
+                         f"We are {_ST_U['avg']:+.1f} ({_ST_U['H1']:+.1f} to start games, {_ST_U['H2']:+.1f} out of halftime) and win "
+                         f"{_ST_U['won']} of {_ST_U['n']}."]
+                _wt = _ktv_who(_ST_T["scorers"].round(1), unit="a game")
+                if _wt and not (_vu and _hd.startswith("Start faster")):
+                    _bits.append(f"Their early points come from {_wt}.")
+                _ktv_add("⏱️", _hd, f"Play-by-play, first {KTV_START_SECONDS} seconds of each half: {_ktv_nm} "
+                         f"{_ST_T['n']} halves in {_ST_T['games']} games, ours {_ST_U['n']} in {_ST_U['games']}",
+                         " ".join(_bits), "Data-Driven", _KTV_INT,
+                         impact=_ktv_clip(0.15 + _v / 8.0), confidence=_ktv_clip(min(_ST_T["n"], _ST_U["n"]) / 16.0))
+    except Exception as _e:
+        _ktv_problems.append(f"Starts of halves: {_e}")
+
+    # ---- 3. Runs ----------------------------------------------------------------------------------------------------------
+    try:
+        def _ktv_runs(games):
+            out = []
+            for gm in games:
+                e = gm["ev"]
+                sc = e[e["pts"] > 0]
+                segs, cur = [], None
+                for i, r in sc.iterrows():
+                    if cur is not None and cur["me"] == bool(r["me"]):
+                        cur["pts"] += int(r["pts"])
+                        cur["rows"].append(i)
+                    else:
+                        if cur is not None:
+                            segs.append(cur)
+                        cur = {"me": bool(r["me"]), "pts": int(r["pts"]), "rows": [i]}
+                if cur is not None:
+                    segs.append(cur)
+                for j, s_ in enumerate(segs):
+                    if s_["pts"] < KTV_RUN_MIN_POINTS:
+                        continue
+                    nxt = segs[j + 1] if j + 1 < len(segs) else None
+                    stop = nxt["rows"][0] if nxt else len(e)
+                    w = e.loc[s_["rows"][0]:stop - 1]
+                    to = w[_ktv_team_timeout(w) & (w["me"] != s_["me"])]
+                    after = sum(int(e.at[i, "pts"]) for i in s_["rows"] if len(to) and i > to.index[0])
+                    out.append({"date": gm["date"], "me": s_["me"], "pts": s_["pts"],
+                                "sc": e.loc[s_["rows"]].groupby("player")["pts"].sum(),
+                                "to": len(to) > 0, "to_stopped": len(to) > 0 and after == 0,
+                                "stopper": e.at[nxt["rows"][0], "player"] if nxt else None})
+            return out
+
+        _gt, _gu = _ktv_pbp_games(False), _ktv_pbp_games(True)
+        if len(_gt) >= KTV_SITUATION_MIN_GAMES and len(_gu) >= KTV_SITUATION_MIN_GAMES:
+            _rt, _ru = _ktv_runs(_gt), _ktv_runs(_gu)
+            _tm = [r for r in _rt if r["me"]]
+            _ta = [r for r in _rt if not r["me"]]
+            _um, _ua = sum(r["me"] for r in _ru), sum(not r["me"] for r in _ru)
+            _m_pg, _a_pg = len(_tm) / len(_gt), len(_ta) / len(_gt)
+            _rn = f"{KTV_RUN_MIN_POINTS}+ unanswered points"
+            _ours = (f"We have {_um} such run{'s' if _um != 1 else ''} and give up {_ua} in {len(_gu)} games "
+                     f"({_um / len(_gu):.1f} and {_ua / len(_gu):.1f} a game).")
+            _hd = _rs = None
+            if _m_pg >= KTV_RUNS_PER_GAME and _m_pg - _a_pg >= KTV_RUNS_MIN_GAP:
+                _sc = pd.concat([r["sc"] for r in _tm]).groupby(level=0).sum()
+                _tos = [r for r in _tm if r["to"]]
+                _hd = f"Answer their runs: {_ktv_nm} have {len(_tm)} runs of {_rn} in {len(_gt)} games"
+                _rs = [f"{_ktv_nm} make {_m_pg:.1f} runs of {_rn} a game and give up {_a_pg:.1f}; the average run is "
+                       f"{np.mean([r['pts'] for r in _tm]):.0f}-0.", _ours]
+                if len(_sc):
+                    _rs.append(f"Most of their run points come from {_ktv_who(_sc, unit='points')}.")
+                if _tos:
+                    _rs.append(f"Their opponents called timeout during {len(_tos)} of those runs, and it stopped the run there "
+                               f"{sum(r['to_stopped'] for r in _tos)} time{'s' if sum(r['to_stopped'] for r in _tos) != 1 else ''}.")
+                _v = _m_pg - _a_pg
+            elif _a_pg >= KTV_RUNS_PER_GAME and _a_pg - _m_pg >= KTV_RUNS_MIN_GAP:
+                _tos = [r for r in _ta if r["to"]]
+                _st = pd.Series([r["stopper"] for r in _ta if isinstance(r["stopper"], str)]).value_counts()
+                _hd = f"Keep the pressure on: {_ktv_nm} have given up {len(_ta)} runs of {_rn} in {len(_gt)} games"
+                _rs = [f"{_ktv_nm} give up {_a_pg:.1f} runs of {_rn} a game and make {_m_pg:.1f}; the average run against them is "
+                       f"{np.mean([r['pts'] for r in _ta]):.0f}-0.", _ours]
+                if _tos:
+                    _rs.append(f"{_ktv_nm} called timeout during {len(_tos)} of those runs, and it stopped the run there "
+                               f"{sum(r['to_stopped'] for r in _tos)} time{'s' if sum(r['to_stopped'] for r in _tos) != 1 else ''}.")
+                if len(_st) and _st.iloc[0] >= 2:
+                    _rs.append(f"The run usually ends with a score by {_ktv_who(_st)}.")
+                _v = _a_pg - _m_pg
+            if _hd:
+                _ktv_add("\U0001f4c8", _hd, f"Play-by-play, runs of {KTV_RUN_MIN_POINTS}+ unanswered points: {_ktv_nm} {len(_gt)} games, "
+                         f"ours {len(_gu)}", " ".join(_rs), "Data-Driven", _KTV_INT,
+                         impact=_ktv_clip(0.15 + _v / 2.0), confidence=_ktv_clip(len(_gt) / 8.0))
+    except Exception as _e:
+        _ktv_problems.append(f"Runs: {_e}")
+
+    # ---- 5. Bonus and team fouls ------------------------------------------------------------------------------------------
+    try:
+        def _ktv_bonus(games):
+            """Per half and per fouling side: team fouls, and seconds left in the half when the 7th / 10th came (0 = never).
+            Seconds left = how long the other team shoots bonus free throws. An overtime foul counts toward the second half's
+            total but adds no time."""
+            rows, fts = [], {True: [0, 0], False: [0, 0]}
+            for gm in games:
+                e = gm["ev"]
+                for me_ in (True, False):
+                    fts[me_][0] += int(((e["et"] == "free_throw_made") & (e["me"] == me_)).sum())
+                    fts[me_][1] += int((e["et"].isin(["free_throw_made", "free_throw_missed"]) & (e["me"] == me_)).sum())
+                f = e[(e["et"] == "foul") & ~e["raw"].str.contains(r"official|bench|coach|double", case=False, na=False)]
+                for h in ("H1", "H2"):
+                    if not (e["period"] == h).any():
+                        continue
+                    for me_ in (True, False):
+                        ff = f[(f["half"] == h) & (f["me"] == me_)]
+                        def _at(k):
+                            if len(ff) < k:
+                                return 0.0
+                            r = ff.iloc[k - 1]
+                            return float(r["secs"]) if r["period"] == h and pd.notna(r["secs"]) else 0.0
+                        rows.append({"date": gm["date"], "half": h, "me": me_, "fouls": int((ff["period"] == h).sum()),
+                                     "b": _at(KTV_BONUS_FOUL), "b2": _at(KTV_DOUBLE_BONUS_FOUL),
+                                     "pl": ff.groupby("player").size()})
+            if not rows:
+                return None
+            d = pd.DataFrame([{k: r[k] for k in ("date", "half", "me", "fouls", "b", "b2")} for r in rows])
+            g = d["date"].nunique()
+            def _side(me_):
+                x = d[d["me"] == me_]
+                reach = x[x["b"] > 0]
+                return {"gives": x["b"].mean() / 60.0, "gives2": x["b2"].mean() / 60.0, "fph": x["fouls"].mean(),
+                        "halves": len(x), "reach": len(reach), "reach2": int((x["b2"] > 0).sum()),
+                        "at": reach["b"].mean() if len(reach) else None,
+                        "ft": fts[me_],
+                        "pl": pd.concat([r["pl"] for r in rows if r["me"] == me_] or [pd.Series(dtype=float)]).groupby(level=0).sum() / g}
+            return {"games": g, "me": _side(True), "foe": _side(False)}
+
+        _BT, _BU = _ktv_bonus(_ktv_pbp_games(False)), _ktv_bonus(_ktv_pbp_games(True))
+        if _BT and _BU and min(_BT["games"], _BU["games"]) >= KTV_SITUATION_MIN_GAMES:
+            # this game: our bonus time = what their fouling gives teams, met with what our opponents' fouling gives us
+            _our_b = (_BT["me"]["gives"] + _BU["foe"]["gives"]) / 2.0
+            _their_b = (_BU["me"]["gives"] + _BT["foe"]["gives"]) / 2.0
+            _gap = _our_b - _their_b
+            _ftp = lambda s: f"{100 * s['ft'][0] / s['ft'][1]:.0f}%" if s["ft"][1] else "n/a"   # noqa: E731
+            def _line(nm, s, verb):
+                return (f"{nm} commit {s['fph']:.1f} team fouls a half and reach {KTV_BONUS_FOUL} in {s['reach']} of {s['halves']} halves"
+                        + (f", with {_ktv_mmss(s['at'])} left on average when they do" if s["at"] else "")
+                        + f"; {KTV_DOUBLE_BONUS_FOUL} (double bonus) in {s['reach2']}. That {verb} {s['gives']:.1f} minutes of bonus free "
+                        f"throws a half.")
+            if abs(_gap) >= KTV_BONUS_MIN_GAP:
+                if _gap > 0:
+                    _hd = f"Get into the bonus: {_ktv_nm} give teams {_BT['me']['gives']:.1f} minutes of bonus free throws a half"
+                    _fp = _ktv_who(_BT["me"]["pl"].round(1), unit="a game")
+                    _rs = [_line(_ktv_nm, _BT["me"], "gives their opponents"),
+                           f"Our opponents give us {_BU['foe']['gives']:.1f} minutes a half, and we shoot {_ftp(_BU['me'])} from the line.",
+                           f"We give teams {_BU['me']['gives']:.1f} minutes a half; {_ktv_nm}'s opponents give them {_BT['foe']['gives']:.1f}."]
+                    if _fp:
+                        _rs.append(f"Their most fouls a game: {_fp} -- attack them early in each half.")
+                else:
+                    _hd = f"Stay out of the bonus: we give teams {_BU['me']['gives']:.1f} minutes of bonus free throws a half"
+                    _fp = _ktv_who(_BU["me"]["pl"].round(1), unit="a game")
+                    _rs = [_line("We", _BU["me"], "gives our opponents").replace("We commit", "We commit"),
+                           f"{_ktv_nm}'s opponents give them {_BT['foe']['gives']:.1f} minutes a half, and they shoot {_ftp(_BT['me'])} "
+                           f"from the line.",
+                           f"{_ktv_nm} give teams {_BT['me']['gives']:.1f} minutes a half."]
+                    if _fp:
+                        _rs.append(f"Our most fouls a game: {_fp}.")
+                _ktv_add("\U0001f6a8", _hd, f"Play-by-play team fouls, bonus at the {KTV_BONUS_FOUL}th of a half: {_ktv_nm} "
+                         f"{_BT['games']} games, ours {_BU['games']}. This game: us {_our_b:.1f} minutes a half in the bonus, "
+                         f"{_ktv_nm} {_their_b:.1f}", " ".join(_rs), "Data-Driven", _KTV_INT,
+                         impact=_ktv_clip(0.15 + abs(_gap) / 10.0), confidence=_ktv_clip(min(_BT["games"], _BU["games"]) / 8.0))
+    except Exception as _e:
+        _ktv_problems.append(f"Bonus: {_e}")
+
+    # ---- 7. Rest -----------------------------------------------------------------------------------------------------------
+    try:
+        def _ktv_sched_dates(df, col, start_year):
+            """'Sat, Nov 7' (no year) -> a date in this season: August on is the season's first year."""
+            out = []
+            for v in df[col].astype(str):
+                d_ = pd.to_datetime(v, errors="coerce")
+                if pd.isna(d_) or not re.search(r"\d{4}", v):
+                    m = re.search(r"([A-Z][a-z]{2})\w*\.?\s+(\d{1,2})", v)
+                    d_ = pd.NaT
+                    if m:
+                        for y in (start_year, start_year + 1):
+                            c = pd.to_datetime(f"{m.group(1)} {m.group(2)} {y}", errors="coerce")
+                            if pd.notna(c) and ((c.month >= 8) == (y == start_year)):
+                                d_ = c
+                                break
+                out.append(d_)
+            return pd.Series(out, index=df.index)
+
+        _sy = re.match(r"(\d{4})", str(globals().get("SEASON") or globals().get("SEASON_NOW") or ""))
+        _sch = _ktv_load("uww_schedule")
+        _osch = _ktv_load("uww_opponent_schedules")
+        if _sy and not _sch.empty and not _osch.empty:
+            _sy = int(_sy.group(1))
+            _us = _sch[_sch["team"].astype(str).str.contains("Whitewater", case=False, na=False)].copy() if "team" in _sch.columns else _sch.copy()
+            _us["_d"] = _ktv_sched_dates(_us, "date", _sy)
+            _up = _us[_us.get("Upcoming", pd.Series("", index=_us.index)).astype(str).str.lower() == "yes"]
+            _upd = pd.to_datetime(_ktv_game_date, errors="coerce") if _ktv_game_date else pd.NaT
+            if pd.isna(_upd) and len(_up):
+                _upd = _up["_d"].iloc[0]
+            _them = _osch[_osch["opponent"].astype(str) == str(_ktv_short)].copy()
+            _them["_d"] = _ktv_sched_dates(_them, "game_date", _sy)
+            if pd.notna(_upd) and len(_them):
+                _us_loc = str(_up["location"].iloc[0]) if len(_up) and "location" in _up.columns else ""
+
+                def _rest(df, opp_col, team_nm):
+                    p = df[(df["_d"] < _upd) & df["_d"].notna()]
+                    p = p[[not _ktv_is_exh(d_.strftime("%Y-%m-%d"), team_nm, o) for d_, o in zip(p["_d"], p[opp_col])]]
+                    if p.empty:
+                        return None
+                    last = p.sort_values("_d").iloc[-1]
+                    return {"days": int((_upd - last["_d"]).days), "n5": int((p["_d"] >= _upd - pd.Timedelta(days=4)).sum()) + 1,
+                            "last": last}
+
+                _RT = _rest(_them, "vs_opponent", _ktv_short)
+                _RU = _rest(_us, "opponent", "UW-Whitewater")
+                if _RT and _RU:
+                    _ord = lambda n: f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"  # noqa: E731
+                    def _tired(R):
+                        return R["n5"] >= KTV_REST_TIRED_GAMES or R["days"] <= 1
+                    def _say(R, nm, poss):
+                        lst = R["last"]
+                        _loc = str(lst.get("location") or "").strip().lower()
+                        _where = "at home" if _loc == "home" else "on the road" if _loc == "away" else "on a neutral court" if "neutral" in _loc else ""
+                        return (f"{nm} last played {R['days']} day{'s' if R['days'] != 1 else ''} before this game"
+                                + (f", {_where}" if _where else "") + f"; this is {poss} {_ord(R['n5'])} game in 5 days.")
+                    _hd = None
+                    if _tired(_RT) and not _tired(_RU):
+                        _hd = (f"Rest edge: {_ktv_nm} are on a back-to-back -- push the pace" if _RT["days"] <= 1
+                               else f"Rest edge: this is {_ktv_nm}'s {_ord(_RT['n5'])} game in 5 days -- push the pace")
+                    elif _tired(_RU) and not _tired(_RT):
+                        _hd = (f"Manage our legs: we are on a back-to-back" if _RU["days"] <= 1
+                               else f"Manage our legs: this is our {_ord(_RU['n5'])} game in 5 days")
+                    elif _RT["days"] >= KTV_REST_LAYOFF_DAYS and _RU["days"] <= _RT["days"] - 4:
+                        _hd = f"Jump on them early: {_ktv_nm} have not played in {_RT['days']} days"
+                    elif _RU["days"] >= KTV_REST_LAYOFF_DAYS and _RT["days"] <= _RU["days"] - 4:
+                        _hd = f"Shake off the layoff: we have not played in {_RU['days']} days"
+                    if _hd:
+                        _travel = ("" if not _us_loc else f" {_ktv_nm} travel to us for this one." if _us_loc.lower() == "home"
+                                   else " We travel to them for this one." if _us_loc.lower() == "away" else " This one is on a neutral court.")
+                        _ktv_add("\U0001f9f3", _hd, "Schedules (uww_schedule, uww_opponent_schedules); exhibitions left out",
+                                 _say(_RT, _ktv_nm, "their") + " " + _say(_RU, "We", "our") + _travel, "Data-Driven", _KTV_INT,
+                                 impact=0.35, confidence=0.8)
+    except Exception as _e:
+        _ktv_problems.append(f"Rest: {_e}")
+
+    # ---- film: late and close (1), up or down 10+ (4), inbounds (6) ---------------------------------------------------------
+    try:
+        _fc = _ktv_this_season(_ktv_load("uww_play_calls"))
+        if not _fc.empty:
+            _fc = _fc[uww_is_possession(_fc)].copy()
+            if "skipped" in _fc.columns and _skip_drops():
+                _fc = _fc[_fc["skipped"].astype(str).str.lower() != "true"]
+            if "call_names_other_team" in _fc.columns:
+                _fc = _fc[_fc["call_names_other_team"].isna()]
+            _fc["_pts"] = pd.to_numeric(_fc["points"], errors="coerce")
+            _fc = _fc[_fc["_pts"].notna()]
+        _isT = lambda s: s.astype(str).str.strip().str.lower().isin(["true", "1", "1.0", "yes"])   # noqa: E731
+        _ourO = _fc[_fc["offense_team"].astype(str).str.contains("Whitewater", case=False, na=False)] if not _fc.empty else _fc
+        _theyO = _fc[_fc["offense_team"].astype(str).str.contains(re.escape(str(_ktv_nm)), case=False, na=False)] if not _fc.empty else _fc
+        _skipcall = _KTV_WITHIN_SKIP | {"motion", "flow", "no play call", "blob", "slob"}
+
+        def _ktv_tops(d, col, n=3, look=False):
+            """'Horns #1 (4x), Stagger (3x)' -- the column's most-used values, blanks and generic calls left out."""
+            if d is None or d.empty or col not in d.columns:
+                return pd.Series(dtype=int)
+            v = (_ktv_looks(d) if look else d[col]).astype(str).str.strip()
+            v = v[~v.str.lower().isin(_skipcall) & (v != "") & (v.str.lower() != "none")]
+            return v.value_counts().head(n)
+
+        def _kx_vc_txt(vc):
+            return ", ".join(f"{k} ({int(c)}x)" for k, c in vc.items())
+
+        # -- 1. Late and close --
+        _cl = lambda d: d[d["game_situation"].astype(str).str.startswith("Clutch")] if len(d) and "game_situation" in d.columns else d.iloc[0:0]  # noqa: E731
+        _tc, _uc = _cl(_theyO), _cl(_ourO)
+        if len(_tc) >= KTV_CLUTCH_MIN_POSS and len(_theyO):
+            _p, _p0 = float(_tc["_pts"].mean()), float(_theyO["_pts"].mean())
+            _fin = _tc["player"].dropna().astype(str)
+            _fin = _fin[_fin.str.strip() != ""].value_counts()
+            _lk = _ktv_tops(_tc, "play_call", look=True)
+            _hd = None
+            if len(_fin) and _fin.iloc[0] >= 4 and _fin.iloc[0] / len(_tc) >= KTV_CLUTCH_GO_TO_SHARE:
+                _who = _fin.index[0]
+                _hd = f"Late and close, take {uww_surname(_who)} away: he finishes {int(_fin.iloc[0])} of {_ktv_nm}'s {len(_tc)} clutch possessions"
+            elif len(_lk) and _lk.iloc[0] >= 4 and _lk.iloc[0] / len(_tc) >= KTV_CLUTCH_GO_TO_SHARE:
+                _hd = f"Late and close, be ready for {_lk.index[0]}: {int(_lk.iloc[0])} of {_ktv_nm}'s {len(_tc)} clutch possessions"
+            elif _p - _p0 >= 0.15:
+                _hd = f"Late and close, {_ktv_nm} get better: {_p:.2f} PPP against {_p0:.2f} overall"
+            if _hd:
+                _s1 = _ktv_link(f"{_ktv_nm} scores {_p:.2f} PPP ({len(_tc)} Poss) late and close (the last 5 minutes, within 8), "
+                                f"against {_p0:.2f} overall.", _tc, "Their clutch possessions")
+                _rs = [_s1]
+                if len(_fin):
+                    _w = _fin.index[0]
+                    _rs.append(_ktv_link(f"{uww_surname(_w)} finishes {int(_fin.iloc[0])} of them "
+                                         f"({float(_tc.loc[_tc['player'].astype(str) == _w, '_pts'].mean()):.2f} PPP)"
+                                         + (f", then {_ktv_who(_fin.iloc[1:], 2)}" if len(_fin) > 1 else "") + ".",
+                                         _tc[_tc["player"].astype(str) == _w], f"{uww_surname(_w)} late and close"))
+                _parts = [(lab, _ktv_tops(_tc, c, look=(c == "play_call"))) for lab, c in
+                          (("Looks", "play_call"), ("Actions", "primary_action"), ("Play types", "synergy_play_type"))]
+                _parts = [f"{lab}: {_kx_vc_txt(v)}" for lab, v in _parts if len(v)]
+                if _parts:
+                    _rs.append("; ".join(_parts) + ".")
+                _ktv_add("⌛", _hd, f"Tagged film, this season: {_ktv_nm}'s clutch possessions {len(_tc)}, all {len(_theyO)}",
+                         " ".join(_rs), "Data-Driven", "Defense",
+                         impact=_ktv_clip(0.25 + max(0.0, _p - _p0) + (_fin.iloc[0] / len(_tc) if len(_fin) else 0) / 2),
+                         confidence=_ktv_clip(len(_tc) / 25.0))
+        if len(_uc) >= KTV_CLUTCH_MIN_POSS and len(_ourO):
+            _p, _p0 = float(_uc["_pts"].mean()), float(_ourO["_pts"].mean())
+            _best = None
+            for _col, _look in (("player", False), ("play_call", True), ("primary_action", False)):
+                if _col not in _uc.columns:
+                    continue
+                _v = (_ktv_looks(_uc) if _look else _uc[_col]).astype(str).str.strip()
+                _ok = ~_v.str.lower().isin(_skipcall | {"offensive rebound", "putback"}) & (_v != "")
+                _g = _uc[_ok].groupby(_v[_ok])["_pts"].agg(["mean", "count"])
+                _g = _g[(_g["count"] >= int(globals().get("KTV_CLUTCH_BEST_MIN", 5))) & (_g["mean"] >= _p + 0.15)]
+                if len(_g):
+                    _r = _g.sort_values(["mean", "count"], ascending=False).iloc[0]
+                    if _best is None or _r["mean"] * _r["count"] > _best[1] * _best[2]:
+                        _best = (_g.sort_values(["mean", "count"], ascending=False).index[0], float(_r["mean"]), int(_r["count"]), _col)
+            if _best:
+                _nmb = uww_surname(_best[0]) if _best[3] == "player" else _best[0]
+                _rows = _uc[(_ktv_looks(_uc) if _best[3] == "play_call" else _uc[_best[3]]).astype(str).str.strip() == _best[0]]
+                _ktv_add("⌛", f"Late and close, go to {_nmb}: {_best[1]:.2f} PPP in the clutch",
+                         f"Tagged film, this season: our clutch possessions {len(_uc)}, all {len(_ourO)}",
+                         " ".join([_ktv_link(f"We score {_p:.2f} PPP ({len(_uc)} Poss) late and close, against {_p0:.2f} overall.", _uc,
+                                             "Our clutch possessions"),
+                                   _ktv_link(f"{_nmb} scores {_best[1]:.2f} PPP on {_best[2]} of them.", _rows, f"{_nmb} late and close")]
+                                  + [x + "." for x in _ktv_best_within(_uc, "late and close") if _nmb not in x][:2]),
+                         "Data-Driven", "Offense",
+                         impact=_ktv_clip(0.2 + (_best[1] - _p) / 2), confidence=_ktv_clip(len(_uc) / 25.0))
+
+        # -- 4. Up or down 10+ (the team's own games: the margin is theirs) --
+        _own = _fc[(_fc["side"].astype(str) != "UWW")] if not _fc.empty and "side" in _fc.columns else _fc
+        if len(_own) and "game_situation" in _own.columns:
+            _mine = lambda c: _own[c].astype(str).str.contains(re.escape(str(_ktv_nm)), case=False, na=False)   # noqa: E731
+            _O, _D = _own[_mine("offense_team")], _own[_mine("defense_team")]
+            _gs = lambda d: d["game_situation"].astype(str)   # noqa: E731
+            _shots = lambda d: d[d["result"].astype(str).str.match(r"^(Make|Miss) [23] Pts")]   # noqa: E731
+            _pct = lambda m, d: 100.0 * float(m.sum()) / len(d) if len(d) else None             # noqa: E731
+            _MEAS = (  # (label up, label down, end, mask of the measure's possessions, mask of the measure)
+                ("more threes", "fewer threes", "O", _shots, lambda d: d["result"].astype(str).str.contains(r"3 Pts")),
+                # (12/6) each share is over the possessions where that field is TAGGED: Alma's 50 possessions up 10+ had no
+                # action or defense tagged and read as "0% ball screens, 0% press"
+                ("quicker shots", "longer possessions", "O", lambda d: d[d["shot_clock_situation"].notna()],
+                 lambda d: d["shot_clock_situation"].astype(str).str.startswith("Early") | uww_is_transition(d)),
+                ("more screens for the ball", "fewer screens for the ball", "O", lambda d: d[d["primary_action"].notna()],
+                 lambda d: (d["primary_action"].astype(str) + " " + d.get("play_actions", pd.Series("", index=d.index)).astype(str))
+                 .str.contains(r"ball[- ]?screen|pick", case=False, na=False)),
+                ("more press", "less press", "D", lambda d: d[d["defense_type"].notna()],
+                 lambda d: _isT(d["defense_press"]) if "defense_press" in d.columns else pd.Series(False, index=d.index)),
+                ("more zone", "less zone", "D", lambda d: d[d["defense_type"].notna()],
+                 lambda d: d["defense_type"].astype(str).str.contains(r"zone|\d-\d", case=False, na=False)))
+            _WHAT = {"more threes": "take {a:.0f}% of their shots from three ({b:.0f}% otherwise)",
+                     "fewer threes": "take {a:.0f}% of their shots from three ({b:.0f}% otherwise)",
+                     "quicker shots": "shoot early in the clock or in transition on {a:.0f}% of possessions ({b:.0f}% otherwise)",
+                     "longer possessions": "shoot early in the clock or in transition on only {a:.0f}% of possessions ({b:.0f}% otherwise)",
+                     "more screens for the ball": "run a ball screen on {a:.0f}% of possessions ({b:.0f}% otherwise)",
+                     "fewer screens for the ball": "run a ball screen on {a:.0f}% of possessions ({b:.0f}% otherwise)",
+                     "more press": "press on {a:.0f}% of the possessions they defend ({b:.0f}% otherwise)",
+                     "less press": "press on {a:.0f}% of the possessions they defend ({b:.0f}% otherwise)",
+                     "more zone": "play zone on {a:.0f}% of the possessions they defend ({b:.0f}% otherwise)",
+                     "less zone": "play zone on {a:.0f}% of the possessions they defend ({b:.0f}% otherwise)"}
+            for _state, _lead in (("Trailing by 10+", f"If {_ktv_nm} fall behind by 10+"), ("Leading by 10+", f"If {_ktv_nm} get up by 10+")):
+                _So, _Bo = _O[_gs(_O) == _state], _O[~_gs(_O).str.match(r"^(Leading|Trailing) by")]
+                _Sd, _Bd = _D[_gs(_D) == _state], _D[~_gs(_D).str.match(r"^(Leading|Trailing) by")]
+                _ch = []
+                for _up, _dn, _end, _base, _m in _MEAS:
+                    _s, _b = (_So, _Bo) if _end == "O" else (_Sd, _Bd)
+                    _s, _b = _base(_s), _base(_b)
+                    if len(_s) < KTV_MARGIN_MIN_POSS or len(_b) < 2 * KTV_MARGIN_MIN_POSS:
+                        continue
+                    try:
+                        _a, _bb = _pct(_m(_s), _s), _pct(_m(_b), _b)
+                    except Exception:
+                        continue
+                    if _a is None or _bb is None or abs(_a - _bb) < KTV_MARGIN_MIN_SHIFT:
+                        continue
+                    _lab = _up if _a > _bb else _dn
+                    _ch.append((abs(_a - _bb), _lab, _WHAT[_lab].format(a=_a, b=_bb)))
+                if not _ch:
+                    continue
+                _ch.sort(key=lambda t: -t[0])
+                _st = "down 10+" if _state.startswith("Trailing") else "up 10+"
+                _rs = [f"{_st[0].upper() + _st[1:]}, {_ktv_nm} " + _ktv_and([c[2] for c in _ch[:3]]) + "."]
+                if len(_So) >= KTV_MARGIN_MIN_POSS and len(_Bo):
+                    _rs.append(f"They score {_So['_pts'].mean():.2f} PPP ({len(_So)} Poss) {_st}, against {_Bo['_pts'].mean():.2f} otherwise.")
+                if len(_Sd) >= KTV_MARGIN_MIN_POSS and len(_Bd):
+                    _rs.append(f"They allow {_Sd['_pts'].mean():.2f} PPP ({len(_Sd)} Poss) {_st}, against {_Bd['_pts'].mean():.2f} otherwise.")
+                _ktv_add("⚖️", f"{_lead}: " + _ktv_and([c[1] for c in _ch[:2]]),
+                         f"Tagged film from {_ktv_nm}'s own games, this season: {len(_So)} offensive and {len(_Sd)} defensive "
+                         f"possessions {_st}", " ".join(_rs), "Data-Driven", _KTV_INT,
+                         impact=_ktv_clip(0.15 + _ch[0][0] / 60.0), confidence=_ktv_clip(max(len(_So), len(_Sd)) / 30.0))
+
+        # -- 6. Inbounds: BLOB + SLOB against the half-court offense --
+        if not _fc.empty and "play_situation" in _fc.columns:
+            _ib = lambda d: d[d["play_situation"].astype(str).str.match(r"^\s*(BLOB|SLOB)", case=False)]        # noqa: E731
+            _hc = lambda d: d[d["play_situation"].astype(str).str.strip().str.lower() == "half court"]           # noqa: E731
+            for _ours_ib, _O_ in ((False, _theyO), (True, _ourO)):
+                _i, _h = _ib(_O_), _hc(_O_)
+                if len(_i) < KTV_IB_MIN_POSS or len(_h) < KTV_IB_MIN_POSS:
+                    continue
+                _pi, _ph = float(_i["_pts"].mean()), float(_h["_pts"].mean())
+                _who_ib = "We" if _ours_ib else _ktv_nm
+                _go = _ktv_tops(_i, "play_call", n=3)
+                _gos = _go[_go >= 3]
+                _fin = _i["player"].dropna().astype(str).value_counts()
+                _sents = [_ktv_link(f"{_who_ib} {'score' if _ours_ib else 'scores'} {_pi:.2f} PPP ({len(_i)} Poss) out of baseline and sideline inbounds, against "
+                                    f"{_ph:.2f} in the half court.", _i, "Inbounds possessions")]
+                _set = None
+                if _ours_ib:
+                    _g = _i[_i["play_call"].astype(str).str.strip().isin(_gos.index)].groupby(_i["play_call"].astype(str).str.strip())["_pts"] \
+                        .agg(["mean", "count"])
+                    _g = _g[(_g["count"] >= 3) & (_g["mean"] >= _pi + 0.15)].sort_values("mean", ascending=False)
+                    if len(_g):
+                        _set = _g.index[0]
+                        _sents.append(_ktv_link(f"{_set} scores {_g['mean'].iloc[0]:.2f} PPP on {int(_g['count'].iloc[0])} of them.",
+                                                _i[_i["play_call"].astype(str).str.strip() == _set], f"Our {_set}"))
+                else:
+                    if len(_gos) and _gos.iloc[0] / len(_i) >= 0.25:
+                        _set = _gos.index[0]
+                        _sx = _i[_i["play_call"].astype(str).str.strip() == _set]
+                        _sents.append(_ktv_link(f"Their go-to is {_set}: {len(_sx)} of them, {_sx['_pts'].mean():.2f} PPP"
+                                                + (f", finished most by {uww_surname(_sx['player'].dropna().astype(str).value_counts().index[0])}"
+                                                   if _sx["player"].notna().any() else "") + ".", _sx, f"Their {_set}"))
+                    if len(_go) > (1 if _set else 0):
+                        _sents.append(f"Their inbounds calls: {_kx_vc_txt(_go)}.")
+                if len(_fin):
+                    _sents.append(f"Finished most by {_ktv_who(_fin)}.")
+                _gap = _pi - _ph
+                _hd = None
+                if _ours_ib and _set:
+                    _hd = f"Score out of inbounds: run {_set}"
+                elif not _ours_ib and (_gap >= KTV_IB_MIN_GAP or (_set and _gap >= 0)):
+                    _hd = (f"Defend their inbounds plays: watch {_set}" if _set
+                           else f"Defend their inbounds plays: {_pi:.2f} PPP, {_ph:.2f} in the half court")
+                if not _hd:
+                    continue
+                # an inbounds key the situation block above already wrote for this end takes the go-to set instead
+                _pre = r"^(score out of (baseline|sideline) inbounds)" if _ours_ib else r"^(defend their (baseline|sideline) inbounds)"
+                _old = [r for r in _ktv_rows if re.match(_pre, str(r.get("headline") or ""), re.I)]
+                if _old:
+                    for r in _old:
+                        r["reasoning"] = (str(r.get("reasoning") or "").rstrip() + " " + " ".join(_sents[1:])).strip()
+                    continue
+                _ktv_add("\U0001f3c0", _hd, f"Tagged film, this season: {len(_i)} inbounds and {len(_h)} half-court possessions",
+                         " ".join(_sents), "Data-Driven", "Offense" if _ours_ib else "Defense",
+                         impact=_ktv_clip(0.15 + max(0.0, _gap) + (0.15 if _set else 0)), confidence=_ktv_clip(len(_i) / 25.0))
+    except Exception as _e:
+        import traceback as _tb_
+        _ktv_problems.append(f"Late and close / up or down 10+ / inbounds: {_e} {_tb_.format_exc()[-300:]}")
+
+
+_ktv_situation_keys()
 
 try:
     _ktv_g = _ktv_sample_games()
