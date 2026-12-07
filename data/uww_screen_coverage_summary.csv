@@ -37,15 +37,15 @@ Opponent,Alma Scots,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,
 Opponent,Alma Scots,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Drop,50,14,False,(no jersey),7,2,7,0.86,33.3,6,0,[app] defense (Drop) | [app] Motion: Run & Jump - Man-to-Man (Drop)
 Opponent,Alma Scots,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Switch,50,8,False,(no jersey),4,2,4,1.25,50.0,2,0,[app] Motion: Man-to-Man (Switch) | [app] Motion (Switch)
 Opponent,Alma Scots,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Over,50,2,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Motion (Over)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,8,62,False,,5,2,5,0.4,50.0,2,2,[app] defense: Man-to-Man (High Hedge) | [app] Horns Motion: Man-to-Man (High Hedge)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,8,12,False,,1,1,1,0.0,0.0,1,0,[app] Horns #2: Man-to-Man (Flat Hedge)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat hedge,8,12,False,,1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,8,12,False,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,10,60,False,,6,3,6,0.33,50.0,2,3,[app] defense: Man-to-Man (High Hedge) | [app] Horns Motion: Man-to-Man (High Hedge)
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,10,20,False,,2,2,2,1.0,50.0,2,0,[app] Horns #2: Man-to-Man (Flat Hedge) | [app] Motion: Man-to-Man (Flat Hedge)
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat hedge,10,10,False,,1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,10,10,False,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Alma Scots,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Alma Scots,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,2,50,True,,1,1,1,0.0,0.0,1,0,:m2m(press)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,8,62,False,(no jersey),5,2,5,0.4,50.0,2,2,[app] defense: Man-to-Man (High Hedge) | [app] Horns Motion: Man-to-Man (High Hedge)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,8,12,False,(no jersey),1,1,1,0.0,0.0,1,0,[app] Horns #2: Man-to-Man (Flat Hedge)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat hedge,8,12,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
-UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,8,12,False,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,10,60,False,(no jersey),6,3,6,0.33,50.0,2,3,[app] defense: Man-to-Man (High Hedge) | [app] Horns Motion: Man-to-Man (High Hedge)
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,10,20,False,(no jersey),2,2,2,1.0,50.0,2,0,[app] Horns #2: Man-to-Man (Flat Hedge) | [app] Motion: Man-to-Man (Flat Hedge)
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat hedge,10,10,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Alma Scots,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,10,10,False,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Alma Scots,UWW defense,Off-ball screen,Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Alma Scots,UWW defense,Off-ball screen,Screen,Screen x coverage,,press,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,:m2m(press)

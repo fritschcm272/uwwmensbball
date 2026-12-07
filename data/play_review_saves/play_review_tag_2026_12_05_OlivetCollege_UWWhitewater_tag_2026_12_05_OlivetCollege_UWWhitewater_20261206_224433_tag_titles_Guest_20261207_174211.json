@@ -1,0 +1,63 @@
+{
+ "game": "2026-12-05|OlivetCollege@UWWhitewater",
+ "run": "20261206_224433_tag",
+ "coach": "Guest",
+ "saved": "2026-12-07T17:42:11+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-12-05|25|3 Sam Howard > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Medium/17' to <3p > Miss 2 Pts",
+   "clip_number": 25,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Down Screen",
+   "prefilled": true,
+   "accepted_default": true
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-05|3|5 Isaiah Robinson > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|7|23 Nathan Richardson > Transition > Ballhandler > Turnover",
+  "2026-12-05|17|2 Kelton Mcewen > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|19|23 Nathan Richardson > Transition > Ballhandler > Turnover",
+  "2026-12-05|27|11 Sean Shenker > Transition > Leak Outs > To Basket > Foul",
+  "2026-12-05|33|2 Kelton Mcewen > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-12-05|34|4 Alex Genuise > Transition > Right Wing > To Basket > Foul",
+  "2026-12-05|38|11 Sean Shenker > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-12-05|40|21 Brock Marino > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|46|40 Lee Hardy > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|52|3 Sam Howard > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|58|35 Rashad Rogers > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|62|40 Lee Hardy > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Foul",
+  "2026-12-05|77|12 Porter Kretschman > Transition > Ballhandler > Turnover",
+  "2026-12-05|83|12 Porter Kretschman > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-12-05|85|35 Rashad Rogers > Offensive Rebound > Long > Turnover",
+  "2026-12-05|86|11 Sean Shenker > Transition > Left Wing > Dribble Jumper > Long/3pt > Make 3 Pts",
+  "2026-12-05|89|12 Tyshawn Teague-Johnson > Transition > Ballhandler > To Basket > Foul",
+  "2026-12-05|105|12 Porter Kretschman > Transition > Ballhandler > Turnover"
+ ],
+ "actions": [
+  {
+   "clip_key": "2026-12-05|25|3 Sam Howard > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Medium/17' to <3p > Miss 2 Pts",
+   "clip_number": 25,
+   "action": "Down Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  }
+ ]
+}

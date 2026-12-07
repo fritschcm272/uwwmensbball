@@ -1,0 +1,30 @@
+{
+ "game": "2026-12-05|OlivetCollege@UWWhitewater",
+ "run": "20261206_224433_tag",
+ "coach": "Guest",
+ "saved": "2026-12-07T17:42:36+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-05|3|5 Isaiah Robinson > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|17|2 Kelton Mcewen > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|40|21 Brock Marino > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|46|40 Lee Hardy > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|52|3 Sam Howard > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|58|35 Rashad Rogers > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|62|40 Lee Hardy > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Foul",
+  "2026-12-05|85|35 Rashad Rogers > Offensive Rebound > Long > Turnover",
+  "2026-12-05|107|12 Tyshawn Teague-Johnson > Offensive Rebound > Short > Run Offense",
+  "2026-12-05|117|35 Rashad Rogers > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|125|12 Tyshawn Teague-Johnson > Offensive Rebound > Short > Run Offense",
+  "2026-12-05|134|10 Darius Chestnut > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|152|15 Collin Madson > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|154|15 Collin Madson > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|161|12 Tyshawn Teague-Johnson > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|182|12 Porter Kretschman > Offensive Rebound > Short > Run Offense",
+  "2026-12-05|191|35 Rashad Rogers > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|196|35 Rashad Rogers > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|213|50 Conner Schipper > Offensive Rebound > Short > Run Offense"
+ ]
+}
