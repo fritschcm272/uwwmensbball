@@ -5,12 +5,12 @@ Alma Scots,offense,transition,58,1.0,4
 Alma Scots,defense,all,325,0.951,4
 Alma Scots,defense,half court,276,0.926,4
 Alma Scots,defense,transition,49,1.09,4
-Cal Lutheran Kingsmen,offense,all,162,0.928,2
-Cal Lutheran Kingsmen,offense,half court,123,0.885,2
-Cal Lutheran Kingsmen,offense,transition,39,1.067,2
-Cal Lutheran Kingsmen,defense,all,161,0.749,2
-Cal Lutheran Kingsmen,defense,half court,124,0.748,2
-Cal Lutheran Kingsmen,defense,transition,37,0.751,2
+Cal Lutheran Kingsmen,offense,all,268,0.826,3
+Cal Lutheran Kingsmen,offense,half court,206,0.785,3
+Cal Lutheran Kingsmen,offense,transition,62,0.961,3
+Cal Lutheran Kingsmen,defense,all,267,0.777,3
+Cal Lutheran Kingsmen,defense,half court,206,0.747,3
+Cal Lutheran Kingsmen,defense,transition,61,0.879,3
 Caltech Beavers,offense,all,79,0.62,1
 Caltech Beavers,offense,half court,67,0.651,1
 Caltech Beavers,offense,transition,12,0.45,1
@@ -35,6 +35,12 @@ Elmhurst Bluejays,offense,transition,11,1.091,1
 Elmhurst Bluejays,defense,all,67,0.872,1
 Elmhurst Bluejays,defense,half court,55,0.818,1
 Elmhurst Bluejays,defense,transition,12,1.119,1
+George Fox Bruins,offense,all,106,0.819,1
+George Fox Bruins,offense,half court,82,0.744,1
+George Fox Bruins,offense,transition,24,1.075,1
+George Fox Bruins,defense,all,106,0.67,1
+George Fox Bruins,defense,half court,83,0.639,1
+George Fox Bruins,defense,transition,23,0.783,1
 Gustavus Adolphus Golden Gusties,offense,all,47,0.906,1
 Gustavus Adolphus Golden Gusties,offense,half court,46,0.904,1
 Gustavus Adolphus Golden Gusties,offense,transition,1,1.0,1
