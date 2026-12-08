@@ -87,6 +87,7 @@
   "Wheel"
  ],
  "play_call": [
+  "\"Fist\"",
   "#1",
   "#2",
   "#3",
@@ -169,7 +170,6 @@
   "Dribble Drive",
   "Ds-flash",
   "EOG SET",
-  "FIST",
   "Flair",
   "Flare",
   "Flare Screen 3",
@@ -241,6 +241,7 @@
   "P4",
   "Panther",
   "Pass cut corner",
+  "Peak",
   "Peja",
   "PIN",
   "Pinch",
@@ -319,6 +320,7 @@
   "Spread",
   "Spread ((Zoom))",
   "Spread Flair",
+  "Stack",
   "STAGGER",
   "Stagger twirl",
   "Stagger- re screen",
