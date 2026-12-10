@@ -1,23 +1,23 @@
 scouted_opponent,side,team,action,possessions,pct,tagged_possessions,games,order
-Alma Scots,Opponent,Alma Scots,No action tagged,85,58.6,145,2,0
-Alma Scots,Opponent,Alma Scots,Ball screen (any),42,29.0,145,2,1
-Alma Scots,Opponent,Alma Scots,"DHO / handoff (incl. Zoom, Pistol, Give)",10,6.9,145,2,2
-Alma Scots,Opponent,Alma Scots,Swing / ball reversal,0,0.0,145,2,3
-Alma Scots,Opponent,Alma Scots,Pinch post (throw / pass to the pinch),0,0.0,145,2,4
-Alma Scots,Opponent,Alma Scots,Down screen,6,4.1,145,2,5
-Alma Scots,Opponent,Alma Scots,Isolation,0,0.0,145,2,6
-Alma Scots,Opponent,Alma Scots,Post entry / throw to the 5,0,0.0,145,2,7
-Alma Scots,Opponent,Alma Scots,Split action (incl. split scissors),0,0.0,145,2,8
-Alma Scots,Opponent,Alma Scots,Over,0,0.0,145,2,9
-Alma Scots,Opponent,Alma Scots,"Cuts (backdoor, slot, shallow, flash)",0,0.0,145,2,10
-Alma Scots,Opponent,Alma Scots,Flare,2,1.4,145,2,11
-Alma Scots,Opponent,Alma Scots,Stagger,0,0.0,145,2,12
-Alma Scots,Opponent,Alma Scots,Cross / back screen,0,0.0,145,2,13
-Alma Scots,Opponent,Alma Scots,Scissors,0,0.0,145,2,14
-Alma Scots,Opponent,Alma Scots,Pass to corner,0,0.0,145,2,15
-Alma Scots,Opponent,Alma Scots,Ghost,0,0.0,145,2,16
-Alma Scots,Opponent,Alma Scots,Rifle,0,0.0,145,2,17
-Alma Scots,Opponent,Alma Scots,Wide pin,0,0.0,145,2,18
+Alma Scots,Opponent,Alma Scots,No action tagged,135,62.8,215,3,0
+Alma Scots,Opponent,Alma Scots,Ball screen (any),58,27.0,215,3,1
+Alma Scots,Opponent,Alma Scots,"DHO / handoff (incl. Zoom, Pistol, Give)",14,6.5,215,3,2
+Alma Scots,Opponent,Alma Scots,Swing / ball reversal,0,0.0,215,3,3
+Alma Scots,Opponent,Alma Scots,Pinch post (throw / pass to the pinch),0,0.0,215,3,4
+Alma Scots,Opponent,Alma Scots,Down screen,6,2.8,215,3,5
+Alma Scots,Opponent,Alma Scots,Isolation,0,0.0,215,3,6
+Alma Scots,Opponent,Alma Scots,Post entry / throw to the 5,0,0.0,215,3,7
+Alma Scots,Opponent,Alma Scots,Split action (incl. split scissors),0,0.0,215,3,8
+Alma Scots,Opponent,Alma Scots,Over,0,0.0,215,3,9
+Alma Scots,Opponent,Alma Scots,"Cuts (backdoor, slot, shallow, flash)",0,0.0,215,3,10
+Alma Scots,Opponent,Alma Scots,Flare,2,0.9,215,3,11
+Alma Scots,Opponent,Alma Scots,Stagger,0,0.0,215,3,12
+Alma Scots,Opponent,Alma Scots,Cross / back screen,0,0.0,215,3,13
+Alma Scots,Opponent,Alma Scots,Scissors,0,0.0,215,3,14
+Alma Scots,Opponent,Alma Scots,Pass to corner,0,0.0,215,3,15
+Alma Scots,Opponent,Alma Scots,Ghost,0,0.0,215,3,16
+Alma Scots,Opponent,Alma Scots,Rifle,0,0.0,215,3,17
+Alma Scots,Opponent,Alma Scots,Wide pin,0,0.0,215,3,18
 Alma Scots,UWW,UW-Whitewater,No action tagged,348,68.4,509,6,0
 Alma Scots,UWW,UW-Whitewater,Ball screen (any),86,16.9,509,6,1
 Alma Scots,UWW,UW-Whitewater,"DHO / handoff (incl. Zoom, Pistol, Give)",21,4.1,509,6,2

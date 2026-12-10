@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-22|Alma@Earlham",
+ "run": "20261205_180750_tag",
+ "coach": "Guest",
+ "saved": "2026-12-10T16:13:10+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-22|3|23 Raphael Anyia > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-22|4|3 Donovan Collins > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-22|5|10 Joss Bradley > Offensive Rebound > Long > Run Offense",
+  "2026-11-22|8|10 Joss Bradley > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-22|22|14 Raine Rodich > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-22|23|11 Connor Smith > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-22|24|23 Raphael Anyia > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Make 2 Pts",
+  "2026-11-22|29|5 Lijah Whitaker > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-22|31|5 Lijah Whitaker > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-22|35|5 Derian Williams > Offensive Rebound > Long > Run Offense",
+  "2026-11-22|41|14 Raine Rodich > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-22|55|14 Raine Rodich > Offensive Rebound > Long > Run Offense",
+  "2026-11-22|58|14 Raine Rodich > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-22|60|20 Geo Cannon > Transition > Leak Outs > To Basket > Make 2 Pts",
+  "2026-11-22|63|0 Chase Newton > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-11-22|66|21 Luciano Guerrazzi > Offensive Rebound > Long > Run Offense",
+  "2026-11-22|73|21 Luciano Guerrazzi > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Miss 2 Pts",
+  "2026-11-22|74|15 Jake Kolbay > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-11-22|76|1 Keegan Ladines > Transition > Leak Outs > To Basket > Turnover",
+  "2026-11-22|84|10 Joss Bradley > Offensive Rebound > Short > Run Offense"
+ ]
+}

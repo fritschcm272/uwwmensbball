@@ -1,6 +1,8 @@
 side,scouted_opponent,offense_team,team,side_of_ball,role,player,action,read,uses,games,ppp,share_pct
-Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Slip,2,2,0.5,67.0
-Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Pop,1,1,0.0,33.0
+Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#14 Raine Rodich,Ball Screen,Pop,1,1,2.0,100.0
+Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Slip,2,2,0.5,50.0
+Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Pop,1,1,0.0,25.0
+Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#21 Luciano Guerrazzi,Ball Screen,Roll,1,1,2.0,25.0
 Opponent,Alma Scots,Alma Scots,Alma Scots,Offense,Screener,#40 Dalton Dudas,Ball Screen,Slip,1,1,0.0,100.0
 UWW,Alma Scots,UW-Whitewater,Carroll (WI) Pioneers,Defense,Off-ball defender,#23 Jimmy Tarjan,Flare,Through,1,1,0.0,100.0
 Opponent,Alma Scots,Earlham Quakers,Earlham Quakers,Offense,Screener,#23 Raphael Anyia,Ball Screen,Pop,1,1,3.0,33.0

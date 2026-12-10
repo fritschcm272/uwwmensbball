@@ -1,0 +1,22 @@
+{
+ "game": "2026-11-24|WisLutheran@Alma",
+ "run": "20261205_180750_tag",
+ "coach": "Guest",
+ "saved": "2026-12-10T13:49:49+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-11-24|32|1 Elijah Sykes > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "clip_number": 32,
+   "field": "press",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Run & Jump",
+   "prefilled": false,
+   "accepted_default": false
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles"
+}

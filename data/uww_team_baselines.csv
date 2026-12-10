@@ -1,10 +1,10 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,347,0.909,4
-Alma Scots,offense,half court,289,0.891,4
-Alma Scots,offense,transition,58,1.0,4
-Alma Scots,defense,all,325,0.951,4
-Alma Scots,defense,half court,276,0.926,4
-Alma Scots,defense,transition,49,1.09,4
+Alma Scots,offense,all,288,0.915,4
+Alma Scots,offense,half court,261,0.899,4
+Alma Scots,offense,transition,27,1.074,4
+Alma Scots,defense,all,276,0.91,4
+Alma Scots,defense,half court,257,0.894,4
+Alma Scots,defense,transition,19,1.128,4
 Cal Lutheran Kingsmen,offense,all,268,0.826,3
 Cal Lutheran Kingsmen,offense,half court,206,0.785,3
 Cal Lutheran Kingsmen,offense,transition,62,0.961,3
@@ -23,12 +23,12 @@ Carroll (WI) Pioneers,offense,transition,21,1.095,1
 Carroll (WI) Pioneers,defense,all,78,1.0,1
 Carroll (WI) Pioneers,defense,half court,60,1.05,1
 Carroll (WI) Pioneers,defense,transition,18,0.833,1
-Earlham Quakers,offense,all,78,0.864,1
-Earlham Quakers,offense,half court,63,0.816,1
-Earlham Quakers,offense,transition,15,1.067,1
-Earlham Quakers,defense,all,80,0.88,1
-Earlham Quakers,defense,half court,63,0.864,1
-Earlham Quakers,defense,transition,17,0.941,1
+Earlham Quakers,offense,all,59,0.77,1
+Earlham Quakers,offense,half court,57,0.797,1
+Earlham Quakers,offense,transition,2,0.0,1
+Earlham Quakers,defense,all,64,0.897,1
+Earlham Quakers,defense,half court,59,0.889,1
+Earlham Quakers,defense,transition,5,1.0,1
 Elmhurst Bluejays,offense,all,79,0.837,1
 Elmhurst Bluejays,offense,half court,68,0.795,1
 Elmhurst Bluejays,offense,transition,11,1.091,1
@@ -53,12 +53,12 @@ Hope Flying Dutchmen,offense,transition,18,1.222,1
 Hope Flying Dutchmen,defense,all,87,0.839,1
 Hope Flying Dutchmen,defense,half court,69,0.783,1
 Hope Flying Dutchmen,defense,transition,18,1.054,1
-Ohio Northern Polar Bears,offense,all,81,1.057,1
-Ohio Northern Polar Bears,offense,half court,72,1.036,1
-Ohio Northern Polar Bears,offense,transition,9,1.222,1
-Ohio Northern Polar Bears,defense,all,82,0.932,1
-Ohio Northern Polar Bears,defense,half court,73,0.924,1
-Ohio Northern Polar Bears,defense,transition,9,1.0,1
+Ohio Northern Polar Bears,offense,all,65,0.963,1
+Ohio Northern Polar Bears,offense,half court,63,0.946,1
+Ohio Northern Polar Bears,offense,transition,2,1.5,1
+Ohio Northern Polar Bears,defense,all,61,0.876,1
+Ohio Northern Polar Bears,defense,half court,57,0.903,1
+Ohio Northern Polar Bears,defense,transition,4,0.5,1
 Olivet Comets,offense,all,50,0.872,1
 Olivet Comets,offense,half court,49,0.849,1
 Olivet Comets,offense,transition,1,2.0,1
@@ -89,9 +89,9 @@ Whittier College Poets,offense,transition,25,0.896,1
 Whittier College Poets,defense,all,82,0.807,1
 Whittier College Poets,defense,half court,69,0.742,1
 Whittier College Poets,defense,transition,13,1.154,1
-Wisconsin Lutheran Warriors,offense,all,80,0.945,1
-Wisconsin Lutheran Warriors,offense,half court,68,0.973,1
-Wisconsin Lutheran Warriors,offense,transition,12,0.786,1
-Wisconsin Lutheran Warriors,defense,all,87,0.728,1
-Wisconsin Lutheran Warriors,defense,half court,70,0.705,1
-Wisconsin Lutheran Warriors,defense,transition,17,0.824,1
+Wisconsin Lutheran Warriors,offense,all,66,0.948,1
+Wisconsin Lutheran Warriors,offense,half court,64,0.955,1
+Wisconsin Lutheran Warriors,offense,transition,2,0.715,1
+Wisconsin Lutheran Warriors,defense,all,65,0.729,1
+Wisconsin Lutheran Warriors,defense,half court,62,0.715,1
+Wisconsin Lutheran Warriors,defense,transition,3,1.0,1

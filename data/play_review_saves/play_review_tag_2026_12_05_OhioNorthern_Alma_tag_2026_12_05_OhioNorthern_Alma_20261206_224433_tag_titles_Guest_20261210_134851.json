@@ -1,0 +1,31 @@
+{
+ "game": "2026-12-05|OhioNorthern@Alma",
+ "run": "20261206_224433_tag",
+ "coach": "Guest",
+ "saved": "2026-12-10T13:48:51+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-05|18|10 Joss Bradley > Offensive Rebound > Short > Run Offense",
+  "2026-12-05|26|23 Conye Gaston > Offensive Rebound > Short > Run Offense",
+  "2026-12-05|35|24 Logan St. Martin > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|43|3 Noah Langford > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|57|5 JJ Morris > Offensive Rebound > Short > Run Offense",
+  "2026-12-05|75|14 Raine Rodich > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|81|25 Adisa Molton > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|91|11 Austin Shultz > Offensive Rebound > Short > Run Offense",
+  "2026-12-05|93|24 Lincoln Holler > Offensive Rebound > Long > Scoring Attempt > Long/3pt > Make 3 Pts",
+  "2026-12-05|96|25 Adisa Molton > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|97|10 Derreon Malone > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|102|15 Theo Maag > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|108|10 Joss Bradley > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|109|10 Joss Bradley > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|120|21 Luciano Guerrazzi > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|121|21 Luciano Guerrazzi > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-12-05|173|21 Luciano Guerrazzi > Offensive Rebound > Long > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|176|14 Raine Rodich > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-05|178|35 J.D. Kendall > Offensive Rebound > Long > Run Offense",
+  "2026-12-05|200|24 Logan St. Martin > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul"
+ ]
+}

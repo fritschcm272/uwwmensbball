@@ -1,12 +1,12 @@
 scouted_opponent,perspective,team,order,kind,text
-Alma Scots,Opponent,Alma Scots,1,formation,"When they are running Knicks, be aware that they run Knicks #1 the most (32%, 0.33 PPP). They were most successful running Knicks Motion (7%, 1.50 PPP)."
-Alma Scots,Opponent,Alma Scots,2,formation,"When they are running no formation, be aware that they run Motion the most (43%, 0.60 PPP). Ball-screen coverage of Hedge / Show slowed it down best (1x, 0.00 PPP). They were most successful running 77 (13%, 0.67 PPP)."
-Alma Scots,Opponent,Alma Scots,3,formation,"When they are running Horns, be aware that they run Set #1 the most (36%, 1.20 PPP). They were most successful running Horns #1 (21%, 2.33 PPP)."
-Alma Scots,Opponent,Alma Scots,4,oob,"On BLOB (9 possessions, 0.78 PPP), they run Motion the most (33%, 0.67 PPP). It's also their most successful play call out of BLOB."
-Alma Scots,Opponent,Alma Scots,5,oob,"On SLOB (6 possessions, 0.33 PPP), they run SLOB Motion the most (50%, 0.00 PPP). It's also their most successful play call out of SLOB."
-Alma Scots,Opponent,Alma Scots,6,success,"Most successful play calls overall: Horns #1 (3x, 2.33 PPP) · Pin (2x, 1.50 PPP) · Knicks Motion (2x, 1.50 PPP) (team average 0.80 PPP)."
-Alma Scots,Opponent,Alma Scots,7,success_actions,"Most successful actions: DHO / handoff (10x, 1.10 PPP) · Flare (2x, 1.00 PPP) (team average 0.80 PPP)."
-Alma Scots,Opponent,Alma Scots,8,scorers,Top scorers on tagged plays: Dugener 25 pts (10) · Bradley 24 pts (11) · Guerrazzi 21 pts (11).
+Alma Scots,Opponent,Alma Scots,1,formation,"When they are running Knicks, be aware that they run Set #1 the most (41%, 1.20 PPP). It's also their most successful play call out of Knicks."
+Alma Scots,Opponent,Alma Scots,2,formation,"When they are running no formation, be aware that they run Motion the most (43%, 0.53 PPP). Ball-screen coverage of Hedge / Show slowed it down best (1x, 0.00 PPP). They were most successful running ISO (6%, 1.00 PPP)."
+Alma Scots,Opponent,Alma Scots,3,formation,"When they are running Horns, be aware that they run Set #1 the most (43%, 0.80 PPP). They were most successful running Horns #1 (13%, 2.33 PPP)."
+Alma Scots,Opponent,Alma Scots,4,oob,"On BLOB (13 possessions, 0.92 PPP), they run Motion the most (23%, 0.67 PPP). It's also their most successful play call out of BLOB."
+Alma Scots,Opponent,Alma Scots,5,oob,"On SLOB (10 possessions, 0.40 PPP), they run SLOB Motion the most (40%, 0.00 PPP). It's also their most successful play call out of SLOB."
+Alma Scots,Opponent,Alma Scots,6,success,"Most successful play calls overall: Horns #1 (3x, 2.33 PPP) · Pin (2x, 1.50 PPP) · Set #2 (8x, 1.25 PPP) (team average 0.83 PPP)."
+Alma Scots,Opponent,Alma Scots,7,success_actions,"Most successful actions: DHO / handoff (14x, 1.00 PPP) · Flare (2x, 1.00 PPP) (team average 0.83 PPP)."
+Alma Scots,Opponent,Alma Scots,8,scorers,Top scorers on tagged plays: Dugener 37 pts (15) · Guerrazzi 34 pts (18) · Bradley 29 pts (13).
 Alma Scots,Opponent,Alma Scots,9,defense,Their opponents' ball-screen defense: Switch 4x (2.00 PPP) · Hedge / Show 2x (0.00 PPP).
 Alma Scots,Opponent,Alma Scots,10,advice,Do the same: Hedge / Show held them to 0.00 PPP (2x); do differently than Switch -- they scored 2.00 PPP against it (4x).
 Alma Scots,UWW,UW-Whitewater,1,formation,"When we run no formation, we run Motion the most (25%, 0.93 PPP). Ball-screen coverage of Hedge / Show slowed it down best (3x, 0.00 PPP). We were most successful running Twins (7%, 1.55 PPP)."

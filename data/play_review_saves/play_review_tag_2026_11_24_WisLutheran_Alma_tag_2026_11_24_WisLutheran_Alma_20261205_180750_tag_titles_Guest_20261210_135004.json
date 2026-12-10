@@ -1,0 +1,15 @@
+{
+ "game": "2026-11-24|WisLutheran@Alma",
+ "run": "20261205_180750_tag",
+ "coach": "Guest",
+ "saved": "2026-12-10T13:50:04+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-24|201|10 Joss Bradley > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-24|202|42 Bryce Appel > Transition > Ballhandler > Turnover",
+  "2026-11-24|230|20 Cade Kohnen > Transition > Ballhandler > Foul",
+  "2026-11-24|233|0 Adam Dugener > Transition > Ballhandler > Foul"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-22|Alma@Earlham",
+ "run": "20261205_180750_tag",
+ "coach": "Guest",
+ "saved": "2026-12-10T16:13:18+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-22|86|23 Raphael Anyia > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-11-22|109|10 Joss Bradley > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-22|110|1 Keegan Ladines > Transition > Leak Outs > Turnover",
+  "2026-11-22|113|11 Connor Smith > Offensive Rebound > Short > Run Offense",
+  "2026-11-22|115|11 Connor Smith > Offensive Rebound > Long > Run Offense",
+  "2026-11-22|118|1 Keegan Ladines > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-22|121|3 Donovan Collins > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-22|125|44 Caden Deneve > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-22|130|15 Jake Kolbay > Transition > Trailer > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-11-22|142|23 Raphael Anyia > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-11-22|147|3 Donovan Collins > Transition > Left Wing > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-11-22|150|10 Joss Bradley > Offensive Rebound > Short > Run Offense",
+  "2026-11-22|157|0 Adam Dugener > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-22|161|14 Raine Rodich > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-22|168|2 Jaxon Jurmu > Transition > Right Wing > Turnover",
+  "2026-11-22|177|10 Joss Bradley > Offensive Rebound > Long > Turnover",
+  "2026-11-22|183|3 Donovan Collins > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-22|184|15 Jake Kolbay > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-22|190|0 Chase Newton > Transition > Ballhandler > Dribble Jumper > Short to < 17' > Make 2 Pts",
+  "2026-11-22|198|23 Raphael Anyia > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts"
+ ]
+}
