@@ -1,0 +1,31 @@
+{
+ "game": "2026-11-24|WisLutheran@Alma",
+ "run": "20261205_180750_tag",
+ "coach": "Guest",
+ "saved": "2026-12-10T13:49:57+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-24|11|3 Donovan Collins > Transition > Left Wing > Turnover",
+  "2026-11-24|13|0 Adam Dugener > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-24|19|0 Adam Dugener > Transition > Ballhandler > Turnover",
+  "2026-11-24|20|10 Andrew Rocksvold > Transition > Leak Outs > To Basket > Miss 2 Pts",
+  "2026-11-24|21|10 Joss Bradley > Transition > Trailer > To Basket > Miss 2 Pts",
+  "2026-11-24|25|21 Luciano Guerrazzi > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-11-24|40|14 Raine Rodich > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-24|47|15 Preston Malpass > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+  "2026-11-24|53|14 Raine Rodich > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-24|58|15 Preston Malpass > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-11-24|65|1 Danny Staskunas > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-11-24|83|21 Theo Traeder > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-11-24|92|14 Raine Rodich > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-24|101|33 Isaiah Mellock > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-11-24|116|10 Joss Bradley > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-11-24|123|20 Cade Kohnen > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-11-24|126|10 Joss Bradley > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-24|137|20 Cade Kohnen > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-24|151|42 Bryce Appel > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-24|196|33 Isaiah Mellock > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+ ]
+}
