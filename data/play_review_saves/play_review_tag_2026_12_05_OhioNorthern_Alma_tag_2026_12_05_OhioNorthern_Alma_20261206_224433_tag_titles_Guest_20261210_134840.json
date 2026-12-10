@@ -1,0 +1,28 @@
+{
+ "game": "2026-12-05|OhioNorthern@Alma",
+ "run": "20261206_224433_tag",
+ "coach": "Guest",
+ "saved": "2026-12-10T13:48:40+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-05|24|10 Joss Bradley > Transition > Ballhandler > Turnover",
+  "2026-12-05|25|23 Conye Gaston > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-12-05|29|10 Derreon Malone > Transition > Left Wing > To Basket > Foul",
+  "2026-12-05|33|24 Lincoln Holler > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-12-05|41|3 Donovan Collins > Transition > Left Wing > No Dribble Jumper > Open > Medium/17' to <3p > Make 2 Pts",
+  "2026-12-05|62|0 Adam Dugener > Transition > Ballhandler > To Basket > Make 2 Pts Foul > 0 Pts",
+  "2026-12-05|66|14 Raine Rodich > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-12-05|67|10 Derreon Malone > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-12-05|95|10 Derreon Malone > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-12-05|98|1 Elijah Sykes > Transition > Right Wing > Foul",
+  "2026-12-05|125|0 Adam Dugener > Transition > Ballhandler > Turnover",
+  "2026-12-05|132|10 Joss Bradley > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-12-05|133|23 Conye Gaston > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-12-05|162|5 JJ Morris > Transition > Left Wing > To Basket > Miss 2 Pts",
+  "2026-12-05|172|0 Adam Dugener > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-12-05|187|15 Theo Maag > Transition > Left Wing > To Basket > Make 2 Pts Foul > 1 Pts",
+  "2026-12-05|221|3 Noah Langford > Transition > Right Wing > Foul"
+ ]
+}
