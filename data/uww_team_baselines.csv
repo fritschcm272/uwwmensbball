@@ -1,16 +1,16 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,288,0.915,4
-Alma Scots,offense,half court,261,0.899,4
-Alma Scots,offense,transition,27,1.074,4
-Alma Scots,defense,all,276,0.91,4
-Alma Scots,defense,half court,257,0.894,4
-Alma Scots,defense,transition,19,1.128,4
-Cal Lutheran Kingsmen,offense,all,268,0.826,3
-Cal Lutheran Kingsmen,offense,half court,206,0.785,3
-Cal Lutheran Kingsmen,offense,transition,62,0.961,3
-Cal Lutheran Kingsmen,defense,all,267,0.777,3
-Cal Lutheran Kingsmen,defense,half court,206,0.747,3
-Cal Lutheran Kingsmen,defense,transition,61,0.879,3
+Alma Scots,offense,all,190,0.833,3
+Alma Scots,offense,half court,178,0.833,3
+Alma Scots,offense,transition,12,0.833,3
+Alma Scots,defense,all,190,0.898,3
+Alma Scots,defense,half court,184,0.903,3
+Alma Scots,defense,transition,6,0.738,3
+Cal Lutheran Kingsmen,offense,all,80,1.052,1
+Cal Lutheran Kingsmen,offense,half court,54,1.067,1
+Cal Lutheran Kingsmen,offense,transition,26,1.023,1
+Cal Lutheran Kingsmen,defense,all,79,0.62,1
+Cal Lutheran Kingsmen,defense,half court,67,0.651,1
+Cal Lutheran Kingsmen,defense,transition,12,0.45,1
 Caltech Beavers,offense,all,79,0.62,1
 Caltech Beavers,offense,half court,67,0.651,1
 Caltech Beavers,offense,transition,12,0.45,1
@@ -35,12 +35,6 @@ Elmhurst Bluejays,offense,transition,11,1.091,1
 Elmhurst Bluejays,defense,all,67,0.872,1
 Elmhurst Bluejays,defense,half court,55,0.818,1
 Elmhurst Bluejays,defense,transition,12,1.119,1
-George Fox Bruins,offense,all,106,0.819,1
-George Fox Bruins,offense,half court,82,0.744,1
-George Fox Bruins,offense,transition,24,1.075,1
-George Fox Bruins,defense,all,106,0.67,1
-George Fox Bruins,defense,half court,83,0.639,1
-George Fox Bruins,defense,transition,23,0.783,1
 Gustavus Adolphus Golden Gusties,offense,all,47,0.906,1
 Gustavus Adolphus Golden Gusties,offense,half court,46,0.904,1
 Gustavus Adolphus Golden Gusties,offense,transition,1,1.0,1
@@ -71,24 +65,12 @@ Ripon Red Hawks,offense,transition,12,1.083,1
 Ripon Red Hawks,defense,all,85,0.819,1
 Ripon Red Hawks,defense,half court,69,0.82,1
 Ripon Red Hawks,defense,transition,16,0.811,1
-Rockford Regents,offense,all,86,0.936,1
-Rockford Regents,offense,half court,73,0.87,1
-Rockford Regents,offense,transition,13,1.308,1
-Rockford Regents,defense,all,98,1.075,1
-Rockford Regents,defense,half court,83,1.04,1
-Rockford Regents,defense,transition,15,1.267,1
 UW-Whitewater,offense,all,447,0.856,6
 UW-Whitewater,offense,half court,379,0.829,6
 UW-Whitewater,offense,transition,68,1.005,6
 UW-Whitewater,defense,all,420,0.868,6
 UW-Whitewater,defense,half court,356,0.819,6
 UW-Whitewater,defense,transition,64,1.141,6
-Whittier College Poets,offense,all,82,0.873,1
-Whittier College Poets,offense,half court,57,0.863,1
-Whittier College Poets,offense,transition,25,0.896,1
-Whittier College Poets,defense,all,82,0.807,1
-Whittier College Poets,defense,half court,69,0.742,1
-Whittier College Poets,defense,transition,13,1.154,1
 Wisconsin Lutheran Warriors,offense,all,66,0.948,1
 Wisconsin Lutheran Warriors,offense,half court,64,0.955,1
 Wisconsin Lutheran Warriors,offense,transition,2,0.715,1
