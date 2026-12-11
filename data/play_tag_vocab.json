@@ -61,6 +61,7 @@
   "Knicks",
   "Line",
   "Man",
+  "New Set",
   "NONE",
   "Over",
   "Pass",
@@ -89,6 +90,7 @@
  "play_call": [
   "\"Fist\"",
   "#1",
+  "#1 (BC)",
   "#2",
   "#3",
   "#4",
@@ -212,6 +214,7 @@
   "Jungle",
   "Kansas",
   "Kansas EOG",
+  "Keeper",
   "Knicks",
   "Knicks #1",
   "Knicks #2",
@@ -468,6 +471,7 @@
   "Diamond-Man",
   "Man-to-Man",
   "Matchup Zone",
+  "Press into 2-3",
   "PRESS(m2m)",
   "ZONE"
  ],
