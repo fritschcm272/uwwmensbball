@@ -3025,6 +3025,103 @@ def _syn_fill_video_urls():
                 globals()[sched_name].at[i_, "synergy_game_id"] = gid
 
 
+def _syn_opp_possessions():
+    """CONFIRMED CHANGE (requested 12/12: "Is it possible to also include synergy edits to games we don't have in our film
+    tagging. This only includes one of their games."). Every possession of EVERY game the scouted opponent has played this
+    season (before the run's date; exhibitions are already out of prev_games), straight from Synergy's game data -- no video
+    is exported. The games are found on Synergy's game lists the way _syn_fill_video_urls finds them, and each game's
+    possessions (Synergy's own play id "iid", description, offense / defense) are read once into inputs/_bank/<id>_lineups.csv,
+    the same file the lineups come from. Written to <data>/uww_opp_synergy_possessions.csv, so the brief's "Unknown until
+    tagged" lines can count -- and open in Synergy -- the possessions of games that are not in Film Tagging (never exported,
+    or skipped by a coach). Runs in every job (models / tagging / brief / analysis); a game already on file costs nothing.
+    SYNERGY_OPP_POSSESSIONS = False turns it off; SYNERGY_OPP_POSS_MAX_GAMES (15) caps the games read in one run."""
+    opp = globals().get("upcoming_opponent_short") or globals().get("upcoming_opponent") or ""
+    sch = globals().get("prev_games")
+    if not opp or not isinstance(sch, pd.DataFrame) or sch.empty:
+        return
+    _start = pd.Timestamp(int(globals().get("SEASON_START_YEAR") or uww_season_start_year), 8, 1)
+    _ref = min(pd.Timestamp(globals().get("reference_date") or pd.Timestamp.now()), pd.Timestamp.now().normalize())  # (played only)
+    plans, _known = [], {}
+    for _, r_ in sch.iterrows():
+        if str(r_.get("exhibition") or "").lower() in ("true", "1"):
+            continue
+        gd = r_.get("game_date")
+        if gd is None or pd.isna(gd):
+            try:
+                gd = parse_schedule_date(r_["date"], uww_season_start_year)
+            except Exception:
+                gd = None
+        if gd is None or pd.isna(gd) or pd.Timestamp(gd) >= _ref or pd.Timestamp(gd) < _start:
+            continue
+        plans.append((str(opp), str(pd.Timestamp(gd).date()), str(r_.get("opponent") or "")))
+        _sg = str(r_.get("synergy_game_id") or "").strip()
+        if re.fullmatch(r"[0-9a-f]{24}", _sg):
+            _known[plans[-1]] = _sg                          # (the schedule already carries the game's Synergy id)
+    if not plans:
+        return
+    have = (globals().get("synergy_username") and globals().get("synergy_password"))
+    cache = _syn_ids()["games"]
+    ids = dict(_known)
+    for t_, d_, o_ in plans:
+        if (t_, d_, o_) in ids:
+            continue
+        g_ = _syn_best_game(cache, d_, _syn_words(t_), _syn_words(o_))
+        if g_:
+            ids[(t_, d_, o_)] = g_
+    _todo = [p_ for p_ in plans if p_ not in ids]
+    if _todo and have:
+        try:
+            ids.update(_syn_lookup(_todo))                   # (finds the game ids AND saves those games' possessions)
+        except Exception as e_:
+            print(f"  [synergy] {opp}'s games not looked up ({type(e_).__name__}: {e_})", flush=True)
+    _bk = lambda g_: os.path.join(INPUT_DIR, "_bank", f"{g_}_lineups.csv")  # noqa: E731
+    _need = [g_ for g_ in dict.fromkeys(ids.values()) if not os.path.exists(_bk(g_))]
+    _need = _need[:int(globals().get("SYNERGY_OPP_POSS_MAX_GAMES") or 15)]
+    if _need and have:
+        print(f"  [synergy] {opp}: possessions still to read from Synergy for {len(_need)} game(s)", flush=True)
+        try:
+            _n = run_in_fastscout_session(
+                lambda page: sum(bool(_syn_save_lineups(g_, _syn_capture(page, _SST_BOXSCORE.format(gid=g_)))) for g_ in _need))
+            print(f"  [synergy] {opp}: possessions read for {_n} of {len(_need)} game(s)", flush=True)
+        except Exception as e_:
+            print(f"  [synergy] {opp}: possessions not read ({type(e_).__name__}: {e_})", flush=True)
+    cache = _syn_ids()["games"]
+    _ow = _syn_words(opp)
+    out = []
+    for (t_, d_, o_), g_ in ids.items():
+        if not os.path.exists(_bk(g_)):
+            continue
+        try:
+            ev = pd.read_csv(_bk(g_), low_memory=False)
+        except Exception:
+            continue
+        if "iid" not in ev.columns or "offense" not in ev.columns:
+            continue
+        rec = cache.get(g_) or {}
+        _blob = lambda *n: re.sub(r"[^a-z]+", "", " ".join(str(x or "") for x in n).lower())  # noqa: E731
+        _h = sum(w in _blob(rec.get("home"), rec.get("home_short")) for w in _ow)
+        _a = sum(w in _blob(rec.get("away"), rec.get("away_short")) for w in _ow)
+        _us = rec.get("home_short") if _h > _a else rec.get("away_short") if _a > _h else None
+        if not _us:
+            continue
+        ev = ev.assign(scouted_opponent=str(opp), game_date=d_, game_name=str(rec.get("name") or ""), synergy_game_id=g_,
+                       other_team=o_, opp_on_offense=ev["offense"].astype(str).eq(str(_us)),
+                       opp_on_defense=ev["defense"].astype(str).eq(str(_us)))
+        out.append(ev[["scouted_opponent", "game_date", "game_name", "synergy_game_id", "other_team", "iid", "period",
+                       "clock_s", "description", "offense", "defense", "opp_on_offense", "opp_on_defense"]])
+    df_ = pd.concat(out, ignore_index=True) if out else pd.DataFrame(
+        columns=["scouted_opponent", "game_date", "game_name", "synergy_game_id", "other_team", "iid", "period", "clock_s",
+                 "description", "offense", "defense", "opp_on_offense", "opp_on_defense"])
+    _p = os.path.join(globals().get("OUTPUT_DIR") or ".", "uww_opp_synergy_possessions.csv")
+    try:
+        df_.to_csv(_p, index=False)
+    except Exception as e_:
+        print(f"  [synergy] uww_opp_synergy_possessions.csv not written ({type(e_).__name__}: {e_})", flush=True)
+    _miss = len(plans) - df_["synergy_game_id"].nunique() if len(df_) else len(plans)
+    print(f"  [synergy] {opp}: {len(df_)} possession(s) from Synergy in {df_['synergy_game_id'].nunique() if len(df_) else 0} "
+          f"of {len(plans)} game(s)" + (f" ({_miss} not on Synergy or not read yet)" if _miss else ""), flush=True)
+
+
 SYNERGY_EDITOR_TEST = globals().get("SYNERGY_EDITOR_TEST")
 SYNERGY_EDITOR_TEST_ONLY = globals().get("SYNERGY_EDITOR_TEST_ONLY", True)
 synergy_editor_link = None
@@ -3397,6 +3494,12 @@ if (_err_all & _test_rows).any():
     _tl = clip_frames.loc[_err_all & _test_rows, "source_label"].dropna().astype(str).unique().tolist()
     print(f"  ({int((_err_all & _test_rows).sum())} more row(s) with errors are from an old TEST capture of "
           f"{', '.join(_tl) or 'a game'} -- replaced when that game is captured)")
+# (12/12) every possession of each of the scouted opponent's games, from Synergy -- see _syn_opp_possessions
+if globals().get("SYNERGY_OPP_POSSESSIONS", True):
+    try:
+        _syn_opp_possessions()
+    except Exception as _sope:
+        print(f"  [synergy] opponent possessions skipped ({type(_sope).__name__}: {_sope})", flush=True)
 if not clip_frames.empty and "error" in clip_frames.columns:
     _err = clip_frames.loc[_err_all & ~_test_rows, "error"].dropna().astype(str)
     _nc = int(_err.str.contains("clip start not confirmed").sum())

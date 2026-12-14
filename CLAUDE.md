@@ -5359,3 +5359,266 @@ cut "From the line: St. Martin ..." at "St." -- its sentence split had no St./Jr
 Checked with the brief harness on Alma: 31 keys, the only brief-check items are the five that were there before (four "nan"
 leftovers in a play list, the empty NEEDS TAGGING section). Backup:
 `parser/Claude outputs/83_assemble_every_key_to_victory_into_one_before_allstyle_20261207.py`.
+
+
+## 2026-12-10 -- Personnel keys weighed by how much of the game they touch
+
+Corey asked whether Alma's Personnel keys were in the right order for a head coach; they were not (the 2-minute-a-game
+worst five at 98 and the Dudas "not a three-point shooter" note at 90, with Dugener -- 20.2 a game, 49% from three -- off
+the card). **CONFIRMED CHANGE (requested: "Yes, do those changes").**
+- 83: lineup / combo keys' size of the edge is multiplied by minutes a game together (`_ktv_unit_w`: KTV_UNIT_FULL_MPG 10+
+  = full, floor 0.15), with a "Playing time: ..." evidence line. `KTV_UNIT_MIN` 3 -> 8: a unit's play-type bullet (and its
+  "go at the ..." headline verb) needs 8 possessions. Lineup keys no longer take the coaches'-report bonus -- their topic
+  is only the verb on the headline ("pressure the ball" matched Alma's own strength "Take care of the ball").
+- 87: player-tendency keys' edge is counted at his share of the game (35% minutes / 30, 65% share of team points / 20%,
+  floor 0.20), shown in "How the score adds up". A main player (share 0.75+, BRIEF_KT_MAIN_W) also gets his best tendency
+  scoring 70+ (BRIEF_KT_MAIN_MIN) as a key, so Guerrazzi has one. BRIEF_KTV_PLAYER_PER_CARD 1 -> 2. The unit card's
+  struggle lines need KTV_UNIT_MIN (8) possessions too.
+Alma, harness: Dugener 87 > late-game foul 78 > Dugener/Sykes/Bradley combo 75 > Dugener ball screens 68 > Bradley ball
+screens 67 > Bradley active hands 66 > Dudas 66 > Guerrazzi offensive rebounder 65 > our trio 56 > counter five 40. Card:
+Dugener, late-game foul, combo. Backups in parser/Claude outputs/*_before_personnel_20261210.py.
+
+
+## 2026-12-10 -- Offense / Defense / Intangibles keys weighed by how often they happen
+
+**CONFIRMED CHANGE (requested: "Yes", after "Do you believe the Defensive Keys To Victory are in the correct ranking order?").**
+83 only (backup `parser/Claude outputs/83_..._before_volume_20261210.py`):
+- Volume weighting, right before the final score: a computed Offense / Defense / Intangibles key's impact x
+  (count per game / KTV_VOLUME_FULL_PG 12), between KTV_VOLUME_MIN_W 0.25 and KTV_VOLUME_MAX_W 1.5. The count is the FIRST
+  count of the first sentence that quotes one (later counts in a sentence are the comparison), summed over sentences that
+  open with the same two words ("They make ... on cuts", "They make ... in transition"), or the next sentence's if larger.
+  Per game over their games (Defense), ours (Offense), the mean (Intangibles). Evidence line "How often: about N a game".
+  Skipped: no count in the reasoning, staff / lineup / player keys.
+- "Take away their go-to play call": impact = uses / THEIR games / KTV_GOTO_FULL_PG (8) -- it used the summary's own
+  "games" (1 for Alma), so it was always 1.00 and sat at 90.
+- Coaches' bonus: a Team Strength (the opponent's strength) no longer credits a key that says they're weak at it (headline
+  starting attack / pressure / go at / exploit / beat / funnel / live with / switch or go under / go under / help off / make them).
+- Box-out key also built when their ORB% is KTV_REB_GAP (4)+ points over what teams get against us (was a fixed 35%);
+  first sentence in the newer wording.
+- "Know their best play call": newer wording, all-film average.
+Alma Defense now: efficient actions (cuts + transition) 82, box-out 82, drives 80, DEFENSIVE PRESSURE 77, contest 71, Set #1 69,
+turnover pressure 67, handoffs 54, after timeouts 52, Set #2 48, roll man 46, late and close 43.
+Offense: cuts and the rim 86, against their man-to-man 83, catch-and-shoot counter 77, Run & Jump press 66 (was 90), best call
+60, high hedge 58, bigs 58, late and close 52, Zona 50 (7 possessions), timeouts 50.
+
+
+## 2026-12-10 -- the cut / box-out / drive keys, generalized
+
+**CONFIRMED CHANGE (requested: "Yes, and make sure these are generalized to all scouting briefs and all similar keys to
+victory").** 83 (backup `parser/Claude outputs/83_..._before_defkeys_20261210.py`), 87 (one regex):
+- "Take away their most efficient high-volume actions" is now ONE KEY PER ACTION (KTV_TAKEAWAY_PER_ACTION, like the funnel
+  keys). Transition is left out -- the tempo key owns it (two keys had given two numbers). Headline from `_KTV_TAKE_HEAD` /
+  `_ktv_takeaway_head`: the man who takes a third or more of those shots at the action's rate is named ("Stay attached to
+  Guerrazzi on his cuts", "Close out on X on the catch", "Take away X's post-ups", ...), else the action ("Stay attached to
+  their cutters"). In every action key: only players with 2+ made and at or above the team's overall shooting are listed
+  (no "Malpass makes 1 of 4"); "teams make 60% against us on cuts", not "on them".
+- Box-out: headline names a man with 25%+ of their offensive rebounds ("Box out Guerrazzi on every shot"), with a Synergy
+  arrow on his count; the second line is `_ktv_kind_pair` -- the kind of miss they get back most, beside how we do on that
+  kind ("They get back 39% of their missed threes (43 of 109), and we secure 67% of opponents' missed threes -- our lowest").
+  The lineup / rebounder / by-kind lists are gone. "Crash the offensive glass" gets the same shape.
+- The team-stats "averages N more rebounds a game" line is not added to a key that already gives the offensive-rebound rate.
+- Coaches' strength sentence: "The coaches' report lists them as a good rebounding team on both ends" (`_ktv_strength_phrase`).
+- Drives key: each driver with count and how often he makes them, with arrows; then "Most start in transition (59), then off
+  a ball screen (45) and attacking a closeout (26)" from the Synergy play type of each drive (5+ each).
+- CONFIRMED BUG (fixed): `box-?out` in ktv_topic (83) and the merge topic (87) did not match "Box out" (a space), so the new
+  headline lost its rebounding topic and the coaches' bonus. Now `box[- ]?out`.
+Alma Defense: box out Guerrazzi 84, drives 80, DEFENSIVE PRESSURE 77, contest 71, Set #1 69, turnover pressure 67, handoffs
+54, after timeouts 52, cuts (Guerrazzi) 50, Set #2 48, roll man 46, late and close 43.
+
+
+## 2026-12-10 -- Intangibles review, coaches' keys, and the two play-call keys combined
+
+**CONFIRMED CHANGE (requested: "Yes, build all of these." and "combine 'Take away their go-to play call:' and 'Know their best
+play call' keys so that they are a higher value").** Backups: `parser/Claude outputs/*_before_intangibles_20261210.py`.
+- 83 coaches' keys with no reason: `_ktv_staff_numbers` gives one line of team numbers per subject the headline names
+  (rebounding: ORB% both ways; FTs: free throws a game taken and given up; turnovers / pressure: per game committed and forced;
+  threes: 3P% and allowed), from `_ktv_team_box` + `_ktv_box_orb`. A computed key is pointed to ("From the numbers: X") only
+  when there are no team numbers, and only on the same end -- never copied. The pointer no longer earns "names it".
+  `ktv_select_for_brief`'s "see key N" keeps the coaches' key's own lines. `_KTV_LINK_TOPICS`: "FTs" is fouls, any "pressure"
+  is turnovers.
+- 87: the coaches' keys (Keys to Victory / Coach Notes) are a "From the coaches" line above the cards, every one of them,
+  with its team numbers; they no longer take card slots (BRIEF_KTV_STAFF_LINE = False puts them back). The All-keys note
+  reads "the lines below are the team numbers on it, and the computed key on the same subject is ...". Plural acronyms keep
+  their case in a sentence-cased headline ("FTs", was "FTS").
+- 83 shot clock: half-court possessions only (transition left to the transition key), each side against its half-court
+  average ("early in the half-court clock").
+- 83 10+ margin keys: headline from our side ("If we get up 10+: expect more screens for the ball"); garbage time (2nd half
+  or later, KTV_GARBAGE_SECONDS 300 or less left) left out; no "they allow ..." line.
+- 83 end of halves: KTV_2FOR1_MIN_CHANCES 4 -> 6; plain words ("have gained 1.6 points each time", play types via
+  _KTV_PT_SAY); our own line added when only theirs earned the key. Alma (5 chances) no longer gets it.
+- 83 set keys: "Take away their go-to play call" + "Know their best play call" -> one key "Take away their go-to play calls:
+  A and B" (KTV_MERGE_SET_KEYS), each call's sentences with its name, impact = both calls' uses per game / KTV_GOTO_FULL_PG
+  + a quarter of the better call's PPP edge; the set "how" runs for each name.
+Alma: From the coaches -- DEFENSIVE PRESSURE & CONNECTEDNESS, DOMINATE THEM INSIDE!!!, WIN: REBOUNDS, FTs, & TURNOVERS!!.
+Defense card: box out Guerrazzi 84, go-to play calls Set #1 and Set #2 81, drives 80. Intangibles card: transition 75, get a
+shot up early (half court) 71, if we get up 10+ 56.
+
+
+## 2026-12-10 -- "From the coaches" line undone (option A)
+
+Corey on the "From the coaches" line: "I don't like this. Why was this built?" -> **option A (CONFIRMED CHANGE)**:
+- 87 `BRIEF_KTV_STAFF_LINE` now defaults False -- coaches' keys are back on the cards (a headline-only coaches' key is no
+  longer filtered off a card, and never shows "Linked data key: ..." under it).
+- 83 step 3: a coaches' key whose subject a computed key on the same end already covers shows its HEADLINE ONLY (evidence
+  "Linked data key: X"); otherwise ONE line of team numbers, the first subject it names. No "From the numbers:" pointer text,
+  no copied reasoning. `ktv_select_for_brief` "see key N" back to its old form.
+Alma: Intangibles card = Transition, "Dominate them inside!!!", "Win: rebounds, FTs, & turnovers!!" (headlines only).
+
+
+## 2026-12-10 -- grouping review of the Alma keys, and multi-subject coaches' keys as a bonus
+
+**CONFIRMED CHANGE (requested: "Yes", after "tell me if you think all Keys to Victory are grouped correctly").** Backups
+`parser/Claude outputs/*_before_grouping_20261210.py`.
+- 83: a Team Strength about their DEFENSE (switch / zone / press / defend / man-to-man / block / trap / deny ...) is filed
+  Offense; "both ends" is Intangibles; the rest stay Defense.
+- 83: a Team Strength whose words are quoted inside a computed key (the strength clause) is brief_eligible False -- stays in
+  the app, not printed again. 87's merge ignores brief_eligible False keys.
+- 83: a coaches' key about ONE subject with no end of its own takes its linked computed key's category; 87 merges it as the
+  LEAD of that key's group ("DOMINATE THEM INSIDE!!!" leads "Attack them with cuts and drives to the rim" on Offense). 87's
+  one-subject-per-end pass counts the folded keys' subjects for such a lead (so "Attack their weakest look: the Cut" folds in).
+- 83: both ends of one situation are one Intangibles key (KTV_COMBINE_BOTH_ENDS): "After timeouts: get a good look, and be
+  ready for theirs", "Late and close: go to Madson; take Guerrazzi away", "Baseline / Sideline inbounds: score out of ours,
+  defend theirs". ktv_topic / 87 _topic know the new headlines.
+- 87 merge: a Player Tendencies key has no side, so it meets the team key that names him ("Guerrazzi: Mostly an offensive
+  rebounder" folds into "Box out Guerrazzi on every shot").
+- 83 funnel: "Live with the roll man: ... let Guerrazzi and Malpass finish on the roll" (it read as contradicting the keys
+  that say to stop Guerrazzi elsewhere).
+**CONFIRMED CHANGE (requested: 'Instead of having a keys to victory like "Win: rebounds, FTs, & turnovers!!", I think this
+should just give additional points to any keys that include those 3 things').** 83 staff bonus: a coaches' Key to Victory
+naming 2+ subjects (split on , & / and +) is brief_eligible False and each subject it names gives the coaches' bonus to the
+computed keys on it (KTV_STAFF_MULTI_AS_BONUS).
+
+
+## 2026-12-12 -- Cal Lutheran Intangibles review (parser_analysis brief)
+
+**CONFIRMED CHANGE (requested: "I like all of those changes" + '"Get a shot up early in the shot clock" is an offense only Key,
+so it shouldn't be in Intangibles. "Keep them out of early offense" is a defense only Key').** Backups
+`parser/Claude outputs/*_before_cal_20261212.py`.
+- 87 merge: a Lineup Scouting key only groups with other lineup keys (topic "their-lineups"). "Attack Cal Lutheran's ... combo:
+  go at transition" had been folded under the coaches' "Transition Defense & Communication" through its headline's verb,
+  pushing out the transition key's own lines. The folded keys' lines now come Data-Driven first, best score first.
+- 83 `_ktv_dir` / `_ktv_vs`, 87 unit card: "the same as" when the two numbers agree to two decimals (was "above").
+- 83 `_ktv_mu_add`: their side must clear KTV_MU_MIN_THEM_GAP (1.0 point = 0.02 PPP) -- no key on our side alone.
+- 83 `_ktv_best_list`: every "Our best ..." item needs KTV_BEST_MIN_POSS (8) possessions.
+- 83 shot clock: "Get a shot up early / before late" is Offense, "Keep them out of early offense / Defend the end of the shot
+  clock" is Defense. Intangibles is for both-ends keys.
+- 83 "Late and close, go to X" in the newer wording (sample + arrow, our average, "Our other best late and close" list).
+Checked on Alma (F:\Backups\uwwmensball_analysis is not reachable from the Linux shell; re-run parser_analysis for Cal Lutheran).
+- (12/12, same day, checked on a copy of the Cal Lutheran analysis folder with the new code -- harness ~/caltest) 83: "Don't
+  allow <team> to drive" uses the full name (was "Cal"); a coaches' key on an end picks its linked computed key on that end
+  ("Attack them INSIDE" now leads "Attack them with drives to the rim"). 87 merge: runs are their own topic ("Keep the
+  pressure on: ... give up runs" no longer folds into "Pressure & Disrupt defensively"); a KTV card shows at most one key
+  per player (Verkamp had both player slots).
+
+
+## 2026-12-12 -- Cal Lutheran Defense review: contest key and drive key
+
+**CONFIRMED CHANGE (requested: "Yes, build those.").** 83 only.
+- "Contest every three": both percentages carry their counts ("29% of open threes (25 of 85)"). When their open-three
+  shooting is KTV_CONTEST_POOR_GAP (3)+ points under what teams make on open threes against us, the headline is "Contest
+  threes without flying by", the first line says so ("their 29% on open threes is below the 38% teams make against us, so a
+  closeout that flies by them costs more than the three") and the edge counts KTV_CONTEST_POOR_W (0.5). Alma (37 v 38) unchanged.
+- "Don't allow <team> to drive": drivers with 5+ drives (top four by volume) listed by how often they make them, with
+  counts; one who makes them 5+ points better than the team does on drives, on 8+, is in the headline ("..., Verkamp most of
+  all"). When transition is the biggest start, the line says its share ("Half of them start in transition (53 of 109), the
+  rest mostly off a ball screen (26) and attacking a closeout (16)").
+Cal Lutheran Defense card: drives (Verkamp) 82, Pressure & Disrupt (turnovers), contest without flying by 69.
+
+
+## 2026-12-12 -- Cal Lutheran Offense review
+
+**CONFIRMED CHANGE (requested: "Yes.").** 83 (backup `parser/Claude outputs/83_..._before_caloff_20261212.py`):
+- Matchup engine: our half of an ATTACK / STOP sentence is set against our own average ("…and we score 1.07 on ours (134
+  Poss), above our 0.96 average on shots"); a shot kind says "average on shots", a play type just "average". An ATTACK kind
+  with no play list (shots at the rim) gets "Madson finishes the most of ours at the rim (49 of 134)".
+- COUNTER key: "Ours come most from McEwen (33), Madson (16) and Robinson (13)" instead of "Lean on … instead".
+- New box-score key "Take care of the ball" (Offense) when they force KTV_TO_FORCE_GAP (2.0)+ more turnovers a game than the
+  average team on our box scores, and no film key speaks to their pressure: forced v that average, our turnovers a game, their
+  steals leaders. (Cal Lutheran: 16.1 v 13.4, we 13.2; Crawford 1.7, Verkamp 1.4.)
+- Team Strengths about forcing turnovers / steals / deflections / keeping teams off the line are filed Offense; the strength
+  phrase keeps FT / PPP / ATO in capitals.
+- Floors: KTV_OUR_CALL_MIN_USES 8 ("Go to our best play call"), KTV_BEST_LOOK_MIN_USES 5 -> 8, KTV_LOOK_MIN_POSS 6 -> 8.
+  "Go to our best play call: X" + "Feature our best look: X…" on the same call are one key (the look key's other lines join).
+Cal Lutheran Offense card: Take care of the ball, Attack them INSIDE (rim), catch-and-shoot counter.
+
+
+## 2026-12-12 -- "Unknown until tagged" on the KTV cards, and the Lutheran routing bug
+
+**CONFIRMED CHANGE (requested: "I also need more flags like this so that our coaches know what is most important to tag if
+they aren't going to tag the full games. This may mean that you need to add bullet points that say things are unknown until
+after the possessions are tagged.").** 87: each KTV card ends with an "Unknown until tagged" block when the possessions
+behind it aren't tagged -- Offense: how they defend (man / zone / press), how they guard ball screens and handoffs; Defense:
+their half-court play calls and actions; Intangibles: their after-timeout and inbounds plays. Each line carries the red
+"N ... untagged" flag (Synergy + Film Tagging arrows, `_ktv_untag_flag`) and a blue "Tag 1st / 2nd / 3rd" chip ranking all
+such lines in the brief by untagged count x weight (defense 3, ball screens 2, play calls 2, situations 1). Shown when
+BRIEF_TAG_UNKNOWN_SHARE (50%)+ are untagged and BRIEF_TAG_UNKNOWN_MIN (10)+; only never-tagged clips count ("No call" saves
+are never sent back). Cal Lutheran: "How Cal Lutheran defend ... 79 possessions untagged -- Tag 1st", ball screens 15 -- 2nd.
+Alma (tagged) shows none.
+
+**CONFIRMED BUG (fixed) -- 47 routing by one word of the name.** In the Cal Lutheran analysis copy, "WisLutheran@Alma" (Alma's
+11/24 game, same day as Cal Lutheran @ George Fox) was filed as 194 Cal Lutheran offensive possessions against George Fox:
+`_pg_opp` matched any one 4+-letter word of the upcoming opponent's name ("lutheran"). It now needs the SCHOOL: the run of the
+name's first words squeezed together ("CalLutheran", "UWStout", "Alma", "NorthCentralIL"), 4+ letters, in the squeezed Game
+cell. The app's own data had that game right (Alma 103 / Wisconsin Lutheran 91). Re-run parser_analysis for Cal Lutheran.
+Backup `parser/Claude outputs/47_play_calls_before_lutheran_20261212.py`.
+
+
+## 2026-12-12 -- "Unknown until tagged" counts the games that aren't in Film Tagging (Synergy edits)
+
+**CONFIRMED CHANGE (requested:** "Is it possible to also include synergy edits to games we don't have in our film tagging.
+This only includes one of their games.") Cal Lutheran has played 7 games; the flag counted only Caltech, because
+George Fox and Whittier were skipped whole by a coach and the other four were never exported.
+
+* **46 `_syn_opp_possessions()`** -- runs in EVERY job (outside `RUN_FRAME_CAPTURE`, so brief and analysis too). For each
+  played game of the scouted opponent this season (`prev_games`, before min(reference date, today), exhibitions out) it
+  takes the Synergy id from the schedule's own `synergy_game_id`, else the `_synergy_ids.json` cache, else `_syn_lookup`;
+  reads any game whose possessions aren't on file yet into `inputs/_bank/<id>_lineups.csv` (the same events call the
+  lineups come from -- no video); and writes every possession to **`<data>/uww_opp_synergy_possessions.csv`**
+  (iid, description, offense / defense, `opp_on_offense` / `opp_on_defense`). `SYNERGY_OPP_POSSESSIONS = False` turns it off;
+  `SYNERGY_OPP_POSS_MAX_GAMES` (15) caps a run. Log: `[synergy] <team>: N possession(s) from Synergy in X of Y game(s)`.
+* **87, the Unknown-until-tagged block** -- the possessions of every game with no unskipped film are added (Synergy's,
+  "Non Possession" left out; a skipped game's own clips when Synergy's aren't on file). They count toward the line's
+  share / minimum and the Tag 1st/2nd/3rd ranking, and print as a second red pill after the film one:
+  "79 possessions untagged [purple][red] + 195 in 2 games not in Film Tagging [purple]" -- that purple arrow opens exactly
+  those possessions in Synergy's editor (one arrow per 500, Synergy's playlist limit); the tooltip lists the games with
+  their counts and marks the ones a coach skipped. `_ktv_untag_flag(rows, what, extra=None)` + `_ktv_untag_extra`.
+* **CONFIRMED BUG (fixed): an analysis brief never found Film Tagging's batches.** `_pm_analysis_setup` sets
+  `APP_DATA_DIR` to the analysis copy, which has no `play_tag/`, so the red Film Tagging arrow was missing and untagged
+  clips were described as "saved without it". 00 now records `FILM_TAGGING_DATA_DIR` (the app's data folder) and 87's
+  `_ft_batches` reads it first.
+
+Tested in `~/caltest`: Cal Lutheran's three lines now read 79 + 195, 15 + 72, 54 + 165 (the skipped George Fox and
+Whittier games), each with the red arrow back. The other four games (Hardin-Simmons, Trinity, Stevens, Lewis & Clark)
+are in the Synergy cache with no possessions on file -- the next run reads them (needs the Synergy sign-in). Alma
+unchanged (9 "!!" lines as before).
+
+
+## 2026-12-13 -- parser/postgame_review.ipynb: the scouting brief against the game
+
+**CONFIRMED CHANGE (requested:** "I would like you to create another notebook that allows you to compare the latest scouting
+report for each team and how we actually did against them.") New, standalone -- NOT a parser job, nothing in 00 runs it.
+
+* `parser/postgame_review.ipynb` -- one settings cell (`TEAMS`, `DATA_DIR = "../data"`, `OUT_DIR = "../postgame_reviews"`,
+  `SEASON_START`, `OPEN_REPORT`) and one run cell; the code is `parser_lib/postgame_review.py` (unnumbered on purpose, so
+  no job picks it up). Writes `postgame_review.html`, `postgame_keys.csv`, `postgame_summary.csv` to OUT_DIR. Reads only
+  data/ (`uww_pbp_box_score`, `uww_lineup_stints`, `uww_play_calls`, `uww_live_rosters`, the briefs); changes nothing.
+* For each opponent in this season's box scores with a `scouting_brief_<team>.html` (the latest; dated / no-seniors copies
+  ignored): result vs the brief's "Expected here"; four factors "Us here / Them here" vs the game; the season-averages
+  strip (`hstat`, first two values = UWW / them this season) vs the game; projected starters (starters strip `sf-n`, else
+  the "#23 Name #23" starter cards) vs `started`; their top scorers vs their per-game line in the brief
+  (`player_lines`: each "N GP x MIN y PTS ..." goes to the nearest player name before it).
+* **Keys**: read from the cards (`ktv-cards` / `lc-t` / `lc-n` / bullets) or the older `ktv-sentence` list.
+  `measure_key` goes by the HEADLINE (bullets only when the headline names nothing measurable -- a zone key's bullets
+  talk about threes): a lineup / combo (minutes together + our +/-, from the stints; "X did not play" when one didn't),
+  a named player (his points / 3P% / rebounds / fouls vs his brief line; ours vs his average before the game), a play
+  call after a colon (PPP when run in this game's film vs the team's whole-game PPP; under 3 runs = "Too few to judge";
+  a look that isn't a call -- "Drive to the basket" -- falls to the topics), then topics: turnovers (ours / theirs /
+  the battle), rebounds (margin / their ORB% / ours), free throws (made margin / their FTR / ours), threes, shot
+  quality (eFG gap vs the brief's expected gap), transition (film PPP; theirs vs their own earlier film or, with too
+  little, what we allowed), inside (2P%), shot clock (share before the late clock), pace, assists / blocks / steals.
+  Done / Missed / Even (inside a tolerance) / Not measurable. A key is counted once: done when more of its measures were
+  Done than Missed (`key_scores`).
+* First run over the six games (Alma not in data yet): keys done 12 of 25 in wins, 0 of 10 in losses.
+* (12/13, "Why is it not making the Alma one?") The Alma game (12/12) wasn't in data/: the last parser_models / parser_brief
+  run was 12/11, before it -- only analysis runs since, and those write to the analysis folder. The notebook now names
+  every schedule game already played with no box score in data/ ("!! (left out) ... run parser_models or parser_brief").

@@ -33,7 +33,9 @@
   "rC7vgF2OS9Wt9ZH7vwg4pg": "6ab807ba1605a5d96cca906c",
   "FikRB5o3RaGH677OJHGS3A": "6ac2b5b64f3523dd1cc0e357",
   "MulS96g4QjutMxnjPuA0GQ": "6ab807b91605a5d96cca9065",
-  "Gh3Od7-9RhG440_vsabtqg": "6ac2b48a1a5fa629f21d6137"
+  "Gh3Od7-9RhG440_vsabtqg": "6ac2b48a1a5fa629f21d6137",
+  "XtKSAKzQSXaP-CJPOZhiww": "6ac0c4d4742566b6edfad444",
+  "cmoPjSCWS4GhVPP7AUUS4w": "6ac6ebd45f0868330fda44bf"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -237,7 +239,7 @@
   },
   "date": "2026-12-05",
   "label": "Cal Lutheran Kingsmen vs Caltech Beavers",
-  "for": ""
+  "for": "Cal Lutheran Kingsmen"
  },
  "6ac2b5b64f3523dd1cc0e357": {
   "starters": {
@@ -264,5 +266,15 @@
   "date": "2026-12-05",
   "label": "Alma Scots vs Ohio Northern Polar Bears",
   "for": "Alma Scots"
+ },
+ "6ac0c4d4742566b6edfad444": {
+  "date": "2026-11-24",
+  "label": "Cal Lutheran Kingsmen vs George Fox Bruins",
+  "for": "Cal Lutheran Kingsmen"
+ },
+ "6ac6ebd45f0868330fda44bf": {
+  "date": "2026-12-09",
+  "label": "Coe College Kohawks vs Wisconsin-(Platteville) Pioneers",
+  "for": "Wisconsin-(Platteville) Pioneers"
  }
 }

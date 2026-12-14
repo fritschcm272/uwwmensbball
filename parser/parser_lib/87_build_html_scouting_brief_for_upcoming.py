@@ -1740,6 +1740,11 @@ details.rosdet + .lc-lab, details.rosdet + .tier-h { margin-top: 22px; }
 @media screen and (max-width: 820px) { .lcards { flex-wrap: wrap; } .lcards .lc { flex: 1 1 45%; } }
 .lcards.ktv-cards { display: grid; grid-template-columns: 1fr 1fr; }      /* (12/5) two cards a row */
 .lcards.ktv-cards .lc { min-width: 0; }
+.ktv-unk { margin-top: 8px; padding-top: 6px; border-top: 1px dashed #e0b4b4; }
+.ktv-unk-h { font-weight: 700; font-size: 0.72rem; text-transform: uppercase; letter-spacing: .04em; color: #c62828; }
+.ktv-staff { margin: 0 0 8px; padding: 6px 10px; border-left: 3px solid #00695c; background: #f3f8f7; font-size: 0.85rem; }
+.ktv-staff-h { font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: .04em; color: #00695c; }
+.ktv-staff ul { margin: 2px 0 0 16px; padding: 0; }
 .lcards.ktv-cards .lc-t { text-transform: none; letter-spacing: 0; font-size: 0.8rem; display: flex; align-items: center; gap: 6px; color: var(--dim); }
 .lcards.ktv-cards .lc-t .ktv-right { margin-left: auto; display: flex; align-items: center; gap: 5px; }
 .lcards.ktv-cards .lc-t > .src { margin-left: auto; }   /* a key with no score: the badge still sits right */
@@ -7865,7 +7870,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _FT_BATCH["_"] = True
             try:
                 import json as _fj, glob as _fg
-                _root = globals().get("APP_DATA_DIR") or globals().get("OUTPUT_DIR") or "data"
+                _root = (globals().get("FILM_TAGGING_DATA_DIR") or globals().get("APP_DATA_DIR")     # (12/12: the app's folder,
+                         or globals().get("OUTPUT_DIR") or "data")                                     #  also in an analysis)
                 for _f in _fg.glob(os.path.join(_root, "play_tag", "*", "review.json")):
                     try:
                         _j = _fj.load(open(_f, encoding="utf-8"))
@@ -7889,10 +7895,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _st = (f"Opens these {len(_ids)} plays in Synergy" + (f" ({len(rows) - len(_ids)} more have no Synergy video)" if len(rows) > len(_ids) else ""))
         return f'<a class="ktvclip" href="{_sb_esc(_ktv_watch(_ids, title))}"{_SB_NEWTAB} title="{_sb_esc(_st)}" aria-label="{_sb_esc(_st)}"></a>'
 
-    def _ktv_untag_flag(rows, what):
+    def _ktv_untag_flag(rows, what, extra=None):
         n = len(rows)
+        _xp = _ktv_untag_extra(extra, what, lead=bool(n))
         if not n:
-            return ""
+            return _xp
         by = {}
         bm = _ft_batches()
         for _, r in rows.iterrows():
@@ -7931,7 +7938,36 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 "Purple arrow: watch them in Synergy. ")
                + f"{_saved} were saved without it -- to tag {'them' if _saved != 1 else 'it'} in the app, {_reopen}")
         return (f' <span class="pc-flag q-bad" title="{_sb_esc(_tt)}">{n} {what if n != 1 else what.rstrip("s")} untagged</span>'
-                + syn + arrows)
+                + syn + arrows + _xp)
+
+    def _ktv_untag_extra(extra, what, lead=False):
+        """CONFIRMED CHANGE (requested 12/12: "Is it possible to also include synergy edits to games we don't have in our film
+        tagging. This only includes one of their games."). The possessions of the team's OTHER games -- never exported, or
+        skipped by a coach in Film Tagging -- from Synergy's game data (46 _syn_opp_possessions ->
+        uww_opp_synergy_possessions.csv): a red count of them and a purple arrow that opens exactly those possessions in
+        Synergy's editor (one arrow per 500, Synergy's playlist limit). extra: rows with iid / game_name / game_date / skipped."""
+        if extra is None or not len(extra):
+            return ""
+        x = extra
+        _ng = x["game_name"].astype(str).nunique()
+        _w = what if len(x) != 1 else what.rstrip("s")
+        _lab = (f"+ {len(x)} in {_ng} game{'s' if _ng != 1 else ''} not in Film Tagging" if lead else
+                f"{len(x)} {_w} untagged in {_ng} game{'s' if _ng != 1 else ''} not in Film Tagging")
+        _gl = []
+        for (_gd, _gn), _gx in x.groupby([x["game_date"].astype(str).str[:10], x["game_name"].astype(str)], sort=True):
+            _gdl = (pd.Timestamp(_gd).strftime("%b ") + str(pd.Timestamp(_gd).day)) if _gd[:4].isdigit() else _gd  # (no %-d on Windows)
+            _gl.append(f"{_gn} ({_gdl}): {len(_gx)}"
+                       + (" -- skipped by a coach in Film Tagging" if x.loc[_gx.index, "skipped"].astype(bool).any() else ""))
+        _tt = ("Not in Film Tagging, so they can only be watched -- or tagged -- in Synergy (purple arrow). " + "; ".join(_gl))
+        _ids = [str(i_) for i_ in pd.to_numeric(x["iid"], errors="coerce").dropna().astype("int64").drop_duplicates()]
+        arr = ""
+        for _c in range(0, len(_ids), 500):
+            _ch = _ids[_c:_c + 500]
+            _st = (f"Watch these {len(_ch)} in Synergy" + (f" (part {_c // 500 + 1})" if len(_ids) > 500 else "")
+                   + " -- " + "; ".join(_gl))
+            arr += (f'<a class="ktvclip" href="{_sb_esc(_ktv_watch(_ch, f"Untagged {what} (other games)"))}"{_SB_NEWTAB} '
+                    f'title="{_sb_esc(_st)}" aria-label="{_sb_esc(_st)}"></a>')
+        return f' <span class="pc-flag q-bad" title="{_sb_esc(_tt)}">{_sb_esc(_lab)}</span>' + arr
 
     def _ktv_and(xs, j="and"):
         xs = [x for x in xs if x]
@@ -8114,7 +8150,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if not (weak_o or weak_d):
                 t = f"{_sb_esc(opp_display)}'s {_sb_esc(names)} {unit} has been outscored ({pm:+.0f} in {mins:.0f} minutes)"
             # CONFIRMED CHANGE (requested 12/7: "Yes, do it for all of them." -- the newer wording on the unit card too)
-            _vs = lambda a_, b_: (f"{'well ' if abs(a_ - b_) >= 0.25 else ''}{'above' if a_ >= b_ else 'below'} "  # noqa: E731
+            _vs = lambda a_, b_: (f"{'well ' if abs(a_ - b_) >= 0.25 else ''}{'the same as' if round(a_, 2) == round(b_, 2) else 'above' if a_ > b_ else 'below'} "  # noqa: E731
                                   f"{_sb_esc(opp_display)}'s {b_:.2f} average")
             out = [f"They are {pm:+.0f} in {mins:.0f} minutes together, the worst of {_sb_esc(opp_display)}'s "
                    f"{'3-man combinations' if kind == 'combo' else 'five-man lineups'}."]
@@ -8128,7 +8164,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if weak_o and "synergy_string" in on_o.columns:
                 pt = _pt(on_o)
                 g = on_o.assign(_k=pt)[pt != ""].groupby("_k")["_p"].agg(["mean", "count"])
-                g = g[(g["count"] >= 3) & (g["mean"] <= v0 - 0.15)].sort_values(["mean", "count"], ascending=[True, False])
+                g = g[(g["count"] >= int(globals().get("KTV_UNIT_MIN", 8))) & (g["mean"] <= v0 - 0.15)].sort_values(["mean", "count"], ascending=[True, False])   # (12/10) was 3
                 if len(g):
                     k, r = g.index[0], g.iloc[0]
                     x = on_o[pt == k]
@@ -8175,7 +8211,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if weak_d and "synergy_string" in on_d.columns:
                 pt = _pt(on_d)
                 g = on_d.assign(_k=pt)[pt != ""].groupby("_k")["_p"].agg(["mean", "count"])
-                g = g[(g["count"] >= 3) & (g["mean"] >= w0 + 0.15)].sort_values(["mean", "count"], ascending=False)
+                g = g[(g["count"] >= int(globals().get("KTV_UNIT_MIN", 8))) & (g["mean"] >= w0 + 0.15)].sort_values(["mean", "count"], ascending=False)   # (12/10) was 3
                 if len(g):
                     k, r = g.index[0], g.iloc[0]
                     ours = d[d["offense_team"].astype(str).str.contains("Whitewater", case=False, na=False)]
@@ -8282,6 +8318,25 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _ktmin = float(globals().get("BRIEF_KT_TO_KTV_MIN", 95))
         _ops0 = players_for("uww_opponent_prior_games_box_score", short)
         _ptk = []
+        # CONFIRMED CHANGE (requested 12/10: "Yes, do those changes" -- a player key is weighed by how much of the game he touches)
+        # Size of the edge is counted at his share of the game: 35% minutes (30+ a game = full), 65% share of the team's
+        # points (20%+ = full), never under 0.20. Alma's Dudas (15.6 min, 6 points) "Not a three-point shooter" had scored 90
+        # and taken the card's player slot from Dugener (20.2 points, 49% from three). A main player -- BRIEF_KT_MAIN_W (0.75)+
+        # -- also gets his best tendency as a key when it scores BRIEF_KT_MAIN_MIN (70)+, so a second scorer and top
+        # rebounder (Alma's Guerrazzi) is a key of his own and not only pieces of five other keys.
+        try:
+            _tppg = float(pd.to_numeric(_ops0["PTS"], errors="coerce").fillna(0).sum()) if not _ops0.empty else 0.0
+        except Exception:
+            _tppg = 0.0
+
+        def _kt_share(_r):
+            try:
+                _m = float(pd.to_numeric(_r.get("MIN"), errors="coerce") or 0)
+                _pt = float(pd.to_numeric(_r.get("PTS"), errors="coerce") or 0)
+            except Exception:
+                return 1.0, 0.0, 0.0
+            _sh = (_pt / _tppg) if _tppg > 0 else 0.0
+            return max(0.20, min(1.0, 0.35 * min(1.0, _m / 30.0) + 0.65 * min(1.0, _sh / 0.20))), _m, _sh
         if not _ops0.empty and globals().get("BRIEF_KT_TO_KTV", True):
             _nxt = int(pd.to_numeric(ktv.get("key_number"), errors="coerce").max() or 0) + 1 if not ktv.empty else 1
             for _pn in _ops0.sort_values("MIN", ascending=False)["name"]:
@@ -8296,16 +8351,25 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _mpg_k = 0.0
                 if not (_mpg_k >= float(globals().get("BRIEF_KT_KTV_MIN_MPG", 15))):
                     continue
+                _w_k, _m_k, _sh_k = _kt_share(_rr["p"] if _rr.get("p") is not None else {})
+                _main_k = _w_k >= float(globals().get("BRIEF_KT_MAIN_W", 0.75))
+                _low_k = 0
                 for _e in _kt_group(_rr.get("ktend") or []):
                     if _e["score"] < _ktmin:
-                        continue
+                        if not (_main_k and _low_k == 0 and _e["score"] >= float(globals().get("BRIEF_KT_MAIN_MIN", 70))):
+                            continue
+                        _low_k = -1          # one, below the usual bar; set to 1 only once it is actually added
                     _b = _e["best"]
                     _dv = next((float(mm_.group(1)) for l_, _ in _b["parts"]
                                 for mm_ in [re.match(r"Data behind it: ([\d.]+) of 1", str(l_))] if mm_), 1.0)
                     if _dv < float(globals().get("BRIEF_KT_KTV_MIN_DATA", 0.60)):
+                        _low_k = 0 if _low_k == -1 else _low_k
                         continue
                     if not _b.get("todo") and _e["g"] != "late":     # a key says what to do (Collins' "His threes (5 of 15)" did not)
+                        _low_k = 0 if _low_k == -1 else _low_k
                         continue
+                    if _low_k == -1:
+                        _low_k = 1
                     _sur = uww_surname(str(_pn)) if str(_pn).split() else str(_pn)
                     _hl = f"{_sur}: {_b['head']}" + (f" (also: {_b['also']})" if _b.get("also") else "")
                     _why = _b["text"].rstrip(".") + "." + "".join(" " + o["text"].rstrip(".") + "." for o in _e["others"][:2])
@@ -8322,7 +8386,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _sp_ = float(KTV_BRIEF_RULES["source_points"].get("Player Tendencies", 20))
                     _ac_ = 15 if (_b.get("todo") or _e["g"] == "late") else 8
                     _KT_KTV_PARTS[_hl] = [("Source: a player's Key tendencies (his roster card)", _sp_),
-                                          (f"Size of the edge: {_ev:.2f} of 1", 40 * _ev),
+                                          (f"Size of the edge: {_ev:.2f} of 1, counted at {_w_k:.2f} for his share of the game "
+                                           f"({_m_k:.0f} minutes, {100 * _sh_k:.0f}% of their points)", 40 * _ev * _w_k),
                                           (f"Data behind it: {_dv:.2f} of 1", 15 * _dv),
                                           ("It tells us what to do, and names him" if _ac_ == 15 else "It describes him", _ac_)]
                     _ktv_ps = round(min(100.0, sum(p_ for _, p_ in _KT_KTV_PARTS[_hl])), 1)
@@ -8361,6 +8426,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             return df
         _txt = lambda v: "" if v is None or (isinstance(v, float) and pd.isna(v)) or str(v).strip().lower() == "nan" else str(v).strip()
         _hd = df["headline"].map(lambda v: _txt(v).lower())
+        # (12/10) a key the parser kept off the brief (a coaches' strength already quoted inside a computed key) folds into nothing
+        if "brief_eligible" in df.columns:
+            _hd = _hd[~df["brief_eligible"].astype(str).str.strip().str.lower().isin(["false", "0"])]
 
         def _topic(h):
             # CONFIRMED CHANGE (requested 11/25, Gustavus brief): "Spread you out and drive to the rim relentlessly" belongs with
@@ -8377,6 +8445,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             # had been folded into "Be ready for their Run & Jump press" through the word "press"
             if re.search(r"^be ready for their .*press$|^break their press|^attack their press", h):
                 return "their-press"
+            # CONFIRMED CHANGE (12/12, found checking the Cal Lutheran analysis with the new code)
+            # runs are their own subject -- "Keep the pressure on: Cal Lutheran give up runs" had been folded into "Pressure &
+            # Disrupt defensively" through the word "pressure"
+            if re.search(r"give up runs|answer their runs|\bruns?\b of|\bruns$", h):
+                return "runs"
             if re.search(r"\bzone\b|shooting threes|let it fly", h):     # (12/4) before paint: "PAINT TOUCHES v. ZONE" is a zone key
                 return "zone"
             if re.search(r"shot-quality|shot quality|field-goal|\befg", h):   # (12/4) the eFG four factor + the FG% average
@@ -8385,7 +8458,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 return "paint"
             if re.search(r"ball movement|unselfish|\bassists?\b|extra pass", h):
                 return "ball-movement"
-            if re.search(r"rebound|box-?out|\bglass\b", h):
+            if re.search(r"rebound|box[- ]?out|\bglass\b", h):
                 return "rebounding"
             if re.search(r"free[- ]throw|\bfts?\b", h):
                 return "free-throws"
@@ -8395,7 +8468,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 return "perimeter"
             if re.search(r"shot clock|early offense", h):
                 return "shot-clock"
-            if re.search(r"after-timeout|our timeouts|\bato\b", h):
+            if re.search(r"after-timeout|after timeouts|our timeouts|\bato\b", h):
                 return "timeouts"
             if re.search(r"slow the game|\btempo\b|\bpace\b|transition", h):
                 return "tempo"
@@ -8411,6 +8484,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _grp = {}
         for _i, _h in _hd.items():
             _t = _topic(_h)
+            # CONFIRMED CHANGE (requested 12/12: "I like all of those changes" -- the Cal Lutheran Intangibles review)
+            # a lineup / combo key is about its players: it only ever groups with the other lineup keys ("Attack Cal Lutheran's ...
+            # combo: go at transition" had been folded under "Transition Defense & Communication" through its last words)
+            if _txt(df.at[_i, "source"]) == "Lineup Scouting" and _t != "their-lineups":
+                _t = None
             if _t:
                 _grp.setdefault(_t, []).append(_i)
         # CONFIRMED BUG (fixed 11/25: "We need to be more careful with combining keys based on who's offensive and defensive data
@@ -8429,7 +8507,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                          r"crash the |offensive glass|offensive[- ]rebound|our offensive|break their press|beat their|go at their bigs", h):
                 return "off"          # about their defense = what WE do with the ball
             if re.search(r"goes to (the )?(most|first)|go-to|take away|funnel|their (offense|offensive)|spread you out|"
-                         r"relentlessly|guarding|1 on 1|on[- ]ball defense|defensive possession|box-?out|crash|"
+                         r"relentlessly|guarding|1 on 1|on[- ]ball defense|defensive possession|box[- ]?out|crash|"
                          r"stop |don.t help|help off|don.t allow|do not allow|defend |keep them|be ready for their|"
                          r"slow the game|force turnovers|pressure them|close out|late in games", h):
                 return "def"          # about their offense = what WE do without it
@@ -8440,6 +8518,12 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             for _i in _ix:
                 # (12/4) no side cue in the wording: a computed key's own category says which end it is about
                 _sd_ = _side(_hd[_i])
+                # CONFIRMED CHANGE (requested 12/10: "Yes" -- after "tell me if you think all Keys to Victory are grouped correctly")
+                # a player key is about one man, whatever end its words sound like ("Guerrazzi: Mostly an offensive rebounder" read as
+                # our offense through "offensive rebound" and never met "Box out Guerrazzi on every shot"); the name pass below
+                # pairs it with the keys that name him
+                if _txt(df.at[_i, "source"]) == "Player Tendencies":
+                    _sd_ = None
                 if _sd_ is None and _txt(df.at[_i, "source"]) == "Data-Driven" and "category" in df.columns:
                     _sd_ = {"offense": "off", "defense": "def"}.get(_txt(df.at[_i, "category"]).lower())
                 _by[_sd_].append(_i)
@@ -8469,6 +8553,25 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if _rest:
                 _g2[_t] = _rest
         _grp = _g2
+        # CONFIRMED CHANGE (requested 12/10: "Yes" -- after "tell me if you think all Keys to Victory are grouped correctly")
+        # A coaches' key with no reason of its own, linked by 83 to the computed key on its subject ("Linked data key: ..."), and
+        # on that key's end, leads that key ("DOMINATE THEM INSIDE!!!" over "Attack them with cuts and drives to the rim"), the
+        # way DEFENSIVE PRESSURE leads "Pressure the actions they turn it over on".
+        _hix = {_txt(df.at[i, "headline"]): i for i in df.index}
+        for _i in df.index:
+            if _txt(df.at[_i, "source"]) not in ("Keys to Victory", "Coach Notes") or _txt(df.at[_i, "reasoning"] if "reasoning" in df.columns else ""):
+                continue
+            _ml = re.match(r"Linked data key: (.+)$", _txt(df.at[_i, "evidence"]) if "evidence" in df.columns else "")
+            _j = _hix.get(_ml.group(1).strip()) if _ml else None
+            if _j is None or ("category" in df.columns and _txt(df.at[_i, "category"]) != _txt(df.at[_j, "category"])):
+                continue
+            _home = next((t_ for t_, ix_ in _grp.items() if _j in ix_), None)
+            for _t in list(_grp):
+                _grp[_t] = [k for k in _grp[_t] if k != _i]
+            if _home is not None:
+                _grp[_home] = [_i] + _grp[_home]        # joins the group its key already leads or sits in
+            else:
+                _grp[f"linked{_i}"] = [_i, _j]
         # CONFIRMED CHANGE (requested 11/25): one scorer, two keys -- "Myles Barnette leads them at 24.4 a night" (Game Plan) and
         # "Opponent strength: #13 capable of taking over a game (24.4ppg)" (Team Strengths) are the same man. Both quote the
         # same per-game figure, so a Game Plan / Team Strengths pair sharing one is a group, led by the one that names him.
@@ -8498,6 +8601,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             df["merged_keys"] = ""
         for _t, _ix in _grp.items():
             _ix = list(dict.fromkeys(_ix))
+            # (12/12) the computed keys' lines come first, best first -- a coaches' lead shows the matching key's own sentences
+            _srk = {"Data-Driven": 0, "Player Tendencies": 1, "Lineup Scouting": 2}
+            _ix = sorted(_ix, key=lambda k: (_srk.get(_txt(df.at[k, "source"]), 3),
+                                             -float(pd.to_numeric(df.at[k, "priority_score"], errors="coerce") or 0)
+                                             if "priority_score" in df.columns else 0))
             if len(_ix) < 2:
                 continue
             _sub = df.loc[_ix]
@@ -8618,7 +8726,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             head_, sep_, items_ = h.partition(":")
             listed = bool(sep_) and "," in items_
             lead_sub = _subs(head_) if sep_ else set()
-            for s in sorted(_subs(h)):
+            # (12/10) a coaches' key leading a computed one ("DOMINATE THEM INSIDE!!!" over "Attack them with cuts and drives to the
+            # rim") owns the subjects of the keys folded into it, so "Attack their weakest look: the Cut" still folds in
+            _own_subs = _subs(h) | (_subs(_txt(d.at[i, "merged_keys"])) if _txt(d.at[i, "source"]) in ("Keys to Victory", "Coach Notes") else set())
+            for s in sorted(_own_subs):
                 prev = next((owner[(s, e)] for e in _ends(d.loc[i]) if (s, e) in owner), None)
                 if prev is None or prev in drop:
                     for e in _ends(d.loc[i]):
@@ -8866,6 +8977,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 return t
             def _w(m):
                 w = m.group(0)
+                if re.fullmatch(r"[A-Z]{2,}s", w):       # (12/10) "FTs", "ATOs" -- a plural acronym stays as written (was "FTS")
+                    return w
                 return w.upper() if w.lower() in _KTV_ACR else w.lower()
             t = re.sub(r"[A-Za-z]+", _w, t)
             return re.sub(r"[A-Za-z]", lambda m: m.group(0).upper(), t, count=1)
@@ -8968,10 +9081,122 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if "brief_eligible" in _kk.columns:
                 _kk = _kk[~_kk["brief_eligible"].astype(str).str.strip().str.lower().isin(["false", "0"])]
             _kk = _kk[(_kk.get("reasoning", pd.Series("", index=_kk.index)).map(_sb_clean) != "")
-                      | (_kk.get("evidence", pd.Series("", index=_kk.index)).map(_sb_clean) != "")]
+                      | (_kk.get("evidence", pd.Series("", index=_kk.index)).map(_sb_clean) != "")
+                      # (12/10) a coaches' key may be its headline alone -- their words are the key
+                      | _kk.get("source", pd.Series("", index=_kk.index)).astype(str).isin(["Keys to Victory", "Coach Notes"])]
             _kk["_ps"] = pd.to_numeric(_kk.get("priority_score"), errors="coerce")
             _kk["_cat"] = _kk.get("category", pd.Series("", index=_kk.index)).astype(str).str.strip().str.lower()
             _kk = _kk.sort_values("_ps", ascending=False, na_position="last")
+            # CONFIRMED CHANGE (requested 12/10: "Yes, build all of these." -- the Intangibles review)
+            # The coaches' own keys (their Keys to Victory) sit on one line above the cards, in their words, each with its team
+            # numbers -- they no longer take a card slot from a data key (Alma's Intangibles card was two coaches' keys and
+            # transition, with "Get a shot up early" off the card). BRIEF_KTV_STAFF_LINE = False puts them back on the cards.
+            _staff_line = ""
+            if globals().get("BRIEF_KTV_STAFF_LINE", False) and "source" in _kk.columns:   # (12/10, "I don't like this" -> A) off: back on the cards
+                _stm = _kk["source"].astype(str).isin(["Keys to Victory", "Coach Notes"])
+                _kk = _kk[~_stm]
+                # every coaches' key, with or without a reason (a headline-only one was filtered out of the cards above)
+                _st_rows = ktv[ktv["source"].astype(str).isin(["Keys to Victory", "Coach Notes"])] if "source" in ktv.columns else ktv.iloc[0:0]
+                if "brief_eligible" in _st_rows.columns:
+                    _st_rows = _st_rows[~_st_rows["brief_eligible"].astype(str).str.strip().str.lower().isin(["false", "0"])]
+                _st_rows = _st_rows.assign(_ps=pd.to_numeric(_st_rows.get("priority_score"), errors="coerce")).sort_values("_ps", ascending=False)
+                _sl = []
+                for _, _sr in _st_rows.iterrows():
+                    _sh = _sb_esc(_sb_clean(_sr.get("headline")).strip())
+                    _sw = _sb_clean(_sr.get("reasoning"))
+                    _sw = re.sub(r"\s*From the numbers:\s*(.+?)\.?$", lambda m_: f" (see “{m_.group(1)}”)", _sw).strip() if _sw else ""
+                    _sw = re.sub(r"^see key \d+:\s*(.+)$", r"see “\1”", _sw)
+                    _sl.append(f'<li><b>{_sh}</b>' + (f' — {_sb_esc(_sw)}' if _sw and _sw.lower() != "nan" else "") + "</li>")
+                    _ktv_on_card |= {str(_sr.get("key_number"))}
+                if _sl:
+                    _staff_line = ('<div class="ktv-staff"><div class="ktv-staff-h">From the coaches</div><ul>' + "".join(_sl) + "</ul></div>")
+            # CONFIRMED CHANGE (requested 12/12: "I also need more flags like this so that our coaches know what is most important to tag if they aren't going to tag the full games. This may mean that you need to add bullet points that say things are unknown until after the possessions are tagged.")
+            # Each card ends with what the brief CAN'T say yet because the possessions behind it aren't tagged, each line with its
+            # red "N ... untagged" flag (Synergy + Film Tagging arrows), and a "Tag 1st / 2nd / 3rd" chip ranking every such line
+            # in the brief by untagged possessions x how much the keys need it. A line shows when BRIEF_TAG_UNKNOWN_SHARE (50%)+ of
+            # those possessions are untagged and there are BRIEF_TAG_UNKNOWN_MIN (10)+ of them. Only never-tagged clips count
+            # ("Untagged"), so a clip the coaches saved as "No call" is never sent back to them.
+            _unk = {}
+            try:
+                if not _pcc_all.empty and {"offense_team", "defense_team", "decode_quality"} <= set(_pcc_all.columns):
+                    _pa = _pcc_all[uww_is_possession(_pcc_all)]
+                    if "skipped" in _pa.columns:
+                        _pa = _pa[~_pa["skipped"].astype(str).str.lower().eq("true")]
+                    _un = _pa["decode_quality"].astype(str).isin(["Untagged", "", "nan"])
+                    _thO = _pa["offense_team"].astype(str) == str(short)
+                    _thD = _pa["defense_team"].astype(str) == str(short)
+                    _ptc = _pa["synergy_string"].astype(str).map(
+                        lambda sy: (lambda p_: p_[1] if len(p_) > 1 and re.match(r"^\d+\s", p_[0]) else p_[0])([y.strip() for y in sy.split(">")]).lower()) \
+                        if "synergy_string" in _pa.columns else pd.Series("", index=_pa.index)
+                    _tr = uww_is_transition(_pa) if len(_pa) else pd.Series(False, index=_pa.index)
+                    _sh = float(globals().get("BRIEF_TAG_UNKNOWN_SHARE", 0.5))
+                    _mn = int(globals().get("BRIEF_TAG_UNKNOWN_MIN", 10))
+                    # (12/12, requested: "include synergy edits to games we don't have in our film tagging") the possessions of
+                    # the games that aren't in Film Tagging: Synergy's own (46 -> uww_opp_synergy_possessions) for every game
+                    # with no unskipped film here, and a skipped game's own clips when Synergy's aren't on file
+                    _fgd = set(_pa["synergy_game_id"].dropna().astype(str)) if "synergy_game_id" in _pa.columns else set()
+                    _fgk = set(zip(_pa["game_date"].astype(str).str[:10], _pa["game_code"].astype(str))) \
+                        if {"game_date", "game_code"} <= set(_pa.columns) else set()
+                    _xs = _sb_d("uww_opp_synergy_possessions")
+                    if not _xs.empty and {"scouted_opponent", "synergy_game_id", "description", "iid"} <= set(_xs.columns):
+                        _xs = _xs[(_xs["scouted_opponent"].astype(str) == str(short)) & ~_xs["synergy_game_id"].astype(str).isin(_fgd)
+                                  & ~_xs["description"].astype(str).str.contains("non possession", case=False, na=False)]
+                        _xs = pd.DataFrame({"iid": _xs["iid"], "game_name": _xs["game_name"].astype(str),
+                                            "game_date": _xs["game_date"].astype(str).str[:10], "desc": _xs["description"].astype(str),
+                                            "o": _xs["opp_on_offense"].astype(str).str.lower().eq("true"),
+                                            "d": _xs["opp_on_defense"].astype(str).str.lower().eq("true"),
+                                            "gid": _xs["synergy_game_id"].astype(str)})
+                    else:
+                        _xs = pd.DataFrame(columns=["iid", "game_name", "game_date", "desc", "o", "d", "gid"])
+                    _sk = _pcc_all[uww_is_possession(_pcc_all)] if "skipped" in _pcc_all.columns else _pcc_all.iloc[0:0]
+                    _sk = _sk[_sk["skipped"].astype(str).str.lower().eq("true")] if len(_sk) else _sk
+                    if len(_sk):
+                        _sk = _sk[~_sk.apply(lambda r: (str(r.get("game_date"))[:10], str(r.get("game_code"))) in _fgk, axis=1)]
+                        _skg = _sk["synergy_game_id"].astype(str) if "synergy_game_id" in _sk.columns else pd.Series("", index=_sk.index)
+                        _sk = _sk[~_skg.isin(set(_xs["gid"]))]
+                    _xs["skipped"] = _xs["gid"].isin(set(_pcc_all.loc[_pcc_all["skipped"].astype(str).str.lower().eq("true"),
+                                                                     "synergy_game_id"].dropna().astype(str))) \
+                        if "skipped" in _pcc_all.columns and "synergy_game_id" in _pcc_all.columns else False
+                    if len(_sk):
+                        _xs = pd.concat([_xs, pd.DataFrame({
+                            "iid": _sk.get("synergy_iid"), "game_name": _sk["game_code"].astype(str),
+                            "game_date": _sk["game_date"].astype(str).str[:10], "desc": _sk["synergy_string"].astype(str),
+                            "o": _sk["offense_team"].astype(str) == str(short), "d": _sk["defense_team"].astype(str) == str(short),
+                            "gid": _sk.get("synergy_game_id", pd.Series("", index=_sk.index)).astype(str), "skipped": True})],
+                            ignore_index=True)
+                    _xs = _xs.reset_index(drop=True)
+                    _xp = _xs["desc"].map(lambda sy: (lambda p_: p_[1] if len(p_) > 1 and re.match(r"^\d+\s", p_[0]) else p_[0])(
+                        [y.strip() for y in str(sy).split(">")]).lower())
+                    _xtr = _xp.eq("transition")
+                    _xo, _xd = _xs["o"].astype(bool), _xs["d"].astype(bool)
+                    _xitems = (_xd, _xd & _xp.str.contains(r"^p&r|hand ?off", na=False), _xo & ~_xtr,
+                               _xo & _xp.str.contains(r"out of bounds|after time ?out|\bato\b|blob|slob", na=False))
+                    _items = (  # (card, sentence, the possessions it needs, untagged ones, flag word, weight)
+                        ("Offense", f"How {opp_display} defend -- man, zone or press -- is unknown until their defensive possessions are tagged",
+                         _thD, _thD & _un, "possessions", 3.0),
+                        ("Offense", f"How {opp_display} guard ball screens and handoffs is unknown until those possessions are tagged",
+                         _thD & _ptc.str.contains(r"^p&r|hand ?off", na=False), _thD & _ptc.str.contains(r"^p&r|hand ?off", na=False) & _un,
+                         "ball screens", 2.0),
+                        ("Defense", f"{opp_display}'s play calls and actions are unknown until their half-court possessions are tagged",
+                         _thO & ~_tr, _thO & ~_tr & _un, "possessions", 2.0),
+                        ("Intangibles", f"{opp_display}'s after-timeout and inbounds plays are unknown until their possessions are tagged",
+                         _thO & _ptc.str.contains(r"out of bounds|after time ?out|\bato\b|blob|slob", na=False),
+                         _thO & _ptc.str.contains(r"out of bounds|after time ?out|\bato\b|blob|slob", na=False) & _un, "plays", 1.0))
+                    _rk = []
+                    for (_card, _sx, _need, _mis, _w, _wt), _xm in zip(_items, _xitems):
+                        _ex = _xs[_xm]
+                        _nn, _nm_ = int(_need.sum()) + len(_ex), int(_mis.sum()) + len(_ex)
+                        if _nm_ >= _mn and _nn and _nm_ / _nn >= _sh:
+                            _rk.append((_nm_ * _wt, _card, _sx, _pa[_mis], _w, _ex))
+                    _rk.sort(key=lambda z: -z[0])
+                    _ord = {1: "1st", 2: "2nd", 3: "3rd"}
+                    for _i_, (_sc, _card, _sx, _rows, _w, _ex) in enumerate(_rk, 1):
+                        _chip = (f' <span class="pc-flag q-up" title="What to tag first if the whole games won\'t be tagged">Tag {_ord.get(_i_, f"{_i_}th")}</span>')
+                        _unk.setdefault(_card, []).append(f"<li>{_sb_esc(_sx)}.{_ktv_untag_flag(_rows, _w, _ex)}{_chip}</li>")
+            except Exception as _une:
+                print(f"  [brief] unknown-until-tagged lines skipped ({type(_une).__name__}: {_une})", flush=True)
+            _unk_html = {k_: ('<div class="ktv-unk"><div class="ktv-unk-h">Unknown until tagged</div><ul class="ktv-bul">' + "".join(v_)
+                              + "</ul></div>") for k_, v_ in _unk.items()}
             _cards_out = []
             for _gname, _gtest in _KTV_GROUPS:
                 _g = _kk[_kk["_cat"].map(_gtest)]
@@ -8979,10 +9204,15 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     continue
                 # CONFIRMED CHANGE (12/6, item 36): at most BRIEF_KTV_PLAYER_PER_CARD (1) player-tendency key on a card -- every
                 # one of them is on that player's own card already; the rest of the card goes to the team keys
-                _pcap = int(globals().get("BRIEF_KTV_PLAYER_PER_CARD", 1))
+                _pcap = int(globals().get("BRIEF_KTV_PLAYER_PER_CARD", 2))     # (12/10) was 1 -- with player keys now weighed
+                                                                               # by their share of the game, the top two earn it
                 _isp = (_g["source"].astype(str).str.strip().eq("Player Tendencies") if "source" in _g.columns
                         else pd.Series(False, index=_g.index))
                 _g = _g[~_isp | (_isp.cumsum() <= _pcap)]
+                # CONFIRMED CHANGE (12/12, found checking the Cal Lutheran analysis with the new code)
+                # one card line per player: Verkamp's two tendency keys had filled both player slots of the Personnel card
+                _who_ = _g["headline"].astype(str).str.extract(r"^([^:]+):", expand=False).where(_isp.reindex(_g.index, fill_value=False))
+                _g = _g[_who_.isna() | ~_who_.duplicated()]
                 _shown = _g.head(_KTV_PER)
                 _ktv_on_card |= {str(x) for x in _shown.get("key_number", pd.Series(dtype=object)).dropna().astype(str)}
                 # CONFIRMED CHANGE (requested 11/19): under the lead key goes its REASONING -- "They get 46% of their
@@ -8997,6 +9227,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 for _n_, (_, _kr) in enumerate(_shown.iterrows()):
                     _kh = _ktv_key_html(_kr, link=False)[0]
                     _kw = _ktv_sentence(_sb_clean(_kr.get("reasoning")).rstrip(".") or _sb_clean(_kr.get("evidence")).rstrip("."))
+                    # (12/10) a coaches' key with no reason of its own shows its headline only (never "Linked data key: ...")
+                    if str(_kr.get("source")) in ("Keys to Victory", "Coach Notes") and not _sb_clean(_kr.get("reasoning")):
+                        _kw = ""
                     # (12/6, requested) the late-game foul key is its header on the card -- the names carry their FT% (83);
                     # the shooting and late-minutes lines stay in the All-keys table below
                     if re.match(r"(?i)late in games:", _sb_clean(_kr.get("headline"))):
@@ -9071,9 +9304,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _det += _lv_how("".join(_how))
                     _cards_out.append(f'<div class="lc"><div class="lc-t">{_gname}</div>' + _l1
                                       + ('<details class="rosdet"><summary><span class="rd-open">Details</span></summary>'
-                                         + _det + "</details>" if _det else "") + "</div>")
+                                         + _det + "</details>" if _det else "") + _unk_html.get(_gname, "") + "</div>")
                 else:
-                    _cards_out.append(f'<div class="lc"><div class="lc-t">{_gname}</div>' + "".join(_kb) + "</div>")
+                    _cards_out.append(f'<div class="lc"><div class="lc-t">{_gname}</div>' + "".join(_kb) + _unk_html.get(_gname, "") + "</div>")
+            if _staff_line:
+                add(_staff_line)
             if _cards_out:
                 add('<div class="lcards ktv-cards">' + "".join(_cards_out) + "</div>")
             else:
@@ -9275,9 +9510,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         linked = mlink.group(1).strip()
                         # (12/4, "Why is ... not actually one of the keys, but just a bullet point"): it is one -- say so
                         _in_grp = any(_kd_n(r_.get("headline")) == _kd_n(linked) for r_ in rows) if grp else False
-                        intro = (f'<div class="kd-note">The coaches wrote this key without a reason, so the lines below are the reason '
-                                 f'from the key “{_sb_esc(linked)}”'
-                                 + (", which is combined into this one below.</div>" if _in_grp else ", the computed key on the same subject.</div>"))
+                        # CONFIRMED CHANGE (requested 12/10: "Yes, build all of these." -- the Intangibles review)
+                        # its own lines are now team numbers; the computed key is pointed to, not copied
+                        intro = (f'<div class="kd-note">The coaches wrote this key without a reason; the lines below are the team numbers on '
+                                 f'it, and the computed key on the same subject is “{_sb_esc(linked)}”'
+                                 + (", combined into this one below.</div>" if _in_grp else ".</div>"))
                         continue
                     key_ = _kd_n(sn)
                     src = smap.get(key_)
@@ -9286,6 +9523,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     chips = "".join(f'<span class="kd-src">{_sb_esc(x_)}</span>' for x_ in src)
                     items.append(f"<li>{_ktv_bullet(sn, _sn_)}{chips}</li>")
                 html_ = ""
+                if intro and not items:          # (12/10) no team numbers on it -- only the pointer
+                    intro = intro.replace("; the lines below are the team numbers on it, and the computed key on the same subject is",
+                                          "; the computed key on the same subject is")
                 if items or intro:
                     html_ += '<div class="kd-sec"><div class="kd-h">What it says</div>' + intro + '<ul class="kd-ul">' + "".join(items) + "</ul></div>"
                 elif not why:

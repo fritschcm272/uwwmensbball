@@ -545,6 +545,11 @@ def _pm_analysis_setup(G, o):
                     _sh.copytree(p_, _pm_os.path.join(dst, n_), dirs_exist_ok=True)
             except Exception as _ce:
                 print(f"  (analysis copy: {n_} not copied -- {type(_ce).__name__}: {_ce})", flush=True)
+    # CONFIRMED BUG (fixed 12/12, found with "This only includes one of their games"): Film Tagging's batches live in the
+    # APP's data folder, which the line below swaps for the analysis copy -- so an analysis brief never found a game's batch:
+    # no red "tag these in Film Tagging" arrow, and its untagged clips were described as "saved without it". The brief reads
+    # the batches from FILM_TAGGING_DATA_DIR (the app's own data folder) instead.
+    G["FILM_TAGGING_DATA_DIR"] = _pm_os.path.abspath(src)
     G["OUTPUT_DIR"] = G["APP_DATA_DIR"] = dst
     print(f"ANALYSIS: {team} -- every game they've played before {ref}; written to {dst} (the app's data is not touched)"
           + (" -- the full scouting brief, as parser_brief makes it" if full else " -- team-only report, no UW-Whitewater sections"),

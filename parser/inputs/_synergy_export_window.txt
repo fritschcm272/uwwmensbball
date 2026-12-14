@@ -1,4 +1,4 @@
-Export window: WindowControl name='Export - Edit - OhioNorthern@Alma - Dec 5, 2026' class='ExportEditDialog'
+Export window: WindowControl name='Export - Edit - Alma@UWWhitewater - Dec 12, 2026' class='ExportEditDialog'
   GroupControl name='' id='' class='VisualLayerManager' rect=(668,466,2068,1262)
     GroupControl name='' id='' class='Border' rect=(668,466,2068,1262)
       GroupControl name='' id='' class='Grid' rect=(670,468,2066,1260)
@@ -10,7 +10,7 @@ Export window: WindowControl name='Export - Edit - OhioNorthern@Alma - Dec 5, 20
                 GroupControl name='' id='' class='Grid' rect=(670,468,2066,1260)
                   GroupControl name='' id='' class='Rectangle' rect=(670,468,2066,1260)
                   GroupControl name='' id='TitleBar' class='Grid' rect=(670,468,2066,532)
-                    TextControl name='Export - Edit - OhioNorthern@Alma - Dec 5, 2026' id='' class='TextBlock' rect=(670,483,1343,517)
+                    TextControl name='Export - Edit - Alma@UWWhitewater - Dec 12, 2026' id='' class='TextBlock' rect=(670,483,1377,517)
                     GroupControl name='' id='PART_HeaderContentPresenter' class='ContentPresenter' rect=(0,0,0,0)
                   GroupControl name='' id='PART_ContentPresenter' class='ContentPresenter' rect=(730,572,2006,1080)
                     GroupControl name='' id='' class='Grid' rect=(730,572,2006,1080)
@@ -37,7 +37,7 @@ Export window: WindowControl name='Export - Edit - OhioNorthern@Alma - Dec 5, 20
                         GroupControl name='' id='PART_ContentPresenter' class='ContentPresenter' rect=(1862,572,2006,632)
                           GroupControl name='' id='' class='AccessText' rect=(1881,588,1987,616)
                       TextControl name='Name:' id='' class='TextBlock' rect=(756,668,828,696)
-                      EditControl name='' id='' class='TextBox' rect=(856,652,1834,712) value='OhioNorthern@Alma - Dec 5, 2026'
+                      EditControl name='' id='' class='TextBox' rect=(856,652,1834,712) value='Alma@UWWhitewater - Dec 12, 2026'
                         GroupControl name='' id='' class='StackPanel' rect=(856,652,1834,712)
                           GroupControl name='' id='' class='Grid' rect=(856,652,1834,712)
                             GroupControl name='' id='border' class='Border' rect=(856,652,1834,712)
@@ -52,7 +52,7 @@ Export window: WindowControl name='Export - Edit - OhioNorthern@Alma - Dec 5, 20
                                             GroupControl name='' id='PART_ContentPresenter' class='ScrollContentPresenter' rect=(866,662,1824,702)
                                               GroupControl name='' id='' class='Panel' rect=(0,0,0,0)
                                             GroupControl name='' id='' class='Panel' rect=(0,0,0,0)
-                                        TextControl name='OhioNorthern@Alma - Dec 5, 2026' id='' class='TextBlock' rect=(866,668,1824,696)
+                                        TextControl name='Alma@UWWhitewater - Dec 12, 2026' id='' class='TextBlock' rect=(866,668,1824,696)
                                       GroupControl name='' id='' class='ContentPresenter' rect=(0,0,0,0)
                             GroupControl name='' id='RightErrorsContainer' class='Grid' rect=(1724,652,1834,712)
                       GroupControl name='' id='' class='Grid' rect=(856,756,1834,796)
@@ -93,10 +93,10 @@ Export window: WindowControl name='Export - Edit - OhioNorthern@Alma - Dec 5, 20
                                       GroupControl name='' id='' class='ContentControl' rect=(876,844,968,892)
                                         GroupControl name='' id='PART_ContentPresenter' class='ContentPresenter' rect=(876,844,968,892)
                                           TextControl name='All clips' id='' class='TextBlock' rect=(876,852,968,884)
-                                    ButtonControl name='Avalonia.Controls.Shapes.Path' id='toggle' class='ToggleButton' rect=(1111,838,1175,898)
-                                      GroupControl name='' id='PART_ContentPresenter' class='ContentPresenter' rect=(1111,838,1175,898)
-                                        GroupControl name='' id='' class='Path' rect=(1131,862,1155,874)
-                                    CustomControl name='' id='PART_Popup' class='Popup' rect=(824,838,1145,898)
+                                    ButtonControl name='Avalonia.Controls.Shapes.Path' id='toggle' class='ToggleButton' rect=(1127,838,1175,898)
+                                      GroupControl name='' id='PART_ContentPresenter' class='ContentPresenter' rect=(1127,838,1175,898)
+                                        GroupControl name='' id='' class='Path' rect=(1141,862,1161,874)
+                                    CustomControl name='' id='PART_Popup' class='Popup' rect=(832,838,1153,898)
                       CheckBoxControl name='Include Text Overlay (full clip only)' id='' class='CheckBox' rect=(856,940,1834,980)
                         GroupControl name='' id='' class='Grid' rect=(856,940,1834,980)
                           GroupControl name='' id='' class='Border' rect=(856,940,896,980)

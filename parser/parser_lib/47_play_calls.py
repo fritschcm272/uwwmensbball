@@ -3516,8 +3516,14 @@ def _pl_untagged_from_frames(tagged):
         # anyone's play-by-play, kept out of UWW's / the opponent's tables, tracking and reviews.
         _pg_games = " ".join(str(x) for x in g.get("clip_game", pd.Series(dtype=object)).dropna().unique())
         _pg_uww = bool(re.search(r"WWW|whitewater", _pg_games, re.I))
+        # CONFIRMED BUG (fixed 12/12; the Cal Lutheran analysis: "WisLutheran@Alma", an Alma game on the same day as Cal Lutheran @
+        # George Fox, went in as 194 Cal Lutheran possessions -- any one word of the name ("lutheran") was enough). The page must
+        # name the SCHOOL: the run of the name's first words, squeezed together ("CalLutheran", "UWStout", "Alma", "NorthCentralIL"),
+        # 4+ letters, found in the squeezed Game cell.
+        _pg_sq = re.sub(r"[^a-z0-9]", "", _pg_games.lower())
+        _pg_w = [re.sub(r"[^a-z0-9]", "", w) for w in str(upcoming_opponent_short or "").lower().split()]
         _pg_opp = bool(upcoming_opponent_short) and any(
-            w in _pg_games.lower() for w in _pl_words(upcoming_opponent_short) if len(w) > 3)
+            len("".join(_pg_w[:k])) >= 4 and "".join(_pg_w[:k]) in _pg_sq for k in range(len(_pg_w), 0, -1))
         _pg_other = (_sd0 is None and _urls.get(str(_url)) is None and bool(_pg_games.strip())
                      and not _pg_uww and not _pg_opp)
         if _pg_other:
