@@ -2,8 +2,8 @@ team,end,pool,poss,ppp,games
 Alma Scots,offense,all,145,0.708,2
 Alma Scots,offense,half court,134,0.706,2
 Alma Scots,offense,transition,11,0.727,2
-Alma Scots,defense,all,142,1.01,2
-Alma Scots,defense,half court,131,1.001,2
+Alma Scots,defense,all,143,1.044,2
+Alma Scots,defense,half court,132,1.037,2
 Alma Scots,defense,transition,11,1.127,2
 Cal Lutheran Kingsmen,offense,all,80,1.087,1
 Cal Lutheran Kingsmen,offense,half court,54,1.074,1
@@ -59,8 +59,8 @@ Ripon Red Hawks,offense,transition,12,1.083,1
 Ripon Red Hawks,defense,all,85,0.818,1
 Ripon Red Hawks,defense,half court,69,0.819,1
 Ripon Red Hawks,defense,transition,16,0.811,1
-UW-Whitewater,offense,all,523,0.884,7
-UW-Whitewater,offense,half court,446,0.858,7
+UW-Whitewater,offense,all,524,0.893,7
+UW-Whitewater,offense,half court,447,0.869,7
 UW-Whitewater,offense,transition,77,1.03,7
 UW-Whitewater,defense,all,500,0.832,7
 UW-Whitewater,defense,half court,428,0.789,7
