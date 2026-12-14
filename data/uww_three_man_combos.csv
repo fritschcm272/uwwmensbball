@@ -1,414 +1,430 @@
 lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40,off_per40,on_off,side,scouted_opponent,gp_exact
-"Brock Marino, Collin Madson, Darius Chestnut",7.79,9.0,-10.0,2.0,7.79,-10.0,2.0,0.0,-51.34788189987163,-8.369951872776731,1.5313935681470137,-52.87927546801865,UWW,Alma Scots,True
-"Brock Marino, Collin Madson, Isaiah Robinson",15.91,24.0,-1.0,3.0,15.91,-1.0,3.0,0.0,-2.5141420490257698,-0.7154355213736363,0.0,-2.5141420490257698,UWW,Alma Scots,True
-"Brock Marino, Collin Madson, JR Lukenbill",5.37,13.0,6.0,2.0,5.37,6.0,2.0,0.0,44.6927374301676,5.289839100727352,-1.1789473684210525,45.871684798588646,UWW,Alma Scots,True
-"Brock Marino, Collin Madson, Kelton McEwen",31.98,45.0,-11.0,3.0,31.98,-11.0,3.0,0.0,-13.758599124452784,-6.112809113642678,1.8967234103086916,-15.655322534761476,UWW,Alma Scots,True
-"Brock Marino, Collin Madson, Trent Grunewald",12.129999999999999,18.0,7.0,3.0,12.129999999999999,7.0,3.0,0.0,23.083264633140974,5.371187416075197,-1.386842333362226,24.4701069665032,UWW,Alma Scots,True
-"Brock Marino, Collin Madson, Tyshawn Teague-Johnson",21.04,26.0,-19.0,3.0,21.04,-19.0,3.0,0.0,-36.12167300380228,-12.450851900393186,3.245728711175224,-39.367401714977504,UWW,Alma Scots,True
-"Brock Marino, Collin Madson, Zavier Castillo",1.72,0.0,-5.0,1.0,1.72,-5.0,1.0,0.0,-116.27906976744185,-4.793863854266539,0.663487455940286,-116.94255722338214,UWW,Alma Scots,True
-"Brock Marino, Darius Chestnut, Isaiah Robinson",1.52,2.0,-1.0,1.0,1.52,-1.0,1.0,0.0,-26.315789473684212,-0.9633911368015413,0.0,-26.315789473684212,UWW,Alma Scots,True
-"Brock Marino, Darius Chestnut, JR Lukenbill",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,0.6633499170812602,-120.42382895899743,UWW,Alma Scots,True
-"Brock Marino, Darius Chestnut, Kelton McEwen",9.46,9.0,-15.0,2.0,9.46,-15.0,2.0,0.0,-63.42494714587737,-12.131014961585118,2.399211687588364,-65.82415883346573,UWW,Alma Scots,True
-"Brock Marino, Darius Chestnut, Trent Grunewald",4.04,5.0,-1.0,1.0,4.04,-1.0,1.0,0.0,-9.900990099009901,-0.9082652134423251,0.0,-9.900990099009901,UWW,Alma Scots,True
-"Brock Marino, Darius Chestnut, Tyshawn Teague-Johnson",5.27,6.0,-10.0,2.0,5.27,-10.0,2.0,0.0,-75.90132827324479,-8.83587364700685,1.5151515151515151,-77.4164797883963,UWW,Alma Scots,True
-"Brock Marino, Darius Chestnut, Zavier Castillo",3.19,2.0,-6.0,1.0,3.19,-6.0,1.0,0.0,-75.23510971786834,-5.556841861542024,0.8344459279038718,-76.06955564577221,UWW,Alma Scots,True
-"Brock Marino, Isaiah Robinson, JR Lukenbill",2.64,6.0,4.0,1.0,2.64,4.0,1.0,0.0,60.60606060606061,3.7523452157598496,-0.8325354868251258,61.43859609288573,UWW,Alma Scots,True
-"Brock Marino, Isaiah Robinson, Kelton McEwen",16.66,27.0,2.0,3.0,16.66,2.0,3.0,0.0,4.801920768307323,1.4119308153900458,-0.5304805269439901,5.332401295251312,UWW,Alma Scots,True
-"Brock Marino, Isaiah Robinson, Luke Paddock",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,0.0,-80.0,UWW,Alma Scots,True
-"Brock Marino, Isaiah Robinson, Trent Grunewald",7.68,13.0,5.0,3.0,7.68,5.0,3.0,0.0,26.04166666666667,4.194630872483222,-1.0204515498107913,27.06211821647746,UWW,Alma Scots,True
-"Brock Marino, Isaiah Robinson, Tyshawn Teague-Johnson",8.36,10.0,-9.0,3.0,8.36,-9.0,3.0,0.0,-43.06220095693781,-7.444168734491315,1.3645473540573962,-44.4267483109952,UWW,Alma Scots,True
-"Brock Marino, Isaiah Robinson, Zavier Castillo",2.77,5.0,1.0,2.0,2.77,1.0,2.0,0.0,14.44043321299639,0.9352349777881692,-0.33319450229071224,14.773627715287104,UWW,Alma Scots,True
-"Brock Marino, JR Lukenbill, Kelton McEwen",7.04,13.0,1.0,2.0,7.04,1.0,2.0,0.0,5.6818181818181825,0.8503401360544217,-0.3392274095746936,6.021045591392876,UWW,Alma Scots,True
-"Brock Marino, JR Lukenbill, Trent Grunewald",0.7,2.0,0.0,1.0,0.7,0.0,1.0,0.0,0.0,0.0,-0.16517322542015936,0.16517322542015936,UWW,Alma Scots,True
-"Brock Marino, JR Lukenbill, Tyshawn Teague-Johnson",2.03,5.0,2.0,1.0,2.03,2.0,1.0,0.0,39.40886699507389,1.903402331667856,-0.4982561036372696,39.90712309871116,UWW,Alma Scots,True
-"Brock Marino, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,0.6633499170812602,-120.42382895899743,UWW,Alma Scots,True
-"Brock Marino, Kelton McEwen, Trent Grunewald",12.879999999999999,21.0,10.0,3.0,12.879999999999999,10.0,3.0,0.0,31.055900621118013,7.564296520423602,-1.9131266576807686,32.969027278798784,UWW,Alma Scots,True
-"Brock Marino, Kelton McEwen, Tyshawn Teague-Johnson",21.04,26.0,-19.0,3.0,21.04,-19.0,3.0,0.0,-36.12167300380228,-12.450851900393186,3.245728711175224,-39.367401714977504,UWW,Alma Scots,True
-"Brock Marino, Kelton McEwen, Zavier Castillo",4.14,3.0,-7.0,2.0,4.14,-7.0,2.0,0.0,-67.6328502415459,-6.3434526506569995,1.0053198173668998,-68.63817005891279,UWW,Alma Scots,True
-"Brock Marino, Luke Paddock, Trent Grunewald",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,0.0,-80.0,UWW,Alma Scots,True
-"Brock Marino, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,0.0,-80.0,UWW,Alma Scots,True
-"Brock Marino, Trent Grunewald, Tyshawn Teague-Johnson",3.83,5.0,3.0,2.0,3.83,3.0,2.0,0.0,31.33159268929504,2.737850787132101,-0.6693440428380187,32.000936732133056,UWW,Alma Scots,True
-"Brock Marino, Trent Grunewald, Zavier Castillo",2.94,5.0,1.0,2.0,2.94,1.0,2.0,0.0,13.605442176870747,0.9315323707498836,-0.33343058392031005,13.938872760791057,UWW,Alma Scots,True
-"Brock Marino, Tyshawn Teague-Johnson, Zavier Castillo",1.55,0.0,-5.0,1.0,1.55,-5.0,1.0,0.0,-129.03225806451613,-4.813477737665464,0.6630200563567048,-129.69527812087284,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Isaiah Robinson",24.66,46.0,-2.0,5.0,24.66,-2.0,5.0,0.0,-3.2441200324412,-1.2372409526755337,0.18330965583612113,-3.4274296882773214,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, JR Lukenbill",28.7,55.0,1.0,4.0,28.7,1.0,4.0,0.0,1.3937282229965156,0.5822416302765647,-0.37353504225615164,1.7672632652526672,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Kelton McEwen",39.410000000000004,70.0,5.0,5.0,39.410000000000004,5.0,5.0,0.0,5.074854097944684,2.5185744868404485,-1.1795930404010615,6.254447138345745,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Rashad Rogers",34.6,68.0,20.0,4.0,34.6,20.0,4.0,0.0,23.12138728323699,10.723860589812332,-4.033226100734623,27.154613383971615,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Taveon Vann",9.49,17.0,1.0,2.0,9.49,1.0,2.0,0.0,4.214963119072708,0.8082440897150939,-0.3427885851401148,4.557751704212823,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Trent Grunewald",16.49,35.0,16.0,3.0,16.49,16.0,3.0,0.0,38.8114008489994,11.32943883873252,-3.0037989221662693,41.815199771165666,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Tyshawn Teague-Johnson",28.34,48.0,-9.0,5.0,28.34,-9.0,5.0,0.0,-12.70289343683839,-5.267778753292362,1.4916328718594136,-14.194526308697805,UWW,Alma Scots,True
-"Collin Madson, Darius Chestnut, Zavier Castillo",1.53,0.0,-7.0,1.0,1.53,-7.0,1.0,0.0,-183.0065359477124,-6.742114134360703,0.9944476671915141,-184.0009836149039,UWW,Alma Scots,True
-"Collin Madson, Isaiah Robinson, JR Lukenbill",36.94,60.0,8.0,4.0,36.94,8.0,4.0,0.0,8.662696264212236,4.159085001299714,-1.7481668528140628,10.410863117026299,UWW,Alma Scots,True
-"Collin Madson, Isaiah Robinson, Kelton McEwen",123.11,203.0,3.0,6.0,123.11,3.0,6.0,0.0,0.9747380391519779,0.7356998344675372,-1.336005344021376,2.310743383173354,UWW,Alma Scots,True
-"Collin Madson, Isaiah Robinson, Rashad Rogers",103.61,181.0,-2.0,6.0,103.61,-2.0,6.0,0.0,-0.7721262426406718,-0.5570642712903,0.2872325147206664,-1.059358757361338,UWW,Alma Scots,True
-"Collin Madson, Isaiah Robinson, Taveon Vann",5.13,3.0,-4.0,2.0,5.13,-4.0,2.0,0.0,-31.18908382066277,-3.5453135386660755,0.5047530916126861,-31.693836912275454,UWW,Alma Scots,True
-"Collin Madson, Isaiah Robinson, Trent Grunewald",28.42,46.0,10.0,4.0,28.42,10.0,4.0,0.0,14.074595355383533,5.846243788365975,-2.051760317090231,16.126355672473764,UWW,Alma Scots,True
-"Collin Madson, Isaiah Robinson, Tyshawn Teague-Johnson",126.64,214.0,-1.0,6.0,126.64,-1.0,6.0,0.0,-0.31585596967782686,-0.24003840614498323,0.0,-0.31585596967782686,UWW,Alma Scots,True
-"Collin Madson, Isaiah Robinson, Zavier Castillo",3.23,3.0,-6.0,1.0,3.23,-6.0,1.0,0.0,-74.30340557275541,-5.551700208188758,0.8345852111500583,-75.13799078390547,UWW,Alma Scots,True
-"Collin Madson, JR Lukenbill, Kelton McEwen",60.05,103.0,7.0,5.0,60.05,7.0,5.0,0.0,4.6627810158201495,2.798600699650175,-1.7503555409692595,6.413136556789409,UWW,Alma Scots,True
-"Collin Madson, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Collin Madson, JR Lukenbill, Rashad Rogers",19.82,33.0,-6.0,3.0,19.82,-6.0,3.0,0.0,-12.108980827447022,-4.012036108324975,0.8966599417171038,-13.005640769164126,UWW,Alma Scots,True
-"Collin Madson, JR Lukenbill, Taveon Vann",8.76,18.0,5.0,2.0,8.76,5.0,2.0,0.0,22.831050228310502,4.1017227235438884,-1.025159113237367,23.85620934154787,UWW,Alma Scots,True
-"Collin Madson, JR Lukenbill, Trent Grunewald",7.57,11.0,-7.0,3.0,7.57,-7.0,3.0,0.0,-36.98811096433289,-5.886062644523859,1.019974500637484,-38.00808546497037,UWW,Alma Scots,True
-"Collin Madson, JR Lukenbill, Tyshawn Teague-Johnson",30.37,49.0,-1.0,5.0,30.37,-1.0,5.0,0.0,-1.317089232795522,-0.5684240443370754,0.0,-1.317089232795522,UWW,Alma Scots,True
-"Collin Madson, JR Lukenbill, Zavier Castillo",8.879999999999999,21.0,2.0,2.0,8.879999999999999,2.0,2.0,0.0,9.00900900900901,1.6366612111292964,-0.5128424291636394,9.521851438172648,UWW,Alma Scots,True
-"Collin Madson, Kelton McEwen, Rashad Rogers",119.14,218.0,14.0,6.0,119.14,14.0,6.0,0.0,4.700352526439483,3.518914163629509,-4.8492685686575605,9.549621095097043,UWW,Alma Scots,True
-"Collin Madson, Kelton McEwen, Taveon Vann",8.98,16.0,3.0,2.0,8.98,3.0,2.0,0.0,13.3630289532294,2.449979583503471,-0.6840822608918722,14.047111214121271,UWW,Alma Scots,True
-"Collin Madson, Kelton McEwen, Trent Grunewald",45.06,86.0,15.0,4.0,45.06,15.0,4.0,0.0,13.315579227696404,7.053844345168116,-3.235427935898084,16.551007163594488,UWW,Alma Scots,True
-"Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson",139.23,228.0,-19.0,6.0,139.23,-19.0,6.0,0.0,-5.458593693887812,-4.24036154661608,6.94712466229255,-12.405718356180362,UWW,Alma Scots,True
-"Collin Madson, Kelton McEwen, Zavier Castillo",18.19,45.0,13.0,3.0,18.19,13.0,3.0,0.0,28.587135788894997,8.936243340780203,-2.492433683460922,31.07956947235592,UWW,Alma Scots,True
-"Collin Madson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Collin Madson, Rashad Rogers, Trent Grunewald",31.03,61.0,19.0,4.0,31.03,19.0,4.0,0.0,24.492426683854333,10.699704350274533,-3.776435045317221,28.268861729171554,UWW,Alma Scots,True
-"Collin Madson, Rashad Rogers, Tyshawn Teague-Johnson",110.08,191.0,-3.0,6.0,110.08,-3.0,6.0,0.0,-1.0901162790697674,-0.7995735607675907,0.6024550041418781,-1.6925712832116455,UWW,Alma Scots,True
-"Collin Madson, Rashad Rogers, Zavier Castillo",13.4,34.0,11.0,2.0,13.4,11.0,2.0,0.0,32.83582089552239,8.239700374531836,-2.091776702836972,34.92759759835936,UWW,Alma Scots,True
-"Collin Madson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,0.6671392236167285,-66.45661290782725,UWW,Alma Scots,True
-"Collin Madson, Trent Grunewald, Tyshawn Teague-Johnson",24.03,40.0,2.0,2.0,24.03,2.0,2.0,0.0,3.329171868497711,1.2494143370295174,-0.5483458234326448,3.877517691930356,UWW,Alma Scots,True
-"Collin Madson, Trent Grunewald, Zavier Castillo",3.96,12.0,7.0,2.0,3.96,7.0,2.0,0.0,70.70707070707071,6.369426751592356,-1.3394165166799212,72.04648722375063,UWW,Alma Scots,True
-"Collin Madson, Tyshawn Teague-Johnson, Zavier Castillo",8.25,20.0,3.0,2.0,8.25,3.0,2.0,0.0,14.545454545454547,2.4870466321243523,-0.6819537976302105,15.227408343084758,UWW,Alma Scots,True
-"Darius Chestnut, Isaiah Robinson, JR Lukenbill",11.77,23.0,-3.0,4.0,11.77,-3.0,4.0,0.0,-10.195412064570943,-2.3179447556499904,0.3461704889658157,-10.54158255353676,UWW,Alma Scots,True
-"Darius Chestnut, Isaiah Robinson, Kelton McEwen",1.32,2.0,0.0,1.0,1.32,0.0,1.0,0.0,0.0,0.0,-0.16559718484785757,0.16559718484785757,UWW,Alma Scots,True
-"Darius Chestnut, Isaiah Robinson, Rashad Rogers",19.52,36.0,0.0,4.0,19.52,0.0,4.0,0.0,0.0,0.0,-0.17909111260353705,0.17909111260353705,UWW,Alma Scots,True
-"Darius Chestnut, Isaiah Robinson, Taveon Vann",2.8200000000000003,2.0,-3.0,2.0,2.8200000000000003,-3.0,2.0,0.0,-42.5531914893617,-2.802428771602055,0.333263903353468,-42.88645539271517,UWW,Alma Scots,True
-"Darius Chestnut, Isaiah Robinson, Trent Grunewald",7.89,12.0,3.0,2.0,7.89,3.0,2.0,0.0,15.209125475285173,2.505742326164126,-0.6809090135330665,15.89003448881824,UWW,Alma Scots,True
-"Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson",16.99,34.0,0.0,4.0,16.99,0.0,4.0,0.0,0.0,0.0,-0.17708517797060386,0.17708517797060386,UWW,Alma Scots,True
-"Darius Chestnut, Isaiah Robinson, Zavier Castillo",4.65,2.0,-12.0,2.0,4.65,-12.0,2.0,0.0,-103.2258064516129,-10.750279955207168,1.847032155150701,-105.0728386067636,UWW,Alma Scots,True
-"Darius Chestnut, JR Lukenbill, Kelton McEwen",21.14,36.0,-3.0,4.0,21.14,-3.0,4.0,0.0,-5.676442762535477,-1.9627085377821394,0.36079917016190854,-6.037241932697386,UWW,Alma Scots,True
-"Darius Chestnut, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Darius Chestnut, JR Lukenbill, Rashad Rogers",11.13,20.0,3.0,1.0,11.13,3.0,1.0,0.0,10.78167115902965,2.346958732642284,-0.6904289289721239,11.472100088001774,UWW,Alma Scots,True
-"Darius Chestnut, JR Lukenbill, Taveon Vann",7.92,17.0,4.0,2.0,7.92,4.0,2.0,0.0,20.202020202020204,3.33889816360601,-0.8512449457331346,21.05326514775334,UWW,Alma Scots,True
-"Darius Chestnut, JR Lukenbill, Trent Grunewald",3.05,5.0,-5.0,1.0,3.05,-5.0,1.0,0.0,-65.57377049180329,-4.645760743321719,0.6671670419481278,-66.24093753375142,UWW,Alma Scots,True
-"Darius Chestnut, JR Lukenbill, Tyshawn Teague-Johnson",10.48,21.0,1.0,3.0,10.48,1.0,3.0,0.0,3.8167938931297707,0.7923930269413628,-0.34424889194887903,4.161042785078649,UWW,Alma Scots,True
-"Darius Chestnut, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,0.6633499170812602,-120.42382895899743,UWW,Alma Scots,True
-"Darius Chestnut, Kelton McEwen, Rashad Rogers",19.28,37.0,17.0,3.0,19.28,17.0,3.0,0.0,35.26970954356847,11.470985155195681,-3.220179793371796,38.489889336940266,UWW,Alma Scots,True
-"Darius Chestnut, Kelton McEwen, Taveon Vann",6.67,15.0,4.0,2.0,6.67,4.0,2.0,0.0,23.9880059970015,3.4283265481037066,-0.8467400508044031,24.834746047805904,UWW,Alma Scots,True
-"Darius Chestnut, Kelton McEwen, Trent Grunewald",11.42,25.0,8.0,3.0,11.42,8.0,3.0,0.0,28.021015761821367,6.223259432127577,-1.5554115359688916,29.576427297790257,UWW,Alma Scots,True
-"Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson",12.870000000000001,16.0,-11.0,3.0,12.870000000000001,-11.0,3.0,0.0,-34.18803418803419,-8.322299981085681,1.7391304347826086,-35.9271646228168,UWW,Alma Scots,True
-"Darius Chestnut, Kelton McEwen, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,0.6633499170812602,-120.42382895899743,UWW,Alma Scots,True
-"Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Darius Chestnut, Rashad Rogers, Trent Grunewald",12.22,27.0,17.0,3.0,12.22,17.0,3.0,0.0,55.646481178396066,13.021830716200691,-3.1216128332972035,58.76809401169327,UWW,Alma Scots,True
-"Darius Chestnut, Rashad Rogers, Tyshawn Teague-Johnson",16.52,31.0,5.0,3.0,16.52,5.0,3.0,0.0,12.106537530266344,3.5385704175513095,-1.0603048376408217,13.166842367907165,UWW,Alma Scots,True
-"Darius Chestnut, Rashad Rogers, Zavier Castillo",3.13,0.0,-11.0,2.0,3.13,-11.0,2.0,0.0,-140.57507987220447,-10.201715743102248,1.6684741803620589,-142.24355405256654,UWW,Alma Scots,True
-"Darius Chestnut, Taveon Vann, Tyshawn Teague-Johnson",1.57,0.0,-3.0,1.0,1.57,-3.0,1.0,0.0,-76.43312101910828,-2.886697137358672,0.33153750518027353,-76.76465852428856,UWW,Alma Scots,True
-"Darius Chestnut, Trent Grunewald, Zavier Castillo",2.8200000000000003,2.0,-5.0,1.0,2.8200000000000003,-5.0,1.0,0.0,-70.92198581560284,-4.670714619336758,0.666527806706936,-71.58851362230978,UWW,Alma Scots,True
-"Darius Chestnut, Tyshawn Teague-Johnson, Zavier Castillo",0.3,0.0,0.0,1.0,0.3,0.0,1.0,0.0,0.0,0.0,-0.16490085336191615,0.16490085336191615,UWW,Alma Scots,True
-"Isaiah Robinson, JR Lukenbill, Kelton McEwen",29.62,44.0,10.0,4.0,29.62,10.0,4.0,0.0,13.50438892640108,5.745475438092502,-2.0633059788980073,15.567694905299089,UWW,Alma Scots,True
-"Isaiah Robinson, JR Lukenbill, Rashad Rogers",8.49,13.0,-5.0,3.0,8.49,-5.0,3.0,0.0,-23.55712603062426,-4.124561765312436,0.6826521034217937,-24.239778134046055,UWW,Alma Scots,True
-"Isaiah Robinson, JR Lukenbill, Taveon Vann",2.09,3.0,1.0,2.0,2.09,1.0,2.0,0.0,19.138755980861248,0.950344499881207,-0.3322535094276934,19.471009490288942,UWW,Alma Scots,True
-"Isaiah Robinson, JR Lukenbill, Trent Grunewald",4.84,4.0,-4.0,2.0,4.84,-4.0,2.0,0.0,-33.057851239669425,-3.5682426404995535,0.5041381338486746,-33.5619893735181,UWW,Alma Scots,True
-"Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson",22.15,39.0,9.0,4.0,22.15,9.0,4.0,0.0,16.252821670428894,5.792437650844731,-1.812250815512867,18.065072485941762,UWW,Alma Scots,True
-"Isaiah Robinson, JR Lukenbill, Zavier Castillo",1.67,3.0,1.0,1.0,1.67,1.0,1.0,0.0,23.952095808383234,0.9599232061435086,-0.3316749585406301,24.283770766923865,UWW,Alma Scots,True
-"Isaiah Robinson, Kelton McEwen, Rashad Rogers",79.17,134.0,-15.0,6.0,79.17,-15.0,6.0,0.0,-7.57862826828344,-5.034824200721658,3.4208918753817965,-10.999520143665237,UWW,Alma Scots,True
-"Isaiah Robinson, Kelton McEwen, Taveon Vann",2.31,1.0,-1.0,1.0,2.31,-1.0,1.0,0.0,-17.316017316017316,-0.9454029780193807,0.0,-17.316017316017316,UWW,Alma Scots,True
-"Isaiah Robinson, Kelton McEwen, Trent Grunewald",18.0,32.0,5.0,4.0,18.0,5.0,4.0,0.0,11.11111111111111,3.4482758620689657,-1.0672833192511229,12.178394430362234,UWW,Alma Scots,True
-"Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson",103.43,169.0,-10.0,6.0,103.43,-10.0,6.0,0.0,-3.8673498984820647,-2.7888168444537405,2.581755593803787,-6.4491054922858515,UWW,Alma Scots,True
-"Isaiah Robinson, Kelton McEwen, Zavier Castillo",3.9,6.0,-3.0,3.0,3.9,-3.0,3.0,0.0,-30.76923076923077,-2.733485193621868,0.33477005481859645,-31.104000824049365,UWW,Alma Scots,True
-"Isaiah Robinson, Luke Paddock, Rashad Rogers",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Isaiah Robinson, Luke Paddock, Trent Grunewald",1.88,3.0,2.0,1.0,1.88,2.0,1.0,0.0,42.5531914893617,1.9102196752626552,-0.4979459728619445,43.05113746222364,UWW,Alma Scots,True
-"Isaiah Robinson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Isaiah Robinson, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,0.0,-80.0,UWW,Alma Scots,True
-"Isaiah Robinson, Rashad Rogers, Trent Grunewald",15.3,25.0,7.0,3.0,15.3,7.0,3.0,0.0,18.30065359477124,5.063291139240507,-1.4061607417497912,19.70681433652103,UWW,Alma Scots,True
-"Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson",96.46,166.0,-4.0,6.0,96.46,-4.0,6.0,0.0,-1.6587186398507154,-1.1725047633006012,0.8196161464380847,-2.4783347862888,UWW,Alma Scots,True
-"Isaiah Robinson, Rashad Rogers, Zavier Castillo",4.58,0.0,-18.0,3.0,4.58,-18.0,3.0,0.0,-157.2052401746725,-16.150740242261104,2.853665701456209,-160.0589058761287,UWW,Alma Scots,True
-"Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,0.6671392236167285,-66.45661290782725,UWW,Alma Scots,True
-"Isaiah Robinson, Trent Grunewald, Tyshawn Teague-Johnson",13.5,22.0,5.0,2.0,13.5,5.0,2.0,0.0,14.814814814814813,3.7383177570093458,-1.0463443344814056,15.861159149296219,UWW,Alma Scots,True
-"Isaiah Robinson, Trent Grunewald, Zavier Castillo",4.1,5.0,-3.0,3.0,4.1,-3.0,3.0,0.0,-29.268292682926834,-2.721088435374149,0.3350504669765883,-29.603343149903424,UWW,Alma Scots,True
-"Isaiah Robinson, Tyshawn Teague-Johnson, Zavier Castillo",1.75,0.0,-7.0,2.0,1.75,-7.0,2.0,0.0,-160.0,-6.706586826347305,0.9953550099535501,-160.99535500995356,UWW,Alma Scots,True
-"JR Lukenbill, Kelton McEwen, Rashad Rogers",18.95,30.0,-6.0,3.0,18.95,-6.0,3.0,0.0,-12.66490765171504,-4.071246819338422,0.8931761343336906,-13.558083786048732,UWW,Alma Scots,True
-"JR Lukenbill, Kelton McEwen, Taveon Vann",7.51,16.0,5.0,2.0,7.51,5.0,2.0,0.0,26.63115845539281,4.209640075773521,-1.0197144799456153,27.650872935338427,UWW,Alma Scots,True
-"JR Lukenbill, Kelton McEwen, Trent Grunewald",6.55,11.0,-5.0,3.0,6.55,-5.0,3.0,0.0,-30.53435114503817,-4.296455424274973,0.6770480704129993,-31.21139921545117,UWW,Alma Scots,True
-"JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",25.34,35.0,-6.0,4.0,25.34,-6.0,4.0,0.0,-9.47119179163378,-3.673094582185491,0.9194134142417137,-10.390605205875493,UWW,Alma Scots,True
-"JR Lukenbill, Kelton McEwen, Zavier Castillo",10.55,21.0,-3.0,3.0,10.55,-3.0,3.0,0.0,-11.374407582938389,-2.3738872403560833,0.34435261707988984,-11.718760200018279,UWW,Alma Scots,True
-"JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson",6.0,5.0,-11.0,3.0,6.0,-11.0,3.0,0.0,-73.33333333333333,-9.565217391304348,1.6886899987334825,-75.02202333206681,UWW,Alma Scots,True
-"JR Lukenbill, Rashad Rogers, Zavier Castillo",4.46,13.0,4.0,1.0,4.46,4.0,1.0,0.0,35.87443946188341,3.598740440845704,-0.8388909861163542,36.713330447999766,UWW,Alma Scots,True
-"JR Lukenbill, Tyshawn Teague-Johnson, Zavier Castillo",2.75,5.0,-3.0,1.0,2.75,-3.0,1.0,0.0,-43.63636363636363,-2.807017543859649,0.3331667499583541,-43.969530386321985,UWW,Alma Scots,True
-"Kelton McEwen, Rashad Rogers, Trent Grunewald",20.88,44.0,9.0,3.0,20.88,9.0,3.0,0.0,17.24137931034483,5.913272010512483,-1.8018829677012476,19.043262278046075,UWW,Alma Scots,True
-"Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",92.62,157.0,-15.0,6.0,92.62,-15.0,6.0,0.0,-6.478082487583675,-4.524204494043131,3.7271214642262898,-10.205203951809965,UWW,Alma Scots,True
-"Kelton McEwen, Rashad Rogers, Zavier Castillo",13.32,34.0,11.0,2.0,13.32,11.0,2.0,0.0,33.03303303303303,8.252063015753938,-2.091047702025702,35.12408073505873,UWW,Alma Scots,True
-"Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson",1.47,0.0,-2.0,1.0,1.47,-2.0,1.0,0.0,-54.42176870748299,-1.9291053773812394,0.16570008285004142,-54.587468790333034,UWW,Alma Scots,True
-"Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson",17.93,33.0,2.0,2.0,17.93,2.0,2.0,0.0,4.461795872838818,1.380977041256689,-0.5334755934915978,4.995271466330415,UWW,Alma Scots,True
-"Kelton McEwen, Trent Grunewald, Zavier Castillo",4.71,15.0,10.0,2.0,4.71,10.0,2.0,0.0,84.92569002123142,8.946544397226571,-1.8474974806852538,86.77318750191667,UWW,Alma Scots,True
-"Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",9.700000000000001,20.0,-4.0,2.0,9.700000000000001,-4.0,2.0,0.0,-16.49484536082474,-3.219315895372233,0.5146459664622378,-17.009491327286977,UWW,Alma Scots,True
-"Luke Paddock, Rashad Rogers, Trent Grunewald",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,-0.6625533148370533,87.6190750539675,UWW,Alma Scots,True
-"Luke Paddock, Trent Grunewald, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,0.0,-80.0,UWW,Alma Scots,True
-"Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson",15.41,23.0,-2.0,2.0,15.41,-2.0,2.0,0.0,-5.191434133679429,-1.4437827107020396,0.17585509540138927,-5.367289229080819,UWW,Alma Scots,True
-"Rashad Rogers, Trent Grunewald, Zavier Castillo",4.91,9.0,1.0,2.0,4.91,1.0,2.0,0.0,8.146639511201629,0.8906702293475842,-0.33619095646327113,8.4828304676649,UWW,Alma Scots,True
-"Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",5.550000000000001,12.0,2.0,2.0,5.550000000000001,2.0,2.0,0.0,14.414414414414411,1.7563117453347972,-0.50564638462835,14.92006079904276,UWW,Alma Scots,True
-"Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",0.15,3.0,2.0,1.0,0.15,2.0,1.0,0.0,533.3333333333334,1.9925280199252804,-0.4943968358602505,533.8277301691936,UWW,Alma Scots,True
-"Adam Dugener, Carlos Williams, Geo Cannon",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Carlos Williams, Joshua Oziwele",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Carlos Williams, Joss Bradley",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Carlos Williams, Ryan Mossburg",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Derian Williams",8.200000000000001,20.0,10.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Donovan Collins",69.6,154.0,45.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Elijah Sykes",17.3,34.0,1.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Geo Cannon",6.8,11.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Jaxon Jurmu",11.0,22.0,5.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Joshua Oziwele",1.5,5.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Joss Bradley",64.7,140.0,29.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Logan St. Martin",12.6,19.0,-6.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Luciano Guerrazzi",58.1,125.0,32.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Preston Malpass",9.1,23.0,3.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Dalton Dudas, Raine Rodich",6.3,11.0,7.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Donovan Collins",3.5,11.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Elijah Sykes",8.1,17.0,3.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Geo Cannon",1.3,2.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Jaxon Jurmu",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Joss Bradley",17.1,39.0,-2.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Logan St. Martin",3.3,2.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Luciano Guerrazzi",20.6,41.0,-9.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Preston Malpass",8.1,18.0,2.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Derian Williams, Raine Rodich",13.5,30.0,0.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Elijah Sykes",12.5,34.0,2.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Geo Cannon",10.8,18.0,-4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Jaxon Jurmu",9.0,12.0,-3.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Joshua Oziwele",1.4,2.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Joss Bradley",122.0,294.0,75.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Logan St. Martin",46.5,114.0,18.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Luciano Guerrazzi",122.9,280.0,63.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Preston Malpass",21.8,44.0,7.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Donovan Collins, Raine Rodich",29.1,63.0,15.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Geo Cannon",1.6,0.0,-14.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Jaxon Jurmu",5.7,9.0,-6.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Joshua Oziwele",0.8,0.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Joss Bradley",45.9,69.0,-30.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Logan St. Martin",33.9,47.0,-27.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Luciano Guerrazzi",33.5,54.0,-17.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Preston Malpass",27.6,41.0,-9.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Elijah Sykes, Raine Rodich",10.200000000000001,22.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Jaxon Jurmu",1.5,5.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Joshua Oziwele",1.5,5.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Joss Bradley",4.9,13.0,-4.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Logan St. Martin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Luciano Guerrazzi",6.0,8.0,-8.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Preston Malpass",3.8,6.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Raine Rodich",6.2,7.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Geo Cannon, Ryan Mossburg",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Jaxon Jurmu, Joshua Oziwele",1.5,5.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Jaxon Jurmu, Joss Bradley",5.3,5.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Jaxon Jurmu, Logan St. Martin",6.5,2.0,-17.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Jaxon Jurmu, Luciano Guerrazzi",11.9,17.0,-3.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Jaxon Jurmu, Preston Malpass",9.0,14.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Jaxon Jurmu, Raine Rodich",3.6999999999999997,2.0,-2.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joshua Oziwele, Joss Bradley",0.6,2.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joshua Oziwele, Raine Rodich",1.4,2.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joshua Oziwele, Ryan Mossburg",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joss Bradley, Logan St. Martin",70.0,136.0,-3.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joss Bradley, Luciano Guerrazzi",151.70000000000002,325.0,47.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joss Bradley, Preston Malpass",29.0,48.0,4.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joss Bradley, Raine Rodich",34.2,81.0,5.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Joss Bradley, Ryan Mossburg",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Logan St. Martin, Luciano Guerrazzi",51.0,101.0,-5.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Logan St. Martin, Preston Malpass",12.8,16.0,-9.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Logan St. Martin, Raine Rodich",5.2,10.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Luciano Guerrazzi, Preston Malpass",22.5,36.0,1.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Luciano Guerrazzi, Raine Rodich",33.300000000000004,72.0,-2.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Adam Dugener, Preston Malpass, Raine Rodich",11.7,21.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Geo Cannon, Jaxon Jurmu",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Geo Cannon, Jody Jackson",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Geo Cannon, Joshua Oziwele",2.6,4.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Geo Cannon, Liam Adams",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Geo Cannon, Ryan Mossburg",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Jaxon Jurmu, Joshua Oziwele",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Jaxon Jurmu, Liam Adams",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Jody Jackson, Joshua Oziwele",2.4,6.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Jody Jackson, Parker Sundman",1.4,6.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Jody Jackson, Ryan Mossburg",2.4,6.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Joshua Oziwele, Joss Bradley",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Joshua Oziwele, Liam Adams",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Joshua Oziwele, Parker Sundman",1.4,6.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Joshua Oziwele, Ryan Mossburg",2.4,6.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Joss Bradley, Ryan Mossburg",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Carlos Williams, Parker Sundman, Ryan Mossburg",1.4,6.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Derian Williams, Donovan Collins",7.3,22.0,6.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Derian Williams, Elijah Sykes",11.3,25.0,9.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Derian Williams, Geo Cannon",2.3,6.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Derian Williams, Joss Bradley",10.9,15.0,-4.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Derian Williams, Luciano Guerrazzi",10.5,20.0,-5.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Derian Williams, Preston Malpass",6.1,10.0,6.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Derian Williams, Raine Rodich",5.5,14.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Elijah Sykes",8.0,26.0,8.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Geo Cannon",9.8,16.0,-9.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Jaxon Jurmu",5.3,10.0,1.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Joss Bradley",62.3,144.0,39.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Logan St. Martin",5.3,9.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Luciano Guerrazzi",63.8,147.0,37.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Preston Malpass",2.6,9.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Donovan Collins, Raine Rodich",13.5,30.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Elijah Sykes, Jaxon Jurmu",5.9,13.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Elijah Sykes, Joss Bradley",14.5,30.0,4.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Elijah Sykes, Logan St. Martin",7.300000000000001,10.0,-5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Elijah Sykes, Luciano Guerrazzi",9.5,29.0,10.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Elijah Sykes, Preston Malpass",11.700000000000001,25.0,7.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Geo Cannon, Jaxon Jurmu",2.9,7.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Geo Cannon, Joshua Oziwele",1.5,5.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Geo Cannon, Joss Bradley",0.8,5.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Geo Cannon, Luciano Guerrazzi",2.9000000000000004,2.0,-7.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Geo Cannon, Raine Rodich",6.8999999999999995,11.0,-5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Jaxon Jurmu, Joshua Oziwele",1.5,5.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Jaxon Jurmu, Joss Bradley",1.9000000000000001,4.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Jaxon Jurmu, Logan St. Martin",2.6,2.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Jaxon Jurmu, Luciano Guerrazzi",3.5,8.0,3.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Jaxon Jurmu, Preston Malpass",3.3000000000000003,11.0,5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Jaxon Jurmu, Raine Rodich",2.5999999999999996,2.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Joss Bradley, Logan St. Martin",10.0,17.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Joss Bradley, Luciano Guerrazzi",62.5,135.0,30.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Joss Bradley, Preston Malpass",5.0,12.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Joss Bradley, Raine Rodich",5.0,11.0,-4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Dalton Dudas, Luciano Guerrazzi, Raine Rodich",4.9,11.0,-4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Darrion Sardo, Isaac Oyet, Jody Jackson",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Darrion Sardo, Isaac Oyet, Korbin Heitzman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Darrion Sardo, Isaac Oyet, Parker Sundman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Darrion Sardo, Jody Jackson, Korbin Heitzman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Darrion Sardo, Jody Jackson, Parker Sundman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Darrion Sardo, Korbin Heitzman, Parker Sundman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Donovan Collins, Elijah Sykes",2.1,8.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Donovan Collins, Geo Cannon",2.4,6.0,-4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Donovan Collins, Joss Bradley",16.599999999999998,11.0,-14.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Donovan Collins, Logan St. Martin",8.6,6.0,-5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Donovan Collins, Luciano Guerrazzi",19.0,19.0,-13.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Donovan Collins, Raine Rodich",10.1,16.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Geo Cannon",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Jaxon Jurmu",3.8000000000000003,8.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Joshua Oziwele",2.7,6.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Joss Bradley",17.6,43.0,20.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Logan St. Martin",2.0,11.0,7.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Luciano Guerrazzi",16.6,39.0,10.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Preston Malpass",15.5,35.0,16.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Elijah Sykes, Raine Rodich",2.7,6.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Geo Cannon, Joshua Oziwele",0.3,2.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Geo Cannon, Joss Bradley",0.5,2.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Geo Cannon, Logan St. Martin",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Geo Cannon, Luciano Guerrazzi",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Geo Cannon, Preston Malpass",1.2,2.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Geo Cannon, Raine Rodich",4.0,10.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Jaxon Jurmu, Joshua Oziwele",2.7,6.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Jaxon Jurmu, Joss Bradley",7.300000000000001,17.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Jaxon Jurmu, Luciano Guerrazzi",4.9,8.0,-5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Jaxon Jurmu, Preston Malpass",2.7,9.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Jaxon Jurmu, Raine Rodich",9.200000000000001,21.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Joshua Oziwele, Joss Bradley",0.3,2.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Joshua Oziwele, Logan St. Martin",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Joshua Oziwele, Raine Rodich",3.0,8.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Joss Bradley, Logan St. Martin",11.9,17.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Joss Bradley, Luciano Guerrazzi",48.0,76.0,-11.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Joss Bradley, Preston Malpass",15.6,46.0,22.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Joss Bradley, Raine Rodich",22.2,41.0,-8.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Logan St. Martin, Luciano Guerrazzi",11.9,8.0,-8.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Logan St. Martin, Preston Malpass",2.0,11.0,7.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Logan St. Martin, Raine Rodich",2.0,2.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Luciano Guerrazzi, Preston Malpass",9.3,23.0,8.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Luciano Guerrazzi, Raine Rodich",21.3,30.0,-18.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Derian Williams, Preston Malpass, Raine Rodich",5.2,17.0,6.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Elijah Sykes, Geo Cannon",0.30000000000000004,0.0,-6.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Elijah Sykes, Joshua Oziwele",0.8,0.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Elijah Sykes, Joss Bradley",21.5,51.0,-3.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Elijah Sykes, Logan St. Martin",14.600000000000001,35.0,-1.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Elijah Sykes, Luciano Guerrazzi",21.2,53.0,4.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Elijah Sykes, Preston Malpass",12.8,28.0,-3.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Elijah Sykes, Raine Rodich",6.4,14.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Geo Cannon, Jaxon Jurmu",1.4,2.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Geo Cannon, Joss Bradley",4.2,13.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Geo Cannon, Luciano Guerrazzi",6.1000000000000005,10.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Geo Cannon, Preston Malpass",2.6,4.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Geo Cannon, Raine Rodich",10.1,15.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Jaxon Jurmu, Joss Bradley",2.7,5.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Jaxon Jurmu, Logan St. Martin",2.2,2.0,-5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Jaxon Jurmu, Luciano Guerrazzi",9.8,15.0,-2.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Jaxon Jurmu, Preston Malpass",2.6,2.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Jaxon Jurmu, Raine Rodich",6.3,9.0,3.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Joshua Oziwele, Joss Bradley",0.6,2.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Joshua Oziwele, Raine Rodich",1.4,2.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Joss Bradley, Logan St. Martin",60.0,132.0,16.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Joss Bradley, Luciano Guerrazzi",142.4,305.0,57.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Joss Bradley, Preston Malpass",15.7,35.0,8.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Joss Bradley, Raine Rodich",31.400000000000002,67.0,4.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Logan St. Martin, Luciano Guerrazzi",47.5,98.0,4.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Logan St. Martin, Preston Malpass",6.0,14.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Logan St. Martin, Raine Rodich",4.6,13.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Luciano Guerrazzi, Preston Malpass",18.8,33.0,0.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Luciano Guerrazzi, Raine Rodich",32.1,63.0,2.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Donovan Collins, Preston Malpass, Raine Rodich",7.1000000000000005,11.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Geo Cannon, Joshua Oziwele",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Geo Cannon, Joss Bradley",1.5,0.0,-14.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Geo Cannon, Logan St. Martin",0.0,0.0,-4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Geo Cannon, Luciano Guerrazzi",1.3,0.0,-6.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Jaxon Jurmu, Joshua Oziwele",2.7,6.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Jaxon Jurmu, Joss Bradley",6.3,12.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Jaxon Jurmu, Logan St. Martin",3.5,2.0,-7.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Jaxon Jurmu, Luciano Guerrazzi",5.199999999999999,8.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Jaxon Jurmu, Preston Malpass",4.2,11.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Jaxon Jurmu, Raine Rodich",6.8,12.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Joshua Oziwele, Joss Bradley",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Joshua Oziwele, Logan St. Martin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Joshua Oziwele, Raine Rodich",3.5,6.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Joss Bradley, Logan St. Martin",42.6,76.0,-22.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Joss Bradley, Luciano Guerrazzi",57.9,99.0,-23.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Joss Bradley, Preston Malpass",31.2,55.0,12.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Joss Bradley, Raine Rodich",18.4,39.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Logan St. Martin, Luciano Guerrazzi",22.0,30.0,-24.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Logan St. Martin, Preston Malpass",12.3,23.0,1.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Logan St. Martin, Raine Rodich",8.2,18.0,-6.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Luciano Guerrazzi, Preston Malpass",21.099999999999998,35.0,-3.0,3.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Luciano Guerrazzi, Raine Rodich",14.2,28.0,-5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Elijah Sykes, Preston Malpass, Raine Rodich",7.9,14.0,5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Jaxon Jurmu, Joshua Oziwele",3.1,9.0,5.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Jaxon Jurmu, Liam Adams",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Jaxon Jurmu, Raine Rodich",1.4,2.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Jody Jackson, Joshua Oziwele",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Jody Jackson, Ryan Mossburg",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joshua Oziwele, Joss Bradley",0.3,2.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joshua Oziwele, Liam Adams",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joshua Oziwele, Logan St. Martin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joshua Oziwele, Raine Rodich",0.3,2.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joshua Oziwele, Ryan Mossburg",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joss Bradley, Logan St. Martin",0.0,0.0,-4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joss Bradley, Luciano Guerrazzi",4.7,8.0,-1.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Joss Bradley, Raine Rodich",1.1,2.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Luciano Guerrazzi, Raine Rodich",1.6,2.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Geo Cannon, Preston Malpass, Raine Rodich",3.8,6.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Isaac Oyet, Jody Jackson, Korbin Heitzman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Isaac Oyet, Jody Jackson, Parker Sundman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Isaac Oyet, Korbin Heitzman, Parker Sundman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Joshua Oziwele, Liam Adams",1.6,4.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Joshua Oziwele, Raine Rodich",2.7,6.0,1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Joss Bradley, Logan St. Martin",2.2,2.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Joss Bradley, Luciano Guerrazzi",14.5,22.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Joss Bradley, Preston Malpass",7.1000000000000005,18.0,8.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Joss Bradley, Raine Rodich",14.2,26.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Logan St. Martin, Luciano Guerrazzi",1.5,0.0,-7.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Logan St. Martin, Preston Malpass",2.4,0.0,-7.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Logan St. Martin, Raine Rodich",0.7,2.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Luciano Guerrazzi, Preston Malpass",4.4,7.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Luciano Guerrazzi, Raine Rodich",12.1,17.0,-6.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Jaxon Jurmu, Preston Malpass, Raine Rodich",2.7,9.0,3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jayden Hanson, Jody Jackson, Michael Lindquist",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jayden Hanson, Jody Jackson, Ryan Mossburg",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jayden Hanson, Jody Jackson, Tyler Pangborn",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jayden Hanson, Michael Lindquist, Ryan Mossburg",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jayden Hanson, Michael Lindquist, Tyler Pangborn",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jayden Hanson, Ryan Mossburg, Tyler Pangborn",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jody Jackson, Joshua Oziwele, Parker Sundman",1.4,6.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jody Jackson, Joshua Oziwele, Ryan Mossburg",2.4,6.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jody Jackson, Korbin Heitzman, Parker Sundman",0.8,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jody Jackson, Michael Lindquist, Ryan Mossburg",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jody Jackson, Michael Lindquist, Tyler Pangborn",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jody Jackson, Parker Sundman, Ryan Mossburg",1.4,6.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Jody Jackson, Ryan Mossburg, Tyler Pangborn",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Joshua Oziwele, Joss Bradley, Logan St. Martin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Joshua Oziwele, Joss Bradley, Raine Rodich",0.8999999999999999,4.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Joshua Oziwele, Joss Bradley, Ryan Mossburg",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Joshua Oziwele, Parker Sundman, Ryan Mossburg",1.4,6.0,2.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Joss Bradley, Logan St. Martin, Luciano Guerrazzi",64.10000000000001,119.0,-9.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Joss Bradley, Logan St. Martin, Preston Malpass",12.2,22.0,3.0,2.0,,,,,,,,,Opponent,Alma Scots,False
-"Joss Bradley, Logan St. Martin, Raine Rodich",9.6,22.0,-4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Joss Bradley, Luciano Guerrazzi, Preston Malpass",26.9,54.0,16.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Joss Bradley, Luciano Guerrazzi, Raine Rodich",50.4,99.0,-12.0,4.0,,,,,,,,,Opponent,Alma Scots,False
-"Joss Bradley, Preston Malpass, Raine Rodich",8.5,25.0,13.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Logan St. Martin, Luciano Guerrazzi, Raine Rodich",4.8,7.0,-8.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Logan St. Martin, Preston Malpass, Raine Rodich",2.4,7.0,4.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Luciano Guerrazzi, Preston Malpass, Raine Rodich",5.9,10.0,-1.0,1.0,,,,,,,,,Opponent,Alma Scots,False
-"Michael Lindquist, Ryan Mossburg, Tyler Pangborn",1.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Alma Scots,False
+"Brock Marino, Collin Madson, Darius Chestnut",16.34,22.0,-11.0,3.0,16.34,-11.0,3.0,0.0,-26.92778457772338,-7.809726659566914,4.962592578668371,-31.89037715639175,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Collin Madson, Isaiah Robinson",19.33,30.0,-2.0,4.0,19.33,-2.0,4.0,0.0,-4.138644593895499,-1.348390359008933,3.650190114068441,-7.78883470796394,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Collin Madson, JR Lukenbill",5.37,13.0,6.0,2.0,5.37,6.0,2.0,0.0,44.6927374301676,5.289839100727352,2.3108030040439056,42.38193442612369,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Collin Madson, Kelton McEwen",39.31,56.0,-11.0,4.0,39.31,-11.0,4.0,0.0,-11.193080641058256,-5.547850208044382,5.431651715908155,-16.624732356966412,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Collin Madson, Trent Grunewald",14.33,19.0,7.0,4.0,14.33,7.0,4.0,0.0,19.539427773900908,5.153690410454629,2.238805970149254,17.300621803751653,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Collin Madson, Tyshawn Teague-Johnson",28.49,40.0,-20.0,4.0,28.49,-20.0,4.0,0.0,-28.080028080028082,-11.680537304716019,6.618342262842736,-34.69837034287082,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Collin Madson, Zavier Castillo",1.72,0.0,-5.0,1.0,1.72,-5.0,1.0,0.0,-116.27906976744185,-4.793863854266539,3.8487580627917755,-120.12782783023363,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Darius Chestnut, Isaiah Robinson",4.34,6.0,-4.0,2.0,4.34,-4.0,2.0,0.0,-36.86635944700461,-3.6084799278304014,3.741141767689485,-40.607501214694096,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Darius Chestnut, JR Lukenbill",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,3.848072400769615,-123.60855144268578,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Darius Chestnut, Kelton McEwen",22.18,36.0,-5.0,3.0,22.18,-5.0,3.0,0.0,-9.017132551848512,-3.2164683177870694,4.151451085911974,-13.168583637760486,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Darius Chestnut, Trent Grunewald",10.69,21.0,6.0,2.0,10.69,6.0,2.0,0.0,22.45088868101029,4.734661668968238,2.3560594905021355,20.094829190508154,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Darius Chestnut, Tyshawn Teague-Johnson",14.16,21.0,-10.0,3.0,14.16,-10.0,3.0,0.0,-28.24858757062147,-7.385524372230429,4.773091695566246,-33.02167926618772,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Darius Chestnut, Zavier Castillo",10.18,20.0,2.0,2.0,10.18,2.0,2.0,0.0,7.8585461689587435,1.5942606616181745,2.9395553922469233,4.91899077671182,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Isaiah Robinson, JR Lukenbill",2.64,6.0,4.0,1.0,2.64,4.0,1.0,0.0,60.60606060606061,3.7523452157598496,2.574278665665558,58.03178194039505,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Isaiah Robinson, Kelton McEwen",17.759999999999998,29.0,2.0,4.0,17.759999999999998,2.0,4.0,0.0,4.504504504504505,1.3850415512465375,3.0237744264277886,1.480730078076716,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Isaiah Robinson, Luke Paddock",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,3.2643792357094705,-83.26437923570947,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Isaiah Robinson, Trent Grunewald",8.379999999999999,13.0,3.0,4.0,8.379999999999999,3.0,4.0,0.0,14.319809069212413,2.4803637866887147,2.7742288738820955,11.545580195330317,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Isaiah Robinson, Tyshawn Teague-Johnson",11.58,16.0,-10.0,4.0,11.58,-10.0,4.0,0.0,-34.542314335060446,-7.754943776657619,4.7276084949215145,-39.26992282998196,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Isaiah Robinson, Zavier Castillo",3.27,5.0,-1.0,3.0,3.27,-1.0,3.0,0.0,-12.232415902140673,-0.924428010168708,3.296782054038558,-15.529197956179232,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, JR Lukenbill, Kelton McEwen",7.04,13.0,1.0,2.0,7.04,1.0,2.0,0.0,5.6818181818181825,0.8503401360544217,3.0513276907987947,2.630490491019388,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, JR Lukenbill, Trent Grunewald",0.7,2.0,0.0,1.0,0.7,0.0,1.0,0.0,0.0,0.0,3.124667116429358,-3.124667116429358,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, JR Lukenbill, Tyshawn Teague-Johnson",2.03,5.0,2.0,1.0,2.03,2.0,1.0,0.0,39.40886699507389,1.903402331667856,2.854084909026043,36.55478208604785,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,3.848072400769615,-123.60855144268578,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Kelton McEwen, Trent Grunewald",18.83,37.0,19.0,4.0,18.83,19.0,4.0,0.0,40.36112586298461,12.918578956314805,0.45540796963946867,39.90571789334514,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Kelton McEwen, Tyshawn Teague-Johnson",28.91,39.0,-18.0,4.0,28.91,-18.0,4.0,0.0,-24.904877205119334,-10.448410970831521,6.313629547786284,-31.21850675290562,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Kelton McEwen, Zavier Castillo",10.629999999999999,21.0,3.0,3.0,10.629999999999999,3.0,3.0,0.0,11.288805268109126,2.3701362828362633,2.7972027972027975,8.49160247090633,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Luke Paddock, Trent Grunewald",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,3.2643792357094705,-83.26437923570947,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,3.2643792357094705,-83.26437923570947,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Trent Grunewald, Tyshawn Teague-Johnson",3.83,5.0,3.0,2.0,3.83,3.0,2.0,0.0,31.33159268929504,2.737850787132101,2.7289048473967688,28.60268784189827,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Trent Grunewald, Zavier Castillo",7.39,20.0,8.0,3.0,7.39,8.0,3.0,0.0,43.301759133964815,6.7524794260392484,2.036808030843093,41.264951103121724,UWW,Cal Lutheran Kingsmen,True
+"Brock Marino, Tyshawn Teague-Johnson, Zavier Castillo",4.09,3.0,-4.0,2.0,4.09,-4.0,2.0,0.0,-39.119804400978,-3.628940802903152,3.737780333525014,-42.857584734503014,UWW,Cal Lutheran Kingsmen,True
+"Chris Johnson, Luke Paddock, Mikey Wildes",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.1285551763367465,-3.1285551763367465,UWW,Cal Lutheran Kingsmen,True
+"Chris Johnson, Luke Paddock, Zavier Castillo",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.1285551763367465,-3.1285551763367465,UWW,Cal Lutheran Kingsmen,True
+"Chris Johnson, Luke Paddock, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.1285551763367465,-3.1285551763367465,UWW,Cal Lutheran Kingsmen,True
+"Chris Johnson, Mikey Wildes, Zavier Castillo",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.1285551763367465,-3.1285551763367465,UWW,Cal Lutheran Kingsmen,True
+"Chris Johnson, Mikey Wildes, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.1285551763367465,-3.1285551763367465,UWW,Cal Lutheran Kingsmen,True
+"Chris Johnson, Zavier Castillo, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.1285551763367465,-3.1285551763367465,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Isaiah Robinson",27.65,52.0,-4.0,6.0,27.65,-4.0,6.0,0.0,-5.786618444846293,-2.365114560236511,4.0835558347730485,-9.870174279619341,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, JR Lukenbill",28.7,55.0,1.0,4.0,28.7,1.0,4.0,0.0,1.3937282229965156,0.5822416302765647,3.311911051531759,-1.9181828285352436,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Kelton McEwen",45.64,79.0,5.0,6.0,45.64,5.0,6.0,0.0,4.382120946538125,2.335357309668379,2.8729561874181417,1.509164759119983,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Rashad Rogers",35.27,70.0,19.0,5.0,35.27,19.0,5.0,0.0,21.548057839523672,10.096984190248437,0.4857119728001296,21.062345866723543,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Taveon Vann",9.49,17.0,1.0,2.0,9.49,1.0,2.0,0.0,4.214963119072708,0.8082440897150939,3.0787274593168164,1.1362356597558918,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Trent Grunewald",18.69,36.0,16.0,4.0,18.69,16.0,4.0,0.0,34.242910647405026,10.90475379110581,0.9103322712790168,33.33257837612601,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Tyshawn Teague-Johnson",35.36,62.0,-11.0,6.0,35.36,-11.0,6.0,0.0,-12.44343891402715,-5.83864118895966,5.344778718062924,-17.788217632090074,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Darius Chestnut, Zavier Castillo",1.53,0.0,-7.0,1.0,1.53,-7.0,1.0,0.0,-183.0065359477124,-6.742114134360703,4.131054131054131,-187.13759007876652,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Isaiah Robinson, JR Lukenbill",36.94,60.0,8.0,4.0,36.94,8.0,4.0,0.0,8.662696264212236,4.159085001299714,2.282081584416643,6.380614679795594,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Isaiah Robinson, Kelton McEwen",137.82,233.0,17.0,7.0,137.82,17.0,7.0,0.0,4.933971847337107,3.8240917782026767,1.3839872673171407,3.549984580019966,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Isaiah Robinson, Rashad Rogers",120.06,218.0,15.0,7.0,120.06,15.0,7.0,0.0,4.997501249375312,3.7485942771460703,1.72551919640106,3.271982052974252,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Isaiah Robinson, Taveon Vann",5.13,3.0,-4.0,2.0,5.13,-4.0,2.0,0.0,-31.18908382066277,-3.5453135386660755,3.7518037518037515,-34.94088757246652,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Isaiah Robinson, Trent Grunewald",28.62,46.0,10.0,5.0,28.62,10.0,5.0,0.0,13.97624039133473,5.829204313611191,1.891923850065035,12.084316541269695,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Isaiah Robinson, Tyshawn Teague-Johnson",146.31,257.0,15.0,7.0,146.31,15.0,7.0,0.0,4.100881689563256,3.220439053190918,2.0585208057638584,2.042360883799397,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Isaiah Robinson, Zavier Castillo",5.3999999999999995,10.0,-2.0,2.0,5.3999999999999995,-2.0,2.0,0.0,-14.814814814814817,-1.762114537444934,3.4665800021666127,-18.28139481698143,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, JR Lukenbill, Kelton McEwen",60.05,103.0,7.0,5.0,60.05,7.0,5.0,0.0,4.6627810158201495,2.798600699650175,2.6992981824725577,1.9634828333475918,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, JR Lukenbill, Rashad Rogers",19.82,33.0,-6.0,3.0,19.82,-6.0,3.0,0.0,-12.108980827447022,-4.012036108324975,4.266504133175879,-16.3754849606229,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, JR Lukenbill, Taveon Vann",8.76,18.0,5.0,2.0,8.76,5.0,2.0,0.0,22.831050228310502,4.1017227235438884,2.4856526665935594,20.345397561716943,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, JR Lukenbill, Trent Grunewald",7.57,11.0,-7.0,3.0,7.57,-7.0,3.0,0.0,-36.98811096433289,-5.886062644523859,4.22186635609259,-41.20997732042548,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, JR Lukenbill, Tyshawn Teague-Johnson",30.37,49.0,-1.0,5.0,30.37,-1.0,5.0,0.0,-1.317089232795522,-0.5684240443370754,3.6513732338466425,-4.968462466642165,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, JR Lukenbill, Zavier Castillo",8.879999999999999,21.0,2.0,2.0,8.879999999999999,2.0,2.0,0.0,9.00900900900901,1.6366612111292964,2.925580544889377,6.083428464119633,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Kelton McEwen, Rashad Rogers",132.75,246.0,28.0,7.0,132.75,28.0,7.0,0.0,8.436911487758946,6.483357452966715,-1.6044925792218212,10.041404066980768,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Kelton McEwen, Taveon Vann",8.98,16.0,3.0,2.0,8.98,3.0,2.0,0.0,13.3630289532294,2.449979583503471,2.78031827327602,10.58271067995338,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Kelton McEwen, Trent Grunewald",47.06,87.0,15.0,5.0,47.06,15.0,5.0,0.0,12.74968125796855,6.891798759476223,1.1901219875037192,11.559559270464831,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson",158.17,266.0,-5.0,7.0,158.17,-5.0,7.0,0.0,-1.264462287412278,-1.009234495635061,8.698453608247423,-9.962915895659702,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Kelton McEwen, Zavier Castillo",18.19,45.0,13.0,3.0,18.19,13.0,3.0,0.0,28.587135788894997,8.936243340780203,1.3629136064208374,27.22422218247416,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Rashad Rogers, Trent Grunewald",31.03,61.0,19.0,4.0,31.03,19.0,4.0,0.0,24.492426683854333,10.699704350274533,0.47751691205730207,24.014909771797033,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Rashad Rogers, Tyshawn Teague-Johnson",126.53,228.0,14.0,7.0,126.53,14.0,7.0,0.0,4.425827866909033,3.3627574611181164,2.053915275994865,2.3719125909141683,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Rashad Rogers, Zavier Castillo",15.57,41.0,15.0,3.0,15.57,15.0,3.0,0.0,38.53564547206166,10.797192729890227,1.049632628579997,37.48601284348166,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,3.8669483332736587,-69.65642201748418,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Trent Grunewald, Tyshawn Teague-Johnson",24.03,40.0,2.0,2.0,24.03,2.0,2.0,0.0,3.329171868497711,1.2494143370295174,3.097173828881146,0.23199803961656507,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Trent Grunewald, Zavier Castillo",3.96,12.0,7.0,2.0,3.96,7.0,2.0,0.0,70.70707070707071,6.369426751592356,2.1554046772281494,68.55166602984256,UWW,Cal Lutheran Kingsmen,True
+"Collin Madson, Tyshawn Teague-Johnson, Zavier Castillo",10.42,27.0,7.0,3.0,10.42,7.0,3.0,0.0,26.871401151631478,5.553351844506148,2.206612482071274,24.664788669560203,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Isaiah Robinson, JR Lukenbill",11.77,23.0,-3.0,4.0,11.77,-3.0,4.0,0.0,-10.195412064570943,-2.3179447556499904,3.6960378474275575,-13.891449911998501,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Isaiah Robinson, Kelton McEwen",1.32,2.0,0.0,1.0,1.32,0.0,1.0,0.0,0.0,0.0,3.1315611544073163,-3.1315611544073163,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Isaiah Robinson, Rashad Rogers",23.84,43.0,-2.0,5.0,23.84,-2.0,5.0,0.0,-3.3557046979865772,-1.2531328320802004,3.7138767457155013,-7.069581443702079,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Isaiah Robinson, Taveon Vann",2.8200000000000003,2.0,-3.0,2.0,2.8200000000000003,-3.0,2.0,0.0,-42.5531914893617,-2.802428771602055,3.5776895281027516,-46.13088101746445,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Isaiah Robinson, Trent Grunewald",10.34,15.0,2.0,3.0,10.34,2.0,3.0,0.0,7.7369439071566735,1.5891934843067144,2.941284606051693,4.795659301104981,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson",21.68,42.0,-4.0,5.0,21.68,-4.0,5.0,0.0,-7.380073800738007,-2.594033722438392,3.9900249376558605,-11.370098738393867,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Isaiah Robinson, Zavier Castillo",8.8,7.0,-15.0,3.0,8.8,-15.0,3.0,0.0,-68.18181818181817,-12.295081967213115,5.410741052169781,-73.59255923398796,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, JR Lukenbill, Kelton McEwen",21.14,36.0,-3.0,4.0,21.14,-3.0,4.0,0.0,-5.676442762535477,-1.9627085377821394,3.8286304988705537,-9.50507326140603,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, JR Lukenbill, Rashad Rogers",11.13,20.0,3.0,1.0,11.13,3.0,1.0,0.0,10.78167115902965,2.346958732642284,2.8023598820059,7.979311277023749,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, JR Lukenbill, Taveon Vann",7.92,17.0,4.0,2.0,7.92,4.0,2.0,0.0,20.202020202020204,3.33889816360601,2.623811085601837,17.578209116418368,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, JR Lukenbill, Trent Grunewald",3.05,5.0,-5.0,1.0,3.05,-5.0,1.0,0.0,-65.57377049180329,-4.645760743321719,3.8670867946147243,-69.44085728641801,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, JR Lukenbill, Tyshawn Teague-Johnson",10.48,21.0,1.0,3.0,10.48,1.0,3.0,0.0,3.8167938931297707,0.7923930269413628,3.089939304763657,0.7268545883661135,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,3.848072400769615,-123.60855144268578,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Kelton McEwen, Mikey Wildes",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,2.9752417383912446,,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Kelton McEwen, Rashad Rogers",19.28,37.0,17.0,3.0,19.28,17.0,3.0,0.0,35.26970954356847,11.470985155195681,0.7603117278084016,34.50939781576007,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Kelton McEwen, Taveon Vann",6.67,15.0,4.0,2.0,6.67,4.0,2.0,0.0,23.9880059970015,3.4283265481037066,2.6119132264383667,21.376092770563133,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Kelton McEwen, Trent Grunewald",17.37,42.0,18.0,4.0,17.37,18.0,4.0,0.0,41.45077720207254,12.550113299633953,0.6038647342995169,40.84691246777302,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson",19.64,27.0,-10.0,4.0,19.64,-10.0,4.0,0.0,-20.36659877800407,-6.70690811535882,4.872663595873464,-25.239262373877537,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Kelton McEwen, Zavier Castillo",8.16,18.0,5.0,2.0,8.16,5.0,2.0,0.0,24.50980392156863,4.1528239202657815,2.480213006528796,22.029590915039833,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Kelton McEwen, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,2.9752417383912446,,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Mikey Wildes, Trent Grunewald",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,2.9752417383912446,,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Mikey Wildes, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,2.9752417383912446,,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Rashad Rogers, Trent Grunewald",13.97,30.0,18.0,4.0,13.97,18.0,4.0,0.0,51.539012168933425,13.340744858254585,0.5962140408406619,50.94279812809276,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Rashad Rogers, Tyshawn Teague-Johnson",19.09,35.0,2.0,4.0,19.09,2.0,4.0,0.0,4.190675746464118,1.3538669825689627,3.03905181583346,1.1516239306306577,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Rashad Rogers, Zavier Castillo",6.78,5.0,-12.0,3.0,6.78,-12.0,3.0,0.0,-70.79646017699115,-10.260795211628901,4.935583378697151,-75.73204355568829,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Taveon Vann, Tyshawn Teague-Johnson",1.57,0.0,-3.0,1.0,1.57,-3.0,1.0,0.0,-76.43312101910828,-2.886697137358672,3.561760934606069,-79.99488195371435,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Trent Grunewald, Zavier Castillo",9.02,20.0,3.0,2.0,9.02,3.0,2.0,0.0,13.303769401330378,2.447980416156671,2.7807251838571583,10.52304421747322,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Trent Grunewald, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,2.9752417383912446,,UWW,Cal Lutheran Kingsmen,True
+"Darius Chestnut, Tyshawn Teague-Johnson, Zavier Castillo",4.74,5.0,-1.0,2.0,4.74,-1.0,2.0,0.0,-8.438818565400844,-0.894054537326777,3.314240426528334,-11.753058991929178,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, JR Lukenbill, Kelton McEwen",29.62,44.0,10.0,4.0,29.62,10.0,4.0,0.0,13.50438892640108,5.745475438092502,1.899410391357683,11.604978535043397,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, JR Lukenbill, Rashad Rogers",8.49,13.0,-5.0,3.0,8.49,-5.0,3.0,0.0,-23.55712603062426,-4.124561765312436,3.9439088518843124,-27.501034882508574,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, JR Lukenbill, Taveon Vann",2.09,3.0,1.0,2.0,2.09,1.0,2.0,0.0,19.138755980861248,0.950344499881207,2.997430773622609,16.141325207238637,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, JR Lukenbill, Trent Grunewald",4.84,4.0,-4.0,2.0,4.84,-4.0,2.0,0.0,-33.057851239669425,-3.5682426404995535,3.747882806587625,-36.80573404625705,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson",22.15,39.0,9.0,4.0,22.15,9.0,4.0,0.0,16.252821670428894,5.792437650844731,1.9986163425320933,14.2542053278968,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, JR Lukenbill, Zavier Castillo",1.67,3.0,1.0,1.0,1.67,1.0,1.0,0.0,23.952095808383234,0.9599232061435086,2.9929452005985895,20.959150607784643,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Kelton McEwen, Rashad Rogers",92.78,162.0,-1.0,7.0,92.78,-1.0,7.0,0.0,-0.4311273981461522,-0.3012501882813677,4.853600633078344,-5.284728031224496,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Kelton McEwen, Taveon Vann",2.31,1.0,-1.0,1.0,2.31,-1.0,1.0,0.0,-17.316017316017316,-0.9454029780193807,3.285479608599386,-20.6014969246167,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Kelton McEwen, Trent Grunewald",18.0,32.0,5.0,4.0,18.0,5.0,4.0,0.0,11.11111111111111,3.4482758620689657,2.572541898384595,8.538569212726516,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson",118.14,199.0,4.0,7.0,118.14,4.0,7.0,0.0,1.3543253766717454,1.0117617301125585,4.385163530056642,-3.030838153384896,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Kelton McEwen, Zavier Castillo",3.9,6.0,-3.0,3.0,3.9,-3.0,3.0,0.0,-30.76923076923077,-2.733485193621868,3.5915670006823976,-34.36079776991317,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Luke Paddock, Rashad Rogers",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Luke Paddock, Trent Grunewald",1.88,3.0,2.0,1.0,1.88,2.0,1.0,0.0,42.5531914893617,1.9102196752626552,2.852558388304511,39.70063310105719,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,3.2643792357094705,-83.26437923570947,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Rashad Rogers, Trent Grunewald",17.05,28.0,8.0,4.0,17.05,8.0,4.0,0.0,18.768328445747798,5.6091148115688,2.1109770808202653,16.657351364927532,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson",114.81,205.0,11.0,7.0,114.81,11.0,7.0,0.0,3.8324187788520163,2.8421936567405206,2.6265520534861513,1.205866725365865,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Rashad Rogers, Zavier Castillo",10.4,12.0,-15.0,4.0,10.4,-15.0,4.0,0.0,-57.69230769230769,-11.904761904761905,5.442577133821204,-63.134884826128896,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,3.8669483332736587,-69.65642201748418,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Trent Grunewald, Tyshawn Teague-Johnson",13.5,22.0,5.0,2.0,13.5,5.0,2.0,0.0,14.814814814814813,3.7383177570093458,2.5294795967711936,12.28533521804362,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Trent Grunewald, Zavier Castillo",6.35,8.0,-4.0,4.0,6.35,-4.0,4.0,0.0,-25.196850393700785,-3.4519956850053934,3.768389013696645,-28.96523940739743,UWW,Cal Lutheran Kingsmen,True
+"Isaiah Robinson, Tyshawn Teague-Johnson, Zavier Castillo",5.819999999999999,9.0,-5.0,3.0,5.819999999999999,-5.0,3.0,0.0,-34.364261168384886,-4.364906154517677,3.905826190734513,-38.2700873591194,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Kelton McEwen, Rashad Rogers",18.95,30.0,-6.0,3.0,18.95,-6.0,3.0,0.0,-12.66490765171504,-4.071246819338422,4.252410965145417,-16.917318616860456,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Kelton McEwen, Taveon Vann",7.51,16.0,5.0,2.0,7.51,5.0,2.0,0.0,26.63115845539281,4.209640075773521,2.4743468452077724,24.156811610185038,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Kelton McEwen, Trent Grunewald",6.55,11.0,-5.0,3.0,6.55,-5.0,3.0,0.0,-30.53435114503817,-4.296455424274973,3.916165059105084,-34.450516204143256,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",25.34,35.0,-6.0,4.0,25.34,-6.0,4.0,0.0,-9.47119179163378,-3.673094582185491,4.3581462313708705,-13.82933802300465,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Kelton McEwen, Zavier Castillo",10.55,21.0,-3.0,3.0,10.55,-3.0,3.0,0.0,-11.374407582938389,-2.3738872403560833,3.6794466112296713,-15.05385419416806,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson",6.0,5.0,-11.0,3.0,6.0,-11.0,3.0,0.0,-73.33333333333333,-9.565217391304348,4.77689718814461,-78.11023052147794,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Rashad Rogers, Zavier Castillo",4.46,13.0,4.0,1.0,4.46,4.0,1.0,0.0,35.87443946188341,3.598740440845704,2.5911397416057866,33.283299720277626,UWW,Cal Lutheran Kingsmen,True
+"JR Lukenbill, Tyshawn Teague-Johnson, Zavier Castillo",2.75,5.0,-3.0,1.0,2.75,-3.0,1.0,0.0,-43.63636363636363,-2.807017543859649,3.5767937620716794,-47.213157398435314,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Luke Paddock, Mikey Wildes",0.02,0.0,0.0,1.0,0.02,0.0,1.0,0.0,0.0,0.0,3.1171407318196307,-3.1171407318196307,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Luke Paddock, Trent Grunewald",0.02,0.0,0.0,1.0,0.02,0.0,1.0,0.0,0.0,0.0,3.1171407318196307,-3.1171407318196307,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Luke Paddock, Zay Howard",0.02,0.0,0.0,1.0,0.02,0.0,1.0,0.0,0.0,0.0,3.1171407318196307,-3.1171407318196307,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Mikey Wildes, Trent Grunewald",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,2.9754525167369206,1997.0245474832632,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Mikey Wildes, Zay Howard",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,2.9754525167369206,1997.0245474832632,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Rashad Rogers, Trent Grunewald",20.88,44.0,9.0,3.0,20.88,9.0,3.0,0.0,17.24137931034483,5.913272010512483,1.9889080130043988,15.252471297340431,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",106.23,185.0,-1.0,7.0,106.23,-1.0,7.0,0.0,-0.37654146662901244,-0.2735416809136292,5.224304372515617,-5.600845839144629,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Rashad Rogers, Zavier Castillo",13.32,34.0,11.0,2.0,13.32,11.0,2.0,0.0,33.03303303303303,8.252063015753938,1.6356269283669753,31.397406104666054,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson",1.47,0.0,-2.0,1.0,1.47,-2.0,1.0,0.0,-54.42176870748299,-1.9291053773812394,3.418073061311686,-57.83984176879468,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson",17.93,33.0,2.0,2.0,17.93,2.0,2.0,0.0,4.461795872838818,1.380977041256689,3.0257186081694405,1.4360772646693771,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Trent Grunewald, Zavier Castillo",8.66,30.0,19.0,3.0,8.66,19.0,3.0,0.0,87.75981524249423,15.618577887381836,0.43848430591588416,87.32133093657835,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Trent Grunewald, Zay Howard",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,2.9754525167369206,1997.0245474832632,UWW,Cal Lutheran Kingsmen,True
+"Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",12.24,23.0,-3.0,3.0,12.24,-3.0,3.0,0.0,-9.80392156862745,-2.2970903522205206,3.7024695471879747,-13.506391115815426,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Mikey Wildes, Trent Grunewald",1.67,3.0,-1.0,1.0,1.67,-1.0,1.0,0.0,-23.952095808383234,-0.9599232061435086,3.277987600655598,-27.230083409038834,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Mikey Wildes, Zavier Castillo",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,3.290061867467725,-18.104876682282537,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Mikey Wildes, Zay Howard",2.7199999999999998,5.0,-1.0,1.0,2.7199999999999998,-1.0,1.0,0.0,-14.705882352941178,-0.9363295880149813,3.2902971996709707,-17.996179552612148,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Rashad Rogers, Trent Grunewald",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,2.7051076704039865,84.25141406872646,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Trent Grunewald, Zavier Castillo",2.15,3.0,-2.0,2.0,2.15,-2.0,2.0,0.0,-37.2093023255814,-1.8979833926453145,3.426368762938111,-40.63567108851951,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Trent Grunewald, Zay Howard",1.67,3.0,-1.0,1.0,1.67,-1.0,1.0,0.0,-23.952095808383234,-0.9599232061435086,3.277987600655598,-27.230083409038834,UWW,Cal Lutheran Kingsmen,True
+"Luke Paddock, Zavier Castillo, Zay Howard",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,3.290061867467725,-18.104876682282537,UWW,Cal Lutheran Kingsmen,True
+"Mikey Wildes, Trent Grunewald, Zavier Castillo",1.65,3.0,-1.0,1.0,1.65,-1.0,1.0,0.0,-24.242424242424242,-0.9603841536614646,3.27775402593701,-27.520178268361253,UWW,Cal Lutheran Kingsmen,True
+"Mikey Wildes, Trent Grunewald, Zay Howard",1.67,4.0,0.0,1.0,1.67,0.0,1.0,0.0,0.0,0.0,3.135466400627094,-3.135466400627094,UWW,Cal Lutheran Kingsmen,True
+"Mikey Wildes, Zavier Castillo, Zay Howard",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,3.290061867467725,-18.104876682282537,UWW,Cal Lutheran Kingsmen,True
+"Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson",15.41,23.0,-2.0,2.0,15.41,-2.0,2.0,0.0,-5.191434133679429,-1.4437827107020396,3.59658324591638,-8.788017379595809,UWW,Cal Lutheran Kingsmen,True
+"Rashad Rogers, Trent Grunewald, Zavier Castillo",6.66,12.0,2.0,3.0,6.66,2.0,3.0,0.0,12.012012012012011,1.7145306472353194,2.902020531795263,9.109991480216749,UWW,Cal Lutheran Kingsmen,True
+"Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",9.62,21.0,4.0,3.0,9.62,4.0,3.0,0.0,16.632016632016633,3.2245062474808543,2.640167210590004,13.991849421426629,UWW,Cal Lutheran Kingsmen,True
+"Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",0.15,3.0,2.0,1.0,0.15,2.0,1.0,0.0,533.3333333333334,1.9925280199252804,2.83506981359416,530.4982635197392,UWW,Cal Lutheran Kingsmen,True
+"Trent Grunewald, Zavier Castillo, Zay Howard",1.65,3.0,-1.0,1.0,1.65,-1.0,1.0,0.0,-24.242424242424242,-0.9603841536614646,3.27775402593701,-27.520178268361253,UWW,Cal Lutheran Kingsmen,True
+"Aidan Crawford, Cade Collins, Danny Ryan",2.5,6.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cade Collins, Dante Ventura",1.9,4.0,-3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cade Collins, Hunter Marumoto",4.6,8.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cade Collins, Jaden Young",9.200000000000001,17.0,-8.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cade Collins, Joseph Seifu",4.9,10.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cade Collins, Josh DeVore",14.0,20.0,-8.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cade Collins, Kayden Lamebull-Ingram",4.7,7.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cade Collins, Matthew Verkamp",14.9,18.0,-16.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Cody Shen",2.7,3.0,-3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Dante Ventura",0.5,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Hunter Marumoto",4.3999999999999995,9.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Jaden Young",5.8,10.0,-2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Joseph Seifu",1.5,2.0,-2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Josh DeVore",6.0,11.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Kayden Lamebull-Ingram",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Matthew Verkamp",1.4,3.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Chris Cain, Van Nellessen",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Dante Ventura",5.7,6.0,-3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Hunter Marumoto",8.200000000000001,13.0,-9.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Jaden Young",30.1,42.0,-5.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Joseph Seifu",23.2,34.0,-13.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Josh DeVore",33.0,58.0,2.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Kayden Lamebull-Ingram",14.8,30.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Matthew Verkamp",54.4,91.0,1.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Tony Angelo",6.5,10.0,7.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Cody Shen, Van Nellessen",11.0,16.0,-8.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Danny Ryan, Dante Ventura",1.0,2.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Danny Ryan, Joseph Seifu",2.5,6.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Danny Ryan, Josh DeVore",0.3,0.0,-3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Danny Ryan, Matthew Verkamp",2.1,4.0,-3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Hunter Marumoto",11.0,20.0,4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Jaden Young",13.9,19.0,-1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Joseph Seifu",6.2,16.0,8.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Josh DeVore",15.8,30.0,6.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Kayden Lamebull-Ingram",8.9,16.0,5.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Matthew Verkamp",25.8,47.0,6.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Tony Angelo",1.0,3.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Dante Ventura, Van Nellessen",13.9,18.0,-6.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Hunter Marumoto, Jaden Young",44.0,76.0,7.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Hunter Marumoto, Joseph Seifu",12.6,27.0,-1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Hunter Marumoto, Josh DeVore",43.599999999999994,74.0,4.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Hunter Marumoto, Kayden Lamebull-Ingram",3.4,2.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Hunter Marumoto, Matthew Verkamp",57.5,92.0,3.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Hunter Marumoto, Tony Angelo",1.0,0.0,0.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Hunter Marumoto, Van Nellessen",12.8,12.0,-11.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Jaden Young, Joseph Seifu",16.599999999999998,24.0,3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Jaden Young, Josh DeVore",74.8,115.0,-6.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Jaden Young, Kayden Lamebull-Ingram",6.5,6.0,-2.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Jaden Young, Matthew Verkamp",88.3,138.0,-6.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Jaden Young, Tony Angelo",13.2,17.0,-1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Jaden Young, Van Nellessen",15.6,28.0,3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Joseph Seifu, Josh DeVore",9.1,15.0,-2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Joseph Seifu, Kayden Lamebull-Ingram",15.6,23.0,-2.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Joseph Seifu, Matthew Verkamp",32.0,50.0,-4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Joseph Seifu, Van Nellessen",2.7,3.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Josh DeVore, Kayden Lamebull-Ingram",25.6,42.0,0.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Josh DeVore, Matthew Verkamp",97.5,149.0,0.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Josh DeVore, Tony Angelo",12.7,14.0,11.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Kayden Lamebull-Ingram, Matthew Verkamp",35.7,51.0,-20.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Kayden Lamebull-Ingram, Van Nellessen",6.5,4.0,-12.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Matthew Verkamp, Tony Angelo",21.7,30.0,7.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Matthew Verkamp, Van Nellessen",27.400000000000002,41.0,-15.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Aidan Crawford, Tony Angelo, Van Nellessen",9.0,16.0,-4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Chris Cain, Cody Shen",3.0,8.0,8.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Chris Cain, Danny Ryan",3.0,10.0,8.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Chris Cain, Hunter Marumoto",2.0,2.0,-2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Chris Cain, Jaden Young",3.9,10.0,4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Chris Cain, Joseph Seifu",3.7,14.0,12.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Chris Cain, Josh DeVore",3.2,4.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Chris Cain, Kayden Lamebull-Ingram",1.9000000000000001,6.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Cody Shen, Danny Ryan",1.2,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Cody Shen, Hunter Marumoto",2.2,7.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Cody Shen, Joseph Seifu",3.8,11.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Cody Shen, Josh DeVore",1.4,4.0,4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Cody Shen, Kayden Lamebull-Ingram",1.8,6.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Cody Shen, Matthew Verkamp",2.2,7.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Danny Ryan, Dante Ventura",5.3,14.0,10.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Danny Ryan, Jaden Young",3.5,8.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Danny Ryan, Joseph Seifu",7.7,26.0,18.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Danny Ryan, Josh DeVore",4.1,2.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Danny Ryan, Matthew Verkamp",8.1,16.0,4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Dante Ventura, Joseph Seifu",8.5,24.0,6.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Dante Ventura, Josh DeVore",2.3,0.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Dante Ventura, Kayden Lamebull-Ingram",4.3,10.0,-4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Dante Ventura, Matthew Verkamp",10.1,20.0,1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Hunter Marumoto, Jaden Young",6.7,10.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Hunter Marumoto, Joseph Seifu",3.6,7.0,-3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Hunter Marumoto, Josh DeVore",6.6000000000000005,10.0,4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Hunter Marumoto, Matthew Verkamp",4.9,7.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Jaden Young, Joseph Seifu",4.1,10.0,3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Jaden Young, Josh DeVore",16.9,32.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Jaden Young, Kayden Lamebull-Ingram",4.8999999999999995,15.0,11.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Jaden Young, Matthew Verkamp",13.8,24.0,-2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Joseph Seifu, Kayden Lamebull-Ingram",5.7,16.0,4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Joseph Seifu, Matthew Verkamp",12.6,29.0,5.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Josh DeVore, Kayden Lamebull-Ingram",10.0,20.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Josh DeVore, Matthew Verkamp",21.3,31.0,-7.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cade Collins, Kayden Lamebull-Ingram, Matthew Verkamp",13.8,28.0,5.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Danny Ryan",2.3,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Dante Ventura",1.1,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Jaden Young",2.4,1.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Joseph Seifu",4.3,8.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Josh DeVore",5.0,5.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Kayden Lamebull-Ingram",2.3,6.0,3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Tony Angelo",0.7,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Cody Shen, Van Nellessen",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Danny Ryan, Dante Ventura",1.5,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Danny Ryan, Deuce Kellogg",5.3,9.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Danny Ryan, Isaiah Clark",4.6,7.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Danny Ryan, Jaden Young",1.8,8.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Danny Ryan, Joseph Seifu",3.0,10.0,8.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Danny Ryan, Josh DeVore",1.7999999999999998,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Danny Ryan, Theodore Wilson",4.8999999999999995,7.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Dante Ventura, Deuce Kellogg",0.4,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Dante Ventura, Jaden Young",2.0,6.0,4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Dante Ventura, Joseph Seifu",2.9,8.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Dante Ventura, Josh DeVore",1.1,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Dante Ventura, Kayden Lamebull-Ingram",2.5,8.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Deuce Kellogg, Isaiah Clark",4.6,7.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Deuce Kellogg, Joseph Seifu",0.7,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Deuce Kellogg, Theodore Wilson",4.8999999999999995,7.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Hunter Marumoto, Isaiah Clark",0.6,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Hunter Marumoto, Jaden Young",7.0,13.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Hunter Marumoto, Josh DeVore",5.3999999999999995,10.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Hunter Marumoto, Matthew Verkamp",1.2,3.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Hunter Marumoto, Van Nellessen",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Isaiah Clark, Jaden Young",0.6,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Isaiah Clark, Josh DeVore",0.6,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Isaiah Clark, Theodore Wilson",4.6,7.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Jaden Young, Joseph Seifu",4.4,14.0,7.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Jaden Young, Josh DeVore",7.1,11.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Jaden Young, Kayden Lamebull-Ingram",2.8,6.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Jaden Young, Matthew Verkamp",1.4,3.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Jaden Young, Tony Angelo",0.7,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Jaden Young, Van Nellessen",0.6000000000000001,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Joseph Seifu, Josh DeVore",1.5,2.0,-2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Joseph Seifu, Kayden Lamebull-Ingram",4.4,12.0,7.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Joseph Seifu, Theodore Wilson",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Josh DeVore, Kayden Lamebull-Ingram",0.5,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Josh DeVore, Tony Angelo",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Kayden Lamebull-Ingram, Matthew Verkamp",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Chris Cain, Tony Angelo, Van Nellessen",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Danny Ryan, Dante Ventura",1.1,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Danny Ryan, Joseph Seifu",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Danny Ryan, Josh DeVore",1.7999999999999998,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Danny Ryan, Matthew Verkamp",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Dante Ventura, Jaden Young",4.1,4.0,-4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Dante Ventura, Joseph Seifu",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Dante Ventura, Josh DeVore",2.8000000000000003,4.0,2.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Dante Ventura, Matthew Verkamp",2.8000000000000003,6.0,3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Dante Ventura, Van Nellessen",4.1,4.0,-4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Hunter Marumoto, Jaden Young",28.5,50.0,-21.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Hunter Marumoto, Joseph Seifu",9.2,16.0,-8.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Hunter Marumoto, Josh DeVore",26.099999999999998,52.0,-18.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Hunter Marumoto, Matthew Verkamp",36.199999999999996,65.0,-23.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Hunter Marumoto, Van Nellessen",6.0,7.0,-7.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Jaden Young, Joseph Seifu",10.1,11.0,-5.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Jaden Young, Josh DeVore",44.1,77.0,-18.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Jaden Young, Kayden Lamebull-Ingram",9.1,10.0,-14.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Jaden Young, Matthew Verkamp",66.2,109.0,-28.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Jaden Young, Tony Angelo",3.1,6.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Jaden Young, Van Nellessen",18.9,26.0,-14.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Joseph Seifu, Josh DeVore",4.9,9.0,-7.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Joseph Seifu, Kayden Lamebull-Ingram",9.1,18.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Joseph Seifu, Matthew Verkamp",22.599999999999998,34.0,-6.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Josh DeVore, Kayden Lamebull-Ingram",10.2,19.0,-8.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Josh DeVore, Matthew Verkamp",56.4,106.0,-5.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Josh DeVore, Tony Angelo",6.3,12.0,14.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Kayden Lamebull-Ingram, Matthew Verkamp",23.4,40.0,-16.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Kayden Lamebull-Ingram, Van Nellessen",6.4,9.0,-7.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Matthew Verkamp, Tony Angelo",8.9,16.0,9.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Matthew Verkamp, Van Nellessen",19.4,30.0,-15.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Cody Shen, Tony Angelo, Van Nellessen",3.3000000000000003,4.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Dante Ventura, Deuce Kellogg",0.4,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Dante Ventura, Joseph Seifu",4.3999999999999995,16.0,14.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Dante Ventura, Josh DeVore",2.7,0.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Dante Ventura, Matthew Verkamp",4.8999999999999995,12.0,5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Deuce Kellogg, Isaiah Clark",7.3,11.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Deuce Kellogg, Joseph Seifu",1.8,6.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Deuce Kellogg, Theodore Wilson",7.6,11.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Deuce Kellogg, Van Nellessen",1.6,0.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Isaiah Clark, Joseph Seifu",1.1,4.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Isaiah Clark, Theodore Wilson",7.3,11.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Isaiah Clark, Van Nellessen",1.6,0.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Jaden Young, Joseph Seifu",2.4,8.0,6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Jaden Young, Josh DeVore",1.1,0.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Jaden Young, Matthew Verkamp",1.7000000000000002,0.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Joseph Seifu, Matthew Verkamp",5.2,16.0,10.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Joseph Seifu, Theodore Wilson",1.4000000000000001,4.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Josh DeVore, Matthew Verkamp",3.2,0.0,-9.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Danny Ryan, Theodore Wilson, Van Nellessen",1.6,0.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Deuce Kellogg, Joseph Seifu",0.4,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Hunter Marumoto, Jaden Young",4.800000000000001,7.0,2.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Hunter Marumoto, Joseph Seifu",5.1,15.0,11.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Hunter Marumoto, Josh DeVore",0.6,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Hunter Marumoto, Matthew Verkamp",13.6,27.0,8.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Hunter Marumoto, Van Nellessen",9.0,10.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Jaden Young, Joseph Seifu",13.8,27.0,4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Jaden Young, Josh DeVore",5.9,10.0,-3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Jaden Young, Kayden Lamebull-Ingram",10.3,19.0,-3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Jaden Young, Matthew Verkamp",15.4,30.0,-2.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Jaden Young, Tony Angelo",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Jaden Young, Van Nellessen",6.6,10.0,0.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Joseph Seifu, Kayden Lamebull-Ingram",13.4,27.0,-3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Joseph Seifu, Matthew Verkamp",18.5,45.0,10.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Joseph Seifu, Van Nellessen",0.7,3.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Josh DeVore, Kayden Lamebull-Ingram",7.2,13.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Josh DeVore, Matthew Verkamp",16.7,26.0,-2.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Josh DeVore, Tony Angelo",1.0,3.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Kayden Lamebull-Ingram, Matthew Verkamp",15.2,27.0,-8.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Matthew Verkamp, Tony Angelo",1.0,3.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Dante Ventura, Matthew Verkamp, Van Nellessen",9.200000000000001,15.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Deuce Kellogg, Isaiah Clark, Joseph Seifu",3.0,8.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Deuce Kellogg, Isaiah Clark, Theodore Wilson",9.2,15.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Deuce Kellogg, Isaiah Clark, Van Nellessen",3.5,4.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Deuce Kellogg, Joseph Seifu, Theodore Wilson",3.3,8.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Deuce Kellogg, Joseph Seifu, Van Nellessen",1.9,4.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Deuce Kellogg, Theodore Wilson, Van Nellessen",3.5,4.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Isaiah Clark, Jaden Young",0.6,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Isaiah Clark, Josh DeVore",0.6,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Jaden Young, Joseph Seifu",8.1,15.0,2.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Jaden Young, Josh DeVore",69.69999999999999,117.0,-12.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Jaden Young, Kayden Lamebull-Ingram",3.6,0.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Jaden Young, Matthew Verkamp",76.19999999999999,124.0,-17.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Jaden Young, Tony Angelo",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Jaden Young, Van Nellessen",7.5,7.0,-8.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Joseph Seifu, Josh DeVore",2.5,5.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Joseph Seifu, Matthew Verkamp",15.0,32.0,10.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Josh DeVore, Kayden Lamebull-Ingram",3.6,0.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Josh DeVore, Matthew Verkamp",66.1,107.0,-13.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Josh DeVore, Tony Angelo",3.8,5.0,-1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Kayden Lamebull-Ingram, Matthew Verkamp",7.0,2.0,-10.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Kayden Lamebull-Ingram, Van Nellessen",3.4,2.0,-5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Matthew Verkamp, Tony Angelo",3.8,5.0,-1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Hunter Marumoto, Matthew Verkamp, Van Nellessen",17.3,19.0,-17.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Isaiah Clark, Jaden Young, Josh DeVore",0.6,2.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Isaiah Clark, Joseph Seifu, Theodore Wilson",3.0,8.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Isaiah Clark, Joseph Seifu, Van Nellessen",1.9,4.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Isaiah Clark, Theodore Wilson, Van Nellessen",3.5,4.0,-4.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Joseph Seifu, Josh DeVore",2.6,5.0,3.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Joseph Seifu, Kayden Lamebull-Ingram",12.200000000000001,20.0,-1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Joseph Seifu, Matthew Verkamp",22.5,34.0,-3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Joseph Seifu, Van Nellessen",0.7,3.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Josh DeVore, Kayden Lamebull-Ingram",16.2,25.0,-3.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Josh DeVore, Matthew Verkamp",116.89999999999999,189.0,-30.0,4.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Josh DeVore, Tony Angelo",22.1,34.0,-1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Kayden Lamebull-Ingram, Matthew Verkamp",25.0,37.0,-20.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Kayden Lamebull-Ingram, Tony Angelo",0.7,2.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Kayden Lamebull-Ingram, Van Nellessen",5.3,7.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Matthew Verkamp, Tony Angelo",27.5,46.0,0.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Matthew Verkamp, Van Nellessen",21.8,39.0,-5.0,3.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Jaden Young, Tony Angelo, Van Nellessen",6.1000000000000005,12.0,1.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Joseph Seifu, Josh DeVore, Kayden Lamebull-Ingram",5.1,8.0,5.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Joseph Seifu, Josh DeVore, Matthew Verkamp",4.3,7.0,2.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Joseph Seifu, Kayden Lamebull-Ingram, Matthew Verkamp",21.6,35.0,-12.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Joseph Seifu, Kayden Lamebull-Ingram, Van Nellessen",2.0,0.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Joseph Seifu, Matthew Verkamp, Van Nellessen",2.0,0.0,-6.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Joseph Seifu, Theodore Wilson, Van Nellessen",1.9,4.0,1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Josh DeVore, Kayden Lamebull-Ingram, Matthew Verkamp",34.9,55.0,-9.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Josh DeVore, Kayden Lamebull-Ingram, Tony Angelo",0.7,2.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Josh DeVore, Matthew Verkamp, Tony Angelo",27.0,43.0,12.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Kayden Lamebull-Ingram, Matthew Verkamp, Tony Angelo",0.7,2.0,-1.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Kayden Lamebull-Ingram, Matthew Verkamp, Van Nellessen",11.8,11.0,-18.0,1.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False
+"Matthew Verkamp, Tony Angelo, Van Nellessen",9.0,16.0,-4.0,2.0,,,,,,,,,Opponent,Cal Lutheran Kingsmen,False

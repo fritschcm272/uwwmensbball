@@ -69,7 +69,7 @@ Wisconsin-(Oshkosh) Titans,H2,791.0,UW-Whitewater,Joey LaChapell,Make 3 Pts,,Bal
 Wisconsin-(Oshkosh) Titans,H2,775.0,UW-Whitewater,Luke Bara,Miss 2 Pts,,Ball Screen,Offense,2026-01-03,0,Ball Screen,bs:press(rj)(switch),,,Half court
 Wisconsin-(Oshkosh) Titans,H2,764.0,UW-Whitewater,Brandon Beck,Turnover,,5 Out Motion,Offense,2026-01-03,0,Motion,5out(bs):m2m(tl),Ball Screen,,Half court
 Wisconsin-(Oshkosh) Titans,H2,713.0,UW-Whitewater,Jonah Rindfleisch,Foul,,5 Out,Offense,2026-01-03,1.75,5 Out,5out:m2m,,,Half court
-Wisconsin-(Oshkosh) Titans,H2,645.0,UW-Whitewater,Brock Marino,Foul,,5 Out Motion,Offense,2026-01-03,1.07,Motion,5out(ds):press(rj)(switch),Down Screen,,Half court
+Wisconsin-(Oshkosh) Titans,H2,645.0,UW-Whitewater,Brock Marino,Foul,,5 Out Motion,Offense,2026-01-03,1.09,Motion,5out(ds):press(rj)(switch),Down Screen,,Half court
 Wisconsin-(Oshkosh) Titans,H2,628.0,UW-Whitewater,Carter Thomas,Turnover,,Ball Screen,Offense,2026-01-03,0,Ball Screen,bs:switch(stay),,,Half court
 Wisconsin-(Oshkosh) Titans,H2,566.0,UW-Whitewater,Jake Quast,Miss 2 Pts,,Ball Screen,Offense,2026-01-03,0,Ball Screen,bs:press(rj)(switch),,,Half court
 Wisconsin-(Oshkosh) Titans,H2,552.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,BLOB,Offense,2026-01-03,0,BLOB,blob:m2m,,,BLOB
@@ -104,7 +104,7 @@ Eureka Red Devils,H1,408.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,BLOB Line Moti
 Eureka Red Devils,H1,,UW-Whitewater,Micah Bruer,No Violation,,BLOB,Offense,2025-11-15,,BLOB,UWW M2M: BLOB,,,BLOB
 Eureka Red Devils,H1,359.0,UW-Whitewater,Andrew Coker,Miss 2 Pts,,SLOB,Offense,2025-11-15,0,SLOB,UWW M2M: SLOB,,,SLOB
 Eureka Red Devils,H1,356.0,UW-Whitewater,Jaxson Provost,Miss 3 Pts,,BLOB,Offense,2025-11-15,0,BLOB,UWW M2M: BLOB,,,BLOB
-Eureka Red Devils,H1,286.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-15,1.07,Panther,PANTHER: M2M PRESS,,,Half court
+Eureka Red Devils,H1,286.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-15,1.09,Panther,PANTHER: M2M PRESS,,,Half court
 Eureka Red Devils,H1,237.0,UW-Whitewater,Luke Bara,Make 3 Pts,,Flow,Offense,2025-11-15,3,Flow,FLOW: M2M D,,,Half court
 Eureka Red Devils,H1,178.0,UW-Whitewater,Luke Bara,Make 2 Pts,,Cheetah,Offense,2025-11-15,2,Cheetah,OVER CHEETAH: M2M,,,Half court
 Eureka Red Devils,H1,137.0,UW-Whitewater,Luke Bara,Make 3 Pts,,Flow,Offense,2025-11-15,3,Flow,FLOW: M2M D,,,Half court
@@ -154,7 +154,7 @@ Ripon Redhawks,H1,513.0,UW-Whitewater,Kolby Williams,Miss 2 Pts,,BLOB,Offense,20
 Ripon Redhawks,H1,476.0,UW-Whitewater,Collin Madson,Make 2 Pts,,BLOB Line Curl,Offense,2025-11-07,2,BLOB,BLOB-LINE- CURL- M2M,Curl,,BLOB
 Ripon Redhawks,H1,447.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Snap,Offense,2025-11-07,0,Snap,SNAP- M2M D,,,Half court
 Ripon Redhawks,H1,413.0,UW-Whitewater,Collin Madson,Make 2 Pts,,P4,Offense,2025-11-07,2,P4,P4: M2M D,,,Half court
-Ripon Redhawks,H1,370.0,UW-Whitewater,Brock Marino,Foul,,BLOB Bot,Offense,2025-11-07,1.07,BLOB,BLOB-LINE- BOT: M2M D,,,BLOB
+Ripon Redhawks,H1,370.0,UW-Whitewater,Brock Marino,Foul,,BLOB Bot,Offense,2025-11-07,1.09,BLOB,BLOB-LINE- BOT: M2M D,,,BLOB
 Ripon Redhawks,H1,361.0,UW-Whitewater,Collin Madson,Make 3 Pts,,BLOB Line Curl,Offense,2025-11-07,3,BLOB,BLOB-LINE-CURL- M2M,Curl,,BLOB
 Ripon Redhawks,H1,231.0,UW-Whitewater,Isaac Verges,Turnover,,5 Out DHO,Offense,2025-11-07,0,5 Out,5 OUT- DHO- PASS-FLAIR- RS BS: M2M D SOFT HEDGE,DHO | Pass | Flare | Ball Screen,Right Side,Half court
 Ripon Redhawks,H1,191.0,UW-Whitewater,Richie Warren,Miss 2 Pts,,Twins,Offense,2025-11-07,0,Twins,TWINS- BS RS: M2M D- SWITCH,Ball Screen,Right Side,Half court
@@ -171,7 +171,7 @@ Ripon Redhawks,H2,1079.0,UW-Whitewater,CJ Brown,Make 3 Pts,,SLOB,Offense,2025-11
 Ripon Redhawks,H2,,UW-Whitewater,Brock Marino,Non Shooting Foul,,Panther,Offense,2025-11-07,,Panther,PANTHER : M2M D,,,Half court
 Ripon Redhawks,H2,1053.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,BLOB Line Curl,Offense,2025-11-07,0,BLOB,BLOB-LINE-CURL: M2M D,,,BLOB
 Ripon Redhawks,H2,1022.0,UW-Whitewater,Michael Asman,Foul,,BLOB,Offense,2025-11-07,2.0,BLOB,UWW M2M- BLOB,,,BLOB
-Ripon Redhawks,H2,965.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-07,1.07,Panther,PANTHER: M2M D,,,Half court
+Ripon Redhawks,H2,965.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-07,1.09,Panther,PANTHER: M2M D,,,Half court
 Ripon Redhawks,H2,897.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,BLOB,Offense,2025-11-07,0,BLOB,UWW M2M BLOB,,,BLOB
 Ripon Redhawks,H2,812.0,UW-Whitewater,Jake Quast,Make 3 Pts,,SLOB,Offense,2025-11-07,3,SLOB,SLOB: M2M D,,,SLOB
 Ripon Redhawks,H2,714.0,UW-Whitewater,CJ Brown,Turnover,,SLOB,Offense,2025-11-07,0,SLOB,SLOB: UWW M2MD,,,SLOB
@@ -214,7 +214,7 @@ St. Thomas (TX) Celts,H1,546.0,UW-Whitewater,Collin Madson,Foul,,Twins,Offense,2
 St. Thomas (TX) Celts,H1,512.0,UW-Whitewater,Joey Berezowitz,Turnover,,Flow,Offense,2025-11-14,0,Flow,FLow- M2M Press,,,Half court
 St. Thomas (TX) Celts,H1,449.0,UW-Whitewater,Angel Johnson,0 Pts,,ATO (unspecified),Offense,2025-11-14,0,ATO,UWW M2M: ATO,,,ATO
 St. Thomas (TX) Celts,H1,422.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,5 Out,Offense,2025-11-14,0,5 Out,5 Out- M2M,,,Half court
-St. Thomas (TX) Celts,H1,398.0,UW-Whitewater,Brock Marino,Foul,,Flow,Offense,2025-11-14,1.07,Flow,Flow: M2M Press,,,Transition
+St. Thomas (TX) Celts,H1,398.0,UW-Whitewater,Brock Marino,Foul,,Flow,Offense,2025-11-14,1.09,Flow,Flow: M2M Press,,,Transition
 St. Thomas (TX) Celts,H1,354.0,UW-Whitewater,Charles Gitonga,Miss 2 Pts,,BLOB,Offense,2025-11-14,0,BLOB,UWW M2M-BLOB,,,BLOB
 St. Thomas (TX) Celts,H1,336.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,Flow: M2M Press,,,Half court
 St. Thomas (TX) Celts,H1,307.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,Flow: M2M PRESS,,,Half court
@@ -252,7 +252,7 @@ St. Thomas (TX) Celts,H2,295.0,UW-Whitewater,Collin Madson,Foul,,Flow,Offense,20
 St. Thomas (TX) Celts,H2,272.0,UW-Whitewater,Jr Lukenbill,Foul,,Flow,Offense,2025-11-14,1.11,Flow,FLOW:M2M PRESS,,,Half court
 St. Thomas (TX) Celts,H2,247.0,UW-Whitewater,Richie Warren,Miss 2 Pts,,5 Out,Offense,2025-11-14,0,5 Out,5 OUT: M2M,,,Half court
 St. Thomas (TX) Celts,H2,197.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Flow,Offense,2025-11-14,2,Flow,FLOW: M2M PRESS- SWITCH,,,Half court
-St. Thomas (TX) Celts,H2,132.0,UW-Whitewater,Kelton Mcewen,Foul,,Flow,Offense,2025-11-14,1.42,Flow,FLOW:M2M PRESS,,,Half court
+St. Thomas (TX) Celts,H2,132.0,UW-Whitewater,Kelton Mcewen,Foul,,Flow,Offense,2025-11-14,1.45,Flow,FLOW:M2M PRESS,,,Half court
 St. Thomas (TX) Celts,H2,115.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Flow,Offense,2025-11-14,2,Flow,FLOW: M2M PRESS- SWITCH,,,Half court
 St. Thomas (TX) Celts,H2,72.0,UW-Whitewater,Collin Madson,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,FLOW: M2M PRESS- ICE,,,Half court
 St. Thomas (TX) Celts,H2,19.0,UW-Whitewater,Luke Bara,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,FLOW: M2M,,,Transition
@@ -327,7 +327,7 @@ Ripon Red Hawks,H1,707.0,UW-Whitewater,Christian Wilson,Miss 3 Pts,,Ripon Motion
 Ripon Red Hawks,H1,678.0,UW-Whitewater,Landon Lee,Miss 3 Pts,,stagger,Offense,2026-11-14,0,stagger,[app] stagger: Man-to-Man,,,Half court
 Ripon Red Hawks,H1,661.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,stagger,Offense,2026-11-14,0,stagger,[app] stagger: Man-to-Man,,,Half court
 Ripon Red Hawks,H1,626.0,UW-Whitewater,Christian Wilson,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,606.0,UW-Whitewater,Darius Chestnut,Foul,,Twins Left,Offense,2026-11-14,1.43,Twins Left,[app] Twins Left: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,606.0,UW-Whitewater,Darius Chestnut,Foul,,Twins Left,Offense,2026-11-14,1.39,Twins Left,[app] Twins Left: Man-to-Man,,,Half court
 Ripon Red Hawks,H1,546.0,UW-Whitewater,Christian Wilson,Miss 2 Pts,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
 Ripon Red Hawks,H1,493.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,5 Out Motion,Offense,2026-11-14,2,Motion,[app] 5 Out Motion: Man-to-Man,Rhino,,Half court
 Ripon Red Hawks,H1,493.0,UW-Whitewater,Sam Leoni,No Violation,,Stagger,Offense,2026-11-14,,Stagger,[app] Stagger: Man-to-Man,,,Half court
@@ -419,7 +419,7 @@ Elmhurst Bluejays,H1,938.0,UW-Whitewater,Chris Ketchum,Foul,,BLOB Motion,Offense
 Elmhurst Bluejays,H1,900.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
 Elmhurst Bluejays,H1,900.0,UW-Whitewater,Dominic Trelenberg,Foul,,5 Out Motion,Offense,2026-11-18,2,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
 Elmhurst Bluejays,H1,865.0,UW-Whitewater,Collin Madson,Turnover,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
-Elmhurst Bluejays,H1,820.0,UW-Whitewater,Darius Chestnut,Foul,,SLOB Motion,Offense,2026-11-18,1.43,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Elmhurst Bluejays,H1,820.0,UW-Whitewater,Darius Chestnut,Foul,,SLOB Motion,Offense,2026-11-18,1.39,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
 Elmhurst Bluejays,H1,774.0,UW-Whitewater,EJ Marshall,Make 2 Pts,,set,Offense,2026-11-18,2,set,[app] set: Man-to-Man,,,Half court
 Elmhurst Bluejays,,,UW-Whitewater,Collin Madson,No Violation,,Zona,Offense,2026-11-18,,Zona,[app] Zona: Man-to-Man,,,Half court
 Elmhurst Bluejays,H1,760.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Flare,,SLOB
@@ -638,7 +638,7 @@ Hope Flying Dutchmen,H1,620.0,UW-Whitewater,Brendan Cargill,Miss 3 Pts,,STS,Offe
 Hope Flying Dutchmen,H1,599.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,Gold,Offense,2026-11-24,0,Gold,[app] Gold: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,584.0,UW-Whitewater,Isaiah Robinson,Turnover,,Motion-DS,Offense,2026-11-24,0,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man (Switch),Ball Screen,,Half court
 Hope Flying Dutchmen,H1,568.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion-ds-rhino,Offense,2026-11-24,2,Motion-ds-rhino,[app] 5 Out Motion-ds-rhino: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,680.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,BLOB Motion,Offense,2026-11-24,3,BLOB,[app] BLOB Motion,Ball Screen,,BLOB
+Hope Flying Dutchmen,H1,586.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,BLOB Motion,Offense,2026-11-24,3,BLOB,[app] BLOB Motion,Ball Screen,,BLOB
 Hope Flying Dutchmen,H1,466.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,BLOB Diamond,Offense,2026-11-24,0,BLOB,[app] BLOB Diamond Diamond: Man-to-Man,,,BLOB
 Hope Flying Dutchmen,H1,404.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,Pistol,Offense,2026-11-24,0,Pistol,[app] 5 Out Pistol: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,386.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,#4,Offense,2026-11-24,0,#4,[app] Horns #4: Man-to-Man,Ball Screen,,Half court
@@ -651,13 +651,13 @@ Hope Flying Dutchmen,H1,261.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,Gold-Flip I
 Hope Flying Dutchmen,H1,191.0,UW-Whitewater,Orion Yant,Miss 2 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,191.0,UW-Whitewater,Kelton Mcewen,Foul,,Motion,Offense,2026-11-24,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,H1,163.0,UW-Whitewater,Orion Yant,Foul,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,334.0,UW-Whitewater,Kelton Mcewen,Turnover,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,287.0,UW-Whitewater,Kelton Mcewen,Turnover,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,114.0,UW-Whitewater,Tyshawn Teague-Johnson,No Violation,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,102.0,UW-Whitewater,Brock Marino,1 Pts,,SLOB Motion,Offense,2026-11-24,3,SLOB,[app] SLOB Motion,Ball Screen,,SLOB
 Hope Flying Dutchmen,H1,73.0,UW-Whitewater,Tucker Walther,Miss 3 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,39.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Motion-DS,Offense,2026-11-24,3,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,1.0,UW-Whitewater,Brady Miller,Turnover,,#3,Offense,2026-11-24,0,#3,[app] Horns #3: Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,H1,243.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,Down Screen,,Half court
+Hope Flying Dutchmen,H1,232.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,Down Screen,,Half court
 Hope Flying Dutchmen,H2,1143.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,1084.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Twins Left Keep,Offense,2026-11-24,0,Twins Left Keep,[app] 5 Out Twins Left Keep: Man-to-Man,DHO,,Half court
 Hope Flying Dutchmen,H2,1039.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
@@ -673,7 +673,7 @@ Hope Flying Dutchmen,H2,839.0,UW-Whitewater,Darius Chestnut,Make 2 Pts,,Motion-C
 Hope Flying Dutchmen,H2,828.0,UW-Whitewater,Tucker Walther,Make 2 Pts,,Post Iso,Offense,2026-11-24,2,Post Iso,[app] 41 Post Iso: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,812.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Pistol,Offense,2026-11-24,0,Pistol,[app] 5 Out Pistol: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,H2,791.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Motion-DS,Offense,2026-11-24,2,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,1129.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,41 Motion,Offense,2026-11-24,2,Motion,[app] 41 Motion: Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H2,839.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,41 Motion,Offense,2026-11-24,2,Motion,[app] 41 Motion: Man-to-Man,DHO,,Half court
 Hope Flying Dutchmen,H2,772.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,ISO,Offense,2026-11-24,0,ISO,[app] ISO ISO,Isolation,,Half court
 Hope Flying Dutchmen,H2,768.0,UW-Whitewater,Brady Miller,Turnover,,Set,Offense,2026-11-24,0,Set,[app] I form Set: Man-to-Man,Down Screen,,Half court
 Hope Flying Dutchmen,H2,751.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Hawk,Offense,2026-11-24,0,Hawk,[app] 5 Out Hawk: Man-to-Man,,,Half court
@@ -684,7 +684,7 @@ Hope Flying Dutchmen,H2,640.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,Cheetah,
 Hope Flying Dutchmen,H2,570.0,UW-Whitewater,Orion Yant,Turnover,,Stagger,Offense,2026-11-24,0,Stagger,[app] 41 Stagger: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,570.0,UW-Whitewater,Jr Lukenbill,Make 2 Pts,,Gold-Flip it,Offense,2026-11-24,2,Gold-Flip it,[app] 5 Out Gold-Flip it: Token Press - Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,569.0,UW-Whitewater,Carter Bishop,Miss 3 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,819.0,UW-Whitewater,Brady Miller,Foul,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,972.0,UW-Whitewater,Brady Miller,Foul,,41 Motion,Offense,2026-11-24,1.33,Motion,[app] 41 Motion: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,499.0,UW-Whitewater,Darius Chestnut,Turnover,,Motion,Offense,2026-11-24,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,H2,460.0,UW-Whitewater,Isaiah Robinson,No Violation,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,415.0,UW-Whitewater,Brady Miller,Miss 3 Pts,,BLOB Motion,Offense,2026-11-24,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
@@ -695,16 +695,16 @@ Hope Flying Dutchmen,H2,332.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,Pitch Serie
 Hope Flying Dutchmen,H2,270.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,BACK DOOR,Offense,2026-11-24,2,BACK DOOR,[app] 41 BACK DOOR: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,241.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Motion-ds-cobra,Offense,2026-11-24,0,Motion-ds-cobra,[app] 5 Out Motion-ds-cobra: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,206.0,UW-Whitewater,Sean Wesolek,Miss 2 Pts,,post Iso,Offense,2026-11-24,0,post Iso,[app] 41 post Iso: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,516.0,UW-Whitewater,Collin Madson,Turnover,,Motion-Zoom,Offense,2026-11-24,0,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H2,674.0,UW-Whitewater,Collin Madson,Turnover,,Motion-Zoom,Offense,2026-11-24,0,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,DHO,,Half court
 Hope Flying Dutchmen,H2,150.0,UW-Whitewater,Avery Sanchez,Make 3 Pts,,41 Motion,Offense,2026-11-24,3,Motion,[app] 41 Motion: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,146.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Motion-ds-rhino,Offense,2026-11-24,0,Motion-ds-rhino,[app] 5 Out Motion-ds-rhino: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,H2,118.0,UW-Whitewater,Avery Sanchez,Miss 3 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,64.0,UW-Whitewater,Carter Bishop,Miss 2 Pts,,rescreen,Offense,2026-11-24,0,rescreen,[app] I form rescreen: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,H2,40.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Gold,Offense,2026-11-24,2,Gold,[app] 5 Out Gold: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,480.0,UW-Whitewater,Carter Bishop,No Violation,,41 Motion,Offense,2026-11-24,,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,466.0,UW-Whitewater,Brady Miller,Miss 3 Pts,,SLOB Motion,Offense,2026-11-24,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Hope Flying Dutchmen,H2,449.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Twins Left-Pitch,Offense,2026-11-24,0,Twins Left-Pitch,[app] 5 Out Twins Left-Pitch: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,429.0,UW-Whitewater,Orion Yant,Non Shooting Foul,,Pinch Motion,Offense,2026-11-24,0,Motion,[app] Pinch Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,617.0,UW-Whitewater,Carter Bishop,No Violation,,41 Motion,Offense,2026-11-24,,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,601.0,UW-Whitewater,Brady Miller,Miss 3 Pts,,SLOB Motion,Offense,2026-11-24,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Hope Flying Dutchmen,H2,601.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Twins Left-Pitch,Offense,2026-11-24,0,Twins Left-Pitch,[app] 5 Out Twins Left-Pitch: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,583.0,UW-Whitewater,Orion Yant,Non Shooting Foul,,Pinch Motion,Offense,2026-11-24,0,Motion,[app] Pinch Motion: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,0.0,UW-Whitewater,Brady Miller,Turnover,,BLOB Motion,Offense,2026-11-24,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
 Hope Flying Dutchmen,OT,272.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zona,Offense,2026-11-24,2,Zona,[app] Horns Zona: Man-to-Man,,,Half court
 Hope Flying Dutchmen,OT,237.0,UW-Whitewater,Brendan Cargill,Turnover,,Bs Cont,Offense,2026-11-24,0,Bs Cont,[app] Horns Bs Cont: Token Press - Man-to-Man,DHO,,Half court
@@ -721,12 +721,12 @@ Hope Flying Dutchmen,OT,13.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Stagger,O
 Hope Flying Dutchmen,OT,13.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,pistol,Offense,2026-11-24,0,pistol,[app] 5 Out pistol: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,OT,13.0,UW-Whitewater,Brady Miller,Turnover,,Set,Offense,2026-11-24,0,Set,[app] 41 Set: Man-to-Man,,,Half court
 Hope Flying Dutchmen,OT,2.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Hawkeye,Offense,2026-11-24,0,Hawkeye,[app] 5 Out Hawkeye: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,72.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Motion,Offense,2026-11-24,3,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,72.0,UW-Whitewater,Isaiah Robinson,Kicked Ball,,Motion-ds-cobra,Offense,2026-11-24,0,Motion-ds-cobra,[app] 5 Out Motion-ds-cobra: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,48.0,UW-Whitewater,Brendan Cargill,Miss 3 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] EOG Motion: Man-to-Man,DHO,,EOG
+Hope Flying Dutchmen,H2,379.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,367.0,UW-Whitewater,Isaiah Robinson,Kicked Ball,,Motion-ds-cobra,Offense,2026-11-24,0,Motion-ds-cobra,[app] 5 Out Motion-ds-cobra: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,332.0,UW-Whitewater,Brendan Cargill,Miss 3 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] EOG Motion: Man-to-Man,DHO,,EOG
 Olivet Comets,H1,1114.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Flare,,Half court
 Olivet Comets,H1,1034.0,UW-Whitewater,Sean Shenker,Make 2 Pts,,Motion,Offense,2026-12-05,2,Motion,[app] Motion: Man-to-Man (Flat Hedge),Ball Screen,,Half court
-Olivet Comets,H1,954.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,Flare,,Half court
+Olivet Comets,H1,884.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,Flare,,Half court
 Olivet Comets,H1,889.0,UW-Whitewater,Sam Howard,No Violation,,Stack,Offense,2026-12-05,0,Stack,[app] Stack,,,Half court
 Olivet Comets,H1,863.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,Motion,Offense,2026-12-05,2,Motion,[app] Motion,Down Screen,,Half court
 Olivet Comets,H1,794.0,UW-Whitewater,Alex Genuise,Miss 3 Pts,,Chin Motion,Offense,2026-12-05,0,Motion,[app] Chin Motion: Man-to-Man,Ball Screen,,Half court
@@ -756,7 +756,7 @@ Olivet Comets,H2,669.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Motion,Offense,2026-
 Olivet Comets,H2,629.0,UW-Whitewater,Mike Okello,Miss 2 Pts,,Stagger,Offense,2026-12-05,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
 Olivet Comets,H2,598.0,UW-Whitewater,Porter Kretschman,Non Shooting Foul,,Fist,Offense,2026-12-05,0,Fist,[app] Fist: Man-to-Man,,,Half court
 Olivet Comets,H2,530.0,UW-Whitewater,Nathan Richardson,Turnover,,Chin,Offense,2026-12-05,0,Chin,[app] Chin Chin: Man-to-Man,,,Half court
-Olivet Comets,H2,833.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Token Press - Man-to-Man,DHO,,Half court
+Olivet Comets,H2,541.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Token Press - Man-to-Man,DHO,,Half court
 Olivet Comets,H2,384.0,UW-Whitewater,Conner Schipper,Turnover,,Post ISO,Offense,2026-12-05,0,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
 Olivet Comets,H2,293.0,UW-Whitewater,Alex Genuise,Make 3 Pts,,Pin,Offense,2026-12-05,3,Pin,[app] 32 Pin: Man-to-Man,,,ATO
 Olivet Comets,H2,218.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,DHO,,Half court
@@ -765,8 +765,8 @@ Olivet Comets,H2,160.0,UW-Whitewater,Alex Genuise,Miss 3 Pts,,Fist,Offense,2026-
 Olivet Comets,H2,117.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Down Screen,,Half court
 Olivet Comets,H2,86.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Post ISO,Offense,2026-12-05,0,Post ISO,[app] Post ISO: Man-to-Man,,,ATO
 Olivet Comets,H2,5.0,UW-Whitewater,Levi Stambaugh,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Olivet Comets,H2,151.0,UW-Whitewater,Conner Schipper,Make 2 Pts,,Post ISO,Offense,2026-12-05,2,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
-Olivet Comets,H2,107.0,UW-Whitewater,Conner Schipper,Miss 3 Pts,,Motion,Offense,2026-12-05,3,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
+Olivet Comets,,,UW-Whitewater,Conner Schipper,Make 2 Pts,,Post ISO,Offense,2026-12-05,2,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
+Olivet Comets,,,UW-Whitewater,Conner Schipper,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
 Gustavus Adolphus Golden Gusties,H1,1181.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
 Gustavus Adolphus Golden Gusties,H1,1162.0,UW-Whitewater,Andrew Quam,Miss 3 Pts,,Over-Split,Offense,2026-11-28,0,Over-Split,[app] Spread Over-Split: Man-to-Man,,,Half court
 Gustavus Adolphus Golden Gusties,H1,1130.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man (Switch),,,Half court

@@ -1,32 +1,30 @@
 opponent,side,player,fga,rim_att,rim_share,rim_fg,other2_att,other2_share,other2_fg,three_att,three_share,three_fg
-Alma Scots,Opponent,Adam Dugener,99,27,27,59.3,15,15,46.7,57,58,49.1
-Alma Scots,Opponent,Carlos Williams,2,1,50,0.0,0,0,,1,50,0.0
-Alma Scots,Opponent,Dalton Dudas,34,26,76,53.8,8,24,37.5,0,0,
-Alma Scots,Opponent,Derian Williams,29,8,28,50.0,9,31,22.2,12,41,8.3
-Alma Scots,Opponent,Donovan Collins,52,4,8,75.0,6,12,50.0,42,81,35.7
-Alma Scots,Opponent,Elijah Sykes,45,11,24,45.5,8,18,62.5,26,58,23.1
-Alma Scots,Opponent,Geo Cannon,7,4,57,50.0,1,14,100.0,2,29,0.0
-Alma Scots,Opponent,Jaxon Jurmu,9,2,22,0.0,3,33,33.3,4,44,25.0
-Alma Scots,Opponent,Jayden Hanson,1,0,0,,0,0,,1,100,0.0
-Alma Scots,Opponent,Jody Jackson,3,0,0,,0,0,,3,100,66.7
-Alma Scots,Opponent,Joshua Oziwele,2,2,100,50.0,0,0,,0,0,
-Alma Scots,Opponent,Joss Bradley,77,37,48,59.5,19,25,42.1,21,27,28.6
-Alma Scots,Opponent,Korbin Heitzman,1,1,100,0.0,0,0,,0,0,
-Alma Scots,Opponent,Liam Adams,1,0,0,,1,100,100.0,0,0,
-Alma Scots,Opponent,Logan St. Martin,17,13,76,46.2,3,18,33.3,1,6,0.0
-Alma Scots,Opponent,Luciano Guerrazzi,84,42,50,57.1,39,46,48.7,3,4,33.3
-Alma Scots,Opponent,Preston Malpass,18,7,39,28.6,6,33,16.7,5,28,20.0
-Alma Scots,Opponent,Raine Rodich,34,21,62,71.4,11,32,54.5,2,6,0.0
-Alma Scots,Opponent,Ryan Mossburg,1,0,0,,0,0,,1,100,100.0
-Alma Scots,UWW,Brock Marino,10,6,60,33.3,3,30,0.0,1,10,0.0
-Alma Scots,UWW,Collin Madson,84,40,48,62.5,17,20,29.4,27,32,25.9
-Alma Scots,UWW,Darius Chestnut,15,5,33,60.0,4,27,50.0,6,40,16.7
-Alma Scots,UWW,Isaiah Robinson,30,11,37,54.5,4,13,0.0,15,50,33.3
-Alma Scots,UWW,JR Lukenbill,21,7,33,42.9,4,19,75.0,10,48,30.0
-Alma Scots,UWW,Kelton McEwen,57,5,9,60.0,15,26,66.7,37,65,40.5
-Alma Scots,UWW,Luke Paddock,1,0,0,,0,0,,1,100,0.0
-Alma Scots,UWW,Rashad Rogers,32,18,56,50.0,8,25,50.0,6,19,16.7
-Alma Scots,UWW,Taveon Vann,1,1,100,100.0,0,0,,0,0,
-Alma Scots,UWW,Trent Grunewald,14,3,21,0.0,1,7,0.0,10,71,50.0
-Alma Scots,UWW,Tyshawn Teague-Johnson,53,20,38,50.0,16,30,12.5,17,32,23.5
-Alma Scots,UWW,Zavier Castillo,3,2,67,100.0,1,33,0.0,0,0,
+Cal Lutheran Kingsmen,Opponent,Aidan Crawford,61,24,39,58.3,15,25,60.0,22,36,31.8
+Cal Lutheran Kingsmen,Opponent,Cade Collins,12,3,25,100.0,1,8,0.0,8,67,50.0
+Cal Lutheran Kingsmen,Opponent,Chris Cain,3,2,67,50.0,1,33,0.0,0,0,
+Cal Lutheran Kingsmen,Opponent,Cody Shen,34,18,53,72.2,4,12,25.0,12,35,25.0
+Cal Lutheran Kingsmen,Opponent,Dante Ventura,16,2,12,50.0,5,31,40.0,9,56,33.3
+Cal Lutheran Kingsmen,Opponent,Deuce Kellogg,5,4,80,75.0,0,0,,1,20,0.0
+Cal Lutheran Kingsmen,Opponent,Hunter Marumoto,16,7,44,71.4,1,6,0.0,8,50,12.5
+Cal Lutheran Kingsmen,Opponent,Isaiah Clark,6,2,33,0.0,0,0,,4,67,0.0
+Cal Lutheran Kingsmen,Opponent,Jaden Young,55,16,29,50.0,6,11,16.7,33,60,27.3
+Cal Lutheran Kingsmen,Opponent,Joseph Seifu,27,4,15,25.0,4,15,50.0,19,70,21.1
+Cal Lutheran Kingsmen,Opponent,Josh DeVore,50,24,48,66.7,7,14,57.1,19,38,21.1
+Cal Lutheran Kingsmen,Opponent,Kayden Lamebull-Ingram,13,6,46,33.3,2,15,50.0,5,38,40.0
+Cal Lutheran Kingsmen,Opponent,Matthew Verkamp,75,29,39,69.0,18,24,55.6,28,37,25.0
+Cal Lutheran Kingsmen,Opponent,Theodore Wilson,2,1,50,100.0,0,0,,1,50,0.0
+Cal Lutheran Kingsmen,Opponent,Tony Angelo,10,4,40,50.0,2,20,0.0,4,40,25.0
+Cal Lutheran Kingsmen,Opponent,Van Nellessen,15,7,47,42.9,2,13,50.0,6,40,16.7
+Cal Lutheran Kingsmen,UWW,Brock Marino,13,8,62,37.5,3,23,0.0,2,15,0.0
+Cal Lutheran Kingsmen,UWW,Collin Madson,91,46,51,67.4,17,19,29.4,28,31,25.0
+Cal Lutheran Kingsmen,UWW,Darius Chestnut,20,8,40,62.5,5,25,60.0,7,35,14.3
+Cal Lutheran Kingsmen,UWW,Isaiah Robinson,33,11,33,54.5,4,12,0.0,18,55,27.8
+Cal Lutheran Kingsmen,UWW,JR Lukenbill,21,7,33,42.9,4,19,75.0,10,48,30.0
+Cal Lutheran Kingsmen,UWW,Kelton McEwen,64,6,9,50.0,18,28,55.6,40,62,40.0
+Cal Lutheran Kingsmen,UWW,Luke Paddock,1,0,0,,0,0,,1,100,0.0
+Cal Lutheran Kingsmen,UWW,Rashad Rogers,43,26,60,46.2,9,21,44.4,8,19,25.0
+Cal Lutheran Kingsmen,UWW,Taveon Vann,1,1,100,100.0,0,0,,0,0,
+Cal Lutheran Kingsmen,UWW,Trent Grunewald,17,3,18,0.0,1,6,0.0,13,76,53.8
+Cal Lutheran Kingsmen,UWW,Tyshawn Teague-Johnson,62,26,42,57.7,16,26,12.5,20,32,30.0
+Cal Lutheran Kingsmen,UWW,Zavier Castillo,6,2,33,100.0,2,33,0.0,2,33,100.0
+Cal Lutheran Kingsmen,UWW,Zay Howard,2,0,0,,1,50,0.0,1,50,0.0

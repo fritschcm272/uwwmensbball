@@ -1,11 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
-Alma Scots,Their missed layup / dunk,35,"Luciano Guerrazzi (8), Joss Bradley (8), Logan St. Martin (5)",35% offensive rebound on 86 of 96 misses (10 unpaired),False
-Alma Scots,Their missed two-point jumper,36,"Luciano Guerrazzi (7), Joss Bradley (6), Raine Rodich (4)",36% offensive rebound on 59 of 67 misses (8 unpaired),False
-Alma Scots,Their missed three,39,"Luciano Guerrazzi (14), Joss Bradley (5), Logan St. Martin (5)",39% offensive rebound on 109 of 119 misses (10 unpaired),False
-Alma Scots,Their missed free throw,0,,0% offensive rebound on 26 of 34 misses (8 unpaired),False
-Alma Scots,All their misses,34,"Luciano Guerrazzi (29), Joss Bradley (19), Logan St. Martin (10)",34% offensive rebound on 280 of 316 misses (36 unpaired),False
-Alma Scots,Opponent missed layup / dunk,70,"Luciano Guerrazzi (15), Joss Bradley (11), Logan St. Martin (8)",They secure 70% of 91 opponent misses (11 unpaired),False
-Alma Scots,Opponent missed two-point jumper,60,"Luciano Guerrazzi (7), Adam Dugener (6), Logan St. Martin (3)",They secure 60% of 43 opponent misses (3 unpaired),False
-Alma Scots,Opponent missed three,71,"Joss Bradley (22), Luciano Guerrazzi (22), Adam Dugener (12)",They secure 71% of 136 opponent misses (12 unpaired),False
-Alma Scots,Opponent missed free throw,74,"Joss Bradley (10), Luciano Guerrazzi (4), Donovan Collins (2)",They secure 74% of 31 opponent misses (9 unpaired),False
-Alma Scots,All opponent misses,70,"Luciano Guerrazzi (48), Joss Bradley (45), Adam Dugener (24)",They secure 70% of 301 opponent misses (35 unpaired),False
+Cal Lutheran Kingsmen,Their missed layup / dunk,21,"Kayden Lamebull-Ingram (2), Joseph Seifu (2), Matthew Verkamp (2)",21% offensive rebound on 56 of 60 misses (4 unpaired),False
+Cal Lutheran Kingsmen,Their missed two-point jumper,20,"Josh DeVore (2), Joseph Seifu (1), Matthew Verkamp (1)",20% offensive rebound on 30 of 37 misses (7 unpaired),False
+Cal Lutheran Kingsmen,Their missed three,24,"Matthew Verkamp (6), Aidan Crawford (6), Chris Cain (4)",24% offensive rebound on 119 of 133 misses (14 unpaired),False
+Cal Lutheran Kingsmen,Their missed free throw,14,"Josh DeVore (1), Chris Cain (1)",14% offensive rebound on 14 of 20 misses (6 unpaired),False
+Cal Lutheran Kingsmen,All their misses,22,"Matthew Verkamp (9), Aidan Crawford (9), Chris Cain (8)",22% offensive rebound on 219 of 250 misses (31 unpaired),False
+Cal Lutheran Kingsmen,Opponent missed layup / dunk,62,"Josh DeVore (11), Matthew Verkamp (5), Cody Shen (3)",They secure 62% of 52 opponent misses (14 unpaired),False
+Cal Lutheran Kingsmen,Opponent missed two-point jumper,92,"Josh DeVore (8), Aidan Crawford (6), Matthew Verkamp (6)",They secure 92% of 37 opponent misses (2 unpaired),False
+Cal Lutheran Kingsmen,Opponent missed three,73,"Matthew Verkamp (21), Josh DeVore (14), Aidan Crawford (10)",They secure 73% of 128 opponent misses (17 unpaired),False
+Cal Lutheran Kingsmen,Opponent missed free throw,84,"Matthew Verkamp (5), Josh DeVore (3), Aidan Crawford (3)",They secure 84% of 19 opponent misses (5 unpaired),False
+Cal Lutheran Kingsmen,All opponent misses,74,"Matthew Verkamp (37), Josh DeVore (36), Aidan Crawford (22)",They secure 74% of 236 opponent misses (38 unpaired),False

@@ -1,3 +1,4 @@
 opponent,situation,ppp,primary_actions,note,is_sample
-Alma Scots,Trailing by 10+,0.92,"Motion (13x), Set #1 (5x)",36 Poss (their overall 0.83 PPP),False
-Alma Scots,"Clutch (last 5 min, margin ≤ 8)",0.88,"Motion (12x), Set #1 (4x)",16 Poss (their overall 0.83 PPP),False
+Cal Lutheran Kingsmen,Leading by 10+,0.85,"Slows down, more Hi-Lo DHO",Stops running in transition,True
+Cal Lutheran Kingsmen,Trailing by 10+,1.15,"More ball screens, faster pace",Matthew Verkamp takes over possessions,True
+Cal Lutheran Kingsmen,"Clutch (last 5 min, margin ≤ 8)",0.97,Isolation for Matthew Verkamp,Goes away from their sets late,True

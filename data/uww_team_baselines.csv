@@ -1,10 +1,10 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,145,0.708,2
-Alma Scots,offense,half court,134,0.706,2
-Alma Scots,offense,transition,11,0.727,2
-Alma Scots,defense,all,143,1.044,2
-Alma Scots,defense,half court,132,1.037,2
-Alma Scots,defense,transition,11,1.127,2
+Alma Scots,offense,all,80,0.7,1
+Alma Scots,offense,half court,72,0.708,1
+Alma Scots,offense,transition,8,0.625,1
+Alma Scots,defense,all,77,1.143,1
+Alma Scots,defense,half court,68,1.132,1
+Alma Scots,defense,transition,9,1.222,1
 Cal Lutheran Kingsmen,offense,all,80,1.087,1
 Cal Lutheran Kingsmen,offense,half court,54,1.074,1
 Cal Lutheran Kingsmen,offense,transition,26,1.115,1
@@ -23,12 +23,6 @@ Carroll (WI) Pioneers,offense,transition,21,1.095,1
 Carroll (WI) Pioneers,defense,all,78,1.0,1
 Carroll (WI) Pioneers,defense,half court,60,1.05,1
 Carroll (WI) Pioneers,defense,transition,18,0.833,1
-Coe College Kohawks,offense,all,83,0.749,1
-Coe College Kohawks,offense,half court,76,0.716,1
-Coe College Kohawks,offense,transition,7,1.114,1
-Coe College Kohawks,defense,all,79,1.025,1
-Coe College Kohawks,defense,half court,67,0.94,1
-Coe College Kohawks,defense,transition,12,1.5,1
 Elmhurst Bluejays,offense,all,79,0.837,1
 Elmhurst Bluejays,offense,half court,68,0.795,1
 Elmhurst Bluejays,offense,transition,11,1.091,1
@@ -65,15 +59,3 @@ UW-Whitewater,offense,transition,77,1.03,7
 UW-Whitewater,defense,all,500,0.832,7
 UW-Whitewater,defense,half court,428,0.789,7
 UW-Whitewater,defense,transition,72,1.083,7
-Wisconsin Lutheran Warriors,offense,all,66,0.929,1
-Wisconsin Lutheran Warriors,offense,half court,64,0.936,1
-Wisconsin Lutheran Warriors,offense,transition,2,0.7,1
-Wisconsin Lutheran Warriors,defense,all,65,0.717,1
-Wisconsin Lutheran Warriors,defense,half court,62,0.703,1
-Wisconsin Lutheran Warriors,defense,transition,3,1.0,1
-Wisconsin-(Platteville) Pioneers,offense,all,79,1.025,1
-Wisconsin-(Platteville) Pioneers,offense,half court,67,0.94,1
-Wisconsin-(Platteville) Pioneers,offense,transition,12,1.5,1
-Wisconsin-(Platteville) Pioneers,defense,all,83,0.749,1
-Wisconsin-(Platteville) Pioneers,defense,half court,76,0.716,1
-Wisconsin-(Platteville) Pioneers,defense,transition,7,1.114,1

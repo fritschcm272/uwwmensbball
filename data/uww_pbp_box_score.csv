@@ -1,4 +1,30 @@
 opponent,game_date,team,player,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,AST,STL,BLK,TO,PF,REB,FG%,3P%,FT%,started,MIN
+Alma Scots,2026-12-12,Alma Scots,Adam Dugener,8,3,9,2,8,0,0,0,0,0,1,0,2,2,0,33.3,25.0,,True,24.6
+Alma Scots,2026-12-12,Alma Scots,Dalton Dudas,8,3,6,0,0,2,3,2,0,0,1,1,1,4,2,50.0,,66.7,False,17.1
+Alma Scots,2026-12-12,Alma Scots,Derian Williams,8,2,2,1,1,3,4,0,0,0,0,0,0,0,0,100.0,100.0,75.0,False,5.5
+Alma Scots,2026-12-12,Alma Scots,Donovan Collins,3,1,4,1,4,0,0,0,3,0,0,0,1,1,3,25.0,25.0,,True,21.1
+Alma Scots,2026-12-12,Alma Scots,Elijah Sykes,2,1,7,0,4,0,0,0,2,2,0,0,2,1,2,14.3,0.0,,False,20.7
+Alma Scots,2026-12-12,Alma Scots,Geo Cannon,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,,,,False,4.4
+Alma Scots,2026-12-12,Alma Scots,Jaxon Jurmu,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0.0,,,False,2.7
+Alma Scots,2026-12-12,Alma Scots,Joshua Oziwele,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,,,,False,2.7
+Alma Scots,2026-12-12,Alma Scots,Joss Bradley,3,1,5,1,1,0,0,5,2,2,0,0,2,2,7,20.0,100.0,,True,23.1
+Alma Scots,2026-12-12,Alma Scots,Logan St. Martin,4,2,5,0,0,0,0,4,3,1,0,0,2,2,7,40.0,,,True,21.2
+Alma Scots,2026-12-12,Alma Scots,Luciano Guerrazzi,14,5,13,0,1,4,6,2,4,2,0,0,0,4,6,38.5,0.0,66.7,True,32.2
+Alma Scots,2026-12-12,Alma Scots,Preston Malpass,2,1,2,0,1,0,0,0,1,0,0,0,0,2,1,50.0,0.0,,False,5.6
+Alma Scots,2026-12-12,Alma Scots,Raine Rodich,6,3,7,0,0,0,2,3,1,0,1,0,1,3,4,42.9,,0.0,False,16.2
+Alma Scots,2026-12-12,UW-Whitewater,Brock Marino,10,1,3,0,1,8,12,0,6,1,1,0,1,2,6,33.3,0.0,66.7,False,16.6
+Alma Scots,2026-12-12,UW-Whitewater,Chris Johnson,2,0,0,0,0,2,2,1,1,0,0,1,0,0,2,,,100.0,False,1.0
+Alma Scots,2026-12-12,UW-Whitewater,Collin Madson,16,6,7,0,1,4,5,0,2,3,1,1,3,3,2,85.7,0.0,80.0,True,26.1
+Alma Scots,2026-12-12,UW-Whitewater,Darius Chestnut,7,3,5,0,1,1,2,2,0,2,3,0,0,1,2,60.0,0.0,50.0,False,19.9
+Alma Scots,2026-12-12,UW-Whitewater,Isaiah Robinson,0,0,3,0,3,0,0,2,2,2,3,1,0,0,4,0.0,0.0,,True,24.0
+Alma Scots,2026-12-12,UW-Whitewater,Kelton McEwen,5,1,7,1,3,2,2,0,2,3,0,0,0,2,2,14.3,33.3,100.0,True,27.4
+Alma Scots,2026-12-12,UW-Whitewater,Luke Paddock,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,False,2.7
+Alma Scots,2026-12-12,UW-Whitewater,Mikey Wildes,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,,,,False,2.7
+Alma Scots,2026-12-12,UW-Whitewater,Rashad Rogers,10,4,11,1,2,1,3,3,1,0,0,1,1,3,4,36.4,50.0,33.3,True,20.1
+Alma Scots,2026-12-12,UW-Whitewater,Trent Grunewald,6,2,3,2,3,0,0,3,0,0,0,0,0,0,3,66.7,66.7,,False,10.1
+Alma Scots,2026-12-12,UW-Whitewater,Tyshawn Teague-Johnson,19,7,9,2,3,3,4,1,4,1,2,1,1,1,5,77.8,66.7,75.0,True,28.3
+Alma Scots,2026-12-12,UW-Whitewater,Zavier Castillo,6,2,3,2,2,0,0,1,0,2,0,0,1,1,1,66.7,100.0,,False,15.5
+Alma Scots,2026-12-12,UW-Whitewater,Zay Howard,0,0,2,0,1,0,0,0,0,0,0,0,0,2,0,0.0,0.0,,False,2.7
 Carroll (WI) Pioneers,2026-11-07,Carroll (WI) Pioneers,Cai Joseph,0,0,0,0,0,0,0,0,1,1,0,1,0,4,1,,,,False,6.7
 Carroll (WI) Pioneers,2026-11-07,Carroll (WI) Pioneers,Cale Buboltz,9,4,7,1,2,0,0,0,0,1,0,0,2,1,0,57.1,50.0,,False,20.8
 Carroll (WI) Pioneers,2026-11-07,Carroll (WI) Pioneers,Dennis Estepp,10,3,7,1,4,3,4,2,3,1,1,0,2,3,5,42.9,25.0,75.0,True,32.0

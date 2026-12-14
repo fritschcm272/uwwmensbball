@@ -1,5 +1,5 @@
 opponent,situation,primary_defense,freq_pct,secondary_defense,note,is_sample
-Alma Scots,ATO,Man-to-Man,100,,7 Poss; press seen on 4,False
-Alma Scots,BLOB,Man-to-Man,94,Diamond-Man,17 Poss,False
-Alma Scots,Half court,Man-to-Man,100,,62 Poss; press seen on 33,False
-Alma Scots,SLOB,Man-to-Man,100,,7 Poss,False
+Cal Lutheran Kingsmen,Half court,Man-to-man,78,2-3 zone (after a timeout or a long defensive stretch),"Switches 1-4, doesn't switch Matthew Verkamp's matchup",True
+Cal Lutheran Kingsmen,BLOB,Man-to-man,60,Box-and-1 on our best shooter,Denies the first pass hard,True
+Cal Lutheran Kingsmen,SLOB,Man-to-man,85,,"Same coverage as half court, no separate call seen",True
+Cal Lutheran Kingsmen,After a made basket (press),1-2-1-1 full-court,30,Man-to-man (no press),Presses more in the 4th when trailing,True

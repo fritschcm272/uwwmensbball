@@ -1,48 +1,42 @@
 opponent,day,date,segment,minutes,detail,ties_to,schedule_is_sample,is_sample
-Alma Scots,Recovery + film,"Mon, Dec 7",Film,40,"Scout film: Set #1, Motion, Flow",Opponent sets,True,True
-Alma Scots,Recovery + film,"Mon, Dec 7",Shooting,20,"Form and free throws, no contact","Isaiah Robinson, Rashad Rogers",True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Warm-up / dynamic,10,,,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Robinson, Rogers",True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Defensive install,12,Stay attached to Guerrazzi on his cuts,Key 12,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Defensive install,12,"Live with the roll man: hedge or trap the ball, let Guerrazzi and Malpass finish on the roll",Key 13,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Defensive install,12,Switch or go under handoffs to Sykes and Bradley -- except Dugener: stay attached to him,Key 14,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Scout team,15,"Scout team runs Set #1, Motion, Flow",Opponent sets,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Defensive emphasis,10,"Reps in man -- they scored 0.76 PPP against it on 69 Poss, their lowest",What to play them in,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Press reps,8,Skip the press -- pressure only moved their turnover rate +2.1 points; work half-court defense instead,Pressure response,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Offensive emphasis,10,DOMINATE THEM INSIDE!!!,Key 1,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Offensive emphasis,10,Opponent strength: Capable of switching 1-5,Key 2,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Special situations,8,Defend SLOB Motion,Opponent sets,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Late game,8,"Foul-list reps -- foul: St. Martin, Dudas, Guerrazzi",Late-game foul list,True,True
-Alma Scots,Practice 1,"Tue, Dec 8",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Dugener, Sykes, Bradley, St. Martin, Guerrazzi: pressure the ball",Key 23,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Warm-up / dynamic,10,,,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Robinson, Rogers",True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Defensive install,12,Stay attached to Guerrazzi on his cuts,Key 12,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Defensive install,12,"Live with the roll man: hedge or trap the ball, let Guerrazzi and Malpass finish on the roll",Key 13,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Defensive install,12,Switch or go under handoffs to Sykes and Bradley -- except Dugener: stay attached to him,Key 14,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Scout team,15,"Scout team runs Set #1, Motion, Flow",Opponent sets,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Defensive emphasis,10,"Reps in man -- they scored 0.76 PPP against it on 69 Poss, their lowest",What to play them in,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Press reps,8,Skip the press -- pressure only moved their turnover rate +2.1 points; work half-court defense instead,Pressure response,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Offensive emphasis,10,DOMINATE THEM INSIDE!!!,Key 1,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Offensive emphasis,10,Opponent strength: Capable of switching 1-5,Key 2,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Special situations,8,Defend SLOB Motion,Opponent sets,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Late game,8,"Foul-list reps -- foul: St. Martin, Dudas, Guerrazzi",Late-game foul list,True,True
-Alma Scots,Practice 2,"Wed, Dec 9",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Dugener, Sykes, Bradley, St. Martin, Guerrazzi: pressure the ball",Key 23,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Warm-up / dynamic,10,,,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Robinson, Rogers",True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Defensive install,12,Stay attached to Guerrazzi on his cuts,Key 12,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Defensive install,12,"Live with the roll man: hedge or trap the ball, let Guerrazzi and Malpass finish on the roll",Key 13,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Defensive install,12,Switch or go under handoffs to Sykes and Bradley -- except Dugener: stay attached to him,Key 14,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Scout team,15,"Scout team runs Set #1, Motion, Flow",Opponent sets,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Defensive emphasis,10,"Reps in man -- they scored 0.76 PPP against it on 69 Poss, their lowest",What to play them in,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Press reps,8,Skip the press -- pressure only moved their turnover rate +2.1 points; work half-court defense instead,Pressure response,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Offensive emphasis,10,DOMINATE THEM INSIDE!!!,Key 1,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Offensive emphasis,10,Opponent strength: Capable of switching 1-5,Key 2,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Special situations,8,Defend SLOB Motion,Opponent sets,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Late game,8,"Foul-list reps -- foul: St. Martin, Dudas, Guerrazzi",Late-game foul list,True,True
-Alma Scots,Practice 3,"Thu, Dec 10",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Dugener, Sykes, Bradley, St. Martin, Guerrazzi: pressure the ball",Key 23,True,True
-Alma Scots,Practice 4 (light),"Fri, Dec 11",Warm-up / dynamic,10,,,True,True
-Alma Scots,Practice 4 (light),"Fri, Dec 11",Defensive walkthrough,10,Stay attached to Guerrazzi on his cuts,Key 12,True,True
-Alma Scots,Practice 4 (light),"Fri, Dec 11",Scout team,15,"Scout team runs Set #1, Motion, Flow",Opponent sets,True,True
-Alma Scots,Practice 4 (light),"Fri, Dec 11",Offensive emphasis,10,DOMINATE THEM INSIDE!!!,Key 1,True,True
-Alma Scots,Practice 4 (light),"Fri, Dec 11",Special situations,8,Defend SLOB Motion,Opponent sets,True,True
-Alma Scots,Game day,"Sat, Dec 12",Shootaround,45,"Walk their sets, matchups and the foul list; 50 game-speed shots each",Matchups,True,True
+Cal Lutheran Kingsmen,Recovery + film,"Sun, Dec 13",Film,40,"Scout film: 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Cal Lutheran Kingsmen,Recovery + film,"Sun, Dec 13",Shooting,20,"Form and free throws, no contact","Isaiah Robinson, Rashad Rogers",True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Warm-up / dynamic,10,,,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Robinson, Rogers",True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Defensive install,12,Stay attached to their cutters,Key 9,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Defensive install,12,Switch or go under handoffs to DeVore and Young -- except Verkamp: stay attached to him,Key 10,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Defensive install,12,Pressure the actions they turn it over on,Key 11,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Offensive emphasis,10,Attack them INSIDE,Key 1,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Offensive emphasis,10,Opponent strength: Forcing turnovers & keeping teams off FT line,Key 2,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Late game,8,End-of-game situations,,True,True
+Cal Lutheran Kingsmen,Practice 1,"Mon, Dec 14",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Shen, Marumoto, Young, DeVore, Verkamp",Key 22,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Warm-up / dynamic,10,,,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Robinson, Rogers",True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Defensive install,12,Stay attached to their cutters,Key 9,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Defensive install,12,Switch or go under handoffs to DeVore and Young -- except Verkamp: stay attached to him,Key 10,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Defensive install,12,Pressure the actions they turn it over on,Key 11,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Offensive emphasis,10,Attack them INSIDE,Key 1,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Offensive emphasis,10,Opponent strength: Forcing turnovers & keeping teams off FT line,Key 2,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Late game,8,End-of-game situations,,True,True
+Cal Lutheran Kingsmen,Practice 2,"Tue, Dec 15",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Shen, Marumoto, Young, DeVore, Verkamp",Key 22,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Warm-up / dynamic,10,,,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Robinson, Rogers",True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Defensive install,12,Stay attached to their cutters,Key 9,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Defensive install,12,Switch or go under handoffs to DeVore and Young -- except Verkamp: stay attached to him,Key 10,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Defensive install,12,Pressure the actions they turn it over on,Key 11,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Offensive emphasis,10,Attack them INSIDE,Key 1,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Offensive emphasis,10,Opponent strength: Forcing turnovers & keeping teams off FT line,Key 2,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Late game,8,End-of-game situations,,True,True
+Cal Lutheran Kingsmen,Practice 3,"Wed, Dec 16",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- attack lineup of Shen, Marumoto, Young, DeVore, Verkamp",Key 22,True,True
+Cal Lutheran Kingsmen,Practice 4 (light),"Thu, Dec 17",Warm-up / dynamic,10,,,True,True
+Cal Lutheran Kingsmen,Practice 4 (light),"Thu, Dec 17",Defensive walkthrough,10,Stay attached to their cutters,Key 9,True,True
+Cal Lutheran Kingsmen,Practice 4 (light),"Thu, Dec 17",Scout team,15,"Scout team runs 5-Out Motion, Horns Flare, Post Split",Opponent sets,True,True
+Cal Lutheran Kingsmen,Practice 4 (light),"Thu, Dec 17",Offensive emphasis,10,Attack them INSIDE,Key 1,True,True
+Cal Lutheran Kingsmen,Practice 4 (light),"Thu, Dec 17",Special situations,8,"Defend Box Up, Stack Lob, Elevator",Opponent sets,True,True
+Cal Lutheran Kingsmen,Game day,"Fri, Dec 18",Shootaround,45,"Walk their sets, matchups and the foul list; 50 game-speed shots each",Matchups,True,True

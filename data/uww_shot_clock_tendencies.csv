@@ -1,4 +1,4 @@
 opponent,clock_situation,freq_pct,ppp,fg_pct,note,is_sample
-Alma Scots,Early clock (0-9 sec used),19,0.97,45.0,36 Poss -- most often Ball Screen (Joss Bradley),False
-Alma Scots,Organized offense (10-19 sec used),46,0.74,35.4,86 Poss -- most often Ball Screen (Luciano Guerrazzi),False
-Alma Scots,Late clock (20+ sec used),34,0.87,39.6,63 Poss -- most often Ball Screen (Luciano Guerrazzi),False
+Cal Lutheran Kingsmen,Early clock (0-9 sec used),22,1.18,54,Mostly transition and early ball screens,True
+Cal Lutheran Kingsmen,Organized offense (10-19 sec used),55,0.94,41,"Their half-court sets, Dante Ventura runs off screens here",True
+Cal Lutheran Kingsmen,Late clock (20+ sec used),23,0.71,33,Matthew Verkamp isolation when the set breaks down,True
