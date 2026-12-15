@@ -3513,9 +3513,14 @@ try:
                       f"we have only {na_} tagged possession{'s' if na_ != 1 else ''} {label} on offense so far."))
             _ktv_links_at(_s1, [(f"{label} ({nb} Poss", _sit(_thD, pat)), (f"there ({na_} Poss", _sit(_usO, pat))], label)
             _bl = _ktv_best_line(f"Our best {label}", _ktv_best_list(_sit(_usO, pat), min_n=_KTV_WITHIN_MIN), label)
-            _s2 = (f"{_ktv_nm} give up {b:.2f} PPP {label} ({nb} Poss), {_ktv_vs(b, b0)}, and {_share(na_, _usO)} of our "
-                   f"possessions come {label}.")
-            _ktv_links_at(_s2, [(f"{label} ({nb} Poss", _sit(_thD, pat))], label)
+            # CONFIRMED CHANGE (12/15, the Cal Lutheran brief review: "After timeouts: get a good look" said "... and 2% of our
+            # possessions come after timeouts"). How often we are in a situation is no reason to attack it; how we score
+            # there is -- and when our number points the other way (0.50 after timeouts), that is exactly why the key says
+            # to get a good look. The key's score still rests on their number alone; the sentence now says both.
+            _s2 = (f"{_ktv_nm} give up {b:.2f} PPP {label} ({nb} Poss), {_ktv_vs(b, b0)}, and "
+                   + (f"we have scored {'only ' if a < a0 else ''}{a:.2f} there ({na_} Poss), {_ktv_vs(a, a0, 'our')}." if _ours_ok else
+                      f"we have only {na_} tagged possession{'s' if na_ != 1 else ''} {label} on offense so far."))
+            _ktv_links_at(_s2, [(f"{label} ({nb} Poss", _sit(_thD, pat)), (f"there ({na_} Poss", _sit(_usO, pat))], label)
             _ktv_mu_add(off_head, _s1 + (" " + _bl if _bl else ""),
                         f"Tagged film, this season. Their defense {label}: {b:.2f} on {nb}; ours on offense: "
                         + (f"{a:.2f} on {na_}" if a is not None else "none tagged"),
@@ -4725,7 +4730,51 @@ def _ktv_team_box(ours):
         return {}
 
 
-def _ktv_staff_numbers(headline):
+_KTV_RIM_RX = r"\bto basket\b|\bat basket\b|>\s*basket\b|\bat rim\b|layup|dunk|putback|put back|drop step|\bhook\b"
+
+
+def _ktv_rim_line(category):
+    """CONFIRMED CHANGE (12/15, the Cal Lutheran brief review: "Attack them INSIDE" printed as a bare headline). A coaches' key
+    about the paint with no reason of its own and no computed key on its end gets one line of rim shooting, both teams, from
+    the Synergy strings of every clip on file this season: on an Offense key how teams finish at the rim against them and how
+    we do; on a Defense key how they finish and how teams do against us. "" when either side has under 20 rim attempts."""
+    try:
+        d = _ktv_this_season(_ktv_load("uww_play_calls"))
+        if d.empty or not {"synergy_string", "offense_team", "defense_team"} <= set(d.columns):
+            return ""
+        if "scouted_opponent" in d.columns:
+            d = d[d["scouted_opponent"].astype(str) == str(_ktv_short)]
+        if "skipped" in d.columns and _skip_drops():
+            d = d[d["skipped"].astype(str).str.lower() != "true"]
+        sy = d["synergy_string"].astype(str)
+        last = sy.map(lambda s_: re.split(r"\s*>\s*(?=\d+ [A-Z][^>]*>)", s_)[-1].lower())
+        rim = last.str.contains(_KTV_RIM_RX, regex=True, na=False)
+        mk, ms = last.str.contains(r"\bmake \d", regex=True, na=False), last.str.contains(r"\bmiss \d", regex=True, na=False)
+        d = d.assign(_rim=rim & (mk | ms), _mk=mk)
+        ww = lambda c: d[c].astype(str).str.contains("Whitewater", case=False, na=False)   # noqa: E731
+        th = lambda c: d[c].astype(str) == str(_ktv_short)                                    # noqa: E731
+        def _r(m):
+            x = d[m & d["_rim"]]
+            return (int(x["_mk"].sum()), len(x))
+        if str(category) == "Defense":
+            a_, b_ = _r(th("offense_team")), _r(ww("defense_team"))
+            s1, s2 = f"{_ktv_nm} make", "teams make"
+            tail = " against us"
+        else:
+            a_, b_ = _r(th("defense_team")), _r(ww("offense_team"))
+            s1, s2 = f"teams make", "we make"
+            tail = ""
+        if a_[1] < 20 or b_[1] < 20:
+            return ""
+        first = (f"{s1} {100 * a_[0] / a_[1]:.0f}% against {_ktv_nm} ({a_[0]} of {a_[1]})" if str(category) != "Defense"
+                 else f"{s1} {100 * a_[0] / a_[1]:.0f}% ({a_[0]} of {a_[1]})")
+        return f"At the rim: {first}, and {s2} {100 * b_[0] / b_[1]:.0f}%{tail} ({b_[0]} of {b_[1]})."
+    except Exception as e:
+        _ktv_problems.append(f"rim line: {e}")
+        return ""
+
+
+def _ktv_staff_numbers(headline, category=""):
     """CONFIRMED CHANGE (requested 12/10: "Yes, build all of these." -- the Intangibles review)
     A coaches' key written with no reason ("WIN: REBOUNDS, FTs, & TURNOVERS!!") gets one line of team numbers per subject it
     names, both teams, in the order it names them -- instead of borrowing a whole computed key that is printed elsewhere."""
@@ -4746,6 +4795,8 @@ def _ktv_staff_numbers(headline):
         elif name == "turnovers" and us and th:
             s = (f"Turnovers: we turn it over {us['to']:.1f} times a game and force {us['to_f']:.1f}; {_ktv_nm} turn it over "
                  f"{th['to']:.1f} and force {th['to_f']:.1f}.")
+        elif name == "paint":
+            s = _ktv_rim_line(category)
         elif name == "threes" and us and th:
             s = (f"Threes: we shoot {us['p3']:.0f}% and allow {us['p3_a']:.0f}%; {_ktv_nm} shoot {th['p3']:.0f}% and allow "
                  f"{th['p3_a']:.0f}%.")
@@ -6394,7 +6445,7 @@ try:
                     and str(_hit.get("category")) in ("Offense", "Defense"):
                 _row["category"] = _hit.get("category")
         else:
-            _nums = _ktv_staff_numbers(_row.get("headline"))[:1]
+            _nums = _ktv_staff_numbers(_row.get("headline"), _row.get("category"))[:1]
             for _sx in _nums:
                 _ktv_src(_sx, "Box scores (team stats), this season")
             if _nums:

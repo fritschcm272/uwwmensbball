@@ -65,6 +65,10 @@ OPPONENT_PRIOR_PBP_EXPORT_COLS = [
     # list, so the opponent's prior-game pbp silently dropped every defense read -- the app had no way to see
     # defense-by-event for those games even though the data existed upstream.
     "defense_type", "defense_press", "defense_press_formation", "defense_coverage",
+    # CONFIRMED CHANGE (12/15, the Cal Lutheran brief: Collins's card showed 0.3 rebounds, 0.3 assists, 0.1 steals as real
+    # numbers). A row 18's pbp_fill_missing put back (a player FastScout's play-by-play left out) says where it came from
+    # ("synergy" / "score"), so the brief can tell which of a player's games are only partly on record.
+    "reconstructed",
 ]
 # NOTE: no per-event lineup columns here (unlike PBP_EVENTS_EXPORT_COLS' "uww_lineup" for UWW's own games) --
 # self_lineup/their_lineup only exist on pbp_up, a local copy made a couple cells up for the season-lineup-box

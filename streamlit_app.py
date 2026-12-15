@@ -8806,6 +8806,91 @@ def _ft_footer(lines):
                          hide_index=True, use_container_width=True)
 
 
+def _ft_games_summary(docs=None, batches=None):
+    """CONFIRMED CHANGE (requested 12/15: "add an expander that shows a table of all games that have been in the film_tagging
+    part. That way I can see how many possessions were tagged and how many were skipped"). One row per game that has ever
+    had a Film Tagging batch or a Film Tagging save -- the saves on the 'saves' branch are the record, so a game whose batch
+    is long gone (finished, or a past opponent's) is still listed. Read-only: nothing here changes a batch or a save.
+        Tagged        clips saved with an answer or an action (the latest save for a clip decides)
+        Skipped       clips saved with nothing on them, or "Skip this whole game" (every clip of the game)
+        Not tagged    the rest of the game's clips -- from the parser's last run (uww_play_calls: the captured clips) or the
+                      clips still in the game's open batch
+    Returns a DataFrame, newest game first."""
+    docs = _pr_save_docs() if docs is None else docs
+    batches = _pr_app_packages("play_tag") if batches is None else batches
+    info = {}                                                  # game -> {"tag": {clip: True/False}, "skip": {clip: bool}}
+    for doc in sorted(docs, key=lambda x: str(x.get("saved", ""))):
+        try:
+            if not (doc.get("part") == "titles" or (doc.get("part") is None and isinstance(doc.get("answers"), list))):
+                continue
+            g = str(doc.get("game") or "").strip()
+            if not g:
+                continue
+            r = info.setdefault(g, {"tag": set(), "skip": {}, "saves": 0, "last": ""})
+            r["saves"] += 1
+            r["last"] = max(r["last"], str(doc.get("saved", ""))[:10])
+            for a in list(doc.get("answers") or []) + list(doc.get("actions") or []):
+                if a.get("clip_key"):
+                    r["tag"].add(str(a.get("clip_key")))
+            for x in doc.get("skipped") or []:
+                r["skip"][str(x)] = True
+            for x in doc.get("unskipped") or []:
+                r["skip"][str(x)] = False
+        except Exception:
+            continue
+    left = {}                                                  # game -> clip keys still in its open batch
+    for d in batches or []:
+        g = str(d.get("game") or "").strip()
+        if g:
+            info.setdefault(g, {"tag": set(), "skip": {}, "saves": 0, "last": ""})
+            left.setdefault(g, set()).update(str(p.get("clip_key")) for p in d.get("plays", []) if p.get("clip_key"))
+    if not info:
+        return pd.DataFrame()
+    # the game's captured clips as of the parser's last run (only the current scouting context is in that file)
+    caught, caught_tag, caught_skip = {}, {}, {}
+    try:
+        pc = load_table("uww_play_calls")
+        if not pc.empty and {"game_date", "game_code", "clip_number"} <= set(pc.columns):
+            _cap = pd.Series(False, index=pc.index)
+            for c in ("track_files", "frame_files"):
+                if c in pc.columns:
+                    _cap |= pc[c].notna()
+            pc = pc[_cap].drop_duplicates(["game_date", "game_code", "clip_number"])
+            _gk = pc["game_date"].astype(str).str[:10] + "|" + pc["game_code"].astype(str)
+            caught = _gk.value_counts().to_dict()
+            _sk = pc["skipped"].astype(str).str.lower().eq("true") if "skipped" in pc.columns else pd.Series(False, index=pc.index)
+            _tg = (pc["decode_quality"].astype(str).ne("Untagged") & ~_sk) if "decode_quality" in pc.columns else pd.Series(False, index=pc.index)
+            caught_tag = _gk[_tg].value_counts().to_dict()      # tagged by the parser's count (Synergy Title tags too)
+            caught_skip = _gk[_sk].value_counts().to_dict()
+    except Exception:
+        caught, caught_tag, caught_skip = {}, {}, {}
+    whole = _ft_skipped_games(docs)
+    rows = []
+    for g, r in info.items():
+        skip = {k for k, on in r["skip"].items() if on}
+        tag = r["tag"] - skip
+        known = len(tag | skip | left.get(g, set()))
+        total = max(int(caught.get(g, 0)), known)
+        whole_skip = g in whole
+        # the app's saves since the parser last ran, or the parser's own count (which also has clips tagged before
+        # Film Tagging, in Synergy's Title field) -- whichever has more
+        n_tag = max(len(tag), int(caught_tag.get(g, 0)))
+        n_skip = (total - n_tag) if whole_skip else max(len(skip), int(caught_skip.get(g, 0)))
+        n_left = 0 if whole_skip else max(total - n_tag - n_skip, 0)
+        status = ("Skipped whole game" if whole_skip else
+                  "Open batch" if left.get(g) and n_left else
+                  "Done" if total and not n_left else "Not in a batch now")
+        _d, _, _c = g.partition("|")
+        rows.append({"Date": _d, "Game": _c or g, "Possessions": total or None, "Tagged": n_tag, "Skipped": n_skip,
+                     "Not tagged yet": n_left if total else None,
+                     "% tagged": round(100 * n_tag / total) if total else None,
+                     "Status": status, "Last save": r["last"] or "--"})
+    out = pd.DataFrame(rows).sort_values(["Date", "Game"], ascending=[False, True]).reset_index(drop=True)
+    for c in ("Possessions", "Not tagged yet", "% tagged"):
+        out[c] = pd.to_numeric(out[c], errors="coerce").round().astype("Int64")
+    return out
+
+
 def _ft_page(_foot=None):
     """Analytics > Film Tagging (requested: coaches tag games in the app, not in Synergy's Title field). Every captured
     clip with no tag yet, a batch per game (ours and the upcoming opponent's), in game order: watch the play, pick or type
@@ -8861,6 +8946,27 @@ def _ft_page(_foot=None):
         if _gone:
             (_foot.append if _foot is not None else st.caption)(
                 "Skipped by a coach (not tagged, and not coming back): " + "; ".join(_gone))
+    # CONFIRMED CHANGE (requested 12/15): every game that has been in Film Tagging, with what was tagged and skipped.
+    # Closed by default and built from what this page already read (the saves, the batches), so opening the tab stays quick.
+    with st.expander("Every game in Film Tagging -- tagged and skipped", expanded=False):
+        try:
+            _fts = _ft_games_summary(_save_docs, _pr_app_packages("play_tag"))
+        except Exception as _fte:
+            _fts = pd.DataFrame()
+            st.caption(f"Couldn't build the table ({type(_fte).__name__}: {_fte}).")
+        if _fts.empty:
+            st.caption("No game has been in Film Tagging yet.")
+        else:
+            _tt = _fts[["Possessions", "Tagged", "Skipped", "Not tagged yet"]].apply(pd.to_numeric, errors="coerce").sum()
+            st.caption(f"{len(_fts)} games · {int(_tt['Tagged']):,} possessions tagged · {int(_tt['Skipped']):,} skipped "
+                       f"· {int(_tt['Not tagged yet']):,} not tagged yet.")
+            st.dataframe(_fts, hide_index=True, use_container_width=True,
+                         column_config={"% tagged": st.column_config.ProgressColumn("% tagged", min_value=0, max_value=100,
+                                                                                    format="%d%%")})
+            st.caption("Tagged = saved with an answer or an action. Skipped = saved with nothing on it, or the whole game "
+                       "skipped. Possessions come from the parser's last run when the game is in it, otherwise from the clips "
+                       "saved and still in the game's batch -- so a game the parser no longer carries can show fewer than it "
+                       "had. Saves made since the last parser run already count here.")
     if waiting:
         (_foot.append if _foot is not None else st.caption)(
             "Saved and waiting for the next parser run (it brings the next batch): "

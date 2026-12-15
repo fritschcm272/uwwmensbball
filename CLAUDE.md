@@ -5720,3 +5720,48 @@ Fox" -- it was 84-87).
   07:49 run: every Cal Lutheran game's box score adds up to the final score (64 71 69 76 84 67 87), 74.0 a game, all
   472 stints five players, Collins 13-31 minutes, starts George Fox and Whittier. Pace 78.7 is real: their possessions
   match their opponents' game by game (George Fox went to OT, 96 each).
+
+## 2026-12-15 -- the Cal Lutheran brief review, every recommended fix (requested: "Make all of your recommended fixes")
+Backups: `parser/Claude outputs/{47,80,83,87,87b}_before_recfixes_20261215.py`. Checked by building the brief in
+~/caltest (Cal Lutheran) and ~/brieftest (Alma): both build, brief check finds no problems.
+* **Collins's card (87, 47, 80).** (1) The film three line ("Misses threes on the catch, 3 of 12 -- live with his
+  threes", 3 filmed games) no longer heads the group or gives advice when the box scores cover more of his threes and call
+  him a shooter (12 of 30, 7 games): the box line leads, the film split stays under it with the box number added. (2) 47's
+  spot-up line said "catch-and-shoot 12 of 16 (14 from 3)" -- counts, read as makes; now "Spot-ups: 16 -- catch-and-shoot
+  on 12, attacks the closeout on 4; 14 of the 16 were threes". (3) `reconstructed` is now in the opponent pbp export (80);
+  `players_for` averages REB / AST / STL / BLK / TO over the games FastScout names him in and the card says how many
+  ("the 2 of 7 games ..."), "--" when none. Needs a parser_brief run for (2) and (3) to reach the data.
+* **Combo key on the card (87 `_ktv_unit_card`).** When its own clips find no weak end it returns None, so the card prints
+  83's key -- "Attack ... combo: go at the ball screen, go at transition" and its bullets -- not "has been outscored (-39
+  in 48 minutes)".
+* **Bare keys (83, 87).** A coaches' paint key with no reason gets one both-teams rim line (`_ktv_rim_line`: "At the rim:
+  teams make 55% against Cal Lutheran (47 of 86), and we make 54% (86 of 159)."). The situation keys' "alone" offense
+  sentence says how we score there ("we have scored only 0.50 there (10 Poss)") instead of "2% of our possessions come
+  after timeouts". A player-tendency card whose read has numbers (Verkamp) gets a numberless headline and the read as
+  bullet one.
+* **Lineup cards (87 `_tb`, `_lu_two_way`).** `_tb` matched teams by first word, so "cal" picked Caltech's row: "(team
+  1.09)" both ways. Full name first now, first word only when unique. And a unit is read against the team's average over
+  the same clips when the tagged-film baseline has fewer possessions (Cal Lutheran: 1 tagged game).
+* **Small ones (87, 87b).** "Best against: nan" (blank situations); "nan" in a clutch row's five; "Plays like" points
+  rounded and rate first ("1.13 PPP (20 Poss), 23 points"), shrunk ranking and "weakest" for a five that was ahead; the
+  Motion card's number comes from the Play call summary's own row (`_ob_rows`, shared with that table) -- 0.83 (85) in
+  both; an expander holding only a page break is no longer printed; 87b counted a table's own small header as the next
+  section ("NEEDS TAGGING ... has nothing under it" was a false alarm -- it holds SHOT QUALITY BY CONTEST).
+* **CAL LUTHERAN OFFENSE (87 `_syn_offense_html`).** With none of their offense coach-tagged the section was left out.
+  It is now built from Synergy's play types over every possession of theirs on file (Film Tagging clips + Synergy-only
+  games; a shooting foul credited at their FT%): five cards (PPP (Poss), share, who finishes it most, what WE give up on
+  the same play type), the full table behind the expander, and a "For the tagging coach" line with the untagged counts
+  and the red / purple arrows.
+
+## 2026-12-15 -- Film Tagging: "Every game in Film Tagging -- tagged and skipped" (streamlit_app.py)
+Requested: "add an expander that shows a table of all games that have been in the film_tagging part. That way I can see
+how many possessions were tagged and how many were skipped." `_ft_games_summary(docs, batches)` (above `_ft_page`), shown
+in a closed expander under the game picker's captions, before the "nothing to tag" return so it shows on an empty queue
+too. One row per game with any Film Tagging save (the saves branch is the record) or an open batch: Possessions (the
+parser's captured clips from uww_play_calls, else the clips saved + still in the batch), Tagged (an answer or action;
+the larger of the app's saves and the parser's decode_quality count, which includes Synergy-Title-tagged games like
+WWW@CAR), Skipped (saved empty / "Skip this whole game" = every clip), Not tagged yet, % tagged, Status (Open batch /
+Done / Skipped whole game / Not in a batch now), Last save. Read-only; reuses the page's one read of the saves. Checked
+offline against data/play_review_saves (285 files) and data/play_tag: 40 games. Games the parser no longer carries
+and that were skipped whole with no saves show no possession count. Backup:
+`parser/Claude outputs/streamlit_app_before_ftsummary_20261215.py`. Needs a commit and push to reach the app.

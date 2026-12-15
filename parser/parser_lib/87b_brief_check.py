@@ -71,8 +71,13 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
     # ---- sections -------------------------------------------------------------------------------------------
     marks = [(m.start(), m.end(), _bc_text(m.group(1))) for m in
              re.finditer(r'<div class="sect"><div class="t">(.*?)</div></div>', body, flags=re.S)]
-    stops = sorted([a for a, _b, _t in marks] + [m.start() for m in re.finditer(r'<div class="(?:divider|foot)"', body)]
-                   + [len(body)])
+    # CONFIRMED BUG (fixed 12/15, the Cal Lutheran brief: '"NEEDS TAGGING OR STAFF INPUT" has nothing under it' when
+    # it held a full SHOT QUALITY BY CONTEST table). A table inside a section carries its own small header
+    # (<div class="gcell"><div class="sect">), and that header was taken as the next section, so the outer one
+    # looked empty. A header that opens a gcell is content of the section above it, not a stop.
+    _nested = {a for a, _b, _t in marks if body[max(0, a - 40):a].rstrip().endswith('<div class="gcell">')}
+    stops = sorted([a for a, _b, _t in marks if a not in _nested]
+                   + [m.start() for m in re.finditer(r'<div class="(?:divider|foot)"', body)] + [len(body)])
     titles = []
     for a, b, title in marks:
         title = re.sub(r"\s*ⓘ\d*\s*$", "", title).strip()               # (the circled-i note marker)

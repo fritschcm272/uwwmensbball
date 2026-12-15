@@ -6205,8 +6205,11 @@ def _pl_player_tendencies(pc):
             if len(su) >= 3:
                 cs = sum(1 for x in su if "No Dribble Jumper" in x)
                 three = sum(1 for x in su if "Long/3pt" in x)
-                lines.append(f"Spot-ups: catch-and-shoot {cs} of {len(su)}" + (f" ({three} from 3)" if three else "")
-                             + f", attacks the closeout {len(su) - cs}")
+                # CONFIRMED BUG (fixed 12/15, the Cal Lutheran brief: Collins "Spot-ups: catch-and-shoot 12 of 16 (14 from 3)" read
+                # as 12 makes in 16 tries, next to "Misses threes on the catch (3 of 12)"). These are counts of HOW he got his
+                # spot-ups, not makes, and the line now says so.
+                lines.append(f"Spot-ups: {len(su)} -- catch-and-shoot on {cs}, attacks the closeout on {len(su) - cs}"
+                             + (f"; {three} of the {len(su)} were threes" if three else ""))
             tr = [x[0] for t, x in det if t == "Transition" and x]
             if len(tr) >= 3:
                 tc = pd.Series(tr).value_counts().head(2)
