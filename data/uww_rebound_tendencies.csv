@@ -1,11 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
 Cal Lutheran Kingsmen,Their missed layup / dunk,21,"Kayden Lamebull-Ingram (2), Joseph Seifu (2), Matthew Verkamp (2)",21% offensive rebound on 56 of 60 misses (4 unpaired),False
-Cal Lutheran Kingsmen,Their missed two-point jumper,20,"Josh DeVore (2), Joseph Seifu (1), Matthew Verkamp (1)",20% offensive rebound on 30 of 37 misses (7 unpaired),False
-Cal Lutheran Kingsmen,Their missed three,24,"Matthew Verkamp (6), Aidan Crawford (6), Chris Cain (4)",24% offensive rebound on 119 of 133 misses (14 unpaired),False
+Cal Lutheran Kingsmen,Their missed two-point jumper,22,"Joseph Seifu (2), Josh DeVore (2), Aidan Crawford (2)",22% offensive rebound on 37 of 44 misses (7 unpaired),False
+Cal Lutheran Kingsmen,Their missed three,23,"Matthew Verkamp (6), Aidan Crawford (6), Josh DeVore (5)",23% offensive rebound on 130 of 147 misses (17 unpaired),False
 Cal Lutheran Kingsmen,Their missed free throw,14,"Josh DeVore (1), Chris Cain (1)",14% offensive rebound on 14 of 20 misses (6 unpaired),False
-Cal Lutheran Kingsmen,All their misses,22,"Matthew Verkamp (9), Aidan Crawford (9), Chris Cain (8)",22% offensive rebound on 219 of 250 misses (31 unpaired),False
+Cal Lutheran Kingsmen,All their misses,22,"Aidan Crawford (10), Matthew Verkamp (9), Josh DeVore (8)",22% offensive rebound on 237 of 271 misses (34 unpaired),False
 Cal Lutheran Kingsmen,Opponent missed layup / dunk,62,"Josh DeVore (11), Matthew Verkamp (5), Cody Shen (3)",They secure 62% of 52 opponent misses (14 unpaired),False
-Cal Lutheran Kingsmen,Opponent missed two-point jumper,92,"Josh DeVore (8), Aidan Crawford (6), Matthew Verkamp (6)",They secure 92% of 37 opponent misses (2 unpaired),False
-Cal Lutheran Kingsmen,Opponent missed three,73,"Matthew Verkamp (21), Josh DeVore (14), Aidan Crawford (10)",They secure 73% of 128 opponent misses (17 unpaired),False
+Cal Lutheran Kingsmen,Opponent missed two-point jumper,92,"Josh DeVore (8), Matthew Verkamp (7), Aidan Crawford (6)",They secure 92% of 39 opponent misses (2 unpaired),False
+Cal Lutheran Kingsmen,Opponent missed three,73,"Matthew Verkamp (22), Josh DeVore (15), Aidan Crawford (10)",They secure 73% of 130 opponent misses (18 unpaired),False
 Cal Lutheran Kingsmen,Opponent missed free throw,84,"Matthew Verkamp (5), Josh DeVore (3), Aidan Crawford (3)",They secure 84% of 19 opponent misses (5 unpaired),False
-Cal Lutheran Kingsmen,All opponent misses,74,"Matthew Verkamp (37), Josh DeVore (36), Aidan Crawford (22)",They secure 74% of 236 opponent misses (38 unpaired),False
+Cal Lutheran Kingsmen,All opponent misses,75,"Matthew Verkamp (39), Josh DeVore (37), Aidan Crawford (22)",They secure 75% of 240 opponent misses (39 unpaired),False
