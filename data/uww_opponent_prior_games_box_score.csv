@@ -23,7 +23,7 @@ Caltech Beavers,2026-12-05,Caltech Beavers,Josh Balami,2,1,7,0,2,0,1,0,0,1,0,0,3
 Caltech Beavers,2026-12-05,Caltech Beavers,Pranit Gunjal,11,5,8,0,1,1,1,3,1,2,0,0,1,2,4,62.5,0.0,100.0,27.8,False
 Caltech Beavers,2026-12-05,Caltech Beavers,Stuart Florescu,6,3,9,0,1,0,0,1,8,3,0,1,2,1,9,33.3,0.0,,35.3,False
 George Fox Bruins,2026-11-24,Cal Lutheran Kingsmen,Aidan Crawford,3,1,5,1,3,0,0,2,5,3,2,2,3,2,7,20.0,33.3,,21.9,False
-George Fox Bruins,2026-11-24,Cal Lutheran Kingsmen,Cade Collins,15,4,13,1,9,6,6,0,0,0,0,0,4,0,0,30.8,11.1,100.0,30.8,True
+George Fox Bruins,2026-11-24,Cal Lutheran Kingsmen,Cade Collins,15,4,13,1,9,0,0,0,0,0,0,0,4,0,0,30.8,11.1,,30.8,True
 George Fox Bruins,2026-11-24,Cal Lutheran Kingsmen,Chris Cain,2,1,1,0,0,0,0,2,1,0,0,0,1,1,3,100.0,,,5.5,False
 George Fox Bruins,2026-11-24,Cal Lutheran Kingsmen,Dante Ventura,2,1,3,0,1,0,0,0,0,0,0,0,0,0,0,33.3,0.0,,7.1,False
 George Fox Bruins,2026-11-24,Cal Lutheran Kingsmen,Hunter Marumoto,5,1,3,0,2,3,3,0,1,1,2,2,1,2,1,33.3,0.0,100.0,24.2,False
@@ -51,7 +51,7 @@ George Fox Bruins,2026-11-24,George Fox Bruins,Rylan Nelson,4,2,4,0,2,0,2,1,0,0,
 George Fox Bruins,2026-11-24,George Fox Bruins,Vanndon Heard,0,0,1,0,0,0,0,1,0,0,0,1,0,3,1,0.0,,,9.9,False
 George Fox Bruins,2026-11-24,George Fox Bruins,William Alseth,6,2,4,0,0,2,4,1,3,0,0,1,2,3,4,50.0,,50.0,22.0,False
 Hardin-Simmons Cowboys,2026-11-06,Cal Lutheran Kingsmen,Aidan Crawford,8,3,7,1,3,1,2,0,4,2,3,0,3,1,4,42.9,33.3,50.0,19.7,False
-Hardin-Simmons Cowboys,2026-11-06,Cal Lutheran Kingsmen,Cade Collins,2,0,4,0,1,2,2,0,0,0,0,0,0,0,0,0.0,0.0,100.0,13.5,False
+Hardin-Simmons Cowboys,2026-11-06,Cal Lutheran Kingsmen,Cade Collins,2,0,4,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,13.5,False
 Hardin-Simmons Cowboys,2026-11-06,Cal Lutheran Kingsmen,Cody Shen,11,5,8,0,1,1,2,0,3,3,3,1,2,3,3,62.5,0.0,50.0,23.7,True
 Hardin-Simmons Cowboys,2026-11-06,Cal Lutheran Kingsmen,Danny Ryan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.3,False
 Hardin-Simmons Cowboys,2026-11-06,Cal Lutheran Kingsmen,Dante Ventura,3,1,2,1,2,0,0,1,0,0,0,0,0,0,1,50.0,50.0,,7.4,False
@@ -106,7 +106,7 @@ Lewis & Clark Pioneers,2026-11-22,Lewis & Clark Pioneers,Ryder Malm,8,3,6,1,2,1,
 Lewis & Clark Pioneers,2026-11-22,Lewis & Clark Pioneers,Thomas Meehleib,12,4,7,1,3,3,3,1,0,1,1,0,0,2,1,57.1,33.3,100.0,8.4,False
 Lewis & Clark Pioneers,2026-11-22,Lewis & Clark Pioneers,Yigit Arcan,13,4,10,3,6,2,2,2,4,1,0,1,2,2,6,40.0,50.0,100.0,17.8,False
 Stevens Ducks,2026-11-13,Cal Lutheran Kingsmen,Aidan Crawford,14,6,12,0,2,2,2,3,4,1,2,0,0,1,7,50.0,0.0,100.0,29.8,False
-Stevens Ducks,2026-11-13,Cal Lutheran Kingsmen,Cade Collins,2,0,3,0,3,2,2,0,0,0,0,0,2,0,0,0.0,0.0,100.0,13.4,False
+Stevens Ducks,2026-11-13,Cal Lutheran Kingsmen,Cade Collins,2,0,3,0,3,0,0,0,0,0,0,0,2,0,0,0.0,0.0,,13.4,False
 Stevens Ducks,2026-11-13,Cal Lutheran Kingsmen,Chris Cain,1,0,0,0,0,1,2,0,1,0,0,0,0,0,1,,,50.0,3.9,False
 Stevens Ducks,2026-11-13,Cal Lutheran Kingsmen,Cody Shen,11,4,10,1,4,2,4,0,3,2,2,0,5,4,3,40.0,25.0,50.0,27.6,True
 Stevens Ducks,2026-11-13,Cal Lutheran Kingsmen,Dante Ventura,3,1,2,1,2,0,0,0,0,0,0,0,0,1,0,50.0,50.0,,9.1,False
@@ -126,7 +126,7 @@ Stevens Ducks,2026-11-13,Stevens Ducks,Kyle Maddison,13,4,13,2,8,3,4,0,6,1,1,0,2
 Stevens Ducks,2026-11-13,Stevens Ducks,Peter Gray,0,0,1,0,1,0,0,0,1,0,0,0,1,1,1,0.0,0.0,,2.7,False
 Stevens Ducks,2026-11-13,Stevens Ducks,Tommy Scholl,21,7,11,3,6,4,5,2,3,1,0,0,5,1,5,63.6,50.0,80.0,36.8,False
 Trinity (TX) Tigers,2026-11-07,Cal Lutheran Kingsmen,Aidan Crawford,14,6,12,2,7,0,0,0,0,3,4,2,0,1,0,50.0,28.6,,21.6,False
-Trinity (TX) Tigers,2026-11-07,Cal Lutheran Kingsmen,Cade Collins,13,4,6,3,3,2,2,0,0,0,0,0,0,0,0,66.7,100.0,100.0,14.7,False
+Trinity (TX) Tigers,2026-11-07,Cal Lutheran Kingsmen,Cade Collins,13,4,6,3,3,0,0,0,0,0,0,0,0,0,0,66.7,100.0,,14.7,False
 Trinity (TX) Tigers,2026-11-07,Cal Lutheran Kingsmen,Cody Shen,12,5,10,2,5,0,0,1,2,1,0,0,2,0,3,50.0,40.0,,22.0,True
 Trinity (TX) Tigers,2026-11-07,Cal Lutheran Kingsmen,Danny Ryan,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,,1.1,False
 Trinity (TX) Tigers,2026-11-07,Cal Lutheran Kingsmen,Dante Ventura,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,2.7,False
