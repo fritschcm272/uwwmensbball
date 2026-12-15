@@ -5713,3 +5713,10 @@ Fox" -- it was 84-87).
   with no player and 71's box score drops a row with no player (George Fox box 78, events 84). (3) 87 `_lu_read` no
   longer crashes on a count past five. A team-named "player" ("Cal Lutheran Defensive Rebound") is not counted as a starter.
   Not recoverable from either source: the missing player's rebounds, assists, steals and missed free throws.
+* (12/15, the 07:49 brief) **CONFIRMED BUG (fixed, 71 + 42): "Late in games: ... don't foul DeVore or Collins" -- Collins
+  100% (12 of 12).** The free throws `pbp_fill_missing` puts back are only ever MADE ones (his misses are lost with him), so
+  his FT% read 100%, the header said "Don't foul late" and the team's line went 76% -> 80%. Reconstructed free throws now
+  count for points but not FTM / FTA in both box-score builders (`reconstructed` column on the events). Verified in the
+  07:49 run: every Cal Lutheran game's box score adds up to the final score (64 71 69 76 84 67 87), 74.0 a game, all
+  472 stints five players, Collins 13-31 minutes, starts George Fox and Whittier. Pace 78.7 is real: their possessions
+  match their opponents' game by game (George Fox went to OT, 96 each).
