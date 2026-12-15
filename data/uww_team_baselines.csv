@@ -1,10 +1,10 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,145,0.708,2
-Alma Scots,offense,half court,134,0.706,2
-Alma Scots,offense,transition,11,0.727,2
-Alma Scots,defense,all,143,1.044,2
-Alma Scots,defense,half court,132,1.037,2
-Alma Scots,defense,transition,11,1.127,2
+Alma Scots,offense,all,147,0.677,2
+Alma Scots,offense,half court,136,0.671,2
+Alma Scots,offense,transition,11,0.755,2
+Alma Scots,defense,all,145,0.977,2
+Alma Scots,defense,half court,134,0.957,2
+Alma Scots,defense,transition,11,1.218,2
 Cal Lutheran Kingsmen,offense,all,80,1.087,1
 Cal Lutheran Kingsmen,offense,half court,54,1.074,1
 Cal Lutheran Kingsmen,offense,transition,26,1.115,1
@@ -35,6 +35,9 @@ Elmhurst Bluejays,offense,transition,11,1.091,1
 Elmhurst Bluejays,defense,all,67,0.871,1
 Elmhurst Bluejays,defense,half court,55,0.817,1
 Elmhurst Bluejays,defense,transition,12,1.116,1
+Gustavus Adolphus,offense,all,92,0.904,1
+Gustavus Adolphus,offense,half court,79,0.916,1
+Gustavus Adolphus,offense,transition,13,0.831,1
 Gustavus Adolphus Golden Gusties,offense,all,47,0.906,1
 Gustavus Adolphus Golden Gusties,offense,half court,46,0.904,1
 Gustavus Adolphus Golden Gusties,offense,transition,1,1.0,1
@@ -59,21 +62,33 @@ Ripon Red Hawks,offense,transition,12,1.083,1
 Ripon Red Hawks,defense,all,85,0.818,1
 Ripon Red Hawks,defense,half court,69,0.819,1
 Ripon Red Hawks,defense,transition,16,0.811,1
-UW-Whitewater,offense,all,524,0.893,7
-UW-Whitewater,offense,half court,447,0.869,7
-UW-Whitewater,offense,transition,77,1.03,7
-UW-Whitewater,defense,all,500,0.832,7
-UW-Whitewater,defense,half court,428,0.789,7
-UW-Whitewater,defense,transition,72,1.083,7
+St. Scholastica Saints,offense,all,76,0.807,1
+St. Scholastica Saints,offense,half court,64,0.825,1
+St. Scholastica Saints,offense,transition,12,0.708,1
+St. Scholastica Saints,defense,all,70,1.043,1
+St. Scholastica Saints,defense,half court,56,0.925,1
+St. Scholastica Saints,defense,transition,14,1.514,1
+UW-Whitewater,offense,all,526,0.875,7
+UW-Whitewater,offense,half court,449,0.846,7
+UW-Whitewater,offense,transition,77,1.043,7
+UW-Whitewater,defense,all,502,0.822,7
+UW-Whitewater,defense,half court,430,0.778,7
+UW-Whitewater,defense,transition,72,1.088,7
 Wisconsin Lutheran Warriors,offense,all,66,0.929,1
 Wisconsin Lutheran Warriors,offense,half court,64,0.936,1
 Wisconsin Lutheran Warriors,offense,transition,2,0.7,1
 Wisconsin Lutheran Warriors,defense,all,65,0.717,1
 Wisconsin Lutheran Warriors,defense,half court,62,0.703,1
 Wisconsin Lutheran Warriors,defense,transition,3,1.0,1
-Wisconsin-(Platteville) Pioneers,offense,all,79,1.025,1
-Wisconsin-(Platteville) Pioneers,offense,half court,67,0.94,1
-Wisconsin-(Platteville) Pioneers,offense,transition,12,1.5,1
+Wisconsin-(Platteville) Pioneers,offense,all,163,0.969,2
+Wisconsin-(Platteville) Pioneers,offense,half court,142,0.856,2
+Wisconsin-(Platteville) Pioneers,offense,transition,21,1.733,2
 Wisconsin-(Platteville) Pioneers,defense,all,83,0.749,1
 Wisconsin-(Platteville) Pioneers,defense,half court,76,0.716,1
 Wisconsin-(Platteville) Pioneers,defense,transition,7,1.114,1
+Wisconsin-(River Falls) Falcons,offense,all,70,1.043,1
+Wisconsin-(River Falls) Falcons,offense,half court,56,0.925,1
+Wisconsin-(River Falls) Falcons,offense,transition,14,1.514,1
+Wisconsin-(River Falls) Falcons,defense,all,76,0.807,1
+Wisconsin-(River Falls) Falcons,defense,half court,64,0.825,1
+Wisconsin-(River Falls) Falcons,defense,transition,12,0.708,1
