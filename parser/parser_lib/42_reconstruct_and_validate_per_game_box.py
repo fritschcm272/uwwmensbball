@@ -15,6 +15,13 @@ player_events["is_3pm"] = player_events["is_fgm"] & (player_events["shot_type"] 
 player_events["is_3pa"] = player_events["is_fga"] & (player_events["shot_type"] == "3")
 player_events["is_ftm"] = player_events["event_type"] == "free_throw_made"
 player_events["is_fta"] = player_events["event_type"].isin(["free_throw_made", "free_throw_missed"])
+# CONFIRMED BUG (fixed 12/15: "don't foul Collins late -- 100% (12 of 12)"). A free throw put back from the score column
+# (18 pbp_fill_missing: a player missing from FastScout's play-by-play) is only ever a MADE one -- his misses are lost
+# with him -- so counting them made his free-throw percentage 100% and the late-game foul call said not to foul him.
+# Their points still count; they are left out of FTM / FTA.
+if "reconstructed" in player_events.columns:
+    _rc_ft = player_events["reconstructed"].notna() & player_events["event_type"].isin(["free_throw_made", "free_throw_missed"])
+    player_events.loc[_rc_ft, ["is_ftm", "is_fta"]] = False
 player_events["is_oreb"] = player_events["event_type"] == "rebound_offensive"
 player_events["is_dreb"] = player_events["event_type"] == "rebound_defensive"
 player_events["is_ast"] = player_events["event_type"] == "assist"
