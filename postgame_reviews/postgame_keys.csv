@@ -1,1 +1,14 @@
-
+opponent,game_date,result,group,key,measure,actual,baseline,verdict,note
+Alma Scots,2026-12-12,W,Offense,Dominate them inside!!!,Our 2P%,54.54545454545455,47.12041884816754,Done,18-33 inside the arc; baseline = our 2P% before this game
+Alma Scots,2026-12-12,W,Offense,Against their man-to-man: run Motion – Rhino and Motion – Zoom,,,,Not measurable,nothing in the box score or the tagged film measures this one -- judge it on film
+Alma Scots,2026-12-12,W,Offense,They take away catch-and-shoot jumpers -- have a counter ready,Our 3P%,40.0,31.5,Done,8-20; baseline = our 3P% before the game
+Alma Scots,2026-12-12,W,Defense,Box out Guerrazzi on every shot,Luciano Guerrazzi: rebounds (2 offensive),6.0,9.8,Done,
+Alma Scots,2026-12-12,W,Defense,Take away their go-to play calls: Set #1 and Set #2,"Set #1, Set #2",,,Not measurable,this game's possessions aren't tagged
+Alma Scots,2026-12-12,W,Defense,Don't allow Alma to drive to the basket,Our 2P%,54.54545454545455,47.12041884816754,Done,18-33 inside the arc; baseline = our 2P% before this game
+Alma Scots,2026-12-12,W,Intangibles,"Transition decides it: run after our stops, sprint back after our misses",Alma transition PPP,0.625,1.2160431654676258,Done,"8 trips, 5 points; baseline = what we allowed in transition before this game"
+Alma Scots,2026-12-12,W,Intangibles,Get a shot up early in the shot clock,Our shots before the late clock (% of possessions),62.16216216216216,64.4186046511628,Even,74 possessions with a shot-clock tag; baseline = film before this game
+Alma Scots,2026-12-12,W,Intangibles,If we get up 10+: expect more screens for the ball,,,,Not measurable,nothing in the box score or the tagged film measures this one -- judge it on film
+Alma Scots,2026-12-12,W,Personnel,Dugener is a three-point threat and very good with catch-and-shoot threes,Adam Dugener: 3P% (2-8),25.0,49.1,Done,baseline = his 3P% in the brief
+Alma Scots,2026-12-12,W,Personnel,"Late in games: foul St. Martin, Dudas and Guerrazzi","Dalton Dudas: points (3-6 FG, 0-0 3P)",8.0,6.0,Missed,baseline = his points a game in the brief
+Alma Scots,2026-12-12,W,Personnel,"Late in games: foul St. Martin, Dudas and Guerrazzi","Logan St. Martin: points (2-5 FG, 0-0 3P)",4.0,3.2,Even,baseline = his points a game in the brief
+Alma Scots,2026-12-12,W,Personnel,"Alma's Dugener, Sykes, Bradley combo struggles at both ends",Their group on the floor (3 named),1.0,0.0,Too few to judge,1.9 minutes together; our +/- while they were on

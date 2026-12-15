@@ -139,6 +139,10 @@ for path in pbp_files:
               f"back to the schedule's FIRST '{opponent_short}' meeting ({file_game_date}). If UWW "
               f"plays this opponent more than once, rename the file so the two games stay distinct.")
     events = build_pbp_events(raw_df, opponent_short, file_game_date)
+    # (12/14) the same repair as the opponents' games (pbp_fill_missing in 18): our own play-by-play can lose a player too
+    _gid36 = pbp_synergy_gid(file_game_date, "Whitewater", opponent_short)
+    events = pbp_fill_missing(events, "UW-Whitewater", f"{file_game_date} vs {opponent_short}", _gid36)
+    events = pbp_fill_missing(events, opponent_short, f"{file_game_date} vs {opponent_short}", _gid36, score_col="opp_score")
     n_unclassified = (events["event_type"] == "unclassified").sum()
     print(f"  Parsed '{opponent_short}': {len(events)} events" + (f" ({n_unclassified} UNCLASSIFIED -- inspect raw_text)" if n_unclassified else ""))
     pbp_events_list.append(events)

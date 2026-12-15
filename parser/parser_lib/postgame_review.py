@@ -115,15 +115,20 @@ def _brief_keys(s):
             for p in parts:
                 hd = re.match(r"(.*?)</div>", p, re.S)
                 head = _tx(hd.group(1)) if hd else _tx(p)[:120]
-                body = " ".join(_tx(x) for x in re.findall(r"<li>(.*?)</li>", p, re.S)) or _tx(p[hd.end():] if hd else "")
-                keys.append({"group": grp.split(",")[0].split()[0].title() if grp else "", "headline": head, "text": body})
+                bl_ = [_tx(re.sub(r'<span class="pc-flag[^"]*"[^>]*>.*?</span>', "", x, flags=re.S))
+                       for x in re.findall(r"<li>(.*?)</li>", p, re.S)]
+                bl_ = [x for x in bl_ if x]
+                body = " ".join(bl_) or _tx(p[hd.end():] if hd else "")
+                keys.append({"group": grp.split(",")[0].split()[0].title() if grp else "", "headline": head, "text": body,
+                             "bullets": bl_ or ([body] if body else [])})
     if not keys:
         for m in re.finditer(r'<div class="ktv-sentence">(.*?)(?=<div class="ktv-sentence">|<div class="sect|</section)', s, re.S):
             t = _tx(m.group(1))
             t = re.sub(r"^\d+\.\s*", "", t)
             t = re.sub(r"\s+\d{2,3}\s+(Data-Driven|Lineup Scouting|Keys to Victory|Game Plan|Player Tendencies|Staff).*$", "", t)
             head, _, rest = t.partition(" — ")
-            keys.append({"group": "", "headline": head.strip().rstrip("."), "text": rest.strip()})
+            keys.append({"group": "", "headline": head.strip().rstrip("."), "text": rest.strip(),
+                         "bullets": [x.strip() for x in re.split(r"(?<=[.!?])\s+(?=[A-Z])", rest.strip()) if x.strip()]})
     return keys
 
 
@@ -141,7 +146,7 @@ def player_lines(text, names):
         if best and best not in out:
             rest = dict((lab, _f(v)) for v, lab in re.findall(r"([\d.]+|--) (REB|AST|STL|BLK|TO|FG%|3P%|FT%)", g.group(4)))
             out[best] = {"gp": int(g.group(1)), "min": _f(g.group(2)), "pts": _f(g.group(3)), "reb": rest.get("REB"),
-                         "ast": rest.get("AST"), "fg": rest.get("FG%"), "fg3": rest.get("3P%")}
+                         "ast": rest.get("AST"), "fg": rest.get("FG%"), "fg3": rest.get("3P%"), "ft": rest.get("FT%")}
     return out
 
 
@@ -267,6 +272,10 @@ def measure_key(key, ctx):
                         "note": "did not play"})
         elif re.search(r"box[- ]?out|glass|rebound|board", hl):
             add(f"{n}: rebounds ({int(ln['OREB'])} offensive)", ln["REB"], pa and pa["reb"], False, 0.5, "{:.0f}")
+        elif re.search(r"\blate\b", hl) and re.search(r"\bfoul\b", hl) and not re.search(r"don'?t foul", hl):
+            # (a late-game foul key: we foul him because he misses free throws -- did he?)
+            add(f"{n}: FT% ({int(ln['FTM'])}-{int(ln['FTA'])})", _pct(ln["FTM"], ln["FTA"]), pa and pa.get("ft"), False, 5.0,
+                "{:.0f}", "baseline = his FT% in the brief", n=int(ln["FTA"]), nmin=1)
         elif re.search(r"\bfoul (him|them)\b|\battack\b|\bgo at\b|\bhunt\b", hl) and not re.search(r"don'?t foul", hl):
             add(f"{n}: fouls", ln["PF"], 3.0, True, 0.5, "{:.0f}", "an attack-him key: 3+ fouls on him counts as done")
         elif re.search(r"three|3-point|\b3s\b|close ?out|shooter", hl):
@@ -425,6 +434,331 @@ def _topics(text):
     return out
 
 
+# ---------------------------------------------------------------------------------------------- the key's bullets
+# CONFIRMED CHANGE (requested 12/14: "The analysis for this should evaluate more of the bullet points that were from the
+# scouting report."). Every bullet under a key is read for the claims it makes, and each claim is checked against the game:
+#   * a shooting percentage -- from three, catch-and-shoot threes, off the dribble, on drives, at the rim, inside the arc,
+#     from the line, from the field -- for the player named just before it, else the bullet's / key's player or team
+#   * points per possession on a kind of play (spot-up, P&R, roll man, post-up, cut, transition, off screen, hand off,
+#     isolation, putbacks, catch-and-shoot jumpers, at the rim, early / late in the shot clock)
+#   * offensive rebounding ("get back 33% of their own misses"), a season average quoted for both teams, a scoring average
+#   * play calls named with their record ("when they run Horns #1 (1/1)", "Motion - Zoom (1.50 PPP, 6 Poss)")
+#   * the screener's side of a ball screen, a lineup's offense / defense, and the share of a defense ("plays zone 99%")
+# Whose number it is: "they give up / hold teams to / teams ... against <them>" is OUR offense; "teams ... against us" is
+# theirs. A bullet nothing can check is still listed, so every bullet of the brief shows up in the review.
+_PT_WORDS = (("p&r roll man", r"roll man|rolls? to the basket|\bscreener\b|\bpops?\b|\bslips?\b"),
+             ("p&r ball handler", r"p&r ball ?handler|ball[- ]screen handler|pick[- ]and[- ]roll handler|\bball screens?\b(?! defen)"), ("spot-up", r"spot[- ]?ups?"),
+             ("post-up", r"post[- ]?ups?|out of the post|in the post"), ("cut", r"\bcuts?\b|cutting|cutter"),
+             ("transition", r"transition"), ("off screen", r"off (a )?screens?|off-screen"), ("hand off", r"hand ?offs?|\bdho"),
+             ("isolation", r"\biso\b|isolation"), ("offensive rebound", r"putbacks?|offensive rebounder"),
+             ("@catch", r"catch[- ]and[- ]shoot"), ("@rim", r"at the rim|at the basket"), ("@drive", r"\bdrives?\b|driving"),
+             ("@early", r"early in the (half-court |shot )?(shot )?clock"), ("@late", r"late in the (half-court |shot )?(shot )?clock"))
+
+
+def _film(ctx, who, player=None):
+    """This game's possessions of one side ('us' / 'them'), or of one player -- inside a lineup key, only the possessions
+    that lineup played (ctx["group"] = (side, [surnames]))."""
+    f = ctx["film"]
+    if f.empty:
+        return f
+    f = f[f["offense_team"].astype(str) == (ctx["us_team"] if who == "us" else ctx["opp_team"])]
+    grp = ctx.get("group")
+    if grp and not player and grp[0] == who and "offense_lineup" in f.columns:
+        f = f[f["offense_lineup"].astype(str).apply(lambda L: all(w in L for w in grp[1]))]
+    if player:
+        f = f[f["player"].astype(str).map(_sq) == _sq(player)]
+    return f
+
+
+def _kind(f, kind):
+    """The possessions of one kind of play, from Synergy's own description (and the shot-clock tag)."""
+    if f.empty:
+        return f
+    s = f["synergy_string"].astype(str) if "synergy_string" in f.columns else pd.Series("", index=f.index)
+    pt = f["synergy_play_type"].astype(str).str.lower() if "synergy_play_type" in f.columns else pd.Series("", index=f.index)
+    three = s.str.contains(r"Long/3pt|Make 3 Pts|Miss 3 Pts")
+    if kind == "@catch":
+        return f[s.str.contains("No Dribble Jumper")]
+    if kind == "@pnr_catch":                 # (he finished a play the ball handler passed out of a ball screen)
+        return f[s.str.contains("P&R Ball Handler") & s.str.contains("Ball Delivered")]
+    if kind == "@catch3":
+        return f[s.str.contains("No Dribble Jumper") & three]
+    if kind == "@dribble":
+        return f[s.str.contains(r"(?<!No )Dribble Jumper|Pull Up")]
+    if kind == "@rim":
+        return f[~three & s.str.contains(r"Basket|At Rim|Layup|Dunk", case=False)]
+    if kind == "@drive":
+        return f[s.str.contains(r"Drives|Drive Baseline")]
+    if kind in ("@early", "@late"):
+        sc = f["shot_clock_situation"].astype(str).str.lower() if "shot_clock_situation" in f.columns else pd.Series("", index=f.index)
+        return f[sc.str.contains(kind[1:]) & ~pt.eq("transition")]
+    if kind == "p&r roll man":               # (the screener: Synergy's roll / pop / slip, or the coaches' screener tags)
+        scr = f["screener_actions"].astype(str).str.strip().replace("nan", "") if "screener_actions" in f.columns \
+            else pd.Series("", index=f.index)
+        return f[pt.eq(kind) | s.str.contains(r"Pick and Pops|Slips the Pick|Rolls to Basket") | scr.ne("")]
+    return f[pt == kind]
+
+
+def _made(f):
+    """(made, attempts) of the field-goal tries on these possessions."""
+    s = f["synergy_string"].astype(str) if len(f) and "synergy_string" in f.columns else pd.Series(dtype=str)
+    sh = s.str.contains(r"Make \d Pts|Miss \d Pts")
+    return int((sh & s.str.contains(r"Make \d Pts")).sum()), int(sh.sum())
+
+
+def _bullet_subject(b, key, ctx, side):
+    """(who, player) the bullet is about: a player it names, else the team it speaks of, else the key's player / side."""
+    bl = b.lower()
+    osn = re.escape(ctx["opp_short"].lower())
+    if re.search(r"^(they|" + osn + r")\b.{0,25}\b(give up|allow|hold teams|hold opponents)|teams (shoot|score|make)[^.]*against "
+                 + osn + r"|against them\b", bl):
+        return "us", None                     # (what they allow = what we should get)
+    if re.search(r"\b(teams|opponents) (shoot|score|make|get)[^.]*against us|\bwe (give up|allow)\b", bl):
+        return "them", None
+    for n in _names_in(b, ctx["opp_roster"]):
+        return "them", n
+    for n in _names_in(b, ctx["us_roster"]):
+        return "us", n
+    if re.search(r"^(we|our)\b|\bwe (shoot|score|get|are)\b", bl):
+        return "us", None
+    if re.search(r"^(they|their|" + osn + r")\b", bl):
+        return "them", None
+    hp = _names_in(key["headline"], ctx["opp_roster"])
+    if hp:
+        return "them", hp[0]
+    hu = _names_in(key["headline"], ctx["us_roster"])
+    if hu:
+        return "us", hu[0]
+    return side, None
+
+
+def measure_bullet(b, key, ctx, side):
+    """[{measure, actual, baseline, verdict, note}] for one bullet of a key."""
+    g = ctx["game"]
+    who0, pl0 = _bullet_subject(b, key, ctx, side)
+    bl = b.lower()
+    ctx["group"] = None
+    if re.search(r"\b(combo|lineup|unit|trio)\b", key["headline"].lower()):
+        _nm = [w for w in re.findall(r"[A-Z][A-Za-z'\-]+", re.split(r"\bwith\b|'s\b|\bthe\b", key["headline"])[-1])
+               if any(_sur(n) == w for n in ctx["opp_roster"] + ctx["us_roster"])]
+        if len(_nm) >= 2:
+            _th = sum(any(_sur(n) == w for n in ctx["opp_roster"]) for w in _nm) >= \
+                sum(any(_sur(n) == w for n in ctx["us_roster"]) for w in _nm)
+            ctx["group"] = ("them" if _th else "us", _nm)
+    res, seen = [], set()
+    roster = [(n, "them") for n in ctx["opp_roster"]] + [(n, "us") for n in ctx["us_roster"]]
+    roster = [(n, w) for n, w in roster if len(n) > 4 and n.strip().upper() != "TEAM" and " " in n.strip()]
+
+    def lab(who, pl, x):
+        return f"{pl}: {x}" if pl else f"{'Our' if who == 'us' else ctx['opp_short']} {x}"
+
+    def boxof(who, pl):
+        return (ctx["box_us"] if who == "us" else ctx["box_them"]).get(pl) if pl else g[who]
+
+    def near(pos):
+        """The player named closest before this point of the bullet (within 45 characters), with his side."""
+        best = None
+        for n, w in roster:
+            for nm_ in (n, _sur(n)):
+                i = bl.rfind(nm_.lower(), max(0, pos - 45), pos)
+                if i >= 0 and (best is None or i > best[0]):
+                    best = (i, n, w)
+        return (best[2], best[1]) if best else (who0, pl0)
+
+    def add(measure, actual, base, higher_good, tol, fmt="{:.0f}", note="", n=None, nmin=0):
+        if measure in seen:
+            return
+        seen.add(measure)
+        v = _verdict(actual, base, higher_good, tol)
+        if n is not None and n < nmin and v != "Not measurable":
+            v, note = "Too few to judge", (note + "; " if note else "") + f"only {n}"
+        res.append({"measure": measure, "actual": actual, "baseline": base, "verdict": v, "fmt": fmt, "note": note})
+
+    def nomeasure(measure, note):
+        if measure not in seen:
+            seen.add(measure)
+            res.append({"measure": measure, "actual": None, "baseline": None, "verdict": "Not measurable", "fmt": "{}",
+                         "note": note})
+
+    # 0. offensive rebounding ("Alma get back 33% of their own misses", "we secure 67% of opponents' missed threes")
+    used = set()
+    for m in re.finditer(r"get back (\d+)% of their (own )?(misses|missed shots)", bl):
+        w = "them" if who0 == "them" or pl0 else who0
+        add(lab(w, None, "offensive rebound %"), g[w]["orb"], float(m.group(1)), w == "us", 3.0, "{:.0f}",
+            f"{int(g[w]['OREB'])} offensive rebounds")
+        used.add(m.start(1))
+    for m in re.finditer(r"(\d+)%[^.]{0,30}(missed|misses|rebound)", bl):
+        used.add(m.start(1))
+    # 1. shooting percentages, each for the player named just before it; a number with no words of its own takes the kind
+    #    of the one before it ("Bradley drives the most (41, makes 61%), then Dugener (29, 55%)")
+    last_kind, prev_end = None, 0
+    for m in re.finditer(r"(\d+(?:\.\d+)?)%(?=\s*([^%;]{0,60}))", b):
+        if m.start(1) in used:
+            continue
+        pct, phrase = float(m.group(1)), m.group(2).lower()
+        pre = bl[max(prev_end, m.start() - 45): m.start()]          # (only the words since the last number)
+        prev_end = m.end()
+        ctxs = pre + " " + phrase
+        if re.search(r"of the time|of (their|our|his) (possessions|points|offense|shots)|of possessions|share|usage|on \d+% of",
+                     phrase + " " + pre[-12:]) or re.match(r"\s*(better|worse|more|less|higher|lower|below|above|"
+                                                            r"percentage points|points (better|worse|below|above))", phrase) \
+                or re.search(r"shot mix|\bmix\b", bl[max(0, m.start() - 40): m.start()]):
+            continue                         # (a share or a difference, not a shooting percentage)
+        who, pl = near(m.start())
+        hg = who == "us"
+        if pl and boxof(who, pl) is None:
+            nomeasure(pl, "did not play")
+            continue
+        bx = boxof(who, pl)
+        _kinds = (r"catch[- ]and[- ]shoot|off the dribble|pull[- ]?up|dribble jumper|\bdrives?\b|driving|at the rim|at the basket|"
+                  r"around the rim|three|3pt|3-point|from deep|beyond the arc|inside|twos|2-point|free throw|from the line|"
+                  r"\bft\b|from the field|overall|shooting|on everything|\bfg\b|\bmakes?\b")
+        if not re.search(_kinds, ctxs) and last_kind:
+            ctxs = last_kind
+        else:
+            last_kind = ctxs
+        for k_, rx, nm_ in (("@catch3", r"catch[- ]and[- ]shoot", "catch-and-shoot threes"),
+                            ("@dribble", r"off the dribble|pull[- ]?up|dribble jumper", "jumpers off the dribble"),
+                            ("@drive", r"\bdrives?\b|driving", "on drives"),
+                            ("@rim", r"at the rim|at the basket|around the rim", "at the rim")):
+            if re.search(rx, ctxs):
+                mk, at = _made(_kind(_film(ctx, who, pl), k_))
+                add(lab(who, pl, f"{nm_} ({mk}-{at})"), _pct(mk, at), pct, hg, 5.0,
+                    note="Synergy's description, this game", n=at, nmin=2)
+                break
+        else:
+            if re.search(r"three|3pt|3-point|from deep|beyond the arc", ctxs):
+                mk, at = int(bx["FG3M"]), int(bx["FG3A"])
+                add(lab(who, pl, f"3P% ({mk}-{at})"), _pct(mk, at), pct, hg, 3.0, n=at, nmin=2)
+            elif re.search(r"inside the arc|inside|twos|2-point|2pt", ctxs):
+                mk, at = int(bx["FGM"] - bx["FG3M"]), int(bx["FGA"] - bx["FG3A"])
+                add(lab(who, pl, f"2P% ({mk}-{at})"), _pct(mk, at), pct, hg, 3.0, n=at, nmin=2)
+            elif re.search(r"free throw|from the line|\bft\b", ctxs):
+                mk, at = int(bx["FTM"]), int(bx["FTA"])
+                add(lab(who, pl, f"FT% ({mk}-{at})"), _pct(mk, at), pct, hg, 5.0, n=at, nmin=1)
+            elif re.search(r"from the field|overall|shooting|on everything|\bfg\b|\bmakes?\b", ctxs) \
+                    and not re.search(r"better|worse|than", phrase[:12]):
+                mk, at = int(bx["FGM"]), int(bx["FGA"])
+                add(lab(who, pl, f"FG% ({mk}-{at})"), _pct(mk, at), pct, hg, 3.0, n=at, nmin=2)
+    # 2. points per possession on a kind of play -- the FIRST number after the words is the one checked
+    for m in re.finditer(r"(\d\.\d\d)", b):
+        if not re.search(r"PPP|a possession|per possession|\bon (ours|theirs)\b|in transition|there\b",
+                         b[max(0, m.start() - 30): m.end() + 30]):
+            continue
+        if re.match(r"\s*(half-court |overall )?average|\s*(ppp )?when (he|they)\b", bl[m.end():]) \
+                or re.search(r"\bv\.?\s*$|\bagainst\s*$", bl[:m.start()]):
+            continue                                 # (the comparison average, not a claim)
+        # the kind of play named NEAREST the number wins, one named before it first ("an offensive rebounder ... 0.94
+        # PPP, then cutter 18%" is a putback number)
+        _cand = []
+        for pt, rx in _PT_WORDS:
+            for x in re.finditer(rx, bl[max(0, m.start() - 60): m.end() + 40]):
+                d_ = x.start() - min(60, m.start())
+                _cand.append((abs(d_) + (40 if d_ > 0 else 0), pt))
+        for _, pt in sorted(_cand)[:1]:
+            if True:
+                who, pl = near(m.start())
+                if re.search(r"\bwe (score|get)\b[^.]{0,30}$", bl[max(0, m.start() - 40): m.start()]):
+                    who, pl = "us", None
+                f = _kind(_film(ctx, who, pl), pt)
+                p = pd.to_numeric(f["points"], errors="coerce").dropna() if len(f) else pd.Series(dtype=float)
+                _ptn = {"p&r roll man": "as the screener", "@catch": "catch-and-shoot", "@rim": "at-the-rim", "@drive": "drive", "@early": "early-clock",
+                        "@late": "late-clock"}.get(pt, pt)
+                add(lab(who, pl, f"{_ptn} PPP ({len(p)} poss)"), float(p.mean()) if len(p) else None, float(m.group(1)), who == "us", 0.1,
+                    "{:.2f}", "this game's film", n=len(p), nmin=3)
+                break
+    # 3. play calls named with their record ("Horns #1 (1/1)", "Motion – Rhino (2.13 PPP, 3 Poss)")
+    calls = re.findall(r"([A-Z][\w#&'./-]*(?: (?:–|-|[\w#&'./]+)){0,3}?) \((?:\d+\s*/\s*\d+|\d\.\d\d PPP)", b)
+    _rs = {_sur(n).lower() for n, _ in roster} | {n.lower() for n, _ in roster}
+    calls = [c.strip() for c in calls if not any(w.lower().strip(",") in _rs for w in c.split())
+             and not re.search(r"\b(finishes|drives|shoots|scores|makes)\b", c)]
+    if calls:
+        who = "us" if re.search(r"\bour\b|\bwe\b", bl) and not re.search(r"\bthey\b|\btheir\b", bl) else who0
+        f = _film(ctx, who)
+        cols = [c for c in ("play_call", "play_set", "play_series", "play_call_detail") if c in f.columns]
+        tagged = int((f["decode_quality"].astype(str) != "Untagged").sum()) if len(f) and "decode_quality" in f.columns else 0
+        if not tagged:
+            nomeasure(f"{', '.join(calls)} in this game", "this game's possessions aren't tagged yet")
+        else:
+            want = {_sq(c) for c in calls}
+            hit = f[f[cols].astype(str).apply(lambda r_: any(_sq(v) in want for v in r_), axis=1)]
+            p = pd.to_numeric(hit["points"], errors="coerce").dropna()
+            extra = ""
+            if pl0 and len(hit):
+                mine = hit[hit["player"].astype(str).map(_sq) == _sq(pl0)]
+                extra = f"; {_sur(pl0)} finished {len(mine)} ({int(pd.to_numeric(mine['points'], errors='coerce').sum())} pts)"
+            add(f"{', '.join(calls)}: PPP when run ({len(p)} times)", float(p.mean()) if len(p) else None,
+                ctx["team_ppp"][who], who == "us", 0.05, "{:.2f}",
+                f"baseline = the team's PPP in this game; {tagged} possessions tagged" + extra, n=len(p), nmin=3)
+    # 4. the screener's side of a ball screen ("catching off a ball screen", "pops and slips", "usually off the ball screen")
+    if pl0 and re.search(r"catch(es|ing)? (the ball )?off (a|the) ball screen|kick[- ]?outs? off (a|the) ball screen", bl):
+        f = _kind(_film(ctx, who0, pl0), "@pnr_catch")
+        p = pd.to_numeric(f["points"], errors="coerce").dropna() if len(f) else pd.Series(dtype=float)
+        mk, at = _made(f)
+        add(f"{pl0}: catching off a ball screen ({len(p)} poss, {mk}-{at} FG)", float(p.mean()) if len(p) else None,
+            ctx["team_ppp"][who0], who0 == "us", 0.05, "{:.2f}",
+            "plays the ball handler passed out of a ball screen and he finished; baseline = the team's PPP",
+            n=len(p), nmin=2)
+    elif pl0 and re.search(r"off (a|the) ball screen|screener|\bpops?\b|\bslips?\b|\brolls?\b|pick and pop", bl) \
+            and not any(x["measure"].startswith(f"{pl0}: as the screener") for x in res):
+        f = _film(ctx, who0, pl0)
+        s = f["synergy_string"].astype(str) if len(f) else pd.Series(dtype=str)
+        scr = f.get("screener_actions", pd.Series("", index=f.index)).astype(str).str.strip().replace("nan", "") if len(f) \
+            else pd.Series(dtype=str)
+        sc = f[s.str.contains(r"P&R Roll Man|Pick and Pops|Slips the Pick|Rolls to Basket") | scr.ne("")] if len(f) else f
+        p = pd.to_numeric(sc["points"], errors="coerce").dropna() if len(sc) else pd.Series(dtype=float)
+        add(f"{pl0}: as the screener ({len(p)} poss)", float(p.mean()) if len(p) else None, ctx["team_ppp"][who0],
+            who0 == "us", 0.05, "{:.2f}", "Synergy roll / pop / slip and the coaches' screener tags; baseline = the team's PPP",
+            n=len(p), nmin=2)
+    # 5. a lineup's two ends ("On offense they score 0.55 PPP", "On defense they give up 1.07 PPP")
+    if re.search(r"\b(combo|lineup|unit|trio|five)\b", key["headline"].lower()):
+        named = [w for w in re.findall(r"[A-Z][A-Za-z'\-]+", re.split(r"\bwith\b|'s\b|\bthe\b", key["headline"])[-1])
+                 if w.lower() not in ("combo", "lineup", "unit", "trio", "and", "struggles", "at", "both", "ends")]
+        theirs = sum(any(_sur(n) == w for n in ctx["opp_roster"]) for w in named) > \
+            sum(any(_sur(n) == w for n in ctx["us_roster"]) for w in named)
+        for m in re.finditer(r"on (offense|defense)[^.]*?(\d\.\d\d)", bl):
+            end = m.group(1)
+            f = ctx["film"]
+            if f.empty or len(named) < 2:
+                break
+            team = ctx["opp_team"] if theirs else ctx["us_team"]
+            col, tcol = ("offense_lineup", "offense_team") if end == "offense" else ("defense_lineup", "defense_team")
+            if col not in f.columns:
+                break
+            x = f[(f[tcol].astype(str) == team) & f[col].astype(str).apply(lambda L: all(w in L for w in named))]
+            p = pd.to_numeric(x["points"], errors="coerce").dropna()
+            good_high = (end == "offense") != theirs           # their offense low = good; their defense high = good
+            add(f"The group's {end}: PPP {'scored' if end == 'offense' else 'allowed'} ({len(p)} poss)",
+                float(p.mean()) if len(p) else None, float(m.group(2)), good_high, 0.1, "{:.2f}", "this game's film",
+                n=len(p), nmin=3)
+    # 6. a season average quoted for both teams ("Season averages, blocks: we are at 3.0 and Olivet at 5.2")
+    m = re.search(r"season averages?, ([a-z ]+?): we are at ([\d.]+) and .+? at ([\d.]+)", bl)
+    if m:
+        c = {"blocks": "BLK", "assists": "AST", "steals": "STL", "turnovers": "TO", "rebounds": "REB", "points": "PTS",
+             "3pa": "FG3A", "offensive rebounds": "OREB"}.get(m.group(1).strip())
+        if c:
+            add(f"Our {m.group(1).strip()}", g["us"][c], float(m.group(2)), c != "TO", 0.5)
+            add(f"{ctx['opp_short']} {m.group(1).strip()}", g["them"][c], float(m.group(3)), c == "TO", 0.5)
+    # 7. a scoring average ("leads them at 24.4 a night", "16.5 points a game")
+    m = re.search(r"([\d.]+) (?:a night|points a game|ppg|points per game)", bl)
+    if m and pl0 and boxof(who0, pl0) is not None:
+        add(f"{pl0}: points", float(boxof(who0, pl0)["PTS"]), float(m.group(1)), who0 == "us", 1.0)
+    # 8. a share of the time in a defense ("Olivet plays 2-3 Zone 99% of the time on defense")
+    m = re.search(r"plays? ([\w\- ]*?(zone|man|press)[\w\- ]*?) (\d+)% of the time", bl)
+    if m:
+        f = _film(ctx, "us")                                  # their defense = our possessions
+        col = next((c for c in ("defense_faced", "defense_type") if c in f.columns), None)
+        x = f[f[col].astype(str).str.strip().replace("nan", "").ne("")] if col and len(f) else f.iloc[0:0]
+        if len(x):
+            sh = _pct(int(x[col].astype(str).str.lower().str.contains(m.group(2)).sum()), len(x))
+            res.append({"measure": f"Their defense: {m.group(2)} share ({len(x)} tagged)", "actual": sh,
+                        "baseline": float(m.group(3)), "fmt": "{:.0f}", "note": "a scouting claim, not a key we carry out",
+                        "verdict": "As scouted" if abs(sh - float(m.group(3))) <= 15 else "Not as scouted"})
+        else:
+            nomeasure(f"Their defense ({m.group(1)})", "our possessions of this game aren't tagged with the defense yet")
+    return res
+
+
 # ---------------------------------------------------------------------------------------------- one game
 def review_game(opp, gdate, brief, data):
     box = data["box"]
@@ -480,13 +814,35 @@ def review_game(opp, gdate, brief, data):
     ctx["lines"] = player_lines(brief["_text"], ctx["opp_roster"] + ctx["us_roster"])
     keys = []
     for k in brief["keys"]:
+        grp = k["group"] or ("Offense" if _side_of(k, ctx["opp_players"]) == "us" else "Defense")
+        side = _side_of(k, ctx["opp_players"])
         ms = measure_key(k, ctx)
         if not ms:
             ms = [{"measure": "", "actual": None, "baseline": None, "verdict": "Not measurable", "fmt": "{}",
-                   "note": "nothing in the box score or the tagged film measures this one -- judge it on film"}]
+                   "note": "nothing in the box score or the tagged film measures the headline -- see its bullets"}]
+        seen = {m_["measure"] for m_ in ms if m_["measure"]}
         for mm in ms:
-            keys.append(dict(group=k["group"] or ("Offense" if _side_of(k, ctx["opp_players"]) == "us" else "Defense"),
-                             key=k["headline"], **mm))
+            keys.append(dict(group=grp, key=k["headline"], bullet="", **mm))
+        for b in k.get("bullets") or []:
+            try:
+                bm = [x for x in measure_bullet(b, k, ctx, side) if x["measure"] not in seen]
+            except Exception as e_:
+                bm = [{"measure": "", "actual": None, "baseline": None, "verdict": "Not measurable", "fmt": "{}",
+                       "note": f"not read ({type(e_).__name__}: {e_})"}]
+            raw = bm
+            try:
+                raw = measure_bullet(b, k, ctx, side)
+            except Exception:
+                pass
+            seen |= {x["measure"] for x in bm}
+            if not bm and raw:
+                bm = [{"measure": "", "actual": None, "baseline": None, "verdict": "See above", "fmt": "{}",
+                       "note": "checked above: " + "; ".join(x["measure"] for x in raw if x["measure"])}]
+            if not bm:
+                bm = [{"measure": "", "actual": None, "baseline": None, "verdict": "Not measured", "fmt": "{}",
+                       "note": ""}]
+            for mm in bm:
+                keys.append(dict(group=grp, key=k["headline"], bullet=b, **mm))
     # starters / scorers
     # the brief's projected five: its starters strip (sf-n), else the first five of their players named after "Starters"
     ros = ctx["opp_roster"]
@@ -523,7 +879,8 @@ table{border-collapse:collapse;width:100%;font-size:.86rem} th{background:#F0EDF
 td{padding:5px 8px;border-top:1px solid #eee;vertical-align:top} td.n{text-align:right;white-space:nowrap}
 .v{font-weight:700;border-radius:10px;padding:1px 8px;white-space:nowrap;font-size:.78rem}
 .Done{background:#e6f4ea;color:#1e7b34}.Missed{background:#fdecea;color:#c62828}.Even{background:#fff3cd;color:#7a5200}
-.Not{background:#eee;color:#666}
+.Not{background:#eee;color:#666}.Too{background:#eee;color:#666}.As{background:#e3eefb;color:#1565c0}
+.bul{color:#555;font-size:.8rem;margin:3px 0 0 6px} tr.nm td{color:#999}
 .res{font-size:1.15rem;font-weight:700} .W{color:#1e7b34}.L{color:#c62828}
 .tiles{display:flex;gap:10px;flex-wrap:wrap} .tile{flex:1 1 160px;background:#fff;border:1px solid #e0e0e0;border-radius:8px;padding:10px}
 .tile .t{font-size:.7rem;color:#888;text-transform:uppercase;letter-spacing:.4px}.tile .b{font-size:1.25rem;font-weight:700;color:#4E2A84}
@@ -552,7 +909,7 @@ def key_scores(keys):
         by.setdefault(k["key"], []).append(k["verdict"])
     done = meas = nm = 0
     for v in by.values():
-        d, m = v.count("Done"), v.count("Missed")
+        d, m = v.count("Done"), v.count("Missed")          # ("As scouted" / "Not measured" don't count either way)
         if d or m or "Even" in v:
             meas += 1
             done += d > m
@@ -633,11 +990,23 @@ def build_report(reviews):
         # keys
         out.append("<h3>Keys to Victory</h3><div class='card'><table><tr><th>Card</th><th>Key</th><th>Measured by</th>"
                    "<th class='n'>Game</th><th class='n'>Brief / before</th><th>Verdict</th></tr>")
-        last = None
+        last, lastb = None, None
         for kk in r["keys"]:
             same = kk["key"] == last
             last = kk["key"]
-            out.append(f"<tr><td>{'' if same else e(kk['group'])}</td><td>{'' if same else '<b>' + e(kk['key']) + '</b>'}</td>"
+            b_ = kk.get("bullet") or ""
+            kcell = ("" if same else "<b>" + e(kk["key"]) + "</b>")
+            if b_ and b_ != lastb:
+                kcell += f"<div class='bul'>&bull; {e(b_)}</div>"
+            lastb = b_ if b_ else lastb if same else None
+            if b_ and kk["verdict"] == "See above":
+                out.append(f"<tr class='nm'><td></td><td>{kcell}</td><td colspan='4' class='mini'>{e(kk['note'])}</td></tr>")
+                continue
+            if b_ and kk["verdict"] == "Not measured":
+                out.append(f"<tr class='nm'><td>{'' if same else e(kk['group'])}</td><td>{kcell}</td>"
+                           "<td colspan='4' class='mini'>nothing in the box score or this game's film checks this one</td></tr>")
+                continue
+            out.append(f"<tr><td>{'' if same else e(kk['group'])}</td><td>{kcell}</td>"
                        f"<td>{e(kk['measure'])}<div class='mini'>{e(kk.get('note') or '')}</div></td>"
                        f"<td class='n'>{_fmt(kk['actual'], kk['fmt'])}</td><td class='n'>{_fmt(kk['baseline'], kk['fmt'])}</td>"
                        f"<td>{_vchip(kk['verdict'])}</td></tr>")
@@ -767,7 +1136,8 @@ def postgame_review(data_dir, out_dir, teams=None, briefs_dir=None, season_start
                 continue
             if games[(games["opponent"] == opp_) & (games["game_date"] == ds)].empty:
                 skipped.append(f"{ds} {opp_}: played, but its box score isn't in {os.path.basename(os.path.abspath(data_dir))}/ "
-                               "yet -- run parser_models or parser_brief (after FastScout posts the game), then run this again")
+                               "yet -- run parser_brief (after FastScout posts the game), then run this again. parser_models does not "
+                               "write the box score, schedule or lineups to data/; only parser_brief's export does")
     reviews.sort(key=lambda r: r["date"], reverse=True)
     os.makedirs(out_dir, exist_ok=True)
     kdf = pd.DataFrame([dict(opponent=r["opp"], game_date=r["date"],

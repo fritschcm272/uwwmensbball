@@ -2893,6 +2893,27 @@ def _syn_lookup(wanted):
                 if tid and tid not in done:
                     done.add(tid)
                     print(f"  [synergy] {t_}'s {_season_lab} games page: {_games_page(tid)} game(s)", flush=True)
+                    # CONFIRMED BUG (fixed 12/14, "Why is parser_models not bringing in more games?"): since 12/8 every
+                    # team's games page has loaded the same 28 games -- UW-Whitewater's. The page keeps the signed-in
+                    # team's filter and ignores teamAId, so no other team's game was ever found ("not in Synergy's game list
+                    # either" for every banked FastScout link). _syn_team_games -- written for this and never called --
+                    # sends Synergy's own game-list request again with the team swapped in.
+                    if not _syn_best_game({**cache["games"], **new_games}, d_, tw, ow):
+                        try:
+                            _known = set({**cache["teams"], **new_teams}.values()) | {state["us"]}
+                            _got = _syn_team_games(page, tid, _known)
+                        except Exception as _tge:
+                            _got = []
+                            print(f"  [synergy] {t_}'s own game list not read ({type(_tge).__name__}: {_tge})", flush=True)
+                        for g in _got:
+                            new_games[g["id"]] = _syn_game_rec(g)
+                            for side_ in ("homeTeam", "awayTeam"):
+                                tm = g.get(side_) or {}
+                                for nm_ in (tm.get("fullName"), tm.get("name")):
+                                    if nm_ and tm.get("id"):
+                                        new_teams[str(nm_)] = tm["id"]
+                        print(f"  [synergy] {t_}'s own game list (Synergy's request, team swapped in): {len(_got)} game(s)",
+                              flush=True)
                 elif tid is None:
                     print(f"  [synergy] {t_}: no Synergy team found among UW-Whitewater's games", flush=True)
             gid = _syn_best_game({**cache["games"], **new_games}, d_, tw, ow)
@@ -3175,10 +3196,13 @@ if RUN_FRAME_CAPTURE and not (SYNERGY_EDITOR_TEST and SYNERGY_EDITOR_TEST_ONLY):
         _bank_starters_all()           # banked games: both teams' starters from Synergy's box score (once)
     except Exception as _bse:
         print(f"  [bank] starters skipped ({type(_bse).__name__}: {_bse})", flush=True)
+    _bank_date = {}                                        # banked page -> its game date (for the capture order)
     for _b in (bank_games(with_unknown=True) if "bank_games" in globals() else []):
         _vis_sources.append(((f"{_b['date'].date()} " if _b["date"] is not None else "") + f"{_b['label']}"
                              + (f" (banked for {_b['for']})" if _b["for"] else " (banked)"),
                              _SST_BOXSCORE.format(gid=_b["gid"]), pd.Timestamp.max))
+        if _b["date"] is not None:
+            _bank_date[_SST_BOXSCORE.format(gid=_b["gid"])] = pd.Timestamp(_b["date"])
     # CONFIRMED CHANGE (requested: "why is it only capturing our games and not the opponent's games? I need it to do both").
     # Both were always in the list, but newest-first across everything, 2 a run -- so our own late-season games came first.
     # VISION_CAPTURE_FIRST = "opponent" now captures the UPCOMING OPPONENT's games (prev_games: theirs before facing us)
@@ -3372,9 +3396,21 @@ if RUN_FRAME_CAPTURE and not (SYNERGY_EDITOR_TEST and SYNERGY_EDITOR_TEST_ONLY):
     # Olivet waited). A banked game (BANK_GAMES / ADD_GAMES) is not in _vis_kind, so it sorted ahead of every UWW and upcoming-
     # opponent game. Now: VISION_ALSO_GAMES first, then UWW's and the upcoming opponent's games (VISION_CAPTURE_FIRST's side
     # first, newest first), then banked games with whatever slots are left.
-    _tier = lambda u: 0 if u in _force else (1 if u in _vis_kind else 2)                    # noqa: E731
-    _vis_sources = sorted({u: (l, u, d) for l, u, d in _vis_sources}.values(),
-                          key=lambda x: (_tier(x[1]), _vis_recent_idx.get(x[1], 0), _rank(x[1]), -x[2].value))
+    # CONFIRMED CHANGE (requested 12/14: "It should always do any UWW games first, then banked games in the GAMES parameter,
+    # then the next upcoming opponent's (chronological order)."). The capture order is now fixed: VISION_ALSO_GAMES /
+    # player-tracking games (asked for by name), then UW-Whitewater's games, then the banked games (BANK_GAMES / ADD_GAMES,
+    # and any hand-listed page), then the upcoming opponent's -- each group oldest first. VISION_CAPTURE_FIRST no longer
+    # changes it. VISION_MAX_GAMES_PER_RUN still caps a run, so the later groups get what slots are left.
+    _vis_date = {u: d for _l, u, d in _vis_sources}
+
+    def _when(u):
+        d_ = _bank_date.get(u) if u not in _vis_kind else _vis_date.get(u)
+        return d_ if d_ is not None and d_ not in (pd.Timestamp.max, pd.Timestamp.min) else pd.Timestamp.max
+
+    _tier = lambda u: (0 if u in _force else 1 if _vis_kind.get(u) == "uww" else 3 if _vis_kind.get(u) == "opponent"  # noqa: E731
+                       else 2)
+    _okey = lambda x: (_tier(x[1]), _when(x[1]).value)                                     # noqa: E731
+    _vis_sources = sorted({u: (l, u, d) for l, u, d in _vis_sources}.values(), key=_okey)
     _captured_urls = set(clip_frames["source_url"].dropna()) if not clip_frames.empty and "source_url" in clip_frames.columns else set()
     # CONFIRMED CHANGE (requested: "it should be the most previous unfinished UWW game and most previous unfinished opponent's
     # game"). Each side works on ONE game at a time: its most recent game that the coaches haven't finished. That game is
@@ -3389,6 +3425,14 @@ if RUN_FRAME_CAPTURE and not (SYNERGY_EDITOR_TEST and SYNERGY_EDITOR_TEST_ONLY):
             """(finished?, note) for a captured page."""
             _ff = set(f for x in clip_frames.loc[clip_frames["source_url"] == _u, "frame_files"].dropna().astype(str)
                       for f in x.split(";") if f)
+            # CONFIRMED BUG (fixed 12/14): a game captured under ANOTHER page of it (a banked box score, the schedule's
+            # editor playlist) has no frames under this URL, so it read "no play calls from it yet" forever and held up
+            # the side's next game even after the coaches tagged it. Both URLs carry Synergy's game id: match on that.
+            from urllib.parse import unquote as _unq
+            _gid = re.search(r"games/([0-9a-f]{24})", _unq(_unq(str(_u))))   # (the URL may be quoted: "%2f6ac2..." )
+            if not _ff and _gid:
+                _ff = set(f for x in clip_frames.loc[clip_frames["source_url"].astype(str).map(_unq).str.contains(_gid.group(1)),
+                                                     "frame_files"].dropna().astype(str) for f in x.split(";") if f)
             if _pc_last.empty or "frame_files" not in _pc_last.columns:
                 return False, "no play calls from it yet -- run the notebook through the Play review"
             _mine = _pc_last[_pc_last["frame_files"].astype(str).map(lambda x: any(f in _ff for f in x.split(";") if f))]
@@ -3409,10 +3453,10 @@ if RUN_FRAME_CAPTURE and not (SYNERGY_EDITOR_TEST and SYNERGY_EDITOR_TEST_ONLY):
         # most recent game is done"). VISION_ONE_GAME_AT_A_TIME: the sides take turns -- VISION_CAPTURE_FIRST's side first; the
         # other side's game is only captured once the first side's current game is captured AND finished by the coaches.
         _one = bool(globals().get("VISION_ONE_GAME_AT_A_TIME", True))
-        _order = ("uww", "opponent") if _first == "uww" else ("opponent", "uww")
+        _order = ("uww", "opponent")                       # (12/14: always UW-Whitewater's first)
         for _side in _order:
             _side_open = False
-            _pages = sorted([u for u, k in _vis_kind.items() if k == _side], key=lambda u: _vis_recent_idx.get(u, 0))
+            _pages = sorted([u for u, k in _vis_kind.items() if k == _side], key=lambda u: _when(u).value)  # (oldest first)
             for _u in _pages:
                 _lab_u = next((x[0] for x in _vis_sources if x[1] == _u), None)
                 if _lab_u is None and not clip_frames.empty:
@@ -3438,12 +3482,13 @@ if RUN_FRAME_CAPTURE and not (SYNERGY_EDITOR_TEST and SYNERGY_EDITOR_TEST_ONLY):
                           f"{'the opponent' if _other == 'opponent' else 'UWW'}'s game waits until this "
                           f"{'UWW' if _side == 'uww' else 'opponent'} game is finished by the coaches.", flush=True)
                 break
-        _vis_sources = sorted({x[1]: x for x in _keep}.values(),
-                              key=lambda x: (_tier(x[1]), _vis_recent_idx.get(x[1], 0), _rank(x[1]), -x[2].value))
+        _vis_sources = sorted({x[1]: x for x in _keep}.values(), key=_okey)
     _n_by = {k: sum(1 for x in _vis_sources if _vis_kind.get(x[1]) == k) for k in ("opponent", "uww")}
-    print(f"Frame capture: game pages still to capture -- {_n_by['opponent']} of the upcoming opponent's "
-          f"({globals().get('upcoming_opponent_short') or '?'}), {_n_by['uww']} of UWW's; "
-          f"{'opponent' if _first == 'opponent' else 'UWW'} games first (VISION_CAPTURE_FIRST), newest first.")
+    _n_bk = sum(1 for x in _vis_sources if x[1] not in _vis_kind and x[1] not in _force)
+    print(f"Frame capture: game pages still to capture -- {_n_by['uww']} of UWW's, {_n_bk} banked, {_n_by['opponent']} of the "
+          f"upcoming opponent's ({globals().get('upcoming_opponent_short') or '?'}); in that order, oldest first.")
+    for _i_, x in enumerate(_vis_sources[:8], 1):
+        print(f"  {_i_}. {x[0]}" + ("" if _i_ <= VISION_MAX_GAMES_PER_RUN else "  (a later run)"), flush=True)
     _vis_left = max(0, len(_vis_sources) - VISION_MAX_GAMES_PER_RUN)
     _vis_sources = [(l, u) for l, u, _d in _vis_sources[:VISION_MAX_GAMES_PER_RUN]]
     # CONFIRMED BUG (fixed; the same "2 page(s) not fully captured ... checked once" note on every run): it counted pages in

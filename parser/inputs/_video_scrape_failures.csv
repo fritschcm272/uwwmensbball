@@ -4,7 +4,3 @@ https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.
 Call log:
   - waiting for locator(""table"") to be visible
 ",2026-12-11T18:26:22
-https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab808e56b01d67f9f75ecdd%2ffullgamevideo%2fclips,Alma Scots,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator(""table"") to be visible
-",2026-12-11T18:28:10

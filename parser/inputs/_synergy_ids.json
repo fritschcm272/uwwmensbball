@@ -14639,6 +14639,506 @@
    "away": "Queens University of Charlotte Royals",
    "away_short": "QueensUniCharlotte",
    "away_id": "54457dd6300969b132fd0116"
+  },
+  "6ad7a10a0d6a5de5bbebd5c5": {
+   "date": "2026-12-14",
+   "name": "JusticeUniversity@NorthernArizona",
+   "home": "Northern Arizona Lumberjacks",
+   "home_short": "NorthernArizona",
+   "home_id": "54457dd4300969b132fcff3f",
+   "away": "Justice University",
+   "away_short": "JusticeUniversity",
+   "away_id": "63657a78e93732cba6889539"
+  },
+  "6ac36b59ca3bf515fe00c569": {
+   "date": "2026-12-13",
+   "name": "Oglethorpe@SouthwesternUTX",
+   "home": "Southwestern University (TX) Pirates",
+   "home_short": "SouthwesternUTX",
+   "home_id": "54457dd8300969b132fd0307",
+   "away": "Oglethorpe Stormy Petrels",
+   "away_short": "Oglethorpe",
+   "away_id": "54457dd6300969b132fd0147"
+  },
+  "6ad7a10a0d6a5de5bbebd5ca": {
+   "date": "2026-12-14",
+   "name": "BuenaVista@SouthDakotaState",
+   "home": "South Dakota State Jackrabbits",
+   "home_short": "SouthDakotaState",
+   "home_id": "54457dd4300969b132fcffc3",
+   "away": "Buena Vista Beavers",
+   "away_short": "BuenaVista",
+   "away_id": "54457dd8300969b132fd033c"
+  },
+  "6ad7a10a0d6a5de5bbebd5cb": {
+   "date": "2026-12-14",
+   "name": "Tuskegee@SouthernMiss",
+   "home": "Southern Miss Golden Eagles",
+   "home_short": "SouthernMiss",
+   "home_id": "54457dd4300969b132fcffce",
+   "away": "Tuskegee Golden Tigers",
+   "away_short": "Tuskegee",
+   "away_id": "54457dd5300969b132fd00c1"
+  },
+  "6ad671aa806edfd982c3046d": {
+   "date": "2026-12-14",
+   "name": "Cameron@WichitaState",
+   "home": "Wichita State Shockers",
+   "home_short": "WichitaState",
+   "home_id": "54457dd4300969b132fcff1f",
+   "away": "Cameron University Aggies",
+   "away_short": "Cameron",
+   "away_id": "54457dd4300969b132fd000d"
+  },
+  "6ad7a10a0d6a5de5bbebd5c9": {
+   "date": "2026-12-14",
+   "name": "Charleston@Belmont",
+   "home": "Belmont Bruins",
+   "home_short": "Belmont",
+   "home_id": "54457dd4300969b132fcff21",
+   "away": "Charleston Cougars",
+   "away_short": "Charleston",
+   "away_id": "54457dd4300969b132fcff18"
+  },
+  "6ad7a10a0d6a5de5bbebd5c8": {
+   "date": "2026-12-14",
+   "name": "NorthwesternState@Tenn-Martin",
+   "home": "Tennessee-Martin Skyhawks",
+   "home_short": "Tenn-Martin",
+   "home_id": "54457dd3300969b132fcfed0",
+   "away": "Northwestern State Demons",
+   "away_short": "NorthwesternState",
+   "away_id": "54457dd4300969b132fcff25"
+  },
+  "6ad7a10a0d6a5de5bbebd5c6": {
+   "date": "2026-12-14",
+   "name": "Towson@Howard",
+   "home": "Howard Bison",
+   "home_short": "Howard",
+   "home_id": "54457dd4300969b132fcffeb",
+   "away": "Towson Tigers",
+   "away_short": "Towson",
+   "away_id": "54457dd3300969b132fcfec1"
+  },
+  "6ad7a10a0d6a5de5bbebd5c7": {
+   "date": "2026-12-14",
+   "name": "Stetson@Cincinnati",
+   "home": "Cincinnati Bearcats",
+   "home_short": "Cincinnati",
+   "home_id": "54457dd3300969b132fcfe84",
+   "away": "Stetson Hatters",
+   "away_short": "Stetson",
+   "away_id": "54457dd4300969b132fcff49"
+  },
+  "6ab7d5545f4540b5409ea2d5": {
+   "date": "2026-12-14",
+   "name": "PlattsburghState@Clarkson",
+   "home": "Clarkson University Golden Knights",
+   "home_short": "Clarkson",
+   "home_id": "54457dd4300969b132fd0015",
+   "away": "Plattsburgh State Cardinals",
+   "away_short": "PlattsburghState",
+   "away_id": "54457dda300969b132fd040e"
+  },
+  "6ad7a10a0d6a5de5bbebd5c4": {
+   "date": "2026-12-14",
+   "name": "MountAloysius@Mercyhurst",
+   "home": "Mercyhurst Lakers",
+   "home_short": "Mercyhurst",
+   "home_id": "54457dd7300969b132fd023c",
+   "away": "Mount Aloysius Mounties",
+   "away_short": "MountAloysius",
+   "away_id": "54457dd9300969b132fd03b4"
+  },
+  "6ac13b33b525395a7d865fdb": {
+   "date": "2026-12-14",
+   "name": "BethanyWV@PittGreensburg",
+   "home": "Pitt Greensburg Bobcats",
+   "home_short": "PittGreensburg",
+   "home_id": "54457dda300969b132fd0435",
+   "away": "Bethany (WV)",
+   "away_short": "BethanyWV",
+   "away_id": "54457dd9300969b132fd03ee"
+  },
+  "6ad4f2751b0033cc5b95a36b": {
+   "date": "2026-12-14",
+   "name": "Franciscan@WheelingUniversity",
+   "home": "Wheeling University",
+   "home_short": "WheelingUniversity",
+   "home_id": "54457dd7300969b132fd0238",
+   "away": "Franciscan University of Steubenville Barons",
+   "away_short": "Franciscan",
+   "away_id": "54457dd9300969b132fd039f"
+  },
+  "6aa34c4c934d32ace467aae2": {
+   "date": "2026-12-13",
+   "name": "BerkeleyNY@Apprentice",
+   "home": "Apprentice Builders",
+   "home_short": "Apprentice",
+   "home_id": "54457dd5300969b132fd00ef",
+   "away": "Berkeley (NY) Knights",
+   "away_short": "BerkeleyNY",
+   "away_id": "54457dda300969b132fd0480"
+  },
+  "6ab8ca401033c9992adc10ec": {
+   "date": "2026-12-13",
+   "name": "KingsPA@Scranton",
+   "home": "Scranton Royals",
+   "home_short": "Scranton",
+   "home_id": "54457dd7300969b132fd022f",
+   "away": "Kings (PA)",
+   "away_short": "KingsPA",
+   "away_id": "54457dda300969b132fd0401"
+  },
+  "6b20447dad22a292e1ca08fd": {
+   "date": "2026-12-13",
+   "name": "UWOshkosh@BattenUniversity",
+   "home": "Batten University Marlins",
+   "home_short": "BattenUniversity",
+   "home_id": "54457dd9300969b132fd03da",
+   "away": "Wisconsin-(Oshkosh) Titans",
+   "away_short": "UWOshkosh",
+   "away_id": "54457dd9300969b132fd03e5"
+  },
+  "6add72a14e5730ce7aedb8fa": {
+   "date": "2026-12-12",
+   "name": "LifePacific@LaSierra",
+   "home": "La Sierra University Golden Eagles",
+   "home_short": "LaSierra",
+   "home_id": "54457dd6300969b132fd0177",
+   "away": "Life Pacific Warriors",
+   "away_short": "LifePacific",
+   "away_id": "55e9334c1e31501db44453fb"
+  },
+  "6ad3a21ffe21da12425761f6": {
+   "date": "2026-12-12",
+   "name": "JohnsonCSmith@Shaw",
+   "home": "Shaw Bears",
+   "home_short": "Shaw",
+   "home_id": "54457dd5300969b132fd0102",
+   "away": "Johnson C. Smith Bulls",
+   "away_short": "JohnsonCSmith",
+   "away_id": "54457dd6300969b132fd0128"
+  },
+  "6abc28c3ea689fb8df49b780": {
+   "date": "2026-12-12",
+   "name": "BuenaVista@Augsburg",
+   "home": "Augsburg University Auggies",
+   "home_short": "Augsburg",
+   "home_id": "54457dd7300969b132fd0219",
+   "away": "Buena Vista Beavers",
+   "away_short": "BuenaVista",
+   "away_id": "54457dd8300969b132fd033c"
+  },
+  "6abd283909760a5e968ec662": {
+   "date": "2026-12-09",
+   "name": "BuenaVista@SaintJohn's(MN)",
+   "home": "Saint John's (MN) Johnnies",
+   "home_short": "SaintJohn's(MN)",
+   "home_id": "54457dd5300969b132fd0104",
+   "away": "Buena Vista Beavers",
+   "away_short": "BuenaVista",
+   "away_id": "54457dd8300969b132fd033c"
+  },
+  "6ac4d1f01929187f2055eba5": {
+   "date": "2026-11-21",
+   "name": "NorthCentralMN@BuenaVista",
+   "home": "Buena Vista Beavers",
+   "home_short": "BuenaVista",
+   "home_id": "54457dd8300969b132fd033c",
+   "away": "North Central (MN) Rams",
+   "away_short": "NorthCentralMN",
+   "away_id": "54457dda300969b132fd040c"
+  },
+  "6ad0ea096e738adfb0515af9": {
+   "date": "2026-11-14",
+   "name": "HowardPayne@BuenaVista",
+   "home": "Buena Vista Beavers",
+   "home_short": "BuenaVista",
+   "home_id": "54457dd8300969b132fd033c",
+   "away": "Howard Payne Yellow Jackets",
+   "away_short": "HowardPayne",
+   "away_id": "54457dd5300969b132fd004e"
+  },
+  "6a9325ede923ac943dfeb003": {
+   "date": "2026-11-13",
+   "name": "MaharishiInternati@BuenaVista",
+   "home": "Buena Vista Beavers",
+   "home_short": "BuenaVista",
+   "home_id": "54457dd8300969b132fd033c",
+   "away": "Maharishi International University",
+   "away_short": "MaharishiInternationalUniversity",
+   "away_id": "6a9318898421bffc939c4d62"
+  },
+  "6ac6eaa9f34389564523160f": {
+   "date": "2026-11-08",
+   "name": "BuenaVista@UWPlatteville",
+   "home": "Wisconsin-(Platteville) Pioneers",
+   "home_short": "UWPlatteville",
+   "home_id": "54457dd9300969b132fd03e6",
+   "away": "Buena Vista Beavers",
+   "away_short": "BuenaVista",
+   "away_id": "54457dd8300969b132fd033c"
+  },
+  "6ac8652ca3683937bd8bd8b9": {
+   "date": "2026-11-07",
+   "name": "BuenaVista@AugustanaIL",
+   "home": "Augustana (IL) Vikings",
+   "home_short": "AugustanaIL",
+   "home_id": "54457dd4300969b132fcffff",
+   "away": "Buena Vista Beavers",
+   "away_short": "BuenaVista",
+   "away_id": "54457dd8300969b132fd033c"
+  },
+  "6ac6ee2c34559f81e3ab11c3": {
+   "date": "2026-12-10",
+   "name": "UWStout@OakHills",
+   "home": "Oak Hills Christian Wolfpack",
+   "home_short": "OakHills",
+   "home_id": "54457dda300969b132fd0487",
+   "away": "Wisconsin-(Stout) Blue Devils",
+   "away_short": "UWStout",
+   "away_id": "54457dd9300969b132fd037a"
+  },
+  "6abc2d70b41e7aa71335a599": {
+   "date": "2026-11-21",
+   "name": "UWStout@Conc(Moorhead)",
+   "home": "Concordia (Moorhead) Cobbers",
+   "home_short": "Conc(Moorhead)",
+   "home_id": "54457dd7300969b132fd020c",
+   "away": "Wisconsin-(Stout) Blue Devils",
+   "away_short": "UWStout",
+   "away_id": "54457dd9300969b132fd037a"
+  },
+  "6abc28c1ea689fb8df49b774": {
+   "date": "2026-11-20",
+   "name": "Augsburg@UWStout",
+   "home": "Wisconsin-(Stout) Blue Devils",
+   "home_short": "UWStout",
+   "home_id": "54457dd9300969b132fd037a",
+   "away": "Augsburg University Auggies",
+   "away_short": "Augsburg",
+   "away_id": "54457dd7300969b132fd0219"
+  },
+  "6abd2710a42cbdd13fcefe81": {
+   "date": "2026-11-17",
+   "name": "Macalester@UWStout",
+   "home": "Wisconsin-(Stout) Blue Devils",
+   "home_short": "UWStout",
+   "home_id": "54457dd9300969b132fd037a",
+   "away": "Macalester College Scots",
+   "away_short": "Macalester",
+   "away_id": "54457dd8300969b132fd02df"
+  },
+  "6ac6ee2c34559f81e3ab11c2": {
+   "date": "2026-11-14",
+   "name": "UWStout@Carthage",
+   "home": "Carthage Firebirds",
+   "home_short": "Carthage",
+   "home_id": "54457dd7300969b132fd023a",
+   "away": "Wisconsin-(Stout) Blue Devils",
+   "away_short": "UWStout",
+   "away_id": "54457dd9300969b132fd037a"
+  },
+  "6ac4d1f01929187f2055eb9f": {
+   "date": "2026-11-11",
+   "name": "UWStout@NorthCentralMN",
+   "home": "North Central (MN) Rams",
+   "home_short": "NorthCentralMN",
+   "home_id": "54457dda300969b132fd040c",
+   "away": "Wisconsin-(Stout) Blue Devils",
+   "away_short": "UWStout",
+   "away_id": "54457dd9300969b132fd037a"
+  },
+  "6ab80d95b6273c7f0d8a9e2f": {
+   "date": "2026-11-07",
+   "name": "Calvin@UWStout",
+   "home": "Wisconsin-(Stout) Blue Devils",
+   "home_short": "UWStout",
+   "home_id": "54457dd9300969b132fd037a",
+   "away": "Calvin Knights",
+   "away_short": "Calvin",
+   "away_id": "54457dd9300969b132fd03f0"
+  },
+  "6abd25e20176c722b4b4d11e": {
+   "date": "2026-12-09",
+   "name": "HamlinePipers@UWRiverFalls",
+   "home": "Wisconsin-(River Falls) Falcons",
+   "home_short": "UWRiverFalls",
+   "home_id": "54457dd9300969b132fd03e7",
+   "away": "Hamline Pipers",
+   "away_short": "HamlinePipers",
+   "away_id": "54457dd8300969b132fd02dd"
+  },
+  "6abd2ce95a45fd3c2e441189": {
+   "date": "2026-12-05",
+   "name": "StScholastica@UWRiverFalls",
+   "home": "Wisconsin-(River Falls) Falcons",
+   "home_short": "UWRiverFalls",
+   "home_id": "54457dd9300969b132fd03e7",
+   "away": "St. Scholastica Saints",
+   "away_short": "StScholastica",
+   "away_id": "54457dd9300969b132fd03d3"
+  },
+  "6b01af32553d944f5d5bfdcb": {
+   "date": "2026-11-21",
+   "name": "UWRiverFalls@WheatonIL",
+   "home": "Wheaton (IL)",
+   "home_short": "WheatonIL",
+   "home_id": "54457dda300969b132fd0417",
+   "away": "Wisconsin-(River Falls) Falcons",
+   "away_short": "UWRiverFalls",
+   "away_id": "54457dd9300969b132fd03e7"
+  },
+  "6ac6ebd55f0868330fda44c5": {
+   "date": "2026-11-20",
+   "name": "UWRiverFalls@Central (IA)",
+   "home": "Central (IA)",
+   "home_short": "Central (IA)",
+   "home_id": "54457dd9300969b132fd03f1",
+   "away": "Wisconsin-(River Falls) Falcons",
+   "away_short": "UWRiverFalls",
+   "away_id": "54457dd9300969b132fd03e7"
+  },
+  "6ac4d1f01929187f2055eba1": {
+   "date": "2026-11-17",
+   "name": "UWRiverFalls@NorthCentralMN",
+   "home": "North Central (MN) Rams",
+   "home_short": "NorthCentralMN",
+   "home_id": "54457dda300969b132fd040c",
+   "away": "Wisconsin-(River Falls) Falcons",
+   "away_short": "UWRiverFalls",
+   "away_id": "54457dd9300969b132fd03e7"
+  },
+  "6abd2bbc717eaab3c31511c6": {
+   "date": "2026-11-13",
+   "name": "UWRiverFalls@StOlaf",
+   "home": "St. Olaf Oles",
+   "home_short": "StOlaf",
+   "home_id": "54457dd5300969b132fd00b2",
+   "away": "Wisconsin-(River Falls) Falcons",
+   "away_short": "UWRiverFalls",
+   "away_id": "54457dd9300969b132fd03e7"
+  },
+  "6abc2c43a32af70fb7db17b0": {
+   "date": "2026-11-08",
+   "name": "UWRiverFalls@CarletonCollege",
+   "home": "Carleton College Knights",
+   "home_short": "CarletonCollege",
+   "home_id": "54457dd8300969b132fd02bd",
+   "away": "Wisconsin-(River Falls) Falcons",
+   "away_short": "UWRiverFalls",
+   "away_id": "54457dd9300969b132fd03e7"
+  },
+  "6abc2e9c5676e45fb3fa628e": {
+   "date": "2026-12-12",
+   "name": "UWPlatteville@GustavusAdolphus",
+   "home": "Gustavus Adolphus",
+   "home_short": "GustavusAdolphus",
+   "home_id": "54457dd8300969b132fd02fe",
+   "away": "Wisconsin-(Platteville) Pioneers",
+   "away_short": "UWPlatteville",
+   "away_id": "54457dd9300969b132fd03e6"
+  },
+  "6abc2e9c5676e45fb3fa628d": {
+   "date": "2026-12-09",
+   "name": "SaintMary's(MN)@GustavusAdolphus",
+   "home": "Gustavus Adolphus",
+   "home_short": "GustavusAdolphus",
+   "home_id": "54457dd8300969b132fd02fe",
+   "away": "Saint Mary's (MN) Cardinals",
+   "away_short": "SaintMary's(MN)",
+   "away_id": "54457dd7300969b132fd01ed"
+  },
+  "6abc2e9c5676e45fb3fa628c": {
+   "date": "2026-12-05",
+   "name": "Macalester@GustavusAdolphus",
+   "home": "Gustavus Adolphus",
+   "home_short": "GustavusAdolphus",
+   "home_id": "54457dd8300969b132fd02fe",
+   "away": "Macalester College Scots",
+   "away_short": "Macalester",
+   "away_id": "54457dd8300969b132fd02df"
+  },
+  "6adf6dfa952c150e4117ab36": {
+   "date": "2026-12-02",
+   "name": "GustavusAdolphus@Augsburg",
+   "home": "Augsburg University Auggies",
+   "home_short": "Augsburg",
+   "home_id": "54457dd7300969b132fd0219",
+   "away": "Gustavus Adolphus",
+   "away_short": "GustavusAdolphus",
+   "away_id": "54457dd8300969b132fd02fe"
+  },
+  "6ab8194c211bee6ed9ce80be": {
+   "date": "2026-12-05",
+   "name": "Hope@UWPlatteville",
+   "home": "Wisconsin-(Platteville) Pioneers",
+   "home_short": "UWPlatteville",
+   "home_id": "54457dd9300969b132fd03e6",
+   "away": "Hope College Flying Dutchmen",
+   "away_short": "Hope",
+   "away_id": "54457dd6300969b132fd01d1"
+  },
+  "6ab8be88d87a12f99c5b7185": {
+   "date": "2026-12-04",
+   "name": "OlivetCollege@UWPlatteville",
+   "home": "Wisconsin-(Platteville) Pioneers",
+   "home_short": "UWPlatteville",
+   "home_id": "54457dd9300969b132fd03e6",
+   "away": "Olivet Comets",
+   "away_short": "OlivetCollege",
+   "away_id": "5473c0d63ad33bf4a9d74328"
+  },
+  "6ac6ebd45f0868330fda44be": {
+   "date": "2026-11-24",
+   "name": "UWPlatteville@AugustanaIL",
+   "home": "Augustana (IL) Vikings",
+   "home_short": "AugustanaIL",
+   "home_id": "54457dd4300969b132fcffff",
+   "away": "Wisconsin-(Platteville) Pioneers",
+   "away_short": "UWPlatteville",
+   "away_id": "54457dd9300969b132fd03e6"
+  },
+  "6ac6ebd45f0868330fda44bd": {
+   "date": "2026-11-21",
+   "name": "UWPlatteville@NebraskaWesleyan",
+   "home": "Nebraska Wesleyan Prairie Wolves",
+   "home_short": "NebraskaWesleyan",
+   "home_id": "54457dd9300969b132fd036a",
+   "away": "Wisconsin-(Platteville) Pioneers",
+   "away_short": "UWPlatteville",
+   "away_id": "54457dd9300969b132fd03e6"
+  },
+  "6ac6eaa9f34389564523160e": {
+   "date": "2026-11-14",
+   "name": "Concordia(WI)@UWPlatteville",
+   "home": "Wisconsin-(Platteville) Pioneers",
+   "home_short": "UWPlatteville",
+   "home_id": "54457dd9300969b132fd03e6",
+   "away": "Concordia (WI) Falcons",
+   "away_short": "Concordia(WI)",
+   "away_id": "54457dd4300969b132fd001a"
+  },
+  "6abc2b19e604532b55781421": {
+   "date": "2026-11-13",
+   "name": "CarletonCollege@UWPlatteville",
+   "home": "Wisconsin-(Platteville) Pioneers",
+   "home_short": "UWPlatteville",
+   "home_id": "54457dd9300969b132fd03e6",
+   "away": "Carleton College Knights",
+   "away_short": "CarletonCollege",
+   "away_id": "54457dd8300969b132fd02bd"
+  },
+  "6aee1d6c9e04633c52349e89": {
+   "date": "2026-11-06",
+   "name": "Thiel@UWPlatteville",
+   "home": "Wisconsin-(Platteville) Pioneers",
+   "home_short": "UWPlatteville",
+   "home_id": "54457dd9300969b132fd03e6",
+   "away": "Thiel",
+   "away_short": "Thiel",
+   "away_id": "54457dda300969b132fd0446"
   }
  },
  "teams": {
@@ -16835,6 +17335,26 @@
   "Frostburg State Bobcats": "54457dd9300969b132fd035d",
   "FrostburgState": "54457dd9300969b132fd035d",
   "Kalamazoo College Hornets": "54457dd7300969b132fd024e",
-  "Kalamazoo": "54457dd7300969b132fd024e"
+  "Kalamazoo": "54457dd7300969b132fd024e",
+  "Tuskegee Golden Tigers": "54457dd5300969b132fd00c1",
+  "Tuskegee": "54457dd5300969b132fd00c1",
+  "Clarkson University Golden Knights": "54457dd4300969b132fd0015",
+  "Clarkson": "54457dd4300969b132fd0015",
+  "Plattsburgh State Cardinals": "54457dda300969b132fd040e",
+  "PlattsburghState": "54457dda300969b132fd040e",
+  "Mount Aloysius Mounties": "54457dd9300969b132fd03b4",
+  "MountAloysius": "54457dd9300969b132fd03b4",
+  "Bethany (WV)": "54457dd9300969b132fd03ee",
+  "BethanyWV": "54457dd9300969b132fd03ee",
+  "Berkeley (NY) Knights": "54457dda300969b132fd0480",
+  "BerkeleyNY": "54457dda300969b132fd0480",
+  "Scranton Royals": "54457dd7300969b132fd022f",
+  "Scranton": "54457dd7300969b132fd022f",
+  "La Sierra University Golden Eagles": "54457dd6300969b132fd0177",
+  "LaSierra": "54457dd6300969b132fd0177",
+  "Shaw Bears": "54457dd5300969b132fd0102",
+  "Shaw": "54457dd5300969b132fd0102",
+  "Oak Hills Christian Wolfpack": "54457dda300969b132fd0487",
+  "OakHills": "54457dda300969b132fd0487"
  }
 }

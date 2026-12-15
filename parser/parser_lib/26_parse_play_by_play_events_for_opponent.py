@@ -27,8 +27,15 @@ else:
             events = build_pbp_events(
                 raw_df, row["opponent"], row["game_date"], self_team=upcoming_opponent_short, self_column=self_column
             )
-            pbp_points_check(events, upcoming_opponent_short, row.get("team_score"), row.get("opponent_score"),
-                             f"{row['game_date']} vs {row['opponent']}")
+            # (12/14) points FastScout's lines leave out (a player missing from its play-by-play) come back from the
+            # score column and Synergy's events -- see pbp_fill_missing in 18
+            _gid = row.get("synergy_game_id")
+            if not isinstance(_gid, str) or len(_gid.strip()) != 24:
+                _gid = pbp_synergy_gid(row["game_date"], upcoming_opponent_short, row["opponent"])
+            _lab = f"{row['game_date']} vs {row['opponent']}"
+            events = pbp_fill_missing(events, upcoming_opponent_short, _lab, _gid)
+            events = pbp_fill_missing(events, row["opponent"], _lab, _gid, score_col="opp_score")
+            pbp_points_check(events, upcoming_opponent_short, row.get("team_score"), row.get("opponent_score"), _lab)
             pbp_events_list.append(events)
 
     # CONFIRMED BUG (fixed here): a bare pd.DataFrame() has ZERO columns, unlike the well-formed empty

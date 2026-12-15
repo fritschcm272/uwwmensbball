@@ -7177,7 +7177,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _last = lambda n: uww_surname(str(n))
         # who takes threes: 1.5+ attempts a game, most first, four at most -- a fifth name is the one nobody
         # is closing out on, and the line stops being a list of who to chase
-        _W = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
+        # CONFIRMED BUG (fixed 12/15: the 12/14 brief run stopped here -- "'int' object has no attribute 'lower'" -- on a
+        # Cal Lutheran unit with SIX names, made when a player FastScout had left out came back; 18 now gives him his
+        # substitutions too). A count past five reads as a number instead of crashing the brief.
+        _W = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven"}
         _sh = sorted([(m, r) for m, r in _rows if r["FG3A"] / _g >= 1.5], key=lambda x: -x[1]["FG3A"])[:4]
         _shoot = ""
         if _sh:
@@ -7187,9 +7190,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _nm = f"<b>{_sb_esc(_last(_m))}</b>" if _i < 2 else _sb_esc(_last(_m))
                 _bits.append(f"{_nm} {_r['FG3A'] / _g:.1f} 3PA{_pct}")
             _verb = "takes" if len(_sh) == 1 else "take"
-            _shoot = ((f"All {_W.get(len(_rows), len(_rows)).lower()} {_verb} threes: "
+            _shoot = ((f"All {str(_W.get(len(_rows), len(_rows))).lower()} {_verb} threes: "
                        if len(_sh) == len(_rows) else
-                       f"{_W.get(len(_sh), len(_sh))} of {_W.get(len(_rows), len(_rows)).lower()} {_verb} threes: ")
+                       f"{_W.get(len(_sh), len(_sh))} of {str(_W.get(len(_rows), len(_rows))).lower()} {_verb} threes: ")
                       + ", ".join(_bits))
         # the shape, from the grouping the play-call table already carries (3G-2B = three guards, two bigs)
         _read = ""

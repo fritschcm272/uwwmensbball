@@ -35,7 +35,14 @@
   "MulS96g4QjutMxnjPuA0GQ": "6ab807b91605a5d96cca9065",
   "Gh3Od7-9RhG440_vsabtqg": "6ac2b48a1a5fa629f21d6137",
   "XtKSAKzQSXaP-CJPOZhiww": "6ac0c4d4742566b6edfad444",
-  "cmoPjSCWS4GhVPP7AUUS4w": "6ac6ebd45f0868330fda44bf"
+  "cmoPjSCWS4GhVPP7AUUS4w": "6ac6ebd45f0868330fda44bf",
+  "WCn8JKvuQV-kOfn1QasiCQ": "6abd2ce95a45fd3c2e441189",
+  "fP1rer5BStqT_vTszfrjFg": "6abc2e9c5676e45fb3fa628e",
+  "14KLA6twTDa7YbL0I5xonA": "6ab8194c211bee6ed9ce80be",
+  "M-K-fgVdQ3GvsFZ9u_AIYQ": "6ab8be88d87a12f99c5b7185",
+  "OyvF2cwiTSWFXXJTihWSGA": "6ac6ebd45f0868330fda44be",
+  "aiWMiQhfT3OGeaID9Y4CBg": "6ac6eaa9f34389564523160e",
+  "CZl8fKnITlKwW8quR1YdKQ": "6abc2b19e604532b55781421"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -276,5 +283,83 @@
   "date": "2026-12-09",
   "label": "Coe College Kohawks vs Wisconsin-(Platteville) Pioneers",
   "for": "Wisconsin-(Platteville) Pioneers"
+ },
+ "6abd2ce95a45fd3c2e441189": {
+  "starters": {
+   "UWRiverFalls": [
+    "Reggie Postel",
+    "Reid Tengblad",
+    "Owen Havlik",
+    "Arhan Bayramlar",
+    "Micah Thompson"
+   ],
+   "StScholastica": [
+    "Mac West",
+    "Justin Hayes",
+    "Aaron Keykal",
+    "Sarp Gokberk",
+    "Drelyn Jones"
+   ]
+  },
+  "date": "2026-12-05",
+  "label": "St. Scholastica Saints vs Wisconsin-(River Falls) Falcons",
+  "for": ""
+ },
+ "6abc2e9c5676e45fb3fa628e": {
+  "starters": {
+   "UWPlatteville": [
+    "Logan Luxem",
+    "Broker Buschor",
+    "Ben Forbes",
+    "Max Lucey",
+    "Kaden MacKenzie"
+   ],
+   "GustavusAdolphus": [
+    "Myles Barnette",
+    "Landon Dimler",
+    "Andrew Quam",
+    "Jake Schmitt",
+    "Obinna Izuora"
+   ]
+  },
+  "date": "2026-12-12",
+  "label": "Gustavus Adolphus vs Wisconsin-(Platteville) Pioneers",
+  "for": ""
+ },
+ "6ac6eaa9f34389564523160e": {
+  "starters": {
+   "Concordia(WI)": [
+    "Ethan Ash",
+    "Casey Verhagen",
+    "Severin Hilt",
+    "Javanni Blackman",
+    "Luke Eggemeyer"
+   ],
+   "UWPlatteville": [
+    "Kaden MacKenzie",
+    "Logan Luxem",
+    "Lucas Rameker",
+    "Max Lucey",
+    "Ben Forbes"
+   ]
+  }
+ },
+ "6abc2b19e604532b55781421": {
+  "starters": {
+   "CarletonCollege": [
+    "Tobias Averill",
+    "Josh Engelberg",
+    "Sam Koelling",
+    "Patrick Smith",
+    "Andrew Weber"
+   ],
+   "UWPlatteville": [
+    "Kaden MacKenzie",
+    "Logan Luxem",
+    "Ben Forbes",
+    "Lucas Rameker",
+    "Max Lucey"
+   ]
+  }
  }
 }

@@ -265,6 +265,11 @@ F:\Backups\uwwmensbball_tracking\_tracking\ tracking files (TRACK_DIR) -- moved 
 - **"I do not want anything you do to effect the games and clips that are currently in the film tagging section."** Never break or rebuild existing Film Tagging batches or saved answers. Saves on the `saves` branch must still count.
 - Keep answers concise. Explain what changed and what he needs to run.
 - Derived content is computed in the parser and exported as CSVs; the app only renders it.
+- (12/14) **"Remember that any place that you think we need to have a coach tag some possessions in synergy (if we don't
+  have it in film tagging), then we should be helping inform our tagging coach on what to do."** Whenever the brief (or
+  the app) can't say something until possessions are tagged, it must tell the tagging coach exactly what to tag: how many,
+  in which games, ranked by what matters most, with the Synergy arrow for games that aren't in Film Tagging and the red
+  Film Tagging arrow for the ones that are (the "Unknown until tagged" lines on the KTV cards are the model).
 
 ---
 
@@ -5621,4 +5626,90 @@ report for each team and how we actually did against them.") New, standalone -- 
 * First run over the six games (Alma not in data yet): keys done 12 of 25 in wins, 0 of 10 in losses.
 * (12/13, "Why is it not making the Alma one?") The Alma game (12/12) wasn't in data/: the last parser_models / parser_brief
   run was 12/11, before it -- only analysis runs since, and those write to the analysis folder. The notebook now names
-  every schedule game already played with no box score in data/ ("!! (left out) ... run parser_models or parser_brief").
+  every schedule game already played with no box score in data/ ("!! (left out) ... run parser_brief").
+* (12/14, "I ran parser_models but still do not get anything") parser_models does NOT refresh uww_pbp_box_score,
+  uww_schedule or uww_lineup_stints in data/: its `_pm_save` writes only play calls and the tracking tables; the core
+  tables (and the lineup stints, built in 60) reach data/ only through section 80, i.e. parser_brief / parser_analysis.
+  The 12/14 10:04 models run had parsed the Alma game (W 81-58, 478 events) but data/ still ended at 12/05. Run
+  parser_brief; with REFERENCE_DATE past 12/12 it builds the NEXT opponent's brief, so the pre-game Alma brief stays.
+* (12/14, "The analysis for this should evaluate more of the bullet points that were from the scouting report") Every
+  bullet under a key is now checked too (`measure_bullet`), one row each under its key. Each claim is measured for the
+  player named just before it (else the bullet's / key's player or team): shooting % (three, catch-and-shoot threes =
+  Synergy "No Dribble Jumper" + Long/3pt, off the dribble, on drives, at the rim, inside, FT, FG -- a number with no
+  words of its own takes the kind of the one before it), PPP on a kind of play (Synergy play type, catch-and-shoot, at the
+  rim, drives, early / late clock; the kind named NEAREST before the number wins), offensive rebound %, play calls named
+  with a record ("Horns #1 (1/1)"), catching off a ball screen (handler's "Ball Delivered" to him) vs the screener
+  (roll / pop / slip / screener tags), a lineup's two ends (inside a combo key every team number is the group's own
+  possessions), "Season averages, X: we are at A and them at B", a scoring average, "plays zone N% of the time"
+  (As scouted / Not as scouted). Skipped as non-claims: shares ("of the time", "shot mix"), differences ("5.9% better"),
+  comparison averages ("their 0.95 average"), "when he shoots it". "they give up / hold teams to" = our offense; "teams ...
+  against us" = theirs. A late-game foul key's headline is now the player's FT% vs his brief FT%. Rows: "See above" when
+  an earlier line already checked it; "nothing ... checks this one" when nothing can.
+
+
+## 2026-12-14 -- why parser_models stopped bringing in games (two bugs, one setting)
+
+Asked: "Why is parser_models not bringing in more games?" From models_20261214_124805.log:
+
+1. **CONFIRMED BUG (fixed, 46 `_syn_lookup`): every team's Synergy games page loads UW-Whitewater's 28 games.** Every
+   "[synergy] <team>'s 2026-2027 games page" line since 12/8 says 28 -- 34 times a run -- so no other team's game was ever
+   found, and all nine games added as FastScout links (UW-Platteville's seven, River Falls vs St. Scholastica, ...) end
+   "not in Synergy's game list either -- put its Synergy game ID in BANK_GAMES". The page keeps the signed-in team's
+   filter and ignores `teamAId`. `_syn_team_games` (resend Synergy's own /api/games request with the team id swapped) had
+   been written for exactly this and was never called; `_syn_lookup` now calls it when the games page didn't have the
+   game, and logs "<team>'s own game list (Synergy's request, team swapped in): N game(s)". NOT seen in a real run --
+   it depends on the games page sending an /api/games request (`_SYN_LIST_REQS`); if the new line says 0, look there.
+2. **CONFIRMED BUG (fixed, 46 the one-game-per-side gate `_game_state`): a game captured under another page of it held
+   its side forever.** Cal Lutheran's Caltech game was captured as a banked box score; the schedule's page for it is the
+   editor playlist URL, which has no frames of its own, so the gate said "no play calls from it yet" every run and would
+   have kept saying it after the coaches tagged the game. Both URLs carry Synergy's game id (the playlist one quoted:
+   "%2f6ac2..." -- unquote before matching); the gate now matches frames on it: Caltech reads 183 of 183 untagged.
+3. **Setting, not a bug:** `VISION_RECENT_GAMES = 2` (parser_nb) -- only each side's two most recent games are captured.
+   For Cal Lutheran that is Caltech (open in Film Tagging) and Whittier (skipped by a coach); their other five games
+   (Hardin-Simmons, Trinity, Stevens, Lewis & Clark, George Fox -- skipped) can't come in at 2. And each side does one
+   game at a time: the next one waits until the current one has <= VISION_WAIT_MAX_UNTAGGED (10) untagged clips.
+* (12/14) **CONFIRMED CHANGE (requested: "It should always do any UWW games first, then banked games in the GAMES
+  parameter, then the next upcoming opponent's (chronological order).")** 46's capture order is fixed: VISION_ALSO_GAMES /
+  player-tracking games (asked for by name), then UWW's, then banked (BANK_GAMES / ADD_GAMES, hand-listed pages), then the
+  upcoming opponent's -- each group OLDEST first (`_tier`, `_when`, `_okey`; banked dates from `_bank_date`). The
+  one-game-per-side gate also walks each side oldest first and always UWW then opponent; VISION_CAPTURE_FIRST no longer
+  changes anything. VISION_MAX_GAMES_PER_RUN (2) still caps a run, so with nine banked games queued the opponent's games
+  wait until the banked ones are in. The "game pages still to capture" line now counts all three and lists the queue
+  in order ("(a later run)" past the cap). Tested on a stand-in queue; not seen in a real run.
+
+
+## 2026-12-14 -- FastScout's play-by-play left a player out; points put back (18 `pbp_fill_missing`)
+
+Item #1 of the Cal Lutheran brief review ("Let's definitely start with #1"). **CONFIRMED BUG (fixed).** Cade Collins
+(Cal Lutheran #9) is missing from FastScout's play-by-play in five of their seven games -- every make, miss, rebound and
+turnover of his -- while the score column still counts his points: George Fox 69 counted / 84 real, Lewis & Clark 62 / 76,
+Trinity 58 / 71, Hardin-Simmons and Stevens 2 short each. Everything built from the play-by-play understated them: points a
+game 67.4 (real 74.0), the expected score, the four factors, per-game lines, the runs key, "Recent form" ("L 69-87 George
+Fox" -- it was 84-87).
+* `pbp_fill_missing(events, team, label, gid, score_col="uww_score")` (18, appended): every point the score column counts
+  that no line of that team explains becomes a made shot / free throw at that moment (a basket logged up to 5 s later at
+  the same clock closes the gap and nothing is added). Its scorer is the Synergy make by that team within
+  PBP_FILL_SYNERGY_SECONDS (25) -- a player FastScout never names first; anyone else only if FastScout has no basket of
+  his within 10 s. A player Synergy has and FastScout never names also gets his missed shots and turnovers back -- only
+  when the two sources agree on most of the team's other players (crossed columns add nothing). Unnamed baskets have no
+  player (the team total is right). Added rows: `reconstructed` = "synergy" / "score", raw_text says so; float
+  event_order (x.5 / x.25). Log: "[pbp] <game>: <team> -- N point(s) and M other line(s) missing ..., added back (named
+  from Synergy: ...)". PBP_FILL_MISSING = False turns it off.
+* Synergy's events come from inputs/_bank/<gid>_lineups.csv (46 `_syn_opp_possessions` reads every game of the scouted
+  opponent each run); the id from the schedule's synergy_game_id, else `pbp_synergy_gid(date, *teams)` (the
+  _synergy_ids.json cache).
+* Wired into 26 (the scouted opponent's games: both teams of each game) and 36 (our own games: both teams).
+* Tested on the real files: all five Cal Lutheran games now add up to the final score, every missing basket named Cade
+  Collins (15, 14, 13, 2, 2 points); our seven games and the opponents' side of Cal Lutheran's games change nothing.
+* Not fixed by this: lineups -- FastScout has no subs for him either, so the five-man units with him on the floor are
+  still built without him (Synergy's offense / defense lineups could fill that later).
+* (12/15) **The 12/14 22:13 parser_brief stopped in 87** (`_lu_read`: "'int' object has no attribute 'lower'") on a Cal
+  Lutheran unit with SIX names: the restored player had events but no substitutions, so 45 counted him a starter of every
+  half. Fixed three ways: (1) `pbp_fill_missing` now gives a single missing player his subs -- at a moment where the team
+  has one more "Subs Out" than "Subs In" (or the reverse) the missing line is his; FastScout's own four starters in a half
+  mean he started it; if he still has no way in before his first line he comes in just before it. All seven Cal Lutheran
+  games: five starters every half (George Fox 4 -> 5, Collins started) and five on the floor throughout. (2) Two points at
+  one clock with no Synergy basket are his two free throws (Synergy's "Free Throw" lines) -- six baskets had been added
+  with no player and 71's box score drops a row with no player (George Fox box 78, events 84). (3) 87 `_lu_read` no
+  longer crashes on a count past five. A team-named "player" ("Cal Lutheran Defensive Rebound") is not counted as a starter.
+  Not recoverable from either source: the missing player's rebounds, assists, steals and missed free throws.
