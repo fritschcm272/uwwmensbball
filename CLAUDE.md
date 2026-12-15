@@ -5765,3 +5765,9 @@ Done / Skipped whole game / Not in a batch now), Last save. Read-only; reuses th
 offline against data/play_review_saves (285 files) and data/play_tag: 40 games. Games the parser no longer carries
 and that were skipped whole with no saves show no possession count. Backup:
 `parser/Claude outputs/streamlit_app_before_ftsummary_20261215.py`. Needs a commit and push to reach the app.
+* (12/15, later) Moved to the bottom of the page with the other expanders (requested: "Put that expander at the bottom of the
+  page with the others"): it is now drawn in `_ft_footer`, after the tagging scoreboard and "Motion plays tagged with no
+  action". `_ft_page` leaves the saves it read in `_FT_LAST_DOCS` so the table does not read them a second time.
+* (12/15, later) Filters on that table (requested: "I need a filter option in that table"): Status (multi-select, empty =
+  all), Season (from the game date, July-June), and "Game contains" (ignores spaces and punctuation, so "UW Whitewater"
+  finds every UWWhitewater game). The totals line counts only the rows shown.

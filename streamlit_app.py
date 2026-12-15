@@ -8804,6 +8804,53 @@ def _ft_footer(lines):
             st.dataframe(_mna[_c].rename(columns={"game_date": "Date", "game_code": "Game", "clip_number": "Clip",
                                                   "period": "Half", "play_title": "Tag", "synergy_string": "Synergy"}),
                          hide_index=True, use_container_width=True)
+    # CONFIRMED CHANGE (requested 12/15): every game that has been in Film Tagging, with what was tagged and skipped -- at the
+    # bottom with the other expanders ("Put that expander at the bottom of the page with the others"). Closed by default,
+    # built from the saves the page already read (_FT_LAST_DOCS), so the page stays quick.
+    with st.expander("Every game in Film Tagging -- tagged and skipped", expanded=False):
+        try:
+            _fts = _ft_games_summary(_FT_LAST_DOCS if _FT_LAST_DOCS is not None else _pr_save_docs(), _pr_app_packages("play_tag"))
+        except Exception as _fte:
+            _fts = pd.DataFrame()
+            st.caption(f"Couldn't build the table ({type(_fte).__name__}: {_fte}).")
+        if _fts.empty:
+            st.caption("No game has been in Film Tagging yet.")
+        else:
+            # CONFIRMED CHANGE (requested 12/15: "I need a filter option in that table"): status, season, and a search on the
+            # game name (any part of it: "Alma", "UWWhitewater", "Hope@"). The totals line counts only the rows shown.
+            _fts = _fts.assign(Season=_fts["Date"].map(
+                lambda d_: (lambda y, m: f"{y}-{str(y + 1)[2:]}" if m >= 7 else f"{y - 1}-{str(y)[2:]}")(int(d_[:4]), int(d_[5:7]))
+                if isinstance(d_, str) and d_[:4].isdigit() and d_[5:7].isdigit() else "--"))
+            _fc1, _fc2, _fc3 = st.columns([2, 1, 2])
+            _st_all = sorted(_fts["Status"].dropna().unique())
+            _f_st = _fc1.multiselect("Status", _st_all, default=[], placeholder="All statuses", key="ftsum_status")
+            _se_all = sorted(_fts["Season"].unique(), reverse=True)
+            _f_se = _fc2.selectbox("Season", ["All"] + _se_all, index=0, key="ftsum_season")
+            _f_q = _fc3.text_input("Game contains", "", key="ftsum_q", placeholder="e.g. Alma, UWWhitewater, Hope@")
+            if _f_st:
+                _fts = _fts[_fts["Status"].isin(_f_st)]
+            if _f_se != "All":
+                _fts = _fts[_fts["Season"] == _f_se]
+            if _f_q.strip():
+                _qn = re.sub(r"[^a-z0-9@]", "", _f_q.lower())
+                _fts = _fts[_fts["Game"].astype(str).str.lower().str.replace(r"[^a-z0-9@]", "", regex=True).str.contains(_qn, regex=False)]
+            _fts = _fts.drop(columns=["Season"])
+            if _fts.empty:
+                st.caption("No game matches these filters.")
+                return
+            _tt = _fts[["Possessions", "Tagged", "Skipped", "Not tagged yet"]].apply(pd.to_numeric, errors="coerce").sum()
+            st.caption(f"{len(_fts)} games · {int(_tt['Tagged']):,} possessions tagged · {int(_tt['Skipped']):,} skipped "
+                       f"· {int(_tt['Not tagged yet']):,} not tagged yet.")
+            st.dataframe(_fts, hide_index=True, use_container_width=True,
+                         column_config={"% tagged": st.column_config.ProgressColumn("% tagged", min_value=0, max_value=100,
+                                                                                    format="%d%%")})
+            st.caption("Tagged = saved with an answer or an action. Skipped = saved with nothing on it, or the whole game "
+                       "skipped. Possessions come from the parser's last run when the game is in it, otherwise from the clips "
+                       "saved and still in the game's batch -- so a game the parser no longer carries can show fewer than it "
+                       "had. Saves made since the last parser run already count here.")
+
+
+_FT_LAST_DOCS = None
 
 
 def _ft_games_summary(docs=None, batches=None):
@@ -8946,27 +8993,8 @@ def _ft_page(_foot=None):
         if _gone:
             (_foot.append if _foot is not None else st.caption)(
                 "Skipped by a coach (not tagged, and not coming back): " + "; ".join(_gone))
-    # CONFIRMED CHANGE (requested 12/15): every game that has been in Film Tagging, with what was tagged and skipped.
-    # Closed by default and built from what this page already read (the saves, the batches), so opening the tab stays quick.
-    with st.expander("Every game in Film Tagging -- tagged and skipped", expanded=False):
-        try:
-            _fts = _ft_games_summary(_save_docs, _pr_app_packages("play_tag"))
-        except Exception as _fte:
-            _fts = pd.DataFrame()
-            st.caption(f"Couldn't build the table ({type(_fte).__name__}: {_fte}).")
-        if _fts.empty:
-            st.caption("No game has been in Film Tagging yet.")
-        else:
-            _tt = _fts[["Possessions", "Tagged", "Skipped", "Not tagged yet"]].apply(pd.to_numeric, errors="coerce").sum()
-            st.caption(f"{len(_fts)} games · {int(_tt['Tagged']):,} possessions tagged · {int(_tt['Skipped']):,} skipped "
-                       f"· {int(_tt['Not tagged yet']):,} not tagged yet.")
-            st.dataframe(_fts, hide_index=True, use_container_width=True,
-                         column_config={"% tagged": st.column_config.ProgressColumn("% tagged", min_value=0, max_value=100,
-                                                                                    format="%d%%")})
-            st.caption("Tagged = saved with an answer or an action. Skipped = saved with nothing on it, or the whole game "
-                       "skipped. Possessions come from the parser's last run when the game is in it, otherwise from the clips "
-                       "saved and still in the game's batch -- so a game the parser no longer carries can show fewer than it "
-                       "had. Saves made since the last parser run already count here.")
+    global _FT_LAST_DOCS
+    _FT_LAST_DOCS = _save_docs                             # (12/15) the footer's "Every game in Film Tagging" table reuses it
     if waiting:
         (_foot.append if _foot is not None else st.caption)(
             "Saved and waiting for the next parser run (it brings the next batch): "
