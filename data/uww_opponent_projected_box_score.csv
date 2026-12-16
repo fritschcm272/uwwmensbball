@@ -1,1 +1,14 @@
-name,jersey_number,role,position,MIN,projected_PTS,projected_REB,projected_AST,comp_used,comp_from_game,similarity_score,projection_basis
+opponent,game_date,name,jersey_number,role,position,MIN,projected_PTS,projected_REB,projected_AST,comp_used,comp_from_game,similarity_score,projection_basis
+Cal Lutheran Kingsmen,"Fri, Dec 18",Cody Shen,#15,Bench,G,,39.4,0.0,1.0,Sean Shenker,Olivet Comets,8.73,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Tony Angelo,#0,Starter,PG,,18.6,0.0,0.0,Derian Williams,Alma Scots,9.19,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Joseph Seifu,#8,Bench,G,,13.9,3.0,2.0,Keenan Rahn,Ripon Red Hawks,8.07,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Matthew Verkamp,#10,Starter,G,,0.0,2.0,1.0,Sam Howard,Olivet Comets,9.15,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Van Nellessen,#23,Bench,,,0.0,1.0,0.0,Lucas Parker,Carroll (WI) Pioneers,0.5,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Dante Ventura,#6,Bench,,,0.0,1.0,0.0,Lucas Parker,Carroll (WI) Pioneers,0.5,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Kayden Lamebull-Ingram,#11,Bench,,,0.0,1.0,0.0,Lucas Parker,Carroll (WI) Pioneers,0.5,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Danny Ryan,#7,Bench,,,0.0,1.0,0.0,Lucas Parker,Carroll (WI) Pioneers,0.5,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Cade Collins,#9,Starter,G,,,,,Ryan Cohen,Washington-St. Louis Bears,10.17,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Aidan Crawford,#5,Starter,G,,,,,Ryan Cohen,Washington-St. Louis Bears,9.23,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Josh DeVore,#35,Starter,F,,,,,Aaron Foote,Coe Kohawks,7.43,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Jaden Young,#13,Bench,G,,,,,Devon Fielding,UW-La Crosse Eagles,10.17,No season stats recorded for this player yet -- insufficient data to project.
+Cal Lutheran Kingsmen,"Fri, Dec 18",Hunter Marumoto,#3,Bench,G,,,,,Kaden MacKenize,UW-Platteville Pioneers,10.5,No season stats recorded for this player yet -- insufficient data to project.
