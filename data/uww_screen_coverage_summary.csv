@@ -31,3 +31,15 @@ UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Screen x coverage,
 UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,10,10,False,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Cal Lutheran Kingsmen,UWW defense,Off-ball screen,Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Cal Lutheran Kingsmen,UWW defense,Off-ball screen,Screen,Screen x coverage,,press,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,:m2m(press)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Jam,43,28,False,,12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,43,21,False,,9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,43,16,False,,7,2,6,1.0,33.3,6,0,"[app] defense (Drop) | bs:M2m(over,drop)"
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,43,16,False,,7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,43,14,False,,6,2,6,1.83,66.7,6,0,Bs:m2m(switch) | bs:m2m(switch)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,43,5,False,,2,2,1,3.0,100.0,1,0,"bs:M2m(over,drop) | [app] Motion (Over)"
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Jam,43,28,False,(no jersey),12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,43,21,False,(no jersey),9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Drop,43,16,False,(no jersey),7,2,6,1.0,33.3,6,0,"[app] defense (Drop) | bs:M2m(over,drop)"
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,High Hedge,43,16,False,(no jersey),7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Switch,43,14,False,(no jersey),6,2,6,1.83,66.7,6,0,Bs:m2m(switch) | bs:m2m(switch)
+Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Over,43,5,False,(no jersey),2,2,1,3.0,100.0,1,0,"bs:M2m(over,drop) | [app] Motion (Over)"

@@ -1,5 +1,5 @@
 team,is_upcoming,is_uww,tracked_games,tracked_clips,last_tracked,tracked_vs,tagged_offense,tagged_defense,clips_on_file,floor_spots,named_share_pct,court_mapped_pct,shots_checked,shot_zone_agree_pct,names_ok,court_ok,film_line
-,False,False,0,0,,,0,0,1,0,,,0,,False,False,"no tracked games yet; 0 coach-tagged possessions on offense, 0 on defense"
+,False,False,0,0,,,0,0,2,0,,,0,,False,False,"no tracked games yet; 0 coach-tagged possessions on offense, 0 on defense"
 Alma Scots,False,False,0,0,,,177,178,596,0,,,0,,False,False,"no tracked games yet; 177 coach-tagged possessions on offense, 178 on defense"
 Augustana (IL) Vikings,False,False,0,0,,,0,0,179,0,,,0,,False,False,"no tracked games yet; 0 coach-tagged possessions on offense, 0 on defense"
 Buena Vista Beavers,False,False,0,0,,,0,0,167,0,,,0,,False,False,"no tracked games yet; 0 coach-tagged possessions on offense, 0 on defense"
@@ -30,4 +30,3 @@ Wisconsin Lutheran Warriors,False,False,0,0,,,73,74,194,0,,,0,,False,False,"no t
 Wisconsin-(Oshkosh) Titans,False,False,0,0,,,87,98,197,0,,,0,,False,False,"no tracked games yet; 87 coach-tagged possessions on offense, 98 on defense"
 Wisconsin-(Platteville) Pioneers,False,False,0,0,,,0,0,1125,0,,,0,,False,False,"no tracked games yet; 0 coach-tagged possessions on offense, 0 on defense"
 Wisconsin-(River Falls) Falcons,False,False,0,0,,,75,83,322,0,,,0,,False,False,"no tracked games yet; 75 coach-tagged possessions on offense, 83 on defense"
-nan,False,False,0,0,,,0,0,1,0,,,0,,False,False,"no tracked games yet; 0 coach-tagged possessions on offense, 0 on defense"
