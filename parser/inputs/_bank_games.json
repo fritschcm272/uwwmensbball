@@ -342,7 +342,10 @@
     "Max Lucey",
     "Ben Forbes"
    ]
-  }
+  },
+  "date": "2026-11-14",
+  "label": "Concordia (WI) Falcons vs Wisconsin-(Platteville) Pioneers",
+  "for": "Wisconsin-(Platteville) Pioneers"
  },
  "6abc2b19e604532b55781421": {
   "starters": {
@@ -360,6 +363,24 @@
     "Lucas Rameker",
     "Max Lucey"
    ]
-  }
+  },
+  "date": "2026-11-13",
+  "label": "Wisconsin-(Platteville) Pioneers vs Carleton College Knights",
+  "for": "Wisconsin-(Platteville) Pioneers"
+ },
+ "6ab8194c211bee6ed9ce80be": {
+  "date": "2026-12-05",
+  "label": "Hope College Flying Dutchmen vs Wisconsin-(Platteville) Pioneers",
+  "for": ""
+ },
+ "6ab8be88d87a12f99c5b7185": {
+  "date": "2026-12-04",
+  "label": "Wisconsin-(Platteville) Pioneers vs Olivet Comets",
+  "for": ""
+ },
+ "6ac6ebd45f0868330fda44be": {
+  "date": "2026-11-24",
+  "label": "Wisconsin-(Platteville) Pioneers vs Augustana (IL) Vikings",
+  "for": "Wisconsin-(Platteville) Pioneers"
  }
 }
