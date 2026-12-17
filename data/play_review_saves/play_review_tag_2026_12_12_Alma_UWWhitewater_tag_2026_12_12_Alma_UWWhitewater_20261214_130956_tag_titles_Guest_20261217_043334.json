@@ -1,0 +1,31 @@
+{
+ "game": "2026-12-12|Alma@UWWhitewater",
+ "run": "20261214_130956_tag",
+ "coach": "Guest",
+ "saved": "2026-12-17T04:33:34+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-12|75|10 Joss Bradley > Offensive Rebound > Long > Run Offense",
+  "2026-12-12|85|15 Collin Madson > Transition > Ballhandler > Foul",
+  "2026-12-12|92|15 Collin Madson > Transition > Right Wing > To Basket > Turnover",
+  "2026-12-12|113|1 Elijah Sykes > Transition > Ballhandler > Turnover",
+  "2026-12-12|120|5 Isaiah Robinson > Offensive Rebound > Long > Run Offense",
+  "2026-12-12|125|10 Joss Bradley > Offensive Rebound > Short > Run Offense",
+  "2026-12-12|130|10 Joss Bradley > Offensive Rebound > Short > Run Offense",
+  "2026-12-12|133|10 Joss Bradley > Offensive Rebound > Short > Run Offense",
+  "2026-12-12|143|35 Rashad Rogers > Offensive Rebound > Short > Run Offense",
+  "2026-12-12|145|5 Isaiah Robinson > Offensive Rebound > Short > Run Offense",
+  "2026-12-12|148|21 Luciano Guerrazzi > Offensive Rebound > Long > Scoring Attempt > At Basket > Foul",
+  "2026-12-12|161|14 Raine Rodich > Transition > Left Wing > To Basket > Foul",
+  "2026-12-12|169|14 Raine Rodich > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-12-12|175|12 Tyshawn Teague-Johnson > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-12-12|185|12 Tyshawn Teague-Johnson > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-12-12|192|10 Darius Chestnut > Offensive Rebound > Long > Run Offense",
+  "2026-12-12|195|10 Darius Chestnut > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-12-12|201|24 Logan St. Martin > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-12|207|14 Raine Rodich > Offensive Rebound > Long > Run Offense",
+  "2026-12-12|211|10 Darius Chestnut > Transition > Ballhandler > To Basket > Make 2 Pts"
+ ]
+}
