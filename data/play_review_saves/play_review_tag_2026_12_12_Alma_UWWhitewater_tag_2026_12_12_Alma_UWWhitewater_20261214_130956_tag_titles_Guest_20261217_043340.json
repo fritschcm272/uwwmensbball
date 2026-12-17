@@ -1,0 +1,17 @@
+{
+ "game": "2026-12-12|Alma@UWWhitewater",
+ "run": "20261214_130956_tag",
+ "coach": "Guest",
+ "saved": "2026-12-17T04:33:40+00:00",
+ "answers": [],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-12|215|10 Darius Chestnut > Transition > Ballhandler > To Basket > Foul",
+  "2026-12-12|221|33 Trent Grunewald > Offensive Rebound > Long > Run Offense",
+  "2026-12-12|223|5 Derian Williams > Transition > Ballhandler > To Basket > Foul",
+  "2026-12-12|227|2 Jaxon Jurmu > Transition > Right Wing > Turnover",
+  "2026-12-12|229|2 Jaxon Jurmu > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-12-12|232|20 Chris Johnson > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul"
+ ]
+}
