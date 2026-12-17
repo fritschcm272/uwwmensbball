@@ -8575,6 +8575,31 @@ def _ft_situation_tags(d):
                 tags.add("Leading by 10+")
             elif gs.startswith("Trailing by 10"):
                 tags.add("Trailing by 10+")
+            # CONFIRMED CHANGE (requested 12/17: "In the film tagging situation drop down, can we separate those out by which team.
+            # I want to be able to select UW-Whitewater Offense and UW-Whitewater ball screens."). Every situation is also kept
+            # per team on offense -- "<team> offense", "<team> -- <situation>" -- plus "<team> -- Ball screens": a clip whose
+            # Synergy play type is a pick-and-roll or whose tagged actions include a ball screen.
+            team = str(r.get("offense_team") or "").strip()
+            if team and team.lower() not in ("nan", "none"):
+                _acts = " ".join(str(r.get(c) or "") for c in ("play_actions", "primary_action", "synergy_string")).lower()
+                if re.search(r"ball screen|p&r|pick[- ]and[- ]roll|\bpnr\b", _acts):
+                    tags.add("Ball screens")
+                # Leading / Trailing by 10+ come from the score of the play-by-play file's own team (ours for side UWW, the
+                # scouted opponent's for side Opponent); for the other team they flip, and with no known file team they are
+                # left off the team's list
+                _side = str(r.get("side") or "")
+                _self = ("whitewater" if _side == "UWW" else
+                         str(r.get("scouted_opponent") or "").strip().lower() if _side == "Opponent" else "")
+                _mine = bool(_self) and (_self in team.lower() or team.lower() in _self)
+                _flip = {"Leading by 10+": "Trailing by 10+", "Trailing by 10+": "Leading by 10+"}
+                _tt = set()
+                for t in tags:
+                    if t in _flip:
+                        if not _self:
+                            continue
+                        t = t if _mine else _flip[t]
+                    _tt.add(f"{team} \u2014 {t}")
+                tags |= _tt | {f"{team} offense"}
             out[int(no)] = tags
         return out
     except Exception:
@@ -9140,12 +9165,21 @@ def _ft_page(_foot=None):
             st.caption("The clips the brief linked to are already saved, or no longer in this game's batch.")
     d_full = d
     _sit_tags = _ft_situation_tags(d)
+    # (12/17) the choices are per team on offense: "<team> offense", then that team's situations, ball screens among them;
+    # UW-Whitewater first, then the other team(s)
+    _teams_ = sorted({t_.split(" \u2014 ")[0] for tg_ in _sit_tags.values() for t_ in tg_ if " \u2014 " in t_},
+                     key=lambda t_: (not re.search(r"whitewater", t_, re.I), t_))
+    _SIT_TEAM_ORDER = ["Half court", "Transition", "Offensive rebound", "BLOB", "SLOB", "Ball screens", "Clutch moments",
+                       "Leading by 10+", "Trailing by 10+"]
+    _sit_all = [o_ for t_ in _teams_ for o_ in [f"{t_} offense"] + [f"{t_} \u2014 {s_}" for s_ in _SIT_TEAM_ORDER]]
+    if not _teams_:                                      # no team known for any clip: the old, team-less list
+        _sit_all = list(_FT_SIT_ORDER)
     _sit_n = {t: sum(1 for p_ in d.get("plays", []) if t in _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set()))
-              for t in _FT_SIT_ORDER}
+              for t in _sit_all}
     # (requested 11/30: "Don't bring up clips until that selection is made. So do not default it to All Clips") the list
     # starts on "choose a situation"; no clip is drawn or fetched until one is picked ("All" is an explicit choice).
     _SIT_PICK = "\u2014 choose a situation \u2014"
-    _sit_opts = [_SIT_PICK, "All"] + [t for t in _FT_SIT_ORDER if _sit_n.get(t)]
+    _sit_opts = [_SIT_PICK, "All"] + [t for t in _sit_all if _sit_n.get(t)]
     _sit_key = f"ft_sit_{d.get('slug')}"
     if st.session_state.get(_sit_key) not in _sit_opts:
         st.session_state.pop(_sit_key, None)
