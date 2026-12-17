@@ -11,18 +11,18 @@ Augustana (IL) Vikings,offense,transition,13,0.262,1
 Augustana (IL) Vikings,defense,all,77,0.895,1
 Augustana (IL) Vikings,defense,half court,68,0.94,1
 Augustana (IL) Vikings,defense,transition,9,0.556,1
-Cal Lutheran Kingsmen,offense,all,80,1.087,1
-Cal Lutheran Kingsmen,offense,half court,54,1.074,1
-Cal Lutheran Kingsmen,offense,transition,26,1.115,1
-Cal Lutheran Kingsmen,defense,all,79,0.658,1
-Cal Lutheran Kingsmen,defense,half court,67,0.687,1
-Cal Lutheran Kingsmen,defense,transition,12,0.5,1
-Caltech Beavers,offense,all,79,0.658,1
-Caltech Beavers,offense,half court,67,0.687,1
-Caltech Beavers,offense,transition,12,0.5,1
-Caltech Beavers,defense,all,80,1.087,1
-Caltech Beavers,defense,half court,54,1.074,1
-Caltech Beavers,defense,transition,26,1.115,1
+Cal Lutheran Kingsmen,offense,all,80,1.052,1
+Cal Lutheran Kingsmen,offense,half court,54,1.067,1
+Cal Lutheran Kingsmen,offense,transition,26,1.023,1
+Cal Lutheran Kingsmen,defense,all,79,0.62,1
+Cal Lutheran Kingsmen,defense,half court,67,0.651,1
+Cal Lutheran Kingsmen,defense,transition,12,0.45,1
+Caltech Beavers,offense,all,294,0.837,3
+Caltech Beavers,offense,half court,244,0.827,3
+Caltech Beavers,offense,transition,50,0.881,3
+Caltech Beavers,defense,all,157,0.995,2
+Caltech Beavers,defense,half court,123,0.972,2
+Caltech Beavers,defense,transition,34,1.076,2
 Carleton College Knights,offense,all,79,0.765,1
 Carleton College Knights,offense,half court,64,0.713,1
 Carleton College Knights,offense,transition,15,0.987,1
@@ -65,12 +65,18 @@ Hope College Flying Dutchmen,offense,transition,14,0.714,1
 Hope College Flying Dutchmen,defense,all,70,0.689,1
 Hope College Flying Dutchmen,defense,half court,66,0.648,1
 Hope College Flying Dutchmen,defense,transition,4,1.35,1
-Hope Flying Dutchmen,offense,all,81,0.868,1
-Hope Flying Dutchmen,offense,half court,63,0.767,1
-Hope Flying Dutchmen,offense,transition,18,1.222,1
-Hope Flying Dutchmen,defense,all,87,0.827,1
-Hope Flying Dutchmen,defense,half court,69,0.768,1
+Hope Flying Dutchmen,offense,all,81,0.881,1
+Hope Flying Dutchmen,offense,half court,63,0.815,1
+Hope Flying Dutchmen,offense,transition,18,1.111,1
+Hope Flying Dutchmen,defense,all,87,0.846,1
+Hope Flying Dutchmen,defense,half court,69,0.792,1
 Hope Flying Dutchmen,defense,transition,18,1.054,1
+Linfield Wildcats,offense,all,77,0.935,1
+Linfield Wildcats,offense,half court,69,0.899,1
+Linfield Wildcats,offense,transition,8,1.25,1
+Linfield Wildcats,defense,all,69,0.872,1
+Linfield Wildcats,defense,half court,58,0.902,1
+Linfield Wildcats,defense,transition,11,0.716,1
 Olivet Comets,offense,all,132,0.877,2
 Olivet Comets,offense,half court,109,0.813,2
 Olivet Comets,offense,transition,23,1.183,2
@@ -95,12 +101,12 @@ St. Scholastica Saints,offense,transition,12,0.708,1
 St. Scholastica Saints,defense,all,70,1.043,1
 St. Scholastica Saints,defense,half court,56,0.925,1
 St. Scholastica Saints,defense,transition,14,1.514,1
-UW-Whitewater,offense,all,526,0.875,7
-UW-Whitewater,offense,half court,449,0.846,7
+UW-Whitewater,offense,all,526,0.878,7
+UW-Whitewater,offense,half court,449,0.85,7
 UW-Whitewater,offense,transition,77,1.043,7
-UW-Whitewater,defense,all,502,0.822,7
-UW-Whitewater,defense,half court,430,0.778,7
-UW-Whitewater,defense,transition,72,1.088,7
+UW-Whitewater,defense,all,502,0.824,7
+UW-Whitewater,defense,half court,430,0.785,7
+UW-Whitewater,defense,transition,72,1.06,7
 Wisconsin Lutheran Warriors,offense,all,66,0.929,1
 Wisconsin Lutheran Warriors,offense,half court,64,0.936,1
 Wisconsin Lutheran Warriors,offense,transition,2,0.7,1
