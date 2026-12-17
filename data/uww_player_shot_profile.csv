@@ -1,30 +1,23 @@
 opponent,side,player,fga,rim_att,rim_share,rim_fg,other2_att,other2_share,other2_fg,three_att,three_share,three_fg
-Cal Lutheran Kingsmen,Opponent,Aidan Crawford,61,24,39,58.3,15,25,60.0,22,36,31.8
-Cal Lutheran Kingsmen,Opponent,Cade Collins,46,3,7,100.0,13,28,38.5,30,65,40.0
-Cal Lutheran Kingsmen,Opponent,Chris Cain,3,2,67,50.0,1,33,0.0,0,0,
-Cal Lutheran Kingsmen,Opponent,Cody Shen,34,18,53,72.2,4,12,25.0,12,35,25.0
-Cal Lutheran Kingsmen,Opponent,Dante Ventura,16,2,12,50.0,5,31,40.0,9,56,33.3
-Cal Lutheran Kingsmen,Opponent,Deuce Kellogg,5,4,80,75.0,0,0,,1,20,0.0
-Cal Lutheran Kingsmen,Opponent,Hunter Marumoto,16,7,44,71.4,1,6,0.0,8,50,12.5
-Cal Lutheran Kingsmen,Opponent,Isaiah Clark,6,2,33,0.0,0,0,,4,67,0.0
-Cal Lutheran Kingsmen,Opponent,Jaden Young,55,16,29,50.0,6,11,16.7,33,60,27.3
-Cal Lutheran Kingsmen,Opponent,Joseph Seifu,27,4,15,25.0,4,15,50.0,19,70,21.1
-Cal Lutheran Kingsmen,Opponent,Josh DeVore,50,24,48,66.7,7,14,57.1,19,38,21.1
-Cal Lutheran Kingsmen,Opponent,Kayden Lamebull-Ingram,13,6,46,33.3,2,15,50.0,5,38,40.0
-Cal Lutheran Kingsmen,Opponent,Matthew Verkamp,75,29,39,69.0,18,24,55.6,28,37,25.0
-Cal Lutheran Kingsmen,Opponent,Theodore Wilson,2,1,50,100.0,0,0,,1,50,0.0
-Cal Lutheran Kingsmen,Opponent,Tony Angelo,10,4,40,50.0,2,20,0.0,4,40,25.0
-Cal Lutheran Kingsmen,Opponent,Van Nellessen,15,7,47,42.9,2,13,50.0,6,40,16.7
-Cal Lutheran Kingsmen,UWW,Brock Marino,13,8,62,37.5,3,23,0.0,2,15,0.0
-Cal Lutheran Kingsmen,UWW,Collin Madson,91,46,51,67.4,17,19,29.4,28,31,25.0
-Cal Lutheran Kingsmen,UWW,Darius Chestnut,20,8,40,62.5,5,25,60.0,7,35,14.3
-Cal Lutheran Kingsmen,UWW,Isaiah Robinson,33,11,33,54.5,4,12,0.0,18,55,27.8
-Cal Lutheran Kingsmen,UWW,JR Lukenbill,21,7,33,42.9,4,19,75.0,10,48,30.0
-Cal Lutheran Kingsmen,UWW,Kelton McEwen,64,6,9,50.0,18,28,55.6,40,62,40.0
-Cal Lutheran Kingsmen,UWW,Luke Paddock,1,0,0,,0,0,,1,100,0.0
-Cal Lutheran Kingsmen,UWW,Rashad Rogers,43,26,60,46.2,9,21,44.4,8,19,25.0
-Cal Lutheran Kingsmen,UWW,Taveon Vann,1,1,100,100.0,0,0,,0,0,
-Cal Lutheran Kingsmen,UWW,Trent Grunewald,17,3,18,0.0,1,6,0.0,13,76,53.8
-Cal Lutheran Kingsmen,UWW,Tyshawn Teague-Johnson,62,26,42,57.7,16,26,12.5,20,32,30.0
-Cal Lutheran Kingsmen,UWW,Zavier Castillo,6,2,33,100.0,2,33,0.0,2,33,100.0
-Cal Lutheran Kingsmen,UWW,Zay Howard,2,0,0,,1,50,0.0,1,50,0.0
+Caltech Beavers,Opponent,Anthony Liu,7,2,29,0.0,1,14,0.0,4,57,50.0
+Caltech Beavers,Opponent,Chase Williamson,83,38,46,47.4,9,11,66.7,36,43,27.8
+Caltech Beavers,Opponent,Dagemawi Getachew,18,1,6,0.0,1,6,0.0,16,89,37.5
+Caltech Beavers,Opponent,Finnegan Fancher,64,27,42,55.6,12,19,66.7,25,39,32.0
+Caltech Beavers,Opponent,Ido Geffen,71,12,17,75.0,20,28,35.0,39,55,23.1
+Caltech Beavers,Opponent,Josh Balami,40,15,38,33.3,13,32,23.1,12,30,8.3
+Caltech Beavers,Opponent,Pranit Gunjal,29,13,45,61.5,11,38,63.6,5,17,40.0
+Caltech Beavers,Opponent,Ryan Rodrigue,19,10,53,50.0,3,16,0.0,6,32,33.3
+Caltech Beavers,Opponent,Stuart Florescu,78,27,35,66.7,40,51,47.5,11,14,18.2
+Caltech Beavers,UWW,Brock Marino,13,8,62,37.5,3,23,0.0,2,15,0.0
+Caltech Beavers,UWW,Collin Madson,91,46,51,67.4,17,19,29.4,28,31,25.0
+Caltech Beavers,UWW,Darius Chestnut,20,8,40,62.5,5,25,60.0,7,35,14.3
+Caltech Beavers,UWW,Isaiah Robinson,33,11,33,54.5,4,12,0.0,18,55,27.8
+Caltech Beavers,UWW,JR Lukenbill,21,7,33,42.9,4,19,75.0,10,48,30.0
+Caltech Beavers,UWW,Kelton McEwen,64,6,9,50.0,18,28,55.6,40,62,40.0
+Caltech Beavers,UWW,Luke Paddock,1,0,0,,0,0,,1,100,0.0
+Caltech Beavers,UWW,Rashad Rogers,43,26,60,46.2,9,21,44.4,8,19,25.0
+Caltech Beavers,UWW,Taveon Vann,1,1,100,100.0,0,0,,0,0,
+Caltech Beavers,UWW,Trent Grunewald,17,3,18,0.0,1,6,0.0,13,76,53.8
+Caltech Beavers,UWW,Tyshawn Teague-Johnson,62,26,42,57.7,16,26,12.5,20,32,30.0
+Caltech Beavers,UWW,Zavier Castillo,6,2,33,100.0,2,33,0.0,2,33,100.0
+Caltech Beavers,UWW,Zay Howard,2,0,0,,1,50,0.0,1,50,0.0

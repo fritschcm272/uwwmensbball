@@ -1,4 +1,4 @@
 opponent,situation,ppp,primary_actions,note,is_sample
-Cal Lutheran Kingsmen,Leading by 10+,0.85,"Slows down, more Hi-Lo DHO",Stops running in transition,True
-Cal Lutheran Kingsmen,Trailing by 10+,1.15,"More ball screens, faster pace",Matthew Verkamp takes over possessions,True
-Cal Lutheran Kingsmen,"Clutch (last 5 min, margin ≤ 8)",0.97,Isolation for Matthew Verkamp,Goes away from their sets late,True
+Caltech Beavers,Leading by 10+,0.85,"Slows down, more Hi-Lo DHO",Stops running in transition,True
+Caltech Beavers,Trailing by 10+,1.15,"More ball screens, faster pace",Chase Williamson takes over possessions,True
+Caltech Beavers,"Clutch (last 5 min, margin ≤ 8)",0.97,Isolation for Chase Williamson,Goes away from their sets late,True

@@ -1,10 +1,10 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,147,0.677,2
-Alma Scots,offense,half court,136,0.671,2
-Alma Scots,offense,transition,11,0.755,2
-Alma Scots,defense,all,145,0.977,2
-Alma Scots,defense,half court,134,0.957,2
-Alma Scots,defense,transition,11,1.218,2
+Alma Scots,offense,all,128,0.705,2
+Alma Scots,offense,half court,123,0.709,2
+Alma Scots,offense,transition,5,0.6,2
+Alma Scots,defense,all,128,0.943,2
+Alma Scots,defense,half court,123,0.945,2
+Alma Scots,defense,transition,5,0.88,2
 Augustana (IL) Vikings,offense,all,82,0.68,1
 Augustana (IL) Vikings,offense,half court,69,0.759,1
 Augustana (IL) Vikings,offense,transition,13,0.262,1
@@ -101,12 +101,12 @@ St. Scholastica Saints,offense,transition,12,0.708,1
 St. Scholastica Saints,defense,all,70,1.043,1
 St. Scholastica Saints,defense,half court,56,0.925,1
 St. Scholastica Saints,defense,transition,14,1.514,1
-UW-Whitewater,offense,all,526,0.878,7
-UW-Whitewater,offense,half court,449,0.85,7
-UW-Whitewater,offense,transition,77,1.043,7
-UW-Whitewater,defense,all,502,0.824,7
-UW-Whitewater,defense,half court,430,0.785,7
-UW-Whitewater,defense,transition,72,1.06,7
+UW-Whitewater,offense,all,509,0.866,7
+UW-Whitewater,offense,half court,438,0.844,7
+UW-Whitewater,offense,transition,71,1.005,7
+UW-Whitewater,defense,all,483,0.837,7
+UW-Whitewater,defense,half court,417,0.8,7
+UW-Whitewater,defense,transition,66,1.076,7
 Wisconsin Lutheran Warriors,offense,all,66,0.929,1
 Wisconsin Lutheran Warriors,offense,half court,64,0.936,1
 Wisconsin Lutheran Warriors,offense,transition,2,0.7,1

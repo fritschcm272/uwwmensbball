@@ -1,0 +1,80 @@
+{
+ "game": "2026-12-12|Alma@UWWhitewater",
+ "run": "20261214_130956_tag",
+ "coach": "Guest",
+ "saved": "2026-12-17T04:32:57+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-12-12|226|24 Zavier Castillo > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "clip_number": 226,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  },
+  {
+   "clip_key": "2026-12-12|231|3 Zay Howard > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip_number": 231,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-12|220|3 Zay Howard > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+  "2026-12-12|222|33 Trent Grunewald > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-12-12|228|14 Mikey Wildes > No Play Type > Turnover",
+  "2026-12-12|230|40 Dalton Dudas > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts",
+  "2026-12-12|235|40 Dalton Dudas > Cut > Flash > Foul",
+  "2026-12-12|239|24 Zavier Castillo > Non Possession > No Violation"
+ ],
+ "actions": [
+  {
+   "clip_key": "2026-12-12|226|24 Zavier Castillo > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "clip_number": 226,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  },
+  {
+   "clip_key": "2026-12-12|231|3 Zay Howard > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip_number": 231,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  }
+ ]
+}

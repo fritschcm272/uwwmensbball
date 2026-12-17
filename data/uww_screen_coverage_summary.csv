@@ -1,45 +1,61 @@
 side,scouted_opponent,perspective,screen_family,screen_type,level,defender,coverage,screens_of_type,share_pct,thin_sample,top_defender,uses,games,poss_with_points,ppp,fg_pct,fga,turnovers,example_titles
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,17,41,False,,7,3,7,0.0,0.0,6,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,17,29,False,,5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,17,29,False,,5,3,5,0.0,0.0,3,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-DS: Man-to-Man (Switch)"
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Over,2,50,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Zoom,Defender x screen x coverage,(no jersey),High Hedge,1,100,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),shad,2,50,True,,1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Flare,Defender x screen x coverage,#23 JIMMY TARJAN,Through,1,100,True,,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,1,100,True,,1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,High Hedge,17,41,False,(no jersey),7,3,7,0.0,0.0,6,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Over,17,29,False,(no jersey),5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Switch,17,29,False,(no jersey),5,3,5,0.0,0.0,3,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-DS: Man-to-Man (Switch)"
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Over,2,50,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Ball screen,Zoom,Screen x coverage,,High Hedge,1,100,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,shad,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Flare,Screen x coverage,,Through,1,100,True,#23 JIMMY TARJAN,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
-UWW,Cal Lutheran Kingsmen,Defenses UWW faced,Off-ball screen,Screen,Screen x coverage,,press,1,100,True,(no jersey),1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,10,60,False,,6,3,6,0.33,50.0,2,3,[app] defense: Man-to-Man (High Hedge) | [app] Horns Motion: Man-to-Man (High Hedge)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,10,20,False,,2,2,2,1.0,50.0,2,0,[app] Horns #2: Man-to-Man (Flat Hedge) | [app] Motion: Man-to-Man (Flat Hedge)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat hedge,10,10,False,,1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,10,10,False,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
-UWW,Cal Lutheran Kingsmen,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
-UWW,Cal Lutheran Kingsmen,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,2,50,True,,1,1,1,0.0,0.0,1,0,:m2m(press)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,10,60,False,(no jersey),6,3,6,0.33,50.0,2,3,[app] defense: Man-to-Man (High Hedge) | [app] Horns Motion: Man-to-Man (High Hedge)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,10,20,False,(no jersey),2,2,2,1.0,50.0,2,0,[app] Horns #2: Man-to-Man (Flat Hedge) | [app] Motion: Man-to-Man (Flat Hedge)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat hedge,10,10,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
-UWW,Cal Lutheran Kingsmen,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,10,10,False,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
-UWW,Cal Lutheran Kingsmen,UWW defense,Off-ball screen,Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
-UWW,Cal Lutheran Kingsmen,UWW defense,Off-ball screen,Screen,Screen x coverage,,press,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,:m2m(press)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Jam,43,28,False,,12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,43,21,False,,9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,43,16,False,,7,2,6,1.0,33.3,6,0,"[app] defense (Drop) | bs:M2m(over,drop)"
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,43,16,False,,7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,43,14,False,,6,2,6,1.83,66.7,6,0,Bs:m2m(switch) | bs:m2m(switch)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,43,5,False,,2,2,1,3.0,100.0,1,0,"bs:M2m(over,drop) | [app] Motion (Over)"
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Jam,43,28,False,(no jersey),12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,43,21,False,(no jersey),9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Drop,43,16,False,(no jersey),7,2,6,1.0,33.3,6,0,"[app] defense (Drop) | bs:M2m(over,drop)"
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,High Hedge,43,16,False,(no jersey),7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Switch,43,14,False,(no jersey),6,2,6,1.83,66.7,6,0,Bs:m2m(switch) | bs:m2m(switch)
-Banked,Cal Lutheran Kingsmen,Unknown,Ball screen,Ball Screen,Screen x coverage,,Over,43,5,False,(no jersey),2,2,1,3.0,100.0,1,0,"bs:M2m(over,drop) | [app] Motion (Over)"
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,22,45,False,,10,4,10,0.3,11.1,9,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,22,27,False,,6,4,6,0.5,25.0,4,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-Rhino: Man-to-Man (Switch)"
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,22,23,False,,5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,22,5,False,,1,1,1,0.0,,0,1,[app] 5 Out Pistol: Man-to-Man (Drop)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Over,2,50,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Zoom,Defender x screen x coverage,(no jersey),High Hedge,1,100,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),shad,2,50,True,,1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Flare,Defender x screen x coverage,#23 JIMMY TARJAN,Through,1,100,True,,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,1,100,True,,1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,High Hedge,22,45,False,(no jersey),10,4,10,0.3,11.1,9,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Switch,22,27,False,(no jersey),6,4,6,0.5,25.0,4,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-Rhino: Man-to-Man (Switch)"
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Over,22,23,False,(no jersey),5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Drop,22,5,False,(no jersey),1,1,1,0.0,,0,1,[app] 5 Out Pistol: Man-to-Man (Drop)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Over,2,50,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
+UWW,Caltech Beavers,Defenses UWW faced,Ball screen,Zoom,Screen x coverage,,High Hedge,1,100,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,shad,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Flare,Screen x coverage,,Through,1,100,True,#23 JIMMY TARJAN,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
+UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Screen,Screen x coverage,,press,1,100,True,(no jersey),1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,12,42,False,,5,1,5,0.25,0.0,2,2,"m2m(over,drop) | m2m:(over,drop)"
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,12,42,False,,5,1,5,0.4,20.0,5,0,"pinch screen-throw pinch(over,curl,bs):m2m | swing-into swing-BS:m2m(over,drop)"
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Ice,12,8,False,,1,1,1,0.0,0.0,1,0,tran:m2m(ICE)
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Under,12,8,False,,1,1,1,0.0,,0,1,"bs:m2m(under,drop)"
+Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),Over,1,100,True,,1,1,1,2.0,100.0,1,0,"pinch screen-give pinch(over,reject,give,ghost,ds):m2m"
+Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,6,67,False,,4,1,4,0.0,0.0,3,1,"bs:m2m(over,switch,switch) | tran-drag-GHOST:m2m(switch)"
+Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Over,6,33,False,,2,1,2,0.63,,0,1,"m2m(over,drop) | m2m:(over,drop)"
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Drop,12,42,False,(no jersey),5,1,5,0.25,0.0,2,2,"m2m(over,drop) | m2m:(over,drop)"
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Over,12,42,False,(no jersey),5,1,5,0.4,20.0,5,0,"pinch screen-throw pinch(over,curl,bs):m2m | swing-into swing-BS:m2m(over,drop)"
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Ice,12,8,False,(no jersey),1,1,1,0.0,0.0,1,0,tran:m2m(ICE)
+Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Under,12,8,False,(no jersey),1,1,1,0.0,,0,1,"bs:m2m(under,drop)"
+Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Down Screen,Screen x coverage,,Over,1,100,True,(no jersey),1,1,1,2.0,100.0,1,0,"pinch screen-give pinch(over,reject,give,ghost,ds):m2m"
+Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,Switch,6,67,False,(no jersey),4,1,4,0.0,0.0,3,1,"bs:m2m(over,switch,switch) | tran-drag-GHOST:m2m(switch)"
+Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,Over,6,33,False,(no jersey),2,1,2,0.63,,0,1,"m2m(over,drop) | m2m:(over,drop)"
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,15,60,False,,9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,15,20,False,,3,3,3,0.67,33.3,3,0,[app] Transition (Flat Hedge) | [app] Horns #2: Man-to-Man (Flat Hedge)
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,15,13,False,,2,2,2,1.5,50.0,2,0,"bs:m2m(switch,switch) | [app] defense: Man-to-Man (Switch)"
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat hedge,15,7,False,,1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Caltech Beavers,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
+UWW,Caltech Beavers,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,2,50,True,,1,1,1,0.0,0.0,1,0,:m2m(press)
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,15,60,False,(no jersey),9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,15,20,False,(no jersey),3,3,3,0.67,33.3,3,0,[app] Transition (Flat Hedge) | [app] Horns #2: Man-to-Man (Flat Hedge)
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,15,13,False,(no jersey),2,2,2,1.5,50.0,2,0,"bs:m2m(switch,switch) | [app] defense: Man-to-Man (Switch)"
+UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat hedge,15,7,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Caltech Beavers,UWW defense,Off-ball screen,Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
+UWW,Caltech Beavers,UWW defense,Off-ball screen,Screen,Screen x coverage,,press,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,:m2m(press)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Jam,43,28,False,,12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,43,21,False,,9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,43,16,False,,7,2,6,1.0,33.3,6,0,"[app] defense (Drop) | bs:M2m(over,drop)"
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,43,16,False,,7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,43,14,False,,6,2,6,1.83,66.7,6,0,Bs:m2m(switch) | bs:m2m(switch)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,43,5,False,,2,2,1,3.0,100.0,1,0,"bs:M2m(over,drop) | [app] Motion (Over)"
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Screen x coverage,,Jam,43,28,False,(no jersey),12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,43,21,False,(no jersey),9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Screen x coverage,,Drop,43,16,False,(no jersey),7,2,6,1.0,33.3,6,0,"[app] defense (Drop) | bs:M2m(over,drop)"
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Screen x coverage,,High Hedge,43,16,False,(no jersey),7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Screen x coverage,,Switch,43,14,False,(no jersey),6,2,6,1.83,66.7,6,0,Bs:m2m(switch) | bs:m2m(switch)
+Banked,Caltech Beavers,Unknown,Ball screen,Ball Screen,Screen x coverage,,Over,43,5,False,(no jersey),2,2,1,3.0,100.0,1,0,"bs:M2m(over,drop) | [app] Motion (Over)"
