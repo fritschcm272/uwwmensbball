@@ -186,6 +186,16 @@ class _PmQuietBuf(_pm_io_mod.StringIO):
         n = super().write(s)
         if self._fh is not None:
             try:
+                # CONFIRMED CHANGE (12/16, asked: "Why does '47_play_calls (0 min): starting' take so long during parser_brief?").
+                # The log had no clock inside a section, so a slow step couldn't be told from a fast one. A silence of
+                # PARSER_LOG_GAP_S (10)+ seconds before a line is written into the log as "[gap] N s since the line above", so
+                # the slow step is the one just above the gap. Log file only; the notebook output is unchanged.
+                _now = _pm_time.time()
+                _last = getattr(self, "_t_last", None)
+                if _last is not None and str(s).strip() and _now - _last >= float(globals().get("PARSER_LOG_GAP_S", 10)):
+                    self._fh.write(f"  [gap] {_now - _last:.0f} s since the line above\n")
+                if str(s).strip():
+                    self._t_last = _now
                 self._fh.write(str(s))
                 self._fh.flush()
             except Exception:

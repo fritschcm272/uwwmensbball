@@ -5771,3 +5771,98 @@ and that were skipped whole with no saves show no possession count. Backup:
 * (12/15, later) Filters on that table (requested: "I need a filter option in that table"): Status (multi-select, empty =
   all), Season (from the game date, July-June), and "Game contains" (ignores spaces and punctuation, so "UW Whitewater"
   finds every UWWhitewater game). The totals line counts only the rows shown.
+
+## 2026-12-16 -- the "Unknown until tagged" block is gone from the KTV cards (87)
+Requested: 'Remove the "Unknown until tagged" sections. Leave the flags next to the bullet points when necessary but do not
+create new sections.' `_unk_html` is emptied unless `BRIEF_KTV_UNKNOWN_SECTION = True`, so no card gets the extra block (and
+its "Tag 1st / 2nd / 3rd" chips go with it). The red "N ... untagged" flags on a key's own bullets are untouched. Checked in
+~/caltest: 0 "Unknown until tagged", the bullet flags still print, brief check clean. Backup:
+`parser/Claude outputs/87_before_nounknown_20261216.py`.
+
+## 2026-12-16 -- Keys to Victory for a head coach's game plan (83, 87; requested "Build all of them")
+From the Cal Lutheran KTV review. Backups: `parser/Claude outputs/{83,87}_before_gameplan_20261216.py`. Checked in ~/caltest
+(Cal Lutheran) and ~/brieftest (Alma): both build, brief check clean.
+* **Four factors in points (83 `_ktv_ff_size`).** A four-factor edge's size = its points a game / KTV_FF_FULL_PPG (now 3.0,
+  was 6.0), for the bare four-factor keys AND the box-score "Take care of the ball" key (capped by the TOV value).
+* **Rebounding key says the end it comes from (83).** Cal Lutheran's +1.5 rebounding edge is THEIR weak offensive glass
+  (20.9%), so it is Defense: "Finish every stop with the rebound: they rarely get their misses back" (ORB headlines now
+  depend on end and sign; "Crash the offensive glass" when it is ours).
+* **Transition split (83).** "Transition decides it: ..." becomes "Run after our stops" (Offense) and "Sprint back after our
+  misses: stop their transition" (Defense), each scored on its own end. KTV_TEMPO_ONE_KEY = True restores one key. The 87
+  lede line "Tempo adjustment: ..." is now a plain sentence on the Defense side.
+* **Turnovers per possession (83).** "Take care of the ball": forced rate 19.8% vs 18.6% average vs our 17.0%; needs
+  KTV_TO_FORCE_GAP_PCT (1.0) points; a per-game line explains the pace. Team-stat lines that set THEIR defense beside OUR
+  defense on an offense key (steals under ball security, blocks under the paint) are gone.
+* **Paint key (83).** The rim line prints only with a 4+ point edge (KTV_RIM_EDGE_PTS); an offense paint key gets the
+  free-throw edge, both teams.
+* **Threes key (83).** Names the shooter exception (15+ 3PA, 36%+, 8+ over the team): "Contest threes without flying by,
+  except Collins: close out", with his line second; "Close out on Collins" is set brief-ineligible ("Folded into").
+  "; none has a play call tagged yet" dropped.
+* **Coaches' keys fold (83 `_KTV_LINK_TOPICS`).** "sprint back / get back / run after" are transition words, so "SPRINT BACK &
+  COMMUNICATE!!!" links to and leads the defensive transition key instead of standing alone.
+* **One key per player (87 `_ktv_fold_player_keys`).** A player-tendency key whose man is in the headline of a higher-scoring
+  computed key becomes a line of it (first one right after the line naming him; "Verkamp also draws a shooting foul ...").
+  BRIEF_KTV_FOLD_PLAYER_KEYS = False keeps them apart.
+* **Bullet cap (87).** BRIEF_KTV_CARD_BULLETS (4) lines per key on a card; the All-keys table keeps every line.
+Result for Cal Lutheran: Offense -- Run after our stops 75, Take care of the ball 73, Attack the paint 73; Defense -- SPRINT
+BACK (transition) 92, drives 92, Pressure 77 (threes-except-Collins 68 is 4th, off the 3-per-card row); Personnel -- the
+combo key (4 lines), the late-game foul call. Take care of the ball still outranks the rebounding key (63) because of the
+coaches'-report (+20) and names-a-player (+15) points.
+
+## 2026-12-16 -- "Shooter" in the report is checked against volume, not only 3P% (85, 85b, 87)
+Corey, on Verkamp and DeVore: "Are you currently only looking at their 3PT % to determine if they are a 3 PT shooter?" Yes:
+85b flagged "Check: the report guards him as a shooter -- he is 25% on 28 threes" and 87's film-v-coaches box said they
+disagree on 3P% alone (under 28% on 10+ threes). Now a player who takes READ_SHOOTER_VOLUME_PG / BRIEF_CF_SHOOTER_PG (2.5)+
+threes a game or READ_SHOOTER_VOLUME_SHARE / BRIEF_CF_SHOOTER_SHARE (35%)+ of his shots from three IS a shooter, cold or not:
+* 85 writes `fg3a_pg` and `fg3a_share` on each Data-Driven player row of uww_scouting_notes.
+* 85b: with volume, no "Check:" line for a cold 3P% and none for "rarely spots up on film"; logged as action "agree"
+  (87 prints only "flag"). Old data without the columns behaves as before.
+* 87 `_cf`: with volume, "Film agrees with the coaches: ... takes 4.0 threes a game (37% of his shots), though he makes 25%
+  (7 of 28)"; without it the disagreement now says the volume too ("and only 1.2 a game (15% of his shots)").
+Cal Lutheran: Verkamp 4.0 a game / 37%, DeVore 2.7 / 38% -- both agree now. The yellow "Check:" line needs a parser_brief
+run (85 / 85b); the red box is gone in the ~/caltest rebuild. Tested 85b on a stand-in row: volume -> agree, low volume ->
+flag, no columns -> flag. Backups: `parser/Claude outputs/85*_before_volume_20261216.py`.
+
+## 2026-12-16 -- lineup information in the keys and player cards; lineup cards behind an expander (83, 87)
+Requested: "Yes, build all of it and then put the 5-man and 3-man combination cards in an expandable section similar to 'Show
+the Team Comparison Details'". Backups: `parser/Claude outputs/87_before_lineupwrap_20261216.py` (and the 12/16 83 / 87 ones).
+* **Lineup keys (83 `_ktv_lu_pick`, `_ktv_lu_why`).** Units need KTV_LU_MIN_MPG (8)+ minutes a game together. The most-used
+  qualifying unit leads when its margin per 40 is KTV_LU_CLEAR_PER40 (8)+: bad -> "Attack their main trio (Young, DeVore,
+  Verkamp)" ("their most-used trio: 13.4 minutes a game together (33% of their floor time), and they are -21 in 94 minutes");
+  good -> "Know their main five / trio (...)". Otherwise the worst margin among qualifying units. 87's `_ktv_unit_card` stands
+  down for "main" keys (its opening line is about the worst unit). Cal Lutheran's -39 Crawford/Collins/Verkamp trio (6.9 min
+  a game) and the -14 five (3.0) no longer qualify.
+* **Who closes (83 late-game key, 87 card).** "They close with A, B, C, D and E (on the floor together for N of M)" when one
+  five is on 3+ and KTV_CLOSE_MIN_SHARE (25%)+ of their late, close possessions; the card shows it under "From the line".
+  Cal Lutheran: no five qualifies (22 possessions, spread out); Alma: Collins, Sykes, Bradley, St. Martin, Guerrazzi (5 of 17).
+* **Shape lines (83).** Minutes-weighted over every five: no true big on 60%+ -> a line on the drives / paint defense key;
+  four or five players taking 1.5+ threes a game on 60%+ -> a line on the threes key (after the shooter exception). Inserted
+  second so the card shows it. Cal Lutheran: no big 100%, 4+ shooters 66%.
+* **Player-card lines (87, opponent only).** On / off margin per 40 from their stints (40+ min on, 20+ off, 10+ gap);
+  "the one on the offensive glass in their most-used five" (1.0+ a game, the rest a third of that); "Closes games: on the
+  floor for 91% of their late, close possessions (20 of 22)" at BRIEF_CLOSER_SHARE (75%)+ of 10+.
+* **"Show the Lineup Details"** (`rosdet tcdet`, same as Team Comparison) now holds both teams' five-man / 3-man cards and the
+  full tables, closed by default.
+Checked in ~/caltest and ~/brieftest: both build, brief check clean.
+
+## 2026-12-16 -- why 47_play_calls takes 12-15 minutes of a 19-minute parser_brief (and a clock in the log)
+From the logs: 47 took 14.7 min (07:26), 14.8 (15:17) and 12.6 (18:10) -- two-thirds of the run. What it does each time:
+every captured / exported clip of every game on file, 11,345 clips from 65 games -- UWW 2,514 (18 games), the opponent's 616
+(3), and 8,215 from 44 "Other" / banked games the brief never uses (they are in the same uww_play_calls.csv because Film
+Tagging and the app read it). Per game: video-tagging match onto the play-by-play, Synergy lineups and play ids (twice), the
+saves (274 files), remaps, summaries; plus a live FastScout schedule scrape inside 47 for "export lineups" (30 s timeout seen).
+No per-step timing existed, so the slow step was not known. Added (00 `_PMStream.write`): a silence of PARSER_LOG_GAP_S (10)+
+seconds is written into the LOG as "  [gap] N s since the line above" -- the slow step is the line just above. Nothing else
+changes. Next: read the next brief log's [gap] lines inside cell 110, then decide (candidates: skip games the brief doesn't
+need in brief mode -- careful, uww_play_calls feeds Film Tagging; cache per game when its inputs are unchanged).
+
+## 2026-12-17 -- Film Tagging's Situation list is per team (streamlit_app.py)
+Requested: "In the film tagging situation drop down, can we separate those out by which team. I want to be able to select
+UW-Whitewater Offense and UW-Whitewater ball screens." `_ft_situation_tags` now adds, for the clip's team on offense,
+"<team> offense" and "<team> -- <situation>", plus "Ball screens" (Synergy P&R or a tagged ball-screen action). Leading /
+Trailing by 10+ are scored from the play-by-play file's own team (side UWW = us, side Opponent = the scouted opponent) and
+flip for the other team; with no known file team they are left off. The picker lists All, then UW-Whitewater offense and its
+situations, then the other team's -- the team-less situations are no longer offered (a saved ?fts= of the old kind is
+dropped). Checked on Alma@UWWhitewater: UW-Whitewater offense 95, ball screens 16, half court 73, transition 9, offensive
+rebound 13, leading by 10+ 41; Alma 99 / 25 / 75 / 8 / 16, trailing by 10+ 44. Backup:
+`parser/Claude outputs/streamlit_app_before_ftteams_20261217.py`. Needs a commit and push.

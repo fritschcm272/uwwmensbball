@@ -5257,8 +5257,20 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             nons = re.search(_CF_RX["ns"], txt, re.I)
             if nons and a3 >= 8 and m3 / a3 >= 0.36:
                 out.append(cite("ns") + f" — he is {int(m3)} of {int(a3)} from three ({100 * m3 / a3:.0f}%)")
+            # CONFIRMED CHANGE (12/16, requested: "we should probably also look at how many 3PT shots they take (even if they miss
+            # a lot) or compare it to how many 2PT shots they take"). "Shooter" in the report is checked against how OFTEN he
+            # shoots threes as well as how well: BRIEF_CF_SHOOTER_PG (2.5)+ a game or BRIEF_CF_SHOOTER_SHARE (35%)+ of his shots
+            # and the report is right -- he is a shooter on a cold stretch, said as an agreement, not a disagreement.
+            elif not nons and re.search(_CF_RX["shooter"], txt, re.I) and a3 >= 10 and m3 / a3 < 0.28 and (
+                    a3 / max(len(b), 1) >= float(globals().get("BRIEF_CF_SHOOTER_PG", 2.5))
+                    or (s_("FGA") and a3 / s_("FGA") >= float(globals().get("BRIEF_CF_SHOOTER_SHARE", 0.35)))):
+                agree.append(("Shooting", cite("shooter"),
+                              f"takes {a3 / max(len(b), 1):.1f} threes a game ({100 * a3 / s_('FGA'):.0f}% of his shots), "
+                              f"though he makes {100 * m3 / a3:.0f}% ({int(m3)} of {int(a3)})"))
             elif not nons and re.search(_CF_RX["shooter"], txt, re.I) and a3 >= 10 and m3 / a3 < 0.28:
-                out.append(cite("shooter") + f" — he is {int(m3)} of {int(a3)} from three ({100 * m3 / a3:.0f}%)")
+                out.append(cite("shooter") + f" — he is {int(m3)} of {int(a3)} from three ({100 * m3 / a3:.0f}%), "
+                           f"and only {a3 / max(len(b), 1):.1f} a game ({100 * a3 / s_('FGA'):.0f}% of his shots)"
+                           if s_("FGA") else cite("shooter") + f" — he is {int(m3)} of {int(a3)} from three ({100 * m3 / a3:.0f}%)")
             elif not nons and re.search(_CF_RX["shooter"], txt, re.I) and a3 >= 10 and m3 / a3 >= 0.36:
                 agree.append(("Shooting", cite("shooter"), f"{int(m3)} of {int(a3)} from three ({100 * m3 / a3:.0f}%)"))
             elif nons and (a3 < 4 or m3 / a3 < 0.30):
@@ -5918,6 +5930,60 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                          _drv["n"] / 12, f'{_drv["n"]} drives of 12', specific=bool(_drv["todo"]))
             except Exception as _dre:
                 print(f"  (drive line for {name}: {type(_dre).__name__}: {_dre})", flush=True)
+            # --- (12/16) his place in their lineups ---
+            # CONFIRMED CHANGE (12/16, requested: "Build all of it" -- the lineup review: "his role in their main units" and "their
+            # margin with him on and off the floor, when the gap is big and both samples are real"). Opponent players only:
+            #   on / off   their margin per 40 with him on the floor and without him, from their own games' lineup stints, when he
+            #              has KTV_ONOFF_MIN_ON (40)+ minutes on, (20)+ off and the two differ by BRIEF_ONOFF_GAP (10)+ per 40
+            #   the glass  the offensive rebounder of their most-used five: 1.0+ a game and every other man in it a third of that
+            #   closes     on the floor for BRIEF_CLOSER_SHARE (75%)+ of their late, close possessions (10+ of them)
+            if opp:
+                try:
+                    _sti = _sb_d("uww_opponent_prior_games_lineup_stints")
+                    if not _sti.empty and {"lineup", "stint_minutes", "margin_change"} <= set(_sti.columns):
+                        _onm = _sti["lineup"].astype(str).map(lambda l: any(_xkey(x) == _xkey(name) for x in l.split(",")))
+                        _sm = pd.to_numeric(_sti["stint_minutes"], errors="coerce").fillna(0)
+                        _mg = pd.to_numeric(_sti["margin_change"], errors="coerce").fillna(0)
+                        _mon, _moff = float(_sm[_onm].sum()), float(_sm[~_onm].sum())
+                        if _mon >= float(globals().get("BRIEF_ONOFF_MIN_ON", 40)) and _moff >= float(globals().get("BRIEF_ONOFF_MIN_OFF", 20)):
+                            _p_on, _p_off = 40 * float(_mg[_onm].sum()) / _mon, 40 * float(_mg[~_onm].sum()) / _moff
+                            if abs(_p_on - _p_off) >= float(globals().get("BRIEF_ONOFF_GAP", 10)):
+                                _better = _p_on > _p_off
+                                _add("off", f"They are {_p_on:+.1f} per 40 minutes with him on the floor and {_p_off:+.1f} without him "
+                                            f"({_mon:.0f} and {_moff:.0f} minutes)",
+                                     ("they need him -- make him work at both ends" if _better
+                                      else "they are worse with him in -- attack when he is on the floor"),
+                                     "Team defense on / off the floor", abs(_p_on - _p_off) / 30,
+                                     f"{_p_on - _p_off:+.1f} per 40 on v off", min(_mon, _moff) / 80,
+                                     f"{min(_mon, _moff):.0f} minutes on the smaller side of 80")
+                    _l5 = _sb_d("uww_opp_lineup_season_box")
+                    if not _l5.empty and {"lineup", "MIN"} <= set(_l5.columns) and gp >= 2:
+                        _top5 = _l5.loc[pd.to_numeric(_l5["MIN"], errors="coerce").fillna(0).idxmax(), "lineup"]
+                        _mem = [x.strip() for x in str(_top5).split(",")]
+                        if any(_xkey(x) == _xkey(name) for x in _mem):
+                            _ob5 = _sb_d("uww_opponent_prior_games_box_score")
+                            _ob5 = _ob5[_ob5["team"].astype(str) == str(short)]
+                            _or = (pd.to_numeric(_ob5["OREB"], errors="coerce").fillna(0).groupby(_ob5["player"].map(_xkey)).sum()
+                                   / _ob5.groupby(_ob5["player"].map(_xkey))["game_date"].nunique())
+                            _mine_ = float(_or.get(_xkey(name), 0))
+                            _rest_ = [float(_or.get(_xkey(x), 0)) for x in _mem if _xkey(x) != _xkey(name)]
+                            if _mine_ >= 1.0 and _rest_ and max(_rest_) <= _mine_ / 3:
+                                _add("off", f"The one on the offensive glass in their most-used five ({_mine_:.1f} offensive boards a game)",
+                                     "find him and box him out on every shot", "Box scores", _mine_ / 3,
+                                     f"{_mine_:.1f} a game, the rest of that five {max(_rest_):.1f} or fewer", gp / 7, f"{gp} games of 7")
+                    if not _pcc_all.empty and {"offense_team", "offense_lineup", "game_situation"} <= set(_pcc_all.columns):
+                        _cl = _pcc_all[(_pcc_all["offense_team"].astype(str) == str(short))
+                                       & _pcc_all["game_situation"].astype(str).str.startswith("Clutch") & uww_is_possession(_pcc_all)]
+                        if len(_cl) >= 10:
+                            _k = int(_cl["offense_lineup"].astype(str).map(
+                                lambda l: any(_xkey(x) == _xkey(name) for x in l.split(","))).sum())
+                            if _k / len(_cl) >= float(globals().get("BRIEF_CLOSER_SHARE", 0.75)):
+                                _add("off", f"Closes games: on the floor for {100 * _k / len(_cl):.0f}% of their late, close possessions "
+                                            f"({_k} of {len(_cl)})", "know where he is on every late possession", "Film: Synergy play types",
+                                     (_k / len(_cl) - 0.5) / 0.5, "his share of their late, close possessions, over half", len(_cl) / 30,
+                                     f"{len(_cl)} possessions of 30")
+                except Exception as _lre:
+                    print(f"  (lineup lines for {name}: {type(_lre).__name__}: {_lre})", flush=True)
             # --- (12/5) where his threes come from, and what he does with the ball in ball screens ---
             for _fn, _lab in ((_kt_three_line, "threes"), (_kt_pnr_line, "ball screens")):
                 try:
@@ -7849,8 +7915,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
 
             # Categorize and shorten the lede insight for KTV display
             if "Tempo:" in _item_text:
-                _category = "Offense"
-                _headline = "Tempo adjustment: " + _item_text.replace("Tempo: ", "").rstrip(".")
+                # (12/16, the Cal Lutheran KTV review: "Tempo adjustment: 43% of the time, they shoot inside 10 seconds" read badly
+                # and sat on the Offense card) -- about THEIR pace it is a Defense line, and it is said as a plain sentence
+                _tx_ = _item_text.replace("Tempo: ", "").strip().rstrip(".")
+                _category = "Defense" if re.search(r"\bthey\b|\btheir\b", _tx_, re.I) else "Offense"
+                _headline = _tx_[:1].upper() + _tx_[1:]
             elif "Four Factors" in _item_text or "statistical edge" in _item_text:
                 _category = "Defense" if "edge" in _item_text.lower() else "Offense"
                 # Extract just the factor name and which team's edge
@@ -8202,6 +8271,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     _UNIT_BS = r"^p&r|hand ?off|dho"
 
     def _ktv_unit_card(row):
+        # (12/16) their MAIN five / trio (83 _ktv_lu_pick) keeps 83's own lines -- "their most-used trio: 13.4 minutes a game ...";
+        # this card's opening line ("the worst of their 3-man combinations") is about the worst unit, which it is not
+        if str(row.get("headline") or "").startswith(("Attack their main", "Know their main")):
+            return None
         try:
             players = [p.strip() for p in str(row.get("unit_players") or "").split(";") if p.strip() and p.strip().lower() != "nan"]
             if len(players) < 3 or _pcc_all.empty or not {"offense_team", "defense_team", "points"} <= set(_pcc_all.columns):
@@ -8870,6 +8943,59 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         except Exception as _kse:
             print(f"  (keys not de-duplicated by subject: {type(_kse).__name__}: {_kse})", flush=True)
 
+    # CONFIRMED CHANGE (12/16, requested: "Build all of them" -- the Cal Lutheran KTV review: "Verkamp: Draws a shooting foul on 19%
+    # of his possessions" was its own key at 84, with only untagged flags under it, while "Don't allow Cal Lutheran to drive to the
+    # basket, Verkamp most of all" already made him the point). One key per player: a player-tendency key whose man is named in the
+    # headline of a higher-scoring computed key becomes a line of that key -- right after the line that names him, so it shows on
+    # the card -- and leaves the list ("Also covers" in the table). BRIEF_KTV_FOLD_PLAYER_KEYS = False keeps them apart.
+    def _ktv_fold_player_keys(df):
+        if df is None or df.empty or not {"headline", "source", "reasoning"} <= set(df.columns):
+            return df
+        _txt = lambda v: "" if v is None or (isinstance(v, float) and pd.isna(v)) or str(v).strip().lower() == "nan" else str(v)  # noqa: E731
+        d = df.copy()
+        if "merged_keys" not in d.columns:
+            d["merged_keys"] = ""
+        d["_ps2"] = pd.to_numeric(d.get("priority_score"), errors="coerce").fillna(0)
+        hosts = d[d["source"].astype(str).isin(["Data-Driven", "Lineup Scouting"])].sort_values("_ps2", ascending=False)
+        drop = []
+        for i in d[d["source"].astype(str) == "Player Tendencies"].sort_values("_ps2", ascending=False).index:
+            h = _txt(d.at[i, "headline"])
+            sur, sep, rest = h.partition(":")
+            sur, rest = sur.strip(), rest.strip()
+            if not sep or not sur or not rest:
+                continue
+            _rx = r"(?<![A-Za-z])" + re.escape(sur) + r"(?![A-Za-z])"
+            host = next((j for j in hosts.index if j != i and re.search(_rx, _txt(d.at[j, "headline"]))
+                         and d.at[j, "_ps2"] >= d.at[i, "_ps2"]), None)
+            if host is None:
+                continue
+            _w0 = rest.split()[0].lower() if rest.split() else ""
+            # "Draws a shooting foul ..." reads on as "Verkamp also draws ..."; a noun phrase ("Three-point threat off screens")
+            # keeps its own label: "Verkamp: three-point threat off screens ..."
+            line = ((f"{sur} also {rest[:1].lower() + rest[1:]}" if re.fullmatch(r"[a-z]+s", _w0) and _w0 not in ("threes", "less")
+                     else f"{sur}: {rest[:1].lower() + rest[1:]}").rstrip(".") + ".")
+            parts = [x for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)\s+(?=[A-Z0-9])", _txt(d.at[host, "reasoning"]).strip()) if x]
+            # the first line folded in goes right after the host's own line about him (so the card shows it); any more go
+            # at the end, where the All-keys table shows them
+            _first = not _txt(d.at[host, "merged_keys"]) or sur not in _txt(d.at[host, "merged_keys"])
+            _hit = [k for k, x in enumerate(parts) if re.search(_rx, x)]
+            at = (_hit[0] + 1) if (_hit and _first) else len(parts)
+            parts.insert(at, line)
+            d.at[host, "reasoning"] = " ".join(parts)
+            _mk = _txt(d.at[host, "merged_keys"])
+            d.at[host, "merged_keys"] = (_mk + " | " if _mk else "") + h
+            drop.append(i)
+        if drop:
+            print(f"  Keys to victory: {len(drop)} player key(s) folded into the key that already names him "
+                  "(BRIEF_KTV_FOLD_PLAYER_KEYS = False keeps them)", flush=True)
+        return d.drop(index=drop).drop(columns="_ps2")
+
+    if globals().get("BRIEF_KTV_FOLD_PLAYER_KEYS", True) and not ktv.empty:
+        try:
+            ktv = _ktv_fold_player_keys(ktv)
+        except Exception as _kfe:
+            print(f"  (player keys not folded: {type(_kfe).__name__}: {_kfe})", flush=True)
+
     # Only the highest-priority keys go on the brief (KTV_BRIEF_RULES / ktv_select_for_brief, defined in the
     # key-building cell). The app still shows every key from uww_ktv_keys.csv.
     _ktv_total = len(ktv)
@@ -9290,6 +9416,12 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 print(f"  [brief] unknown-until-tagged lines skipped ({type(_une).__name__}: {_une})", flush=True)
             _unk_html = {k_: ('<div class="ktv-unk"><div class="ktv-unk-h">Unknown until tagged</div><ul class="ktv-bul">' + "".join(v_)
                               + "</ul></div>") for k_, v_ in _unk.items()}
+            # CONFIRMED CHANGE (requested 12/16: 'Remove the "Unknown until tagged" sections. Leave the flags next to the bullet
+            # points when necessary but do not create new sections.'). The red "N untagged" flags on the keys' own bullets stay;
+            # the separate block at the foot of each Keys to Victory card is no longer printed. BRIEF_KTV_UNKNOWN_SECTION = True
+            # brings it back.
+            if not globals().get("BRIEF_KTV_UNKNOWN_SECTION", False):
+                _unk_html = {}
             _cards_out = []
             for _gname, _gtest in _KTV_GROUPS:
                 _g = _kk[_kk["_cat"].map(_gtest)]
@@ -9328,7 +9460,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     if re.match(r"(?i)late in games:", _sb_clean(_kr.get("headline"))):
                         # (12/7, "remove any of the statistics from the headlines. Keep those as the first bullet points")
                         # the FT% left the header: the card shows the key's first line ("From the line: ...") and nothing else
-                        _kw = re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z])", _kw)[0] if _kw.startswith("From the line") else ""   # CONFIRMED BUG (fixed 12/7): split on "St." of "St. Martin"
+                        _kws_ = re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z])", _kw)   # CONFIRMED BUG (fixed 12/7): split on "St." of "St. Martin"
+                        # (12/16, requested) the card also says who closes for them, when 83 found one five
+                        _kw = (" ".join([_kws_[0]] + [x for x in _kws_[1:] if x.startswith("They close with")][:1])
+                               if _kw.startswith("From the line") else "")
                     # (12/6, requested) a player-tendency key: one sentence and two bullets with untagged flags (_ktv_player_card)
                     _pm_ = _KT_KTV_META.get(_sb_clean(_kr.get("headline")))
                     _pc_ = None
@@ -9349,13 +9484,18 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     # dropped; one sentence stays a plain line.
                     _kw_s = [x.strip().rstrip(".") for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z0-9])",
                              re.sub(r"(?i)^from the numbers:\s*", "", _kw)) if x.strip().rstrip(".")]
+                    # CONFIRMED CHANGE (12/16, requested: "Build all of them" -- "a cap on bullets per key": the combo key carried
+                    # nine). A card shows a key's first BRIEF_KTV_CARD_BULLETS (4) lines -- they come best first; the rest stay in
+                    # the All-keys table below.
+                    _cap = int(globals().get("BRIEF_KTV_CARD_BULLETS", 4))
+                    _kw_s = _kw_s[:_cap]
                     if len(_kw_s) >= 2:
                         _sn_ = set()
                         _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{_ktv_bullet(x, _sn_)}</li>" for x in _kw_s) + "</ul>")
                     else:
                         _kw_html = f'<div class="lc-s ktv-why">{_ktv_bullet(_kw)}</div>' if _kw else ""
                     if _pc_:
-                        _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{x}</li>" for x in _pc_[1]) + "</ul>") if _pc_[1] else ""
+                        _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{x}</li>" for x in _pc_[1][:_cap]) + "</ul>") if _pc_[1] else ""
                     # (12/6) "how teams defended their ball screens": a red flag + arrow for their ball screens with no coverage tagged
                     if _sb_clean(_kr.get("card_flag")) == "bs_coverage" and not _pcc_all.empty and "synergy_string" in _pcc_all.columns:
                         try:
@@ -11062,9 +11202,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             "that exact five on the floor, and \"Group\" is its position shape (3G-2B = three guards and two "
             "bigs, from roster positions). Every lineup's full strengths, weaknesses and keys are in the app.")
         _open_or_join_card()
-        if _LV:
-            add('<details class="rosdet"><summary><span class="rd-open">Their lineups</span>'
-                '<span class="rd-sub">most minutes, best +/-, best PPP and the full tables</span></summary>')
+        # CONFIRMED CHANGE (requested 12/16: "put the 5-man and 3-man combination cards in an expandable section similar to
+        # 'Show the Team Comparison Details'"): the unit cards and the full tables sit behind one closed bar, both teams. What
+        # a coach needs from them now rides in the keys and the player cards (the main units, who closes, the shape).
+        add('<details class="rosdet tcdet"><summary><span class="rd-open">Show the Lineup Details</span></summary>')
         _lu_cards("Opponent", lineups)
         add('<details class="rosdet"><summary><span class="rd-open">Full tables</span>'
             '<span class="rd-sub">every five-man unit and 3-man combo, with what they run</span>'
@@ -11078,7 +11219,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             add("".join(_combo_html))
         add('<p class="mini">' + app_link("All lineups and combos with full reads", page="upcoming",
                                           tab="personnel", section="lineups") + "</p>")
-        add("</details>" + ("</details>" if _LV else "") + "</div>")
+        add("</details></details></div>")
 
     # =====================================================================================================
     # HOW THEY GUARD SCREENS (requested) -- from the structured tags' defensive details ("5tl" = defender #5
@@ -13384,6 +13525,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         # the one-line headline this section used to carry is gone: the cards say the same thing with the
         # numbers next to it, and three of them beat one sentence (requested)
         _open_or_join_card()      # (a second, stray "card" open used to sit here too -- one is enough)
+        add('<details class="rosdet tcdet"><summary><span class="rd-open">Show the Lineup Details</span></summary>')   # (12/16)
         _lu_cards("UWW", _uww_lu)
         add('<details class="rosdet"><summary><span class="rd-open">Full tables</span>'
             '<span class="rd-sub">every five-man unit and 3-man combo, with what they run</span>'
@@ -13394,7 +13536,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             add('<div class="pc-sub">Top 3-man combos</div>')
             add("".join(_combo_html))
         add('<p class="mini">' + app_link("All of our lineups and combos", page="upcoming", tab="stats",
-                                          section="uww_lineups") + "</p></details></div>")
+                                          section="uww_lineups") + "</p></details></details></div>")
 
     # =====================================================================================================
     # HOW WE RUN OFFENSE -- the same quadrant idea as the opponent's section above, but the question flips:

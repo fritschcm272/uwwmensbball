@@ -4,3 +4,15 @@ https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.
 Call log:
   - waiting for locator(""table"") to be visible
 ",2026-12-11T18:26:22
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac2b6e1773f6e259b898506%2ffullgamevideo%2fclips,UC Santa Cruz Banana Slugs,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-16T19:33:17
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abd364aed496c15584a23cd%2ffullgamevideo%2fclips,Bates Bobcats,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-16T19:34:18
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac2b48a1a5fa629f21d6138%2ffullgamevideo%2fclips,Cal Lutheran Kingsmen,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-16T19:36:06

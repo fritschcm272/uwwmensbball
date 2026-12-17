@@ -561,6 +561,11 @@ try:
                         "strengths": " | ".join(_strengths),
                         "weaknesses": " | ".join(_weaknesses),
                         "below_minimum": " | ".join(_below),
+                        # CONFIRMED CHANGE (12/16, requested: "we should probably also look at how many 3PT shots they take (even
+                        # if they miss a lot) or compare it to how many 2PT shots they take"). How often he shoots threes, so the
+                        # read check (85b) can tell a shooter who is cold from a player who doesn't shoot them.
+                        "fg3a_pg": round(float(_p["FG3A"]) / max(float(_p["games"]), 1.0), 2),
+                        "fg3a_share": round(float(_p["FG3A"]) / float(_p["FGA"]), 3) if float(_p["FGA"]) else None,
                     })
 
     # ---- C. Five-man units, same four fields as the players ------------------------------------------

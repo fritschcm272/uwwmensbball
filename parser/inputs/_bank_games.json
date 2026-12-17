@@ -42,7 +42,8 @@
   "M-K-fgVdQ3GvsFZ9u_AIYQ": "6ab8be88d87a12f99c5b7185",
   "OyvF2cwiTSWFXXJTihWSGA": "6ac6ebd45f0868330fda44be",
   "aiWMiQhfT3OGeaID9Y4CBg": "6ac6eaa9f34389564523160e",
-  "CZl8fKnITlKwW8quR1YdKQ": "6abc2b19e604532b55781421"
+  "CZl8fKnITlKwW8quR1YdKQ": "6abc2b19e604532b55781421",
+  "B2IaXvR5TxSPIwushlMekw": "6ac862d5782e5b131936e666"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -382,5 +383,23 @@
   "date": "2026-11-24",
   "label": "Wisconsin-(Platteville) Pioneers vs Augustana (IL) Vikings",
   "for": "Wisconsin-(Platteville) Pioneers"
+ },
+ "6ac862d5782e5b131936e666": {
+  "starters": {
+   "Elmhurst": [
+    "Talen Pearson",
+    "Dominic Trelenberg",
+    "Vinnie Adjahoungbeta",
+    "Aidyn Boone",
+    "Jack Cherry"
+   ],
+   "CoeCollege": [
+    "Dominic Rhoden",
+    "Jackson Bowman",
+    "Kanyon Bryte",
+    "Zach Strauss",
+    "C. Reece Breitenbach"
+   ]
+  }
  }
 }

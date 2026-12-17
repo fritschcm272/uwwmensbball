@@ -23,6 +23,13 @@ READ_FILM_MIN_POSS = int(globals().get("READ_FILM_MIN_POSS", 8) or 8)   # finish
 READ_FILM_DRIVE_SHARE = 0.15       # under this share of his finishes being drives, "Driver" is not what the film shows
 READ_FILM_SPOT_SHARE = 0.60        # a "driver" in the report who finishes this often on spot-ups (mostly catch-and-shoot)
 READ_FILM_NO_SPOT_SHARE = 0.15     # a "shooter" in the report who spots up less than this
+# CONFIRMED CHANGE (12/16, requested: "Are you currently only looking at their 3PT % to determine if they are a 3 PT shooter? ...
+# we should probably also look at how many 3PT shots they take (even if they miss a lot) or compare it to how many 2PT shots
+# they take"). A player who takes READ_SHOOTER_VOLUME_PG (2.5)+ threes a game, or READ_SHOOTER_VOLUME_SHARE (35%)+ of his
+# shots from three, IS the shooter the report says he is, made or missed: no "Check:" against the report for a cold
+# percentage or for few spot-ups on film. The numbers line still says how many he makes.
+READ_SHOOTER_VOLUME_PG = float(globals().get("READ_SHOOTER_VOLUME_PG", 2.5))
+READ_SHOOTER_VOLUME_SHARE = float(globals().get("READ_SHOOTER_VOLUME_SHARE", 0.35))
 _RC_OUT = "uww_read_conflicts"
 _RC_COLS = ["opponent", "player", "action", "line", "source", "against", "against_source", "reason", "brief_line"]
 _RC_EM = "\N{EM DASH}"
@@ -133,7 +140,13 @@ def reconcile_player_reads(notes, short):
         # 4. the report vs the numbers on his three-point shooting
         _three = lambda col, lab: next((re.search(r"(\d+)% on (\d+)(.*)$", x) for x in col if x.startswith(lab)), None)  # noqa: E731
         cold, hot = _three(W, "Cold from three"), _three(S, "Shooter")
-        if says_shoot and cold:
+        _pg3, _sh3 = _rc_f(r, "fg3a_pg"), _rc_f(r, "fg3a_share")
+        volume = _pg3 >= READ_SHOOTER_VOLUME_PG or _sh3 >= READ_SHOOTER_VOLUME_SHARE
+        if says_shoot and cold and volume:
+            _rc_log(name, "agree", _quote(_RC_SHOOTER), "report", f"{_pg3:.1f} threes a game, {100 * _sh3:.0f}% of his shots; "
+                    f"{cold.group(1)}% on {cold.group(2)}", "numbers",
+                    "the report guards him as a shooter and he shoots them a lot -- he is cold, not a non-shooter", "")
+        if says_shoot and cold and not volume:
             _incl = " (incl. last season)" if "incl. last season" in cold.group(3) else ""
             _rc_log(name, "flag", _quote(_RC_SHOOTER), "report", f"{cold.group(1)}% on {cold.group(2)} threes{_incl}", "numbers",
                     "the report guards him as a shooter; the numbers say he has not been one",
@@ -163,7 +176,7 @@ def reconcile_player_reads(notes, short):
                         "the report calls him a driver; on film he spots up",
                         f"Check: the report calls him a driver {_RC_EM} on film {int(spot_cs)} of his {int(n)} finishes "
                         f"are catch-and-shoot, {int(drives)} drive{'s' if int(drives) != 1 else ''}")
-            if (says_shoot and not _RC_DRIVER.search(c_txt) and not _RC_INSIDE.search(c_txt) and not hot
+            if (says_shoot and not _RC_DRIVER.search(c_txt) and not _RC_INSIDE.search(c_txt) and not hot and not volume
                     and _rc_f(f, "share_spot") < READ_FILM_NO_SPOT_SHARE and kind != "spot-ups"):
                 _rc_log(name, "flag", _quote(_RC_SHOOTER), "report",
                         f"{int(spot_n)} spot-up(s) in {int(n)} finishes; {round(100 * share)}% {kind}", "film",
