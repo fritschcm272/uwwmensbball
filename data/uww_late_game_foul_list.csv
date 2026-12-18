@@ -1,6 +1,7 @@
 opponent,player,call,ft_pct,ft_pct_adj,ftm,fta,games,note,is_sample
-Caltech Beavers,Finnegan Fancher,Foul,43.8,50.9,7,16,8,,False
-Caltech Beavers,Stuart Florescu,Foul,52.6,56.8,10,19,8,,False
-Caltech Beavers,Ido Geffen,Neutral,66.7,67.5,12,18,8,,False
-Caltech Beavers,Chase Williamson,Neutral,70.5,70.4,31,44,8,,False
+Caltech Beavers,Finnegan Fancher,Foul,43.8,50.9,7,16,9,,False
+Caltech Beavers,Stuart Florescu,Neutral,61.5,63.1,16,26,9,,False
+Caltech Beavers,Ido Geffen,Neutral,69.6,69.7,16,23,9,,False
+Caltech Beavers,Chase Williamson,Neutral,71.2,71.0,37,52,9,,False
+Caltech Beavers,Ryan Rodrigue,Neutral,71.4,71.0,10,14,3,Only 3 of 9 games on film,False
 Caltech Beavers,Josh Balami,Neutral,72.7,71.8,8,11,6,,False

@@ -1,11 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
-Caltech Beavers,Their missed layup / dunk,25,"Chase Williamson (5), Stuart Florescu (3), Finnegan Fancher (3)",25% offensive rebound on 65 of 77 misses (12 unpaired),False
-Caltech Beavers,Their missed two-point jumper,16,"Finnegan Fancher (4), Chase Williamson (2), Ido Geffen (1)",16% offensive rebound on 45 of 50 misses (5 unpaired),False
-Caltech Beavers,Their missed three,22,"Pranit Gunjal (6), Finnegan Fancher (5), Ido Geffen (3)",22% offensive rebound on 97 of 112 misses (15 unpaired),False
-Caltech Beavers,Their missed free throw,27,"Stuart Florescu (3), Finnegan Fancher (2), Chase Williamson (1)",27% offensive rebound on 22 of 28 misses (6 unpaired),False
-Caltech Beavers,All their misses,22,"Finnegan Fancher (14), Chase Williamson (10), Stuart Florescu (8)",22% offensive rebound on 229 of 267 misses (38 unpaired),False
-Caltech Beavers,Opponent missed layup / dunk,72,"Ido Geffen (18), Stuart Florescu (13), Chase Williamson (8)",They secure 72% of 74 opponent misses (8 unpaired),False
-Caltech Beavers,Opponent missed two-point jumper,67,"Chase Williamson (9), Stuart Florescu (9), Ido Geffen (5)",They secure 67% of 51 opponent misses (8 unpaired),False
-Caltech Beavers,Opponent missed three,59,"Stuart Florescu (17), Chase Williamson (14), Ido Geffen (11)",They secure 59% of 115 opponent misses (21 unpaired),False
-Caltech Beavers,Opponent missed free throw,64,"Stuart Florescu (4), Pranit Gunjal (2), Finnegan Fancher (1)",They secure 64% of 11 opponent misses (1 unpaired),False
-Caltech Beavers,All opponent misses,65,"Stuart Florescu (43), Ido Geffen (34), Chase Williamson (31)",They secure 65% of 251 opponent misses (38 unpaired),False
+Caltech Beavers,Their missed layup / dunk,25,"Chase Williamson (6), Pranit Gunjal (4), Stuart Florescu (3)",25% offensive rebound on 79 of 94 misses (15 unpaired),False
+Caltech Beavers,Their missed two-point jumper,15,"Finnegan Fancher (4), Chase Williamson (2), Ido Geffen (1)",15% offensive rebound on 53 of 60 misses (7 unpaired),False
+Caltech Beavers,Their missed three,20,"Pranit Gunjal (6), Finnegan Fancher (5), Ido Geffen (3)",20% offensive rebound on 106 of 123 misses (17 unpaired),False
+Caltech Beavers,Their missed free throw,30,"Stuart Florescu (5), Finnegan Fancher (2), Chase Williamson (1)",30% offensive rebound on 27 of 35 misses (8 unpaired),False
+Caltech Beavers,All their misses,22,"Finnegan Fancher (14), Chase Williamson (11), Pranit Gunjal (11)",22% offensive rebound on 265 of 312 misses (47 unpaired),False
+Caltech Beavers,Opponent missed layup / dunk,69,"Ido Geffen (19), Stuart Florescu (15), Chase Williamson (9)",They secure 69% of 87 opponent misses (9 unpaired),False
+Caltech Beavers,Opponent missed two-point jumper,69,"Stuart Florescu (10), Chase Williamson (9), Finnegan Fancher (6)",They secure 69% of 55 opponent misses (9 unpaired),False
+Caltech Beavers,Opponent missed three,59,"Stuart Florescu (17), Chase Williamson (15), Ido Geffen (14)",They secure 59% of 127 opponent misses (24 unpaired),False
+Caltech Beavers,Opponent missed free throw,69,"Stuart Florescu (5), Pranit Gunjal (2), Finnegan Fancher (1)",They secure 69% of 13 opponent misses (2 unpaired),False
+Caltech Beavers,All opponent misses,65,"Stuart Florescu (47), Ido Geffen (39), Chase Williamson (33)",They secure 65% of 282 opponent misses (44 unpaired),False

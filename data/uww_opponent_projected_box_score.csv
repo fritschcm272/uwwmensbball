@@ -1,1 +1,10 @@
-name,jersey_number,role,position,MIN,projected_PTS,projected_REB,projected_AST,comp_used,comp_from_game,similarity_score,projection_basis
+opponent,game_date,name,jersey_number,role,position,MIN,projected_PTS,projected_REB,projected_AST,comp_used,comp_from_game,similarity_score,projection_basis
+Caltech Beavers,"Sat, Dec 19",Josh Balami,#13,Starter,GUARD/WING,,64.9,6.0,6.0,Myles Barnette,Gustavus Adolphus Golden Gusties,8.73,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Anthony Liu,#24,Bench,G,,0.0,0.0,0.0,Max Buslee,Gustavus Adolphus Golden Gusties,10.17,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Chase Williamson,#22,Starter,GUARD/WING,,,,,Ryan Cohen,Washington-St. Louis Bears,9.58,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Ido Geffen,#30,Starter,GUARD/WING,,,,,Gavin Johnson,UW-Stout Blue Devils,9.67,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Finnegan Fancher,#32,Starter,WING/CENT,,,,,Logan Rindfleisch,UW-Oshkosh Titans,6.48,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Stuart Florescu,#33,Starter,C,,,,,Jack Leifker,UW-River Falls Falcons,9.57,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Pranit Gunjal,#5,Bench,WING/CENT,,,,,Josiah Butler,UW-Stevens Point Pointers,7.73,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Dagemawi Getachew,#3,Bench,G,,,,,Matt Imig,UW-Oshkosh Titans,9.5,No season stats recorded for this player yet -- insufficient data to project.
+Caltech Beavers,"Sat, Dec 19",Ryan Rodrigue,#15,Bench,GUARD/WING,,,,,Devon Fielding,UW-La Crosse Eagles,10.5,No season stats recorded for this player yet -- insufficient data to project.
