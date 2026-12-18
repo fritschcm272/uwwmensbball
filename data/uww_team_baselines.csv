@@ -59,12 +59,12 @@ Gustavus Adolphus Golden Gusties,offense,transition,1,1.0,1
 Gustavus Adolphus Golden Gusties,defense,all,63,0.693,1
 Gustavus Adolphus Golden Gusties,defense,half court,60,0.627,1
 Gustavus Adolphus Golden Gusties,defense,transition,3,2.0,1
-Hamline Pipers,offense,all,78,1.141,1
-Hamline Pipers,offense,half court,71,1.155,1
-Hamline Pipers,offense,transition,7,1.0,1
-Hamline Pipers,defense,all,70,1.126,1
-Hamline Pipers,defense,half court,66,1.148,1
-Hamline Pipers,defense,transition,4,0.75,1
+Hamline Pipers,offense,all,147,1.13,2
+Hamline Pipers,offense,half court,131,1.108,2
+Hamline Pipers,offense,transition,16,1.312,2
+Hamline Pipers,defense,all,139,0.98,2
+Hamline Pipers,defense,half court,131,0.994,2
+Hamline Pipers,defense,transition,8,0.75,2
 Hope College Flying Dutchmen,offense,all,82,0.868,1
 Hope College Flying Dutchmen,offense,half court,68,0.9,1
 Hope College Flying Dutchmen,offense,transition,14,0.714,1
@@ -125,9 +125,9 @@ Wisconsin-(Platteville) Pioneers,offense,transition,59,1.237,7
 Wisconsin-(Platteville) Pioneers,defense,all,409,0.816,5
 Wisconsin-(Platteville) Pioneers,defense,half court,334,0.808,5
 Wisconsin-(Platteville) Pioneers,defense,transition,75,0.851,5
-Wisconsin-(River Falls) Falcons,offense,all,135,1.083,2
-Wisconsin-(River Falls) Falcons,offense,half court,108,1.006,2
-Wisconsin-(River Falls) Falcons,offense,transition,27,1.393,2
-Wisconsin-(River Falls) Falcons,defense,all,147,0.746,2
-Wisconsin-(River Falls) Falcons,defense,half court,133,0.761,2
-Wisconsin-(River Falls) Falcons,defense,transition,14,0.607,2
+Wisconsin-(River Falls) Falcons,offense,all,204,0.998,3
+Wisconsin-(River Falls) Falcons,offense,half court,173,0.942,3
+Wisconsin-(River Falls) Falcons,offense,transition,31,1.31,3
+Wisconsin-(River Falls) Falcons,defense,all,216,0.865,3
+Wisconsin-(River Falls) Falcons,defense,half court,193,0.851,3
+Wisconsin-(River Falls) Falcons,defense,transition,23,0.978,3
