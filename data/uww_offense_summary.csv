@@ -1,13 +1,4 @@
 scouted_opponent,perspective,team,order,kind,text
-Caltech Beavers,Opponent,Caltech Beavers,1,formation,"When they are running no formation, be aware that they run Swing the most (7%, 0.88 PPP). They were most successful running DHO (2%, 2.50 PPP)."
-Caltech Beavers,Opponent,Caltech Beavers,2,formation,"When they are running Pinch, be aware that they run Throw Pinch the most (50%, 2.00 PPP). Opponents struggled to stop it with ball-screen coverage of Over (1x, 2.00 PPP)."
-Caltech Beavers,Opponent,Caltech Beavers,3,formation,"When they are running Swing, be aware that they run Swing Swing (pass across) the most (100%, 2.00 PPP)."
-Caltech Beavers,Opponent,Caltech Beavers,4,oob,"On BLOB (2 possessions, 0.63 PPP), they run BLOB the most (100%, 0.63 PPP). It's also their most successful play call out of BLOB."
-Caltech Beavers,Opponent,Caltech Beavers,5,success,"Most successful play calls overall: DHO (2x, 2.50 PPP) · Drag (2x, 1.00 PPP) (team average 0.94 PPP)."
-Caltech Beavers,Opponent,Caltech Beavers,6,success_actions,"Most successful actions: Cuts (2x, 3.00 PPP) · DHO / handoff (3x, 2.33 PPP) · Ball screen (4x, 2.00 PPP) (team average 0.94 PPP)."
-Caltech Beavers,Opponent,Caltech Beavers,7,scorers,Top scorers on tagged plays: Rameker 21 pts (8) · MacKenzie 18 pts (8) · Forbes 16 pts (6).
-Caltech Beavers,Opponent,Caltech Beavers,8,defense,Their opponents' ball-screen defense: Drop 5x (0.25 PPP) · Over 5x (0.40 PPP) · Top Lock / Ice 1x (0.00 PPP) · Under 1x (0.00 PPP).
-Caltech Beavers,Opponent,Caltech Beavers,9,advice,Do the same: Drop held them to 0.25 PPP (5x); do differently than Over -- they scored 0.40 PPP against it (5x).
 Caltech Beavers,UWW,UW-Whitewater,1,formation,"When we run no formation, we run Motion the most (23%, 0.83 PPP). Ball-screen coverage of Hedge / Show slowed it down best (3x, 0.00 PPP). We were most successful running Twins (9%, 1.37 PPP)."
 Caltech Beavers,UWW,UW-Whitewater,2,formation,"When we run 5 Out, we run Motion the most (56%, 0.83 PPP). Opponents struggled to stop it with ball-screen coverage of Switch (3x, 1.00 PPP) but Hedge / Show slowed it down best (2x, 0.00 PPP). We were most successful running Wing (2%, 1.00 PPP)."
 Caltech Beavers,UWW,UW-Whitewater,3,formation,"When we run Ram, we run Ram the most (50%, 1.81 PPP). It's also our most successful play call out of Ram."

@@ -21,20 +21,6 @@ UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Down Screen,Screen x cove
 UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,shad,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
 UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Flare,Screen x coverage,,Through,1,100,True,#23 JIMMY TARJAN,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
 UWW,Caltech Beavers,Defenses UWW faced,Off-ball screen,Screen,Screen x coverage,,press,1,100,True,(no jersey),1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,12,42,False,,5,1,5,0.25,0.0,2,2,"m2m(over,drop) | m2m:(over,drop)"
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,12,42,False,,5,1,5,0.4,20.0,5,0,"pinch screen-throw pinch(over,curl,bs):m2m | swing-into swing-BS:m2m(over,drop)"
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Ice,12,8,False,,1,1,1,0.0,0.0,1,0,tran:m2m(ICE)
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Under,12,8,False,,1,1,1,0.0,,0,1,"bs:m2m(under,drop)"
-Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),Over,1,100,True,,1,1,1,2.0,100.0,1,0,"pinch screen-give pinch(over,reject,give,ghost,ds):m2m"
-Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,6,67,False,,4,1,4,0.0,0.0,3,1,"bs:m2m(over,switch,switch) | tran-drag-GHOST:m2m(switch)"
-Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Over,6,33,False,,2,1,2,0.63,,0,1,"m2m(over,drop) | m2m:(over,drop)"
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Drop,12,42,False,(no jersey),5,1,5,0.25,0.0,2,2,"m2m(over,drop) | m2m:(over,drop)"
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Over,12,42,False,(no jersey),5,1,5,0.4,20.0,5,0,"pinch screen-throw pinch(over,curl,bs):m2m | swing-into swing-BS:m2m(over,drop)"
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Ice,12,8,False,(no jersey),1,1,1,0.0,0.0,1,0,tran:m2m(ICE)
-Opponent,Caltech Beavers,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Under,12,8,False,(no jersey),1,1,1,0.0,,0,1,"bs:m2m(under,drop)"
-Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Down Screen,Screen x coverage,,Over,1,100,True,(no jersey),1,1,1,2.0,100.0,1,0,"pinch screen-give pinch(over,reject,give,ghost,ds):m2m"
-Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,Switch,6,67,False,(no jersey),4,1,4,0.0,0.0,3,1,"bs:m2m(over,switch,switch) | tran-drag-GHOST:m2m(switch)"
-Opponent,Caltech Beavers,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,Over,6,33,False,(no jersey),2,1,2,0.63,,0,1,"m2m(over,drop) | m2m:(over,drop)"
 UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,15,60,False,,9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
 UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,15,20,False,,3,3,3,0.67,33.3,3,0,[app] Transition (Flat Hedge) | [app] Horns #2: Man-to-Man (Flat Hedge)
 UWW,Caltech Beavers,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,15,13,False,,2,2,2,1.5,50.0,2,0,"bs:m2m(switch,switch) | [app] defense: Man-to-Man (Switch)"

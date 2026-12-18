@@ -45,25 +45,6 @@ UWW,Caltech Beavers,Defenses UWW faced,Offense,UW-Whitewater,Gustavus Adolphus G
 UWW,Caltech Beavers,Defenses UWW faced,Offense,UW-Whitewater,Gustavus Adolphus Golden Gusties,2026-11-28,UWWhitewater@GustavusAdolphus,H1,Collin Madson,53,[app] I Form 53: Man-to-Man (Switch),Ball Screen,Ball screen,Switch,,,Non Shooting Foul,0.0,App tag
 UWW,Caltech Beavers,Defenses UWW faced,Offense,UW-Whitewater,Gustavus Adolphus Golden Gusties,2026-11-28,UWWhitewater@GustavusAdolphus,H1,JR Lukenbill,Motion,[app] 5 Out Motion: Man-to-Man (High Hedge),Ball Screen,Ball screen,High Hedge,,,Miss 3 Pts,0.0,App tag
 UWW,Caltech Beavers,UWW defense,Defense,Gustavus Adolphus Golden Gusties,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,H1,Landon Dimler,BLOB Ball Screen,[app] BLOB 5 Out Ball Screen: Token Press - Man-to-Man (High Hedge),Ball Screen,Ball screen,High Hedge,,,Turnover,0.0,App tag
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Kyle Sternberg,,"m2m(over,drop)",Screen,Off-ball screen,Over,,,Turnover,0.0,No call
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Kyle Sternberg,,"m2m(over,drop)",Ball Screen,Ball screen,Drop,,,Turnover,0.0,No call
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Lucas Rameker,Throw Pinch,"pinch screen-throw pinch(over,curl,bs):m2m",Ball Screen,Ball screen,Over,,,Make 2 Pts,2.0,Partial
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Kaden MacKenzie,Give Pinch,"pinch screen-give pinch(over,reject,give,ghost,ds):m2m",Down Screen,Off-ball screen,Over,,,Make 2 Pts,2.0,Partial
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Tyson Helms,M2M,"m2m:(over,drop)",Screen,Off-ball screen,Over,,,Foul,1.26,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Tyson Helms,M2M,"m2m:(over,drop)",Ball Screen,Ball screen,Drop,,,Foul,1.26,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Kaden MacKenzie,Drag Ghost,tran-drag-GHOST:m2m(switch),Screen,Off-ball screen,Switch,,,Miss 2 Pts,0.0,Partial
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Tyson Helms,,tran:m2m(ICE),Ball Screen,Ball screen,Ice,,,Miss 3 Pts,0.0,No call
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Kyle Sternberg,Motion,"bs:m2m(under,drop)",Ball Screen,Ball screen,Under,,,Turnover,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Kyle Sternberg,Motion,"bs:m2m(under,drop)",Ball Screen,Ball screen,Drop,,,Turnover,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Cooper Grimm,Swing,"swing-into swing-BS:m2m(over,drop)",Ball Screen,Ball screen,Over,,,Miss 3 Pts,0.0,Partial
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Cooper Grimm,Swing,"swing-into swing-BS:m2m(over,drop)",Ball Screen,Ball screen,Drop,,,Miss 3 Pts,0.0,Partial
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Tyson Helms,Motion,"bs:m2m(over,switch,switch)",Ball Screen,Ball screen,Over,,,Miss 2 Pts,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Tyson Helms,Motion,"bs:m2m(over,switch,switch)",Screen,Off-ball screen,Switch,,,Miss 2 Pts,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Tyson Helms,Motion,"bs:m2m(over,switch,switch)",Screen,Off-ball screen,Switch,,,Miss 2 Pts,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Kaden MacKenzie,Drag,tran-drag:m2m(switch),Screen,Off-ball screen,Switch,,,Turnover,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Jeremiah Trimm,Motion,"bs:m2m(over,drop)",Ball Screen,Ball screen,Over,,,Miss 3 Pts,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Jeremiah Trimm,Motion,"bs:m2m(over,drop)",Ball Screen,Ball screen,Drop,,,Miss 3 Pts,0.0,Clean
-Opponent,Caltech Beavers,Defenses opponent faced,Offense,Caltech Beavers,,2026-11-08,BV@WPL,H1,Tyson Helms,Motion,bs:m2m(over),Ball Screen,Ball screen,Over,,,Miss 3 Pts,0.0,Clean
 Banked,Caltech Beavers,Unknown,Offense,St. Olaf Oles,Wisconsin-(River Falls) Falcons,2026-11-13,WRF@SOO,H2,Max Kraay,Motion,Bs:m2m(switch),Ball Screen,Ball screen,Switch,,,Make 3 Pts,3.0,Clean
 Banked,Caltech Beavers,Unknown,Offense,St. Olaf Oles,Wisconsin-(River Falls) Falcons,2026-11-13,WRF@SOO,H2,AJ Uhl,Motion,"bs:M2m(over,drop)",Ball Screen,Ball screen,Over,,,Non Shooting Foul,,Clean
 Banked,Caltech Beavers,Unknown,Offense,St. Olaf Oles,Wisconsin-(River Falls) Falcons,2026-11-13,WRF@SOO,H2,AJ Uhl,Motion,"bs:M2m(over,drop)",Ball Screen,Ball screen,Drop,,,Non Shooting Foul,,Clean
