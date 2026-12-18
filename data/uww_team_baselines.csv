@@ -17,12 +17,12 @@ Cal Lutheran Kingsmen,offense,transition,26,1.023,1
 Cal Lutheran Kingsmen,defense,all,79,0.62,1
 Cal Lutheran Kingsmen,defense,half court,67,0.651,1
 Cal Lutheran Kingsmen,defense,transition,12,0.45,1
-Caltech Beavers,offense,all,148,0.739,2
-Caltech Beavers,offense,half court,125,0.769,2
-Caltech Beavers,offense,transition,23,0.577,2
-Caltech Beavers,defense,all,157,0.995,2
-Caltech Beavers,defense,half court,123,0.972,2
-Caltech Beavers,defense,transition,34,1.076,2
+Caltech Beavers,offense,all,79,0.62,1
+Caltech Beavers,offense,half court,67,0.651,1
+Caltech Beavers,offense,transition,12,0.45,1
+Caltech Beavers,defense,all,80,1.052,1
+Caltech Beavers,defense,half court,54,1.067,1
+Caltech Beavers,defense,transition,26,1.023,1
 Carleton College Knights,offense,all,79,0.765,1
 Carleton College Knights,offense,half court,64,0.713,1
 Carleton College Knights,offense,transition,15,0.987,1
@@ -59,6 +59,12 @@ Gustavus Adolphus Golden Gusties,offense,transition,1,1.0,1
 Gustavus Adolphus Golden Gusties,defense,all,63,0.693,1
 Gustavus Adolphus Golden Gusties,defense,half court,60,0.627,1
 Gustavus Adolphus Golden Gusties,defense,transition,3,2.0,1
+Hamline Pipers,offense,all,78,1.141,1
+Hamline Pipers,offense,half court,71,1.155,1
+Hamline Pipers,offense,transition,7,1.0,1
+Hamline Pipers,defense,all,70,1.126,1
+Hamline Pipers,defense,half court,66,1.148,1
+Hamline Pipers,defense,transition,4,0.75,1
 Hope College Flying Dutchmen,offense,all,82,0.868,1
 Hope College Flying Dutchmen,offense,half court,68,0.9,1
 Hope College Flying Dutchmen,offense,transition,14,0.714,1
@@ -71,12 +77,6 @@ Hope Flying Dutchmen,offense,transition,18,1.111,1
 Hope Flying Dutchmen,defense,all,87,0.846,1
 Hope Flying Dutchmen,defense,half court,69,0.792,1
 Hope Flying Dutchmen,defense,transition,18,1.054,1
-Linfield Wildcats,offense,all,77,0.935,1
-Linfield Wildcats,offense,half court,69,0.899,1
-Linfield Wildcats,offense,transition,8,1.25,1
-Linfield Wildcats,defense,all,69,0.875,1
-Linfield Wildcats,defense,half court,58,0.906,1
-Linfield Wildcats,defense,transition,11,0.716,1
 Olivet Comets,offense,all,132,0.877,2
 Olivet Comets,offense,half court,109,0.813,2
 Olivet Comets,offense,transition,23,1.183,2
@@ -113,6 +113,12 @@ Wisconsin Lutheran Warriors,offense,transition,2,0.7,1
 Wisconsin Lutheran Warriors,defense,all,65,0.717,1
 Wisconsin Lutheran Warriors,defense,half court,62,0.703,1
 Wisconsin Lutheran Warriors,defense,transition,3,1.0,1
+Wisconsin-(Eau Claire) Blugold,offense,all,70,1.126,1
+Wisconsin-(Eau Claire) Blugold,offense,half court,66,1.148,1
+Wisconsin-(Eau Claire) Blugold,offense,transition,4,0.75,1
+Wisconsin-(Eau Claire) Blugold,defense,all,78,1.141,1
+Wisconsin-(Eau Claire) Blugold,defense,half court,71,1.155,1
+Wisconsin-(Eau Claire) Blugold,defense,transition,7,1.0,1
 Wisconsin-(Platteville) Pioneers,offense,all,560,0.902,7
 Wisconsin-(Platteville) Pioneers,offense,half court,501,0.862,7
 Wisconsin-(Platteville) Pioneers,offense,transition,59,1.237,7
