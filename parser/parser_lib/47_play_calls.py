@@ -1242,9 +1242,17 @@ def _pl_team_label(csv_team, labels):
     words = {w for w in re.findall(r"[a-z]+", str(csv_team).lower()) if len(w) > 2 and w not in ("university", "college", "the")}
     if "whitewater" in words:
         return _PL_UWW if _PL_UWW in labels else None
+    # CONFIRMED BUG (fixed 12/17, the Caltech brief: 183 clips of Buena Vista @ UW-Platteville, a coach-tagged Synergy export,
+    # went in as Caltech's offense). "Buena Vista Beavers" shares only the mascot with "Caltech Beavers", and any one word was
+    # enough. The mascot (a label's last word) no longer decides a match on its own: the school's words must overlap, unless
+    # the clip's Team is the mascot alone. Carroll (WI) Pioneers / UW-Platteville Pioneers had the same exposure.
     best, score = None, 0
     for lab in labels:
-        lw = {w for w in re.findall(r"[a-z]+", str(lab).lower()) if len(w) > 2}
+        lw_l = [w for w in re.findall(r"[a-z]+", str(lab).lower()) if len(w) > 2]
+        lw = set(lw_l)
+        mascot = {lw_l[-1]} if len(lw_l) >= 2 else set()
+        if not (words & (lw - mascot)) and (words - mascot):
+            continue
         s = len(words & lw)
         if s > score:
             best, score = lab, s
@@ -3486,7 +3494,13 @@ def _pl_untagged_from_frames(tagged):
                     except Exception:
                         pass
     rows, n_games, n_timed = [], 0, 0
-    for _url, g in cf.groupby(cf.get("source_url", pd.Series("", index=cf.index)), dropna=False):
+    # (12/17, requested: "parser_briefs also needs additional printouts during this long stretch") one progress line per
+    # captured game while its untagged clips are matched onto the play-by-play -- parser_brief's status line follows it
+    _pg_groups = cf.groupby(cf.get("source_url", pd.Series("", index=cf.index)), dropna=False)
+    _pg_n = _pg_groups.ngroups
+    for _pg_i, (_url, g) in enumerate(_pg_groups, 1):
+        print(f"  [play calls] untagged clips onto the play-by-play: game {_pg_i} of {_pg_n} "
+              f"({len(g)} clip(s){', ' + str(g['clip_date'].iloc[0])[:10] if 'clip_date' in g.columns and len(g) else ''})", flush=True)
         d = g["_d"].dropna().min()
         teams = set().union(*[_pl_words(t) for t in g["team"].dropna().unique()]) if "team" in g.columns else set()
         if d is None or pd.isna(d):

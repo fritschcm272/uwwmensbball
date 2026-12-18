@@ -37,7 +37,11 @@ _ROSTER_STATS_HEADERS = {
 # and an optional weight field between height and class. Height accepts both "6-2" and "6'2\"" spellings.
 _ROSTER_LINE_RE = re.compile(
     r"#(\d{1,2})\s*[\u2022|\u00b7]\s*([A-Za-z][A-Za-z.,'\-\u00e9\u00f1 ]+?)\s*[\u2022|\u00b7]\s*"
-    r"([A-Z]{1,4}(?:/[A-Z]{1,4})?)\s*[\u2022|\u00b7]\s*"
+    # CONFIRMED BUG (fixed 12/17: "why does the caltech scouting report not bring in the correct player information from" the
+    # FastScout roster page). A position was 1-4 letters ("G", "WING/CENT"), so "GUARD/WING" -- Williamson, Geffen, Balami,
+    # Rodrigue, Koclanes -- matched nothing and those players were dropped: Caltech's roster read 6 of its 11. Positions may
+    # now be whole words (GUARD, FORWARD, CENTER) and joined by / or -.
+    r"([A-Z]{1,8}(?:\s*[/-]\s*[A-Z]{1,8})?)\s*[\u2022|\u00b7]\s*"
     r"(\d{1,2}[-'\u2019]\d{1,2}\"?)\s*(?:[\u2022|\u00b7]\s*\d{2,3}\s*(?:lbs?)?\s*)?[\u2022|\u00b7]\s*"
     r"([A-Za-z]{2,10})\.?"
 )

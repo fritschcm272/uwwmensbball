@@ -79,6 +79,12 @@ PARSER_MODES = {
                   "55c_play_review": {"RUN_PLAY_REVIEW": False, "RUN_TAG_QUEUE": False}},
         "save": None,                                                       # section 80 exports everything
         "quiet": True,                                                      # one "done" line per section (see run_parser)
+        # CONFIRMED CHANGE (requested 12/17: "parser_briefs also needs additional printouts during this long stretch" -- 47 sat
+        # on "... 47_play_calls (0 min): starting" for 12-15 minutes). The one updating status line now follows each section's
+        # own progress lines -- "  [synergy] 2026-11-07 Franklin@Hope: ...", "  Play calls: ...", "  Frames matched ..." -- with
+        # the minutes so far, so a long section shows what it is doing. Everything still goes to the log in full.
+        "quiet_status": r"^\s{2,6}(\[[a-z][a-z ]*\]|[A-Z][A-Za-z()/' -]{2,45}:|Frames matched|Captured clips|Skipped in the app|"
+                        r"App tags|Banked games|Motion:|This season only|Team baselines|Reading|Building|Writing|Wrote)",
     },
 }
 # CONFIRMED CHANGE (requested: "a parser_analysis.ipynb notebook that allows me to choose a season and a team to analyze ...
@@ -361,8 +367,13 @@ def _bank_batch_open(k):
     except OSError:
         return False
     for _n in _names:
-        _tail = _n[len(_pref):].lower()
-        if _words and not any(w[:4] in _tail for w in _words):
+        # CONFIRMED BUG (fixed 12/18, requested "Do #2" -- why Buena Vista @ Gustavus still took a capture slot after a coach
+        # skipped the whole game): the match was "the first 4 letters of a team word anywhere in the folder name", and "gust"
+        # (Gustavus) is inside "AugustanaIL" -- Platteville vs Augustana, same day, open batch -- so the skipped game stayed
+        # banked. Now a team word must match a whole team in the folder name: one inside the other ("platteville" in
+        # "uwplatteville", "wash" in "washington"), the folder's part 4+ letters.
+        _toks = [t for t in _n[len(_pref):].lower().split("_") if t]
+        if _words and not any(w in t or (len(t) >= 4 and t in w) for w in _words for t in _toks):
             continue
         if _pm_os.path.isfile(_pm_os.path.join(_data, "play_tag", _n, "review.json")):
             return True
@@ -982,7 +993,9 @@ def run_parser(mode, start_at=None, stop_after=None, notebook="parser_nb.ipynb",
                         if PARSER_MODES.get(m or "", {}).get("quiet_show"):
                             _mark = None                       # (already shown as they happened)
                         if _mark is not None and hasattr(_pm_sys.stdout, "getvalue"):
-                            _probs = [ln.strip() for ln in _pm_sys.stdout.getvalue()[_mark:].splitlines() if "!!" in ln][:5]
+                            # (12/17) the brief check's automatic fixes ("fixed: [...]") show here too, beside its problems
+                            _probs = [ln.strip() for ln in _pm_sys.stdout.getvalue()[_mark:].splitlines()
+                                      if "!!" in ln or ln.lstrip().startswith("fixed: [")][:10]
                         _out.write(f"done  {base}  ({_pm_time.time() - _t0:.0f} s)\n"
                                    + "".join(f"      {ln}\n" for ln in _probs))
                         _out.flush()

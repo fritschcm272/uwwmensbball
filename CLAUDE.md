@@ -1,7 +1,7 @@
 # CLAUDE.md — handoff notes for a new chat
 
 Read this first in any new chat about the UW-Whitewater (UWW) men's basketball scouting project.
-Last updated: Nov 24, 2026 (newest entries are at the bottom: 11/22-11/24). Owner: Corey. (Sections 0, 4, 7, 9 and 10 are current; section 8 is the Nov 2 history.)
+Last updated: Dec 17, 2026 (newest entries are at the bottom; the 12/15-12/17 chat is summed up in its last section). Owner: Corey. (Sections 0, 4, 7, 9 and 10 are current; section 8 is the Nov 2 history.)
 
 ---
 
@@ -265,6 +265,11 @@ F:\Backups\uwwmensbball_tracking\_tracking\ tracking files (TRACK_DIR) -- moved 
 - **"I do not want anything you do to effect the games and clips that are currently in the film tagging section."** Never break or rebuild existing Film Tagging batches or saved answers. Saves on the `saves` branch must still count.
 - Keep answers concise. Explain what changed and what he needs to run.
 - Derived content is computed in the parser and exported as CSVs; the app only renders it.
+- **Every brief problem found by reading becomes a brief-check rule** (12/17, Corey: "document that it should continue to add new
+  things to flag in the future"). When a review finds something a rule could have caught, fix the cause AND add a rule to
+  `_BC_RULES` in `parser_lib/87b_brief_check.py` (a function `(body, text, short, data_dir, B) -> [(severity, check, detail)]`,
+  with the date and the example that prompted it). Each run's log then lists its own problems (`!! [consistency] ...`) --
+  read those before reading the brief.
 - (12/14) **"Remember that any place that you think we need to have a coach tag some possessions in synergy (if we don't
   have it in film tagging), then we should be helping inform our tagging coach on what to do."** Whenever the brief (or
   the app) can't say something until possessions are tagged, it must tell the tagging coach exactly what to tag: how many,
@@ -5866,3 +5871,410 @@ situations, then the other team's -- the team-less situations are no longer offe
 dropped). Checked on Alma@UWWhitewater: UW-Whitewater offense 95, ball screens 16, half court 73, transition 9, offensive
 rebound 13, leading by 10+ 41; Alma 99 / 25 / 75 / 8 / 16, trailing by 10+ 44. Backup:
 `parser/Claude outputs/streamlit_app_before_ftteams_20261217.py`. Needs a commit and push.
+
+## 2026-12-17 -- parser_brief shows what a long section is doing (00, 47)
+Requested: "parser_briefs also needs additional printouts during this long stretch" (47 sat on "... 47_play_calls (0 min):
+starting"). The brief job (and analysis, which copies it) had no `quiet_status`, so the status line never moved. It now
+follows each section's own progress lines -- "[synergy] ...", "[bank] ...", "Play calls: ...", "Frames matched ...",
+"Captured clips ...", etc. -- with the minutes so far (378 of 4,469 lines in the 12/16 18:10 log match, 220 of them in 47).
+47's untagged-clips loop also prints "  [play calls] untagged clips onto the play-by-play: game i of N (n clip(s), date)" per
+captured game. Notebook output only changes in the one updating line; the log keeps everything (plus the 12/16 [gap] lines).
+Backups: `parser/Claude outputs/00_before_briefstatus_20261217.py`, `47_before_progress_20261217.py`.
+
+## 2026-12-17 -- our player cards say how to USE him, not how to guard him (87)
+Requested: "re-think how we are displaying UW-Whitewater tendencies. Instead of them being how we would defend ourselves, it
+needs to show things that we are good at or we do often, but talked about like how our coaches can affect those things" ->
+"Yes, build it." Opponent cards are unchanged. Our cards (both roster layouts) go through `_kt_html_ours`: the same candidate
+lines, each rewritten by `_ours_line` into one of three groups under "How to use him":
+* Go to -- a strength as an instruction: "Put him in ball screens: 1.06 PPP (63 Poss) -- 28 passes out (...), 21 at the rim",
+  "Push it to him in transition", "Use him as a cutter", "Get him attacking: he draws a shooting foul on 18% ...", "Late and
+  close, he's a go-to" (8+ possessions, BRIEF_OURS_CLUTCH_MIN).
+* What he does most -- usage and sets: "Most of his possessions: ball-screen handler, 36%", "Gold is his set", the post turns.
+* Coach it -- a weakness as the fix: "Get his threes off the move: 4 of 16 catch-and-shoot", "Least productive: late clock ...
+  -- get him the ball earlier in the clock" (`_OURS_LEVER`), "Drives right on 17 of 27 -- build his counter going left",
+  "On defense: teams score 1.10 PPP on him in transition -- get him help back", "Watch his fouls", "They may foul him late".
+Go to vs Coach it is the line's own PPP against our offense average (_tb), or its wording. Left off: the defense we faced,
+defenders on the floor, ball-screen coverage faced, "a defender who ..." lines, team-defense on/off "about the same",
+"Regular rotation minutes", 1-2 use screen reads. One line per subject per group (topic + a subject-word check), on the card
+BRIEF_OURS_GO (4) / BRIEF_OURS_MOST (2) / BRIEF_OURS_COACH (3), the rest under "N more". Bullets are CSS dots (green / grey /
+amber). Checked in ~/cttest (Caltech, new harness) and ~/brieftest (Alma): both build, brief check clean. Backup:
+`parser/Claude outputs/87_before_ours_20261217.py`.
+
+
+## 2026-12-17 -- the Caltech review: five fixes, plus two old card errors
+
+Corey asked whether the Caltech brief's keys and tendencies were in the right order and had the right bullets ("Yes,
+build them"). Tested on `~/cttest` (a Caltech copy of data/, with the Buena Vista rows taken out to stand in for fix 1).
+
+1. **CONFIRMED BUG -- a shared mascot moved a game to the wrong team (47 `_pl_team_label`).** 183 clips of Buena Vista
+   @ UW-Platteville (an Export.csv game) were filed as Caltech's offense, because "Buena Vista Beavers" and "Caltech
+   Beavers" share only the word "beavers". A label's last word (its mascot) no longer counts as a match on its own; it
+   needs a school word too. "Caltech" and "Beavers" alone still find Caltech; "Hope College Flying Dutchmen" still finds
+   Hope. **The data on disk is wrong until parser_brief runs again.**
+2. **The threes key follows the box scores (83).** A STOP-the-three key (three / open / guarded / catch-and-shoot) is
+   dropped when the team shoots under `KTV_STOP3_MIN_PCT` (31) on 40+ box-score threes. Caltech shoot 27%.
+3. **Film-vs-box both ways on player cards (87).** A cold box (30% or less) against a hot film number (45%+ on 3+) now
+   leads with the box: Williamson reads "Takes threes but misses them: 10 of 36 (28%)", with his 6 of 13 on film below.
+4. **The main five folds into the main trio (83)** when the trio sits inside it, so it is one key, not two.
+5. **"VALUE THE BASKETBALL & DOMINATE FTs" gets its numbers.** It linked to the runs key through "Keep the
+   **pressure** on", then to "Win the turnover battle" (THEIR turnovers, a Defense key), so it showed as a bare
+   headline. Now "pressure" after "keep the" is not a turnover word, and a ball-security staff key links only to
+   Offense keys. It reads "Turnovers: we turn it over 12.4 times a game and force 12.9; Caltech turn it over 15.4 and
+   force 9.9."
+- **Push / Slow keep their own end (83).** "Push the ball in transition" carried Caltech's transition defense sentence.
+  Push keeps the "We score" lines, Slow keeps the rest.
+- **CONFIRMED BUG (old) -- two blocks were skipped on every card (87).** 15 per Caltech run:
+  - "lineup lines skipped (KeyError: 'stint_minutes')": an empty mask picked columns instead of rows. Now `.loc` with a
+    bool mask.
+  - "how-he-defends block skipped (UnboundLocalError a_)": `a_` was only set when there was enough off-floor film. Now
+    his on-floor average is used.
+  - Both now run clean: 0 skips on Caltech and Alma.
+Backups: `parser/Claude outputs/47_before_mascot_20261217.py`, `83_before_caltech_20261217.py`, `87_before_caltech_20261217.py`.
+
+
+## 2026-12-17 -- CALTECH DEFENSE cards: current rotation, one number per thing, carried into keys and cards, collapsed
+
+Corey's question about the cards: "What information from these are currently in the Keys To Victory or player tendencies?"
+Answer: almost none. He then asked: "Yes, build those three. Make sure that any of this information that should be in the
+Keys to Victory or Player Tendencies, is in there. And then put the CalTech Defense cards behind a collapsible section."
+
+- **CONFIRMED BUG -- "Who closes it down" named a player who isn't playing (87 `_sb_rotation` / `_sb_closers`).**
+  - The card named Ryan Rodrigue at 2.5 steals + blocks a game. That was five plays in Caltech's first two games; he has
+    not played since and has no roster card.
+  - A player now counts only while he is in the current rotation: READ_MIN_GAMES (3)+ games, and on the floor in at
+    least one of the team's last BRIEF_ROTATION_LAST (3) games.
+  - Rates are per game from the box scores. Our own card uses the same rule.
+  - Caltech now: Florescu 1.8, Williamson 1.5, Geffen 1.2, Fancher 1.0.
+  - The live roster can't be the filter: Caltech's has only 6 players.
+- **Points allowed uses the keys' numbers (87 `_def_cards`).**
+  - The card was built from one tagged game (Linfield): 0.94 PPP and 13% turnovers. The keys said 0.99 and 14.3.
+  - PPP now comes from the keys' own pool: every clip this season with them on defense, from any file.
+  - Turnover rate and free-throw rate come from the four-factor box numbers (what their opponents did in every game).
+  - Caltech: 0.99 PPP, 14.3% of trips end in a turnover, teams take 23 free throws per 100 shots.
+  - Falls back to the film pool when there is no box score.
+- **Player cards: a "Closes it down" line (87 `_def_more`, `_kt_cand`).**
+  - The card's players get "Closes it down -- 1.5 steals + blocks a game (1.1 steals, 0.4 blocks in 8 games), second on
+    the team: protect the ball when he is in the action". It replaces the per-40 "Disruptive" line.
+  - It is scored as a measured line: edge = steals + blocks a game / BRIEF_CLOSER_FULL (2.5); data = its games. So it
+    shows for Williamson (85), Geffen (81) and Florescu (79). Fancher (69) stays under "more".
+  - Our players get the line without the instruction.
+- **Keys (83 `_ktv_rotation_box` and a new block).**
+  - An Offense key about turnovers that has reasoning of its own gets "Their steals come most from ..."
+    (KTV_HANDS_STL 1.0+ a game, current rotation, top two). "Value the basketball & dominate FTs" now adds "Their steals
+    come most from Williamson (1.1 a game)".
+  - An Offense paint key gets "Their shot blocker(s): ..." (KTV_HANDS_BLK 0.8+).
+  - "Take care of the ball" uses the same rotation rule.
+- **CONFIRMED CHANGE -- the opponent's DEFENSE section is folded (87 `_sb_collapse`).** The header stays on the page. Its
+  cards and tables sit behind one closed "Show the Defense Details" bar. BRIEF_OPP_DEFENSE_FOLD = False undoes it; our own
+  defense section is unchanged.
+
+Backups: `parser/Claude outputs/87_before_defcards_20261217.py`, `83_before_defcards_20261217.py`.
+
+
+## 2026-12-17 -- CALTECH OFFENSE: the same treatment ("Do exactly the same thing with their offense")
+
+- **Every card in Corey's screenshot was Buena Vista.** The 12:13 Caltech brief's offense cards included:
+  - Motion / no set, Forbes in 3
+  - Swing, Schipper
+  - BLOB to Brink
+  - "Top scorers on tagged plays: Rameker, MacKenzie, Forbes"
+  All of them came from the 183 BV@WPL clips misrouted through the shared mascot (fixed in 47 earlier today). Caltech's
+  own 171 film clips have no coach tags at all. After the next parser_brief run, the section is the Synergy view:
+  - Post-Up 1.05 PPP (119 Poss), Florescu finishes the most
+  - Spot-Up 0.69
+  - Transition 0.70
+  - P&R Ball Handler 0.50 (Williamson)
+  - Offensive Rebound 0.83
+  - plus the line for the tagging coach
+  Tested on `~/cttest` by removing Caltech's BV-only rows from the three summary CSVs there.
+- **ONE pool for their possessions (83 and 87 `uww_synergy_extra`, guarded in both).** The offense section read 481
+  possessions: the film clips plus `uww_opp_synergy_possessions` for their other games. The keys and the player cards read
+  the 171 clips alone, so the same thing had two numbers. Florescu's card said 22 post-ups at 0.68; the section said 63
+  finishes at 1.05. Now the Synergy-only games join:
+  - the keys' pools (83 `_ktv_pool_plus` in `_ktv_all_poss`, `_ktv_mk_sides`, `_ktv_rim_line`);
+  - the defense card's Points allowed;
+  - the opponent's player-card film lines (`_key_tendencies`).
+  Games already in the clips are left out, and "Non Possession" lines are dropped. A shooting foul is credited two free
+  throws at the shooter's FT%, the section's own rule. Results:
+  - Florescu now reads "Mostly a post-up player (60% of his possessions, 1.05 PPP) — front him and bring help from the
+    baseline". It became a Personnel key, so the post-up story is in the keys.
+  - The keys and the defense card both say 0.89 PPP allowed (was 0.99 on film alone).
+  - The keys now have "Attack them with spot-ups and cuts" (192 / 50 Poss) and "They take away pull-ups".
+- **Rotation rule on player-tendency keys (87).** "Rodrigue is not a three-point threat" was a Personnel key. A player
+  tendency now becomes a key only for a player in their current rotation (`_sb_rotation`).
+- **CONFIRMED BUG -- "good at" and "struggle with" named the same set (87 `_off_cards` `_ranked`).** Both cards named Swing
+  0.78, which is below their 0.84 average.
+  - "Good at" now needs 0.05+ PPP above their average; "struggle with" needs 0.05+ below.
+  - With no set on the good side, the "good at" card falls back to the best action.
+  - The "struggle with" card is left off when nothing is below the average.
+- **Folded.** The opponent's OFFENSE section works like its defense: header on the page, everything behind "Show the
+  Offense Details" (BRIEF_OPP_OFFENSE_FOLD). The "For the tagging coach" line stays visible above the bar.
+Backups: `parser/Claude outputs/87_before_offcards_20261217.py`, `83_before_offcards_20261217.py`.
+
+
+## 2026-12-17 (night) -- the second Caltech KTV / tendency review, built ("I want you to build all of these")
+
+- **One inside key (83, block before "Both ends of one situation").** Defense keys about post-ups, cuts, drives, rolls or
+  the rim that name the same man (in the headline, or "<him> finishes / takes the most") merge into "Take away <him>
+  inside: ...". Each part's finding comes first, then his lines. The drives key gives only its lines about him and the
+  lineup-shape line. The merged key keeps the best impact and data; the parts are folded.
+  - In 87, a player-tendency key on the same subject is no longer a second Personnel key. The team key takes its score
+    when that is higher.
+  - Caltech: "Take away Florescu inside: cuts, post-ups and drives" (86) is #2 on the Defense card, after Pressure.
+- **"Live with their threes" (83).** A team under KTV_STOP3_MIN_PCT (31%) on 40+ box threes gets that headline, a first
+  line with its team 3P% ("the help goes to the paint"), the shooter exception, the poor-shooting weight, and no
+  "every closeout is a real one" lineup line (`_KTV_THREES_COLD`).
+- **The turnover-giver line (83, "Pressure the actions").** The action rates come from the one pool when it has more
+  possessions. An action no longer above their average is dropped (Caltech's ball screens: 13% against 19%). The first
+  action names who gives it away most in the same bullet: rotation, 8+ trips, KTV_TO_GIVER_GAP (10)+ points over the team.
+  Caltech: "...; Balami turns it over on 10 of his 21 transition trips (48%)."
+- **Push follows the turnover edge (83).** When the four-factor TOV edge is ours, the push / run-after-our-stops key adds
+  "<them> turn it over on 22.8% of possessions -- every turnover we force is a runout". It is worth at least
+  KTV_PUSH_TOV_W (0.6) of that factor's size. "Run after our stops" (83) is now on the Offense card in place of
+  "They take away pull-ups" (63).
+- **One average per team.** `_ktv_pool_plus` now also feeds `_mc` (the matchup / tempo / transition keys), `_fc` (the
+  situation keys) and `_ktv_act_clips` (the best-look key). The Synergy section's average counts every possession,
+  "No Play Type" ones included, since most are turnovers. Caltech: offense 0.76 and defense 0.89 everywhere. The only
+  other numbers left are the half-court averages (0.77 / 0.84), a different thing: shot-clock keys need the clock, which
+  only film has.
+- **CONFIRMED BUG -- Fancher's threes (87 `_kt_three_line`).** The card said "Misses threes on the catch (5 of 18) --
+  don't leave him on the catch". The most-used source now earns its advice only when he makes it (BRIEF_KT_3_RESPECT,
+  33%+); otherwise a 33%-or-worse shooter gets "live with his threes".
+- **On/off sample (87).** The data part is the smaller side's minutes out of BRIEF_ONOFF_FULL_MIN (160), not 80.
+  Fancher's (59 minutes off) drops from 76 to 62, under "more"; Balami's (160 / 160) stays at 78.
+Backups: `parser/Claude outputs/83_before_review2_20261217.py`, `87_before_review2_20261217.py`.
+
+
+## 2026-12-17 (night) -- the brief checks itself for contradictions; the Caltech roster page bug
+
+**Consistency rules in the brief check (87b `_BC_RULES`, `brief_consistency`).** They run once per brief after 87 writes it.
+Problems print with `!!` and go to `uww_brief_check.csv` with check = "consistency". Each rule comes from a real finding:
+| rule | catches | prompted by |
+|---|---|---|
+| same thing on both sides | a name on both "good at" and "struggle with" | Swing 0.78 on both |
+| key v player card | `_BC_OPPOSITES`: a key and 2+ player cards giving opposite instructions, or both on one card | "Contest every three" v "live with his threes" |
+| headline v its instruction | `_BC_SELF_CONTRA`: "misses threes ... -- don't leave him" | Fancher |
+| one average per team | "above / below their X (average)", grouped by team, end and base (all / half-court / on shots); > 0.02 apart is a problem, a hundredth is a note | 0.74 / 0.76 / 0.77 / 0.81 |
+| current rotation | a key or a card headed by a player outside the current rotation | Rodrigue |
+| one man, one subject | one player and subject on two keys | Florescu's post-ups |
+| roster page read in full | 2+ player cards with "No roster-page details on file" | the GUARD/WING bug |
+
+Tested against the 19:19 Caltech brief: it flags everything the review found by hand. Against the rebuilt Caltech copy it
+flags only the roster page (the fix is below; the copy was built before it). Against Alma it gives two notes:
+- our offense 0.85 / 0.86, and theirs 0.91 / 0.92 -- the offense cards' `_tb` team baselines against the keys' pool;
+- worth unifying some day.
+
+The first rule run also found a real wording bug (83). The counter key ("They hold teams to 0.81 PPP on pull-ups ... below
+their 1.05 average") and the stop key compare a shot kind with their average ON SHOTS but did not say so. Both now add
+" on shots" for shot kinds, as the pair key already did.
+
+**CONFIRMED BUG -- the Caltech roster page (21 `_ROSTER_LINE_RE`).** Corey asked: "why does the caltech scouting report not
+bring in the correct player information from" the FastScout roster page.
+- The saved page (`inputs/Caltech Beavers - Roster_2026.html`) lists all 11 players. The line pattern only accepted a
+  position of 1-4 letters ("G", "SG", "WING/CENT").
+- So every "GUARD/WING" -- Balami, Rodrigue, Koclanes, Williamson, Geffen -- was skipped: live_rosters had 6 Caltech
+  players, and three starters' cards said "No roster-page details on file".
+- Positions may now be whole words joined by / or -. Checked against every saved roster page: Caltech 6 -> 11, every
+  other team unchanged.
+- Rodrigue is on their roster, so the rotation rule (box scores) is still what keeps him off the keys.
+- The next run re-reads the page, because 21's file changed and that resets the core fingerprint.
+Backups: `parser/Claude outputs/87b_before_consistency_20261217.py`, `21_before_position_20261217.py`.
+
+**Automatic fixes (87b `brief_autofix`, BRIEF_AUTOFIX).** Corey asked whether the next brief would only list the
+inconsistencies or fix them; on "Yes, set that up", the clear-cut cases are now fixed in the finished brief (both copies)
+before the rules run:
+- a "struggle with" card naming what the "good at" card names is removed;
+- a Keys to Victory card key naming a player outside the current rotation is removed;
+- a tendency whose instruction contradicts its numbers gets the instruction that follows the numbers (`_BC_FIX_TODO`).
+  "Misses threes ... -- don't leave him" becomes "-- live with his threes ..."; "Real three-point shooter -- live with his
+  threes" becomes "-- close out on him".
+
+Everything else is a judgment call and stays a flag: a key against player cards, two averages, one man on two keys, the
+roster page.
+
+Each fix is listed as `fixed: [...]` in the log and the notebook (00 shows it under "done 87_..." with the `!!` lines, up
+to 10) and in `uww_brief_check.csv` (severity "fixed"). A new fix belongs here only when one side is ALWAYS right.
+
+Tested by planting all three in the 19:19 Caltech brief: all three fixed, nothing else touched (good-at card and other keys
+kept), and the rules that ran afterwards no longer flagged them. On the rebuilt Caltech and Alma copies it fixed nothing,
+which is correct. Backup: `parser/Claude outputs/00_before_fixedlines_20261217.py`.
+
+
+---
+
+## Session roll-up -- 12/15 into 12/17 (the Cal Lutheran and Caltech reviews)
+
+Everything below is in its own dated entry above (12/15 to 12/17); this is the shape of it for the next chat.
+
+**Where things stand (12/17 night).**
+- Upcoming opponent: **Caltech Beavers**, UWW @ Caltech, Sat Dec 19 (REFERENCE_DATE 2026-12-19). Cal Lutheran (Dec 18) was
+  the one before.
+- Corey's last `parser_brief` run was 19:19. Everything built after it (the second Caltech review, the consistency rules and
+  automatic fixes, the roster fix, the " on shots" wording) still needs a commit and a fresh `parser_brief` run.
+
+**What this chat built, in order.**
+1. Every Cal Lutheran recommended fix (12/15):
+   - film v box shooting
+   - `reconstructed` exported in 80
+   - exact team match in `_tb`
+   - the "nan" leftovers
+   - the shrunk best / worst
+   - Motion from `_ob_rows`
+   - the empty-expander fix
+   - Cal Lutheran offense from Synergy with a line for the tagging coach
+2. Film Tagging (streamlit_app.py):
+   - the "Every game in Film Tagging -- tagged and skipped" table, at the bottom with the other expanders, with Status /
+     Season / "Game contains" filters
+   - the Situation list per team (12/17)
+3. Keys to Victory for a head coach (12/16):
+   - the "Unknown until tagged" block removed
+   - four-factor size
+   - transition split into "Run after our stops" / "Sprint back after our misses"
+   - the threes-shooter exception
+   - player keys folded into team keys
+   - 4 bullets a card
+4. Shooting reads by volume as well as %: 2.5+ 3PA a game or 35%+ of his shots (85, 85b, 87).
+5. Lineups:
+   - lineup information in the keys and on the player cards (main five / trio, "They close with", shape lines, on/off)
+   - lineup cards behind "Show the Lineup Details"
+6. The parser_brief log:
+   - `[gap] N s since the line above` lines
+   - live status lines during 47
+   - 47 still runs every time (Corey: "fine as is for now")
+7. Our own player cards say how to USE him ("How to use him": go to / what he does most / coach it).
+8. The Caltech reviews (12/17), in four rounds:
+   - a. **Mascot routing bug (47 `_pl_team_label`).** "Buena Vista Beavers" filed 183 clips as Caltech's offense. A
+     shared last word (the mascot) no longer matches on its own.
+   - b. **Threes key.** It follows the box scores, and a cold team now gets "Live with their threes" (31% bar).
+   - c. **Cards and fold.** Film v box both ways on player cards; the main five folded into the main trio.
+   - d. **Coaches' keys.** A ball-security staff key links only to Offense keys; "pressure" in "keep the pressure on" is
+     not a turnover word.
+   - e. **Old card errors.** Two skipped-block errors on every opponent card (stint_minutes, a_).
+   - f. **CALTECH DEFENSE cards.**
+     - the current-rotation rule (3+ games and in one of the last 3), which removed Rodrigue
+     - Points allowed uses the keys' numbers
+     - "Closes it down" lines on player cards
+     - steals / shot-blocker lines in the keys
+     - the section folded behind "Show the Defense Details"
+   - g. **CALTECH OFFENSE.** The screenshot was all Buena Vista.
+     - ONE possession pool: `uww_synergy_extra` adds their Synergy-only games for the keys, the defense card and the
+       player cards
+     - good-at / struggle-with must be above / below their average
+     - the section folded behind "Show the Offense Details", with the tagging-coach line kept on the page
+     - player-tendency keys need the current rotation
+   - h. **Second review.**
+     - one "Take away <him> inside" key
+     - the turnover-giver line (Balami)
+     - Push / run-after-stops tied to the turnover edge
+     - one average per team (pool-plus everywhere it applies)
+     - Fancher's three-point instruction
+     - on/off lines need 160 minutes
+9. **The brief checks itself (87b).**
+   - `_BC_RULES` -- seven consistency rules that print `!! [consistency]`
+   - `brief_autofix` -- three clear-cut fixes that print `fixed: [...]`
+   - Standing rule (section 2): every problem found by reading becomes a rule.
+10. **Caltech's roster page (21).** "GUARD/WING" was not a position the line pattern accepted (6 of 11 players read).
+
+**Files changed in this chat** (all with backups in `parser/Claude outputs/*_before_*_202612(15|16|17).py`):
+- `00_parser_modes.py`
+- `21_roster_pages.py`
+- `47_play_calls.py`
+- `80_head_to_head_2.py`
+- `83_assemble_every_key_to_victory_into_one.py`
+- `85_scouting_notes_and_keys_to_defending.py`
+- `85b_read_reconcile.py`
+- `87_build_html_scouting_brief_for_upcoming.py`
+- `87b_brief_check.py`
+- `streamlit_app.py`
+- `CLAUDE.md`
+
+**How these were tested** (scratch harnesses in the device_bash home, not the repo; they may not survive):
+- `~/cttest/rb.py` -- Caltech: 83 + 87 + 87b on a copy of data/ with REFERENCE_DATE 2026-12-19
+- `~/caltest/rb.py` -- Cal Lutheran
+- `~/brieftest/bin/rb.py` -- Alma, run from ~/brieftest
+- `~/bctest.py` / `~/aftest.py` -- the consistency rules and the automatic fixes on a given brief
+- `~/lin.py <html> <out>` -- linearizes a brief for reading (strip `{L:...}`)
+- To refresh a harness, copy the repo's `data/*.csv` into its data folder first.
+
+**Open / next.**
+- After the next parser_brief run:
+  - read the `!! [consistency]` and `fixed:` lines;
+  - read the `[gap]` lines in the 47 section (Corey was promised where the time goes);
+  - confirm Caltech's roster reads 11 players.
+- Alma shows two small average notes: our offense 0.85 / 0.86, theirs 0.91 / 0.92. These are the offense cards' `_tb`
+  baselines against the keys' pool; unify if it matters.
+- The half-court averages (shot-clock keys) stay film-only by design, because only film has the clock.
+
+
+## 2026-12-18 -- why the GAMES list didn't all come in, and a skipped game that kept a capture slot
+
+Corey asked why each game in parser_models' GAMES list was not exported and put into Film Tagging. Answer, from
+`models_20261218_024330.log`:
+- **Not part of that run:** the six Hamline / St. Norbert links never appear in the log; the notebook was saved at 7:25 AM,
+  after the run.
+- **Not played yet:** Platteville @ Dubuque (12/30), Oshkosh @ Platteville (1/2), Stevens Point @ Coe (12/20), MSOE @ Coe
+  (12/19) and Concordia-Moorhead @ River Falls (12/29). FastScout's page has no score and no video yet, and the log's "no
+  Synergy video link ... posted a day or two late" message is misleading for them. Offered: say "not played yet".
+- **Already in Film Tagging:** Coe @ Platteville (12/9).
+- **Queued for the next run:** Coe @ Elmhurst (11/21). VISION_MAX_GAMES_PER_RUN = 2 was used up by Cal Lutheran 12/18
+  (Synergy not finished logging) and Buena Vista @ Gustavus.
+
+**CONFIRMED BUG -- Buena Vista @ Gustavus kept a capture slot (00 `_bank_batch_open`).** A coach skipped that game whole,
+so it had no batch, but it stayed banked: the match took "the first 4 letters of a team word anywhere in the folder name",
+and "gust" is inside `tag_2026_11_24_UWPlatteville_AugustanaIL` (same date, open batch). Now a team word must match a whole
+team part of the folder name, one inside the other. Checked against every game in `_bank_games.json` and every
+`data/play_tag` folder: only Buena Vista @ Gustavus changes (now dropped); every game with an open batch is still kept.
+Backup: `parser/Claude outputs/00_before_bankmatch_20261218.py`.
+
+
+## 2026-12-18 -- "Plays like" v2 (new `parser_lib/85c_plays_like.py`, run from 85's last line; 87 `_similar_of`)
+
+Requested: 'look into the "Plays Like" models that we have built and make them much better using all the data we have
+available'.
+
+**What v1 used.** player_comparison.py (section 32) compared listed position, height, the coaches' note tags and five
+per-game box numbers. It runs before the play types, roles and Synergy data exist, so nothing about HOW a man plays went in.
+
+**v2** runs at the end of 85, once all of that exists. It compares each upcoming player with every player of the other
+teams on file this season, and last season's only when nobody this season scores 60+. Six families, each a 0-1
+similarity with its own confidence:
+| family | weight | what it compares |
+|---|---|---|
+| style | 4 | his Synergy play-type mix, from every clip this season plus Synergy-only games (`uww_synergy_extra`); 1 - total-variation distance; confidence = smaller sample / 40 possessions |
+| shooting | 2 | three share and rim share of his shots (Synergy strings), plus 3P% shrunk toward 33% |
+| production | 3 | per 40: points, rebounds, assists, steals + blocks, turnovers, free throws; z-scored and shrunk by minutes. From the profile when it has minutes, else from every box score on file |
+| size | 2 | height (6 in. apart = 0) and G / W / B from the listed position ("GUARD/WING", "WING/CENT" read properly) |
+| role | 1.5 | offensive role (41b): same 1, same family 0.5; plus the defensive role (55d) |
+| notes | 1 | the coaches' tags, rarity-weighted |
+
+Rules:
+- Score = confidence-weighted average x 100, pulled toward 50 when the evidence is thin.
+- A guard is never a big's match, and size + tags alone are not a match.
+- A measured style under 0.35 (both samples real) rules a pair out. This caught Florescu (64% post-ups) being matched with
+  Dudas (style 0.10).
+- Top 3 per player. A player we have guarded on film (5+ possessions) leads when he is within 4 points of the best and his
+  style agrees, so "How we did" has something to say.
+- Every match carries a "why" built from its strongest families, e.g. "within 1 in. in height; both post-ups: 64% of his
+  possessions, 44% of Blauch's; both post scorers".
+
+**Files.**
+- `uww_player_comparisons.csv` keeps ONE row per player, the shown match: the app's views read one row and one of them
+  takes the last.
+- `uww_player_comparisons_top.csv` holds all three.
+
+**The brief (87).** The card line reads "Plays like X (pos · role, team) -- a team we have played; <why> (a 75/100 match).
+How we did: ...", then "Also like: ..." for the other matches whose style agrees.
+- v2 rows use evidence 0.35+ and score 55+ to show (BRIEF_COMPARE_MIN_EVIDENCE_V2, PLAYS_LIKE_SHOW_MIN).
+- "weak match" follows the same 0.35.
+- PLAYS_LIKE_V2 = False keeps v1.
+
+**Caltech (tested on the current data).**
+- Florescu -> Kyle Blauch (Hope), 75
+- Williamson -> Brady Miller (Hope), 70; we held him to 0.71 PPP on 16 possessions
+- Geffen -> Tucker Walther (Hope), 74
+- Balami -> Sam Howard (Olivet), 68; 0.22 PPP on 9
+- Getachew -> Donovan Collins (Alma), 75
+- Fancher -> Vinnie Adjahoungbeta (Elmhurst), 59 -- the weakest; no close comparable on file
+- 9 of 9 lead with a player we have guarded on film.
+
+Backups: `parser/Claude outputs/85_before_playslike_20261218.py`, `87_before_playslike_20261218.py`.

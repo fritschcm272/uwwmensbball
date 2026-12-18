@@ -64,6 +64,71 @@ if "uww_is_possession" not in globals():
             else pd.Series(False, index=df.index)
         return a | b
 
+
+# CONFIRMED CHANGE (requested 12/17: "Do exactly the same thing with their offense" -- after the CALTECH DEFENSE cards were made
+# to agree with the keys). Their possessions in games only Synergy has (46 -> uww_opp_synergy_possessions), as rows shaped like
+# uww_play_calls, so the keys (83 _ktv_mk_sides), the defense card's Points allowed, the offense section and the player cards all
+# read ONE pool -- "every possession of theirs on file this season" -- instead of the Film Tagging games alone (Caltech: 171 clips
+# from two games against 481 possessions in the offense section). Games already in the clips (same synergy_game_id) are left out,
+# so nothing is counted twice; "Non Possession" lines (free throws) are left out and a possession ending in a shooting foul is
+# credited two free throws at the shooting team's FT% (and-one: one) -- the offense section's own rule.
+# Defined (guarded) in 83 and 87; whichever runs first wins.
+if "uww_synergy_extra" not in globals():
+    def uww_synergy_extra(pc, xs, box, team):
+        cols = {"scouted_opponent", "synergy_game_id", "description", "opp_on_offense", "other_team", "game_date"}
+        if xs is None or len(xs) == 0 or not cols <= set(xs.columns):
+            return pd.DataFrame()
+        x = xs[xs["scouted_opponent"].astype(str) == str(team)].copy()
+        if x.empty:
+            return pd.DataFrame()
+        if pc is not None and len(pc) and "synergy_game_id" in pc.columns:
+            _in = pd.Series(False, index=pc.index)
+            for c_ in ("offense_team", "defense_team"):
+                if c_ in pc.columns:
+                    _in |= pc[c_].astype(str) == str(team)
+            x = x[~x["synergy_game_id"].astype(str).isin(set(pc.loc[_in, "synergy_game_id"].dropna().astype(str)))]
+        x = x[~x["description"].astype(str).str.contains("non possession", case=False, na=False)]
+        if x.empty:
+            return pd.DataFrame()
+        _ftp = 0.7
+        try:
+            if box is not None and len(box) and {"team", "FTA", "FTM"} <= set(box.columns):
+                _b = box[box["team"].astype(str) == str(team)]
+                _fa = float(pd.to_numeric(_b["FTA"], errors="coerce").fillna(0).sum())
+                _ftp = float(pd.to_numeric(_b["FTM"], errors="coerce").fillna(0).sum()) / _fa if _fa else 0.7
+        except Exception:
+            _ftp = 0.7
+        off = x["opp_on_offense"].astype(str).str.lower().eq("true")
+
+        def _pts(t, ftp):
+            t = str(t)
+            v = float(sum(int(y) for y in re.findall(r"Make (\d) Pts", t)))
+            if re.search(r">\s*Foul\s*$", t):
+                v += 2 * ftp
+            elif re.search(r"Make \d Pts Foul\s*$", t):
+                v += ftp
+            return v
+
+        def _parts(t):
+            return [y.strip() for y in str(t).split(">")]
+        d = x["description"].astype(str)
+        return pd.DataFrame({
+            "side": "Synergy", "scouted_opponent": str(team),
+            "offense_team": [str(team) if o else str(ot) for o, ot in zip(off, x["other_team"])],
+            "defense_team": [str(ot) if o else str(team) for o, ot in zip(off, x["other_team"])],
+            "possession_side": ["Offense" if o else "Defense" for o in off],
+            "game_date": x["game_date"].astype(str).str[:10].values,
+            "game_code": x.get("game_name", pd.Series("", index=x.index)).astype(str).values,
+            "synergy_game_id": x["synergy_game_id"].astype(str).values,
+            "period": x.get("period", pd.Series(None, index=x.index)).values,
+            "synergy_string": d.values,
+            "synergy_play_type": d.map(lambda t: (lambda p_: p_[1] if len(p_) > 1 and re.match(r"^\d+\s", p_[0]) else p_[0])(_parts(t))).values,
+            "player": d.map(lambda t: (lambda m_: m_.group(1).strip() if m_ else "")(re.match(r"^\s*\d+\s+([^>]+?)\s*>", t))).values,
+            "result": d.map(lambda t: _parts(t)[-1]).values,
+            "points": [_pts(t, _ftp if o else 0.7) for t, o in zip(d, off)],
+            "decode_quality": "Untagged",
+        }, index=x.index)
+
 # CONFIRMED BUG (fixed 12/3: the Base Defense card read "99% of the time" after the press-into fix, but a key still said
 # "Olivet plays 2-3 Zone 84% of the time" -- "it's still wrong in other places"). Section 83 builds the Keys to Victory BEFORE
 # sections 86 / 86b write four of the tables it reads (uww_opp_defense, uww_ball_screen_coverage, uww_late_game_foul_list,
@@ -1481,6 +1546,13 @@ details.stop-det > summary { cursor: pointer; font-size: 0.7rem; font-weight: 70
 .stop-note { font-size: 0.66rem; color: var(--dim); margin-top: 3px; }
 table.mb-tbl td, table.mb-tbl th { white-space: normal; overflow-wrap: anywhere; text-align: left; }
 .ktend { margin: 4px 0 6px; padding: 5px 10px 6px; background: #f6f1fb; border-left: 3px solid var(--warhawk-purple); border-radius: 0 6px 6px 0; }
+.ktours ul { list-style: none; padding-left: 0; margin: 2px 0; }
+.ktours li { font-size: 0.8rem; margin: 2px 0 2px 14px; text-indent: -10px; white-space: normal; }
+.ktours li.ko-h { margin: 6px 0 1px 0; text-indent: 0; font-size: 0.64rem; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: #6b5a83; }
+.ktours li.ko-go::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #2e7d32; margin-right: 6px; }
+.ktours li.ko-most::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #8a7aa3; margin-right: 6px; }
+.ktours li.ko-coach::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #c77700; margin-right: 6px; }
+.ktours .kt-k { font-size: 0.62rem; font-weight: 700; text-transform: uppercase; color: #6b5a83; margin-right: 6px; }
 .ktend .kt-h { display: block; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; color: var(--warhawk-purple); margin-bottom: 2px; }
 .ktend ul { margin: 0; padding-left: 16px; }
 .ktend li { font-size: 0.76rem; line-height: 1.35; margin: 1px 0; white-space: normal; }
@@ -4011,6 +4083,67 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # It is the team's result with him on the floor (not his own stat) and the lines say so.
     _DEF_MIN = int(globals().get("BRIEF_DEF_MIN_POSS", 15))
 
+    # CONFIRMED BUG (fixed 12/17, the Caltech brief: "Who closes it down: Ryan Rodrigue, 2.5 steals + blocks a game" -- he started
+    # their first two games, has not played since and is on no roster card; his 2.5 is five plays). A player counts for the
+    # defense cards, the player-card line and the keys only while he is in the team's CURRENT rotation: READ_MIN_GAMES (3)+ games
+    # this season and on the floor in at least one of the team's last BRIEF_ROTATION_LAST (3) games. Rates are his own per game.
+    _ROT_CACHE = {}
+
+    def _sb_rotation(team, ours=False):
+        """{_xkey(player): {"gp", "stl", "blk"}} for the team's current rotation (steals / blocks a game), or None when the box
+        scores can't say."""
+        k_ = (str(team), bool(ours))
+        if k_ in _ROT_CACHE:
+            return _ROT_CACHE[k_]
+        res = None
+        try:
+            b = _sb_d("uww_pbp_box_score" if ours else "uww_opponent_prior_games_box_score")
+            if not b.empty and {"team", "player", "game_date"} <= set(b.columns):
+                b = b[b["team"].astype(str).str.contains("Whitewater", case=False, na=False) if ours
+                      else (b["team"].astype(str) == str(team))].copy()
+                if "MIN" in b.columns:
+                    mn_ = pd.to_numeric(b["MIN"], errors="coerce")
+                    b = b[mn_.isna() | (mn_ > 0)]
+                if len(b):
+                    b["_k"] = b["player"].astype(str).map(_xkey)
+                    for c_ in ("STL", "BLK"):
+                        b[c_] = pd.to_numeric(b.get(c_), errors="coerce").fillna(0)
+                    last = sorted(b["game_date"].astype(str).unique())[-int(globals().get("BRIEF_ROTATION_LAST", 3)):]
+                    rec = set(b[b["game_date"].astype(str).isin(last)]["_k"])
+                    _mg = int(globals().get("READ_MIN_GAMES", 3) or 3)
+                    res = {}
+                    for pk, g_ in b.groupby("_k"):
+                        gp = g_["game_date"].nunique()
+                        if gp >= _mg and pk in rec:
+                            res[pk] = {"gp": gp, "stl": g_["STL"].sum() / gp, "blk": g_["BLK"].sum() / gp}
+        except Exception as _re:
+            print(f"  [brief] rotation for {team} skipped ({type(_re).__name__}: {_re})", flush=True)
+            res = None
+        _ROT_CACHE[k_] = res
+        return res
+
+    def _sb_closers(team, ours=False, n=4):
+        """The "Who closes it down" list: current-rotation players, most steals + blocks a game first (from the box scores),
+        with their defensive role. Empty frame when nothing qualifies."""
+        dr = _sb_d("uww_defensive_roles")
+        if dr.empty or not {"team", "player"} <= set(dr.columns):
+            return pd.DataFrame()
+        dr = dr[dr["team"].astype(str).str.contains("Whitewater", case=False, na=False) if ours
+                else (dr["team"].astype(str) == str(team))]
+        dr = dr[dr["player"].astype(str) != str(team)].copy()
+        rot = _sb_rotation(team, ours)
+        if rot is None:
+            return pd.DataFrame()
+        dr["_k"] = dr["player"].astype(str).map(_xkey)
+        dr = dr[dr["_k"].isin(rot)].drop_duplicates("_k")
+        if dr.empty:
+            return dr
+        dr["_stl"] = dr["_k"].map(lambda k: rot[k]["stl"])
+        dr["_blk"] = dr["_k"].map(lambda k: rot[k]["blk"])
+        dr["_gp"] = dr["_k"].map(lambda k: rot[k]["gp"])
+        dr["_sb"] = dr["_stl"] + dr["_blk"]
+        return dr[dr["_sb"] > 0].sort_values("_sb", ascending=False).head(n)
+
     def _def_more(name, side):
         try:
             out = []
@@ -4031,6 +4164,25 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         out.append(f"Foul-prone \u2014 {pf:.1f} fouls per 40: attack him, put him in actions that make him reach")
                     elif stl + blk >= 2.5:
                         out.append(f"Disruptive \u2014 {stl + blk:.1f} steals + blocks per 40: " + ("protect the ball when he is in the action" if stl >= blk * 2 else "finish away from him at the rim" if blk >= stl * 2 else "protect the ball and the rim when he is in the action"))
+            # CONFIRMED CHANGE (requested 12/17: "Make sure that any of this information that should be in the Keys to Victory or
+            # Player Tendencies, is in there"): a player on the defense section's "Who closes it down" card says so on his own card,
+            # with the card's number (steals + blocks a game) -- it replaces the per-40 "Disruptive" line, which is the same thing.
+            try:
+                _cl = _sb_closers("Whitewater" if side == "UWW" else short, ours=side == "UWW")
+                _ck = list(_cl["_k"]) if not _cl.empty else []
+                if _xkey(name) in _ck:
+                    h_ = _cl.iloc[_ck.index(_xkey(name))]
+                    if float(h_["_sb"]) >= float(globals().get("BRIEF_CLOSER_MIN", 1.0)):
+                        _rk = _ck.index(_xkey(name))
+                        _ld = "the most on the team" if _rk == 0 else f"{('second', 'third', 'fourth')[_rk - 1]} on the team"
+                        _s_, _b_ = float(h_["_stl"]), float(h_["_blk"])
+                        _do = ("protect the ball when he is in the action" if _s_ >= _b_ * 2 else
+                               "finish away from him at the rim" if _b_ >= _s_ * 2 else "protect the ball and the rim when he is in the action")
+                        out[:] = [x for x in out if not str(x).startswith("Disruptive")]
+                        out.append(f"Closes it down \u2014 {_s_ + _b_:.1f} steals + blocks a game ({_s_:.1f} steals, {_b_:.1f} blocks "
+                                   f"in {int(h_.get('_gp') or 0)} games), {_ld}" + (f": {_do}" if side != "UWW" else ""))
+            except Exception as _cle:
+                print(f"  [brief] closes-it-down line skipped for {name} ({type(_cle).__name__}: {_cle})", flush=True)
             t = _pcc_all
             if not t.empty and {"possession_side", "defense_team", "defense_lineup", "points"} <= set(t.columns):
                 own = "whitewater" if side == "UWW" else _norm(short)
@@ -4067,7 +4219,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         if k_ and len(g_) >= 5:
                             rows.append((k_, len(g_), g_["_pts"].mean()))
                     rows.sort(key=lambda x: -x[2])
-                    if rows and rows[0][2] >= a_ + 0.15:
+                    # CONFIRMED BUG (fixed 12/17: "how-he-defends block skipped ... 'a_' referenced before assignment" on 15 cards
+                    # in the Caltech run). a_ (points allowed with him on) was only set when there were enough possessions with him
+                    # OFF too; it is now always his own on-floor average.
+                    if rows and rows[0][2] >= float(on["_pts"].mean()) + 0.15:
                         out.append("Scored on most with him in: " + " \u00b7 ".join(f"{k_} {p_:.2f} PPP ({n_} Poss)" for k_, n_, p_ in rows[:2]))
                     for lab_, cols_ in (("Defense they played", ("coach_defense", "defense_type", "defense_faced")), ("(model read) Defense they played", ("pred_defense",))):
                         ser = pd.Series("", index=on.index, dtype=object)
@@ -4245,7 +4400,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         st = pd.concat(frames, ignore_index=True)
         st = st[st["opponent"].astype(str).map(_norm).str.contains(_norm(opp_team)[:9], regex=False)].copy()
         if on_floor:
-            st = st[st["opp_lineup"].astype(str).map(lambda l: any(_xkey(x) == _xkey(on_floor) for x in l.split(",")))]
+            # CONFIRMED BUG (fixed 12/17: "lineup lines skipped ... KeyError: 'stint_minutes'"). With no stints left the mask is an
+            # EMPTY object Series, and indexing with it selected columns (none) instead of rows. A boolean mask through .loc.
+            st = st.loc[st["opp_lineup"].astype(str).map(lambda l: any(_xkey(x) == _xkey(on_floor) for x in l.split(","))).astype(bool)]
         st["_min"] = pd.to_numeric(st["stint_minutes"], errors="coerce").fillna(0.0)
         st["_net"] = pd.to_numeric(st["uww_margin_change"], errors="coerce").fillna(0.0)
         return st
@@ -4298,7 +4455,12 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         comparison is only printed when it rests on real evidence (evidence_coverage 0.7+) and the two players' listed
         positions are not opposite (a guard is never a center's match; a G/F wing can match either)."""
         cov = pd.to_numeric(c.get("evidence_coverage"), errors="coerce")
-        if pd.notna(cov) and cov < float(globals().get("BRIEF_COMPARE_MIN_EVIDENCE", 0.7)):
+        # (12/18) Plays like v2 (85c) measures evidence as a share of SIX families, so 0.35 there is what 0.7 was for v1's
+        _v2 = pd.notna(pd.to_numeric(c.get("match_rank"), errors="coerce"))
+        _min_ev = float(globals().get("BRIEF_COMPARE_MIN_EVIDENCE_V2", 0.35) if _v2 else globals().get("BRIEF_COMPARE_MIN_EVIDENCE", 0.7))
+        if pd.notna(cov) and cov < _min_ev:
+            return False
+        if _v2 and pd.to_numeric(c.get("similarity_score"), errors="coerce") < float(globals().get("PLAYS_LIKE_SHOW_MIN", 55)):
             return False
         a, b = _pos_grp(_sb_clean(c.get("target_position")) or _their_pos(name)), _pos_grp(c.get("compared_position"))
         return not (a and b and a != b and "W" not in (a, b))
@@ -4315,24 +4477,48 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             t = t[t["target_player"].map(_xkey) == _xkey(name)]
             if t.empty:
                 return ""
-            c = t.sort_values("similarity_score", ascending=False).iloc[0]
+            if "match_rank" in t.columns and pd.to_numeric(t["match_rank"], errors="coerce").notna().any():
+                c = t.sort_values("match_rank").iloc[0]
+            else:
+                c = t.sort_values("similarity_score", ascending=False).iloc[0]
             cp, co = _sb_clean(c.get("compared_player")), _sb_strip_mascot(_sb_clean(c.get("compared_opponent")))
             if not cp or not _cmp_ok(c, name):
                 return ""
+            # (12/18, Plays like v2) the other close matches, from the top-3 file
+            _also = []
+            try:
+                _tt = _sb_d("uww_player_comparisons_top")
+                if not _tt.empty and {"target_player", "match_rank", "compared_player"} <= set(_tt.columns):
+                    _tt = _tt[(_tt["target_player"].map(_xkey) == _xkey(name)) & (pd.to_numeric(_tt["match_rank"], errors="coerce") > 1)]
+                    if "target_opponent" in _tt.columns:
+                        _tt = _tt[_tt["target_opponent"].astype(str).map(_norm) == _norm(short)]
+                    for _, a_ in _tt.sort_values("match_rank").iterrows():
+                        _sty = pd.to_numeric(a_.get("style_similarity"), errors="coerce")
+                        if _cmp_ok(a_, name) and _xkey(a_.get("compared_player")) != _xkey(cp) and not (pd.notna(_sty) and _sty < 0.5):
+                            _also.append(_sb_title(_sb_clean(a_["compared_player"])) + " (" + _sb_strip_mascot(_sb_clean(a_.get("compared_opponent")))
+                                         + (", " + _sb_clean(a_.get("compared_season")) if _sb_clean(a_.get("compared_season")) else "") + ")")
+            except Exception:
+                _also = []
             _dot = " · "
             _pos = _dot.join(v for v in (_sb_clean(c.get("compared_position")), _sb_clean(c.get("compared_role"))) if v) or "position n/a"
             _gd = _sb_clean(c.get("compared_game_date"))
-            _where = _sb_esc(co) + (", " + _sb_esc(_gd) if _gd else "")
+            _where = _sb_esc(co) + (", " + _sb_esc(_gd) if _gd else "") + (
+                ", " + _sb_esc(_sb_clean(c.get("compared_season"))) if _sb_clean(c.get("compared_season")) else "")
             bits = ["Plays like <strong>" + _sb_esc(_sb_title(cp)) + "</strong> (" + _sb_esc(_pos) + ", " + _where + ") — a team we have played"]
-            sh = _sb_clean(c.get("shared_notes_tags")).replace("_", " ")
-            if sh:
-                bits.append("both: " + _sb_esc(sh))
-            hd = pd.to_numeric(c.get("height_diff_in"), errors="coerce")
-            if pd.notna(hd) and hd <= 2:
-                bits.append("same size" if hd == 0 else "within " + str(int(hd)) + " in. in height")
+            _why = _sb_clean(c.get("why"))
+            if _why:                                   # (12/18) v2: what the match rests on, strongest first
+                _sc = pd.to_numeric(c.get("similarity_score"), errors="coerce")
+                bits.append(_sb_esc(_why) + (f" (a {_sc:.0f}/100 match)" if pd.notna(_sc) else ""))
+            else:
+                sh = _sb_clean(c.get("shared_notes_tags")).replace("_", " ")
+                if sh:
+                    bits.append("both: " + _sb_esc(sh))
+                hd = pd.to_numeric(c.get("height_diff_in"), errors="coerce")
+                if pd.notna(hd) and hd <= 2:
+                    bits.append("same size" if hd == 0 else "within " + str(int(hd)) + " in. in height")
             meth = _sb_clean(c.get("comparison_method"))
             cov = pd.to_numeric(c.get("evidence_coverage"), errors="coerce")
-            weak = bool(pd.notna(cov) and cov < 0.7)
+            weak = bool(pd.notna(cov) and cov < (0.35 if pd.notna(pd.to_numeric(c.get("match_rank"), errors="coerce")) else 0.7))
             if weak:
                 bits.append("weak match: size and position only, no scouting notes or stats")
             box = _sb_d("uww_pbp_box_score")
@@ -4380,7 +4566,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _xl = "".join('<div class="rd-sim2">' + _sb_esc(x_) + "</div>" for x_ in _ls)
             except Exception as _le:
                 print(f"  [brief] lineup lines skipped for {name} ({type(_le).__name__}: {_le})", flush=True)
-            return '<div class="rd-sim">' + "; ".join(bits) + "." + _tail + _m + _xl + "</div>"
+            _al = ('<div class="rd-sim2">Also like: ' + _sb_esc(", ".join(_also[:2])) + "</div>") if _also else ""
+            return '<div class="rd-sim">' + "; ".join(bits) + "." + _tail + _m + _al + _xl + "</div>"
         except Exception as _me:
             print(f"  [brief] similar-player line skipped for {name} ({type(_me).__name__}: {_me})", flush=True)
             return ""
@@ -4573,6 +4760,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _bst = max((x for x in _sp if x[2] >= 3 and x[1] / x[2] >= 0.45), key=lambda x: (x[1], x[1] / x[2]), default=None)
             _wst = max((x for x in _sp if x[2] >= 3 and x[1] / x[2] <= 0.34 and x is not _bst),
                        key=lambda x: (x[2] - x[1], -x[1] / x[2]), default=None)
+            _bx_ = re.search(r"the box scores, all (\d+) games: (\d+) of (\d+)", b)
+            if _bx_ and int(_bx_.group(2)) / max(int(_bx_.group(3)), 1) <= 0.30:   # (12/17) the season says he isn't a shooter
+                return (f"Threes: {_bx_.group(2)} of {_bx_.group(3)} this season ({100 * int(_bx_.group(2)) / int(_bx_.group(3)):.0f}%)"
+                        + (f", {_bst[1]} of {_bst[2]} {_ph(_bst[0])} on film" if _bst else ""))
             if _bst:
                 return (f"Three-point threat {_ph(_bst[0])} ({_bst[1]} of {_bst[2]})"
                         + (f" · {_wst[1]} of {_wst[2]} {_ph(_wst[0])}" if _wst else ""))
@@ -4753,8 +4944,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _five = bool(re.search(r"with him on|his team.s five|run at him|score[sd]? most on him|scored on most with him|the five he was in|"
                                r"defenders on the floor|our players on the floor|team defense", t, re.I))
         mm = re.search(r"(\d+\.\d+)\s*PPP.*?(?:against|vs\.?|v)\s*(?:their |his |our |the team )?(\d+\.\d+)", t)
+        _mcl = re.search(r"(\d+\.\d+) steals \+ blocks a game", t)
         if mm:
             e_, e_lab = abs(float(mm.group(1)) - float(mm.group(2))) / 1.0, f"{float(mm.group(1)):.2f} against {float(mm.group(2)):.2f} PPP"
+        elif _mcl:
+            # (12/17) the "Closes it down" line is measured: steals + blocks a game against BRIEF_CLOSER_FULL (2.5), its sample
+            # the games in it -- so the defense card's men show on their own cards instead of sitting at 0.25 under "more"
+            _fl_ = float(globals().get("BRIEF_CLOSER_FULL", 2.5))
+            e_, e_lab = float(_mcl.group(1)) / _fl_, f"{float(_mcl.group(1)):.1f} steals + blocks a game, of {_fl_:.1f}"
         else:
             # CONFIRMED CHANGE (12/6, item 38a: "Unmeasured lines inflated to 60-74. 'Not measured, counted as 0.50' lifts lines
             # such as 'Free throws: 73% -- Neutral' (76)"): a film / box-score line with no measured edge or no count counts 0.25 of
@@ -5445,9 +5642,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         bm = by[best]
         if bm["n"] - bm["f"] >= 4 and bm["m"] / (bm["n"] - bm["f"]) >= 0.6:
             todo.append(_adv.get(best, ""))
-        if order and order[0] != best and by[order[0]]["n"] >= 0.3 * n:
+        # CONFIRMED BUG (fixed 12/17, Fancher: "Misses threes on the catch (5 of 18) -- don't leave him on the catch"). The
+        # most-used source earns its advice only when he makes it (BRIEF_KT_3_RESPECT, 33%+); a shooter who misses at 33% or
+        # less overall is "live with his threes", the same as every other cold shooter's card.
+        _o0 = by[order[0]] if order else None
+        if (order and order[0] != best and _o0["n"] >= 0.3 * n and _o0["n"] - _o0["f"] > 0
+                and _o0["m"] / (_o0["n"] - _o0["f"]) >= float(globals().get("BRIEF_KT_3_RESPECT", 0.33))):
             todo.append(_adv.get(order[0], ""))
-        if att >= 10 and made / att <= 0.30 and not todo:
+        if att >= 10 and made / att <= float(globals().get("BRIEF_KT_3_RESPECT", 0.33)) and not todo:
             todo.append("live with his threes -- contest, don't run him off the line into a drive")
         if fouled >= 2:
             todo.append("contest without fouling him")
@@ -5735,6 +5937,19 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     t = t[t["side"].astype(str) == side]
                 if "skipped" in t.columns and _skip_drops():
                     t = t[~t["skipped"].astype(str).str.lower().eq("true")]
+                # (12/17, "Do exactly the same thing with their offense") his team's possessions in games only Synergy has join
+                # the clips -- the pool the offense section and the keys read (Florescu: 22 post-ups on film, 63 in all)
+                if opp:
+                    try:
+                        _sx_ = uww_synergy_extra(_sb_d("uww_play_calls"), _sb_d("uww_opp_synergy_possessions"),
+                                                 _sb_d("uww_opponent_prior_games_box_score"), short)
+                        if len(_sx_):
+                            _sfn = globals().get("season_play_calls")
+                            _sx_ = _sx_[_sx_["possession_side"] == "Offense"]
+                            _sx_ = _sfn(_sx_) if callable(_sfn) else _sx_
+                            t = pd.concat([t, _sx_[uww_is_possession(_sx_)]], ignore_index=True)
+                    except Exception as _sxe:
+                        print(f"  [brief] Synergy-only games not added for {name} ({type(_sxe).__name__}: {_sxe})", flush=True)
                 m = _involved(t, name)       # (12/4) his own shots AND the plays he made and passed out of
                 _KT_TEAM_OFF[(side, _norm(name))] = t    # (12/5) his team's possessions: the transition line compares him to it
                 if not m.empty:
@@ -5954,8 +6169,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                      ("they need him -- make him work at both ends" if _better
                                       else "they are worse with him in -- attack when he is on the floor"),
                                      "Team defense on / off the floor", abs(_p_on - _p_off) / 30,
-                                     f"{_p_on - _p_off:+.1f} per 40 on v off", min(_mon, _moff) / 80,
-                                     f"{min(_mon, _moff):.0f} minutes on the smaller side of 80")
+                                     f"{_p_on - _p_off:+.1f} per 40 on v off",
+                                     # (12/17, the Caltech review: Fancher's "-5.4 without him" rested on 59 minutes) the sample
+                                     # is the smaller side against BRIEF_ONOFF_FULL_MIN (160) minutes, not 80
+                                     min(_mon, _moff) / float(globals().get("BRIEF_ONOFF_FULL_MIN", 160)),
+                                     f"{min(_mon, _moff):.0f} minutes on the smaller side of {float(globals().get('BRIEF_ONOFF_FULL_MIN', 160)):.0f}")
                     _l5 = _sb_d("uww_opp_lineup_season_box")
                     if not _l5.empty and {"lineup", "MIN"} <= set(_l5.columns) and gp >= 2:
                         _top5 = _l5.loc[pd.to_numeric(_l5["MIN"], errors="coerce").fillna(0).idxmax(), "lineup"]
@@ -5997,11 +6215,19 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         _fm = re.search(r"-- (\d+) of (\d+) in all", _x["text"])
                         _b3a = float(pd.to_numeric(b.get("FG3A"), errors="coerce").fillna(0).sum())
                         _b3m = float(pd.to_numeric(b.get("FG3M"), errors="coerce").fillna(0).sum())
-                        if _fm and int(_fm.group(2)) and _b3a > int(_fm.group(2)) and _b3m / _b3a >= 0.36 \
-                                and int(_fm.group(1)) / int(_fm.group(2)) <= 0.34:
+                        # (12/17, the Caltech review: Williamson "Three-point threat on the catch (5 of 8)" on film, 10 of 36 (28%)
+                        # in his box scores) -- the same rule the other way: the film says shooter, the season says he isn't
+                        _hot_film = bool(re.search(r"(?:^|, )[a-z][a-z -]*? (\d+) of (\d+)", _x["text"])) and any(
+                            int(a_) >= 3 and int(m_) / int(a_) >= 0.45
+                            for m_, a_ in re.findall(r"[a-z][a-z -]*? (\d+) of (\d+)", _x["text"].split(" -- ")[0]))
+                        _box_vs = (_fm and int(_fm.group(2)) and _b3a > int(_fm.group(2)) and (
+                            (_b3m / _b3a >= 0.36 and int(_fm.group(1)) / int(_fm.group(2)) <= 0.34)
+                            or (_b3m / _b3a <= 0.30 and _hot_film)))
+                        if _box_vs:
                             _x = dict(_x, text=_x["text"] + f"; the box scores, all {gp} games: {int(_b3m)} of {int(_b3a)}",
-                                      todo=re.sub(r"^(?:, )+|(?:, )+$", "", re.sub(r"live with his threes[^,]*(?:, don't run him off the line into a drive)?",
-                                                                                   "", str(_x["todo"]))).replace(", , ", ", "),
+                                      todo=("" if _b3m / _b3a <= 0.30 else
+                                            re.sub(r"^(?:, )+|(?:, )+$", "", re.sub(r"live with his threes[^,]*(?:, don't run him off the line into a drive)?",
+                                                                                    "", str(_x["todo"]))).replace(", , ", ", ")),
                                       edge=_x["edge"] * 0.5)
                     if _x:
                         _add("off", _x["text"], _x["todo"], "Film: Synergy play types", _x["edge"], _x["edge_lab"],
@@ -6149,6 +6375,270 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                    + (f'<div class="kt-sim">{extra}</div>' if extra else "")
                    + "<ul>" + "".join(_li(e) for e in rest)
                    + "</ul></details>" if (rest or extra) else "") + "</div>")
+
+    # =====================================================================================================
+    # CONFIRMED CHANGE (requested 12/17: "I think we need to re-think how we are displaying UW-Whitewater tendencies. Instead of
+    # them being how we would defend ourselves, it needs to show things that we are good at or we do often, but talked about
+    # like how our coaches can affect those things." -> "Yes, build it."). OUR player cards take the same Key-tendency lines
+    # the opponent's do, and say each one as something our staff can use, in three groups:
+    #   Go to            what he is good at, as an instruction ("Put him in ball screens: 1.06 PPP (63 Poss) ...")
+    #   What he does most where his possessions go and his sets
+    #   Coach it         a weakness, said as the fix ("Get his threes off the move: 4 of 16 on the catch")
+    # A line is Go to / Coach it by its own number against OUR average PPP (or its strong / weak wording). Lines our staff
+    # can't act on (the defense we faced, the other team's shape, "regular rotation minutes ...", 1-of-1 screen reads) are
+    # left off. One line per subject per group, best first; BRIEF_OURS_GO (4), BRIEF_OURS_MOST (2), BRIEF_OURS_COACH (3) on the
+    # card, the rest under "N more". Opponent cards are unchanged.
+    # =====================================================================================================
+    _OURS_LEVER = {"late clock": "get him the ball earlier in the clock", "organized offense": "get him going before the set bogs down",
+                   "early clock": "let him run the set before he shoots", "long/3pt": "fewer long threes, more drives",
+                   "short to": "get him all the way to the rim", "offensive rebound": "send someone else to the glass",
+                   "hand off": "use him off ball screens instead of handoffs", "guarded": "get him open looks off movement",
+                   "transition": "get him help back in transition", "spot-up": "close out under control",
+                   "cut": "stay attached on cuts", "post-up": "help him in the post", "p&r": "talk him through ball screens",
+                   "isolation": "help him on the drive", "off screen": "chase over screens with him"}
+
+    def _ours_lever(txt):
+        t = str(txt).lower()
+        return next((v for k, v in _OURS_LEVER.items() if k in t), "")
+
+    _OURS_DO = (("long/3pt", "Get him threes"), ("short to", "Get him short jumpers"), ("to basket", "Get him to the rim"), ("at rim", "Get him to the rim"), ("drives right", "Let him drive right"),
+                ("drives left", "Let him drive left"), ("post-up", "Post him up"), ("cut", "Use him as a cutter"),
+                ("spot-up", "Spot him up"), ("transition", "Run with him"), ("p&r ball handler", "Put him in ball screens"),
+                ("p&r roll man", "Roll him to the rim"), ("offensive rebound", "Send him to the glass"), ("isolation", "Isolate him"),
+                ("iso", "Isolate him"), ("hand off", "Use him in handoffs"), ("off screen", "Run him off screens"),
+                ("open", "Get him open looks"), ("early clock", "Let him go early in the clock"), ("man-to-man", "Go to him against man"),
+                ("zone", "Go to him against a zone"))
+
+    def _ours_do(x):
+        t = str(x).strip().lower()
+        return next((v for k, v in _OURS_DO if k in t), f"Get him {t}")
+
+    def _ours_line(c, avg):
+        r_ = _ours_line0(c, avg)
+        if r_:
+            r_ = (r_[0], re.sub(r"\b([Aa]) (?=[aeiouAEIOU])", lambda m_: m_.group(1) + "n ", r_[1]))
+        return r_
+
+    def _ours_line0(c, avg):
+        """(group, sentence) for one of OUR player's tendency lines, or None to leave it off."""
+        t = re.sub(r"\s+", " ", str(c.get("text") or "")).strip()
+        g = c.get("g")
+        avg = avg if avg else 0.87
+        good = lambda p: float(p) >= avg  # noqa: E731
+        # lines our staff can't act on, or that describe the defender who would guard him
+        if re.match(r"^(An? [a-z ,-]*?(defender|big|guard|wing|player|stopper)s? (who|that) |Defense \(\d+ of his|His team.s five when|Ball-screen coverage \("
+                    r"|Defenders on the floor|Defense: |Solid season|Regular rotation minutes|Efficient season|Inefficient|HIM: )", t):
+            return None
+        m = re.match(r"^Team defense with him on the floor: ([\d.]+) PPP allowed \((\d+) Poss\) vs ([\d.]+) with him off \((\d+) Poss\)(.*)$", t)
+        if m:
+            if "about the same" in m.group(5):
+                return None
+            return ("go" if float(m.group(1)) < float(m.group(3)) else "coach"), (
+                f"Our defense with him on: {m.group(1)} PPP allowed ({m.group(2)} Poss), {m.group(3)} with him off ({m.group(4)} Poss)")
+        m = re.match(r"^(?:In isolation|Out of the post) \((\d+) Poss\): ([\d.]+) PPP when he shoots it \((\d+)\), ([\d.]+) when he passes out of it \((\d+)\)(?:, mostly to (.+))?", t)
+        if m:
+            where = "In isolation" if t.startswith("In isolation") else "Out of the post"
+            sh, ps = float(m.group(2)), float(m.group(4))
+            if ps > sh and ps >= avg:
+                return "go", f"{where}, let him create for others: {m.group(4)} PPP when he passes ({m.group(5)})" + (f", mostly to {m.group(6)}" if m.group(6) else "") + f" v {m.group(2)} when he shoots ({m.group(3)})"
+            if sh >= ps and sh >= avg:
+                return "go", f"{where}, let him score: {m.group(2)} PPP when he shoots ({m.group(3)}) v {m.group(4)} when he passes ({m.group(5)})"
+            return "coach", f"{where} he is at {max(sh, ps):.2f} PPP ({m.group(1)} Poss) \u2014 get him the ball somewhere else"
+        m = re.match(r"^Off the drive \((\d+) drives\): (right|left) (\d+) of (\d+)(?: -- (.+))?$", t)
+        if m:
+            oth = "left" if m.group(2) == "right" else "right"
+            det = re.split(r",\s(?![^()]*\))", (m.group(5) or ""))[0].strip()
+            if int(m.group(3)) / max(int(m.group(4)), 1) >= 0.65:
+                return "coach", f"Drives {m.group(2)} on {m.group(3)} of {m.group(4)} \u2014 build his counter going {oth}" + (f" ({det})" if det else "")
+            return "most", f"Off the drive ({m.group(1)}): {m.group(2)} {m.group(3)} of {m.group(4)}" + (f", {det}" if det else "")
+        m = re.match(r"^(Stronger|Weaker): (.+?) \([a-z -]+\) \u2014 ([\d.]+) PPP \((\d+) Poss\)", t)
+        if m:
+            if m.group(1) == "Stronger":
+                return "go", f"{_ours_do(m.group(2))}: {m.group(3)} PPP ({m.group(4)} Poss)"
+            lv = _ours_lever(m.group(2))
+            return "coach", f"Least productive: {m.group(2).lower()}, {m.group(3)} PPP ({m.group(4)} Poss)" + (f" \u2014 {lv}" if lv else "")
+        m = re.match(r"^His most common set: (?:our|their) (.+?), ([\d.]+) PPP \((\d+) Poss\)", t)
+        if m:
+            return "most", f"{m.group(1)} is his set: {m.group(2)} PPP ({m.group(3)} Poss)"
+        m = re.match(r"^Struggles as an? (.+?): ([\d.]+) PPP \((\d+) Poss\)", t)
+        if m:
+            return "coach", f"Least productive as a {m.group(1)}: {m.group(2)} PPP ({m.group(3)} Poss) \u2014 use him elsewhere"
+        m = re.match(r"^Disruptive \u2014 ([\d.]+) steals \+ blocks per 40", t)
+        if m:
+            return "go", f"Put him in the action on defense: {m.group(1)} steals + blocks per 40 minutes"
+        m = re.match(r"^Post shoulders \((\d+) turns\): (.+)$", t)
+        if m:
+            return "most", f"In the post ({m.group(1)} turns): {m.group(2)}"
+        m = re.match(r"^(?:With the ball in ball screens|Ball screens) \((\d+), ([\d.]+) PPP[^)]*\): (.+)$", t)
+        if m:
+            det = ", ".join(re.split(r",\s(?![^()]*\))", re.split(r";\s*", m.group(3))[0].strip().rstrip("."))[:2])
+            if good(m.group(2)):
+                return "go", f"Put him in ball screens: {m.group(2)} PPP ({m.group(1)} Poss) \u2014 {det}"
+            return "coach", f"His ball screens score {m.group(2)} PPP ({m.group(1)} Poss) \u2014 {det}"
+        m = re.search(r"gets to the rim (\d+)% of the time \((\d+) trips, ([\d.]+) PPP\)", t)
+        if m and re.search(r"transition", t, re.I):
+            if good(m.group(3)):
+                return "go", f"Push it to him in transition: at the rim {m.group(1)}% of the time ({m.group(2)} trips, {m.group(3)} PPP)"
+            return "coach", f"In transition he scores {m.group(3)} PPP ({m.group(2)} trips) \u2014 at the rim {m.group(1)}% of the time"
+        m = re.match(r"^Most dangerous as an? ([^:(]+?)(?::| \()\s*([\d.]+) PPP(?: \((\d+) Poss\))?", t)
+        if m:
+            return "go", f"Use him as a {m.group(1).strip()}: {m.group(2)} PPP" + (f" ({m.group(3)} Poss)" if m.group(3) else "")
+        m = re.match(r"^(?:Mostly|Used most as) an? ([^:(]+?)(?::| \()\s*(\d+)% of his possessions,? ([\d.]+) PPP", t)
+        if m:
+            return "most", f"Most of his possessions: {m.group(1).strip()}, {m.group(2)}% ({m.group(3)} PPP)"
+        m = re.match(r"^Most aggressive out of: (.+?) \((\d+), ([\d.]+) PPP\)", t)
+        if m:
+            if good(m.group(3)):
+                return "most", f"Looks to score out of the {m.group(1)}: {m.group(3)} PPP ({m.group(2)} Poss)"
+            return "coach", f"Scoring out of the {m.group(1)} isn't working for him: {m.group(3)} PPP ({m.group(2)} Poss) \u2014 let him move it on"
+        m = re.match(r"^Finishes (?:our|their) (.+?) most \(([\d.]+) PPP\)", t)
+        if m:
+            return "most", f"{m.group(1)} is his set \u2014 he finishes it most ({m.group(2)} PPP)"
+        m = re.match(r"^Tagged film: featured in (.+?) \u2014 ([\d.]+) PPP", t)
+        if m:
+            return "most", f"Featured in {m.group(1)}: {m.group(2)} PPP"
+        m = re.match(r"^Clutch: ([\d.]+) PPP on (\d+) Poss", t)
+        if m:
+            if int(m.group(2)) < int(globals().get("BRIEF_OURS_CLUTCH_MIN", 8)):
+                return "most", f"Late and close: {m.group(1)} PPP ({m.group(2)} Poss)"
+            if good(m.group(1)):
+                return "go", f"Late and close, he's a go-to: {m.group(1)} PPP ({m.group(2)} Poss)"
+            return "coach", f"Late and close he is at {m.group(1)} PPP ({m.group(2)} Poss) \u2014 look to someone else late"
+        if t.startswith("HIM: the ball on") or t.startswith("HIM: on the floor for"):
+            return None
+        m = re.match(r"^Draws a shooting foul on (\d+)% of his possessions \((\d+) of (\d+)\)", t)
+        if m:
+            return "go", f"Get him attacking: he draws a shooting foul on {m.group(1)}% of his possessions ({m.group(2)} of {m.group(3)})"
+        m = re.match(r"^Real three-point shooter: (\d+) of (\d+) \((\d+)%\), ([\d.]+) attempts a game", t)
+        if m:
+            return "go", f"Get him threes: {m.group(3)}% ({m.group(1)} of {m.group(2)}), {m.group(4)} a game"
+        m = re.match(r"^Three-point threat (.+?) \((\d+) of (\d+)\)(?: \u00b7 (\d+) of (\d+) (.+))?$", t)
+        if m:
+            s = f"Get him threes {m.group(1)}: {m.group(2)} of {m.group(3)}"
+            return "go", s + (f" (not {m.group(6)}: {m.group(4)} of {m.group(5)})" if m.group(4) else "")
+        m = re.match(r"^His threes on film: (.+?) -- (\d+) of (\d+) in all", t)
+        if m:
+            sp = [(l_.strip(), int(a_), int(b_)) for l_, a_, b_ in re.findall(r"([a-z][a-z -]*?) (\d+) of (\d+)", m.group(1))]
+            bad = max((x for x in sp if x[2] >= 4 and x[1] / x[2] <= 0.30), key=lambda x: x[2], default=None)
+            best = max((x for x in sp if x[2] >= 3 and x[1] / x[2] >= 0.40), key=lambda x: x[1], default=None)
+            if bad and int(m.group(2)) / int(m.group(3)) <= 0.33:
+                return "coach", (f"Get his threes {'off the move' if bad[0] == 'catch-and-shoot' else 'from other spots'}: "
+                                 f"{bad[1]} of {bad[2]} {bad[0]}, {m.group(2)} of {m.group(3)} in all"
+                                 + (f" ({best[0]} {best[1]} of {best[2]})" if best else ""))
+            if best:
+                return "go", f"His best threes are {best[0]}: {best[1]} of {best[2]} ({m.group(2)} of {m.group(3)} in all)"
+            return "most", f"Threes on film: {m.group(2)} of {m.group(3)}"
+        m = re.match(r"^Takes threes but misses them: (\d+) of (\d+) \((\d+)%\)", t)
+        if m:
+            return "coach", f"Fewer threes, more drives: {m.group(3)}% ({m.group(1)} of {m.group(2)})"
+        m = re.match(r"^Misses threes (.+?) \((\d+) of (\d+); (\d+) of (\d+) in all\)", t)
+        if m:
+            return "coach", f"Get his threes somewhere other than {m.group(1)}: {m.group(2)} of {m.group(3)} ({m.group(4)} of {m.group(5)} in all)"
+        if re.match(r"^Missing predominantly OPEN", t):
+            return "coach", "He is missing open catch-and-shoot threes \u2014 the looks are good; keep getting him them"
+        m = re.match(r"^Weakest spot: (.+?) \(([\d.]+) PPP\)", t)
+        if m:
+            lv = _ours_lever(m.group(1))
+            return "coach", f"Least productive {m.group(1)}: {m.group(2)} PPP" + (f" \u2014 {lv}" if lv else "")
+        m = re.match(r"^Weakest as an? (.+?) \(([\d.]+) PPP\)", t)
+        if m:
+            return "coach", f"Least productive as a {m.group(1)}: {m.group(2)} PPP \u2014 use him elsewhere"
+        m = re.match(r"^Best spot: (.+?) \(([\d.]+) PPP\)", t)
+        if m:
+            return "go", f"Get him {m.group(1)}: {m.group(2)} PPP"
+        m = re.match(r"^Drives (right|left) \((\d+) of (\d+)\)(?:, mostly (.+?) \((\d+) of (\d+) drives\))?", t)
+        if m:
+            oth = "left" if m.group(1) == "right" else "right"
+            return "coach", (f"Drives {m.group(1)} on {m.group(2)} of {m.group(3)}" + (f" (mostly {m.group(4)})" if m.group(4) else "")
+                             + f" \u2014 build his counter going {oth}")
+        m = re.match(r"^In isolation: his passes hurt more than his shots \(([\d.]+) v ([\d.]+) PPP\)", t)
+        if m:
+            return "go", f"In isolation, let him create for others: {m.group(1)} PPP passing v {m.group(2)} shooting"
+        m = re.match(r"^In isolation: he scores it himself \(([\d.]+) v ([\d.]+) PPP", t)
+        if m:
+            return "go", f"In isolation, let him score: {m.group(1)} PPP shooting v {m.group(2)} passing"
+        m = re.match(r"^Out of the post: he scores it himself \(([\d.]+) v ([\d.]+) PPP passing\)", t)
+        if m:
+            return "go", f"Post him and let him score: {m.group(1)} PPP shooting v {m.group(2)} passing"
+        m = re.match(r"^Out of the post: (.+)", t)
+        if m:
+            return "most", f"Out of the post: {m.group(1)}"
+        if re.match(r"^(Right|Left) shoulder", t):
+            return "most", "In the post: " + t[:1].lower() + t[1:]
+        m = re.match(r"^Efficient secondary action: (.+)", t)
+        if m:
+            return "go", f"A second action that works for him: {m.group(1).lower()}"
+        m = re.match(r"^(?:Screener|Ball handler \(trigger\)) on (.+?): (.+?) (\d+) of (\d+)", t)
+        if m:
+            return None if int(m.group(4)) < 3 else ("most", t)
+        if re.match(r"^(Screener in ball screens|Cuts|Spot-ups|Threes|Transition|Post-ups):", t):
+            return "most", t
+        m = re.match(r"^A big who finds him and boxes him out -- (.+)", t)
+        if m:
+            return "go", f"Send him to the offensive glass: {m.group(1)}"
+        if re.match(r"^(Solid season|Regular rotation minutes|Defense: |Defenders on the floor|Efficient season|Inefficient)", t):
+            return None
+        m = re.match(r"^Teams score most on him: (.+?) ([\d.]+) PPP \((\d+) Poss\)", t)
+        if m:
+            lv = _ours_lever(m.group(1))
+            return "coach", f"On defense: teams score {m.group(2)} PPP on him in {m.group(1).lower()} ({m.group(3)} Poss)" + (f" \u2014 {lv}" if lv else "")
+        m = re.match(r"^Foul-prone \(([\d.]+) fouls per 40", t)
+        if m:
+            return "coach", f"Watch his fouls: {m.group(1)} per 40 minutes"
+        m = re.match(r"^Active hands[ :(]+([\d.]+) steals per 40", t)
+        if m:
+            return "go", f"Put him on the ball on defense: {m.group(1)} steals per 40 minutes"
+        if re.match(r"^With him on: opponents shoot", t):
+            return None
+        m = re.match(r"^As an? (point of attack|helper|mobile big|anchor[^:]*|wing stopper[^:]*): (.+)", t, re.I)
+        if m:
+            return "coach", f"On defense ({m.group(1).lower()}): {m.group(2).replace('teams run him', 'expect teams to run him')}"
+        m = re.search(r"(\d+)% free throws(?: \((\d+) of (\d+)\))?", t)
+        if g == "late" or re.match(r"^(Below-average free-throw|Don.t foul him late|Foul him late)", t):
+            if re.match(r"^(Below-average|Foul him late)", t):
+                return "coach", ("They may foul him late" + (f": {m.group(1)}% free throws" + (f" ({m.group(2)} of {m.group(3)})" if m.group(2) else "") if m else "")
+                                 + " \u2014 keep the ball in other hands late")
+            return "go", "Good late at the line" + (f": {m.group(1)}% free throws" + (f" ({m.group(2)} of {m.group(3)})" if m.group(2) else "") if m else "")
+        return ("most" if g == "off" else "coach"), t
+
+    def _kt_html_ours(rows, extra=""):
+        if not rows:
+            return _kt_html(rows, extra=extra)
+        avg = _tb("UWW", "offense") or 0.87
+        seen, groups, subs = set(), {"go": [], "most": [], "coach": []}, {}
+        for c in rows:
+            try:
+                r_ = _ours_line(c, avg)
+            except Exception:
+                r_ = None
+            if not r_:
+                continue
+            grp, s = r_
+            k = (grp, _kt_topic(c["key"]))
+            if k in seen and k[1] != "Other":
+                continue
+            # the same subject said twice ("Least productive as a handoff player" / "Least productive: hand off")
+            _hd_ = s.split(":")[0].lower()
+            if _hd_.strip() == "least productive":                 # "Least productive: hand off, 0.67 PPP ..."
+                _hd_ = s.split(":", 1)[1].split(",")[0].lower()
+            _sub = re.sub(r"[^a-z]", "", re.sub(r"^(least productive( as an?)?|use him as an?|get him|put him in)\s*:?\s*", "", _hd_.strip()))
+            _sub = re.sub(r"(player|shooter|scorer|handler)$", "", _sub)
+            if _sub and any(_sub in o_ or o_ in _sub for o_ in subs.get(grp, [])):
+                continue
+            subs.setdefault(grp, []).append(_sub)
+            seen.add(k)
+            groups[grp].append(s)
+        cap = {"go": int(globals().get("BRIEF_OURS_GO", 4)), "most": int(globals().get("BRIEF_OURS_MOST", 2)),
+               "coach": int(globals().get("BRIEF_OURS_COACH", 3))}
+        lab = {"go": "Go to", "most": "What he does most", "coach": "Coach it"}
+        shown = "".join((f'<li class="ko-h">{lab[gk]}</li>' + "".join(f'<li class="ko-{gk}">{_sb_esc(x)}</li>' for x in groups[gk][:cap[gk]]))
+                        for gk in ("go", "most", "coach") if groups[gk])
+        rest = [(gk, x) for gk in ("go", "most", "coach") for x in groups[gk][cap[gk]:]]
+        more = (f'<details class="kt-more"><summary>{len(rest) + (1 if extra else 0)} more</summary>'
+                + (f'<div class="kt-sim">{extra}</div>' if extra else "")
+                + "<ul>" + "".join(f'<li class="ko-{gk}"><span class="kt-k">{lab[gk]}</span>{_sb_esc(x)}</li>' for gk, x in rest)
+                + "</ul></details>") if (rest or extra) else ""
+        return '<div class="ktend ktours"><span class="kt-h">How to use him</span><ul>' + shown + "</ul>" + more + "</div>"
 
     _RP_CACHE = {}
 
@@ -6553,7 +7043,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             add(f'<tr class="pc-rd"><td>{_hid}'
                 + "".join(f'<div class="rd-lead">{_sb_esc(x)}</div>' for x in r.get("lead") or [] if not x.startswith("Transfer from"))
                 + _cf_html(r.get("cfflags"))
-                + _kt_html(r.get("ktend"), foul_shown=("pc-foul yes" in _foul or "pc-foul no" in _foul), extra=r.get("similar") or "")
+                + (_kt_html_ours(r.get("ktend"), extra=r.get("similar") or "") if side == "UWW" else   # (12/17) our cards: how to use him
+                   _kt_html(r.get("ktend"), foul_shown=("pc-foul yes" in _foul or "pc-foul no" in _foul), extra=r.get("similar") or ""))
                 + ("" if _KT_ALL_IN else (f'<div class="rd2"><div class="rd-o"><span class="rd-h">Offense</span>'
                 + (f'<div class="rd-role">{r["role_off"]}</div>' if r.get("role_off") else "") + f'{_li(r.get("off"))}'
                 + ('<div class="rd-tend"><span class="rd-sub">In the clutch (last 5 min, margin &le; 8)</span><ul>'
@@ -6644,7 +7135,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             else:
                 add('<p class="mini">No box-score line.</p>')
             add(_shot_line(name, side))
-            add(_kt_html(r.get("ktend")))
+            add(_kt_html_ours(r.get("ktend")) if side == "UWW" else _kt_html(r.get("ktend")))
             if r["items"]:
                 add('<div class="p-reads">' + ("<ul class=\"tbl-bul\">" + "".join(
                     f"<li>{_sb_esc(x)}</li>" for x in r["items"][:3]) + "</ul>") + "</div>")
@@ -8517,6 +9008,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _mpg_k = 0.0
                 if not (_mpg_k >= float(globals().get("BRIEF_KT_KTV_MIN_MPG", 15))):
                     continue
+                # (12/17) and he is in their current rotation (_sb_rotation) -- "Rodrigue is not a three-point threat" was a key
+                # for a player who started two games in November and has not played since
+                _rot_k = _sb_rotation(short)
+                if _rot_k is not None and _xkey(_pn) not in _rot_k:
+                    continue
                 _w_k, _m_k, _sh_k = _kt_share(_rr["p"] if _rr.get("p") is not None else {})
                 _main_k = _w_k >= float(globals().get("BRIEF_KT_MAIN_W", 0.75))
                 _low_k = 0
@@ -8537,6 +9033,32 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     if _low_k == -1:
                         _low_k = 1
                     _sur = uww_surname(str(_pn)) if str(_pn).split() else str(_pn)
+                    # CONFIRMED CHANGE (requested 12/17: "build all of these" -- "Florescu: mostly a post-up player" was a Personnel
+                    # key while "Take away Florescu inside: post-ups and cuts" is the Defense key on the same thing). A tendency
+                    # that a team key already names him on (his surname in its headline, the same subject: post / cut / drive /
+                    # rim / roll / three) is not a second key: the team key takes this tendency's score when it is higher.
+                    try:
+                        _tw = {"post": r"post", "cut": r"\bcut", "driv": r"driv|inside", "rim": r"rim|inside", "roll": r"\broll",
+                               "three": r"three"}
+                        _tk = [rx_ for w_, rx_ in _tw.items() if w_ in str(_b["head"]).lower()]
+                        _cov = ktv[ktv["headline"].astype(str).str.contains(r"\b" + re.escape(_sur) + r"\b", regex=True, na=False)
+                                   & ktv["category"].astype(str).isin(["Defense", "Offense"])
+                                   & ktv["headline"].astype(str).str.contains("|".join(_tk) if _tk else r"^$", case=False, regex=True, na=False)
+                                   & (ktv["brief_eligible"].astype(str).str.lower() != "false")] if _tk and not ktv.empty else pd.DataFrame()
+                        if len(_cov):
+                            _ix_ = _cov.index[0]
+                            _ev0 = next((float(mm_.group(1)) for l_, _ in _b["parts"]
+                                         for mm_ in [re.match(r"Size of the edge: ([\d.]+) of 1", str(l_))] if mm_), 0.5)
+                            _sc_ = round(min(100.0, float(KTV_BRIEF_RULES["source_points"].get("Player Tendencies", 20))
+                                             + 40 * _ev0 * _w_k + 15 * _dv + (15 if _b.get("todo") else 8)), 1)
+                            if _sc_ > float(pd.to_numeric(ktv.at[_ix_, "priority_score"], errors="coerce") or 0):
+                                ktv.at[_ix_, "priority_score"] = _sc_
+                            ktv.at[_ix_, "evidence"] = (str(ktv.at[_ix_, "evidence"] or "").rstrip()
+                                                        + f"\nAlso his roster card's key tendency: {_b['head']} (score {_sc_:.0f})").strip()
+                            _low_k = 0 if _low_k == -1 else _low_k
+                            continue
+                    except Exception as _cve:
+                        print(f"  (player key coverage check for {_pn}: {type(_cve).__name__}: {_cve})", flush=True)
                     _hl = f"{_sur}: {_b['head']}" + (f" (also: {_b['also']})" if _b.get("also") else "")
                     _why = _b["text"].rstrip(".") + "." + "".join(" " + o["text"].rstrip(".") + "." for o in _e["others"][:2])
                     _KT_KTV[_hl] = _e
@@ -11286,14 +11808,43 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                  (_sb_esc(_nocount(_bsc)) if screen_line and _bsc else "")
                                  + ("<br>Full tables below." if screen_line else "")))
         # 4. points allowed, from their own defensive possessions (possession_side Defense in their files)
+        # CONFIRMED CHANGE (requested 12/17: "Points allowed: when Film Tagging covers only a game or two, use the same season
+        # numbers the keys use"). The card said 0.94 PPP and 13% turnovers off one tagged game (Linfield) while the keys said
+        # "their 0.99 average" and "Caltech allow 14.3". One number per thing: PPP is the keys' own pool -- every clip on file
+        # this season with them on defense, whichever file it came from (83 _ktv_mk_sides) -- and the turnover and free-throw
+        # rates are the four-factor numbers from every game's box score (83 ktv_four_factors: what their opponents did).
         try:
             _spc = globals().get("season_play_calls")
-            _pc_s = _spc(_pcc_all) if callable(_spc) else _pcc_all           # this season only, like the offense tables
-            _dp = _pc_s[(_pc_s["side"].astype(str) == "Opponent") & (_pc_s["possession_side"].astype(str) == "Defense")]
+            _pall = _sb_d("uww_play_calls")
+            # (12/17) + their possessions in games only Synergy has -- the keys' pool (83 _ktv_pool_plus)
+            _pxx = uww_synergy_extra(_pall, _sb_d("uww_opp_synergy_possessions"), _sb_d("uww_opponent_prior_games_box_score"), short)
+            if len(_pxx):
+                _pall = pd.concat([_pall, _pxx], ignore_index=True)
+            _pall = _spc(_pall) if callable(_spc) else _pall
+            if "exhibition" in _pall.columns:
+                _pall = _pall[~_pall["exhibition"].astype(str).str.lower().isin(["true", "1"])]
+            _dp = _pall[_pall["defense_team"].astype(str).map(_norm).str.contains(_norm(short), regex=False)]
+            if "skipped" in _dp.columns and _skip_drops():
+                _dp = _dp[_dp["skipped"].astype(str).str.lower() != "true"]
+            if "call_names_other_team" in _dp.columns:
+                _dp = _dp[_dp["call_names_other_team"].isna()]
             _dp = _dp[uww_is_possession(_dp)]                 # (12/6) the shared possession rule
             _dp = _dp.assign(_pt=pd.to_numeric(_dp["points"], errors="coerce")).dropna(subset=["_pt"])
         except Exception:
             _dp = pd.DataFrame()
+        _dbx = None
+        try:
+            _bx = _sb_d("uww_opponent_prior_games_box_score")
+            if not _bx.empty and {"team", "opponent", "game_date", "FGA", "TO", "FTA", "OREB"} <= set(_bx.columns):
+                _me = _bx[_bx["team"].astype(str) == str(short)]
+                _gm = set(zip(_me["game_date"].astype(str), _me["opponent"].astype(str)))
+                _th = _bx[[(d_, t_) in _gm for d_, t_ in zip(_bx["game_date"].astype(str), _bx["team"].astype(str))]]
+                _sm = {c_: float(pd.to_numeric(_th[c_], errors="coerce").fillna(0).sum()) for c_ in ("FGA", "TO", "FTA", "OREB")}
+                _ps = _sm["FGA"] - _sm["OREB"] + _sm["TO"] + 0.475 * _sm["FTA"]
+                if _gm and _ps > 0 and _sm["FGA"] > 0:
+                    _dbx = {"tov": 100 * _sm["TO"] / _ps, "ftr": 100 * _sm["FTA"] / _sm["FGA"], "games": len(_gm)}
+        except Exception:
+            _dbx = None
         if len(_dp) >= 10:
             _ppp = _dp["_pt"].mean()
             # CONFIRMED BUG (fixed 12/15, the Cal Lutheran brief: "Best against: nan 0.83 PPP"). A possession with no
@@ -11308,14 +11859,16 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if len(_by) >= 2:
                 _lines.append(f'<b>Best against:</b> {_sb_esc(_by.index[0])} {_by.iloc[0]["mean"]:.2f} PPP')
                 _lines.append(f'<b>Worst against:</b> {_sb_esc(_by.index[-1])} {_by.iloc[-1]["mean"]:.2f} PPP')
-            _cards.append(_dcard("Points allowed", f"{_ppp:.2f} PPP", f"{_tov:.0f}% of trips end in a turnover",
-                                 f"{_fl:.0f}% end in a foul", "<br>".join(_lines)))
+            if _dbx:
+                _cards.append(_dcard("Points allowed", f"{_ppp:.2f} PPP", f"{_dbx['tov']:.1f}% of trips end in a turnover",
+                                     f"teams take {_dbx['ftr']:.0f} free throws per 100 shots", "<br>".join(_lines)))
+            else:
+                _cards.append(_dcard("Points allowed", f"{_ppp:.2f} PPP", f"{_tov:.0f}% of trips end in a turnover",
+                                     f"{_fl:.0f}% end in a foul", "<br>".join(_lines)))
         # 5. who closes things down: steals + blocks a game, from the box scores
-        _dr = _sb_d("uww_defensive_roles")
-        if not _dr.empty and {"team", "player", "steals_blocks_per_game", "games"} <= set(_dr.columns):
-            _dr = _dr[(_dr["team"].astype(str) == str(short)) & (_dr["player"].astype(str) != str(short))].copy()
-            _dr["_sb"] = pd.to_numeric(_dr["steals_blocks_per_game"], errors="coerce")
-            _dr = _dr[pd.to_numeric(_dr["games"], errors="coerce") >= 2].sort_values("_sb", ascending=False)
+        # (12/17) current rotation only, steals + blocks a game from the box scores (_sb_closers)
+        _dr = _sb_closers(short)
+        if True:
             if not _dr.empty and _dr.iloc[0]["_sb"] > 0:
                 _t = _dr.iloc[0]
                 _rest = "<br>".join(f'<b>{_sb_esc(uww_surname(r["player"]))}</b> {r["_sb"]:.1f} \u00b7 {_sb_esc(str(r.get("defensive_role") or ""))}'
@@ -13115,6 +13668,12 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 # CONFIRMED CHANGE (12/1): "RAM SCREEN 2.00 PPP (2 Poss)" headlined "What we're good at". A set, action or
                 # clock needs BRIEF_GOOD_AT_MIN_USES (5) uses to be called best or weakest.
                 d = d[d["_p"].notna() & (d["_u"] >= int(globals().get("BRIEF_GOOD_AT_MIN_USES", 5)))] if not d.empty else d
+                # CONFIRMED BUG (fixed 12/17, the Caltech brief: "What they're good at: Swing 0.78" and "What they struggle with:
+                # Swing 0.78" -- one set, below their 0.84 average, on both cards). "Good at" needs 0.05+ PPP above their average
+                # and "struggle with" 0.05+ below it, the rule the defense families already follow; a set on neither side of the
+                # average is on neither card.
+                if not d.empty and _team is not None:
+                    d = d[d["_p"] >= _team + 0.05] if hi else d[d["_p"] <= _team - 0.05]
                 return d.sort_values("_p", ascending=not hi) if not d.empty else d
             _pl = calls[~calls["name"].astype(str).str.contains(r"(?i)blob|slob", regex=True, na=False)] if not calls.empty else calls
             _bs, _ws = _ranked(_pl, True), _ranked(_pl, False)
@@ -13123,7 +13682,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _sc_short = lambda n: ("early clock" if "early" in str(n).lower() else
                                    "late clock" if "late" in str(n).lower() else "organized offense")  # noqa: E731
             _row = lambda r: f"{_sb_clean(r['name'])} {r['_p']:.2f} PPP ({int(r['_u'])} Poss)"  # noqa: E731
-            if len(_fr) or len(_bs) or len(_ba):
+            if len(_fr_hi) or len(_bs) or len(_ba):
                 _good_sub = f"Best against {_fr_hi[-1][0]}: {_fr_hi[-1][1]:.2f} PPP" if _fr_hi else ""
                 _good_note = _cap1(_dot(
                     ("Best set: " + _row(_bs.iloc[0])) if len(_bs) else "",
@@ -13131,8 +13690,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     ("best clock: " + _sc_short(_bc.iloc[0]["name"]) + f" {_bc.iloc[0]['_p']:.2f}") if len(_bc) else "")) 
                 _good_note = (_good_note + ".") if _good_note else ""
                 cards.append(_card((_us + "\u2019re good at").capitalize() if False else "What " + _us + "\u2019re good at",
-                                   _sb_clean(_bs.iloc[0]["name"]) if len(_bs) else (_fr_hi[-1][0] if _fr_hi else "--"),
-                                   f"{_bs.iloc[0]['_p']:.2f} PPP ({int(_bs.iloc[0]['_u'])} Poss)" if len(_bs) else "",
+                                   _sb_clean(_bs.iloc[0]["name"]) if len(_bs) else (_sb_clean(_ba.iloc[0]["name"]) if len(_ba) else
+                                                                                   (_fr_hi[-1][0] if _fr_hi else "--")),
+                                   f"{_bs.iloc[0]['_p']:.2f} PPP ({int(_bs.iloc[0]['_u'])} Poss)" if len(_bs) else
+                                   (f"{_ba.iloc[0]['_p']:.2f} PPP ({int(_ba.iloc[0]['_u'])} Poss)" if len(_ba) else ""),
                                    _good_sub, _good_note))
                 _w_name = (f"Press" if False else (_fr_lo[0][0] if _fr_lo else (_sb_clean(_ws.iloc[0]["name"]) if len(_ws) else "--")))
                 # CONFIRMED BUG (fixed 12/1): this said "Hurt most against <the BEST family>" (_fr[-1]), so "Zone 1.38" was both
@@ -13143,7 +13704,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     ("weakest action: " + _row(_wa.iloc[0])) if len(_wa) and (not len(_ba) or _wa.iloc[0]["name"] != _ba.iloc[0]["name"]) else "",
                     ("weakest clock: " + _sc_short(_wc.iloc[0]["name"]) + f" {_wc.iloc[0]['_p']:.2f}") if len(_wc) and len(_bc) and _wc.iloc[0]["name"] != _bc.iloc[0]["name"] else ""))
                 _st_note = (_st_note + ".") if _st_note else ""
-                cards.append(_card("What " + _us + " struggle with", _w_name,
+                if _fr_lo or len(_ws) or len(_wa) or len(_wc):     # (12/17) nothing below their average: no card
+                  cards.append(_card("What " + _us + " struggle with", _w_name,
                                    (f"{_fr_lo[0][1]:.2f} PPP against {_fr_lo[0][0]}" if _fr_lo else
                                     (f"{_ws.iloc[0]['_p']:.2f} PPP ({int(_ws.iloc[0]['_u'])} Poss)" if len(_ws) else "")),
                                    _st_sub, _st_note))
@@ -13214,11 +13776,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             fb = pd.DataFrame({"pt": xb["description"].map(_P), "pts": xb["description"].map(_pts),
                                "who": xb["description"].map(_WHO)}) if len(xb) else pd.DataFrame(columns=["pt", "pts", "who"])
             f = pd.concat([fa, fb], ignore_index=True)
+            # (12/17, requested: one average per team) the average is every possession -- "No Play Type" ones are mostly
+            # turnovers -- the keys' 0.76, not 0.81 over the play-typed ones alone; the list below still leaves them out
+            _fall = f[~f["pt"].astype(str).str.contains(r"(?i)non possession", na=False) & f["pts"].notna()]
             f = f[f["pt"].astype(str).str.strip().ne("") & ~f["pt"].astype(str).str.contains(r"(?i)non possession|no play type|^nan$")
                   & f["pts"].notna()]
             if len(f) < 40:
                 return "", ""
-            ppp0 = float(f["pts"].mean())
+            ppp0 = float(_fall["pts"].mean()) if len(_fall) else float(f["pts"].mean())
             g = f.groupby("pt").agg(n=("pts", "size"), p=("pts", "mean")).sort_values("n", ascending=False)
             od = pd.DataFrame({"pt": ours_d["synergy_string"].map(_P), "pts": pd.to_numeric(ours_d["points"], errors="coerce")}).dropna() \
                 if len(ours_d) else pd.DataFrame(columns=["pt", "pts"])
@@ -13985,9 +14550,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         except Exception:
             _cur = set()
         if not _dr.empty and {"team", "player", "steals_blocks_per_game", "games"} <= set(_dr.columns) and _cur:
-            _dr = _dr[(_dr["team"].astype(str).str.contains("Whitewater", case=False)) & _dr["player"].astype(str).isin(_cur)].copy()
-            _dr["_sb"] = pd.to_numeric(_dr["steals_blocks_per_game"], errors="coerce")
-            _dr = _dr[pd.to_numeric(_dr["games"], errors="coerce") >= 2].sort_values("_sb", ascending=False)
+            _dr = _sb_closers("Whitewater", ours=True)                  # (12/17) current rotation, the box scores' per-game rate
+            _dr = _dr[_dr["player"].astype(str).isin(_cur)] if not _dr.empty else _dr
             if not _dr.empty and _dr.iloc[0]["_sb"] > 0:
                 _t = _dr.iloc[0]
                 _rest = "<br>".join(f'<b>{_sb_esc(uww_surname(r["player"]))}</b> {r["_sb"]:.1f} \u00b7 {_sb_esc(str(r.get("defensive_role") or ""))}'
@@ -14711,6 +15275,31 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             # a headline emitted by _sb_sechead rides with the header, and the rest goes behind one expander
             _line = _body[0] if _body and str(_body[0]).lstrip().startswith('<div class="sechead"') else None
             _head, _how3 = _lv_fn(_head)
+            # CONFIRMED CHANGE (requested 12/17: "put the CalTech Defense cards behind a collapsible section"). The opponent's
+            # DEFENSE section keeps its header on the page; its cards and every table under them sit behind one closed
+            # "Show the Defense Details" bar, like Team Comparison and the lineups. BRIEF_OPP_DEFENSE_FOLD = False brings the
+            # open cards back. Our own defense section is unchanged.
+            # CONFIRMED CHANGE (requested 12/17: "Do exactly the same thing with their offense"): their OFFENSE section folds the
+            # same way ("Show the Offense Details", BRIEF_OPP_OFFENSE_FOLD). The line for the tagging coach stays on the page --
+            # it asks for work, so it is not hidden behind a bar.
+            _fold = (("DEFENSE", "BRIEF_OPP_DEFENSE_FOLD") if re.search(r"\bDEFENSE\b", _title) else
+                     ("OFFENSE", "BRIEF_OPP_OFFENSE_FOLD") if re.search(r"\bOFFENSE\b", _title) else (None, None))
+            if (_line is not None and not _LV and _fold[0] and bool(globals().get(_fold[1], True))
+                    and "WHITEWATER" not in _title):
+                _real = [c for c in _body[1:] if re.sub(r'<div class="pb"></div>|\s', "", str(c))]
+                _tagc = re.findall(r'<p class="mini"><b>For the tagging coach:</b>.*?</p>', str(_line), flags=re.S)
+                _ln = str(_line)
+                for _tc in _tagc:
+                    _ln = _ln.replace(_tc, "")
+                out.append(_head)
+                if _tagc:
+                    out.append('<div class="sechead">' + "".join(_tagc) + "</div>")
+                out.append('<details class="rosdet tcdet"><summary><span class="rd-open">Show the '
+                           + _fold[0].title() + ' Details</span></summary>'
+                           + _ln + "\n".join(str(c) for c in _real) + (_how3 or "") + "</details>")
+                out.extend(c for c in _body[1:] if c not in _real)
+                i = j
+                continue
             if _line is not None:
                 _line, _moved = _lv_split(_title, _line)
                 if _moved or _how3:

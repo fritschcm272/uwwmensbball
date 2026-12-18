@@ -15,7 +15,9 @@
 #                      the glass"; a struck-through name left in the no-seniors copy
 #     numbers          a percentage over 100 or under 0; "0 of 0"
 #     links / photos   an empty or "None" link, an image with no source
-# It CHANGES NOTHING in the brief. Problems print with "!!" (so the job's "done 87_..." line shows them) and everything
+#     consistency      (12/17) the contradictions a coach finds by reading the brief as a whole -- see _BC_RULES below
+# It changes nothing in the brief EXCEPT the clear-cut automatic fixes (12/17, BRIEF_AUTOFIX; see brief_autofix), each of
+# which is listed in the log and the CSV. Problems print with "!!" (so the job's "done 87_..." line shows them) and everything
 # goes to uww_brief_check.csv (opponent, file, severity, check, detail). severity "problem" = look at it before the brief
 # goes out; "note" = worth knowing.
 import html as _bc_html
@@ -236,6 +238,300 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
     return out
 
 
+# =====================================================================================================================
+# CONSISTENCY RULES -- CONFIRMED CHANGE (requested 12/17: "Yes, let's build that out and document that it should continue to
+# add new things to flag in the future"). Every brief review so far has found the same KINDS of problem: one thing named as
+# both a strength and a weakness, a key and a player card telling the coaches opposite things, two averages for one team, a
+# key about a player who is not playing, a headline whose instruction contradicts its own numbers, a roster page read only
+# in part. Each rule below reads the finished brief and reports one kind. They change nothing; a "problem" prints with !!.
+#
+# KEEP ADDING TO THIS LIST. When a brief review (Corey's or ours) finds something wrong that a rule could have caught, write
+# the rule here as well as fixing the cause: a function (body, text, short, data_dir) -> [(severity, check, detail)], added
+# to _BC_RULES with the date and the example that prompted it. The goal is that each run's log lists its own problems, so
+# nothing has to be found by reading the brief.
+# =====================================================================================================================
+def _bc_blocks(body):
+    """{'keys': the Keys to Victory cards, 'cards': [every <div class="lc"> card as (title, name, text)],
+    'players': [(name, text of his roster card)]} -- the pieces the rules read."""
+    _kc = re.search(r'<div class="lcards ktv-cards">(.*?)(?:<details class="rosdet"><summary><span class="rd-open">All |$)',
+                    body, flags=re.S)
+    cards = []
+    for m in re.finditer(r'<div class="lc"><div class="lc-t">(.*?)</div><div class="lc-n"[^>]*>(.*?)</div>(.*?)(?=<div class="lc">|</div></div>\s*(?:</div>|<details|<div class="sechead"|$))',
+                         body, flags=re.S):
+        cards.append((_bc_text(m.group(1)), _bc_text(m.group(2)), _bc_text(m.group(3))))
+    pl = []
+    _pm = list(re.finditer(r'<div class="pc-nm">(.*?)</div>', body, flags=re.S))
+    for i, m in enumerate(_pm):
+        end = _pm[i + 1].start() if i + 1 < len(_pm) else min(len(body), m.end() + 60000)
+        pl.append((_bc_text(m.group(1)).rstrip("*").strip(), _bc_text(body[m.end():end])))
+    return {"keys": _bc_text(_kc.group(1)) if _kc else "", "cards": cards, "players": pl}
+
+
+def _bcr_same_both_sides(body, text, short, data_dir, B):
+    """(12/17, the Caltech brief: "What they're good at: Swing 0.78" and "What they struggle with: Swing 0.78")."""
+    out = []
+    good = {(t.lower().split(" good at")[0], n) for t, n, _x in B["cards"] if "good at" in t.lower() and n not in ("", "--")}
+    bad = {(t.lower().split(" struggle")[0], n) for t, n, _x in B["cards"] if "struggle" in t.lower() and n not in ("", "--")}
+    for w, n in good & bad:
+        out.append(("problem", "consistency", f'"{n}" is both what {w.replace("what ", "")} are good at and what they struggle with'))
+    return out
+
+
+# opposite instructions: (rx A, rx B, what it means) -- A on a key, B on 2+ player cards (or both on one card)
+_BC_OPPOSITES = (
+    (r"\bcontest every three\b|every closeout is a real one|close out hard on every", r"live with his threes",
+     "the keys say close out on every three; player cards say live with his threes"),
+    (r"live with their threes", r"don't leave him on the catch|close out hard",
+     "the keys say live with their threes; a player card says don't leave him"),
+    (r"\bfront (?:him|the post)\b", r"play behind him",
+     "fronting and playing behind the same post player"),
+)
+
+
+def _bcr_key_vs_cards(body, text, short, data_dir, B):
+    """(12/17, the Caltech brief: "Contest every three -- every closeout is a real one" above Williamson, Geffen and Balami cards
+    saying "live with his threes")."""
+    out = []
+    for a_, b_, what in _BC_OPPOSITES:
+        if re.search(a_, B["keys"], re.I):
+            who = [n for n, t in B["players"] if re.search(b_, t, re.I)]
+            if len(who) >= 2:
+                out.append(("problem", "consistency", f"{what}: {', '.join(who[:5])}"))
+    for n, t in B["players"]:
+        for a_, b_, what in _BC_OPPOSITES:
+            if re.search(a_.replace("their", "his"), t, re.I) and re.search(b_, t, re.I) and a_ != b_:
+                out.append(("problem", "consistency", f"{n}'s card says both -- {what}"))
+    return out
+
+
+# a headline whose instruction contradicts its own finding: (rx, what) -- matched inside one line of text
+_BC_SELF_CONTRA = (
+    (r"(?:Misses threes|Cold from three|not a three-point threat|misses them)[^.]{0,120}?(?:—|--)\s*(?:don't leave him|close out hard|"
+     r"chase him off screens|run him off the line)", "says he misses his threes, then says not to leave him"),
+    (r"(?:Real three-point shooter|is a three-point threat|very good with)[^.]{0,120}?(?:—|--)\s*live with his threes",
+     "says he makes his threes, then says live with them"),
+)
+
+
+def _bcr_self_contra(body, text, short, data_dir, B):
+    """(12/17, Fancher: "Misses threes on the catch (5 of 18) -- don't leave him on the catch")."""
+    out = []
+    for rx, what in _BC_SELF_CONTRA:
+        for n, t in B["players"]:
+            m = re.search(rx, t, re.I)
+            if m:
+                out.append(("problem", "consistency", f"{n}: the line {what}: {m.group(0)[:140]}"))
+    return out
+
+
+def _bcr_one_average(body, text, short, data_dir, B):
+    """(12/17, the Caltech brief: their offense printed as 0.74, 0.76, 0.77 and 0.81 and their defense as 0.89 and 0.99). Every
+    "above / below their X average" is grouped by whose team, which end (an allow / give up / hold verb in the same clause = the
+    defense) and the base (half-court, on shots, everything); one group with two values is a problem."""
+    out, seen = [], {}
+    # (12/17) read line by line -- a card, a list item, a table cell or a paragraph is one line -- so the verb that decides the
+    # end of the floor is looked for only in the same sentence, not across the cards before it
+    _ln = re.sub(r"(?i)</(div|li|p|td|th|summary|h\d)>|<br\s*/?>", "\n", body)
+    _ln = re.sub(r"<[^>]+>", " ", _ln)
+    text = "\n".join(re.sub(r"\s+", " ", _bc_html.unescape(x)).strip() for x in _ln.split("\n"))
+    rx = re.compile(r"(?:(above|below|the same as|right at)\s+(their|our)\s+(\d\.\d\d)(\s+half-court)?(?:\s+average)?(\s+on shots)?"
+                    r"|(above|below|right at)\s+(their|our)\s+average\s+\((\d\.\d\d)\))")
+    for sent in re.split(r"(?<=[.!?])\s+|\n", text):
+        for clause in re.split(r",\s+and\s+|;\s+", sent):
+            for m in rx.finditer(clause):
+                who = m.group(2) or m.group(7)
+                v = float(m.group(3) or m.group(8))
+                pre = clause[:m.start()]
+                if who == "their":
+                    end = "defense" if re.search(r"\b(give up|gives up|hold|holds|allow|allows)\b", pre, re.I) else "offense"
+                else:
+                    end = "defense" if re.search(r"\bwe (give up|allow|hold)\b", pre, re.I) else "offense"
+                base = "half-court" if m.group(4) else ("shots" if m.group(5) else "all")
+                seen.setdefault((who, end, base), set()).add(v)
+    for (who, end, base), vals in seen.items():
+        if len(vals) > 1:
+            # two pools a hundredth apart is a note (rounding, a few clips either way); more than that is a problem
+            out.append(("problem" if max(vals) - min(vals) > 0.02 else "note", "consistency", f"{'our' if who == 'our' else 'their'} {end} average ({base}) is printed as "
+                        + ", ".join(f"{v:.2f}" for v in sorted(vals)) + " -- one pool, one number"))
+    return out
+
+
+def _bc_rotation(short, data_dir):
+    """Players of the upcoming opponent who played this season but are NOT in their current rotation (fewer than
+    READ_MIN_GAMES games, or not in any of the last BRIEF_ROTATION_LAST games) -- the brief's own rule (87 _sb_rotation)."""
+    try:
+        b = pd.read_csv(os.path.join(data_dir, "uww_opponent_prior_games_box_score.csv"))
+        b = b[b["team"].astype(str) == str(short)]
+        if "MIN" in b.columns:
+            mn = pd.to_numeric(b["MIN"], errors="coerce")
+            b = b[mn.isna() | (mn > 0)]
+        last = sorted(b["game_date"].astype(str).unique())[-int(globals().get("BRIEF_ROTATION_LAST", 3)):]
+        gp = b.groupby("player")["game_date"].nunique()
+        rec = set(b[b["game_date"].astype(str).isin(last)]["player"])
+        return {p for p, g in gp.items() if g < int(globals().get("READ_MIN_GAMES", 3) or 3) or p not in rec}
+    except Exception:
+        return set()
+
+
+def _bcr_rotation(body, text, short, data_dir, B):
+    """(12/17, the Caltech brief: "Who closes it down: Ryan Rodrigue" and "Rodrigue is not a three-point threat" -- he started
+    two games in November and has not played since)."""
+    out = []
+    for p in sorted(_bc_rotation(short, data_dir)):
+        sur = str(p).split()[-1]
+        if len(sur) >= 3 and re.search(r"\b" + re.escape(sur) + r"\b", B["keys"]):
+            out.append(("problem", "consistency", f"{p} is on the Keys to Victory but is not in their current rotation"))
+        for t, n, _x in B["cards"]:
+            if n == p or (len(sur) >= 3 and re.search(r"\b" + re.escape(sur) + r"\b", n)):
+                out.append(("problem", "consistency", f'{p} heads the "{t}" card but is not in their current rotation'))
+    return out
+
+
+_BC_SUBJECTS = (("post", r"post-?up|\bpost\b"), ("cuts", r"\bcuts?\b"), ("drives", r"\bdriv"), ("threes", r"\bthrees?\b"),
+                ("ball screens", r"ball screen"), ("transition", r"transition"), ("the glass", r"rebound|\bglass\b|box out"))
+
+
+def _bcr_same_subject_twice(body, text, short, data_dir, B):
+    """(12/17, the Caltech brief: "Florescu: mostly a post-up player" on the Personnel card and "Take away Florescu's post-ups" /
+    "Don't allow Caltech to drive, Florescu most of all" in the keys) -- one man, one subject, two keys."""
+    out = []
+    heads = [_bc_text(h) for h in re.findall(r'<div class="lc-n"[^>]*>(?:<a [^>]*>)?(.*?)(?:</a>)?</div>',
+                                             (re.search(r'<div class="lcards ktv-cards">(.*?)(?:<details class="rosdet"><summary><span class="rd-open">All |$)',
+                                                        body, flags=re.S) or [None, ""])[1], flags=re.S)]
+    heads += [_bc_text(h) for h in re.findall(r'class="ktv-more"[^>]*>(?:<a [^>]*>)?(.*?)(?:</a>)?<', body)]
+    names = {str(n).split()[-1] for n, _t in B["players"] if str(n).split()}
+    hits = {}
+    for h in dict.fromkeys(heads):
+        for nm in names:
+            if len(nm) >= 3 and re.search(r"\b" + re.escape(nm) + r"\b", h):
+                for subj, rx in _BC_SUBJECTS:
+                    if re.search(rx, h, re.I):
+                        hits.setdefault((nm, subj), []).append(h)
+    for (nm, subj), hs in hits.items():
+        if len(hs) > 1:
+            out.append(("problem", "consistency", f"{nm} and {subj} are on {len(hs)} keys: " + " | ".join(x[:70] for x in hs)))
+    return out
+
+
+def _bcr_roster_page(body, text, short, data_dir, B):
+    """(12/17, the Caltech brief: Williamson, Geffen and Balami showed "No roster-page details on file" -- section 21 read a
+    position of 1-4 letters and skipped every "GUARD/WING"). Two or more player cards with no roster-page line means the
+    roster page was read only in part."""
+    miss = [n for n, t in B["players"] if "No roster-page details on file" in t[:400]]
+    if len(miss) >= 2:
+        return [("problem", "consistency", f"{len(miss)} player cards have no roster-page details ({', '.join(miss[:6])}) -- "
+                 "the roster page was read only in part: check its saved HTML in inputs against 21's _ROSTER_LINE_RE")]
+    return []
+
+
+# name, function, when added and why -- ADD NEW RULES HERE (see the note above)
+_BC_RULES = (
+    ("same thing on both sides", _bcr_same_both_sides),          # 12/17 Swing on good-at and struggle-with
+    ("key v player card", _bcr_key_vs_cards),                    # 12/17 contest every three v live with his threes
+    ("headline v its instruction", _bcr_self_contra),           # 12/17 Fancher misses threes -- don't leave him
+    ("one average per team", _bcr_one_average),                 # 12/17 0.74 / 0.76 / 0.77 / 0.81; 0.89 / 0.99
+    ("current rotation", _bcr_rotation),                          # 12/17 Rodrigue
+    ("one man, one subject", _bcr_same_subject_twice),          # 12/17 Florescu's post-ups on two keys
+    ("roster page read in full", _bcr_roster_page),               # 12/17 GUARD/WING
+)
+
+
+# =====================================================================================================================
+# AUTOMATIC FIXES -- CONFIRMED CHANGE (requested 12/17: "So will the next scouting brief just list the inconsistency, or fix it
+# during the parser_brief run?" -> "Yes, set that up"). Only the clear-cut cases, where one side ALWAYS gives way, are fixed in
+# the finished brief (both copies), before the rules above run; each fix is listed in the log as "fixed:" and in
+# uww_brief_check.csv (severity "fixed"), so nothing changes silently. Anything that needs judgment -- a key against player
+# cards, two averages, one man on two keys, the roster page -- is only flagged. BRIEF_AUTOFIX = False turns the fixes off.
+#   same thing on both sides   the "struggle with" card goes (a weakness can't be the strength the card beside it names)
+#   current rotation           a key on the Keys to Victory cards that names a player outside their current rotation goes
+#   headline v its instruction the instruction follows the numbers: "Misses threes ... -- don't leave him" becomes
+#                              "-- live with his threes ..."; "Real three-point shooter -- live with his threes" -> close out
+# ADD NEW FIXES HERE only when one side is always right; otherwise add a rule above and leave it to a person.
+# =====================================================================================================================
+def _bc_div_end(doc, start):
+    """Index just past the </div> that closes the <div ...> starting at `start`."""
+    depth, i = 0, start
+    for m in re.finditer(r"<div\b|</div>", doc[start:]):
+        depth += 1 if m.group(0) == "<div" else -1
+        if depth == 0:
+            return start + m.end()
+    return len(doc)
+
+
+_BC_FIX_TODO = (
+    (r"Misses threes|Cold from three|not a three-point threat|misses them",
+     r"don(?:'|&#x27;|’)t leave him|close out hard|chase him off screens|run him off the line(?! into a drive)",
+     "live with his threes -- contest, don't run him off the line into a drive"),
+    (r"Real three-point shooter|is a three-point threat|very good with",
+     r"live with his threes", "close out on him"),
+)
+
+
+def brief_autofix(doc, short, data_dir):
+    """(new html, [(check, detail)]) -- the clear-cut fixes above."""
+    fixes = []
+    # 1. same thing on both sides: drop the "struggle with" card
+    goods = {_bc_text(m.group(1)) for m in re.finditer(r'<div class="lc-t">What \w+(?:’|&#x27;|\')re good at</div><div class="lc-n">(.*?)</div>', doc)}
+    for m in list(re.finditer(r'<div class="lc"><div class="lc-t">What (\w+) struggle with</div><div class="lc-n">(.*?)</div>', doc))[::-1]:
+        nm = _bc_text(m.group(2))
+        if nm and nm != "--" and nm in goods:
+            doc = doc[:m.start()] + doc[_bc_div_end(doc, m.start()):]
+            fixes.append(("same thing on both sides", f'removed the "struggle with" card naming {nm} -- it is also what they are good at'))
+    # 2. current rotation: a key on the KTV cards naming a player who is not in it
+    out_rot = {str(p).split()[-1] for p in _bc_rotation(short, data_dir) if len(str(p).split()[-1]) >= 3}
+    _kc = re.search(r'<div class="lcards ktv-cards">', doc)
+    if out_rot and _kc:
+        _ke = doc.find('<details class="rosdet"><summary><span class="rd-open">All ', _kc.start())
+        _ke = _ke if _ke > 0 else len(doc)
+        seg = doc[_kc.start():_ke]
+        for m in list(re.finditer(r'<div class="lc-n"[^>]*>(.*?)</div>\s*(<ul class="ktv-bul">.*?</ul>)?', seg, flags=re.S))[::-1]:
+            hd = _bc_text(m.group(1))
+            who = next((w for w in out_rot if re.search(r"\b" + re.escape(w) + r"\b", hd)), None)
+            if who:
+                seg = seg[:m.start()] + seg[m.end():]
+                fixes.append(("current rotation", f'removed the key "{hd[:80]}" -- {who} is not in their current rotation'))
+        doc = doc[:_kc.start()] + seg + doc[_ke:]
+    # 3. headline v its instruction, on the players' key tendencies -- the summary line and its opened text
+    _rx = re.compile(r'<b class="kt-t">((?:(?!</b>).)*)</b>\s*<span class="kt-todo">(—\s*)((?:(?!</span>).)*)</span>', re.S)
+    pos, parts = 0, []
+    for m in _rx.finditer(doc):
+        head, todo = m.group(1), m.group(3)
+        rep = None
+        for hr, tr, new in _BC_FIX_TODO:
+            if re.search(hr, _bc_text(head), re.I) and re.search(tr, _bc_html.unescape(todo), re.I):
+                rep = new
+                break
+        if rep is None:
+            continue
+        end = doc.find("</details>", m.end())
+        end = end if end > 0 else m.end()
+        block = doc[m.start():end].replace(todo, _bc_html.escape(rep))
+        parts.append(doc[pos:m.start()] + block)
+        pos = end
+        fixes.append(("headline v its instruction", f'"{_bc_text(head)[:70]}": "{_bc_text(todo)[:60]}" -> "{rep}"'))
+    doc = "".join(parts) + doc[pos:]
+    return doc, fixes
+
+
+def brief_consistency(path, short, data_dir, analysis=False):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            doc = fh.read()
+    except Exception:
+        return []
+    body = re.sub(r'(src|href)="data:[^"]*"', r'\1="data:"', doc)
+    body = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", body)
+    text = _bc_text(body)
+    B = _bc_blocks(body)
+    out = []
+    for nm, fn in _BC_RULES:
+        try:
+            out += fn(body, text, short, data_dir, B)
+        except Exception as e:
+            out.append(("note", "consistency", f'rule "{nm}" did not run: {type(e).__name__}: {e}'))
+    return out
+
+
 _bc_rows = []
 try:
     _bc_files = []
@@ -244,10 +540,27 @@ try:
         if globals().get("_sb_strike") and os.path.exists(str(globals().get("_sb_path2") or "")):
             _bc_files.append((_sb_path2, True))
     for _bc_p, _bc_ns in _bc_files:
+        if globals().get("BRIEF_AUTOFIX", True):            # (12/17) the clear-cut fixes first, then every check on the result
+            try:
+                with open(_bc_p, encoding="utf-8") as _fh:
+                    _doc0 = _fh.read()
+                _doc1, _fx = brief_autofix(_doc0, _sb_short, APP_DATA_DIR)
+                if _fx and _doc1 != _doc0:
+                    with open(_bc_p, "w", encoding="utf-8") as _fh:
+                        _fh.write(_doc1)
+                for _chk, _det in (_fx if not _bc_ns else []):
+                    _bc_rows.append({"opponent": str(_sb_short), "file": os.path.basename(_bc_p), "severity": "fixed",
+                                     "check": _chk, "detail": str(_det)[:400]})
+            except Exception as _afe:
+                print(f"  !! Brief auto-fix did not run on {os.path.basename(_bc_p)} ({type(_afe).__name__}: {_afe}) -- checks go on", flush=True)
         for _sev, _chk, _det in brief_check(_bc_p, _sb_short, APP_DATA_DIR, analysis=bool(globals().get("ANALYSIS_MODE")) and not bool(globals().get("ANALYSIS_FULL_BRIEF", True)),
                                             no_seniors=_bc_ns):
             _bc_rows.append({"opponent": str(_sb_short), "file": os.path.basename(_bc_p), "severity": _sev,
                              "check": _chk, "detail": _det})
+        if not _bc_ns:                     # (12/17) the consistency rules, once per brief (the no-seniors copy says the same)
+            for _sev, _chk, _det in brief_consistency(_bc_p, _sb_short, APP_DATA_DIR):
+                _bc_rows.append({"opponent": str(_sb_short), "file": os.path.basename(_bc_p), "severity": _sev,
+                                 "check": _chk, "detail": str(_det)[:400]})
     brief_check_table = pd.DataFrame(_bc_rows, columns=_BC_COLS)
     brief_check_table.to_csv(os.path.join(APP_DATA_DIR, f"{_BC_OUT}.csv"), index=False)
     _bc_prob = brief_check_table[brief_check_table["severity"] == "problem"]
@@ -259,7 +572,8 @@ try:
     else:
         print(f"  !! Brief check: {len(_bc_prob)} problem(s) in the finished brief -- details in {_BC_OUT}.csv and below")
     for _, _r in brief_check_table.iterrows():
-        print(("  !! " if _r["severity"] == "problem" else "     note: ") + f"[{_r['check']}] {_r['detail']}"
+        print(("  !! " if _r["severity"] == "problem" else "     fixed: " if _r["severity"] == "fixed" else "     note: ")
+              + f"[{_r['check']}] {_r['detail']}"
               + (f"  ({_r['file']})" if len(_bc_files) > 1 else ""))
 except Exception as _e:
     print(f"  !! Brief check could not run ({type(_e).__name__}: {_e}) -- the brief itself is not affected")

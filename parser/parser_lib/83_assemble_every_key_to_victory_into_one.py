@@ -44,6 +44,71 @@ if "uww_is_possession" not in globals():
         b = df["synergy_play_type"].astype(str).str.lower().eq("transition") if "synergy_play_type" in df.columns \
             else pd.Series(False, index=df.index)
         return a | b
+
+# CONFIRMED CHANGE (requested 12/17: "Do exactly the same thing with their offense" -- after the CALTECH DEFENSE cards were made
+# to agree with the keys). Their possessions in games only Synergy has (46 -> uww_opp_synergy_possessions), as rows shaped like
+# uww_play_calls, so the keys (83 _ktv_mk_sides), the defense card's Points allowed, the offense section and the player cards all
+# read ONE pool -- "every possession of theirs on file this season" -- instead of the Film Tagging games alone (Caltech: 171 clips
+# from two games against 481 possessions in the offense section). Games already in the clips (same synergy_game_id) are left out,
+# so nothing is counted twice; "Non Possession" lines (free throws) are left out and a possession ending in a shooting foul is
+# credited two free throws at the shooting team's FT% (and-one: one) -- the offense section's own rule.
+# Defined (guarded) in 83 and 87; whichever runs first wins.
+if "uww_synergy_extra" not in globals():
+    def uww_synergy_extra(pc, xs, box, team):
+        cols = {"scouted_opponent", "synergy_game_id", "description", "opp_on_offense", "other_team", "game_date"}
+        if xs is None or len(xs) == 0 or not cols <= set(xs.columns):
+            return pd.DataFrame()
+        x = xs[xs["scouted_opponent"].astype(str) == str(team)].copy()
+        if x.empty:
+            return pd.DataFrame()
+        if pc is not None and len(pc) and "synergy_game_id" in pc.columns:
+            _in = pd.Series(False, index=pc.index)
+            for c_ in ("offense_team", "defense_team"):
+                if c_ in pc.columns:
+                    _in |= pc[c_].astype(str) == str(team)
+            x = x[~x["synergy_game_id"].astype(str).isin(set(pc.loc[_in, "synergy_game_id"].dropna().astype(str)))]
+        x = x[~x["description"].astype(str).str.contains("non possession", case=False, na=False)]
+        if x.empty:
+            return pd.DataFrame()
+        _ftp = 0.7
+        try:
+            if box is not None and len(box) and {"team", "FTA", "FTM"} <= set(box.columns):
+                _b = box[box["team"].astype(str) == str(team)]
+                _fa = float(pd.to_numeric(_b["FTA"], errors="coerce").fillna(0).sum())
+                _ftp = float(pd.to_numeric(_b["FTM"], errors="coerce").fillna(0).sum()) / _fa if _fa else 0.7
+        except Exception:
+            _ftp = 0.7
+        off = x["opp_on_offense"].astype(str).str.lower().eq("true")
+
+        def _pts(t, ftp):
+            t = str(t)
+            v = float(sum(int(y) for y in re.findall(r"Make (\d) Pts", t)))
+            if re.search(r">\s*Foul\s*$", t):
+                v += 2 * ftp
+            elif re.search(r"Make \d Pts Foul\s*$", t):
+                v += ftp
+            return v
+
+        def _parts(t):
+            return [y.strip() for y in str(t).split(">")]
+        d = x["description"].astype(str)
+        return pd.DataFrame({
+            "side": "Synergy", "scouted_opponent": str(team),
+            "offense_team": [str(team) if o else str(ot) for o, ot in zip(off, x["other_team"])],
+            "defense_team": [str(ot) if o else str(team) for o, ot in zip(off, x["other_team"])],
+            "possession_side": ["Offense" if o else "Defense" for o in off],
+            "game_date": x["game_date"].astype(str).str[:10].values,
+            "game_code": x.get("game_name", pd.Series("", index=x.index)).astype(str).values,
+            "synergy_game_id": x["synergy_game_id"].astype(str).values,
+            "period": x.get("period", pd.Series(None, index=x.index)).values,
+            "synergy_string": d.values,
+            "synergy_play_type": d.map(lambda t: (lambda p_: p_[1] if len(p_) > 1 and re.match(r"^\d+\s", p_[0]) else p_[0])(_parts(t))).values,
+            "player": d.map(lambda t: (lambda m_: m_.group(1).strip() if m_ else "")(re.match(r"^\s*\d+\s+([^>]+?)\s*>", t))).values,
+            "result": d.map(lambda t: _parts(t)[-1]).values,
+            "points": [_pts(t, _ftp if o else 0.7) for t, o in zip(d, off)],
+            "decode_quality": "Untagged",
+        }, index=x.index)
+
 # 83_assemble_every_key_to_victory_into_one.py -- code for the notebook section "Assemble every Key to Victory into ONE table ---------------------------------------------"
 # Runs inside the notebook via run_section("83_assemble_every_key_to_victory_into_one"); its settings are in that notebook cell.
 
@@ -248,6 +313,60 @@ def _ktv_load(name):
         return pd.read_csv(os.path.join(APP_DATA_DIR, f"{name}.csv"))
     except Exception:
         return pd.DataFrame()
+
+
+def _ktv_pool_plus(d):
+    """(12/17) this season's clips plus the upcoming opponent's possessions in games only Synergy has (uww_synergy_extra) --
+    the pool the offense section reads, so a key and the card under it count the same possessions."""
+    try:
+        x = uww_synergy_extra(d, _ktv_load("uww_opp_synergy_possessions"), _ktv_load("uww_opponent_prior_games_box_score"),
+                              _ktv_short)
+        if len(x):
+            x = _ktv_this_season(x)
+            if len(x):
+                return pd.concat([d, x], ignore_index=True)
+    except Exception as _pe:
+        _ktv_problems.append(f"Synergy-only possessions not added: {type(_pe).__name__}: {_pe}")
+    return d
+
+
+def _ktv_rotation_box(ours=False):
+    """CONFIRMED BUG (fixed 12/17, the Caltech brief: Ryan Rodrigue -- two games in November, none since -- led their "Who closes
+    it down" card). Per-game steals and blocks for the team's CURRENT rotation: READ_MIN_GAMES (3)+ games this season and on
+    the floor in at least one of its last BRIEF_ROTATION_LAST (3) games -- the same rule as the brief's defense card (87
+    _sb_rotation). DataFrame indexed by player with gp / stl / blk; empty when the box scores can't say."""
+    try:
+        b = _ktv_load("uww_pbp_box_score" if ours else "uww_opponent_prior_games_box_score")
+        if b.empty or not {"team", "player", "game_date"} <= set(b.columns):
+            return pd.DataFrame()
+        b = b[b["team"].astype(str).str.contains("Whitewater", case=False, na=False) if ours
+              else (b["team"].astype(str) == str(_ktv_short))].copy()
+        if "MIN" in b.columns:
+            mn_ = pd.to_numeric(b["MIN"], errors="coerce")
+            b = b[mn_.isna() | (mn_ > 0)]
+        if b.empty:
+            return pd.DataFrame()
+        for c_ in ("STL", "BLK"):
+            b[c_] = pd.to_numeric(b.get(c_), errors="coerce").fillna(0)
+        last = sorted(b["game_date"].astype(str).unique())[-int(globals().get("BRIEF_ROTATION_LAST", 3)):]
+        rec = set(b[b["game_date"].astype(str).isin(last)]["player"].astype(str))
+        g = b.groupby(b["player"].astype(str)).agg(gp=("game_date", "nunique"), STL=("STL", "sum"), BLK=("BLK", "sum"))
+        g = g[(g["gp"] >= int(globals().get("READ_MIN_GAMES", 3) or 3)) & g.index.isin(rec)]
+        return g.assign(stl=g["STL"] / g["gp"], blk=g["BLK"] / g["gp"])[["gp", "stl", "blk"]]
+    except Exception:
+        return pd.DataFrame()
+
+
+def _ktv_team_3p():
+    """(3P%, attempts, makes) for the upcoming opponent from their box scores this season; (None, 0, 0) when unknown."""
+    try:
+        b = _ktv_load("uww_opponent_prior_games_box_score")
+        b = b[b["team"].astype(str) == str(_ktv_short)]
+        a_ = int(pd.to_numeric(b["FG3A"], errors="coerce").fillna(0).sum())
+        m_ = int(pd.to_numeric(b["FG3M"], errors="coerce").fillna(0).sum())
+        return ((100.0 * m_ / a_) if a_ else None), a_, m_
+    except Exception:
+        return None, 0, 0
 
 
 def _ktv_add(icon, headline, evidence, reasoning, source, category,
@@ -1301,7 +1420,7 @@ def _ktv_all_poss():
     """Every tagged possession this season with points (both teams, both ends) -- cached."""
     if "d" in _KTV_ALL_POSS:
         return _KTV_ALL_POSS["d"]
-    d = _ktv_this_season(_ktv_load("uww_play_calls"))
+    d = _ktv_pool_plus(_ktv_this_season(_ktv_load("uww_play_calls")))           # (12/17) + their Synergy-only games
     try:
         d = d[uww_is_possession(d)].copy()           # (12/6) the shared possession rule -- "overall" = team_baselines
         d["_pts"] = pd.to_numeric(d["points"], errors="coerce")
@@ -1831,9 +1950,44 @@ try:
                         continue
                     # CONFIRMED CHANGE (requested 12/7: "Yes, do it for all of them." -- every key in the newer wording)
                     _sent = []
+                    # CONFIRMED CHANGE (requested 12/17: "build all of these" -- the Caltech review). The rates come from the keys'
+                    # one pool (_ktv_pool_plus: the clips plus their Synergy-only games) when it has more of that play type than
+                    # section 30's film count, and the first one names who gives it away most (current rotation, 8+ trips, a rate
+                    # KTV_TO_GIVER_GAP (10) points over the team's on it): "Balami turns it over on 10 of his 21 transition trips (48%)".
+                    _tpool = pd.DataFrame()
+                    try:
+                        _tpool = _ktv_pool_plus(_ktv_this_season(_ktv_load("uww_play_calls")))
+                        _tpool = _tpool[uww_is_possession(_tpool) & (_tpool["offense_team"].astype(str) == str(_ktv_short))].copy()
+                        _tpool["_ptl"] = _tpool["synergy_string"].astype(str).map(
+                            lambda t_: (lambda p_: p_[1] if len(p_) > 1 and re.match(r"^\d+\s", p_[0]) else p_[0])(
+                                [y.strip() for y in t_.split(">")]).lower())
+                        _tpool["_to"] = _tpool["synergy_string"].astype(str).str.contains(r"\bTurnover\b", regex=True, na=False)
+                    except Exception:
+                        _tpool = pd.DataFrame()
+                    _giver = None
                     for _m_ in re.finditer(r"([^;:.]+?): (\d+) TO in (\d+) uses \(([\d.]+)% vs ([\d.]+)%[^.;]*", ". ".join(_keep_s)):
                         _a, _t_, _u_, _rate, _ovr = (_m_.group(1).strip(), int(_m_.group(2)), int(_m_.group(3)), float(_m_.group(4)),
                                                      float(_m_.group(5)))
+                        try:
+                            if len(_tpool):
+                                _pa = _tpool[_tpool["_ptl"] == _a.lower()]
+                                if len(_pa) > _u_:
+                                    _t_, _u_ = int(_pa["_to"].sum()), len(_pa)
+                                    _rate, _ovr = 100.0 * _t_ / _u_, 100.0 * float(_tpool["_to"].mean())
+                                if _giver is None and len(_pa):
+                                    _rb_ = _ktv_rotation_box(False)
+                                    _gv = _pa[_pa["player"].astype(str).isin(set(_rb_.index) if not _rb_.empty else set())] \
+                                        .groupby(_pa["player"].astype(str))["_to"].agg(["sum", "count"])
+                                    _gv = _gv[(_gv["count"] >= 8)
+                                              & (100 * _gv["sum"] / _gv["count"] >= _rate + float(globals().get("KTV_TO_GIVER_GAP", 10)))]
+                                    if len(_gv):
+                                        _g1 = _gv.assign(r=_gv["sum"] / _gv["count"]).sort_values(["r", "count"], ascending=False).iloc[0]
+                                        _say_g = {"transition": "transition trips", "p&r ball handler": "ball screens", "post-up": "post-ups",
+                                                  "isolation": "isolations", "hand off": "handoffs"}.get(_a.lower(), _a.lower() + " plays")
+                                        _giver = (f"{uww_surname(str(_g1.name))} turns it over on {int(_g1['sum'])} of his {int(_g1['count'])} "
+                                                  f"{_say_g} ({100 * _g1['r']:.0f}%).")
+                        except Exception as _gve:
+                            _ktv_problems.append(f"turnover giver: {type(_gve).__name__}: {_gve}")
                         _r = _vu.get(_a)
                         _say = {"p&r ball handler": "ball screens", "p&r roll man": "rolls to the rim", "hand off": "handoffs", "handoff": "handoffs",
                                 "spot-up": "spot-ups", "post-up": "post-ups", "cut": "cuts", "isolation": "isolations", "off screen": "plays off screens",
@@ -1842,6 +1996,12 @@ try:
                         if _r and _r["uses"] >= 5 and _us_to is not None:
                             _sx += (f", and we force turnovers on {100 * _r['to'] / _r['uses']:.0f}% of them ({_r['to']} of {_r['uses']}), "
                                     f"against our {_us_to:.0f}%")
+                        # (12/17) with the pool's numbers an action may no longer be one they turn it over on more: left out
+                        if float(_rate) <= float(_ovr):
+                            continue
+                        # the man who gives it away rides in the same bullet, so a four-line card still shows him
+                        if _giver and not _sent:
+                            _sx += "; " + _giver.rstrip(".")
                         _sent.append(_sx + ".")
                     _rs_to = " ".join(_sent) or _rs_to
                     _imp_to = _ktv_clip(0.15 + (sum(_gl) / len(_gl)) / 20) if _gl else None
@@ -2452,7 +2612,7 @@ _KTV_ACT_CLIPS = {}
 def _ktv_act_clips():
     if "d" in _KTV_ACT_CLIPS:
         return _KTV_ACT_CLIPS["d"]
-    d = _ktv_this_season(_ktv_load("uww_play_calls"))
+    d = _ktv_pool_plus(_ktv_this_season(_ktv_load("uww_play_calls")))      # (12/17) + their Synergy-only games: one average
     try:
         d = d[~d["decode_quality"].isin(["Needs review"])].copy()
         if "skipped" in d.columns and _skip_drops():
@@ -3509,7 +3669,7 @@ def _ktv_mu_add(headline, reasoning, evidence, category, them_gap, us_gap, n, sc
 
 try:
     # ---- tagged clips, this season only (play_calls keeps every season) ----
-    _mc = _ktv_this_season(_ktv_load("uww_play_calls"))      # (12/2) also drops exhibition film
+    _mc = _ktv_pool_plus(_ktv_this_season(_ktv_load("uww_play_calls")))      # (12/2) also drops exhibition film; (12/17) + Synergy-only games
     if not _mc.empty:
         _mc = _mc[uww_is_possession(_mc)].copy()          # (12/6) the shared possession rule (47 / 83 / 87)
         _mc["_pts"] = pd.to_numeric(_mc["points"], errors="coerce")
@@ -4267,6 +4427,12 @@ try:
                         _sf = f"{uww_surname(_fw.index[0])} finishes the most of theirs ({int(_fw.iloc[0])} of {_ntO})."
                         _ktv_links_at(_sf, [(f"({int(_fw.iloc[0])} of {_ntO}", _tx[_tx["player"].astype(str) == _fw.index[0]])], "Transition")
                         _tl.append(_sf)
+                # (12/17, the Caltech review: "Push the ball in transition" carried "Caltech score 0.58 PPP in transition ... we
+                # give up 1.04" -- the other end's sentence) a one-end tempo key keeps its own end's sentences
+                if _tempo_head.startswith("Push"):
+                    _tl = [x for x in _tl if x.startswith("We score")] or _tl
+                if _tempo_head.startswith("Slow"):
+                    _tl = [x for x in _tl if not x.startswith("We score")] or _tl
                 if _tempo_head.startswith("Slow"):
                     _tl = [f"{_ktv_nm} plays at {TH['pace']:.0f} possessions a game, against {US['pace']:.0f} for us."] \
                         + [x + "." for x in _why_pace if "in transition" not in x] + _tl
@@ -4791,7 +4957,7 @@ _KTV_LINK_TOPICS = (
     ("transition", r"transition|\btempo\b|\bpace\b|fast ?break|sprint back|get back\b|run after"),   # (12/16) "SPRINT BACK & COMMUNICATE!!!"
     ("threes", r"\bthrees?\b|\b3'?s\b|3-point|perimeter|c&s|close ?outs?"),
     ("screens", r"screen|\bdho\b|hand-?offs?"),
-    ("turnovers", r"turnover|take care of|\bpressure\b|\bpress\b|deflection"),     # (12/10) any "pressure" ("DEFENSIVE PRESSURE & ...")
+    ("turnovers", r"turnover|take care of|(?<!keep the )\bpressure\b|\bpress\b|deflection|value the (?:basket)?ball|protect the ball|ball security"),   # (12/17) "VALUE THE BASKETBALL"     # (12/10) any "pressure" ("DEFENSIVE PRESSURE & ...")
     ("fouls", r"free throws?|\bfouls?\b|\bft line\b|\bfts?\b"),
 )
 
@@ -4826,7 +4992,7 @@ def _ktv_rim_line(category):
     the Synergy strings of every clip on file this season: on an Offense key how teams finish at the rim against them and how
     we do; on a Defense key how they finish and how teams do against us. "" when either side has under 20 rim attempts."""
     try:
-        d = _ktv_this_season(_ktv_load("uww_play_calls"))
+        d = _ktv_pool_plus(_ktv_this_season(_ktv_load("uww_play_calls")))        # (12/17) + their Synergy-only games
         if d.empty or not {"synergy_string", "offense_team", "defense_team"} <= set(d.columns):
             return ""
         if "scouted_opponent" in d.columns:
@@ -5263,7 +5429,7 @@ _KTV_MK_NOUN = {"pt:cut": "cuts", "pt:transition": "transition", "pt:p&r ball ha
 
 
 def _ktv_mk_sides():
-    d = _ktv_this_season(_ktv_load("uww_play_calls"))
+    d = _ktv_pool_plus(_ktv_this_season(_ktv_load("uww_play_calls")))            # (12/17) + their Synergy-only games
     if d.empty or "synergy_string" not in d.columns:
         return None
     d = d[uww_is_possession(d)].copy()
@@ -5382,7 +5548,10 @@ def _ktv_matchup_kind_keys(net, full):
         k = ctr[0][1]
         x, pp, n, base, sh = st[k]["ourO"]
         xa, pa, na, ba, sa = st[k]["theyD"]
-        sx = (f"They hold teams to {pa:.2f} PPP {_onk(k)} ({na} Poss), below their {ba:.2f} average, and that is {sh:.0f}% of "
+        # (12/17, the brief check's one-average rule: "below their 1.05 average" next to "their 0.89" -- a shot kind is measured
+        # against their average ON SHOTS, and now says so)
+        _osh = "" if k.startswith("pt:") or k not in _KTV_MK_SHOTS else " on shots"
+        sx = (f"They hold teams to {pa:.2f} PPP {_onk(k)} ({na} Poss), below their {ba:.2f} average{_osh}, and that is {sh:.0f}% of "
               f"our offense ({pp:.2f} PPP, {n} Poss)")
         _ktv_links_at(sx, [(f"{_onk(k)} ({na} Poss", xa), (f"{pp:.2f} PPP, {n} Poss", x)], f"{_KTV_MK_NOUN[k]}")
         bits = [sx + "."]
@@ -5402,15 +5571,30 @@ def _ktv_matchup_kind_keys(net, full):
                  impact=_ktv_clip(0.2 - dl(k, "theyD") + sh / 100), confidence=_ktv_clip(min(n, st[k]["theyD"][2]) / 40))
         wrote = True
     # 3 STOP
+    # CONFIRMED CHANGE (12/16, requested: "Build them" -- the Caltech KTV review: "Take away their spot-ups and threes" said they
+    # score 1.10 PPP on threes while their box scores say 27%). Film can be a few games; a three-point kind is a STOP only when
+    # their season three-point shooting agrees: KTV_STOP3_MIN_PCT (31)%+ from three in their box scores. Below it the threes key
+    # ("Contest threes without flying by", "live with their threes") speaks for them.
+    try:
+        _bx3s = _ktv_load("uww_opponent_prior_games_box_score")
+        _bx3s = _bx3s[_bx3s["team"].astype(str) == str(_ktv_short)]
+        _a3s = float(pd.to_numeric(_bx3s["FG3A"], errors="coerce").fillna(0).sum())
+        _th3 = 100 * float(pd.to_numeric(_bx3s["FG3M"], errors="coerce").fillna(0).sum()) / _a3s if _a3s >= 40 else None
+    except Exception:
+        _th3 = None
+    _is3 = lambda k: k in ("three", "open three", "guarded three", "catch-and-shoot")  # noqa: E731
+    _cold3 = _th3 is not None and _th3 < float(globals().get("KTV_STOP3_MIN_PCT", 31))
     stp = _pick([((dl(k, "theyO") + dl(k, "ourD")) * min(st[k]["theyO"][2], st[k]["ourD"][2]) ** 0.5, k) for k in kinds
-                 if ok(k, "theyO") and ok(k, "ourD") and dl(k, "theyO") >= good and dl(k, "ourD") >= good])
+                 if ok(k, "theyO") and ok(k, "ourD") and dl(k, "theyO") >= good and dl(k, "ourD") >= good
+                 and not (_cold3 and _is3(k))])
     if stp:
         ks = [k for _, k in stp]
         bits = []
         for k in ks:
             x, pp, n, base, sh = st[k]["theyO"]
             xb, pb, nb, bb, sb = st[k]["ourD"]
-            sx = (f"They score {pp:.2f} PPP {_onk(k)} ({n} Poss), {'well ' if pp - base >= 0.25 else ''}above their {base:.2f} average "
+            _osh = "" if k.startswith("pt:") or k not in _KTV_MK_SHOTS else " on shots"     # (12/17) see the counter key
+            sx = (f"They score {pp:.2f} PPP {_onk(k)} ({n} Poss), {'well ' if pp - base >= 0.25 else ''}above their {base:.2f} average{_osh} "
                   f"and {sh:.0f}% of their offense, and we give up {pb:.2f} {_onk(k)} ({nb} Poss), {_ktv_vs(pb, bb, 'our')}")   # (12/12)
             _ktv_links_at(sx, [(f"{_onk(k)} ({n} Poss", x), (f"({nb} Poss", xb)], f"{nm} {_KTV_MK_NOUN[k]}")
             bits.append(sx + ".")
@@ -5596,14 +5780,25 @@ def ktv_shot_quality_keys(net, full):
         except Exception as _s3e:
             _ktv_problems.append(f"threes key shooters: {type(_s3e).__name__}: {_s3e}")
         globals()["_KTV_THREES_EXCEPT"] = list(_shooters)
-        _h3 = "Contest threes without flying by" if _poor3 else "Contest every three"
-        if _shooters and _poor3:
+        # CONFIRMED CHANGE (requested 12/17: "build all of these" -- the Caltech review: "Contest every three" told us to close out
+        # hard on a team that makes 27% of its threes, against the Williamson / Geffen / Balami cards' "live with his threes").
+        # A team under KTV_STOP3_MIN_PCT (31%) from three in the box scores (40+ attempts) gets "Live with their threes" -- the help
+        # belongs in the paint -- with its shooters named as the exception; the "every closeout is a real one" lineup line is left
+        # off (_KTV_THREES_COLD), and the key is scored like the poor-shooting one.
+        _c3t = _ktv_team_3p()
+        _cold3 = bool(_c3t[0] is not None and _c3t[1] >= 40 and _c3t[0] < float(globals().get("KTV_STOP3_MIN_PCT", 31)))
+        globals()["_KTV_THREES_COLD"] = bool(_cold3)
+        _h3 = ("Live with their threes" if _cold3 else "Contest threes without flying by" if _poor3 else "Contest every three")
+        if _shooters and (_poor3 or _cold3):
             _h3 += ", except " + _ktv_and(_shooters) + ": close out"
+        if _cold3:
+            bits.insert(0, f"They make {_c3t[0]:.0f}% of their threes as a team ({_c3t[2]} of {_c3t[1]}), "
+                           "so the three is the shot to give them -- the help goes to the paint.")
         _ktv_add("\U0001f6e1", _h3,
                  f"Synergy shot tags, this season: {_ktv_nm} open threes {_o3[1]}/{_o3[0]}, guarded {_g3[1]}/{_g3[0]}; open threes "
                  f"against our defense {_xo3[1]}/{_xo3[0]} ({_pc(_xo3) or 0:.0f}%)",
                  " ".join(bits), "Data-Driven", "Defense",
-                 impact=min(1.0, 0.3 + (_pc(_o3) - _pc(_g3)) / 20) * (float(globals().get("KTV_CONTEST_POOR_W", 0.5)) if _poor3 else 1.0),
+                 impact=min(1.0, 0.3 + (_pc(_o3) - _pc(_g3)) / 20) * (float(globals().get("KTV_CONTEST_POOR_W", 0.5)) if (_poor3 or _cold3) else 1.0),
                  confidence=min(1.0, min(_o3[0], _g3[0]) / 40))
         wrote = True
     # every other kind of shot, against the same kind by the other offenses on our film
@@ -6294,7 +6489,7 @@ def _ktv_situation_keys():
 
     # ---- film: late and close (1), up or down 10+ (4), inbounds (6) ---------------------------------------------------------
     try:
-        _fc = _ktv_this_season(_ktv_load("uww_play_calls"))
+        _fc = _ktv_pool_plus(_ktv_this_season(_ktv_load("uww_play_calls")))     # (12/17) + their Synergy-only games: one average
         if not _fc.empty:
             _fc = _fc[uww_is_possession(_fc)].copy()
             if "skipped" in _fc.columns and _skip_drops():
@@ -6572,8 +6767,12 @@ try:
         # CONFIRMED CHANGE (12/12, found checking the Cal Lutheran analysis with the new code)
         # a coaches' key with an end of its own picks its computed key on that end ("Attack them INSIDE" had picked "Don't allow
         # Cal Lutheran to drive" and then been dropped for being on the wrong end, so it showed alone above "Attack them with drives")
-        if str(_row.get("category")) in ("Offense", "Defense"):
-            _cands = [c for c in _cands if str(c[4].get("category")) == str(_row.get("category"))]
+        # (12/17, the Caltech review: "VALUE THE BASKETBALL & DOMINATE FTs" linked to "Win the turnover battle" -- THEIR turnovers,
+        # a Defense key -- and so printed as a bare headline) ball security is our offense whatever end the key is filed under
+        _lcat = ("Offense" if re.search(r"value the (?:basket)?ball|protect the ball|take care of the ball|ball security",
+                                         str(_row.get("headline") or ""), re.I) else str(_row.get("category")))
+        if _lcat in ("Offense", "Defense"):
+            _cands = [c for c in _cands if str(c[4].get("category")) == _lcat]
         _hit = max(_cands, key=lambda c: (c[0], c[1], c[2], -c[3]))[4] if _cands else None
         # CONFIRMED CHANGE (requested 12/10: "Yes, build all of these." -- the Intangibles review)
         # the team numbers on each subject it names, then a pointer to the computed key on the same subject -- never that key's
@@ -6582,7 +6781,7 @@ try:
         # CONFIRMED CHANGE (requested 12/10: "I don't like this" -> option A). A coaches' key whose subject a computed key already
         # covers (on the same end) shows its headline only -- that key carries the numbers on its own card; otherwise it gets ONE
         # line of team numbers, the first subject it names. No pointer text, no copied reasoning, no wall of numbers.
-        if _hit is not None and str(_row.get("category")) in ("Offense", "Defense") and str(_hit.get("category")) != str(_row.get("category")):
+        if _hit is not None and _lcat in ("Offense", "Defense") and str(_hit.get("category")) != _lcat:
             _hit = None
         if _hit is not None:
             _row["evidence"] = f"Linked data key: {_hit['headline']}"
@@ -6639,9 +6838,8 @@ try:
                 if _thb["to_f"] - _base >= 2.0:
                     _bits.append(f"Per game it looks bigger ({_thb['to_f']:.1f} forced, against {_base:.1f}) because they play fast.")
                 try:
-                    _ob = _ktv_load("uww_opponent_prior_games_box_score")
-                    _ob = _ob[_ob["team"].astype(str) == str(_ktv_short)]
-                    _st = pd.to_numeric(_ob["STL"], errors="coerce").fillna(0).groupby(_ob["player"]).sum() / max(_ob["game_date"].nunique(), 1)
+                    _rb = _ktv_rotation_box(False)          # (12/17) current rotation, each man's own games
+                    _st = _rb["stl"] if not _rb.empty else pd.Series(dtype=float)
                     _st = _st[_st >= 1.0].sort_values(ascending=False).head(2)
                     if len(_st):
                         _bits.append("Their steals come most from " + _ktv_and([f"{uww_surname(str(p_))} ({v_:.1f} a game)" for p_, v_ in _st.items()]) + ".")
@@ -6671,7 +6869,8 @@ except Exception as _tce:
 # him ("Contest threes without flying by, except Collins: close out") -- one key on their three-point shooting, not two.
 try:
     _x3 = [n_ for n_ in (globals().get("_KTV_THREES_EXCEPT") or []) if n_]
-    _k3 = next((r for r in _ktv_rows if str(r.get("headline") or "").startswith("Contest threes without flying by, except")), None)
+    _k3 = next((r for r in _ktv_rows if str(r.get("headline") or "").startswith(("Contest threes without flying by, except",
+                                                                                     "Live with their threes, except"))), None)
     if _x3 and _k3 is not None:
         for _r in list(_ktv_rows):
             _h = str(_r.get("headline") or "")
@@ -6680,6 +6879,34 @@ try:
                 _r["evidence"] = (str(_r.get("evidence") or "").rstrip() + "\nFolded into: " + str(_k3["headline"])).strip()
 except Exception as _x3e:
     _ktv_problems.append(f"threes key fold: {type(_x3e).__name__}: {_x3e}")
+
+# CONFIRMED CHANGE (requested 12/17: "Make sure that any of this information that should be in the Keys to Victory or Player
+# Tendencies, is in there" -- the defense section's "Who closes it down" card). Who takes the ball away is part of an Offense key
+# about turnovers, and who blocks shots is part of an Offense key about the paint: their KTV_HANDS_STL (1.0)+ steals-a-game and
+# KTV_HANDS_BLK (0.8)+ blocks-a-game players in the current rotation, the top two, added to each such key that has reasoning of
+# its own (a coaches' key linked to a computed one prints its headline only). Nothing when no one clears the bar.
+try:
+    _rb = _ktv_rotation_box(False)
+    if not _rb.empty:
+        _hs = _rb["stl"][_rb["stl"] >= float(globals().get("KTV_HANDS_STL", 1.0))].sort_values(ascending=False).head(2)
+        _hb = _rb["blk"][_rb["blk"] >= float(globals().get("KTV_HANDS_BLK", 0.8))].sort_values(ascending=False).head(2)
+        _sx_s = ("Their steals come most from " + _ktv_and([f"{uww_surname(str(p_))} ({v_:.1f} a game)" for p_, v_ in _hs.items()])
+                 + "." if len(_hs) else "")
+        _sx_b = (f"Their shot {'blocker' if len(_hb) == 1 else 'blockers'}: "
+                 + _ktv_and([f"{uww_surname(str(p_))} ({v_:.1f} a game)" for p_, v_ in _hb.items()]) + "." if len(_hb) else "")
+        for _r in _ktv_rows:
+            if _r.get("brief_eligible") is False or not str(_r.get("reasoning") or "").strip() or str(_r.get("reasoning")) == "nan":
+                continue
+            _tp = _ktv_link_topics(_r.get("headline"))
+            _end = ("Offense" if re.search(r"value the (?:basket)?ball|protect the ball|take care of the ball|ball security",
+                                           str(_r.get("headline") or ""), re.I) else str(_r.get("category")))
+            if _end != "Offense":
+                continue
+            for _tpc, _sx in (("turnovers", _sx_s), ("paint", _sx_b)):
+                if _sx and _tpc in _tp and _sx.split(":")[0].split(" come")[0] not in str(_r["reasoning"]):
+                    _r["reasoning"] = str(_r["reasoning"]).rstrip() + " " + _ktv_src(_sx, "Box scores, this season")
+except Exception as _hde:
+    _ktv_problems.append(f"their hands / shot blockers: {type(_hde).__name__}: {_hde}")
 
 # CONFIRMED CHANGE (12/16, requested: "Build all of it" -- "the shape of their main unit, when it changes how we defend ... a line
 # under a defensive key, and only when it holds for their main units"). Over every five they have played, weighted by minutes:
@@ -6710,7 +6937,7 @@ try:
         if _tot > 0 and _shoot:
             _n_sh = _lu5["lineup"].map(lambda l: sum(1 for x in str(l).split(",") if x.strip().lower() in _shoot))
             _4s = float(_lu5.loc[_n_sh >= 4, "_m"].sum()) / _tot
-            if _4s >= _need:
+            if _4s >= _need and not globals().get("_KTV_THREES_COLD"):     # (12/17) not on a team we let shoot
                 _lines.append(("perimeter", f"Four or five of their players on the floor take threes {100 * _4s:.0f}% of the time, "
                                             "so every closeout is a real one."))
         for _tp_, _ln in _lines:
@@ -6728,6 +6955,100 @@ try:
                 _host["evidence"] = (str(_host.get("evidence") or "").rstrip() + "\nLineup shape: " + _ln).strip()
 except Exception as _she:
     _ktv_problems.append(f"lineup shape lines: {type(_she).__name__}: {_she}")
+
+# CONFIRMED CHANGE (12/17, the Caltech KTV review: "Attack their main trio (Williamson, Fancher, Geffen)" and "Attack their main
+# five (Williamson, Fancher, Geffen, Balami, Florescu)" said the same thing). When a five-man key's players include a trio key's
+# three, the five is folded into the trio -- one line on the trio key says who the trio plays with most and how that five has
+# done -- and the five leaves the brief ("Folded into" in its evidence).
+try:
+    _u3 = [r for r in _ktv_rows if str(r.get("unit_kind")) == "combo" and str(r.get("unit_players") or "").strip()]
+    _u5 = [r for r in _ktv_rows if str(r.get("unit_kind")) == "five" and str(r.get("unit_players") or "").strip()]
+    for _r5 in _u5:
+        _p5 = {x.strip() for x in str(_r5["unit_players"]).split(";") if x.strip()}
+        _r3 = next((r for r in _u3 if {x.strip() for x in str(r["unit_players"]).split(";") if x.strip()} <= _p5), None)
+        if _r3 is None:
+            continue
+        _extra = [uww_surname(x) for x in sorted(_p5 - {x.strip() for x in str(_r3["unit_players"]).split(";")})]
+        _g5 = _ktv_team_games(False)
+        _ln = (f"With {_ktv_and(_extra)} beside them (their most-used five, {float(_r5['unit_min']) / _g5:.1f} minutes a game) they "
+               f"are {float(_r5['unit_pm']):+.0f} in {float(_r5['unit_min']):.0f} minutes." if str(_r5["headline"]).startswith("Attack their main")
+               else f"With {_ktv_and(_extra)} beside them they are {float(_r5['unit_pm']):+.0f} in {float(_r5['unit_min']):.0f} minutes.")
+        _ps3 = [x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", str(_r3.get("reasoning") or "").strip()) if x]
+        _r3["reasoning"] = " ".join(_ps3[:1] + [_ln] + _ps3[1:]).strip()
+        _r5["brief_eligible"] = False
+        _r5["evidence"] = (str(_r5.get("evidence") or "").rstrip() + "\nFolded into: " + str(_r3["headline"])).strip()
+except Exception as _u35e:
+    _ktv_problems.append(f"five into trio fold: {type(_u35e).__name__}: {_u35e}")
+
+# CONFIRMED CHANGE (requested 12/17: "build all of these" -- the Caltech review: post-ups were 25% of their offense at 1.05 PPP,
+# yet "Take away Florescu's post-ups" (55) and "Take away their cuts" (63) sat in the table while "Contest every three" led the
+# Defense card, and the drives key named Florescu too). Defense keys about the INSIDE game -- post-ups, cuts, drives, rolls, the
+# rim -- that name the same man (in the headline, or "<him> finishes / takes the most") are ONE key: "Take away <him> inside:
+# post-ups and cuts". Each part's own finding first, then his lines; the drives key gives only its lines about him and the
+# lineup-shape line. The merged key keeps the best impact and data of its parts; the parts leave the brief ("Folded into").
+try:
+    _IN_K = (("post", r"post-?ups?", "post-ups"), ("cut", r"\bcuts?\b", "cuts"), ("drive", r"\bdriv", "drives"),
+             ("roll", r"\brolls?\b|roll man", "rolls"), ("rim", r"\bputbacks?\b|\bat the rim\b", "finishes at the rim"))
+    _byp = {}
+    for _r in _ktv_rows:
+        if str(_r.get("category")) != "Defense" or _r.get("source") != "Data-Driven" or _r.get("brief_eligible") is False:
+            continue
+        _h = str(_r.get("headline") or "")
+        _kd = next((k_ for k_, rx_, _n in _IN_K if re.search(rx_, _h, re.I)), None)
+        if not _kd:
+            continue
+        _m = (re.match(r"Take away ([A-Z][\w'-]+)'s ", _h) or re.search(r", ([A-Z][\w'-]+) most of all$", _h)
+              or re.search(r"(?:^|\.\s+)([A-Z][\w'-]+) (?:finishes|takes) the most", str(_r.get("reasoning") or "")))
+        if _m:
+            _byp.setdefault(_m.group(1), []).append((_kd, _r))
+    for _sur, _parts in _byp.items():
+        if len({k_ for k_, _ in _parts}) < 2:
+            continue
+        _parts.sort(key=lambda z: -ktv_priority(z[1]))
+        _lead = _parts[0][1]
+        _find, _his = [], []
+        for _kd, _r in _parts:
+            _ss = [x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", str(_r.get("reasoning") or "").strip()) if x]
+            if not _ss:
+                continue
+            if _kd != "drive":
+                _find.append(_ss[0])
+            _his += [x for x in _ss[1:] if re.search(r"\b" + re.escape(_sur) + r"\b", x) or x.startswith("They play without a true big")]
+        _nouns = []
+        for _kd, _ in _parts:
+            _nn = next(n_ for k_, _rx, n_ in _IN_K if k_ == _kd)
+            if _nn not in _nouns:
+                _nouns.append(_nn)
+        _old = [str(_r["headline"]) for _, _r in _parts]
+        _lead["headline"] = f"Take away {_sur} inside: " + _ktv_and(_nouns)
+        _lead["reasoning"] = " ".join(dict.fromkeys(_find + _his))
+        _lead["evidence"] = ("\n".join(str(_r.get("evidence") or "") for _, _r in _parts) + "\nCombined from: " + "; ".join(_old)).strip()
+        _iv = [x_ for _, _r in _parts for x_ in (_r.get("impact"),) if x_ is not None and x_ == x_]
+        _cv = [x_ for _, _r in _parts for x_ in (_r.get("confidence"),) if x_ is not None and x_ == x_]
+        if _iv:
+            _lead["impact"] = max(_iv)
+        if _cv:
+            _lead["confidence"] = max(_cv)
+        for _kd, _r in _parts[1:]:
+            _r["brief_eligible"] = False
+            _r["evidence"] = (str(_r.get("evidence") or "").rstrip() + "\nFolded into: " + _lead["headline"]).strip()
+except Exception as _ine:
+    _ktv_problems.append(f"inside key merge: {type(_ine).__name__}: {_ine}")
+
+# CONFIRMED CHANGE (requested 12/17: "build all of these" -- "Push the ball in transition" (61) sat under "They take away
+# pull-ups" (63) although the biggest four factor was the turnovers we force). When the turnover factor is ours, the push key says
+# so -- every turnover we force is a runout -- and is worth at least KTV_PUSH_TOV_W (0.6) of that factor's size.
+try:
+    _pk = next((r for r in _ktv_rows if str(r.get("headline") or "") in ("Push the ball in transition", "Run after our stops")), None)
+    _tf = (globals().get("_KTV_FF") or {}).get("TOV") if isinstance(globals().get("_KTV_FF"), dict) else None
+    if _pk is not None and _tf and float(_tf.get("net", 0)) > 0:
+        _rw = (globals().get("_KTV_FF") or {}).get("_raw")
+        _ln = (f"{_ktv_nm} turn it over on {_rw[2]['TOV']:.1f}% of possessions -- every turnover we force is a runout."
+               if _rw else "Every turnover we force is a runout.")
+        _pk["reasoning"] = (str(_pk.get("reasoning") or "").strip() + " " + _ktv_src(_ln, "Box scores: the four-factor model")).strip()
+        _pk["impact"] = max(float(_pk.get("impact") or 0), float(globals().get("KTV_PUSH_TOV_W", 0.6)) * _ktv_ff_size(float(_tf["net"])))
+except Exception as _pke:
+    _ktv_problems.append(f"push / turnovers: {type(_pke).__name__}: {_pke}")
 
 # Both ends of one situation are one key, in Intangibles (the rule: anything about both offense and defense goes there):
 # after timeouts, late and close, baseline / sideline inbounds. Each end keeps its own sentences, ours first.

@@ -43,7 +43,12 @@
   "OyvF2cwiTSWFXXJTihWSGA": "6ac6ebd45f0868330fda44be",
   "aiWMiQhfT3OGeaID9Y4CBg": "6ac6eaa9f34389564523160e",
   "CZl8fKnITlKwW8quR1YdKQ": "6abc2b19e604532b55781421",
-  "B2IaXvR5TxSPIwushlMekw": "6ac862d5782e5b131936e666"
+  "B2IaXvR5TxSPIwushlMekw": "6ac862d5782e5b131936e666",
+  "zJh8xCgsRQWpz9LHETo3oA": "6abd25e20176c722b4b4d115",
+  "uDsFKJSDTJShiGiVBwRnPg": "6abd25e20176c722b4b4d11e",
+  "0x_hninSReSr8O18nP83vQ": "6ac00955df179fe22a4305ae",
+  "pmV1wZIPRVOtxermxjth8A": "6ac00955df179fe22a4305ad",
+  "bixUsvh4QpmHj8c3KYANYA": "6ac006fcc868879c1f694ef4"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -401,5 +406,46 @@
     "C. Reece Breitenbach"
    ]
   }
+ },
+ "6abd25e20176c722b4b4d11e": {
+  "starters": {
+   "HamlinePipers": [
+    "Ethan Wall-Atim",
+    "Raoul Vaidya",
+    "Kaden Braxton",
+    "Dane DeDominces",
+    "Logan Kunz"
+   ],
+   "UWRiverFalls": [
+    "Reid Tengblad",
+    "Micah Thompson",
+    "Reggie Postel",
+    "Arhan Bayramlar",
+    "Owen Havlik"
+   ]
+  }
+ },
+ "6ac00955df179fe22a4305ad": {
+  "starters": {
+   "UWEauClaire": [
+    "Roan Demovsky",
+    "Luke Reder",
+    "Tyler Haney",
+    "Marley Baah-Yeboah",
+    "Roman Richards"
+   ],
+   "StNorbert": [
+    "Will Stuckey",
+    "Ryan Brown",
+    "Connor Pytleski",
+    "Cole Uhlenbrauck",
+    "Reid Rosseland"
+   ]
+  }
+ },
+ "6abd25e20176c722b4b4d115": {
+  "date": "2026-12-05",
+  "label": "Hamline Pipers vs Wisconsin-(Eau Claire) Blugold",
+  "for": ""
  }
 }

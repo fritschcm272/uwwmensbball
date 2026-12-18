@@ -738,3 +738,7 @@ if _pn_problems:
 # and the numbers above disagree about a player -- see parser_lib\85b_read_reconcile.py. Run from here (not from a
 # notebook cell of its own) so every job that writes the notes also checks them.
 run_section("85b_read_reconcile")
+
+# CONFIRMED CHANGE (requested 12/18: make the "Plays Like" models "much better using all the data we have available"). Plays
+# like v2 -- see parser_lib\85c_plays_like.py. Run here, once the roles, play types and Synergy data exist.
+run_section("85c_plays_like")
