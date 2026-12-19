@@ -1,6 +1,5 @@
 opponent,area,subject,detail,is_sample
-Caltech Beavers,Opponent player,Ryan Rodrigue,10.3 ppg comes from 3 of 9 games on film -- confirm his status and role.,False
-Caltech Beavers,Opponent lineups,39 of 48 units,under 8 minutes together -- no reads or keys are drawn from them.,False
-Caltech Beavers,Style matchups,Teams like them we've played,"best match confidence is 29% -- context, not evidence.",False
-Caltech Beavers,Style matchups,Teams like us,"best match confidence is 29% -- context, not evidence.",False
-Caltech Beavers,Our player flags,15 flag(s),"rest on fewer than 10 attempts -- use for film review, not rotation calls.",False
+Coe Kohawks,Opponent lineups,103 of 109 units,under 8 minutes together -- no reads or keys are drawn from them.,False
+Coe Kohawks,Style matchups,Teams like them we've played,"best match confidence is 29% -- context, not evidence.",False
+Coe Kohawks,Style matchups,Teams like us,"best match confidence is 29% -- context, not evidence.",False
+Coe Kohawks,Our player flags,21 flag(s),"rest on fewer than 10 attempts -- use for film review, not rotation calls.",False

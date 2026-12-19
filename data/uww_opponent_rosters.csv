@@ -16,12 +16,12 @@ Ripon Red Hawks,2026-11-14,#11,Sam Leoni,G,"6'1""",,JR,Bench,Driver/Shooter | Li
 Ripon Red Hawks,2026-11-14,#2,Landon Lee,G,"5'10""",,SO,Bench,Driver/Shooter,Stop early in transition | No C&S 3's,True,Movement Shooter,Synergy clips (low sample),Low Activity,play-by-play only
 Ripon Red Hawks,2026-11-14,#42,Jack Field,F,"6'7""",195 lbs,SR,Bench,Shooter/Driver | Hunts the C&S 3,No C&S 3's | Stunt the pick and pop,True,Post Scorer,Synergy clips (low sample),Mobile Big,play-by-play only
 Ripon Red Hawks,2026-11-14,#4,Joey Daun,G,"6'2""",,SO,Bench,Shooter | Leading scorer in last game (4 made 3's),No C&S 3's,True,Secondary Ball Handler,position only,Low Activity,play-by-play only
-Elmhurst Bluejays,2026-11-18,#0,Jack Cherry,G,"6'2""",190 lbs,JR,Starter,"PG, looking to push in transition | Shooter/Driver | Will pull up on drives",Get him STOPPED in Transition | No C & S 3's | Keep out of the paint!,True,Secondary Ball Handler,Synergy clips (low sample),Point of Attack,play-by-play only
-Elmhurst Bluejays,2026-11-18,#21,Talen Pearson,G,"6'5""",185 lbs,JR,Starter,Shooter/Driver | Moves the ball/looks for others,Closeout with high hand | No C&S 3's,True,Stationary Shooter,Synergy clips (low sample),Low Activity,play-by-play only
-Elmhurst Bluejays,2026-11-18,#1,Dominic Trelenberg,F,"6'5""",205 lbs,GR,Starter,"LH 3 level scorer, likes to post | Straight line drives, prefers LHD. | Loves to curl off screens & finish",Anticipate quick 1st step (LHD) | Be physical & fight over screens (CHASE v. Handoffs) | Box Out!!,True,Versatile Big,Synergy play types (low sample),Mobile Big,play-by-play only
+Elmhurst Bluejays,2026-11-18,#0,Jack Cherry,G,"6'2""",190 lbs,JR,Starter,"PG, looking to push in transition | Shooter/Driver | Will pull up on drives",Get him STOPPED in Transition | No C & S 3's | Keep out of the paint!,True,Secondary Ball Handler,Synergy clips (low sample),Low Activity,play-by-play only
+Elmhurst Bluejays,2026-11-18,#21,Talen Pearson,G,"6'5""",185 lbs,JR,Starter,Shooter/Driver | Moves the ball/looks for others,Closeout with high hand | No C&S 3's,True,Stationary Shooter,Synergy play types (low sample),Low Activity,play-by-play only
+Elmhurst Bluejays,2026-11-18,#1,Dominic Trelenberg,F,"6'5""",205 lbs,GR,Starter,"LH 3 level scorer, likes to post | Straight line drives, prefers LHD. | Loves to curl off screens & finish",Anticipate quick 1st step (LHD) | Be physical & fight over screens (CHASE v. Handoffs) | Box Out!!,True,Movement Shooter,Synergy play types (low sample),Wing Stopper,play-by-play only
 Elmhurst Bluejays,2026-11-18,#15,Vinnie Adjahoungbeta,F,"6'5""",215 lbs,JR,Starter,"3 level scorer (Shoots, drives, & posts) | RH but prefers LHD | Rebounds very hard (10/game)",No C&S 3's | Anticipate LHD | BOX OUT!!!,True,Stationary Shooter,Synergy play types (low sample),Helper,play-by-play only
-Elmhurst Bluejays,2026-11-18,#40,Aidyn Boone,F,"6'5""",245 lbs,SR,Starter,Shooter/Driver | Hunts Pick & Pop or Ghost screen 3's | Likes to slip screens to the rim/LS in post,Expect pops after screens on & off ball | No C&S 3's!! | Box Out,True,Athletic Finisher,Synergy clips (low sample),Wing Stopper,play-by-play only
-Elmhurst Bluejays,2026-11-18,#10,Chris Ketchum,G,"6'5""",205 lbs,JR,Bench,Driver/Cutter | Good athlete and offensive rebounder,MUST BOX OUT!! | See ball and man,True,Athletic Finisher,play-by-play only (low sample),Helper,play-by-play only
+Elmhurst Bluejays,2026-11-18,#40,Aidyn Boone,F,"6'5""",245 lbs,SR,Starter,Shooter/Driver | Hunts Pick & Pop or Ghost screen 3's | Likes to slip screens to the rim/LS in post,Expect pops after screens on & off ball | No C&S 3's!! | Box Out,True,Movement Shooter,Synergy play types (low sample),Helper,play-by-play only
+Elmhurst Bluejays,2026-11-18,#10,Chris Ketchum,G,"6'5""",205 lbs,JR,Bench,Driver/Cutter | Good athlete and offensive rebounder,MUST BOX OUT!! | See ball and man,True,Secondary Ball Handler,Synergy play types (low sample),Helper,play-by-play only
 Elmhurst Bluejays,2026-11-18,#4,EJ Marshall,G,"6'0""",180 lbs,SR,Bench,Drive 1st | Prefers RHD,Anticipate RHD | Cut him off in transition,True,Secondary Ball Handler,Synergy clips (low sample),Low Activity,play-by-play only
 Elmhurst Bluejays,2026-11-18,#2,Luke Smith,G,"6'0""",185 lbs,SO,Bench,Ball handler | Shooter/Driver | C&S 3's,No Rhythm C&S 3's | Force tough finishes | Attack him off the bounce,True,Movement Shooter,Synergy play types (low sample),Low Activity,play-by-play only
 Elmhurst Bluejays,2026-11-18,#20,Andy Colvin,F,"6'8""",200 lbs,SO,Bench,Scores on drop-offs | Offensive rebounding threat,Must box out | Attack him inside,True,Stretch Big,Synergy clips (low sample),Mobile Big,play-by-play only
@@ -68,21 +68,44 @@ Alma Scots,2026-12-12,#1,Elijah Sykes,G,"5'10""",165 lbs,SO,Bench,Driver/Shooter
 Alma Scots,2026-12-12,#40,Dalton Dudas,C,"6'8""",205 lbs,FR,Bench,Non-Shooter | LS/RH in post,NLS | Be a helper!!,True,Post Scorer,Synergy clips (low sample),Anchor Big,play-by-play only
 Alma Scots,2026-12-12,#15,Preston Malpass,F,"6'7""",185 lbs,JR,Bench,Driver/Shooter,Be physical,True,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
 Alma Scots,2026-12-12,#5,Derian Williams,G,"5'10""",150 lbs,JR,Bench,Driver/Shooter,Keep him in front,True,Stationary Shooter,Synergy clips (low sample),Low Activity,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#0,Tony Angelo,PG,"5'10""",165 lbs,JR,Starter,Quick PG | Driver/Shooter,Stop ball in transition | Guard & contest without fouling,True,Secondary Ball Handler,position only,Point of Attack,position only
+Cal Lutheran Kingsmen,2026-12-18,#0,Tony Angelo,PG,"5'10""",165 lbs,JR,Starter,Quick PG | Driver/Shooter,Stop ball in transition | Guard & contest without fouling,True,Slasher,Synergy clips (low sample),Point of Attack,play-by-play only
 Cal Lutheran Kingsmen,2026-12-18,#9,Cade Collins,G,"6'4""",190 lbs,SR,Starter,Shooter/Driver | C & S 3's | Runs the wing hard in transition,No C & S 3's | Locate & stop in transition,True,Stationary Shooter,Synergy clips (low sample),Low Activity,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#5,Aidan Crawford,G,"6'4""",180 lbs,JR,Starter,Driver/Shooter | Looking to score in transition | Moves without the ball - C & S 3's,Must stop in transition | No open C &S 3's,True,Athletic Finisher,Synergy play types (low sample),Low Activity,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#10,Matthew Verkamp,G,"6'4""",205 lbs,SR,Starter,Driver/Shooter - scores well in transition | Prefers RHD & RH finishes | Will post up - LS/RH,Stop early in transition | Anticipate RHD and LS in post | No C & S 3's,True,Off Screen Shooter,Synergy play types (low sample),Low Activity,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#35,Josh DeVore,F,"6'8""",220 lbs,JR,Starter,"Driver/Shooter, likes to spin off the dribble | Looking to run & score in transition | Good cutter (slips & back cuts)",Find him in transition | Keep vision at all times-NO BACK CUTS | Anticipate drive and spins when cut off,True,Movement Shooter,Synergy clips (low sample),Helper,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#13,Jaden Young,G,"6'2""",180 lbs,SR,Bench,Shooter/Driver | Transition & C & S 3's | Prefers LHD,No C & S 3's | Stop early in transition | Anticipate LHD,True,Movement Shooter,Synergy clips (low sample),Low Activity,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#15,Cody Shen,G,"6'3""",185 lbs,SO,Bench,Driver/Shooter | Aggressive in transition,Stop ball early in transition | Keep out of the paint,True,Athletic Finisher,play-by-play only (low sample),Helper,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#3,Hunter Marumoto,G,"6'3""",185 lbs,JR,Bench,Shooter/Driver | Sprints in transition | Prefers RHD,Anticipate RHD | Pressure & Disrupt!,True,Movement Shooter,Synergy clips (low sample),Low Activity,play-by-play only
-Cal Lutheran Kingsmen,2026-12-18,#8,Joseph Seifu,G,"6'7""",210 lbs,FR,Bench,LH Shooter | C & S and transition 3's,No C & S 3's | Be Physical!,True,Athletic Finisher,Synergy clips (low sample),Helper,play-by-play only
-Caltech Beavers,2026-12-19,#13,Josh Balami,GUARD/WING,"6'2""",,JR,Starter,Driver First | Prefers RHD | Will push in transition,Anticipate RHD | Pick up early & PRESSURE,True,Slasher,Synergy play types,Low Activity,play-by-play only
-Caltech Beavers,2026-12-19,#22,Chase Williamson,GUARD/WING,"6'3""",,JR,Starter,Driver/Shooter | Good in transition & with C & S 3's | Will post- back you down or face up & attack,Stop early in transition | No C & S 3's | Win bumps in the post,True,Movement Shooter,Synergy play types,Point of Attack,play-by-play only
-Caltech Beavers,2026-12-19,#30,Ido Geffen,GUARD/WING,"6'4""",,SO,Starter,Shooter/Driver | C & S 3's | Likes to attack off ball screens,No C & S 3's | PRESSURE HIM,True,Stationary Shooter,Synergy play types,Point of Attack,play-by-play only
-Caltech Beavers,2026-12-19,#32,Finnegan Fancher,WING/CENT,"6'9""",,SO,Starter,LH Post - RS/LH in post | Capable shooter | Crashes the boards,NRS | No C & S 3's | MUST BOX OUT,True,Stationary Shooter,Synergy play types,Anchor Big,play-by-play only
-Caltech Beavers,2026-12-19,#33,Stuart Florescu,C,"6'8""",,JR,Starter,Post player | LS/RH in post | Loves jump hook,NLS | Extend his catches off the block,True,Post Scorer,Synergy play types,Anchor Big,play-by-play only
-Caltech Beavers,2026-12-19,#5,Pranit Gunjal,WING/CENT,"6'7""",,SR,Bench,LH Post - will go both shoulders | Good cutter/flasher | Does not like pressure/physicality,NLS | Keep vision | Be PHYSICAL,True,Athletic Finisher,Synergy play types,Anchor Big,play-by-play only
-Caltech Beavers,2026-12-19,#3,Dagemawi Getachew,G,"5'10""",,SR,Bench,LH Shooter | C & S 3's,No C & S 3's,True,Stationary Shooter,Synergy play types (low sample),Low Activity,play-by-play only
-Caltech Beavers,2026-12-19,#24,Anthony Liu,G,"6'3""",,FR,Bench,C & S 3's,No C & S 3's,True,Stationary Shooter,play-by-play only (low sample),Low Activity,play-by-play only
-Caltech Beavers,2026-12-19,#15,Ryan Rodrigue,GUARD/WING,"6'3""",,SO,Bench,Driver/Shooter- prefers RHD | Attacks in transition | C & S 3's,Anticipate RHD | No C & S 3's | Stop in transition,True,Slasher,Synergy play types (low sample),Point of Attack,play-by-play only
+Cal Lutheran Kingsmen,2026-12-18,#5,Aidan Crawford,G,"6'4""",180 lbs,JR,Starter,Driver/Shooter | Looking to score in transition | Moves without the ball - C & S 3's,Must stop in transition | No open C &S 3's,True,Movement Shooter,Synergy clips (low sample),Low Activity,play-by-play only
+Cal Lutheran Kingsmen,2026-12-18,#10,Matthew Verkamp,G,"6'4""",205 lbs,SR,Starter,Driver/Shooter - scores well in transition | Prefers RHD & RH finishes | Will post up - LS/RH,Stop early in transition | Anticipate RHD and LS in post | No C & S 3's,True,Off Screen Shooter,Synergy clips (low sample),Helper,play-by-play only
+Cal Lutheran Kingsmen,2026-12-18,#35,Josh DeVore,F,"6'8""",220 lbs,JR,Starter,"Driver/Shooter, likes to spin off the dribble | Looking to run & score in transition | Good cutter (slips & back cuts)",Find him in transition | Keep vision at all times-NO BACK CUTS | Anticipate drive and spins when cut off,True,Movement Shooter,Synergy clips (low sample),Low Activity,play-by-play only
+Cal Lutheran Kingsmen,2026-12-18,#13,Jaden Young,G,"6'2""",180 lbs,SR,Bench,Shooter/Driver | Transition & C & S 3's | Prefers LHD,No C & S 3's | Stop early in transition | Anticipate LHD,True,Movement Shooter,Synergy clips (low sample),Point of Attack,play-by-play only
+Cal Lutheran Kingsmen,2026-12-18,#15,Cody Shen,G,"6'3""",185 lbs,SO,Bench,Driver/Shooter | Aggressive in transition,Stop ball early in transition | Keep out of the paint,True,Athletic Finisher,play-by-play only (low sample),Point of Attack,play-by-play only
+Cal Lutheran Kingsmen,2026-12-18,#3,Hunter Marumoto,G,"6'3""",185 lbs,JR,Bench,Shooter/Driver | Sprints in transition | Prefers RHD,Anticipate RHD | Pressure & Disrupt!,True,Secondary Ball Handler,position only,Point of Attack,position only
+Cal Lutheran Kingsmen,2026-12-18,#8,Joseph Seifu,G,"6'7""",210 lbs,FR,Bench,LH Shooter | C & S and transition 3's,No C & S 3's | Be Physical!,True,Movement Shooter,Synergy clips (low sample),Low Activity,play-by-play only
+Caltech Beavers,2026-12-19,#13,Josh Balami,GUARD/WING,"6'2""",,JR,Starter,Driver First | Prefers RHD | Will push in transition,Anticipate RHD | Pick up early & PRESSURE,True,Secondary Ball Handler,position only,Point of Attack,position only
+Caltech Beavers,2026-12-19,#22,Chase Williamson,GUARD/WING,"6'3""",,JR,Starter,Driver/Shooter | Good in transition & with C & S 3's | Will post- back you down or face up & attack,Stop early in transition | No C & S 3's | Win bumps in the post,True,Secondary Ball Handler,position only,Point of Attack,position only
+Caltech Beavers,2026-12-19,#30,Ido Geffen,GUARD/WING,"6'4""",,SO,Starter,Shooter/Driver | C & S 3's | Likes to attack off ball screens,No C & S 3's | PRESSURE HIM,True,Secondary Ball Handler,position only,Point of Attack,position only
+Caltech Beavers,2026-12-19,#32,Finnegan Fancher,WING/CENT,"6'9""",,SO,Starter,LH Post - RS/LH in post | Capable shooter | Crashes the boards,NRS | No C & S 3's | MUST BOX OUT,True,Secondary Ball Handler,position only,Anchor Big,position only
+Caltech Beavers,2026-12-19,#33,Stuart Florescu,C,"6'8""",,JR,Starter,Post player | LS/RH in post | Loves jump hook,NLS | Extend his catches off the block,True,Roll & Cut Big,position only,Anchor Big,position only
+Caltech Beavers,2026-12-19,#5,Pranit Gunjal,WING/CENT,"6'7""",,SR,Bench,LH Post - will go both shoulders | Good cutter/flasher | Does not like pressure/physicality,NLS | Keep vision | Be PHYSICAL,True,Secondary Ball Handler,position only,Anchor Big,position only
+Caltech Beavers,2026-12-19,#3,Dagemawi Getachew,G,"5'10""",,SR,Bench,LH Shooter | C & S 3's,No C & S 3's,True,Secondary Ball Handler,position only,Point of Attack,position only
+Caltech Beavers,2026-12-19,#24,Anthony Liu,G,"6'3""",,FR,Bench,C & S 3's,No C & S 3's,True,Secondary Ball Handler,position only,Point of Attack,position only
+Caltech Beavers,2026-12-19,#15,Ryan Rodrigue,GUARD/WING,"6'3""",,SO,Bench,Driver/Shooter- prefers RHD | Attacks in transition | C & S 3's,Anticipate RHD | No C & S 3's | Stop in transition,True,Secondary Ball Handler,position only,Point of Attack,position only
+Coe Kohawks,2026-12-29,,Adam Awender,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Adin Kurak,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Aleks Jajic,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Amani Robinson,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Austin Beeson,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Benno Cooper,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Blake Colvin,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,C. Reece Breitenbach,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Coehn Nitzel,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Dominic Rhoden,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Ethan Anderson,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Jackson Bowman,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Jackson Newell,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Jay Akin,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Joey Cook,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,John Elbe,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Joseph Haubert,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Kaleb Wilgenbusch,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Kanyon Bryte,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Levi Rubin,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Will Wehr,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Wyatt Srsen,,,,,Bench,,,False,,,,
+Coe Kohawks,2026-12-29,,Zach Strauss,,,,,Bench,,,False,,,,

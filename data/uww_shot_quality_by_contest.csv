@@ -1,3 +1,5 @@
 opponent,contest_level,freq_pct,fg_pct,note,is_sample
-Caltech Beavers,Open (Synergy's tag),60,36,"25 shots, 54% eFG, 96% of them threes; we allow 53% eFG on open shots (62)",False
-Caltech Beavers,Guarded (Synergy's tag),40,12,"17 shots, 18% eFG, 94% of them threes; we allow 59% eFG on guarded shots (63)",False
+Coe Kohawks,Wide open (no closeout),15,58,Mostly transition and scramble situations,True
+Coe Kohawks,"Open (closeout, no contest)",30,44,Will Wehr shoots this well above the others,True
+Coe Kohawks,"Contested (hand up, on time)",40,33,Team average drops hard here,True
+Coe Kohawks,Tightly contested (late or rushed),15,19,Mostly late-clock possessions,True

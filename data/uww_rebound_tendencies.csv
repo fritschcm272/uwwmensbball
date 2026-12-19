@@ -1,11 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
-Caltech Beavers,Their missed layup / dunk,25,"Chase Williamson (6), Pranit Gunjal (4), Stuart Florescu (3)",25% offensive rebound on 79 of 94 misses (15 unpaired),False
-Caltech Beavers,Their missed two-point jumper,15,"Finnegan Fancher (4), Chase Williamson (2), Ido Geffen (1)",15% offensive rebound on 53 of 60 misses (7 unpaired),False
-Caltech Beavers,Their missed three,20,"Pranit Gunjal (6), Finnegan Fancher (5), Ido Geffen (3)",20% offensive rebound on 106 of 123 misses (17 unpaired),False
-Caltech Beavers,Their missed free throw,30,"Stuart Florescu (5), Finnegan Fancher (2), Chase Williamson (1)",30% offensive rebound on 27 of 35 misses (8 unpaired),False
-Caltech Beavers,All their misses,22,"Finnegan Fancher (14), Chase Williamson (11), Pranit Gunjal (11)",22% offensive rebound on 265 of 312 misses (47 unpaired),False
-Caltech Beavers,Opponent missed layup / dunk,69,"Ido Geffen (19), Stuart Florescu (15), Chase Williamson (9)",They secure 69% of 87 opponent misses (9 unpaired),False
-Caltech Beavers,Opponent missed two-point jumper,69,"Stuart Florescu (10), Chase Williamson (9), Finnegan Fancher (6)",They secure 69% of 55 opponent misses (9 unpaired),False
-Caltech Beavers,Opponent missed three,59,"Stuart Florescu (17), Chase Williamson (15), Ido Geffen (14)",They secure 59% of 127 opponent misses (24 unpaired),False
-Caltech Beavers,Opponent missed free throw,69,"Stuart Florescu (5), Pranit Gunjal (2), Finnegan Fancher (1)",They secure 69% of 13 opponent misses (2 unpaired),False
-Caltech Beavers,All opponent misses,65,"Stuart Florescu (47), Ido Geffen (39), Chase Williamson (33)",They secure 65% of 282 opponent misses (44 unpaired),False
+Coe Kohawks,Their missed layup / dunk,30,"Kanyon Bryte (8), Jackson Bowman (6), Kaleb Wilgenbusch (4)",30% offensive rebound on 84 of 96 misses (12 unpaired),False
+Coe Kohawks,Their missed two-point jumper,33,"Kanyon Bryte (4), Amani Robinson (3), Jackson Newell (2)",33% offensive rebound on 36 of 38 misses (2 unpaired),False
+Coe Kohawks,Their missed three,24,"Kanyon Bryte (9), Kaleb Wilgenbusch (2), Jackson Bowman (2)",24% offensive rebound on 74 of 83 misses (9 unpaired),False
+Coe Kohawks,Their missed free throw,14,"Kanyon Bryte (1), Dominic Rhoden (1), Austin Beeson (1)",14% offensive rebound on 22 of 28 misses (6 unpaired),False
+Coe Kohawks,All their misses,27,"Kanyon Bryte (22), Jackson Bowman (9), Kaleb Wilgenbusch (6)",27% offensive rebound on 216 of 245 misses (29 unpaired),False
+Coe Kohawks,Opponent missed layup / dunk,71,"Kanyon Bryte (10), C. Reece Breitenbach (9), Jackson Bowman (7)",They secure 71% of 69 opponent misses (5 unpaired),False
+Coe Kohawks,Opponent missed two-point jumper,82,"Kanyon Bryte (12), C. Reece Breitenbach (9), Jackson Bowman (7)",They secure 82% of 57 opponent misses (3 unpaired),False
+Coe Kohawks,Opponent missed three,65,"Kanyon Bryte (15), Jackson Bowman (11), C. Reece Breitenbach (11)",They secure 65% of 108 opponent misses (11 unpaired),False
+Coe Kohawks,Opponent missed free throw,100,"Will Wehr (4), Dominic Rhoden (2), Jackson Bowman (2)",They secure 100% of 16 opponent misses (4 unpaired),False
+Coe Kohawks,All opponent misses,73,"Kanyon Bryte (38), C. Reece Breitenbach (30), Jackson Bowman (27)",They secure 73% of 250 opponent misses (23 unpaired),False

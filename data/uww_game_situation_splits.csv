@@ -1,4 +1,4 @@
 opponent,situation,ppp,primary_actions,note,is_sample
-Caltech Beavers,Leading by 10+,0.85,"Slows down, more Hi-Lo DHO",Stops running in transition,True
-Caltech Beavers,Trailing by 10+,1.15,"More ball screens, faster pace",Chase Williamson takes over possessions,True
-Caltech Beavers,"Clutch (last 5 min, margin ≤ 8)",0.97,Isolation for Chase Williamson,Goes away from their sets late,True
+Coe Kohawks,Leading by 10+,0.85,"Slows down, more Hi-Lo DHO",Stops running in transition,True
+Coe Kohawks,Trailing by 10+,1.15,"More ball screens, faster pace",Kanyon Bryte takes over possessions,True
+Coe Kohawks,"Clutch (last 5 min, margin ≤ 8)",0.97,Isolation for Kanyon Bryte,Goes away from their sets late,True

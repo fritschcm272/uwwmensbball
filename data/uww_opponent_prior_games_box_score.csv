@@ -1,208 +1,204 @@
 opponent,game_date,team,player,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,AST,STL,BLK,TO,PF,REB,FG%,3P%,FT%,MIN,started
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Aiden Hall,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,,0.7,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Colton Gray,11,2,4,0,1,7,8,2,3,1,2,0,1,2,5,50.0,0.0,87.5,32.1,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Colton Kelley,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,,2.7,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Ethan Hanning,15,6,11,2,3,1,1,4,2,0,0,0,0,1,6,54.5,66.7,100.0,6.3,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Grady Walker,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Jackson Young,3,1,2,1,2,0,0,1,1,1,0,0,1,0,2,50.0,50.0,,11.8,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Jayden Gray,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,19.5,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Joe Joe Ivankovich,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.7,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Jordan Dollar,6,2,9,2,6,0,0,0,1,0,1,0,0,0,1,22.2,33.3,,27.6,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Kai Morphy,5,2,7,0,5,1,1,0,3,2,1,1,2,2,3,28.6,0.0,100.0,32.9,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Keshon Mims,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,0.7,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Null null,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0.0,,,0.0,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Paul Foster,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Ryan Gov,15,6,11,0,4,3,4,1,5,1,3,0,2,0,6,54.5,0.0,75.0,28.2,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Souleymane Barro,0,0,0,0,0,0,0,0,0,0,1,1,0,4,0,,,,0.8,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Tobias Aisien,10,3,13,2,6,2,3,1,3,3,1,0,3,1,4,23.1,33.3,66.7,27.8,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Tolu Babs-Ajayi,4,2,4,0,0,0,0,2,3,0,1,3,0,2,5,50.0,,,6.7,False
-Azusa Pacific Cougars,2026-11-17,Azusa Pacific Cougars,Toluwani Babs-Ajayi,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0.0,,,19.5,False
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Anthony Liu,0,0,2,0,0,0,0,0,2,0,0,0,1,3,2,0.0,,,12.0,False
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Chase Williamson,17,5,9,0,1,7,12,1,6,0,0,0,5,4,7,55.6,0.0,58.3,33.8,True
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Dagemawi Getachew,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.6,False
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Finnegan Fancher,6,2,7,0,1,2,7,1,7,0,0,0,1,0,8,28.6,0.0,28.6,37.0,True
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Ido Geffen,8,2,5,0,0,4,4,0,6,1,1,0,3,4,6,40.0,,100.0,35.7,True
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Josh Balami,4,1,5,0,2,2,2,0,4,0,1,0,6,2,4,20.0,0.0,100.0,37.0,True
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Pranit Gunjal,2,1,2,0,0,0,0,0,2,0,0,0,0,1,2,50.0,,,23.1,False
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,Stuart Florescu,10,5,8,0,0,0,0,0,1,0,2,0,5,5,1,62.5,,,16.5,True
-Bates Bobcats,2026-12-17,Bates Bobcats,Aidan Lawlor,13,5,8,2,5,1,6,2,7,2,0,0,2,4,9,62.5,40.0,16.7,16.6,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Babacar Pouye,13,4,6,1,2,4,4,1,4,1,0,1,0,0,5,66.7,50.0,100.0,12.5,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Ben Johnson,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,,,,6.5,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Ben Leach,5,2,3,0,0,1,2,3,1,0,0,0,2,3,4,66.7,,50.0,14.0,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Brady Palladino,4,1,2,0,1,2,2,0,0,1,0,0,0,3,0,50.0,0.0,100.0,6.5,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Charlie Williams,8,4,5,0,0,0,0,1,2,0,2,0,0,0,3,80.0,,,16.5,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Chris Bianco,4,2,5,0,3,0,0,2,2,0,0,0,2,3,4,40.0,0.0,,10.8,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Chris Camozzi,10,2,2,2,2,4,4,0,2,3,1,1,0,2,2,100.0,100.0,100.0,16.1,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Cole Decker,5,2,8,1,2,0,0,0,0,1,1,0,0,0,0,25.0,50.0,,16.8,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Jamari Robinson,7,2,9,1,4,2,2,0,5,3,0,0,0,1,5,22.2,25.0,100.0,17.7,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Joseph Rooney,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0.0,,,4.9,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Matthew Kollins,6,2,4,2,2,0,0,0,2,1,0,0,0,1,2,50.0,100.0,,6.5,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Noah Miller,6,3,7,0,1,0,0,1,3,1,0,0,1,3,4,42.9,0.0,,18.5,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Theo Falkenhain,10,4,5,2,3,0,0,1,1,0,0,0,2,2,2,80.0,66.7,,17.5,False
-Bates Bobcats,2026-12-17,Bates Bobcats,Tyler Smith,3,1,3,0,1,1,2,0,0,3,1,0,0,1,0,33.3,0.0,50.0,15.9,False
-Bates Bobcats,2026-12-17,Caltech Beavers,Anthony Liu,1,0,2,0,2,1,2,0,1,0,0,1,0,0,1,0.0,0.0,50.0,9.2,False
-Bates Bobcats,2026-12-17,Caltech Beavers,Chase Williamson,12,3,8,0,2,6,8,1,2,1,0,0,5,4,3,37.5,0.0,75.0,29.0,True
-Bates Bobcats,2026-12-17,Caltech Beavers,Dagemawi Getachew,1,0,0,0,0,1,2,0,1,2,0,0,0,2,1,,,50.0,20.8,True
-Bates Bobcats,2026-12-17,Caltech Beavers,Finnegan Fancher,7,3,10,1,3,0,0,0,6,2,0,0,2,3,6,30.0,33.3,,32.9,True
-Bates Bobcats,2026-12-17,Caltech Beavers,Ido Geffen,19,6,10,3,5,4,5,0,5,0,3,0,1,2,5,60.0,60.0,80.0,33.0,True
-Bates Bobcats,2026-12-17,Caltech Beavers,Pranit Gunjal,7,3,7,0,0,1,3,3,0,1,0,0,0,1,3,42.9,,33.3,19.6,False
-Bates Bobcats,2026-12-17,Caltech Beavers,Ryan Rodrigue,10,2,9,1,4,5,7,1,2,2,0,0,2,2,3,22.2,25.0,71.4,26.3,False
-Bates Bobcats,2026-12-17,Caltech Beavers,Stuart Florescu,14,4,13,0,0,6,7,2,4,1,0,0,2,0,6,30.8,,85.7,26.6,True
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Aidan Crawford,12,5,11,2,3,0,0,2,3,0,0,0,2,1,5,45.5,66.7,,15.9,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Cade Collins,10,4,5,2,3,0,0,1,0,0,0,0,1,1,1,80.0,66.7,,14.0,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Chris Cain,5,0,2,0,0,5,6,5,4,2,1,0,1,2,9,0.0,,83.3,14.6,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Cody Shen,6,2,3,0,1,2,2,0,2,0,2,0,0,0,2,66.7,0.0,100.0,6.8,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Danny Ryan,0,0,0,0,0,0,0,0,3,1,1,0,0,2,3,,,,12.7,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Dante Ventura,3,1,5,1,3,0,0,1,1,1,0,0,0,0,2,20.0,33.3,,13.7,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Deuce Kellogg,4,2,3,0,1,0,0,0,0,0,1,0,0,1,0,66.7,0.0,,5.3,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Hunter Marumoto,5,2,2,1,1,0,1,0,1,4,0,0,1,1,1,100.0,100.0,0.0,16.6,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Isaiah Clark,0,0,2,0,1,0,0,0,0,1,0,0,0,2,0,0.0,0.0,,4.6,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Jaden Young,7,3,5,1,2,0,1,0,0,1,0,0,0,2,0,60.0,50.0,0.0,18.1,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Joseph Seifu,2,1,2,0,0,0,0,0,2,2,1,1,0,1,2,50.0,,,19.4,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Josh DeVore,2,1,3,0,2,0,0,0,6,2,2,1,2,1,6,33.3,0.0,,17.2,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Kayden Lamebull-Ingram,5,2,3,1,1,0,0,1,1,2,1,0,1,1,2,66.7,100.0,,10.2,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Matthew Verkamp,24,8,15,3,6,5,6,0,6,1,0,0,0,0,6,53.3,50.0,83.3,23.2,False
-Cal Lutheran Kingsmen,2026-12-05,Cal Lutheran Kingsmen,Theodore Wilson,2,1,2,0,1,0,0,0,0,0,0,0,0,2,0,50.0,0.0,,4.9,False
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Anthony Liu,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0.0,,,11.2,False
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Chase Williamson,20,7,15,4,9,2,5,3,1,1,1,0,4,3,4,46.7,44.4,40.0,35.4,True
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Dagemawi Getachew,3,1,2,1,1,0,0,0,0,0,1,0,1,1,0,50.0,100.0,,7.5,False
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Finnegan Fancher,2,1,3,0,1,0,0,0,1,0,0,0,1,5,1,33.3,0.0,,14.4,True
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Ido Geffen,6,2,14,1,11,1,2,1,5,1,2,0,2,2,6,14.3,9.1,50.0,34.4,True
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Josh Balami,2,1,7,0,2,0,1,0,0,1,0,0,3,3,0,14.3,0.0,0.0,31.4,True
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Pranit Gunjal,11,5,8,0,1,1,1,3,1,2,0,0,1,2,4,62.5,0.0,100.0,27.8,False
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,Stuart Florescu,6,3,9,0,1,0,0,1,8,3,0,1,2,1,9,33.3,0.0,,35.3,True
-Chapman Panthers,2026-12-02,Caltech Beavers,Anthony Liu,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,3.4,False
-Chapman Panthers,2026-12-02,Caltech Beavers,Chase Williamson,7,1,5,0,3,5,6,0,1,2,2,0,4,2,1,20.0,0.0,83.3,30.9,True
-Chapman Panthers,2026-12-02,Caltech Beavers,Dagemawi Getachew,0,0,0,0,0,0,0,0,0,1,0,0,0,3,0,,,,13.2,False
-Chapman Panthers,2026-12-02,Caltech Beavers,Finnegan Fancher,2,1,4,0,1,0,0,2,2,1,0,0,3,2,4,25.0,0.0,,30.8,True
-Chapman Panthers,2026-12-02,Caltech Beavers,Ido Geffen,13,5,10,3,6,0,1,1,6,1,1,1,2,3,7,50.0,50.0,0.0,35.8,True
-Chapman Panthers,2026-12-02,Caltech Beavers,Josh Balami,4,2,9,0,1,0,0,1,5,3,1,0,4,4,6,22.2,0.0,,33.8,True
-Chapman Panthers,2026-12-02,Caltech Beavers,Pranit Gunjal,6,3,4,0,1,0,0,0,3,0,0,0,1,1,3,75.0,0.0,,17.4,False
-Chapman Panthers,2026-12-02,Caltech Beavers,Stuart Florescu,14,6,12,0,2,2,5,1,1,2,0,4,3,4,2,50.0,0.0,40.0,29.8,True
-Chapman Panthers,2026-12-02,Chapman Panthers,Daniel Cojocaru,2,1,8,0,0,0,3,4,3,2,2,0,0,0,7,12.5,,0.0,17.2,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Dylan Mansour,14,3,6,2,4,6,6,2,1,3,3,0,0,2,3,50.0,50.0,100.0,19.6,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Jackson Leach,14,5,9,1,4,3,5,1,1,3,4,0,4,3,2,55.6,25.0,60.0,25.1,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Jake Sprangers,2,1,1,0,0,0,0,0,1,0,0,0,0,0,1,100.0,,,4.4,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Jamison Fox,3,1,3,1,1,0,0,7,2,0,0,0,1,2,9,33.3,100.0,,16.5,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Joe Jack,13,3,10,1,7,6,6,1,5,0,1,0,2,0,6,30.0,14.3,100.0,21.9,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Joe Keegan,16,6,10,2,5,2,2,2,3,1,0,1,0,0,5,60.0,40.0,100.0,24.6,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Kevin Benson,0,0,3,0,0,0,0,3,1,1,1,0,0,1,4,0.0,,,8.8,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Nick Sanford,5,2,6,0,2,1,1,2,0,1,1,0,0,4,2,33.3,0.0,100.0,16.6,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Ren Marchetti,0,0,3,0,1,0,0,0,0,0,1,0,0,1,0,0.0,0.0,,3.4,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Scott Schulz,7,3,5,0,1,1,1,1,2,0,0,0,0,2,3,60.0,0.0,100.0,11.9,False
-Chapman Panthers,2026-12-02,Chapman Panthers,TJ Tittelfitz,2,1,5,0,3,0,0,0,2,1,0,0,2,2,2,20.0,0.0,,15.9,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Taylor Standfield,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0.0,,,3.4,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Trevor Cadigan,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0.0,0.0,,3.7,False
-Chapman Panthers,2026-12-02,Chapman Panthers,Tysen Burton,0,0,2,0,0,0,0,1,0,0,0,0,0,0,1,0.0,,,2.2,False
-Dallas Crusaders,2026-11-21,Caltech Beavers,Anthony Liu,3,1,1,1,1,0,0,0,0,0,0,0,0,1,0,100.0,100.0,,6.4,False
-Dallas Crusaders,2026-11-21,Caltech Beavers,Chase Williamson,20,6,17,2,9,6,7,1,7,3,2,1,3,2,8,35.3,22.2,85.7,42.4,True
-Dallas Crusaders,2026-11-21,Caltech Beavers,Dagemawi Getachew,0,0,1,0,1,0,0,0,0,1,0,0,0,2,0,0.0,0.0,,20.0,False
-Dallas Crusaders,2026-11-21,Caltech Beavers,Finnegan Fancher,30,11,19,7,13,1,1,3,2,4,2,1,1,2,5,57.9,53.8,100.0,41.1,True
-Dallas Crusaders,2026-11-21,Caltech Beavers,Ido Geffen,7,3,8,1,4,0,0,0,3,2,1,0,2,3,3,37.5,25.0,,44.6,True
-Dallas Crusaders,2026-11-21,Caltech Beavers,Josh Balami,2,0,3,0,3,2,2,1,3,1,0,0,3,5,4,0.0,0.0,100.0,18.3,True
-Dallas Crusaders,2026-11-21,Caltech Beavers,Pranit Gunjal,5,2,2,0,0,1,1,1,1,0,0,0,0,0,2,100.0,,100.0,14.4,False
-Dallas Crusaders,2026-11-21,Caltech Beavers,Stuart Florescu,16,7,9,0,2,2,2,0,11,5,1,0,2,4,11,77.8,0.0,100.0,35.8,True
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Aiden Schnurr,12,5,8,2,3,0,0,1,5,2,1,0,0,3,6,62.5,66.7,,33.4,False
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Cayden Villescas,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,1.8,False
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Chandler Holmes,6,2,11,0,6,2,2,1,5,1,3,0,0,2,6,18.2,0.0,100.0,37.6,False
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Gio Gutierrez,9,4,6,1,1,0,0,0,2,1,1,1,2,4,2,66.7,100.0,,22.1,False
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Luke Paton,30,6,10,2,3,16,17,0,3,5,1,0,0,0,3,60.0,66.7,94.1,39.1,False
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Rory Coplin,2,1,2,0,1,0,0,1,1,1,0,0,2,2,2,50.0,0.0,,25.5,False
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Terrence Bryant,10,4,7,0,1,2,2,3,2,1,0,1,2,1,5,57.1,0.0,100.0,29.0,False
-Dallas Crusaders,2026-11-21,Dallas Crusaders,Thomas Fleming,12,4,15,3,10,1,1,2,3,0,0,0,3,3,5,26.7,30.0,100.0,34.2,False
-Linfield Wildcats,2026-11-23,Caltech Beavers,Anthony Liu,0,0,1,0,1,0,2,0,1,0,1,1,0,0,1,0.0,0.0,0.0,12.2,False
-Linfield Wildcats,2026-11-23,Caltech Beavers,Chase Williamson,12,4,8,2,4,2,3,0,3,2,1,0,3,0,3,50.0,50.0,66.7,35.8,True
-Linfield Wildcats,2026-11-23,Caltech Beavers,Dagemawi Getachew,6,2,2,2,2,0,0,0,1,0,1,0,0,0,1,100.0,100.0,,14.0,False
-Linfield Wildcats,2026-11-23,Caltech Beavers,Finnegan Fancher,10,4,9,0,3,2,2,1,1,2,0,3,1,1,2,44.4,0.0,100.0,35.9,True
-Linfield Wildcats,2026-11-23,Caltech Beavers,Ido Geffen,7,3,6,1,3,0,0,0,2,0,0,0,4,3,2,50.0,33.3,,25.7,True
-Linfield Wildcats,2026-11-23,Caltech Beavers,Josh Balami,13,4,14,1,3,4,6,1,3,1,0,0,2,4,4,28.6,33.3,66.7,30.6,True
-Linfield Wildcats,2026-11-23,Caltech Beavers,Pranit Gunjal,3,1,2,1,1,0,0,0,1,0,0,1,0,1,1,50.0,100.0,,11.3,False
-Linfield Wildcats,2026-11-23,Caltech Beavers,Stuart Florescu,6,2,6,1,2,1,2,1,2,5,2,0,0,1,3,33.3,50.0,50.0,33.4,True
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Dash Nicely,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,,,,7.6,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Garrett Callsen,10,5,8,0,0,0,0,4,2,0,1,0,2,4,6,62.5,,,21.9,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Gavin Perdue,22,7,14,7,11,1,2,0,4,2,0,0,0,1,4,50.0,63.6,50.0,34.3,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Jackson Bluhm,0,0,2,0,1,0,0,1,1,0,1,0,0,1,2,0.0,0.0,,9.4,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Kaden Erlenbush,10,3,5,2,2,2,3,1,2,1,1,1,1,2,3,60.0,100.0,66.7,17.8,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Kohsuke Fujiwara,9,3,5,1,2,2,2,1,6,4,0,2,1,1,7,60.0,50.0,100.0,30.2,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Max Juhala,19,8,13,3,6,0,0,3,5,3,3,0,2,4,8,61.5,50.0,,26.0,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Nalu Vargas,7,3,11,1,5,0,0,1,2,5,2,1,1,2,3,27.3,20.0,,34.5,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,Peyton Reyes,0,0,3,0,2,0,0,0,2,3,0,0,1,2,2,0.0,0.0,,17.1,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Anthony Liu,0,0,0,0,0,0,0,0,0,0,0,1,1,2,0,,,,8.4,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Chase Williamson,14,5,10,2,7,2,2,1,2,4,0,1,2,5,3,50.0,28.6,100.0,35.4,True
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Dagemawi Getachew,0,0,3,0,2,0,0,1,0,3,0,0,1,1,1,0.0,0.0,,8.4,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Finnegan Fancher,17,7,15,1,5,2,4,3,1,1,0,0,1,2,4,46.7,20.0,50.0,32.9,True
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Ido Geffen,10,4,9,1,4,1,1,2,4,4,1,1,4,2,6,44.4,25.0,100.0,34.7,True
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Pranit Gunjal,4,2,3,0,0,0,0,3,0,0,0,0,1,1,3,66.7,,,15.4,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Ryan Rodrigue,5,2,5,1,2,0,0,0,0,1,0,1,2,0,0,40.0,50.0,,31.3,True
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Caltech Beavers,Stuart Florescu,13,6,14,0,0,1,3,2,6,1,0,1,2,1,8,42.9,,33.3,30.5,True
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Andrew Del Rey,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,,4.9,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Averey Baucom,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,,,0.0,4.2,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Blaes Kane,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Brody Sheffield,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.3,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Carter Rezny,2,1,3,0,1,0,0,1,0,0,0,0,0,1,1,33.3,0.0,,5.3,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Cash McCullough,11,4,5,2,3,1,2,0,1,2,2,0,2,1,1,80.0,66.7,50.0,19.5,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Charlie Gilloth,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0.0,,,14.2,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Charlie Giloth,2,1,2,0,0,0,0,1,2,3,0,1,1,5,3,50.0,,,12.1,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Christian Winn,12,5,10,2,4,0,0,4,6,5,2,0,1,1,10,50.0,50.0,,26.8,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Devin Holmon,13,4,7,2,3,3,4,0,5,4,0,2,2,2,5,57.1,66.7,75.0,23.8,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Drew Siems,0,0,2,0,2,0,0,0,0,1,2,0,0,0,0,0.0,0.0,,6.1,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Jared Townsley,6,2,4,2,4,0,0,1,4,1,1,1,0,2,5,50.0,50.0,,19.5,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Kason Simpson,5,1,1,1,1,2,4,0,1,1,0,0,0,1,1,100.0,100.0,50.0,5.5,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Miles Debolt,3,1,1,1,1,0,0,0,0,0,0,0,1,0,0,100.0,100.0,,4.8,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Miles Parra,2,1,1,0,0,0,0,0,1,1,0,0,0,0,1,100.0,,,0.7,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Neal Mosser,4,1,4,1,4,1,2,1,0,0,0,0,0,0,1,25.0,25.0,50.0,14.0,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Payson Gillespie,7,2,3,2,3,1,2,0,1,1,0,0,0,2,1,66.7,66.7,50.0,12.1,False
-Nebraska Wesleyan Prairie Wolves,2026-11-14,Nebraska Wesleyan Prairie Wolves,Reece Carson,21,8,14,4,8,1,1,1,2,3,3,0,0,0,3,57.1,50.0,100.0,21.1,False
-Occidental Tigers,2026-11-07,Caltech Beavers,Anthony Liu,3,1,2,1,2,0,0,0,0,0,0,0,0,0,0,50.0,50.0,,5.7,False
-Occidental Tigers,2026-11-07,Caltech Beavers,Chase Williamson,12,4,11,0,1,4,4,2,7,5,3,0,4,1,9,36.4,0.0,100.0,37.2,True
-Occidental Tigers,2026-11-07,Caltech Beavers,Dagemawi Getachew,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,3.7,False
-Occidental Tigers,2026-11-07,Caltech Beavers,Finnegan Fancher,8,4,4,0,0,0,0,2,0,0,0,1,1,1,2,100.0,,,34.1,True
-Occidental Tigers,2026-11-07,Caltech Beavers,Ido Geffen,9,3,10,1,6,2,5,1,2,0,0,0,1,0,3,30.0,16.7,40.0,36.4,True
-Occidental Tigers,2026-11-07,Caltech Beavers,Pranit Gunjal,2,1,3,0,0,0,0,1,2,1,0,0,0,1,3,33.3,,,12.6,False
-Occidental Tigers,2026-11-07,Caltech Beavers,Ryan Rodrigue,16,5,14,1,4,5,7,0,3,0,3,1,1,1,3,35.7,25.0,71.4,36.3,True
-Occidental Tigers,2026-11-07,Caltech Beavers,Stuart Florescu,12,5,9,1,2,1,4,1,6,3,0,1,2,4,7,55.6,50.0,25.0,30.8,True
-Occidental Tigers,2026-11-07,Occidental Tigers,Atticus Boba,7,3,8,1,2,0,0,1,2,1,1,0,1,0,3,37.5,50.0,,24.2,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Austin Sheepo,7,3,9,1,6,0,0,0,1,3,3,0,1,2,1,33.3,16.7,,28.7,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Balin Meza,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,1.8,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Daniel Ribeiro,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,2.2,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Elias Flaim,2,1,2,0,1,0,0,0,0,0,1,0,0,0,0,50.0,0.0,,3.2,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Isaiah Gibson,4,2,4,0,1,0,0,1,2,1,1,0,0,2,3,50.0,0.0,,12.2,False
-Occidental Tigers,2026-11-07,Occidental Tigers,James Taras,7,2,6,1,3,2,2,0,2,2,0,0,1,3,2,33.3,33.3,100.0,15.3,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Kai Shadan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.8,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Knox Riemondi,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,0.0,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Mawa Silvestro,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,18.3,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Mawa Slivestro,5,2,2,1,1,0,0,0,2,3,0,1,2,2,2,100.0,100.0,,18.1,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Micah Breaux,13,6,8,1,2,0,0,1,5,4,0,0,0,3,6,75.0,50.0,,17.5,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Peter Noble,31,13,24,4,9,1,1,2,4,2,1,0,1,1,6,54.2,44.4,100.0,27.0,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Sam Seiden,0,0,1,0,1,0,0,1,0,1,1,0,2,1,1,0.0,0.0,,8.6,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Silas Coles,0,0,0,0,0,0,0,2,2,0,0,0,0,3,4,,,,17.9,False
-Occidental Tigers,2026-11-07,Occidental Tigers,Varun Madabhushi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,False
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,Chase Williamson,7,2,8,0,2,3,5,2,4,3,0,1,4,4,6,25.0,0.0,60.0,32.9,True
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,Dagemawi Getachew,9,3,10,3,10,0,0,0,0,0,0,0,3,3,0,30.0,30.0,,26.4,False
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,Finnegan Fancher,2,1,3,0,1,0,2,2,2,2,0,1,1,2,4,33.3,0.0,0.0,34.7,True
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,Ido Geffen,11,3,9,1,5,4,5,0,5,2,1,1,4,1,5,33.3,20.0,80.0,37.8,True
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,Josh Balami,2,1,2,0,1,0,0,0,1,1,0,0,0,1,1,50.0,0.0,,9.2,True
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,Pranit Gunjal,5,2,5,1,2,0,0,0,4,1,0,0,2,0,4,40.0,50.0,,26.4,False
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,Stuart Florescu,13,5,11,0,2,3,3,2,8,2,2,0,2,0,10,45.5,0.0,100.0,28.9,True
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Aidan Carleson,2,1,1,0,0,0,0,0,2,1,2,1,1,0,2,100.0,,,16.2,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Andrew Ferrara-Jones,5,2,3,1,2,0,0,1,3,0,1,0,1,1,4,66.7,50.0,,15.3,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Elijah Brookes,1,0,0,0,0,1,2,0,3,0,3,0,1,1,3,,,50.0,15.7,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Hunter Kennedy,0,0,4,0,3,0,0,1,1,3,0,0,1,1,2,0.0,0.0,,11.7,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Jack Rivera,12,5,9,2,5,0,0,0,0,1,0,0,1,4,0,55.6,40.0,,24.0,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Leo Wagner,16,7,11,0,2,2,2,0,4,2,0,1,0,1,4,63.6,0.0,100.0,16.6,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Matthias Howard,8,3,4,2,2,0,0,0,0,0,1,0,0,1,0,75.0,100.0,,6.2,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Max Paulsen,0,0,1,0,0,0,0,0,1,1,1,0,1,1,1,0.0,,,8.4,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Miles Burrows,5,2,6,1,4,0,0,2,2,0,1,0,0,2,4,33.3,25.0,,15.9,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Ollie Miller,8,3,6,0,1,2,2,0,1,4,0,0,2,0,1,50.0,0.0,100.0,15.8,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Sahib Randhawa,2,1,3,0,1,0,0,0,1,1,0,0,0,1,1,33.3,0.0,,6.4,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Sterling Keyser,4,2,3,0,0,0,0,1,0,0,0,1,0,1,1,66.7,,,10.4,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Teni Salako,4,1,3,0,0,2,2,0,2,1,1,0,1,1,2,33.3,,100.0,15.3,False
-UC Santa Cruz Banana Slugs,2026-12-14,UC Santa Cruz Banana Slugs,Thomas Conley,4,1,5,0,0,2,2,1,1,1,0,0,0,1,2,20.0,,100.0,18.4,False
-Azusa Pacific Cougars,2026-11-17,Caltech Beavers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
-Bates Bobcats,2026-12-17,Caltech Beavers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
-Cal Lutheran Kingsmen,2026-12-05,Caltech Beavers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-Linfield Wildcats,2026-11-23,Caltech Beavers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
-Linfield Wildcats,2026-11-23,Linfield Wildcats,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,,,,,False
-Occidental Tigers,2026-11-07,Caltech Beavers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
-Occidental Tigers,2026-11-07,Occidental Tigers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
-UC Santa Cruz Banana Slugs,2026-12-14,Caltech Beavers,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,,,,,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Adam Bauer,1,0,2,0,0,1,2,1,0,0,0,1,0,2,1,0.0,,50.0,9.4,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Baker Beal,17,3,8,2,3,9,12,2,8,1,2,1,1,4,10,37.5,66.7,75.0,27.1,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Caden Workman,16,5,7,0,0,6,8,3,6,0,2,0,3,3,9,71.4,,75.0,29.2,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Eli Aldana,3,1,6,1,5,0,0,0,1,0,0,0,0,1,1,16.7,20.0,,30.3,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Jovohn Davis,2,1,3,0,1,0,0,1,0,0,0,0,1,4,1,33.3,0.0,,11.8,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Philip Postnikov,11,5,13,1,5,0,0,1,3,1,0,0,0,4,4,38.5,20.0,,27.4,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Ray Maurchie,0,0,0,0,0,0,0,1,2,1,2,1,2,3,3,,,,15.3,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Ryan Kaiser,4,1,2,0,1,2,2,1,0,0,1,0,0,0,1,50.0,0.0,100.0,9.6,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,Staishaun Kelley,9,3,12,2,3,1,3,1,3,7,2,0,1,2,4,25.0,66.7,33.3,37.8,False
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Aleks Jajic,1,0,0,0,0,1,2,0,1,0,0,0,0,1,1,,,50.0,3.7,False
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Amani Robinson,0,0,3,0,0,0,1,3,2,0,1,0,1,1,5,0.0,,0.0,10.4,False
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,C. Reece Breitenbach,0,0,2,0,2,0,0,0,3,0,1,0,0,5,3,0.0,0.0,,21.0,True
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Dominic Rhoden,17,3,9,3,5,8,11,1,6,2,0,0,3,2,7,33.3,60.0,72.7,36.0,True
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Jackson Bowman,8,3,11,0,1,2,5,3,6,1,2,0,2,1,9,27.3,0.0,40.0,31.6,True
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Jackson Newell,2,0,4,0,1,2,3,2,3,1,0,1,1,4,5,0.0,0.0,66.7,14.9,False
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Kaleb Wilgenbusch,2,1,3,0,0,0,0,0,0,0,0,0,1,0,0,33.3,,,8.4,False
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Kanyon Bryte,19,9,13,0,0,1,3,4,4,1,0,1,2,4,8,69.2,,33.3,32.9,True
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Will Wehr,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,5.8,False
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,Zach Strauss,7,2,7,1,4,2,2,0,1,6,1,0,1,2,1,28.6,25.0,100.0,33.1,True
+Cornell College Rams,2026-11-06,Coe Kohawks,Adam Awender,2,0,0,0,0,2,2,0,0,0,0,0,0,0,0,,,100.0,1.9,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Adin Kurak,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,,,,3.8,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Aleks Jajic,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,,,,4.2,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Amani Robinson,4,2,3,0,0,0,1,1,1,0,0,0,0,0,2,66.7,,0.0,3.5,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Austin Beeson,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,1.9,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Benno Cooper,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.2,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Blake Colvin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.2,False
+Cornell College Rams,2026-11-06,Coe Kohawks,C. Reece Breitenbach,4,2,4,0,0,0,0,1,5,5,3,0,1,2,6,50.0,,,20.3,True
+Cornell College Rams,2026-11-06,Coe Kohawks,Dominic Rhoden,27,11,15,1,3,4,7,0,2,3,3,0,2,2,2,73.3,33.3,57.1,27.8,True
+Cornell College Rams,2026-11-06,Coe Kohawks,Jackson Bowman,9,3,10,1,4,2,2,0,4,1,2,0,0,0,4,30.0,25.0,100.0,22.3,True
+Cornell College Rams,2026-11-06,Coe Kohawks,Jackson Newell,0,0,1,0,0,0,0,0,5,2,0,0,2,3,5,0.0,,,23.4,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Jay Akin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.7,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Joey Cook,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,2.8,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Joseph Haubert,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,,1.8,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Kaleb Wilgenbusch,5,2,3,0,0,1,4,1,1,1,1,0,0,4,2,66.7,,25.0,14.2,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Kanyon Bryte,12,5,6,0,0,2,4,0,2,4,2,0,3,3,2,83.3,,50.0,22.0,True
+Cornell College Rams,2026-11-06,Coe Kohawks,Levi Rubin,2,1,1,0,0,0,0,1,0,0,1,0,0,0,1,100.0,,,0.7,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Will Wehr,3,1,2,1,2,0,0,0,1,1,1,0,1,0,1,50.0,50.0,,10.8,False
+Cornell College Rams,2026-11-06,Coe Kohawks,Zach Strauss,31,11,16,9,13,0,0,0,2,1,1,1,4,1,2,68.8,69.2,,33.2,True
+Cornell College Rams,2026-11-06,Cornell College Rams,Arnav Jain,7,3,6,0,2,1,2,0,1,0,0,0,1,3,1,50.0,0.0,50.0,11.3,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Braydon Osborn,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0.0,,,3.4,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Cameron Sanford,12,5,9,2,5,0,0,0,0,1,2,0,0,3,0,55.6,40.0,,17.0,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Cristian Acevedo,3,1,4,1,3,0,0,1,4,0,1,0,2,2,5,25.0,33.3,,20.6,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Evan Falcon,7,3,4,0,1,1,2,1,5,1,2,1,2,0,6,75.0,0.0,50.0,21.9,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Hudson Yakubik,0,0,0,0,0,0,0,0,1,0,0,0,0,2,1,,,,9.8,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Jarrod Harmon,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,1.4,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Kylen Bonner,16,7,13,1,2,1,1,1,2,2,2,0,2,2,3,53.8,50.0,100.0,27.4,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Lucas Brown,2,0,3,0,1,2,2,2,2,2,1,1,2,3,4,0.0,0.0,100.0,14.1,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Lucus Brown,0,0,3,0,1,0,0,0,0,0,0,0,1,0,0,0.0,0.0,,25.5,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Luke Hellige,6,2,3,1,2,1,1,0,0,0,1,0,1,0,0,66.7,50.0,100.0,8.8,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Nick Hanson,13,6,13,1,3,0,0,0,1,2,1,0,6,3,1,46.2,33.3,,21.1,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Noah Billows,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0.0,0.0,,2.6,False
+Cornell College Rams,2026-11-06,Cornell College Rams,Wayne Jurica,7,1,4,0,0,5,5,2,0,1,0,0,2,4,2,25.0,,100.0,10.8,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Aleks Jajic,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.9,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Amani Robinson,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,2.1,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Austin Beeson,2,1,3,0,2,0,0,0,0,0,1,0,0,0,0,33.3,0.0,,8.1,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,C. Reece Breitenbach,3,1,3,1,2,0,0,0,4,4,1,0,3,3,4,33.3,50.0,,23.6,True
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Dominic Rhoden,20,5,8,2,3,8,9,0,0,2,2,0,5,4,0,62.5,66.7,88.9,29.5,True
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Jackson Bowman,16,7,11,2,4,0,0,1,2,1,0,0,1,3,3,63.6,50.0,,29.2,True
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Jackson Newell,9,3,4,3,4,0,0,0,4,0,0,1,0,3,4,75.0,75.0,,12.6,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Jay Akin,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,,,,0.8,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Joey Cook,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.8,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Joseph Haubert,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,,0.8,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Kaleb Wilgenbusch,6,2,5,0,0,2,2,0,3,1,0,0,1,3,3,40.0,,100.0,17.7,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Kanyon Bryte,12,4,4,0,0,4,8,1,10,1,1,0,5,1,11,100.0,,50.0,31.8,True
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Levi Rubin,3,1,1,1,1,0,0,0,0,0,0,0,0,0,0,100.0,100.0,,0.8,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Will Wehr,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0.0,,6.5,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Wyatt Srsen,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,,,,1.7,False
+Elmhurst Bluejays,2026-11-21,Coe Kohawks,Zach Strauss,5,2,8,1,6,0,0,0,1,2,1,0,3,1,1,25.0,16.7,,29.6,True
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Aidyn Boone,9,4,8,1,5,0,0,2,4,3,5,1,3,2,6,50.0,20.0,,26.1,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Andy Colvin,8,2,3,1,1,3,4,3,2,1,0,0,2,5,5,66.7,100.0,75.0,11.0,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Chris Ketchum,3,1,2,0,1,1,3,2,2,0,2,0,1,2,4,50.0,0.0,33.3,14.8,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Cooper Hasz,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.6,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,DJ Jervier,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,3.6,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Dominic Trelenberg,15,4,11,3,6,4,4,2,0,6,2,0,0,1,2,36.4,50.0,100.0,30.8,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,EJ Marshall,7,1,2,0,0,5,6,1,4,0,1,0,1,3,5,50.0,,83.3,22.0,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Evan Salvador,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.8,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Jack Cherry,7,3,6,1,1,0,0,0,2,2,0,0,0,1,2,50.0,100.0,,19.2,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Lucas Obermeyer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.0,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Luke Smith,12,4,6,2,4,2,3,0,1,0,1,0,1,0,1,66.7,50.0,66.7,18.7,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Talen Pearson,16,6,10,4,5,0,0,1,1,0,2,0,0,2,2,60.0,80.0,,19.5,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,Vinnie Adjahoungbeta,15,5,14,2,6,3,4,0,3,3,2,2,2,0,3,35.7,33.3,75.0,30.4,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Adam Awender,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.7,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Aleks Jajic,4,1,1,0,0,2,2,1,2,0,0,1,1,2,3,100.0,,100.0,10.8,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Amani Robinson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,3.2,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Austin Beeson,3,1,1,1,1,0,1,0,1,1,0,0,1,1,1,100.0,100.0,0.0,6.2,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Benno Cooper,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.7,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Blake Colvin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.4,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,C. Reece Breitenbach,4,1,4,0,0,2,2,2,2,0,1,0,0,2,4,25.0,,100.0,17.0,True
+Hamilton Continentals,2026-11-22,Coe Kohawks,Dominic Rhoden,20,7,13,1,3,5,5,1,2,2,4,0,0,3,3,53.8,33.3,100.0,26.0,True
+Hamilton Continentals,2026-11-22,Coe Kohawks,Ethan Anderson,3,1,2,1,2,0,0,0,0,0,0,0,0,1,0,50.0,50.0,,2.0,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Jackson Bowman,13,6,11,0,1,1,1,2,2,1,1,0,0,3,4,54.5,0.0,100.0,20.3,True
+Hamilton Continentals,2026-11-22,Coe Kohawks,Jackson Newell,6,2,4,2,4,0,0,0,4,1,2,1,2,1,4,50.0,50.0,,18.7,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Jay Akin,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0.0,,0.9,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Joey Cook,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,1.8,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Joseph Haubert,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,,0.8,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Kaleb Wilgenbusch,3,1,3,0,0,1,4,1,2,3,1,0,1,1,3,33.3,,25.0,20.2,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Kanyon Bryte,8,2,4,0,0,4,8,2,4,1,0,1,3,2,6,50.0,,50.0,24.4,True
+Hamilton Continentals,2026-11-22,Coe Kohawks,Levi Rubin,0,0,1,0,1,0,0,0,1,0,0,0,0,0,1,0.0,0.0,,1.8,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Will Wehr,11,4,9,3,7,0,2,0,1,0,1,0,1,1,1,44.4,42.9,0.0,15.6,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Wyatt Srsen,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,,,,2.6,False
+Hamilton Continentals,2026-11-22,Coe Kohawks,Zach Strauss,6,2,5,2,5,0,0,0,1,3,1,0,1,1,1,40.0,40.0,,20.7,True
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Alister Walsh,3,1,4,1,3,0,0,1,2,1,0,0,3,4,3,25.0,33.3,,21.5,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Colin Lamb,0,0,1,0,0,0,1,0,2,0,0,0,1,0,2,0.0,,0.0,4.9,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,David Melson,8,3,8,0,3,2,3,1,2,0,0,0,1,4,3,37.5,0.0,66.7,24.0,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Evan O'Reilly,6,2,7,1,4,1,2,0,3,1,1,0,3,2,3,28.6,25.0,50.0,14.1,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Femi Ogundijo,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,,,,,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Jack Stowell,10,4,8,1,2,1,1,0,1,0,3,0,0,2,1,50.0,50.0,100.0,22.6,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Jalen Reese,8,2,9,0,1,4,6,4,8,0,0,3,2,1,12,22.2,0.0,66.7,28.5,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Jameson Stockwell,7,3,7,1,2,0,0,1,1,0,0,0,2,2,2,42.9,50.0,,11.2,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Max Murash,6,2,3,0,0,2,4,1,1,0,0,0,1,2,2,66.7,,50.0,6.3,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Nate Raub,3,1,5,0,3,1,2,2,1,2,1,0,1,3,3,20.0,0.0,50.0,28.7,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Rob Cain,0,0,2,0,1,0,0,0,0,0,0,0,3,0,0,0.0,0.0,,17.1,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Robert Cain,0,0,2,0,1,0,0,0,0,1,0,0,3,2,0,0.0,0.0,,8.9,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Ryan Torello,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.5,False
+Hamilton Continentals,2026-11-22,Hamilton Continentals,Will Holmes,4,0,1,0,0,4,4,1,0,0,0,1,0,0,1,0.0,,100.0,7.6,False
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Amani Robinson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.7,False
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,C. Reece Breitenbach,2,1,3,0,1,0,1,1,7,2,0,0,2,2,8,33.3,0.0,0.0,22.0,True
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Dominic Rhoden,8,2,9,0,3,4,4,0,1,3,0,0,2,4,1,22.2,0.0,100.0,24.9,True
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Jackson Bowman,6,3,6,0,0,0,2,1,6,1,0,1,3,1,7,50.0,,0.0,23.4,False
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Jackson Newell,2,1,4,0,2,0,0,0,2,0,1,0,0,0,2,25.0,0.0,,21.0,False
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Joseph Haubert,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,2.9,False
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Kaleb Wilgenbusch,1,0,0,0,0,1,2,0,7,2,0,0,1,4,7,,,50.0,21.5,True
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Kanyon Bryte,26,10,19,0,1,6,10,8,5,1,2,1,2,1,13,52.6,0.0,60.0,31.0,True
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Will Wehr,13,5,7,2,3,1,2,0,0,2,0,0,1,0,0,71.4,66.7,50.0,19.8,False
+Saint Mary's (MN) Cardinals,2026-11-11,Coe Kohawks,Zach Strauss,13,3,7,3,5,4,4,0,0,4,3,0,0,0,0,42.9,60.0,100.0,29.5,True
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Abraham Kamara,0,0,2,0,2,0,0,0,0,1,0,0,1,1,0,0.0,0.0,,6.9,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Alex Berget,13,5,11,3,6,0,0,0,1,1,1,0,3,4,1,45.5,50.0,,24.4,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Ashton Olson,19,6,13,4,8,3,3,0,3,4,1,0,1,1,3,46.2,50.0,100.0,26.9,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Carson Armstrong,0,0,2,0,2,0,1,0,3,2,2,0,2,3,3,0.0,0.0,0.0,23.3,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,DJ Fields,0,0,1,0,0,0,0,0,1,0,0,0,0,2,1,0.0,,,6.3,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Jackson Harvey,10,5,8,0,0,0,0,3,6,0,1,0,1,3,9,62.5,,,25.2,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Josh Wohlers,0,0,3,0,1,0,0,0,1,1,0,0,0,0,1,0.0,0.0,,20.1,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Justin Wohlers,8,2,11,2,7,2,2,4,8,1,2,0,0,2,12,18.2,28.6,100.0,33.4,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Kamari Thomas,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.2,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,Sawyer Markham,12,4,10,1,1,3,3,2,0,3,0,0,4,2,2,40.0,100.0,100.0,32.0,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Aleks Jajic,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,,1.3,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Austin Beeson,3,1,3,0,2,1,2,2,1,2,2,0,1,3,3,33.3,0.0,50.0,15.0,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,C. Reece Breitenbach,0,0,0,0,0,0,0,0,5,1,1,0,0,2,5,,,,14.4,True
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Dominic Rhoden,12,6,15,0,3,0,1,1,0,2,1,0,2,1,1,40.0,0.0,0.0,36.2,True
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Ethan Anderson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Jackson Bowman,9,4,9,1,2,0,0,1,3,2,1,1,3,1,4,44.4,50.0,,30.8,True
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Jackson Newell,2,0,5,0,4,2,2,1,3,1,2,0,0,3,4,0.0,0.0,100.0,20.2,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Jay Akin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.7,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Kaleb Wilgenbusch,6,3,8,0,1,0,0,1,1,1,1,0,2,2,2,37.5,0.0,,19.1,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Kanyon Bryte,28,10,15,0,0,8,12,3,6,3,1,2,2,3,9,66.7,,66.7,24.4,True
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Levi Rubin,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0.0,0.0,,1.3,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Will Wehr,0,0,1,0,1,0,0,1,3,0,0,0,1,0,4,0.0,0.0,,15.9,False
+UW-Platteville Pioneers,2026-12-09,Coe Kohawks,Zach Strauss,8,2,4,2,4,2,2,0,0,1,0,0,2,0,0,50.0,50.0,100.0,17.3,True
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Ben Forbes,5,2,6,1,3,0,0,3,0,0,1,0,1,3,3,33.3,33.3,,17.4,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Brady Ward,4,2,3,0,0,0,2,0,3,0,0,1,1,2,3,66.7,,0.0,10.6,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Broker Buschor,6,2,3,1,2,1,1,0,2,0,1,2,0,4,2,66.7,50.0,100.0,17.5,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Conley Schauf,5,2,6,0,4,1,1,1,1,1,0,0,0,1,2,33.3,0.0,100.0,9.3,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Cooper Grimm,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,,,,9.4,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Eli Selk,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Elliott Bessen,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,James Seagreaves,2,1,2,0,0,0,0,1,1,1,1,2,0,4,2,50.0,,,9.0,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Kaden MacKenzie,5,1,5,1,3,2,2,1,7,3,1,0,1,0,8,20.0,33.3,100.0,23.2,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Logan Luxem,26,11,17,2,6,2,3,0,3,4,2,0,4,0,3,64.7,33.3,66.7,28.0,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Lucas Rameker,3,1,4,1,4,0,0,1,0,2,1,0,1,2,1,25.0,25.0,,18.6,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Max Leifker,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,1.3,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Max Lucey,29,10,14,9,13,0,0,0,5,1,3,1,3,0,5,71.4,69.2,,32.0,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Sawyer Schipper,4,0,3,0,3,4,4,2,2,5,1,0,0,1,4,0.0,0.0,100.0,17.9,False
+UW-Platteville Pioneers,2026-12-09,UW-Platteville Pioneers,Thomas Moffett,2,1,2,0,1,0,0,0,0,0,0,0,0,0,0,50.0,0.0,,1.3,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Aleks Jajic,0,0,5,0,0,0,0,1,1,0,0,0,1,1,2,0.0,,,9.9,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Amani Robinson,1,0,1,0,0,1,2,0,0,1,1,0,0,0,0,0.0,,50.0,6.6,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Austin Beeson,0,0,1,0,0,0,0,0,1,0,0,0,0,1,1,0.0,,,5.3,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Benno Cooper,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,,0.9,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Blake Colvin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.9,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,C. Reece Breitenbach,10,4,7,2,3,0,0,0,3,6,1,0,0,1,3,57.1,66.7,,15.3,True
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Coehn Nitzel,2,1,1,0,0,0,0,0,0,0,1,0,0,0,0,100.0,,,1.2,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Dominic Rhoden,5,2,7,1,2,0,0,0,3,3,0,0,1,4,3,28.6,50.0,,24.0,True
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Ethan Anderson,0,0,1,0,1,0,0,0,0,0,0,0,1,2,0,0.0,0.0,,6.6,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Jackson Bowman,8,4,8,0,2,0,0,1,4,1,1,0,1,1,5,50.0,0.0,,21.8,True
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Jackson Newell,0,0,2,0,1,0,0,0,2,0,1,1,1,2,2,0.0,0.0,,12.4,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Jay Akin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.9,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Joey Cook,2,1,1,0,0,0,0,1,1,0,0,0,0,0,2,100.0,,,2.7,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,John Elbe,0,0,1,0,1,0,0,0,1,0,0,0,0,0,1,0.0,0.0,,0.9,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Joseph Haubert,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,0.4,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Kaleb Wilgenbusch,10,4,8,0,0,2,2,3,9,2,0,0,0,1,12,50.0,,100.0,19.0,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Kanyon Bryte,22,10,18,0,0,2,5,4,6,3,3,1,1,0,10,55.6,,40.0,23.4,True
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Levi Rubin,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0.0,,,2.2,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Will Wehr,13,5,5,3,3,0,0,0,1,0,0,0,1,1,1,100.0,100.0,,22.0,False
+Westminster (MO) Blue Jays,2026-11-28,Coe Kohawks,Zach Strauss,5,1,5,1,4,2,2,0,2,6,3,1,0,0,2,20.0,25.0,100.0,21.6,True
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Adam Abuzaid,1,0,0,0,0,1,2,1,0,0,0,0,0,0,1,,,50.0,0.4,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Aidan Temple,4,2,8,0,3,0,0,2,11,1,0,0,1,0,13,25.0,0.0,,30.8,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Bryce Shoto,2,1,5,0,2,0,2,1,2,1,0,0,2,1,3,20.0,0.0,0.0,16.6,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Bryon Gold,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,,0.4,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Caleb White,3,0,1,0,0,3,4,0,0,0,0,0,2,2,0,0.0,,75.0,8.5,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Cayden Poddany,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,,3.2,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Dalton Taylor,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0.0,,2.1,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Donovan Pruitt,10,3,9,1,4,3,5,1,3,3,2,0,0,1,4,33.3,25.0,60.0,22.2,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Isaac Busch,9,4,6,1,2,0,0,1,2,0,0,1,1,0,3,66.7,50.0,,26.0,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Ivan Gonzalez Bermejo,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,0.4,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Jaden Rochester,4,2,5,0,1,0,0,0,5,0,0,1,2,3,5,40.0,0.0,,24.3,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Kolton Garner,6,2,6,2,6,0,0,0,3,0,0,0,1,1,3,33.3,33.3,,20.8,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Preston Listerud,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,,,,0.5,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Sean LeRose,0,0,3,0,1,0,0,1,0,0,0,0,0,0,1,0.0,0.0,,10.7,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,Walker Gohring,13,5,15,1,5,2,3,0,3,2,1,0,4,1,3,33.3,20.0,66.7,31.2,False
+Augustana (IL) Vikings,2026-11-14,Augustana (IL) Vikings,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
+Augustana (IL) Vikings,2026-11-14,Coe Kohawks,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False
+Elmhurst Bluejays,2026-11-21,Elmhurst Bluejays,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
+Saint Mary's (MN) Cardinals,2026-11-11,Saint Mary's (MN) Cardinals,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,,,False
+Westminster (MO) Blue Jays,2026-11-28,Westminster (MO) Blue Jays,TEAM,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,,,False

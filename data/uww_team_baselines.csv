@@ -47,9 +47,9 @@ Concordia (WI) Falcons,defense,transition,6,1.067,1
 Elmhurst Bluejays,offense,all,79,0.837,1
 Elmhurst Bluejays,offense,half court,68,0.795,1
 Elmhurst Bluejays,offense,transition,11,1.091,1
-Elmhurst Bluejays,defense,all,67,0.871,1
-Elmhurst Bluejays,defense,half court,55,0.817,1
-Elmhurst Bluejays,defense,transition,12,1.116,1
+Elmhurst Bluejays,defense,all,67,0.867,1
+Elmhurst Bluejays,defense,half court,55,0.813,1
+Elmhurst Bluejays,defense,transition,12,1.113,1
 Gustavus Adolphus,offense,all,92,0.904,1
 Gustavus Adolphus,offense,half court,79,0.916,1
 Gustavus Adolphus,offense,transition,13,0.831,1
@@ -92,7 +92,7 @@ Olivet Comets,defense,transition,10,1.04,2
 Ripon Red Hawks,offense,all,74,0.908,1
 Ripon Red Hawks,offense,half court,62,0.874,1
 Ripon Red Hawks,offense,transition,12,1.083,1
-Ripon Red Hawks,defense,all,85,0.818,1
+Ripon Red Hawks,defense,all,85,0.817,1
 Ripon Red Hawks,defense,half court,69,0.819,1
 Ripon Red Hawks,defense,transition,16,0.811,1
 St. Norbert Green Knights,offense,all,157,1.062,2
@@ -114,8 +114,8 @@ St. Scholastica Saints,defense,all,70,1.043,1
 St. Scholastica Saints,defense,half court,56,0.925,1
 St. Scholastica Saints,defense,transition,14,1.514,1
 UW-Whitewater,offense,all,509,0.866,7
-UW-Whitewater,offense,half court,438,0.844,7
-UW-Whitewater,offense,transition,71,1.005,7
+UW-Whitewater,offense,half court,438,0.843,7
+UW-Whitewater,offense,transition,71,1.004,7
 UW-Whitewater,defense,all,483,0.837,7
 UW-Whitewater,defense,half court,417,0.8,7
 UW-Whitewater,defense,transition,66,1.076,7
