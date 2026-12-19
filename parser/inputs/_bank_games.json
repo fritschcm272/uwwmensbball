@@ -423,7 +423,10 @@
     "Arhan Bayramlar",
     "Owen Havlik"
    ]
-  }
+  },
+  "date": "2026-12-09",
+  "label": "Hamline Pipers vs Wisconsin-(River Falls) Falcons",
+  "for": ""
  },
  "6ac00955df179fe22a4305ad": {
   "starters": {
@@ -446,6 +449,11 @@
  "6abd25e20176c722b4b4d115": {
   "date": "2026-12-05",
   "label": "Hamline Pipers vs Wisconsin-(Eau Claire) Blugold",
+  "for": ""
+ },
+ "6ac00955df179fe22a4305ae": {
+  "date": "2026-12-05",
+  "label": "St. Norbert Green Knights vs Wisconsin-(Oshkosh) Titans",
   "for": ""
  }
 }
