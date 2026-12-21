@@ -4101,3 +4101,135 @@ Skipped 73 already-on-disk headshot(s)
   (take-away key: transition left to the transition key)
   (key not built -- the two sides disagree: Pressure the actions they turn it over on)
   3-man combos: 186 ours, 342 Coe Kohawks -> uww_three_man_combos.csv
+  [gap] 20 s since the line above
+  52 key sentence(s) link to their plays in Synergy -> uww_ktv_clip_links.csv
+Wrote uww_ktv_keys.csv -- 22 key(s) for Coe Kohawks: {'Offense': 8, 'Defense': 8, 'Personnel': 6}
+  Brief will show 7 of 22 (score >= 55, max 7); Bottom Line keys are added and re-ranked in the brief cell:
+   *  84.2  #16 Take away their threes and cuts
+   *  83.2  #18 Counter with Madson, Robinson, McEwen, Rogers, Teague-Johnson
+   *  83.0  #13 Sprint back after our misses: stop their transition
+   *  82.5  #6 Attack them with spot-ups and catch-and-shoot jumpers
+   *  73.8  #21 Late in games: foul Bryte, Wilgenbusch and Bowman; don't foul Rhoden or Strauss
+   *  73.0  #17 Know their main five (Breitenbach, Rhoden, Bowman, Bryte, Strauss)
+   *  71.3  #12 Don't allow Coe to drive to the basket, Bryte most of all
+      70.5  #4 Run after our stops
+      63.8  #7 They take away pull-ups -- have a counter ready
+      63.1  #20 When Bryte sits, go after them: 0.63 PPP without him, 0.86 with him
+      58.4  #9 Stay attached to their cutters
+      57.8  #15 Close out on Strauss and Wehr at the three-point line
+      57.2  #5 Take care of the ball
+      56.6  #14 Keep them off the free-throw line
+      56.1  #19 Feature the Madson, McEwen, Grunewald combo
+      54.8  #22 End of halves: attack Wilgenbusch and Newell
+      52.5  #10 Switch or go under handoffs to Strauss and Bowman
+      52.5  #3 Go to our best play call: Zona
+      48.4  #1 Feature our best look: Cheetah (Spot-up)
+      48.2  #8 Late and close, go to Madson
+      47.3  #2 Attack their weakest look: the Ball Screen (Motion – Ball Screen)
+      45.5  #11 Live with the roll man: hedge or trap the ball, let Bryte and Newell finish on t
+
+===== cell 195 84_style_matchups =====
+Wrote uww_style_matchups.csv -- 6 matched team(s) for Coe Kohawks: {'like_them': 3, 'like_us': 3}
+
+===== cell 197 85_scouting_notes_and_keys_to_defending =====
+Wrote uww_scouting_notes.csv -- 135 row(s) for Coe Kohawks: {('lineup', 'Data-Driven'): 112, ('player', 'Data-Driven'): 23}
+Read check (Coe Kohawks): 0 line(s) reworded, 0 dropped, 0 of the report's lines flagged -> uww_read_conflicts.csv
+  [gap] 11 s since the line above
+Plays like (v2): 12 Coe Kohawks player(s) matched, 36 match(es) written; 11 lead with a player we have guarded on film
+  Aleks Jajic: Jimmy Tarjan (Carroll (WI) Pioneers) 54 -- the same position
+  Amani Robinson: Sam Howard (Olivet Comets) 66 -- both slashers; the same position
+  Austin Beeson: Luke Smith (Elmhurst Bluejays) 77 -- both movement shooters; both ball screens: 20% of his possessions, 29% of Smith's; the same position
+  C. Reece Breitenbach: Brendan Cargill (Hope Flying Dutchmen) 62 -- both transition: 41% of his possessions, 19% of Cargill's; threes are 35% of his shots, 48% of Cargill's; the same position
+  Dominic Rhoden: Peyton McKenna (Carroll (WI) Pioneers) 75 -- both ball screens: 55% of his possessions, 50% of McKenna's; both primary ball handlers; the same position
+  Jackson Bowman: Vinnie Adjahoungbeta (Elmhurst Bluejays) 64 -- both spot-ups: 17% of his possessions, 26% of Adjahoungbeta's; threes are 20% of his shots, 28% of Adjahoungbeta's; 15 points and 8 rebounds per 40 minutes, Adjahoungbeta 20 and 8
+  Jackson Newell: Vinnie Adjahoungbeta (Elmhurst Bluejays) 70 -- both spot-ups: 46% of his possessions, 26% of Adjahoungbeta's; both stationary shooters; the same position
+  Kaleb Wilgenbusch: Nathan Richardson (Olivet Comets) 77 -- both secondary ball handlers; both ball screens: 40% of his possessions, 35% of Richardson's; threes are 20% of his shots, 24% of Richardson's
+  Kanyon Bryte: Kyle Blauch (Hope Flying Dutchmen) 68 -- both post-ups: 32% of his possessions, 44% of Blauch's; both post scorers; threes are 5% of his shots, 0% of Blauch's
+  Levi Rubin: Carter Bishop (Hope Flying Dutchmen) 68 -- both stationary shooters; the same position; threes are 67% of his shots, 62% of Bishop's
+  Will Wehr: Luke Smith (Elmhurst Bluejays) 75 -- both movement shooters; threes are 63% of his shots, 56% of Smith's; the same position
+  Zach Strauss: Luke Smith (Elmhurst Bluejays) 74 -- both ball screens: 44% of his possessions, 29% of Smith's; both movement shooters; threes are 72% of his shots, 56% of Smith's
+
+===== cell 199 86_game_plan =====
+  opp_defense: 0 clip(s) tagged with a defense Coe Kohawks PLAYED (need 5+), and 0 tagged with a defense they FACED -- staying sample.
+  player_shot_profile: 18 of theirs, 13 of ours (rim / other 2 / three, from play-by-play).
+  defense_by_situation: 0 opponent clip(s) with a defense tag for Coe Kohawks, none of which reached 4+ in any one situation -- staying sample. (0 clips usually means opponent_plays.csv hasn't been re-tagged with the new Title format yet.)
+  ball_screen_coverage: 0 tagged clip(s) with a coverage call for Coe Kohawks, none of which reached 3+ on any one coverage -- staying sample. (0 clips usually means opponent_plays.csv hasn't been re-tagged with the new Title format yet.)
+  trend_profile: only 0 tagged game(s) -- needs 4+ before an earlier-vs-recent split says anything. Staying sample.
+  rebound_tendencies: 601 misses across 8 game(s), 539 paired to a rebound, 284 of them Coe Kohawks's -> 10 row(s).
+Wrote game-plan tables for Coe Kohawks:
+  uww_late_game_foul_list        5 row(s)  [real]
+  uww_sample_size_warnings       4 row(s)  [real]
+  uww_opp_sets                   9 row(s)  [SAMPLE]
+  uww_opp_defense                6 row(s)  [SAMPLE]
+  uww_opp_personnel             18 row(s)  [real]
+  uww_opp_shot_zones             5 row(s)  [SAMPLE]
+  uww_opp_tendencies             5 row(s)  [SAMPLE]
+  uww_matchups                   5 row(s)  [SAMPLE]
+  uww_scout_team                 5 row(s)  [SAMPLE]
+  uww_uww_availability           5 row(s)  [SAMPLE]
+  uww_film_clips                 5 row(s)  [SAMPLE]
+  uww_shot_clock_tendencies      3 row(s)  [SAMPLE]
+  uww_defense_by_situation       4 row(s)  [SAMPLE]
+  uww_ball_screen_coverage       5 row(s)  [SAMPLE]
+  uww_help_rotation_tendencies   4 row(s)  [SAMPLE]
+  uww_personnel_grouping         7 row(s)  [real]
+  uww_rebound_tendencies        10 row(s)  [real]
+  uww_game_situation_splits      3 row(s)  [SAMPLE]
+  uww_shot_quality_by_contest    4 row(s)  [SAMPLE]
+  uww_double_team_tendencies     2 row(s)  [SAMPLE]
+  uww_offball_screen_navigation   3 row(s)  [SAMPLE]
+  uww_matchup_history            4 row(s)  [SAMPLE]
+  uww_play_counters              3 row(s)  [SAMPLE]
+  uww_practice_plan             41 row(s)  [SAMPLE]
+  uww_personnel_tiers           38 row(s)  [real]
+  uww_tempo_profile              3 row(s)  [real]
+  uww_trend_profile              1 row(s)  [SAMPLE]
+  uww_uww_lineup_season         77 row(s)  [real]
+  Staff input templates: F:\uwwmensbball\data\staff_input_templates
+
+===== cell 201 86b_two_for_one =====
+Two-for-one: possessions rebuilt -- our games 1,192, Coe Kohawks's games 1,158. 2-for-1 chances (a possession starting with 35-60 sec left): 9 in our games, 9 in theirs.
+  Situation on our play-by-play rows: Half court 2,058, unknown 886, Transition 664, BLOB 177, SLOB 161, Offensive rebound 93, ATO 58, Opener 23, Foul 22, Opening set 8, Timeout 6, timeout 5, EOH (END OF HALF) 4, TIp 4, EOG 1  (coach tag on 2,635)
+  [Our 2-for-1 chances] Get a shot up by 0:33: we went for it in 1 of 3 (33%) of our chances, and got two shots to one in 1 of those
+  [Their late-half defense] Teams with a 2-for-1 chance against Coe Kohawks scored 1.18 points per possession from there to the horn (their defense all game: 0.94; every team in this spot in our games: 0.52)
+  [Their late-half defense] Attack the rim -- Coe Kohawks carried 6.7 team fouls into the 2-for-1 window on average: in the bonus 3 of 6 (50%), double bonus 2 of 6 (33%)
+  [When they have the chance] Coe Kohawks went for the 2-for-1 in 2 of 3 (67%) of their chances and got two shots to one in 1
+  [Who to attack] Attack Kaleb Wilgenbusch (4.6 fouls/40), Jackson Newell (4.8 fouls/40, 1 in 2-for-1 spots) -- on the floor late in halves and the most foul-prone
+
+===== cell 203 87_build_html_scouting_brief_for_upcoming =====
+  Keys to Victory: rebuilt now that this run's defense, ball-screen, late-game and two-for-one tables are written
+  (take-away key: transition left to the transition key)
+  (key not built -- the two sides disagree: Pressure the actions they turn it over on)
+  3-man combos: 186 ours, 342 Coe Kohawks -> uww_three_man_combos.csv
+  [gap] 12 s since the line above
+  52 key sentence(s) link to their plays in Synergy -> uww_ktv_clip_links.csv
+Wrote uww_ktv_keys.csv -- 22 key(s) for Coe Kohawks: {'Offense': 8, 'Defense': 8, 'Personnel': 6}
+  Brief will show 7 of 22 (score >= 55, max 7); Bottom Line keys are added and re-ranked in the brief cell:
+   *  84.2  #16 Take away their threes and cuts
+   *  83.2  #18 Counter with Madson, Robinson, McEwen, Rogers, Teague-Johnson
+   *  83.0  #13 Sprint back after our misses: stop their transition
+   *  82.5  #6 Attack them with spot-ups and catch-and-shoot jumpers
+   *  73.0  #17 Know their main five (Breitenbach, Rhoden, Bowman, Bryte, Strauss)
+   *  72.5  #21 Late in games: foul Bryte and Wilgenbusch; don't foul Rhoden or Strauss
+   *  71.3  #12 Don't allow Coe to drive to the basket, Bryte most of all
+      70.5  #4 Run after our stops
+      63.8  #7 They take away pull-ups -- have a counter ready
+      63.1  #20 When Bryte sits, go after them: 0.63 PPP without him, 0.86 with him
+      58.4  #9 Stay attached to their cutters
+      57.8  #15 Close out on Strauss and Wehr at the three-point line
+      57.2  #5 Take care of the ball
+      56.6  #14 Keep them off the free-throw line
+      56.1  #19 Feature the Madson, McEwen, Grunewald combo
+      52.5  #10 Switch or go under handoffs to Strauss and Bowman
+      52.5  #3 Go to our best play call: Zona
+      52.4  #22 End of halves: attack Wilgenbusch and Newell
+      48.4  #1 Feature our best look: Cheetah (Spot-up)
+      48.2  #8 Late and close, go to Madson
+      47.3  #2 Attack their weakest look: the Ball Screen (Motion – Ball Screen)
+      45.5  #11 Live with the roll man: hedge or trap the ball, let Bryte and Newell finish on t
+  [schedule] result filled from the box score (not on the saved schedule yet): Sat, Dec 19 W 59-47
+  Brief type: regular
+  Keys to victory: 5 player tendencies scoring 95+ added
+  Keys to victory: 2 key(s) folded into related ones (29 left) -- BRIEF_KTV_MERGE = False shows every key
+  Keys to victory: 1 key(s) folded into a key that already owns their subject (BRIEF_KTV_ONE_KEY_PER_SUBJECT = False keeps them)
+  Keys to victory: 5 player key(s) folded into the key that already names him (BRIEF_KTV_FOLD_PLAYER_KEYS = False keeps them)

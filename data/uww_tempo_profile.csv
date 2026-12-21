@@ -1,4 +1,4 @@
 opponent,metric,value,note,is_sample
-Coe Kohawks,Possessions per game,72.6,Estimated over 7 game(s): FGA - OREB + TO + 0.475*FTA,False
-Coe Kohawks,Points per possession,1.04,Their scoring over 7 game(s) of film,False
-UW-Whitewater,Possessions per game,67.8,Our own pace over 8 game(s),False
+Coe Kohawks,Possessions per game,72.4,Estimated over 8 game(s): FGA - OREB + TO + 0.475*FTA,False
+Coe Kohawks,Points per possession,1.03,Their scoring over 8 game(s) of film,False
+UW-Whitewater,Possessions per game,67.2,Our own pace over 9 game(s),False
