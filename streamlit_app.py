@@ -8503,10 +8503,81 @@ FT_GUEST_COACH = "Guest"
 FT_SAVE_EVERY = 20         # Film Tagging: one clip at a time, saved every 20 clips (CONFIRMED CHANGE (requested: "Make it only save every 20 clips instead of every 10"); was 10)
 
 
+# CONFIRMED CHANGE (requested 12/21: "I want the film tagging in the application to allow for selecting all of UWPlatteville's
+# offensive possessions regardless of what game they are a part of"). Any team whose offense is in two or more Film Tagging
+# batches gets a "<team> offense -- every game" choice under Game. It is a VIEW over the real batches, nothing is rebuilt:
+# the plays keep their own game's clip key and video, and each save is split back into one file PER GAME (that game's
+# "game" and "run", the same file a save from the game itself would write), so the parser, "already saved" and the other
+# games' batches see exactly what they always did.
+FT_TEAM_MIN_GAMES = 2
+_FT_TEAM_PFX = "team_"
+
+
+def _ft_team_choices(batches):
+    """{option value: (team, [batches with that team's offense])} for teams on offense in FT_TEAM_MIN_GAMES+ batches."""
+    by = {}
+    for b in batches:
+        for t in {str(p.get("offense") or "").strip() for p in b.get("plays", [])}:
+            if t and t.lower() not in ("none", "nan"):
+                by.setdefault(t, []).append(b)
+    return {_FT_TEAM_PFX + re.sub(r"[^A-Za-z0-9]+", "_", t).strip("_"): (t, bs) for t, bs in sorted(by.items())
+            if len(bs) >= int(globals().get("FT_TEAM_MIN_GAMES", 2))}
+
+
+def _ft_team_batch(value, team, batches):
+    """One batch-shaped view of every play of `team` on offense across `batches`, oldest game first. Each play carries its
+    own game (_src slug, _src_game) and an absolute clip path, so videos, keys and saves still belong to that game."""
+    plays, voc = [], {}
+    for b in sorted(batches, key=lambda x: str(x.get("game", ""))):
+        for p in b.get("plays", []):
+            if str(p.get("offense") or "").strip() != team:
+                continue
+            q = dict(p)
+            for k in ("clip", "poster"):
+                if q.get(k):
+                    q[k] = os.path.join(b["_dir"], str(q[k]))
+            q["_src"], q["_src_game"] = str(b.get("slug")), b.get("game")
+            plays.append(q)
+        for k, v in (b.get("vocab") or {}).items():
+            if isinstance(v, list):
+                voc[k] = list(dict.fromkeys(list(voc.get(k, [])) + list(v)))
+    return {"game": f"every game|{team} offense", "slug": value, "run": value, "run_real": value,
+            "_dir": os.path.join(DATA_DIR, "play_tag", ""),      # (a Film Tagging batch: the \u2757 marks, the tag wording)
+            "plays": plays, "vocab": voc, "_team": team, "_team_srcs": list(batches)}
+
+
+def _ft_team_split(d, out, coach=None):
+    """A team-view save -> [(file name, document)], one per game its clips came from (see _ft_team_batch)."""
+    by = {str(p.get("clip_key")): p.get("_src") for p in d.get("plays", [])}
+    srcs = {str(b.get("slug")): b for b in d.get("_team_srcs", [])}
+    parts = {}
+    for key in ("answers", "actions"):
+        for a in out.get(key) or []:
+            parts.setdefault(by.get(str(a.get("clip_key"))), {}).setdefault(key, []).append(a)
+    for key in ("actions_cleared", "skipped", "unskipped"):
+        for x in out.get(key) or []:
+            parts.setdefault(by.get(str(x)), {}).setdefault(key, []).append(x)
+    base = {k: v for k, v in out.items() if k not in ("answers", "actions", "actions_cleared", "skipped", "unskipped")}
+    _c = re.sub(r"[^A-Za-z0-9]+", "_", coach or FT_GUEST_COACH).strip("_")
+    _ts = pd.Timestamp.now(tz="UTC").strftime("%Y%m%d_%H%M%S")
+    files = []
+    for slug, pt in parts.items():
+        b = srcs.get(str(slug))
+        if b is None:
+            continue
+        o = {**base, "game": b.get("game"), "run": b.get("run_real", b.get("run")), "answers": [], **pt,
+             "team_view": d.get("_team")}
+        files.append((f"play_review_{b.get('slug')}_{b.get('run')}_titles_{_c}_{_ts}.json", o))
+    return files
+
+
 def _ft_saved_clip_keys(d, docs=None):
     """The plays of this batch already saved (any coach, any page) -- their clip keys.
     docs: the saved documents, read once by the caller (_pr_save_docs re-reads 100+ files, and this used to run once per
     batch on every page load -- see the Film Tagging tab)."""
+    if d.get("_team_srcs"):                                # (12/21) a team view: what its games have saved
+        _docs = _pr_save_docs() if docs is None else docs
+        return set().union(*[_ft_saved_clip_keys(b, _docs) for b in d["_team_srcs"]])
     out = set()
     _slug = re.sub(r"[^A-Za-z0-9]+", "_", str(d.get("game", ""))).strip("_")
     runs = {str(d.get("run")), str(d.get("run_real", d.get("run")))}
@@ -8644,6 +8715,9 @@ def _ft_skip_game_save(d, coach, on=True):
 
 def _ft_skipped_clip_keys(d, docs=None):
     """The clips of this batch a coach has marked "skip" (the latest save wins)."""
+    if d.get("_team_srcs"):                                # (12/21) a team view: what its games have skipped
+        _docs = _pr_save_docs() if docs is None else docs
+        return set().union(*[_ft_skipped_clip_keys(b, _docs) for b in d["_team_srcs"]])
     state, runs = {}, {str(d.get("run")), str(d.get("run_real", d.get("run")))}
     _slug = re.sub(r"[^A-Za-z0-9]+", "_", str(d.get("game", ""))).strip("_")
     for doc in sorted((_pr_save_docs() if docs is None else docs), key=lambda x: str(x.get("saved", ""))):
@@ -8766,9 +8840,11 @@ def _ft_save_cb(d, kp, lo, hi, blk, nb, bk, bid):
         fname = (f"play_review_{d.get('slug')}_{d.get('run')}_titles_{re.sub(r'[^A-Za-z0-9]+', '_', FT_GUEST_COACH).strip('_')}_"
                  f"{pd.Timestamp.now(tz='UTC').strftime('%Y%m%d_%H%M%S')}.json")
         import threading
-        _PR_JUST_SAVED[fname] = out
-        st.session_state.setdefault("_ft_bg_saves", []).append(fname)
-        threading.Thread(target=_pr_bg_save, args=(fname, out, _cfg), name=f"ft_save_{fname}", daemon=True).start()
+        # (12/21) a team view saves one file per game its clips came from
+        for fname_, out_ in (_ft_team_split(d, out) if d.get("_team_srcs") else [(fname, out)]):
+            _PR_JUST_SAVED[fname_] = out_
+            st.session_state.setdefault("_ft_bg_saves", []).append(fname_)
+            threading.Thread(target=_pr_bg_save, args=(fname_, out_, _cfg), name=f"ft_save_{fname_}", daemon=True).start()
     except Exception as e:                                 # (incl. _FtUnsure) -- the old path saves it
         st.session_state["_ft_cb_err"] = f"{type(e).__name__}: {e}"
         return
@@ -9055,7 +9131,10 @@ def _ft_page(_foot=None):
     # "choose a game", so opening the tab draws nothing heavy -- no clip videos are fetched from the videos branch and no
     # saved answers are read until a coach picks the game he is tagging.
     _FT_PICK = "\u2014 choose a game \u2014"
-    _opts = [_FT_PICK] + names
+    _team_ch = _ft_team_choices([x for x in pkgs if _is_tag(x) and not x.get("reopen")])     # (12/21) see _ft_team_batch
+    for _tv, (_tn, _tbs) in _team_ch.items():
+        _lab_of[_tv] = f"{_tn} offense \u2014 every game ({len(_tbs)} games)"
+    _opts = [_FT_PICK] + names + list(_team_ch)
     # CONFIRMED CHANGE (requested 12/3, speed review item 3): the game and situation a coach picked are kept in the page's
     # address (?page=analytics&atab=film&ftg=<game>&fts=<situation>), so a refresh, a bookmark or a link drops him straight
     # back on that game and situation -- one wait instead of three. (The situation still never defaults to All: 11/30 request.)
@@ -9066,6 +9145,8 @@ def _ft_page(_foot=None):
     if _qp_ftg and st.session_state.get("ft_game") in (None, _FT_PICK) and not st.session_state.get("_ft_qp_used"):
         st.session_state["_ft_qp_used"] = True
         _qd = next((x for x in pkgs if str(x.get("slug")) == str(_qp_ftg)), None)
+        if _qd is None and str(_qp_ftg) in _team_ch:
+            _qd = {"slug": str(_qp_ftg)}
         if _qd is not None:
             st.session_state["ft_game"] = str(_qd.get("slug"))
             if _qp_fts:
@@ -9083,9 +9164,17 @@ def _ft_page(_foot=None):
         st.info("Pick the game you want to tag. Its clips load once you choose -- that keeps opening this tab quick.")
         for _d_ in pkgs:
             st.caption(f"\u2022 {label(_d_)}")
+        if _team_ch:
+            st.caption("Or one team's offense across all its games: " + "; ".join(_lab_of[v] for v in _team_ch))
         return
-    d = pkgs[names.index(pick)]
-    _pr_show_save_history(d.get("game"), "titles")
+    _team_view = pick in _team_ch
+    if _team_view:
+        d = _ft_team_batch(pick, *_team_ch[pick])
+        st.caption(f"Every {d['_team']} offensive possession still to tag, from {len(d['_team_srcs'])} games, oldest game "
+                   "first. Each clip is saved to its own game, exactly as if you had tagged it from that game.")
+    else:
+        d = pkgs[names.index(pick)]
+        _pr_show_save_history(d.get("game"), "titles")
     store = _pr_store(d.get("run"))
     kp = f"ft{d.get('slug')}"
     # CONFIRMED CHANGE (requested 12/3: "Yes, let's hide saved clips right away"). Clips already saved (or skipped) in this
@@ -9107,23 +9196,24 @@ def _ft_page(_foot=None):
     # CONFIRMED CHANGE (requested: "Can we add a 'Skip this full game' option for coaches?"). Coaches don't want to tag
     # every game. This skips the WHOLE game in one go -- same meaning as ticking "Skip this clip" on every clip of it:
     # nothing is tagged, nothing of it reaches the play-call tables, and it never comes back.
-    with st.expander("Skip this whole game"):
-        st.caption(f"Leaves {_pnt_game_label(d.get('game'))} out of Film Tagging for good: {len(d.get('plays', []))} "
-                   f"clip(s) here, and any later batch of the same game. Nothing about the game is tagged -- it is simply "
-                   f"never offered again. It comes back only when it is named in the parser's PLAY_TAG_UNSKIP setting.")
-        _sg_sure = st.checkbox("Yes -- skip this whole game", key=f"ftskipg_ck_{d.get('slug')}")
-        if st.button("Skip this game", key=f"ftskipg_go_{d.get('slug')}", disabled=not _sg_sure,
-                     type="secondary"):
-            _ok, _msg, _fn, _out = _ft_skip_game_save(d, FT_GUEST_COACH, on=True)
-            if _ok:
-                st.session_state["_ft_flash"] = (f"{_pnt_game_label(d.get('game'))} is skipped ({_msg}). It leaves the list "
-                                                 f"now; the parser takes its batch out of the app when it next runs.")
-                _ft_rerun()
-            else:
-                st.warning(f"Couldn't save to GitHub ({_msg}). Download the file and put it in the repo's "
-                           f"data/play_review_saves folder.")
-                st.download_button("Download", json.dumps(_out, indent=1), file_name=_fn, mime="application/json",
-                                   key=f"ftskipg_dl_{d.get('slug')}")
+    if not _team_view:                                     # (12/21) a team view has no one game to skip
+        with st.expander("Skip this whole game"):
+            st.caption(f"Leaves {_pnt_game_label(d.get('game'))} out of Film Tagging for good: {len(d.get('plays', []))} "
+                       f"clip(s) here, and any later batch of the same game. Nothing about the game is tagged -- it is simply "
+                       f"never offered again. It comes back only when it is named in the parser's PLAY_TAG_UNSKIP setting.")
+            _sg_sure = st.checkbox("Yes -- skip this whole game", key=f"ftskipg_ck_{d.get('slug')}")
+            if st.button("Skip this game", key=f"ftskipg_go_{d.get('slug')}", disabled=not _sg_sure,
+                         type="secondary"):
+                _ok, _msg, _fn, _out = _ft_skip_game_save(d, FT_GUEST_COACH, on=True)
+                if _ok:
+                    st.session_state["_ft_flash"] = (f"{_pnt_game_label(d.get('game'))} is skipped ({_msg}). It leaves the list "
+                                                     f"now; the parser takes its batch out of the app when it next runs.")
+                    _ft_rerun()
+                else:
+                    st.warning(f"Couldn't save to GitHub ({_msg}). Download the file and put it in the repo's "
+                               f"data/play_review_saves folder.")
+                    st.download_button("Download", json.dumps(_out, indent=1), file_name=_fn, mime="application/json",
+                                       key=f"ftskipg_dl_{d.get('slug')}")
     # (12/3: "Skip this whole game" now comes BEFORE the Situation, as requested.)
     # (requested 11/30) the Situation dropdown: tag only some of the game's clips. The batch is narrowed to those clips
     # BEFORE anything else is drawn, so the groups of 20, the saved checks, Save and Fill-forward all work on the narrowed
@@ -9164,17 +9254,29 @@ def _ft_page(_foot=None):
         else:
             st.caption("The clips the brief linked to are already saved, or no longer in this game's batch.")
     d_full = d
-    _sit_tags = _ft_situation_tags(d)
+    if _team_view:                                         # (12/21) each clip's situations come from its own game
+        _tk_ = {}
+        for _b_ in d["_team_srcs"]:
+            _tg_ = _ft_situation_tags(_b_)
+            for _p_ in _b_.get("plays", []):
+                _tk_[str(_p_.get("clip_key"))] = _tg_.get(int(pd.to_numeric(_p_.get("clip_number"), errors="coerce") or -1), set())
+        _tags_of = lambda p_: _tk_.get(str(p_.get("clip_key")), set())          # noqa: E731
+        _sit_tags = {i_: _tags_of(p_) for i_, p_ in enumerate(d.get("plays", []))}
+    else:
+        _sit_tags = _ft_situation_tags(d)
+        _tags_of = lambda p_: _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set())  # noqa: E731
     # (12/17) the choices are per team on offense: "<team> offense", then that team's situations, ball screens among them;
     # UW-Whitewater first, then the other team(s)
     _teams_ = sorted({t_.split(" \u2014 ")[0] for tg_ in _sit_tags.values() for t_ in tg_ if " \u2014 " in t_},
                      key=lambda t_: (not re.search(r"whitewater", t_, re.I), t_))
+    if _team_view:
+        _teams_ = [t_ for t_ in _teams_ if t_ == d["_team"]] or _teams_
     _SIT_TEAM_ORDER = ["Half court", "Transition", "Offensive rebound", "BLOB", "SLOB", "Ball screens", "Clutch moments",
                        "Leading by 10+", "Trailing by 10+"]
     _sit_all = [o_ for t_ in _teams_ for o_ in [f"{t_} offense"] + [f"{t_} \u2014 {s_}" for s_ in _SIT_TEAM_ORDER]]
     if not _teams_:                                      # no team known for any clip: the old, team-less list
         _sit_all = list(_FT_SIT_ORDER)
-    _sit_n = {t: sum(1 for p_ in d.get("plays", []) if t in _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set()))
+    _sit_n = {t: sum(1 for p_ in d.get("plays", []) if t in _tags_of(p_))
               for t in _sit_all}
     # (requested 11/30: "Don't bring up clips until that selection is made. So do not default it to All Clips") the list
     # starts on "choose a situation"; no clip is drawn or fetched until one is picked ("All" is an explicit choice).
@@ -9208,8 +9310,7 @@ def _ft_page(_foot=None):
     _sit_sfx = ""
     if _sit != "All":
         _sit_sfx = "_s" + re.sub(r"[^a-z0-9]+", "", _sit.lower())
-        d = {**d, "plays": [p_ for p_ in d.get("plays", [])
-                            if _sit in _sit_tags.get(int(pd.to_numeric(p_.get("clip_number"), errors="coerce") or -1), set())]}
+        d = {**d, "plays": [p_ for p_ in d.get("plays", []) if _sit in _tags_of(p_)]}
         st.caption(f"Showing the {len(d['plays'])} {_sit} clip(s) of {len(d_full.get('plays', []))}. Clips outside this choice "
                    "stay in the batch -- choose All, or another situation, to get to them.")
         kp = kp + _sit_sfx
@@ -9338,7 +9439,9 @@ var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInter
                 _box = st.container()
             with _box:
                 n_set = len([k for k in store if k.startswith(f"{kp}_v_{d.get('run')}_{pi}_")])
-                st.markdown(f"**Clip {pi - _lo + 1} of {_hi - _lo}** (#{pi + 1} of {len(_all)}) · Clip {pl.get('clip_number')} "
+                st.markdown(f"**Clip {pi - _lo + 1} of {_hi - _lo}** (#{pi + 1} of {len(_all)}) · "
+                            + (f"{_pnt_game_label(pl.get('_src_game'))} · " if pl.get("_src_game") else "")
+                            + f"Clip {pl.get('clip_number')} "
                             f"· {pl.get('clock') or ''} · {str(pl.get('synergy') or '')[:110]}"
                             + (f"  — {n_set} changed" if n_set else "")
                             + ("  ✅ saved" if str(pl.get("clip_key")) in _sv else "")
@@ -9438,6 +9541,30 @@ var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInter
         _ft_rerun()
     if _go and st.session_state.get("_ft_cb_done") == _bid:
         st.session_state.pop("_ft_cb_done", None)          # saved in the button's callback (_ft_save_cb)
+        _go = False
+    if _go and _team_view:                                 # (12/21) the callback could not save: one file per game, now
+        _out_ = _pr_payload(d, store, _coach, kp, part="titles", actions=True, only=set(range(_lo, _hi)))
+        _bad_ = []
+        for _fn_, _o_ in _ft_team_split(d, _out_, _coach):
+            try:
+                _ok_, _m_ = _pr_github_save(_fn_, _o_)
+            except Exception as _e_:
+                _ok_, _m_ = False, f"{type(_e_).__name__}: {_e_}"
+            if not _ok_:
+                _bad_.append((_fn_, _o_, _m_))
+        if _bad_:
+            st.warning(f"Couldn't save to GitHub ({_bad_[0][2]}). Download these and put them in the repo's "
+                       "data/play_review_saves folder.")
+            for _fn_, _o_, _ in _bad_:
+                st.download_button(f"Download {_fn_}", json.dumps(_o_, indent=1), file_name=_fn_, mime="application/json",
+                                   key=f"ftteam_dl_{_fn_}")
+        else:
+            for k in [k for k in store if k.startswith(kp) and "_b_" not in k and "_act_" not in k]:
+                store.pop(k, None)
+            st.session_state["_ft_flash"] = f"Saved clips {_lo + 1}\u2013{_hi}."
+            if _blk < _nb - 1:
+                st.session_state[_bk] = _blk + 1
+            _ft_rerun()
         _go = False
     if _go:
         if _pr_commit(d, store, _coach, kp, "titles", _sfx, actions=True, only=set(range(_lo, _hi)), background=True):

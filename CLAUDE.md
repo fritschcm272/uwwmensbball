@@ -6363,3 +6363,22 @@ opponent's brief gets it. Backups: `parser/Claude outputs/{83,87,87b}_before_wor
   both were fixed in the templates. Coe and Caltech harnesses: clean apart from Caltech's stale roster copy.
 
 Not changed (said so to Corey): the drives key ("Don't allow Coe to drive...") keeps its wording; headlines are unchanged.
+
+
+## 2026-12-21 -- Film Tagging: one team's offense across every game
+
+CONFIRMED CHANGE (requested: "I want the film tagging in the application to allow for selecting all of UWPlatteville's
+offensive possessions regardless of what game they are a part of"). `streamlit_app.py` only; nothing in the parser and no
+batch is rebuilt. Backup: `parser/Claude outputs/streamlit_app_before_teamtag_20261221.py`.
+- The Game picker gains "<team> offense -- every game (N games)" for every team on offense in `FT_TEAM_MIN_GAMES` (2)+ open
+  Film Tagging batches (skipped games and "fix" batches are not counted). Today: Platteville (7), Hamline, St. Norbert,
+  Eau Claire, River Falls (2 each).
+- `_ft_team_batch` is a VIEW: that team's plays (by each play's `offense`) from every batch, oldest game first, each keeping
+  its own clip key, video (absolute path) and game (`_src`, `_src_game`; the clip header names the game). Situations come
+  from each clip's own game (`_tags_of`); the Situation list shows only that team's choices. No "Skip this whole game" here.
+- Saving: `_ft_team_split` turns the block's payload into ONE FILE PER GAME, with that game's "game" / "run" and the usual
+  file name -- the same file a save from the game itself writes (plus `team_view`), so the parser, "already saved", the hidden
+  saved clips and the per-game batches all behave exactly as before. `_ft_saved_clip_keys` / `_ft_skipped_clip_keys` take the
+  union of the view's games. The no-callback fallback saves the split files directly (download buttons on failure).
+- Tested offline on the real batches: 665 Platteville plays from 7 games, all Platteville offense, videos found; a 3-clip
+  save from 2 games became 2 files, each with only its own game's clips. Not yet seen in the running app.

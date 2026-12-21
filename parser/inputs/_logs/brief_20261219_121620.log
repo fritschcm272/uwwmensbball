@@ -4233,3 +4233,40 @@ Wrote uww_ktv_keys.csv -- 22 key(s) for Coe Kohawks: {'Offense': 8, 'Defense': 8
   Keys to victory: 2 key(s) folded into related ones (29 left) -- BRIEF_KTV_MERGE = False shows every key
   Keys to victory: 1 key(s) folded into a key that already owns their subject (BRIEF_KTV_ONE_KEY_PER_SUBJECT = False keeps them)
   Keys to victory: 5 player key(s) folded into the key that already names him (BRIEF_KTV_FOLD_PLAYER_KEYS = False keeps them)
+  [gap] 52 s since the line above
+  [saves] fetched branch 'saves': 25 new saved review file(s) copied into data/play_review_saves (324 on the branch; its newest commit: 2026-12-21 14:24:51 -0600  Play review: 2026-12-05|UWOshkosh@StNorbert by Guest)
+Sample data left out of the brief (still in the app): uww_defense_by_situation, uww_double_team_tendencies, uww_offball_screen_navigation, uww_opp_defense, uww_opp_shot_zones, uww_opp_tendencies, uww_play_counters, uww_shot_quality_by_contest, uww_uww_availability
+Wrote F:\uwwmensbball\data\scouting_briefs\scouting_brief_Coe_Kohawks.html (1,029,626 bytes) -- open it in a browser, or attach it to an email as-is.
+  Fix list: nothing the brief flags needs reopening (uww_brief_retag.csv is empty)
+  9 methodology note(s) -> uww_brief_notes.csv (the brief links to these instead of printing them).
+  Opponent headshots: 8 found, 0 missing
+  UWW headshots: 9 found, 0 missing
+  Tables that were empty or missing (their sections were left out of the brief): uww_defense_by_situation, uww_double_team_tendencies, uww_offball_screen_navigation, uww_opp_defense, uww_opp_shot_zones, uww_opp_tendencies, uww_play_counters, uww_shot_quality_by_contest, uww_uww_availability
+Brief check: 1 file(s) read, no problems (2 note(s)) -> uww_brief_check.csv
+     note: [numbers] "0 of 0" in: ... 2 of 2, pull-up in isolation 0 of 0 (fouled 1), attacks the close...
+     note: [consistency] our offense average (all) is printed as 0.86, 0.87 -- one pool, one number
+  [time] 87_build_html_scouting_brief_for_upcoming: 1.4 min
+
+===== cell 205 88_tracking_review_export =====
+
+===== cell 207 46a_frame_archive =====
+
+===== cell 209 89_cleanup =====
+
+===== cell 211 90_model_versions =====
+Model versions: 17 model(s) -> ../data\uww_model_versions.csv (no new versions this run)
+
+===== cell 212  =====
+Run time: 3183 min across 92 section(s) -- the slowest:
+  1811.2 min  02_parse_every_team_schedule_scrape_live_from
+  1321.3 min  78_rebuild_player_comparisons_with_pbp_3
+    35.2 min  47_play_calls
+     2.1 min  75_back_fill_past_scouted_opponents_player
+     1.7 min  76_rebuild_player_comparisons_with_pbp
+     1.6 min  46_frame_capture
+     1.4 min  87_build_html_scouting_brief_for_upcoming
+     1.1 min  46a_frame_archive
+     0.9 min  54_tracking_insights
+     0.9 min  41_attach_video_tagging_clip_descriptions_2
+     0.8 min  82_extract_player_headshots_from_scouting
+     0.7 min  25_live_scrape_any_missing_play_by_play_files
