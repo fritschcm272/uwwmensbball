@@ -1,0 +1,85 @@
+{
+ "game": "2026-11-24|UWPlatteville@AugustanaIL",
+ "run": "20261215_163704_tag",
+ "coach": "Guest",
+ "saved": "2026-12-21T19:52:53+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-11-24|179|22 Max Lucey > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts",
+   "clip_number": 179,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  },
+  {
+   "clip_key": "2026-11-24|188|20 Sawyer Schipper > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Kaden MacKenzie > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+   "clip_number": 188,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-11-24|168|5 Lucas Rameker > Cut > Screen > Make 2 Pts",
+  "2026-11-24|171|5 Lucas Rameker > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-24|175|5 Lucas Rameker > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Foul",
+  "2026-11-24|181|22 Max Lucey > Non Possession > Non Shooting Foul",
+  "2026-11-24|182|20 Sawyer Schipper > Spot-Up > Drives Left > To Basket > Foul",
+  "2026-11-24|190|5 Lucas Rameker > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-24|194|1 Kaden MacKenzie > No Play Type > Turnover",
+  "2026-11-24|196|5 Lucas Rameker > No Play Type > Foul",
+  "2026-11-24|201|20 Sawyer Schipper > No Play Type > Foul",
+  "2026-11-24|205|22 Max Lucey > Non Possession > No Violation",
+  "2026-11-24|212|22 Max Lucey > Non Possession > No Violation"
+ ],
+ "actions": [
+  {
+   "clip_key": "2026-11-24|179|22 Max Lucey > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts",
+   "clip_number": 179,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  },
+  {
+   "clip_key": "2026-11-24|188|20 Sawyer Schipper > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Kaden MacKenzie > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+   "clip_number": 188,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  }
+ ]
+}
