@@ -48,7 +48,9 @@
   "uDsFKJSDTJShiGiVBwRnPg": "6abd25e20176c722b4b4d11e",
   "0x_hninSReSr8O18nP83vQ": "6ac00955df179fe22a4305ae",
   "pmV1wZIPRVOtxermxjth8A": "6ac00955df179fe22a4305ad",
-  "bixUsvh4QpmHj8c3KYANYA": "6ac006fcc868879c1f694ef4"
+  "bixUsvh4QpmHj8c3KYANYA": "6ac006fcc868879c1f694ef4",
+  "wYW287CQRGa3V2yHAuQtiQ": "6ac6ed019674c5f41670bf8e",
+  "lnGTFG2zRZWl6euy3ST5GQ": "6ac006fcc868879c1f694ef1"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -458,5 +460,41 @@
   "date": "2026-12-05",
   "label": "St. Norbert Green Knights vs Wisconsin-(Oshkosh) Titans",
   "for": ""
+ },
+ "6ac6ed019674c5f41670bf8e": {
+  "starters": {
+   "UWStevensPoint": [
+    "Seth Miron",
+    "Cal Krohn",
+    "Josiah Butler",
+    "Carter Combs",
+    "Max Raimer"
+   ],
+   "CoeCollege": [
+    "Dominic Rhoden",
+    "Jackson Bowman",
+    "Will Wehr",
+    "Kaleb Wilgenbusch",
+    "Kanyon Bryte"
+   ]
+  }
+ },
+ "6ac006fcc868879c1f694ef1": {
+  "starters": {
+   "MSOE": [
+    "Joey Jendusa",
+    "Ethan Johnson",
+    "Isaac Wit",
+    "Cam Morel",
+    "CJ Valente"
+   ],
+   "CoeCollege": [
+    "Kanyon Bryte",
+    "Jackson Bowman",
+    "Dominic Rhoden",
+    "Kaleb Wilgenbusch",
+    "Will Wehr"
+   ]
+  }
  }
 }
