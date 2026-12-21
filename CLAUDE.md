@@ -6278,3 +6278,88 @@ How we did: ...", then "Also like: ..." for the other matches whose style agrees
 - 9 of 9 lead with a player we have guarded on film.
 
 Backups: `parser/Claude outputs/85_before_playslike_20261218.py`, `87_before_playslike_20261218.py`.
+
+
+## 2026-12-19 -- the Coe brief review (Dec 29 game; REFERENCE_DATE 2026-12-21)
+
+Corey asked whether the Keys to Victory are in the right order with the right bullets, and to read the run's output.
+Log: `brief_20261219_111903.log`.
+
+**The run's own flags.**
+- "their defense average is printed as 0.78, 0.81" -- a real bug, below.
+- A "0 of 0" note.
+- No Coe scouting report: FastScout has none for Dec 29 yet, so there are no staff keys.
+- 45 clips out of clock order (47's CLIP ORDER CHECK).
+- Hope's roster page read no lines.
+- Plays like v2 matched deep-bench players on "0 points and 0 rebounds per 40".
+
+**CONFIRMED BUG -- one team, two names (83 / 87 `uww_same_team`, `uww_canon_teams`).** FastScout says "Coe Kohawks"; Synergy's
+clips say "Coe College Kohawks".
+- Filters using == or "contains the full name" missed Coe's film (the defense card, the offense section, the player cards).
+- `uww_synergy_extra` didn't see that UWPlatteville@CoeCollege was already in the clips, so it was counted twice (190 + 172).
+- Now one rule decides "same team": the school words of one name, 3+ letters with generic words left out, are all in the
+  other's. Every play_calls load in 83 (`_ktv_load`) and 87 (`_SbData`) rewrites the upcoming opponent's other names to its
+  one name.
+- Coe's averages now agree everywhere: defense 0.78, offense 0.88.
+- The rebuilt pool brought out a "Take away their threes and cuts" key (Strauss 45 of 137 threes).
+
+**Rhoden on two keys (87 player-key coverage).** "Rhoden: when in transition ..." led the Personnel card while "Sprint back
+after our misses" already said "Rhoden finishes the most of theirs". A player-tendency key is now also covered by a team key
+whose reasoning names him as its finisher, and "transition" / "sprint back" were added to the subjects.
+
+**" on shots" on our side too (83 stop key).** "we give up 1.08 on threes, above our 0.96 average" now reads "average on
+shots".
+
+**Plays like v2 (85c).**
+- A player needs PLAYS_LIKE_MIN_MINUTES (40) minutes or 5 possessions, on both sides.
+- Production compares only when both have 40+ minutes.
+- "set()" tags are read as none.
+
+Backups: `parser/Claude outputs/83_before_teamcanon_20261219.py`, `87_before_teamcanon_20261219.py`.
+
+
+## 2026-12-19 -- the brief's wording: rate first, one finding per sentence (the Coe before/after)
+
+Requested: Corey asked which writing skills would help the brief; I showed before/after examples on the Coe brief using
+brevity-briefing + plain-language, and he said "Yes, make all those changes". All of it is in the sentence TEMPLATES, so every
+opponent's brief gets it. Backups: `parser/Claude outputs/{83,87,87b}_before_wording_20261219.py`.
+
+**83 (keys)**
+- `_ktv_against(v, b, who, tail)` -> "against their 1.02 average on shots": the rate first, the comparison second, and no
+  "above / well above" direction word to argue with the numbers. Used by the Attack (`_pair`), Counter, Stop and transition keys.
+- Each of those keys is now TWO sentences, one per team: "They score 1.13 PPP on threes (137 Poss), against their 1.02 average
+  on shots. We give up 1.08 on threes (150 Poss), against our 0.96 average on shots." The "N% of their offense" clause left the
+  Stop key's reasoning (it is still in the evidence / app). Counter: "...against their 0.92 average on shots. It is 12% of our
+  offense (0.54 PPP, 68 Poss)."
+- `_ktv_share(c, n)` -> "Strauss finishes the most: a third of them (45 of 137)" (plain "(45 of 137)" when the share is not a
+  round one). Transition: "Rhoden finishes the most: a quarter of them (25 of 104) -- find him first." KEEP "<Sur> finishes the
+  most": 83's one-man-one-subject merge and 87's coverage check both match it.
+- The Pressure-the-actions bullet: our forced-turnover half is its own sentence, after their rate and the giver.
+- Late-game foul key line: "Foul: Bryte 54% (27 of 50), ... · Don't foul: Rhoden 78% (29 of 37), ... · Team: 64%." (87 shows the
+  card line when it starts "From the line" / "Foul:" / "Don't foul:"). Headline unchanged.
+- "They play without a true big N% of the time" is about THEIR help defense, so it now rides only on an Offense key that attacks
+  the rim (rim / paint / drive / inside / post / cut / roll in the headline). No such key -> the line is left out (Coe has none).
+
+**87 (brief)**
+- Transition tendency: "Their transition target: he gets to the rim on 80% of his trips, 1.02 PPP (20 trips) -- sprint back and
+  find him on the left wing; pressure him in the open floor" (was "When in transition, they are trying to find him and he...").
+- Ball-screen tendency: "Ball screens, a passer first: 0.64 PPP (69 Poss); passes out of 28, then 12 to the rim -- tag the roll".
+- Plays like: "Plays like Seth Bunders (G, Ripon), a 68/100 match: both primary ball handlers; ..." -- "a team we have played"
+  and the role dropped (the why says it), "(compared on ...)" is the hover text on "Plays like", "How we did: 0.93 PPP allowed
+  (15 Poss), 14 points, 4 of 11 shooting, ...".
+- CONFIRMED BUG (fixed): a PAST-season match (compared_season set and not SEASON -- Breitenbach -> 2025-26 Bunders) printed
+  "How we did" and lineup lines from this season's games. It now prints neither.
+- TEAM COMPARISON "Expected": three lines -- "Expected: Coe 72, UW-Whitewater 69" (leader first) / "Shot quality (eFG%) decides
+  it: -3.0 points a game to them." / "How it's built: each team's season rates against the other's, at 70 possessions. A
+  projection, not a prediction." (+ "Only N and M games so far: read the gap as a range." under 6 games). The long method is the
+  new "Expected score" definition in "How this brief was built".
+
+**87b (brief check) -- two new rules in `_BC_RULES`, scoped to the KTV cards and the key-tendency summaries (`_bc_key_text`)**
+- "one sentence, not two": a sentence with a PPP or % in it over `BRIEF_CHECK_LONG_WORDS` (35) words.
+- "one finding per sentence": two rate+sample findings joined by ", and".
+- The one-average rule's regex reads "against"; the numbers check's our-offense pattern now needs a "We score" clause and skips
+  "average on shots", or it read our DEFENSE average ("We give up ..., against our 0.84 average") as our offense.
+- Both new rules found real ones on the first run (Rhoden's 38-word transition line; Caltech's 43-word turnover bullet), and
+  both were fixed in the templates. Coe and Caltech harnesses: clean apart from Caltech's stale roster copy.
+
+Not changed (said so to Corey): the drives key ("Don't allow Coe to drive...") keeps its wording; headlines are unchanged.

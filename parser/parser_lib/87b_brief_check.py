@@ -182,7 +182,9 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
                     _seen_pc.add((nm_, v))
                     add("problem", "numbers", f'{nm_}: {v:.2f} PPP on {nn} possessions here, {p_:.2f} on {n_} in its table: {_bc_ctx(text, m)}')
         _opp1 = re.escape(str(short).split()[0]) if str(short).strip() else "THEM"
-        _pat = {"our offense": r"(?:\bWe score (?:(?!\.\s).)*?against (\d\.\d\d) overall|against our (\d\.\d\d) (?:overall|average))",
+        # (12/19) the keys now say "against our 0.96 average on shots" and, for our defense, "We give up ..., against our 0.84
+        # average": only a WE SCORE clause on the all-possession base is our offense
+        _pat = {"our offense": r"(?:\bWe score (?:(?!\.\s).)*?against (\d\.\d\d) overall|\bWe score [^.;]*?against our (\d\.\d\d) (?:overall|average(?! on shots)(?! half-court)))",
                 "our defense": r"\bWe allow (?:(?!\.\s).)*?against (\d\.\d\d) overall",
                 "their offense": r"(?:" + _opp1 + r"\w* scores? (?:(?!\.\s).)*?against (?:their )?(\d\.\d\d) overall|against their (\d\.\d\d) overall)",
                 "their defense": r"(?:" + _opp1 + r"\w* (?:allows|holds)|Teams score (?:(?!\.\s).)*?against " + _opp1 + r")(?:(?!\.\s).)*?\((?:against )?(\d\.\d\d) overall\)|"
@@ -334,7 +336,8 @@ def _bcr_one_average(body, text, short, data_dir, B):
     _ln = re.sub(r"(?i)</(div|li|p|td|th|summary|h\d)>|<br\s*/?>", "\n", body)
     _ln = re.sub(r"<[^>]+>", " ", _ln)
     text = "\n".join(re.sub(r"\s+", " ", _bc_html.unescape(x)).strip() for x in _ln.split("\n"))
-    rx = re.compile(r"(?:(above|below|the same as|right at)\s+(their|our)\s+(\d\.\d\d)(\s+half-court)?(?:\s+average)?(\s+on shots)?"
+    # (12/19) "against their 1.02 average" is the keys' wording now (83 _ktv_against)
+    rx = re.compile(r"(?:(above|below|the same as|right at|against)\s+(their|our)\s+(\d\.\d\d)(\s+half-court)?(?:\s+average)?(\s+on shots)?"
                     r"|(above|below|right at)\s+(their|our)\s+average\s+\((\d\.\d\d)\))")
     for sent in re.split(r"(?<=[.!?])\s+|\n", text):
         for clause in re.split(r",\s+and\s+|;\s+", sent):
@@ -424,6 +427,58 @@ def _bcr_roster_page(body, text, short, data_dir, B):
     return []
 
 
+def _bc_key_text(body):
+    """(12/19) the text a coach reads first: the Keys to Victory cards and each player's key-tendency summaries (the line and
+    its instruction) -- not the evidence tables behind them."""
+    parts = []
+    i = body.find('class="lcards ktv-cards"')
+    if i >= 0:
+        j = body.find("<details", i)
+        parts.append(body[i:j if j > i else i + 20000])
+    parts += [a + " " + b for a, b in re.findall(r'<b class="kt-t">(.*?)</b>\s*(?:<span class="kt-todo">(.*?)</span>)?', body, re.S)]
+    return "\n".join("<div>" + p + "</div>" for p in parts)
+
+
+def _bc_lines(body):
+    """the brief as one line per card, list item, cell or paragraph, tags stripped (the one-average rule's reading)."""
+    _ln = re.sub(r"(?i)</(div|li|p|td|th|summary|h\d)>|<br\s*/?>", "\n", body)
+    _ln = re.sub(r"<[^>]+>", " ", _ln)
+    return [y for y in (re.sub(r"\s+", " ", _bc_html.unescape(x)).strip() for x in _ln.split("\n")) if y]
+
+
+_BC_LONG_WORDS = 35
+
+
+def _bcr_long_sentence(body, text, short, data_dir, B):
+    """CONFIRMED CHANGE (requested 12/19: "Yes, make all those changes" -- the Coe before/after: "add two brief-check flags so
+    the wording stays tight"). A sentence with a number in it that runs past BRIEF_CHECK_LONG_WORDS (35) words: a coach reads
+    a key in a few seconds, so a sentence that long is two sentences. Methodology paragraphs (no PPP, no %) are left alone."""
+    lim = int(globals().get("BRIEF_CHECK_LONG_WORDS", _BC_LONG_WORDS))
+    out, seen = [], set()
+    for ln in _bc_lines(_bc_key_text(body)):
+        for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z])", ln):
+            if not re.search(r"\d\.\d\d PPP|\d%", sent):
+                continue
+            n = len(sent.split())
+            if n > lim and sent not in seen:
+                seen.add(sent)
+                out.append(("problem", "wording", f"{n} words in one sentence -- split it: {sent[:140]}..."))
+    return out[:8]
+
+
+def _bcr_two_things(body, text, short, data_dir, B):
+    """(12/19, same request) one sentence carrying two findings, each with its own rate and sample, joined by ", and"
+    ("They score 1.13 PPP on threes (137 Poss) ..., and we give up 1.08 on threes (150 Poss)"): one thing per sentence."""
+    out, seen = [], set()
+    rx = re.compile(r"\d\.\d\d(?: PPP)?[^.;]*?\(\d+ (?:Poss|trips)\)[^.;]*?,\s+and\s+[^.;]*?\d\.\d\d(?: PPP)?[^.;]*?\(\d+ (?:Poss|trips)\)")
+    for ln in _bc_lines(_bc_key_text(body)):
+        for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z])", ln):
+            if rx.search(sent) and sent not in seen:
+                seen.add(sent)
+                out.append(("problem", "wording", f"two findings in one sentence -- one per sentence: {sent[:140]}..."))
+    return out[:8]
+
+
 # name, function, when added and why -- ADD NEW RULES HERE (see the note above)
 _BC_RULES = (
     ("same thing on both sides", _bcr_same_both_sides),          # 12/17 Swing on good-at and struggle-with
@@ -433,6 +488,8 @@ _BC_RULES = (
     ("current rotation", _bcr_rotation),                          # 12/17 Rodrigue
     ("one man, one subject", _bcr_same_subject_twice),          # 12/17 Florescu's post-ups on two keys
     ("roster page read in full", _bcr_roster_page),               # 12/17 GUARD/WING
+    ("one sentence, not two", _bcr_long_sentence),                # 12/19 the Coe before/after: 40-word key bullets
+    ("one finding per sentence", _bcr_two_things),                # 12/19 "They score ... , and we give up ..."
 )
 
 

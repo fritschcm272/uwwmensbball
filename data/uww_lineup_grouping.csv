@@ -66,6 +66,16 @@ UWW,UW-Whitewater,"Luke Paddock, Mikey Wildes, Trent Grunewald, Zavier Castillo,
 UWW,UW-Whitewater,"Chris Johnson, Luke Paddock, Mikey Wildes, Zavier Castillo, Zay Howard",3G-2W,3G-2W,Coe Kohawks
 UWW,UW-Whitewater,"Brock Marino, Collin Madson, Isaiah Robinson, Trent Grunewald, Zavier Castillo",3G-2W,3G-2W,Coe Kohawks
 UWW,UW-Whitewater,"Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",2G-3W,2G-3W,Coe Kohawks
+UWW,UW-Whitewater,"Brock Marino, Collin Madson, Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson",3G-2W,3G-2W,Coe Kohawks
+UWW,UW-Whitewater,"Brock Marino, Collin Madson, Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo",2G-3W,2G-3W,Coe Kohawks
+UWW,UW-Whitewater,"Brock Marino, Kelton McEwen, Luke Paddock, Trent Grunewald, Zavier Castillo",3G-2W,3G-2W,Coe Kohawks
+UWW,UW-Whitewater,"Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo",3G-2W,3G-2W,Coe Kohawks
+UWW,UW-Whitewater,"Collin Madson, Kelton McEwen, Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",3G-2W,3G-2W,Coe Kohawks
+UWW,UW-Whitewater,"Brock Marino, Collin Madson, Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson",3G-2W,3G-2W,Coe Kohawks
+UWW,UW-Whitewater,"Brock Marino, Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo",2G-3W,2G-3W,Coe Kohawks
+UWW,UW-Whitewater,"Brock Marino, Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",2G-3W,2G-3W,Coe Kohawks
+UWW,UW-Whitewater,"Brock Marino, Mikey Wildes, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",2G-3W,2G-3W,Coe Kohawks
+UWW,UW-Whitewater,"Chris Johnson, Mikey Wildes, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",2G-3W,2G-3W,Coe Kohawks
 UWW,UW-Whitewater,"Brock Marino, Collin Madson, Isaac Verges, JR Lukenbill, Luke Bara",Two-big lineup,,Coe Kohawks
 UWW,UW-Whitewater,"Brock Marino, Collin Madson, Darius Chestnut, JR Lukenbill, Joey Berezowitz",Two-big lineup,,Coe Kohawks
 UWW,UW-Whitewater,"Collin Madson, Darius Chestnut, Jake Quast, Joey Berezowitz, Richie Warren",Base five (one big),,Coe Kohawks
@@ -356,111 +366,118 @@ UWW,UW-Whitewater,"Brock Marino, Collin Madson, Isaac Verges, Richie Warren, Tys
 UWW,UW-Whitewater,"Collin Madson, Isaac Verges, JR Lukenbill, Joey Berezowitz, Richie Warren",Base five (one big),,Coe Kohawks
 UWW,UW-Whitewater,"Collin Madson, Isaac Verges, JR Lukenbill, Joey Berezowitz, Luke Bara",Base five (one big),,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Newell, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Joseph Haubert, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",2G-3W,2G-3W,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Joey Cook, Zach Strauss",2G-3W,2G-3W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Joseph Haubert, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Joey Cook, Zach Strauss",2G-3W,2G-3W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",2G-3W,2G-3W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Jackson Bowman, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Dominic Rhoden, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Ethan Anderson, Kaleb Wilgenbusch, Will Wehr",Small / shooting five (no true big),,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Wyatt Srsen",Two-big lineup,,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Adin Kurak, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",Base five (one big),,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson, Jackson Bowman, Kanyon Bryte",Two-big lineup,,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Dominic Rhoden, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Wyatt Srsen, Zach Strauss",Base five (one big),,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Austin Beeson, Dominic Rhoden, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Austin Beeson, C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Newell, Will Wehr, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
 Opponent,Coe Kohawks,"Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Newell, Will Wehr, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kanyon Bryte",2G-3W,2G-3W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Jackson Newell, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Adin Kurak, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Zach Strauss",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Austin Beeson, Coehn Nitzel, Joey Cook, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",4G-1W,4G-1W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kanyon Bryte",2G-3W,2G-3W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",2G-3W,2G-3W,Coe Kohawks
 Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kanyon Bryte, Zach Strauss",2G-3W,2G-3W,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",2G-3W,2G-3W,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Jackson Newell, Joseph Haubert, Kaleb Wilgenbusch, Will Wehr",4G-1W,4G-1W,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Austin Beeson, Blake Colvin, Ethan Anderson, Wyatt Srsen",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Will Wehr",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, Jay Akin, Joey Cook, Joseph Haubert, Levi Rubin",4G-1W,4G-1W,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Austin Beeson, Blake Colvin, Jackson Newell, Wyatt Srsen",Small / shooting five (no true big),,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, Jay Akin, Joey Cook, Joseph Haubert, Levi Rubin",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Will Wehr",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Austin Beeson, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Austin Beeson, Jackson Bowman, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Kanyon Bryte, Zach Strauss",2G-3W,2G-3W,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Ethan Anderson, Jackson Newell, Jay Akin, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Adam Awender, Benno Cooper, Jay Akin, Joey Cook, Levi Rubin",4G-1W,4G-1W,Coe Kohawks
 Opponent,Coe Kohawks,"Austin Beeson, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Adam Awender, Benno Cooper, Jay Akin, Joey Cook, Levi Rubin",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Ethan Anderson, Jackson Newell, Jay Akin, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Kanyon Bryte, Zach Strauss",2G-3W,2G-3W,Coe Kohawks
+Opponent,Coe Kohawks,"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Ethan Anderson, Joey Cook, Joseph Haubert, Levi Rubin, Wyatt Srsen",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson, Kanyon Bryte, Will Wehr",Base five (one big),,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, Austin Beeson, Ethan Anderson, Joey Cook, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Jay Akin, Joseph Haubert, Kaleb Wilgenbusch, Levi Rubin",5G,5G,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Austin Beeson, Ethan Anderson, Jackson Newell, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, Austin Beeson, Ethan Anderson, Joey Cook, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Ethan Anderson, Joey Cook, Kaleb Wilgenbusch, Will Wehr",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Benno Cooper, Blake Colvin, Jay Akin, John Elbe, Joseph Haubert",Small / shooting five (no true big),,Coe Kohawks
+Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Benno Cooper, Blake Colvin, Jay Akin, John Elbe, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Will Wehr, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Dominic Rhoden, Jackson Bowman, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Amani Robinson, Austin Beeson, Ethan Anderson, Joey Cook, Will Wehr",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Austin Beeson, Blake Colvin, Jackson Newell",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Dominic Rhoden, Jackson Bowman, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Benno Cooper, Blake Colvin, Jay Akin, John Elbe, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Adam Awender, Aleks Jajic, Austin Beeson, C. Reece Breitenbach, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Blake Colvin, Ethan Anderson, Joey Cook, Levi Rubin, Wyatt Srsen",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Benno Cooper, Blake Colvin, Jay Akin, John Elbe, Joseph Haubert",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Ethan Anderson, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Austin Beeson, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Adam Awender, Aleks Jajic, Austin Beeson, C. Reece Breitenbach, Kanyon Bryte",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Blake Colvin, Ethan Anderson, Joey Cook, Levi Rubin, Wyatt Srsen",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Dominic Rhoden, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Benno Cooper, Blake Colvin, Jay Akin, Joseph Haubert, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Dominic Rhoden, Jackson Bowman, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Aleks Jajic, Amani Robinson, Austin Beeson, Jackson Newell, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Adin Kurak, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Adin Kurak, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",Small / shooting five (no true big),,Coe Kohawks
 Opponent,Coe Kohawks,"Ethan Anderson, Jay Akin, Joey Cook, Joseph Haubert, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
-Opponent,Coe Kohawks,"Aleks Jajic, Dominic Rhoden, Jackson Bowman, Will Wehr, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
+Opponent,Coe Kohawks,"Benno Cooper, Blake Colvin, Jay Akin, Joseph Haubert, Levi Rubin",Small / shooting five (no true big),,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",3G-2W,3G-2W,Coe Kohawks
-Opponent,Coe Kohawks,"Amani Robinson, Benno Cooper, Jay Akin, Joseph Haubert, Levi Rubin",5G,5G,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",3G-2W,3G-2W,Coe Kohawks
 Opponent,Coe Kohawks,"Aleks Jajic, Austin Beeson, Dominic Rhoden, Jay Akin, Kaleb Wilgenbusch",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Will Wehr, Zach Strauss",4G-1W,4G-1W,Coe Kohawks
+Opponent,Coe Kohawks,"Amani Robinson, Benno Cooper, Jay Akin, Joseph Haubert, Levi Rubin",5G,5G,Coe Kohawks
+Opponent,Coe Kohawks,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch",4G-1W,4G-1W,Coe Kohawks

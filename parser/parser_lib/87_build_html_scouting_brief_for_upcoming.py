@@ -65,6 +65,42 @@ if "uww_is_possession" not in globals():
         return a | b
 
 
+# CONFIRMED BUG (fixed 12/19, the Coe brief: "their defense average is printed as 0.78, 0.81"). One team, two names: FastScout
+# says "Coe Kohawks", Synergy's clips say "Coe College Kohawks". Filters written as == or "contains the full name" missed the
+# film of the upcoming opponent, so the defense card, the offense section and the player cards read only part of their games,
+# and uww_synergy_extra did not see that UWPlatteville@CoeCollege was already in the clips and counted it twice (190 + 172).
+# uww_same_team: the school words of one name (3+ letters, generic words left out) are all in the other's.
+# uww_canon_teams: offense_team / defense_team values that are the upcoming opponent are rewritten to its one name, at load.
+# Defined (guarded) in 83 and 87; whichever runs first wins.
+if "uww_same_team" not in globals():
+    _UWW_TEAM_GENERIC = {"college", "university", "the", "of", "and", "univ", "wisconsin", "saint", "st"}
+
+    def uww_same_team(a, b):
+        if a is None or b is None:
+            return False
+        a_, b_ = str(a).strip().lower(), str(b).strip().lower()
+        if not a_ or not b_ or a_ in ("nan", "none") or b_ in ("nan", "none"):
+            return False
+        if a_ == b_:
+            return True
+        wa = {w for w in re.split(r"[^a-z]+", a_) if len(w) >= 3} - _UWW_TEAM_GENERIC
+        wb = {w for w in re.split(r"[^a-z]+", b_) if len(w) >= 3} - _UWW_TEAM_GENERIC
+        if not wa or not wb:
+            return False
+        return wa <= wb or wb <= wa
+
+    def uww_canon_teams(df, short):
+        if df is None or len(df) == 0 or not short:
+            return df
+        df = df.copy()
+        for c_ in ("offense_team", "defense_team"):
+            if c_ in df.columns:
+                _vals = {v for v in df[c_].dropna().astype(str).unique() if v != str(short) and uww_same_team(v, short)}
+                if _vals:
+                    df[c_] = df[c_].where(~df[c_].astype(str).isin(_vals), str(short))
+        return df
+
+
 # CONFIRMED CHANGE (requested 12/17: "Do exactly the same thing with their offense" -- after the CALTECH DEFENSE cards were made
 # to agree with the keys). Their possessions in games only Synergy has (46 -> uww_opp_synergy_possessions), as rows shaped like
 # uww_play_calls, so the keys (83 _ktv_mk_sides), the defense card's Points allowed, the offense section and the player cards all
@@ -85,7 +121,7 @@ if "uww_synergy_extra" not in globals():
             _in = pd.Series(False, index=pc.index)
             for c_ in ("offense_team", "defense_team"):
                 if c_ in pc.columns:
-                    _in |= pc[c_].astype(str) == str(team)
+                    _in |= pc[c_].map(lambda v: uww_same_team(v, team))      # (12/19) "Coe College Kohawks" = "Coe Kohawks"
             x = x[~x["synergy_game_id"].astype(str).isin(set(pc.loc[_in, "synergy_game_id"].dropna().astype(str)))]
         x = x[~x["description"].astype(str).str.contains("non possession", case=False, na=False)]
         if x.empty:
@@ -849,6 +885,8 @@ class _SbData:
             # No sample data on the brief (requested). Placeholder rows (is_sample True) are dropped HERE,
             # once, for every table the brief reads, so a section whose data is all placeholder simply
             # doesn't print. The app reads the CSVs itself and still shows them, labelled as sample.
+            if not df.empty and name == "uww_play_calls":     # (12/19) one name for the upcoming opponent (uww_canon_teams)
+                df = uww_canon_teams(df, globals().get("upcoming_opponent_short"))
             if not df.empty and "is_sample" in df.columns:
                 _is_s = df["is_sample"].astype(str).str.strip().str.lower().isin(["true", "1"])
                 if _is_s.any():
@@ -4504,11 +4542,16 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _gd = _sb_clean(c.get("compared_game_date"))
             _where = _sb_esc(co) + (", " + _sb_esc(_gd) if _gd else "") + (
                 ", " + _sb_esc(_sb_clean(c.get("compared_season"))) if _sb_clean(c.get("compared_season")) else "")
-            bits = ["Plays like <strong>" + _sb_esc(_sb_title(cp)) + "</strong> (" + _sb_esc(_pos) + ", " + _where + ") — a team we have played"]
+            # CONFIRMED CHANGE (requested 12/19: "Yes, make all those changes" -- the Coe before/after): "Plays like Seth Bunders
+            # (G, Ripon), a 68/100 match: both primary ball handlers; ..." -- every comparable is from a team we have played, so
+            # that phrase went, and the role is already in the why text
+            _pos1 = _sb_clean(c.get("compared_position"))
+            bits = ["Plays like <strong>" + _sb_esc(_sb_title(cp)) + "</strong> (" + (_sb_esc(_pos1) + ", " if _pos1 else "") + _where + ")"]
             _why = _sb_clean(c.get("why"))
             if _why:                                   # (12/18) v2: what the match rests on, strongest first
                 _sc = pd.to_numeric(c.get("similarity_score"), errors="coerce")
-                bits.append(_sb_esc(_why) + (f" (a {_sc:.0f}/100 match)" if pd.notna(_sc) else ""))
+                _why = re.sub(r"^\s*a team we have played;\s*", "", _why)
+                bits[0] += (f", a {_sc:.0f}/100 match: " if pd.notna(_sc) else ": ") + _sb_esc(_why)
             else:
                 sh = _sb_clean(c.get("shared_notes_tags")).replace("_", " ")
                 if sh:
@@ -4550,19 +4593,29 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     # CONFIRMED BUG (fixed 12/15: "1.13 PPP on 20 possessions (22.58 points)"). Clip points carry fractions
                     # (a possession's free throws split across clips), so the total is rounded, and the rate leads with the
                     # sample after it, the brief's "0.97 PPP (30 Poss)" rule.
-                    vs = ("How we did: we allowed him %.2f PPP (%d Poss), %d points" % (pts / len(d_), len(d_), int(round(pts)))
-                          + (", %d-of-%d shooting" % (int(mk.sum()), int(sh.sum())) if int(sh.sum()) >= 3 else "")
+                    vs = ("How we did: %.2f PPP allowed (%d Poss), %d points" % (pts / len(d_), len(d_), int(round(pts)))   # (12/19)
+                          + (", %d of %d shooting" % (int(mk.sum()), int(sh.sum())) if int(sh.sum()) >= 3 else "")
                           + (", %d turnover%s forced" % (to, "" if to == 1 else "s") if to else "")
                           + (", %d shooting foul%s" % (fl, "" if fl == 1 else "s") if fl else ""))
                     if vs and not box.empty:
                         pass
             except Exception:
                 pass
+            # CONFIRMED BUG (fixed 12/19, the Coe before/after: Breitenbach "Plays like Seth Bunders (Ripon, 2025-26)" carried
+            # "How we did" from Bunders' games against us THIS season). The match is to last season's player, so this season's
+            # games are not the evidence for it: a past-season match prints no "How we did" and no lineup lines.
+            _cs_ = _sb_clean(c.get("compared_season"))
+            _past = bool(_cs_) and _cs_ != str(globals().get("SEASON") or "")
+            if _past:
+                vs = ""
             _tail = (' <span class="rd-sim-vs">' + _sb_esc(vs) + ".</span>") if vs else ""
-            _m = (' <span class="rd-sim-m">(' + _sb_esc(meth) + ")</span>") if meth and not weak else ""
+            # (12/19) "(compared on style, shooting, size, role)" is the hover text, not a line to read
+            _m = ""
+            if meth and not weak:
+                bits[0] = bits[0].replace("Plays like <strong>", '<span title="' + _sb_esc(meth) + '">Plays like</span> <strong>', 1)
             _xl = ""
             try:
-                _ls = _stint_lines(_stints_for(co, cp), f"With {_sb_title(cp)} on the floor")
+                _ls = [] if _past else _stint_lines(_stints_for(co, cp), f"With {_sb_title(cp)} on the floor")
                 _xl = "".join('<div class="rd-sim2">' + _sb_esc(x_) + "</div>" for x_ in _ls)
             except Exception as _le:
                 print(f"  [brief] lineup lines skipped for {name} ({type(_le).__name__}: {_le})", flush=True)
@@ -4776,14 +4829,17 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             n_ = int(m.group(1))
             fin = [(_kt_kind(l_), int(c_)) for c_, l_ in
                    re.findall(r"(\d+) (pass(?:es)? out|at the rim|pull-up threes?|pull-up twos?|turnovers?)", m.group(3))]
-            pre = f"Ball screens ({n_}" + (f", {m.group(2)} PPP" if m.group(2) else "") + "): "
+            # (12/19, the Coe before/after) label first, rate before sample, then what he does:
+            # "Ball screens, a passer first: 0.64 PPP (69 Poss); passes out of 28, then 12 to the rim"
+            _rate = (f"{m.group(2)} PPP ({n_} Poss)" if m.group(2) else f"{n_} Poss")
             if not fin:
-                return pre + "his reads"
-            _lead = {"pass": "a passer first ({c} of {n} passed out)", "rim": "gets downhill ({c} of {n} to the rim)",
-                     "pull-up three": "pulls up for three ({c} of {n})", "pull-up two": "pulls up for two ({c} of {n})",
-                     "turnover": "turns it over ({c} of {n})"}
+                return f"Ball screens: {_rate}"
+            _lab = {"pass": "a passer first", "rim": "gets downhill", "pull-up three": "pulls up for three",
+                    "pull-up two": "pulls up for two", "turnover": "turns it over"}
+            _did = {"pass": "passes out of {c}", "rim": "{c} to the rim", "pull-up three": "{c} pull-up threes",
+                    "pull-up two": "{c} pull-up twos", "turnover": "{c} turnovers"}
             k0, c0 = fin[0]
-            out_ = pre + _lead.get(k0, k0 + " {c}").format(c=c0, n=n_)
+            out_ = f"Ball screens, {_lab.get(k0, k0)}: {_rate}; " + _did.get(k0, k0 + " {c}").format(c=c0)
             if len(fin) > 1:
                 k1, c1 = fin[1]
                 out_ += ", then " + (f"{c1} passed out" if k1 == "pass" else f"{c1} to the rim" if k1 == "rim" else _kt_cnt(k1, c1))
@@ -5804,9 +5860,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         why = (f"the best of four reasons -- {why}; the others: "
                + ", ".join(f"{_nm4[i_]} {reasons[i_][0]:.2f}" for i_ in range(4) if reasons[i_][1] != why))
         target = rank <= 2 and t_share >= 0.15
-        lead = (f"When in transition, they are trying to find him and he {_KT_TR_VERB.get(top, top)} {round(100 * sh)}% of the time"
-                if target else f"In transition he {_KT_TR_VERB.get(top, top)} {round(100 * sh)}% of the time")
-        lead += f" ({n} trips" + (f", {ppp:.2f} PPP" if pts else "") + ")"
+        # CONFIRMED CHANGE (requested 12/19: "Yes, make all those changes" -- the Coe before/after): a short label, then the
+        # rate before the sample -- "Their transition target: he gets to the rim on 80% of his trips, 1.02 PPP (20 trips)"
+        lead = (f"Their transition target: he {_KT_TR_VERB.get(top, top)} on {round(100 * sh)}% of his trips"
+                if target else f"In transition he {_KT_TR_VERB.get(top, top)} on {round(100 * sh)}% of his trips")
+        lead += (f", {ppp:.2f} PPP ({n} trips)" if pts else f" ({n} trips)")
         lane_txt = ", ".join(f"{l} {c}" for l, c in lanes.most_common(4))
         detail = (f"Finished {n} transition trips" + (f": {lane_txt}" if lane_txt else "") + " -- " + _kt_count_txt([f for _, f, _ in rows]))
         # where his rim trips come from
@@ -5817,7 +5875,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         todo = []
         if top == "rim" or kinds["rim"] / n >= 0.4:
             todo.append("stop the ball early and build a wall" if rim_ball >= rim_run
-                        else f"sprint back and match up -- he finishes running {where}")
+                        else f"sprint back and find him on {where}")     # (12/19) shorter, same instruction
         if lanes.get("leak-outs", 0) >= 3 or lanes.get("leak-outs", 0) / n >= 0.2:
             todo.append("someone gets back with him -- he leaks out")
         if kinds["turnover"] / n >= 0.2:
@@ -5835,7 +5893,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if abs(pts_) >= 0.5:
                 adj = ((f"He finishes {'better' if gap > 0 else 'worse'} in transition than in the half court "
                         f"({ppp:.2f} v {hc_ppp:.2f} PPP on {len(_hc)})"), pts_)
-        return {"text": lead + ". " + detail, "todo": ", ".join(todo[:2]), "edge": edge, "edge_lab": why, "n": n, "adj": adj}
+        return {"text": lead + ". " + detail, "todo": "; ".join(todo[:2]), "edge": edge, "edge_lab": why, "n": n, "adj": adj}
 
     _KT_ORD = {1: "the", 2: "2nd", 3: "3rd"}
 
@@ -9039,9 +9097,15 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     # rim / roll / three) is not a second key: the team key takes this tendency's score when it is higher.
                     try:
                         _tw = {"post": r"post", "cut": r"\bcut", "driv": r"driv|inside", "rim": r"rim|inside", "roll": r"\broll",
-                               "three": r"three"}
+                               "three": r"three", "transition": r"transition|sprint back"}
                         _tk = [rx_ for w_, rx_ in _tw.items() if w_ in str(_b["head"]).lower()]
-                        _cov = ktv[ktv["headline"].astype(str).str.contains(r"\b" + re.escape(_sur) + r"\b", regex=True, na=False)
+                        # (12/19, the Coe brief: "Rhoden: when in transition, they are trying to find him" led the Personnel card
+                        # while "Sprint back after our misses" already said "Rhoden finishes the most of theirs") -- a key that
+                        # names him as its finisher covers him too
+                        _nm_rx = r"\b" + re.escape(_sur) + r"\b"
+                        _cov = ktv[(ktv["headline"].astype(str).str.contains(_nm_rx, regex=True, na=False)
+                                    | ktv.get("reasoning", pd.Series("", index=ktv.index)).astype(str).str.contains(
+                                        _nm_rx + r" (?:finishes|takes) the most", regex=True, na=False))
                                    & ktv["category"].astype(str).isin(["Defense", "Offense"])
                                    & ktv["headline"].astype(str).str.contains("|".join(_tk) if _tk else r"^$", case=False, regex=True, na=False)
                                    & (ktv["brief_eligible"].astype(str).str.lower() != "false")] if _tk and not ktv.empty else pd.DataFrame()
@@ -9985,7 +10049,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         _kws_ = re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z])", _kw)   # CONFIRMED BUG (fixed 12/7): split on "St." of "St. Martin"
                         # (12/16, requested) the card also says who closes for them, when 83 found one five
                         _kw = (" ".join([_kws_[0]] + [x for x in _kws_[1:] if x.startswith("They close with")][:1])
-                               if _kw.startswith("From the line") else "")
+                               if re.match(r"(?:From the line|Foul:|Don't foul:)", _kw) else "")   # (12/19) 83's new "Foul: ... · Don't foul: ..." line
                     # (12/6, requested) a player-tendency key: one sentence and two bullets with untagged flags (_ktv_player_card)
                     _pm_ = _KT_KTV_META.get(_sb_clean(_kr.get("headline")))
                     _pc_ = None
@@ -10997,20 +11061,22 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         # printed with no account of where they come from or how much weight to put on them, which invites a
         # coach to read a projection off season rates as a prediction of a result. What it is, how it is built
         # and what it cannot see now sit with it.
-        add(f'<p class="mini">Expected here: UW-Whitewater {_pts_u:.0f}, '
-            f'{_sb_esc(_sb_strip_mascot(short))} {_pts_t:.0f}. '
-            f"This is what the season rates project for this matchup, not a prediction of a final score. Each "
-            f"team is credited with the midpoint of its own rate and the other team's matching defensive rate "
-            f"in all four factors -- shot quality, turnovers, offensive rebounds and free-throw rate -- played "
-            f"at {_pos_g:.0f} possessions, the average of the two teams' pace. Those rates become points through "
-            f"the possession identity, so free throws are charged for the possessions they use rather than "
-            f"added on top. Because each team is measured against the other and not against a league average, "
-            f"the estimate says nothing about the strength of who either team has played so far. "
-            f'Built on {_gu} UW-Whitewater game{"s" if _gu != 1 else ""} and {_gt} '
-            f'{_sb_esc(_sb_strip_mascot(short))} game{"s" if _gt != 1 else ""}'
-            + (" -- few enough that one outlier still moves it several points, so read the gap as a range "
-               "rather than a number. " if min(_gu, _gt) < 6 else ". ")
-            + app_link("Every number behind this", page="upcoming", tab="keys") + "</p>")
+        # CONFIRMED CHANGE (requested 12/19: "Yes, make all those changes" -- the Coe before/after): three short lines in place
+        # of ~150 words -- the score (leader first), what decides it, how it is built. The full method is the "Expected score"
+        # definition in "How this brief was built".
+        _on_ = _sb_esc(_sb_strip_mascot(short))
+        _sc_ = ([(_on_, _pts_t), ("UW-Whitewater", _pts_u)] if _pts_t > _pts_u else [("UW-Whitewater", _pts_u), (_on_, _pts_t)])
+        _dec_ = ""
+        if rows:
+            _n0 = rows[0]["net"]
+            _sg_ = "+" if _n0 >= 0 else "\u2212"     # (Python 3.10: no backslash inside an f-string expression)
+            _dec_ = (f"<br>{_sb_esc(_NAMES[rows[0]['k']])} decides it: {_sg_}{abs(_n0):.1f} "
+                     f"points a game {'to us' if _n0 >= 0 else 'to them'}.")
+        add(f'<p class="mini"><b>Expected: {_sc_[0][0]} {_sc_[0][1]:.0f}, {_sc_[1][0]} {_sc_[1][1]:.0f}</b>{_dec_}'
+            f"<br><b>How it's built:</b> each team's season rates against the other's, at {_pos_g:.0f} possessions. "
+            f"A projection, not a prediction."
+            + (f" Only {_gu} and {_gt} games so far: read the gap as a range." if min(_gu, _gt) < 6 else "")
+            + " " + app_link("Every number behind this", page="upcoming", tab="keys") + "</p>")
         add("</div>")
         # CONFIRMED CHANGE (requested 11/18): "Combine these two sections into a 'Team Comparison' section."
         # The season-average strip that used to be TEAM STATS renders here, under the four factors.
@@ -14978,6 +15044,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                  "Four Factors dialog ranks the same four by Dean Oliver's fixed weights \u2014 "
                                  + ", ".join(f"{k} {int(v * 100)}%" for k, v in _SB_FF_WEIGHTS.items())
                                  + " \u2014 on season rates, so the two can lead with different factors."),
+        # (12/19) the method that used to sit under "Expected" in TEAM COMPARISON
+        ("Expected score", "what the season rates project for this matchup, not a prediction of a final score. Each team is "
+                           "credited with the midpoint of its own rate and the other team's matching defensive rate in all four "
+                           "factors, played at the average of the two teams' pace. Those rates become points through the "
+                           "possession identity, so free throws are charged for the possessions they use rather than added on "
+                           "top. Because each team is measured against the other and not against a league average, it says "
+                           "nothing about the strength of who either team has played. With few games, one outlier still moves "
+                           "it several points."),
         # (fixed 12/6) both definitions described something other than what the brief prints
         ("PPG difference", "in the Four Factors table, the points a game that one factor is worth to us in this matchup "
                            "(positive = ours) \u2014 the four add up to the gap in the expected score."),

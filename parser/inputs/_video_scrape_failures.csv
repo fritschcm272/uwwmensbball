@@ -12,10 +12,6 @@ https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.
 Call log:
   - waiting for locator(""table"") to be visible
 ",2026-12-16T19:34:18
-https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac2b48a1a5fa629f21d6138%2ffullgamevideo%2fclips,Cal Lutheran Kingsmen,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator(""table"") to be visible
-",2026-12-16T19:36:06
 https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac006fcc868879c1f694ef1%2ffullgamevideo%2fclips,MSOE Raiders,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
 Call log:
   - waiting for locator(""table"") to be visible

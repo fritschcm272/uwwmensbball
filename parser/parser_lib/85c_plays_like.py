@@ -213,7 +213,8 @@ def _pl2_build():
         F["z_" + c_] = ((v - mu) / sd * w) if sd and sd == sd else 0.0
     # rarity weights for the notes tags (v1's measure)
     _tag = lambda x: (set(x) if isinstance(x, (set, list, tuple)) else  # noqa: E731
-                      {t.strip(" '\"") for t in re.sub(r"[\[\]{}]", "", str(x)).split(",") if t.strip(" '\"") and str(x) != "nan"})
+                      {t.strip(" '\"") for t in re.sub(r"[\[\]{}]|^set\(\)$", "", str(x).strip()).split(",")
+                       if t.strip(" '\"") and str(x) != "nan"})
     F["tags"] = F["notes"].map(_tag)
     _cnt = {}
     for s_ in F["tags"]:
@@ -261,7 +262,8 @@ def _pl2_pair(a, b):
         out["shooting"] = (max(0.0, sim), min(1.0, min(sa, sb) / 25.0), why)
     zc = [c for c in ("pts40", "reb40", "ast40", "sb40", "to40", "fta40")
           if a.get("z_" + c) is not None and b.get("z_" + c) is not None and a.get(c) is not None and b.get(c) is not None]
-    if len(zc) >= 4:
+    _mn_min = float(globals().get("PLAYS_LIKE_MIN_MINUTES", 40))
+    if len(zc) >= 4 and min(a.get("minutes") or 0, b.get("minutes") or 0) >= _mn_min:   # (12/19) "44 rebounds per 40" off 4 minutes
         d = sum(abs(a["z_" + c] - b["z_" + c]) for c in zc) / len(zc)
         mins = min(a.get("minutes") or 0, b.get("minutes") or 0)
         out["production"] = (max(0.0, 1 - d / 1.5), min(1.0, mins / 150.0),
@@ -271,7 +273,7 @@ def _pl2_pair(a, b):
         sim = max(0.0, 1 - hd / 6.0) * (1.0 if a["grp"] == b["grp"] else 0.6)
         out["size"] = (sim, 1.0, "the same height" if hd == 0 else f"within {int(hd)} in. in height")
     elif a.get("grp") and b.get("grp"):
-        out["size"] = (1.0 if a["grp"] == b["grp"] else 0.4, 0.5, "same position")
+        out["size"] = (1.0 if a["grp"] == b["grp"] else 0.4, 0.5, "the same position" if a["grp"] == b["grp"] else "")
     ra, rb = str(a.get("orole") or "").lower(), str(b.get("orole") or "").lower()
     if ra and rb:
         s_ = 1.0 if ra == rb else (0.5 if _PL2_ROLE_FAM.get(ra) and _PL2_ROLE_FAM.get(ra) == _PL2_ROLE_FAM.get(rb) else 0.0)
@@ -315,6 +317,14 @@ def plays_like():
         return pd.DataFrame()
     T = F[(F["season"] == "") & F["team"].map(lambda t: _pl2_same_team(t, tgt))]
     C = F[~((F["season"] == "") & F["team"].map(lambda t: _pl2_same_team(t, tgt)))]
+    # (12/19, the Coe run: deep-bench men matched on "0 points and 0 rebounds per 40") a player needs something to compare:
+    # PLAYS_LIKE_MIN_MINUTES (40) minutes or 5 possessions on film
+    _enough = lambda r: (float(r.get("minutes") or 0) >= float(globals().get("PLAYS_LIKE_MIN_MINUTES", 40))  # noqa: E731
+                         or float(r.get("n_poss") or 0) >= 5)
+    if "minutes" not in F.columns:
+        F["minutes"] = float("nan")
+    T = T[[_enough({k: (None if (isinstance(v, float) and v != v) else v) for k, v in r.items()}) for _, r in T.iterrows()]]
+    C = C[[_enough({k: (None if (isinstance(v, float) and v != v) else v) for k, v in r.items()}) or r["season"] != "" for _, r in C.iterrows()]]
     rows = []
     top_n = int(globals().get("PLAYS_LIKE_TOP", 3))
     tot_w = sum(_PL2_W.values())
