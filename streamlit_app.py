@@ -9132,9 +9132,12 @@ def _ft_page(_foot=None):
     # saved answers are read until a coach picks the game he is tagging.
     _FT_PICK = "\u2014 choose a game \u2014"
     _team_ch = _ft_team_choices([x for x in pkgs if _is_tag(x) and not x.get("reopen")])     # (12/21) see _ft_team_batch
-    for _tv, (_tn, _tbs) in _team_ch.items():
-        _lab_of[_tv] = f"{_tn} offense \u2014 every game ({len(_tbs)} games)"
-    _opts = [_FT_PICK] + names + list(_team_ch)
+    # CONFIRMED CHANGE (requested 12/21: "Instead of adding that to the Game drop down, create a new Team drop down"). A Team
+    # list above Game: a team there opens that team's offense across every game and the Game list steps aside; "-- no team
+    # --" (the default) leaves Game exactly as it was.
+    _FT_NO_TEAM = "\u2014 no team (pick a game) \u2014"
+    _team_lab = {v: f"{tn} offense \u2014 every game ({len(bs)} games)" for v, (tn, bs) in _team_ch.items()}
+    _opts = [_FT_PICK] + names
     # CONFIRMED CHANGE (requested 12/3, speed review item 3): the game and situation a coach picked are kept in the page's
     # address (?page=analytics&atab=film&ftg=<game>&fts=<situation>), so a refresh, a bookmark or a link drops him straight
     # back on that game and situation -- one wait instead of three. (The situation still never defaults to All: 11/30 request.)
@@ -9145,15 +9148,29 @@ def _ft_page(_foot=None):
     if _qp_ftg and st.session_state.get("ft_game") in (None, _FT_PICK) and not st.session_state.get("_ft_qp_used"):
         st.session_state["_ft_qp_used"] = True
         _qd = next((x for x in pkgs if str(x.get("slug")) == str(_qp_ftg)), None)
-        if _qd is None and str(_qp_ftg) in _team_ch:
-            _qd = {"slug": str(_qp_ftg)}
+        if _qd is None and str(_qp_ftg) in _team_ch and st.session_state.get("ft_team") in (None, _FT_NO_TEAM):
+            st.session_state["ft_team"] = str(_qp_ftg)
+            if _qp_fts:
+                st.session_state[f"ft_sit_{_qp_ftg}"] = _qp_fts
         if _qd is not None:
             st.session_state["ft_game"] = str(_qd.get("slug"))
             if _qp_fts:
                 st.session_state[f"ft_sit_{_qd.get('slug')}"] = _qp_fts
     if st.session_state.get("ft_game") not in _opts:
         st.session_state.pop("ft_game", None)              # a game that has gone (tagged, or skipped whole) is not kept
-    pick = st.selectbox("Game", _opts, key="ft_game", format_func=lambda v: _lab_of.get(v, v))
+    _tpick = _FT_NO_TEAM
+    if _team_ch:
+        if st.session_state.get("ft_team") not in [_FT_NO_TEAM] + list(_team_ch):
+            st.session_state.pop("ft_team", None)
+        _tpick = st.selectbox("Team", [_FT_NO_TEAM] + list(_team_ch), key="ft_team",
+                              format_func=lambda v: _team_lab.get(v, v),
+                              help="Tag one team's offense from every game it is in, in one list. Each clip still saves to "
+                                   "its own game.")
+    if _tpick != _FT_NO_TEAM:
+        pick = _tpick
+        st.caption("Set Team back to \u201cno team\u201d to pick a single game.")
+    else:
+        pick = st.selectbox("Game", _opts, key="ft_game", format_func=lambda v: _lab_of.get(v, v))
     if pick == _FT_PICK:
         for _qk in ("ftg", "fts", "ftc"):
             try:
@@ -9164,8 +9181,6 @@ def _ft_page(_foot=None):
         st.info("Pick the game you want to tag. Its clips load once you choose -- that keeps opening this tab quick.")
         for _d_ in pkgs:
             st.caption(f"\u2022 {label(_d_)}")
-        if _team_ch:
-            st.caption("Or one team's offense across all its games: " + "; ".join(_lab_of[v] for v in _team_ch))
         return
     _team_view = pick in _team_ch
     if _team_view:

@@ -6370,8 +6370,10 @@ Not changed (said so to Corey): the drives key ("Don't allow Coe to drive...") k
 CONFIRMED CHANGE (requested: "I want the film tagging in the application to allow for selecting all of UWPlatteville's
 offensive possessions regardless of what game they are a part of"). `streamlit_app.py` only; nothing in the parser and no
 batch is rebuilt. Backup: `parser/Claude outputs/streamlit_app_before_teamtag_20261221.py`.
-- The Game picker gains "<team> offense -- every game (N games)" for every team on offense in `FT_TEAM_MIN_GAMES` (2)+ open
-  Film Tagging batches (skipped games and "fix" batches are not counted). Today: Platteville (7), Hamline, St. Norbert,
+- A **Team** list above Game (12/21, requested: "Instead of adding that to the Game drop down, create a new Team drop down"):
+  "<team> offense -- every game (N games)" for every team on offense in `FT_TEAM_MIN_GAMES` (2)+ open Film Tagging batches
+  (skipped games and "fix" batches are not counted). Picking a team hides the Game list; "-- no team (pick a game) --" is the
+  default and leaves Game as it was. Session key `ft_team`; the address keeps it in `ftg` as before. Today: Platteville (7), Hamline, St. Norbert,
   Eau Claire, River Falls (2 each).
 - `_ft_team_batch` is a VIEW: that team's plays (by each play's `offense`) from every batch, oldest game first, each keeping
   its own clip key, video (absolute path) and game (`_src`, `_src_game`; the clip header names the game). Situations come
