@@ -922,3 +922,986 @@ Missing _pbp or _video files for the following games before the Whitewater match
 ===== cell 64 27_shared_video_tagging_helper_functions =====
 
 ===== cell 66 28_attach_video_tagging_clip_descriptions =====
+    [video] Redirected to Synergy's own login (https://auth.synergysportstech.com/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dclient.editor.web%26redirect_uri%3Dhttps%253A%252F%252Feditor-web.synergysports.com%252Flogin%26response_type%3Dcode%26scope%3Dopenid%2520profile%2520email%2520offline_access%2520api.delivery%2520api.security%2520api.basketball%2520api.editor%26state%3Da278feed9a784aab8aec5f25b2630e92%26code_challenge%3D0yDnMPpfVae_81Y8JaEKSRqTBBWSTazNIyL_Fz67lH0%26code_challenge_method%3DS256) -- logging in with Synergy's own credentials and retrying.
+    [save] Synergy login page (diagnostic) -> Synergy - Login Page (diagnostic).html
+    [synergy-login] username field matched: name='Username' id='Username' type='text'
+    [synergy-login] password field matched: name='Password' id='Password'
+    [save] scraped video-tagging clips -> 12_19_26 Coe Kohawks @ MSOE Raiders_video.html
+    [save] scraped video-tagging clips -> 12_20_26 Coe Kohawks @ UW-Stevens Point Pointers_video.html
+  Cornell College Rams: matched 194/231 eligible pbp events to 214 video sub-events (218 clips)
+  Saint Mary's (MN) Cardinals: matched 188/205 eligible pbp events to 198 video sub-events (203 clips)
+  Augustana (IL) Vikings: matched 209/224 eligible pbp events to 212 video sub-events (232 clips)
+  Elmhurst Bluejays: matched 210/223 eligible pbp events to 215 video sub-events (227 clips)
+  Hamilton Continentals: matched 210/237 eligible pbp events to 221 video sub-events (223 clips)
+  Westminster (MO) Blue Jays: matched 190/208 eligible pbp events to 194 video sub-events (203 clips)
+  UW-Platteville Pioneers: matched 194/215 eligible pbp events to 202 video sub-events (207 clips)
+  MSOE Raiders: matched 183/208 eligible pbp events to 195 video sub-events (209 clips)
+  UW-Stevens Point Pointers: matched 193/210 eligible pbp events to 201 video sub-events (208 clips)
+
+Tagged-video coverage for Coe Kohawks: 9 of 9 game(s) before facing UWW contributed tagged shots.
+    game_date                           vs                                                     video_file  pbp_rows  clips  matched why
+0  2026-11-06         Cornell College Rams          11_6_26 Cornell College Rams @ Coe Kohawks_video.html       557    218      194    
+1  2026-11-11  Saint Mary's (MN) Cardinals  11_11_26 Coe Kohawks @ Saint Mary's (MN) Cardinals_video.html       485    203      188    
+2  2026-11-14       Augustana (IL) Vikings       11_14_26 Augustana (IL) Vikings @ Coe Kohawks_video.html       500    232      209    
+3  2026-11-21            Elmhurst Bluejays            11_21_26 Coe Kohawks @ Elmhurst Bluejays_video.html       550    227      210    
+4  2026-11-22        Hamilton Continentals        11_22_26 Coe Kohawks @ Hamilton Continentals_video.html       536    223      210    
+5  2026-11-28   Westminster (MO) Blue Jays   11_28_26 Westminster (MO) Blue Jays @ Coe Kohawks_video.html       529    203      190    
+6  2026-12-09      UW-Platteville Pioneers       12_9_26 UW-Platteville Pioneers @ Coe Kohawks_video.html       563    207      194    
+7  2026-12-19                 MSOE Raiders                 12_19_26 Coe Kohawks @ MSOE Raiders_video.html       546    209      183    
+8  2026-12-20    UW-Stevens Point Pointers    12_20_26 Coe Kohawks @ UW-Stevens Point Pointers_video.html       531    208      193    
+
+Games with a video-tagging file: ['Cornell College Rams', "Saint Mary's (MN) Cardinals", 'Augustana (IL) Vikings', 'Elmhurst Bluejays', 'Hamilton Continentals', 'Westminster (MO) Blue Jays', 'UW-Platteville Pioneers', 'MSOE Raiders', 'UW-Stevens Point Pointers']
+pbp_events_upcoming rows with a matched video description: 1771 of 4797
+                opponent   game_date  event_order period time_remaining  time_remaining_seconds                  team       event_type                                                               raw_text  uww_score  \
+3   Cornell College Rams  2026-11-06         3.00     H1     19:42 (H1)                  1182.0  Cornell College Rams        made_shot                                           Kylen Bonner Makes 2PT Layup        0.0   
+4   Cornell College Rams  2026-11-06         4.00     H1     19:22 (H1)                  1162.0           Coe Kohawks        made_shot                                     Jackson Bowman Makes 3PT Jump Shot        3.0   
+8   Cornell College Rams  2026-11-06         6.25     H1     19:07 (H1)                  1147.0  Cornell College Rams      missed_shot  Lucus Brown Misses 2PT (not in FastScout's play-by-play; added fro...        3.0   
+10  Cornell College Rams  2026-11-06         8.00     H1     18:37 (H1)                  1117.0           Coe Kohawks      missed_shot                                      Kanyon Bryte Misses 2PT Hook Shot        3.0   
+12  Cornell College Rams  2026-11-06        10.00     H1     18:12 (H1)                  1092.0  Cornell College Rams      missed_shot                                          Wayne Jurica Misses 2PT Layup        3.0   
+13  Cornell College Rams  2026-11-06        10.25     H1     18:12 (H1)                  1092.0  Cornell College Rams      missed_shot  Lucus Brown Misses 2PT (not in FastScout's play-by-play; added fro...        3.0   
+20  Cornell College Rams  2026-11-06        17.00     H1     17:57 (H1)                  1077.0           Coe Kohawks        made_shot                                 Dominic Rhoden Makes 2PT Driving Layup        5.0   
+21  Cornell College Rams  2026-11-06        18.00     H1     17:47 (H1)                  1067.0  Cornell College Rams        made_shot                                       Luke Hellige Makes 3PT Jump Shot        5.0   
+23  Cornell College Rams  2026-11-06        20.00     H1     17:27 (H1)                  1047.0           Coe Kohawks         turnover                                    Dominic Rhoden Turnover (Lost Ball)        5.0   
+25  Cornell College Rams  2026-11-06        22.00     H1     17:15 (H1)                  1035.0           Coe Kohawks             foul                                   Dominic Rhoden Commits Personal Foul        5.0   
+26  Cornell College Rams  2026-11-06        23.00     H1     16:58 (H1)                  1018.0  Cornell College Rams      missed_shot                                          Wayne Jurica Misses 2PT Layup        5.0   
+28  Cornell College Rams  2026-11-06        25.00     H1     16:46 (H1)                  1006.0           Coe Kohawks        made_shot                                            Kanyon Bryte Makes 2PT Dunk        7.0   
+31  Cornell College Rams  2026-11-06        28.00     H1     16:37 (H1)                   997.0  Cornell College Rams         turnover                                 Wayne Jurica Turnover (Offensive Foul)        7.0   
+34  Cornell College Rams  2026-11-06        31.00     H1     16:26 (H1)                   986.0           Coe Kohawks        made_shot                                            Kanyon Bryte Makes 2PT Dunk        9.0   
+40  Cornell College Rams  2026-11-06        37.00     H1     16:26 (H1)                   986.0           Coe Kohawks  free_throw_made                                 Kanyon Bryte Makes Free Throw (1 of 1)       10.0   
+41  Cornell College Rams  2026-11-06        38.00     H1     16:12 (H1)                   972.0  Cornell College Rams      missed_shot                                          Kylen Bonner Misses 2PT Layup       10.0   
+43  Cornell College Rams  2026-11-06        40.00     H1     16:06 (H1)                   966.0           Coe Kohawks      missed_shot                                        Jackson Bowman Misses 2PT Layup       10.0   
+45  Cornell College Rams  2026-11-06        42.00     H1     15:44 (H1)                   944.0  Cornell College Rams         turnover                                        Arnav Jain Turnover (Lost Ball)       10.0   
+49  Cornell College Rams  2026-11-06        46.00     H1     15:27 (H1)                   927.0  Cornell College Rams      missed_shot                                          Kylen Bonner Misses 2PT Layup       10.0   
+51  Cornell College Rams  2026-11-06        48.00     H1     15:23 (H1)                   923.0           Coe Kohawks      missed_shot                                  C. Reece Breitenbach Misses 2PT Layup       10.0   
+
+    opp_score                player shot_type      shot_desc      foul_type   turnover_type ft_num ft_total ft_trip_note reconstructed                                                      video_description  \
+3         2.0          Kylen Bonner         2          Layup            NaN             NaN    NaN      NaN         None           NaN  5 Kylen Bonner > P&R Ball Handler > High P&R > Dribble Off Pick > ...   
+4         2.0        Jackson Bowman         3      Jump Shot            NaN             NaN    NaN      NaN         None           NaN  22 Jackson Bowman > Spot-Up > No Dribble Jumper > Guarded > Long/3...   
+8         2.0           Lucus Brown         2            NaN            NaN             NaN    NaN      NaN         None       synergy  23 Lucus Brown > P&R Ball Handler > Left P&R > Side > Dribble Off ...   
+10        2.0          Kanyon Bryte         2      Hook Shot            NaN             NaN    NaN      NaN         None           NaN  34 Kanyon Bryte > Post-Up > Flash Middle > Left Shoulder > No Drib...   
+12        2.0          Wayne Jurica         2          Layup            NaN             NaN    NaN      NaN         None           NaN  14 Wayne Jurica > Post-Up > Right Block > Left Shoulder > Dribble ...   
+13        2.0           Lucus Brown         2            NaN            NaN             NaN    NaN      NaN         None       synergy  23 Lucus Brown > Offensive Rebound > Short > Scoring Attempt > At ...   
+20        2.0        Dominic Rhoden         2  Driving Layup            NaN             NaN    NaN      NaN         None           NaN  3 Dominic Rhoden > P&R Ball Handler > High P&R > Dribble Off Pick ...   
+21        5.0          Luke Hellige         3      Jump Shot            NaN             NaN    NaN      NaN         None           NaN  31 Luke Hellige > Hand Off > From Dribble > Top > No Dribble Jumpe...   
+23        5.0        Dominic Rhoden       NaN            NaN            NaN       Lost Ball    NaN      NaN         None           NaN  3 Dominic Rhoden > P&R Ball Handler > High P&R > Dribble Off Pick ...   
+25        5.0        Dominic Rhoden       NaN            NaN  Personal Foul             NaN    NaN      NaN         None           NaN                0 Cristian Acevedo > Non Possession > Non Shooting Foul   
+26        5.0          Wayne Jurica         2          Layup            NaN             NaN    NaN      NaN         None           NaN    14 Wayne Jurica > ISO > Top > Drives Right > To Basket > Miss 2 Pts   
+28        5.0          Kanyon Bryte         2           Dunk            NaN             NaN    NaN      NaN         None           NaN                            34 Kanyon Bryte > Cut > Basket > Make 2 Pts   
+31        5.0          Wayne Jurica       NaN            NaN            NaN  Offensive Foul    NaN      NaN         None           NaN                              14 Wayne Jurica > No Play Type > Turnover   
+34        5.0          Kanyon Bryte         2           Dunk            NaN             NaN    NaN      NaN         None           NaN  34 Kanyon Bryte > Post-Up > Right Block > Left Shoulder > Dribble ...   
+40        6.0          Kanyon Bryte       NaN            NaN            NaN             NaN      1        1         None           NaN                          34 Kanyon Bryte > Non Possession > Free Throw   
+41        6.0          Kylen Bonner         2          Layup            NaN             NaN    NaN      NaN         None           NaN       5 Kylen Bonner > Spot-Up > Drives Right > To Basket > Miss 2 Pts   
+43        6.0        Jackson Bowman         2          Layup            NaN             NaN    NaN      NaN         None           NaN    22 Jackson Bowman > Transition > Left Wing > To Basket > Miss 2 Pts   
+45        6.0            Arnav Jain       NaN            NaN            NaN       Lost Ball    NaN      NaN         None           NaN  24 Arnav Jain > P&R Ball Handler > Right P&R > Baseline > Dribble ...   
+49        6.0          Kylen Bonner         2          Layup            NaN             NaN    NaN      NaN         None           NaN     5 Kylen Bonner > Transition > Ballhandler > To Basket > Miss 2 Pts   
+51        6.0  C. Reece Breitenbach         2          Layup            NaN             NaN    NaN      NaN         None           NaN  12 C. Reece Breitenbach > Transition > Right Wing > To Basket > Mi...   
+
+         video_result          video_player  video_clip_number  
+3          Make 2 Pts          Kylen Bonner                1.0  
+4          Make 3 Pts        Jackson Bowman                2.0  
+8          Miss 2 Pts           Lucus Brown                3.0  
+10         Miss 2 Pts          Kanyon Bryte                4.0  
+12         Miss 2 Pts          Wayne Jurica                5.0  
+13         Miss 2 Pts           Lucus Brown                6.0  
+20         Make 2 Pts        Dominic Rhoden                7.0  
+21         Make 3 Pts          Luke Hellige                8.0  
+23           Turnover        Dominic Rhoden                9.0  
+25  Non Shooting Foul      Cristian Acevedo               10.0  
+26         Miss 2 Pts          Wayne Jurica               11.0  
+28         Make 2 Pts          Kanyon Bryte               12.0  
+31           Turnover          Wayne Jurica               13.0  
+34              1 Pts          Kanyon Bryte               14.0  
+40         Free Throw          Kanyon Bryte               15.0  
+41         Miss 2 Pts          Kylen Bonner               16.0  
+43         Miss 2 Pts        Jackson Bowman               17.0  
+45           Turnover            Arnav Jain               18.0  
+49         Miss 2 Pts          Kylen Bonner               20.0  
+51         Miss 2 Pts  C. Reece Breitenbach               21.0  
+  ... 1,751 more row(s) of 1,771 (SHOW_ROWS = 20)
+
+===== cell 68 29_scout_upcoming_opponent_own_tendencies =====
+Coe Kohawks's own events across their 9 games before Whitewater: 2430
+Their opponents' events across those same games: 2331
+
+Coe Kohawks's shot-type tendencies (volume + efficiency, tagged by play_type/guarded) across their last 9 games:
+   shot_type      shot_desc          play_type guarded  attempts  makes  fg_pct
+0          3      Jump Shot            Spot-Up     Yes        53     17    32.1
+1          2          Layup                Cut     N/A        47     31    66.0
+2          2          Layup         Transition     N/A        37     20    54.1
+3          3      Jump Shot            Spot-Up      No        20      7    35.0
+4          2          Layup            Post-Up     N/A        16     10    62.5
+5          2          Layup   P&R Ball Handler     N/A        15      2    13.3
+6          2  Driving Layup   P&R Ball Handler     N/A        15     13    86.7
+7          3      Jump Shot   P&R Ball Handler     N/A        12      4    33.3
+8          2          Layup       P&R Roll Man     N/A        11      5    45.5
+9          3      Jump Shot         Transition     Yes        11      5    45.5
+10         2  Driving Layup         Transition     N/A        10      7    70.0
+11         3      Jump Shot         Transition      No        10      5    50.0
+12         2          Layup  Offensive Rebound     N/A         9      5    55.6
+13         2          Layup            Spot-Up     N/A         8      2    25.0
+14         3      Jump Shot           Hand Off     Yes         8      4    50.0
+  ... 72 more row(s) of 87 (SHOW_ROWS = 15)
+
+Coe Kohawks's shot attempts by play type:
+            play_type  attempts  makes  fg_pct
+0             Spot-Up       109     38    34.9
+1          Transition        86     45    52.3
+2                 Cut        66     37    56.1
+3    P&R Ball Handler        66     28    42.4
+4             Post-Up        33     15    45.5
+5        P&R Roll Man        30      9    30.0
+6          Off Screen        27     10    37.0
+7            Hand Off        25      7    28.0
+8                 ISO        16      6    37.5
+9   Offensive Rebound        15     11    73.3
+10       No Play Type         9      5    55.6
+
+Coe Kohawks's shot attempts by contest level:
+  guarded  attempts  makes  fg_pct
+0     N/A       336    161    47.9
+1     Yes        95     33    34.7
+2      No        51     17    33.3
+
+Coe Kohawks's turnover types (113 total, tagged by play_type):
+     turnover_type         play_type  count
+13       Lost Ball  P&R Ball Handler     14
+2         Bad Pass      No Play Type     14
+11       Lost Ball      No Play Type     10
+7         Bad Pass        Transition      9
+18  Offensive Foul      No Play Type      8
+14       Lost Ball      P&R Roll Man      7
+3         Bad Pass  P&R Ball Handler      6
+10       Lost Ball               ISO      4
+17       Lost Ball        Transition      4
+15       Lost Ball           Post-Up      4
+5         Bad Pass           Post-Up      3
+16       Lost Ball           Spot-Up      3
+19  Offensive Foul        Transition      2
+1         Bad Pass               ISO      2
+4         Bad Pass      P&R Roll Man      2
+  ... 5 more row(s) of 20 (SHOW_ROWS = 15)
+
+Coe Kohawks's foul types (157 total, with video_description):
+        foul_type                                                      video_description  count
+70  Personal Foul                  3 Sawyer Markham > Non Possession > Non Shooting Foul      3
+92  Personal Foul               40 James Seagreaves > Non Possession > Non Shooting Foul      3
+51  Personal Foul                   23 Jovohn Davis > Non Possession > Non Shooting Foul      2
+86  Personal Foul                4 Staishaun Kelley > Non Possession > Non Shooting Foul      2
+55  Personal Foul                                    24 Baker Beal > No Play Type > Foul      2
+96  Personal Foul                    5 Kylen Bonner > Non Possession > Non Shooting Foul      2
+95  Personal Foul                    5 Carter Combs > Non Possession > Non Shooting Foul      2
+84  Personal Foul              4 Jalen Reese > Spot-Up > Drives Right > To Basket > Foul      2
+37  Personal Foul                   2 Alister Walsh > Non Possession > Non Shooting Foul      2
+44  Personal Foul  20 Andy Colvin > Offensive Rebound > Short > Scoring Attempt > At ...      2
+65  Personal Foul  24 Kolby Henderlong > Offensive Rebound > Short > Scoring Attempt ...      1
+64  Personal Foul   24 Grant Manz > Post-Up > Left Block > Face-up > Drive Middle > Foul      1
+67  Personal Foul                                 25 Caden Workman > No Play Type > Foul      1
+66  Personal Foul          25 Caden Workman > ISO > Top > Drives Left > To Basket > Foul      1
+68  Personal Foul  25 Caden Workman > Offensive Rebound > Short > Scoring Attempt > A...      1
+  ... 86 more row(s) of 101 (SHOW_ROWS = 15)
+
+Coe Kohawks's top scorers across their last 9 games (from play-by-play):
+                 player  total_points_across_9_games
+0        Dominic Rhoden                        149.0
+1          Kanyon Bryte                        144.0
+2        Jackson Bowman                         86.0
+3          Zach Strauss                         83.0
+4             Will Wehr                         52.0
+5     Kaleb Wilgenbusch                         45.0
+6  C. Reece Breitenbach                         23.0
+7        Jackson Newell                         23.0
+8         Austin Beeson                          8.0
+9            Levi Rubin                          8.0
+
+===== cell 70 30_compare_pbp_derived_opponent_tendencies_to =====
+UWW's own scouting notes for Coe Kohawks [SOURCE: SCOUTING REPORT]:
+
+--- Comparing PBP evidence to the stated Keys to Victory [SOURCE: SCOUTING REPORT] ---
+
+KEY 1 [SCOUTING REPORT] -- COMMUNICATE SCREENS & ACTIONS:
+  Not directly measurable from play-by-play event types (no screen-action tagging) -- this is a
+  communication/technique key tied to their offensive scheme (per the scout's own Offensive Scheme notes),
+  not something the event log alone can confirm or refute.
+
+KEY 2 [SCOUTING REPORT] -- DOMINATE THE PAINT:
+  Their own rebounding split across their 9 games: [{'rebound_type': 'defensive', 'count': 254}, {'rebound_type': 'offensive', 'count': 119}]
+  Their layup-area attempts (Layup + Driving Layup): 220 of 469 total FGA
+  Blocks recorded against them by opponents: 28
+  Compare against their own Defensive Scheme notes and layup-area conversion rate to judge whether this key
+  is supported by the evidence.
+
+KEY 3 [SCOUTING REPORT] -- GUARD 1 ON 1:
+  Measured 3PT jump-shot rate: 166 attempts at 36.1%.
+  Scoring balance (top 5 scorers): [{'player': 'Dominic Rhoden', 'total_points_across_9_games': 149.0}, {'player': 'Kanyon Bryte', 'total_points_across_9_games': 144.0}, {'player': 'Jackson Bowman', 'total_points_across_9_games': 86.0}, {'player': 'Zach Strauss', 'total_points_across_9_games': 83.0}, {'player': 'Will Wehr', 'total_points_across_9_games': 52.0}]
+  Compare against the scout's own TEAM STRENGTHS note on shooting/scoring balance to judge whether
+  over-helping creates open catch-and-shoot looks that straight man coverage would limit.
+
+
+--- New Keys to Victory, derived from PBP data/tendencies [SOURCE: PBP-DERIVED] ---
+
+DATA-KEY 1 [PBP-DERIVED] -- TAKE AWAY THEIR MOST EFFICIENT HIGH-VOLUME ACTIONS:
+  Offensive Rebound: 73.3% on 15 attempts; Cut: 56.1% on 66 attempts
+  Each is 5+ points above their 44.6% overall clip on 15+ attempts. Offensive Rebound: hit a body on every shot before going to the ball. Cut: jump to the ball on every pass and see man and ball -- no back-cuts behind ball-watchers.
+
+DATA-KEY 2 [PBP-DERIVED] -- FUNNEL THEM INTO THEIR WORST HIGH-VOLUME LOOKS:
+  Hand Off: 28.0% on 25 attempts; P&R Roll Man: 30.0% on 30 attempts
+  Each is 5+ points below their 44.6% overall clip -- don't help off these actions; make them keep taking them.
+
+DATA-KEY 3 [PBP-DERIVED] -- PRESSURE THE ACTIONS THEY TURN IT OVER ON:
+  ISO: 7 TO in 23 uses (30.4% vs 13.1% across all actions); P&R Ball Handler: 20 TO in 86 uses (23.3% vs 13.1% across all actions)
+  Loosest actions per use, not the most common ones -- load ball pressure and gap help onto these specifically rather than pressing everything.
+
+
+Structured PBP-derived keys, ready for CSV export:
+      opponent  key_number                                               title       source                                                       supporting_stats  \
+0  Coe Kohawks           1  Take away their most efficient high-volume actions  PBP-DERIVED     Offensive Rebound: 73.3% on 15 attempts; Cut: 56.1% on 66 attempts   
+1  Coe Kohawks           2      Funnel them into their worst high-volume looks  PBP-DERIVED     Hand Off: 28.0% on 25 attempts; P&R Roll Man: 30.0% on 30 attempts   
+2  Coe Kohawks           3           Pressure the actions they turn it over on  PBP-DERIVED  ISO: 7 TO in 23 uses (30.4% vs 13.1% across all actions); P&R Ball...   
+
+                                                          recommendation  
+0  Each is 5+ points above their 44.6% overall clip on 15+ attempts. ...  
+1  Each is 5+ points below their 44.6% overall clip -- don't help off...  
+2  Loosest actions per use, not the most common ones -- load ball pre...  
+
+===== cell 72 31_diagnose_opponent_weakest_video_tagged =====
+Coe Kohawks's video-tagged play types, across their 9 games before Whitewater (482 video-matched attempts):
+
+            play_type  attempts  makes  fg_pct
+0             Spot-Up       109     38    34.9
+1          Transition        86     45    52.3
+2                 Cut        66     37    56.1
+3    P&R Ball Handler        66     28    42.4
+4             Post-Up        33     15    45.5
+5        P&R Roll Man        30      9    30.0
+6          Off Screen        27     10    37.0
+7            Hand Off        25      7    28.0
+8                 ISO        16      6    37.5
+9   Offensive Rebound        15     11    73.3
+10       No Play Type         9      5    55.6
+Weakest high-volume play type (>= 10 attempts): 'Hand Off' at 28.0% (7/25)
+
+'Hand Off' shot-quality breakdown (25 attempts):
+
+By shot mechanic:
+             shot_mechanic  attempts  makes  fg_pct
+0          Catch-and-shoot        12      5    41.7
+1      Drive to the basket         9      2    22.2
+2  Pull-up off the dribble         4      0     0.0
+
+By contest level:
+                                                 contest  attempts  makes  fg_pct
+1  Not tagged (contest recorded only on catch-and-shoot)        13      2    15.4
+0                                                Guarded         9      4    44.4
+2                                                   Open         3      1    33.3
+
+By shot distance:
+            distance  attempts  makes  fg_pct
+0           Long/3pt        14      5    35.7
+2                N/A         9      2    22.2
+1  Medium/17' to <3p         2      0     0.0
+
+Per-player 'Hand Off' volume/efficiency, with catch-and-shoot% and guarded% of those attempts:
+              player  attempts  makes  fg_pct  pct_catch_and_shoot  pct_guarded
+7       Zach Strauss         6      1    16.7                 66.7         33.3
+2     Dominic Rhoden         5      2    40.0                 20.0         20.0
+3     Jackson Bowman         5      1    20.0                 60.0         40.0
+4  Kaleb Wilgenbusch         3      0     0.0                  0.0          0.0
+5         Levi Rubin         3      2    66.7                100.0        100.0
+0        Aleks Jajic         1      0     0.0                  0.0          0.0
+1      Austin Beeson         1      0     0.0                  0.0          0.0
+6          Will Wehr         1      1   100.0                100.0        100.0
+
+===== cell 74 32_load_player_comparison_algorithms_and =====
+WARNING: upcoming opponent 'Coe Kohawks' has no scout report loaded (scouted: ['Alma Scots', 'Cal Lutheran Kingsmen', 'Caltech Beavers', 'Carroll (WI) Pioneers', 'Elmhurst Bluejays', 'Gustavus Adolphus Golden Gusties', 'Hope Flying Dutchmen', 'Olivet Comets', 'Ripon Red Hawks', 'UW-River Falls']) -- player comparisons will be empty for them. Add their scout report to INPUT_DIR and re-run.
+LLM comparison skipped (use_llm=False) -- using tag-based similarity only.
+Loaded player comparison algorithms (version 2026-07-29-portable). use_llm=False
+
+Scouted opponents and their game number on the schedule:
+  Game #1: Carroll (WI) Pioneers
+  Game #2: Ripon Red Hawks
+  Game #3: Elmhurst Bluejays
+  Game #4: Hope Flying Dutchmen
+  Game #5: Gustavus Adolphus Golden Gusties
+  Game #6: Olivet Comets
+  Game #7: Alma Scots
+  Game #8: Cal Lutheran Kingsmen
+  Game #9: Caltech Beavers
+  Game #None: UW-River Falls
+
+Target (most recently scouted game): Coe Kohawks (game #None)
+Previous scouted opponents to compare against: ['Carroll (WI) Pioneers', 'Ripon Red Hawks', 'Elmhurst Bluejays', 'Hope Flying Dutchmen', 'Gustavus Adolphus Golden Gusties', 'Olivet Comets', 'Alma Scots', 'Cal Lutheran Kingsmen', 'Caltech Beavers']
+
+player_notes-derived tag frequency and rarity-based importance weight (rarer tags count more toward similarity):
+                   tag  count  importance_weight
+0       slasher_driver     62              1.693
+1  three_point_shooter     62              1.693
+2      catch_and_shoot     24              2.617
+3          post_scorer     23              2.658
+4            rebounder      9              3.534
+5    physical_finisher      5              4.045
+6      pull_up_shooter      4              4.227
+7               cutter      3              4.450
+8            playmaker      2              4.738
+
+keys_to_defending-derived tag frequency and rarity-based importance weight:
+                     tag  count  importance_weight
+0   deny_catch_and_shoot     45              2.008
+1     transition_defense     31              2.371
+2        anticipate_move     25              2.578
+3       box_out_priority     19              2.841
+4           post_defense     12              3.271
+5           help_defense      9              3.534
+6          keep_in_front      9              3.534
+7    physical_discipline      9              3.534
+8       pressure_disrupt      4              4.227
+9              deny_cuts      2              4.738
+10     screen_navigation      2              4.738
+
+===== cell 76 33_surface_tag_based_best_match_per_target =====
+No player comparisons available for Coe Kohawks yet -- there's no previously-scouted opponent on record to compare their players against. Expected for the first scouted game of the season; comparisons will start appearing once a second opponent has been scouted.
+
+===== cell 78  =====
+LLM-based comparison was skipped (USE_LLM=False). Set the USE_LLM config variable to True to run this cell.
+
+===== cell 80 34_surface_llm_best_match_per_player =====
+LLM-based comparison was skipped (USE_LLM=False). Set the USE_LLM config variable to True to run this cell.
+
+===== cell 82 35_blend_tag_based_and_llm_similarity_scores =====
+LLM-based comparison was skipped (USE_LLM=False), so there is no LLM score to blend with the tag-based score. Set the USE_LLM config variable to True to run this cell.
+
+===== cell 84  =====
+Empty DataFrame
+Columns: []
+Index: []
+
+===== cell 86 36_parse_play_by_play_mhtml_files_into =====
+Found 9 UW-Whitewater play-by-play file(s):
+ - 11_14_26 Ripon Red Hawks @ UW-Whitewater_pbp.html
+ - 11_18_26 UW-Whitewater @ Elmhurst Bluejays_pbp.html
+ - 11_24_26 Hope Flying Dutchmen @ UW-Whitewater_pbp.html
+ - 11_28_26 UW-Whitewater @ Gustavus Adolphus Golden Gusties_pbp.html
+ - 11_7_26 UW-Whitewater @ Carroll (WI) Pioneers_pbp.html
+ - 12_12_26 Alma Scots @ UW-Whitewater_pbp.html
+ - 12_18_26 UW-Whitewater @ Cal Lutheran Kingsmen_pbp.html
+ - 12_19_26 UW-Whitewater @ Caltech Beavers_pbp.html
+ - 12_5_26 Olivet Comets @ UW-Whitewater_pbp.html
+  WARNING: Detected swapped columns for 'Ripon Red Hawks' (UWW roster found in right column) -- auto-corrected
+  Parsed 'Ripon Red Hawks': 446 events
+  Parsed 'Elmhurst Bluejays': 474 events
+  WARNING: Detected swapped columns for 'Hope Flying Dutchmen' (UWW roster found in right column) -- auto-corrected
+  Parsed 'Hope Flying Dutchmen': 520 events
+  Parsed 'Gustavus Adolphus Golden Gusties': 434 events
+  Parsed 'Carroll (WI) Pioneers': 500 events
+  WARNING: Detected swapped columns for 'Alma Scots' (UWW roster found in right column) -- auto-corrected
+  Parsed 'Alma Scots': 478 events
+  Parsed 'Cal Lutheran Kingsmen': 510 events
+  Parsed 'Caltech Beavers': 404 events
+  WARNING: Detected swapped columns for 'Olivet Comets' (UWW roster found in right column) -- auto-corrected
+  Parsed 'Olivet Comets': 442 events
+
+Every play-by-play line was classified.
+           opponent   game_date  event_order period time_remaining  time_remaining_seconds             team         event_type                                   raw_text  uww_score  opp_score                  player  \
+0   Ripon Red Hawks  2026-11-14            0   None           None                     NaN             None      period_marker                             Start 1st Half        NaN        NaN                     NaN   
+1   Ripon Red Hawks  2026-11-14            1     H1     19:58 (H1)                  1198.0  Ripon Red Hawks      jump_ball_won               Michael Asman Wins Jump Ball        0.0        0.0           Michael Asman   
+2   Ripon Red Hawks  2026-11-14            2     H1     19:58 (H1)                  1198.0    UW-Whitewater     jump_ball_lost     Tyshawn Teague-Johnson Loses Jump Ball        0.0        0.0  Tyshawn Teague-Johnson   
+3   Ripon Red Hawks  2026-11-14            3     H1     19:36 (H1)                  1176.0  Ripon Red Hawks           turnover       Jackson Flowers Turnover (Lost Ball)        0.0        0.0         Jackson Flowers   
+4   Ripon Red Hawks  2026-11-14            4     H1     19:36 (H1)                  1176.0    UW-Whitewater              steal                     Isaiah Robinson Steals        0.0        0.0         Isaiah Robinson   
+5   Ripon Red Hawks  2026-11-14            5     H1     19:31 (H1)                  1171.0    UW-Whitewater          made_shot      Tyshawn Teague-Johnson Makes 2PT Dunk        2.0        0.0  Tyshawn Teague-Johnson   
+6   Ripon Red Hawks  2026-11-14            6     H1     19:25 (H1)                  1165.0    UW-Whitewater               foul      Isaiah Robinson Commits Personal Foul        2.0        0.0         Isaiah Robinson   
+7   Ripon Red Hawks  2026-11-14            7     H1     19:08 (H1)                  1148.0  Ripon Red Hawks          made_shot          Michael Asman Makes 2PT Hook Shot        2.0        2.0           Michael Asman   
+8   Ripon Red Hawks  2026-11-14            8     H1     18:53 (H1)                  1133.0    UW-Whitewater           turnover         Rashad Rogers Turnover (Lost Ball)        2.0        2.0           Rashad Rogers   
+9   Ripon Red Hawks  2026-11-14            9     H1     18:53 (H1)                  1133.0  Ripon Red Hawks              steal                       Jose Gonzales Steals        2.0        2.0           Jose Gonzales   
+10  Ripon Red Hawks  2026-11-14           10     H1     18:50 (H1)                  1130.0  Ripon Red Hawks          made_shot      Jose Gonzales Makes 2PT Driving Layup        2.0        4.0           Jose Gonzales   
+11  Ripon Red Hawks  2026-11-14           11     H1     18:25 (H1)                  1105.0    UW-Whitewater          made_shot          Collin Madson Makes 3PT Jump Shot        5.0        4.0           Collin Madson   
+12  Ripon Red Hawks  2026-11-14           12     H1     18:25 (H1)                  1105.0    UW-Whitewater             assist                    Isaiah Robinson Assists        5.0        4.0         Isaiah Robinson   
+13  Ripon Red Hawks  2026-11-14           13     H1     18:11 (H1)                  1091.0  Ripon Red Hawks               foul     Jackson Flowers Commits Offensive Foul        5.0        4.0         Jackson Flowers   
+14  Ripon Red Hawks  2026-11-14           14     H1     18:11 (H1)                  1091.0  Ripon Red Hawks           turnover  Jackson Flowers Turnover (Offensive Foul)        5.0        4.0         Jackson Flowers   
+15  Ripon Red Hawks  2026-11-14           15     H1     17:49 (H1)                  1069.0    UW-Whitewater        missed_shot                   Collin Madson Misses 3PT        5.0        4.0           Collin Madson   
+16  Ripon Red Hawks  2026-11-14           16     H1     17:46 (H1)                  1066.0  Ripon Red Hawks  rebound_defensive             Seth Bunders Defensive Rebound        5.0        4.0            Seth Bunders   
+17  Ripon Red Hawks  2026-11-14           17     H1     17:43 (H1)                  1063.0  Ripon Red Hawks        missed_shot           Keenan Rahn Misses 3PT Jump Shot        5.0        4.0             Keenan Rahn   
+18  Ripon Red Hawks  2026-11-14           18     H1     17:40 (H1)                  1060.0    UW-Whitewater  rebound_defensive          Isaiah Robinson Defensive Rebound        5.0        4.0         Isaiah Robinson   
+19  Ripon Red Hawks  2026-11-14           19     H1     17:35 (H1)                  1055.0    UW-Whitewater        missed_shot    Tyshawn Teague-Johnson Misses 2PT Layup        5.0        4.0  Tyshawn Teague-Johnson   
+
+     turnover_type shot_type      shot_desc       foul_type ft_num ft_total ft_trip_note  
+0              NaN       NaN            NaN             NaN    NaN      NaN         None  
+1              NaN       NaN            NaN             NaN    NaN      NaN         None  
+2              NaN       NaN            NaN             NaN    NaN      NaN         None  
+3        Lost Ball       NaN            NaN             NaN    NaN      NaN         None  
+4              NaN       NaN            NaN             NaN    NaN      NaN         None  
+5              NaN         2           Dunk             NaN    NaN      NaN         None  
+6              NaN       NaN            NaN   Personal Foul    NaN      NaN         None  
+7              NaN         2      Hook Shot             NaN    NaN      NaN         None  
+8        Lost Ball       NaN            NaN             NaN    NaN      NaN         None  
+9              NaN       NaN            NaN             NaN    NaN      NaN         None  
+10             NaN         2  Driving Layup             NaN    NaN      NaN         None  
+11             NaN         3      Jump Shot             NaN    NaN      NaN         None  
+12             NaN       NaN            NaN             NaN    NaN      NaN         None  
+13             NaN       NaN            NaN  Offensive Foul    NaN      NaN         None  
+14  Offensive Foul       NaN            NaN             NaN    NaN      NaN         None  
+15             NaN         3           None             NaN    NaN      NaN         None  
+16             NaN       NaN            NaN             NaN    NaN      NaN         None  
+17             NaN         3      Jump Shot             NaN    NaN      NaN         None  
+18             NaN       NaN            NaN             NaN    NaN      NaN         None  
+19             NaN         2          Layup             NaN    NaN      NaN         None  
+  ... 4,188 more row(s) of 4,208 (SHOW_ROWS = 20)
+
+===== cell 88 37_load_coach_tagged_recap_csvs =====
+Found 1 playbook catalog file(s):
+ - UW-Whitewater - Plays.mhtml
+
+Parsed 27 play(s) across 9 series and 17 family/families.
+        series play_family       play_name aliases
+0         ELOB        ELOB            "20"      20
+1         Snap        Snap  20 Snap (flip)        
+2         Snap        Snap       30 (flip)        
+3         Snap        Snap         40 Snap        
+4         Over     Cheetah         Cheetah        
+5       Bursts       Cobra           Cobra        
+6       Bursts         Fox             Fox        
+7   Transition         Get             Get        
+8     Specials    Kentucky        Kentucky        
+9     Specials     Panther  Panther 2 "P2"      P2
+10    Specials     Panther  Panther-4 "P4"      P4
+11    Specials     Panther     Panther "P"       P
+12        Over         Pin       Pin Flair        
+13     Entries      Pistol          Pistol        
+14  Transition       Pitch           Pitch        
+  ... 12 more row(s) of 27 (SHOW_ROWS = 15)
+
+===== cell 89 38_load_coach_tagged_recap_csvs_2 =====
+Found 0 coach-note/play-log CSV(s):
+
+===== cell 91 39_reconstruct_on_court_5_man_lineup_for_both =====
+WARNING: Hope Flying Dutchmen 2026-11-24/UW-Whitewater/OT starting-lineup detection found 4 players (expected 5): ['Collin Madson', 'Isaiah Robinson', 'Rashad Rogers', 'Tyshawn Teague-Johnson']
+WARNING: Hope Flying Dutchmen 2026-11-24/UW-Whitewater/OT never settled back to a 5-man lineup by the last substitution (ended with 4): ['Collin Madson', 'Isaiah Robinson', 'JR Lukenbill', 'Tyshawn Teague-Johnson']
+Lineup column check: 0 game(s) had our lineup in the opponent's column and were corrected.
+           opponent period time_remaining             team         event_type                                   raw_text                                                             uww_lineup  \
+0   Ripon Red Hawks   None           None             None      period_marker                             Start 1st Half  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+1   Ripon Red Hawks     H1     19:58 (H1)  Ripon Red Hawks      jump_ball_won               Michael Asman Wins Jump Ball  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+2   Ripon Red Hawks     H1     19:58 (H1)    UW-Whitewater     jump_ball_lost     Tyshawn Teague-Johnson Loses Jump Ball  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+3   Ripon Red Hawks     H1     19:36 (H1)  Ripon Red Hawks           turnover       Jackson Flowers Turnover (Lost Ball)  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+4   Ripon Red Hawks     H1     19:36 (H1)    UW-Whitewater              steal                     Isaiah Robinson Steals  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+5   Ripon Red Hawks     H1     19:31 (H1)    UW-Whitewater          made_shot      Tyshawn Teague-Johnson Makes 2PT Dunk  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+6   Ripon Red Hawks     H1     19:25 (H1)    UW-Whitewater               foul      Isaiah Robinson Commits Personal Foul  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+7   Ripon Red Hawks     H1     19:08 (H1)  Ripon Red Hawks          made_shot          Michael Asman Makes 2PT Hook Shot  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+8   Ripon Red Hawks     H1     18:53 (H1)    UW-Whitewater           turnover         Rashad Rogers Turnover (Lost Ball)  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+9   Ripon Red Hawks     H1     18:53 (H1)  Ripon Red Hawks              steal                       Jose Gonzales Steals  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+10  Ripon Red Hawks     H1     18:50 (H1)  Ripon Red Hawks          made_shot      Jose Gonzales Makes 2PT Driving Layup  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+11  Ripon Red Hawks     H1     18:25 (H1)    UW-Whitewater          made_shot          Collin Madson Makes 3PT Jump Shot  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+12  Ripon Red Hawks     H1     18:25 (H1)    UW-Whitewater             assist                    Isaiah Robinson Assists  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+13  Ripon Red Hawks     H1     18:11 (H1)  Ripon Red Hawks               foul     Jackson Flowers Commits Offensive Foul  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+14  Ripon Red Hawks     H1     18:11 (H1)  Ripon Red Hawks           turnover  Jackson Flowers Turnover (Offensive Foul)  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+15  Ripon Red Hawks     H1     17:49 (H1)    UW-Whitewater        missed_shot                   Collin Madson Misses 3PT  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+16  Ripon Red Hawks     H1     17:46 (H1)  Ripon Red Hawks  rebound_defensive             Seth Bunders Defensive Rebound  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+17  Ripon Red Hawks     H1     17:43 (H1)  Ripon Red Hawks        missed_shot           Keenan Rahn Misses 3PT Jump Shot  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+18  Ripon Red Hawks     H1     17:40 (H1)    UW-Whitewater  rebound_defensive          Isaiah Robinson Defensive Rebound  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+19  Ripon Red Hawks     H1     17:35 (H1)    UW-Whitewater        missed_shot    Tyshawn Teague-Johnson Misses 2PT Layup  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+20  Ripon Red Hawks     H1     17:31 (H1)    UW-Whitewater  rebound_offensive            Rashad Rogers Offensive Rebound  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+21  Ripon Red Hawks     H1     17:31 (H1)    UW-Whitewater          made_shot                    Rashad Rogers Makes 2PT  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+22  Ripon Red Hawks     H1     17:14 (H1)  Ripon Red Hawks        missed_shot         Michael Asman Misses 2PT Jump Shot  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+23  Ripon Red Hawks     H1     17:10 (H1)  Ripon Red Hawks  rebound_offensive            Jose Gonzales Offensive Rebound  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+24  Ripon Red Hawks     H1     17:08 (H1)  Ripon Red Hawks        missed_shot       Jackson Flowers Misses 3PT Jump Shot  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+25  Ripon Red Hawks     H1     17:05 (H1)    UW-Whitewater  rebound_defensive            Rashad Rogers Defensive Rebound  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+26  Ripon Red Hawks     H1     16:56 (H1)    UW-Whitewater          made_shot        Isaiah Robinson Makes 3PT Jump Shot  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+27  Ripon Red Hawks     H1     16:56 (H1)    UW-Whitewater             assist                      Collin Madson Assists  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+28  Ripon Red Hawks     H1     16:41 (H1)    UW-Whitewater               foul        Kelton McEwen Commits Personal Foul  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+29  Ripon Red Hawks     H1     16:41 (H1)    UW-Whitewater            sub_out                     Rashad Rogers Subs Out  Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tysh...   
+
+                                                               opp_lineup  
+0   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+1   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+2   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+3   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+4   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+5   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+6   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+7   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+8   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+9   Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+10  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+11  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+12  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+13  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+14  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+15  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+16  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+17  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+18  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+19  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+20  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+21  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+22  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+23  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+24  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+25  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+26  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+27  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+28  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+29  Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth B...  
+  ... 4,178 more row(s) of 4,208 (SHOW_ROWS = 30)
+
+Lineup size check (every non-null value should be exactly 5 players):
+ uww_lineup sizes: {5: 4156, 4: 52}
+ opp_lineup sizes: {5: 4208}
+
+===== cell 93 40_classify_each_on_court_opponent_lineup =====
+             opponent  \
+2501       Alma Scots   
+2459       Alma Scots   
+2827       Alma Scots   
+2809       Alma Scots   
+2784       Alma Scots   
+...               ...   
+287   Ripon Red Hawks   
+310   Ripon Red Hawks   
+347   Ripon Red Hawks   
+181   Ripon Red Hawks   
+0     Ripon Red Hawks   
+
+                                                                        opp_lineup  \
+2501  Adam Dugener, Dalton Dudas, Donovan Collins, Luciano Guerrazzi, Raine Rodich   
+2459     Dalton Dudas, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Raine Rodich   
+2827        Dalton Dudas, Derian Williams, Geo Cannon, Jaxon Jurmu, Joshua Oziwele   
+2809      Dalton Dudas, Derian Williams, Elijah Sykes, Jaxon Jurmu, Joshua Oziwele   
+2784  Dalton Dudas, Derian Williams, Elijah Sykes, Luciano Guerrazzi, Raine Rodich   
+...                                                                            ...   
+287         Jackson Flowers, Joey Daun, Michael Asman, Nick Ahlquist, Seth Bunders   
+310         Jackson Flowers, Michael Asman, Nick Ahlquist, Sam Leoni, Seth Bunders   
+347           Jackson Flowers, Keenan Rahn, Michael Asman, Sam Leoni, Seth Bunders   
+181      Dominic Rasberry, Jackson Flowers, Joey Daun, Jose Gonzales, Seth Bunders   
+0         Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth Bunders   
+
+                                                                                                                                                                                                                               opp_lineup_summary  
+2501                                       4 Starter / 1 Bench | Pos: 3 Guard, 2 Forward/Post | Style: slasher_driver x3, catch_and_shoot x2, three_point_shooter x2 | Defend: deny_catch_and_shoot x2, transition_defense x2, anticipate_move x2  
+2459                                                           3 Starter / 2 Bench | Pos: 3 Guard, 2 Forward/Post | Style: slasher_driver x4, post_scorer x2, rebounder x1 | Defend: keep_in_front x3, physical_discipline x2, anticipate_move x2  
+2827                                                            5 Bench | Pos: 3 Unknown, 1 Forward/Post, 1 Guard | Style: post_scorer x1, three_point_shooter x1, slasher_driver x1 | Defend: help_defense x1, post_defense x1, keep_in_front x1  
+2809                                                     5 Bench | Pos: 2 Guard, 2 Unknown, 1 Forward/Post | Style: three_point_shooter x2, slasher_driver x2, post_scorer x1 | Defend: keep_in_front x2, physical_discipline x1, help_defense x1  
+2784                                                        3 Bench / 2 Starter | Pos: 3 Guard, 2 Forward/Post | Style: slasher_driver x4, post_scorer x2, three_point_shooter x2 | Defend: keep_in_front x3, anticipate_move x2, help_defense x2  
+...                                                                                                                                                                                                                                           ...  
+287   3 Starter / 1 Bench | Pos: 2 Guard, 2 Forward/Post | Style: three_point_shooter x4, catch_and_shoot x2, slasher_driver x1 | Defend: deny_catch_and_shoot x4, box_out_priority x2, physical_discipline x1 | No scouting match: Nick Ahlquist  
+310   3 Starter / 1 Bench | Pos: 2 Guard, 2 Forward/Post | Style: three_point_shooter x4, slasher_driver x2, catch_and_shoot x2 | Defend: deny_catch_and_shoot x4, box_out_priority x2, physical_discipline x1 | No scouting match: Nick Ahlquist  
+347                                      4 Starter / 1 Bench | Pos: 3 Guard, 2 Forward/Post | Style: three_point_shooter x5, catch_and_shoot x3, slasher_driver x2 | Defend: deny_catch_and_shoot x5, box_out_priority x2, physical_discipline x1  
+181   3 Starter / 1 Bench | Pos: 3 Guard, 1 Forward/Post | Style: three_point_shooter x3, slasher_driver x2, catch_and_shoot x1 | Defend: deny_catch_and_shoot x3, physical_discipline x1, keep_in_front x1 | No scouting match: Dominic Rasberry  
+0                                                  5 Starter | Pos: 3 Guard, 2 Forward/Post | Style: three_point_shooter x4, catch_and_shoot x3, slasher_driver x2 | Defend: deny_catch_and_shoot x4, box_out_priority x2, physical_discipline x1  
+
+[173 rows x 3 columns]
+
+===== cell 95 41_attach_video_tagging_clip_descriptions_2 =====
+    [save] scraped video-tagging clips -> 12_19_26 UW-Whitewater @ Caltech Beavers_video.html
+  Scraped clip page for UW-Whitewater @ Caltech Beavers (1s)
+Skipping 46 video file(s) for games UWW didn't play in (handled by the opponent prior-games cell).
+Found 9 video-tagging file(s):
+ - 11_14_26 Ripon Red Hawks @ UW-Whitewater_video.html
+ - 11_18_26 UW-Whitewater @ Elmhurst Bluejays_video.html
+ - 11_24_26 Hope Flying Dutchmen @ UW-Whitewater_video.html
+ - 11_28_26 UW-Whitewater @ Gustavus Adolphus Golden Gusties_video.html
+ - 11_7_26 UW-Whitewater @ Carroll (WI) Pioneers_video.html
+ - 12_12_26 Alma Scots @ UW-Whitewater_video.html
+ - 12_18_26 UW-Whitewater @ Cal Lutheran Kingsmen_video.html
+ - 12_19_26 UW-Whitewater @ Caltech Beavers_video.html
+ - 12_5_26 Olivet Comets @ UW-Whitewater_video.html
+  Ripon Red Hawks: matched 193/213 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 41/41 are free throws, and 23/35 are fouls). video log had 201 taggable sub-events of these types.
+  Elmhurst Bluejays: matched 203/221 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 55/55 are free throws, and 35/45 are fouls). video log had 207 taggable sub-events of these types.
+  Hope Flying Dutchmen: matched 196/214 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 35/35 are free throws, and 22/32 are fouls). video log had 205 taggable sub-events of these types.
+  Gustavus Adolphus Golden Gusties: matched 189/204 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 40/41 are free throws, and 31/37 are fouls). video log had 194 taggable sub-events of these types.
+  Carroll (WI) Pioneers: matched 205/232 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 43/44 are free throws, and 26/43 are fouls). video log had 211 taggable sub-events of these types.
+  Alma Scots: matched 203/217 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 45/45 are free throws, and 29/38 are fouls). video log had 210 taggable sub-events of these types.
+  Cal Lutheran Kingsmen: matched 182/195 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 37/38 are free throws, and 24/33 are fouls). video log had 185 taggable sub-events of these types.
+  Caltech Beavers: matched 169/189 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 23/23 are free throws, and 21/31 are fouls). video log had 176 taggable sub-events of these types.
+  Olivet Comets: matched 192/202 made/missed-shot, turnover, free-throw & foul pbp_events rows to a video clip description via a single global order-preserving alignment across the whole game (of which 38/38 are free throws, and 26/30 are fouls). video log had 194 taggable sub-events of these types.
+           opponent  event_order             team                  player  \
+0   Ripon Red Hawks            0             None                     NaN   
+1   Ripon Red Hawks            1  Ripon Red Hawks           Michael Asman   
+2   Ripon Red Hawks            2    UW-Whitewater  Tyshawn Teague-Johnson   
+3   Ripon Red Hawks            3  Ripon Red Hawks         Jackson Flowers   
+4   Ripon Red Hawks            4    UW-Whitewater         Isaiah Robinson   
+5   Ripon Red Hawks            5    UW-Whitewater  Tyshawn Teague-Johnson   
+6   Ripon Red Hawks            6    UW-Whitewater         Isaiah Robinson   
+7   Ripon Red Hawks            7  Ripon Red Hawks           Michael Asman   
+8   Ripon Red Hawks            8    UW-Whitewater           Rashad Rogers   
+9   Ripon Red Hawks            9  Ripon Red Hawks           Jose Gonzales   
+10  Ripon Red Hawks           10  Ripon Red Hawks           Jose Gonzales   
+11  Ripon Red Hawks           11    UW-Whitewater           Collin Madson   
+12  Ripon Red Hawks           12    UW-Whitewater         Isaiah Robinson   
+13  Ripon Red Hawks           13  Ripon Red Hawks         Jackson Flowers   
+14  Ripon Red Hawks           14  Ripon Red Hawks         Jackson Flowers   
+15  Ripon Red Hawks           15    UW-Whitewater           Collin Madson   
+16  Ripon Red Hawks           16  Ripon Red Hawks            Seth Bunders   
+17  Ripon Red Hawks           17  Ripon Red Hawks             Keenan Rahn   
+18  Ripon Red Hawks           18    UW-Whitewater         Isaiah Robinson   
+19  Ripon Red Hawks           19    UW-Whitewater  Tyshawn Teague-Johnson   
+
+           event_type                                   raw_text  \
+0       period_marker                             Start 1st Half   
+1       jump_ball_won               Michael Asman Wins Jump Ball   
+2      jump_ball_lost     Tyshawn Teague-Johnson Loses Jump Ball   
+3            turnover       Jackson Flowers Turnover (Lost Ball)   
+4               steal                     Isaiah Robinson Steals   
+5           made_shot      Tyshawn Teague-Johnson Makes 2PT Dunk   
+6                foul      Isaiah Robinson Commits Personal Foul   
+7           made_shot          Michael Asman Makes 2PT Hook Shot   
+8            turnover         Rashad Rogers Turnover (Lost Ball)   
+9               steal                       Jose Gonzales Steals   
+10          made_shot      Jose Gonzales Makes 2PT Driving Layup   
+11          made_shot          Collin Madson Makes 3PT Jump Shot   
+12             assist                    Isaiah Robinson Assists   
+13               foul     Jackson Flowers Commits Offensive Foul   
+14           turnover  Jackson Flowers Turnover (Offensive Foul)   
+15        missed_shot                   Collin Madson Misses 3PT   
+16  rebound_defensive             Seth Bunders Defensive Rebound   
+17        missed_shot           Keenan Rahn Misses 3PT Jump Shot   
+18  rebound_defensive          Isaiah Robinson Defensive Rebound   
+19        missed_shot    Tyshawn Teague-Johnson Misses 2PT Layup   
+
+    video_clip_number       video_result            video_player  \
+0                 NaN                NaN                     NaN   
+1                 NaN                NaN                     NaN   
+2                 NaN                NaN                     NaN   
+3                 1.0           Turnover         Jackson Flowers   
+4                 NaN                NaN                     NaN   
+5                 2.0         Make 2 Pts  Tyshawn Teague-Johnson   
+6                 3.0  Non Shooting Foul            Seth Bunders   
+7                 4.0         Make 2 Pts           Michael Asman   
+8                 5.0           Turnover           Rashad Rogers   
+9                 NaN                NaN                     NaN   
+10                6.0         Make 2 Pts           Jose Gonzales   
+11                7.0         Make 3 Pts           Collin Madson   
+12                NaN                NaN                     NaN   
+13                NaN                NaN                     NaN   
+14                8.0           Turnover         Jackson Flowers   
+15                9.0         Miss 3 Pts           Collin Madson   
+16                NaN                NaN                     NaN   
+17               10.0         Miss 3 Pts             Keenan Rahn   
+18                NaN                NaN                     NaN   
+19               11.0         Miss 2 Pts  Tyshawn Teague-Johnson   
+
+                                                                                video_description  
+0                                                                                             NaN  
+1                                                                                             NaN  
+2                                                                                             NaN  
+3                                          34 Jackson Flowers > Spot-Up > Drives Right > Turnover  
+4                                                                                             NaN  
+5                  12 Tyshawn Teague-Johnson > Transition > First Middle > To Basket > Make 2 Pts  
+6                                            30 Seth Bunders > Non Possession > Non Shooting Foul  
+7   35 Michael Asman > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Make 2 Pts  
+8                                                      35 Rashad Rogers > No Play Type > Turnover  
+9                                                                                             NaN  
+10                            0 Jose Gonzales > Transition > Ballhandler > To Basket > Make 2 Pts  
+11               15 Collin Madson > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts  
+12                                                                                            NaN  
+13                                                                                            NaN  
+14                                                   34 Jackson Flowers > No Play Type > Turnover  
+15             15 Collin Madson > Spot-Up > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts  
+16                                                                                            NaN  
+17      3 Keenan Rahn > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts  
+18                                                                                            NaN  
+19                    12 Tyshawn Teague-Johnson > Transition > Left Wing > To Basket > Miss 2 Pts  
+
+141 still-unmatched row(s) among attempted event types across 9 game(s) with a video-tagging file (14 bare team-level turnover(s) with no player excluded -- never matchable):
+  Ripon Red Hawks: 19 unmatched
+  Elmhurst Bluejays: 15 unmatched
+  Hope Flying Dutchmen: 17 unmatched
+  Gustavus Adolphus Golden Gusties: 13 unmatched
+  Carroll (WI) Pioneers: 26 unmatched
+  Alma Scots: 14 unmatched
+  Cal Lutheran Kingsmen: 10 unmatched
+  Caltech Beavers: 18 unmatched
+  Olivet Comets: 9 unmatched
+             opponent  event_order period time_remaining             team  \
+2386       Alma Scots           12     H1     18:38 (H1)       Alma Scots   
+2414       Alma Scots           40     H1     15:21 (H1)    UW-Whitewater   
+2418       Alma Scots           44     H1     14:52 (H1)       Alma Scots   
+2424       Alma Scots           50     H1     14:29 (H1)       Alma Scots   
+2441       Alma Scots           67     H1     13:46 (H1)       Alma Scots   
+...               ...          ...    ...            ...              ...   
+331   Ripon Red Hawks          331     H2     10:07 (H2)    UW-Whitewater   
+342   Ripon Red Hawks          342     H2     09:05 (H2)    UW-Whitewater   
+362   Ripon Red Hawks          362     H2     08:08 (H2)    UW-Whitewater   
+374   Ripon Red Hawks          374     H2     06:04 (H2)  Ripon Red Hawks   
+398   Ripon Red Hawks          398     H2     04:02 (H2)    UW-Whitewater   
+
+                 player   event_type  \
+2386   Logan St. Martin  missed_shot   
+2414      Collin Madson     turnover   
+2418   Logan St. Martin  missed_shot   
+2424  Luciano Guerrazzi         foul   
+2441    Preston Malpass         foul   
+...                 ...          ...   
+331       Collin Madson         foul   
+342       Collin Madson         foul   
+362     Isaiah Robinson         foul   
+374        Seth Bunders         foul   
+398        JR Lukenbill    made_shot   
+
+                                             raw_text  
+2386      Logan St. Martin Misses 2PT Layup (Blocked)  
+2414                Collin Madson Turnover (Bad Pass)  
+2418  Logan St. Martin Misses 2PT Jump Shot (Blocked)  
+2424          Luciano Guerrazzi Commits Personal Foul  
+2441            Preston Malpass Commits Personal Foul  
+...                                               ...  
+331              Collin Madson Commits Offensive Foul  
+342               Collin Madson Commits Personal Foul  
+362             Isaiah Robinson Commits Personal Foul  
+374                Seth Bunders Commits Personal Foul  
+398                            JR Lukenbill Makes 2PT  
+
+[141 rows x 8 columns]
+No unmatched clips found in the video-tagging files.
+
+Timing: live scraping 2s, parsing + aligning 1s.
+
+===== cell 97 41b_offensive_roles =====
+Offensive roles: 297 player(s) -- 138 from Synergy play types, 73 from the play-by-play only, 86 from roster position only (200 marked low sample)
+  roles: Stationary Shooter 75; Secondary Ball Handler 57; Roll & Cut Big 45; Slasher 37; Movement Shooter 21; Post Scorer 14; Athletic Finisher 13; Off Screen Shooter 9; Versatile Big 9; Primary Ball Handler 7; Shot Creator 6; Stretch Big 4
+  Alma Scots: Luciano Guerrazzi = Slasher; Adam Dugener = Off Screen Shooter; Elijah Sykes = Primary Ball Handler; Raine Rodich = Slasher; Dalton Dudas = Post Scorer; Joss Bradley = Slasher; Logan St. Martin = Post Scorer; Donovan Collins = Stationary Shooter; Derian Williams = Stationary Shooter
+  Augustana (IL) Vikings: Philip Postnikov = Slasher; Staishaun Kelley = Shot Creator; Caden Workman = Slasher; Baker Beal = Versatile Big; Eli Aldana = Shot Creator; Jovohn Davis = Athletic Finisher; Adam Bauer = Post Scorer; Ray Maurchie = Slasher; Ryan Kaiser = Stationary Shooter
+  Cal Lutheran Kingsmen: Matthew Verkamp = Off Screen Shooter; Aidan Crawford = Off Screen Shooter; Tony Angelo = Athletic Finisher; Josh DeVore = Movement Shooter; Joseph Seifu = Movement Shooter; Jaden Young = Movement Shooter; Cody Shen = Athletic Finisher; Dante Ventura = Movement Shooter; Cade Collins = Stationary Shooter
+  Caltech Beavers: Finnegan Fancher = Stationary Shooter; Chase Williamson = Slasher; Ryan Rodrigue = Slasher; Stuart Florescu = Post Scorer; Ido Geffen = Off Screen Shooter; Anthony Liu = Stationary Shooter; Pranit Gunjal = Athletic Finisher; Dagemawi Getachew = Slasher
+  Carroll (WI) Pioneers: Peyton McKenna = Primary Ball Handler; Michael McNabb = Primary Ball Handler; Cale Buboltz = Shot Creator; Dennis Estepp = Stationary Shooter; Logan Steffensmeier = Stationary Shooter; Jimmy Tarjan = Slasher; Lucas Parker = Stationary Shooter; Hayden Stebbins = Stationary Shooter; Greg Smith = Roll & Cut Big
+  Coe Kohawks: Dominic Rhoden = Primary Ball Handler; Kanyon Bryte = Post Scorer; Jackson Bowman = Athletic Finisher; Zach Strauss = Movement Shooter; Kaleb Wilgenbusch = Secondary Ball Handler; Will Wehr = Movement Shooter; Jackson Newell = Stationary Shooter; C. Reece Breitenbach = Stationary Shooter; Austin Beeson = Stationary Shooter
+  Cornell College Rams: Nick Hanson = Shot Creator; Kylen Bonner = Slasher; Cameron Sanford = Stationary Shooter; Arnav Jain = Stationary Shooter; Cristian Acevedo = Stationary Shooter; Evan Falcon = Athletic Finisher; Wayne Jurica = Roll & Cut Big; Lucas Brown = Athletic Finisher; Lucus Brown = Stationary Shooter
+  Elmhurst Bluejays: Vinnie Adjahoungbeta = Stationary Shooter; Dominic Trelenberg = Movement Shooter; Aidyn Boone = Movement Shooter; Luke Smith = Movement Shooter; Talen Pearson = Stationary Shooter; Andy Colvin = Stretch Big; Chris Ketchum = Secondary Ball Handler; Jack Cherry = Secondary Ball Handler; EJ Marshall = Secondary Ball Handler
+  Gustavus Adolphus Golden Gusties: Myles Barnette = Primary Ball Handler; Andrew Quam = Versatile Big; Jake Schmitt = Movement Shooter; Obinna Izuora = Stationary Shooter; Drew Kolander = Stretch Big; Landon Dimler = Stationary Shooter; Tavian Crawford = Stationary Shooter; John Mueller = Roll & Cut Big; Max Buslee = Stationary Shooter
+  Hamilton Continentals: Jalen Reese = Slasher; Evan O'Reilly = Movement Shooter; David Melson = Slasher; Jameson Stockwell = Shot Creator; Jack Stowell = Slasher; Alister Walsh = Stationary Shooter; Nate Raub = Versatile Big; Rob Cain = Stationary Shooter; Robert Cain = Stationary Shooter
+  Hope Flying Dutchmen: Brendan Cargill = Off Screen Shooter; Brady Miller = Movement Shooter; Orion Yant = Shot Creator; Avery Sanchez = Secondary Ball Handler; Kyle Blauch = Post Scorer; Carter Bishop = Stationary Shooter; Sean Wesolek = Stretch Big; Tucker Walther = Stationary Shooter; Carter Goodyke = Slasher
+  MSOE Raiders: Joey Jendusa = Slasher; Cameron Morel = Stationary Shooter; Ethan Johnson = Slasher; Isaac Wit = Stationary Shooter; Kolby Henderlong = Stationary Shooter; CJ Valente = Stationary Shooter; Dubem Igwilo = Slasher; Quinn Rosenberg = Stationary Shooter; Cam Morel = Stationary Shooter
+  Olivet Comets: Conner Schipper = Post Scorer; Sean Shenker = Off Screen Shooter; Porter Kretschman = Slasher; Sam Howard = Slasher; Alex Genuise = Stationary Shooter; Nathan Richardson = Secondary Ball Handler; Lee Hardy = Post Scorer; Levi Stambaugh = Movement Shooter; Mike Okello = Roll & Cut Big
+  Ripon Red Hawks: Michael Asman = Versatile Big; Seth Bunders = Primary Ball Handler; Jackson Flowers = Stationary Shooter; Jose Gonzales = Slasher; Christian Wilson = Off Screen Shooter; Nick Ahlquist = Versatile Big; Sam Leoni = Stationary Shooter; Keenan Rahn = Movement Shooter; Landon Lee = Movement Shooter
+  Saint Mary's (MN) Cardinals: Alex Berget = Off Screen Shooter; Ashton Olson = Movement Shooter; Sawyer Markham = Slasher; Justin Wohlers = Movement Shooter; Jackson Harvey = Roll & Cut Big; Carson Armstrong = Stationary Shooter; Abraham Kamara = Stationary Shooter; Josh Wohlers = Stationary Shooter; DJ Fields = Roll & Cut Big
+  UW-Platteville Pioneers: Logan Luxem = Slasher; Max Lucey = Movement Shooter; Ben Forbes = Stationary Shooter; Conley Schauf = Stationary Shooter; Kaden MacKenzie = Stationary Shooter; Lucas Rameker = Stationary Shooter; Brady Ward = Post Scorer; Broker Buschor = Stationary Shooter; Sawyer Schipper = Movement Shooter
+  UW-Stevens Point Pointers: Josiah Butler = Slasher; Seth Miron = Versatile Big; Max Raimer = Stationary Shooter; Logan Baumgartner = Stationary Shooter; Cal Krohn = Post Scorer; James Jacobs = Versatile Big; Carter Combs = Stationary Shooter; Isaiah Moore = Athletic Finisher; Jordan Jones = Slasher
+  UW-Whitewater: Collin Madson = Primary Ball Handler; Tyshawn Teague-Johnson = Slasher; Kelton McEwen = Off Screen Shooter; Rashad Rogers = Post Scorer; Isaiah Robinson = Stationary Shooter; Darius Chestnut = Stationary Shooter; Brock Marino = Post Scorer; JR Lukenbill = Stationary Shooter; Trent Grunewald = Stationary Shooter
+  Westminster (MO) Blue Jays: Walker Gohring = Slasher; Aidan Temple = Versatile Big; Donovan Pruitt = Movement Shooter; Bryce Shoto = Stationary Shooter; Isaac Busch = Versatile Big; Jaden Rochester = Roll & Cut Big; Kolton Garner = Stationary Shooter; Caleb White = Roll & Cut Big; Sean LeRose = Stationary Shooter
+
+===== cell 98  =====
+     period time_remaining  event_order  uww_score  opp_score  \
+0      None           None            0        NaN        NaN   
+1        H1     19:58 (H1)            1        0.0        0.0   
+2        H1     19:58 (H1)            2        0.0        0.0   
+3        H1     19:36 (H1)            3        0.0        0.0   
+4        H1     19:36 (H1)            4        0.0        0.0   
+...     ...            ...          ...        ...        ...   
+4203     H2     00:05 (H2)          437       68.0       62.0   
+4204     H2     00:05 (H2)          438       69.0       62.0   
+4205     H2     00:01 (H2)          439       69.0       62.0   
+4206     H2     00:00 (H2)          440       69.0       62.0   
+4207     H2           None          441        NaN        NaN   
+
+                 team                  player         event_type  \
+0                None                     NaN      period_marker   
+1     Ripon Red Hawks           Michael Asman      jump_ball_won   
+2       UW-Whitewater  Tyshawn Teague-Johnson     jump_ball_lost   
+3     Ripon Red Hawks         Jackson Flowers           turnover   
+4       UW-Whitewater         Isaiah Robinson              steal   
+...               ...                     ...                ...   
+4203    UW-Whitewater           Rashad Rogers    free_throw_made   
+4204    UW-Whitewater           Rashad Rogers    free_throw_made   
+4205    Olivet Comets          Levi Stambaugh        missed_shot   
+4206    Olivet Comets         Conner Schipper  rebound_offensive   
+4207             None                     NaN      period_marker   
+
+                                     raw_text shot_type  shot_desc  \
+0                              Start 1st Half       NaN        NaN   
+1                Michael Asman Wins Jump Ball       NaN        NaN   
+2      Tyshawn Teague-Johnson Loses Jump Ball       NaN        NaN   
+3        Jackson Flowers Turnover (Lost Ball)       NaN        NaN   
+4                      Isaiah Robinson Steals       NaN        NaN   
+...                                       ...       ...        ...   
+4203  Rashad Rogers Makes Free Throw (1 of 2)       NaN        NaN   
+4204  Rashad Rogers Makes Free Throw (2 of 2)       NaN        NaN   
+4205      Levi Stambaugh Misses 3PT Jump Shot         3  Jump Shot   
+4206        Conner Schipper Offensive Rebound       NaN        NaN   
+4207                             End 2nd Half       NaN        NaN   
+
+      video_clip_number  \
+0                   NaN   
+1                   NaN   
+2                   NaN   
+3                   1.0   
+4                   NaN   
+...                 ...   
+4203              199.0   
+4204              200.0   
+4205              201.0   
+4206                NaN   
+4207                NaN   
+
+                                                                         video_description  \
+0                                                                                      NaN   
+1                                                                                      NaN   
+2                                                                                      NaN   
+3                                   34 Jackson Flowers > Spot-Up > Drives Right > Turnover   
+4                                                                                      NaN   
+...                                                                                    ...   
+4203                                        35 Rashad Rogers > Non Possession > Free Throw   
+4204                                        35 Rashad Rogers > Non Possession > Free Throw   
+4205  0 Levi Stambaugh > Transition > Ballhandler > Dribble Jumper > Long/3pt > Miss 3 Pts   
+4206                                                                                   NaN   
+4207                                                                                   NaN   
+
+         video_player video_result  
+0                 NaN          NaN  
+1                 NaN          NaN  
+2                 NaN          NaN  
+3     Jackson Flowers     Turnover  
+4                 NaN          NaN  
+...               ...          ...  
+4203    Rashad Rogers   Free Throw  
+4204    Rashad Rogers   Free Throw  
+4205   Levi Stambaugh   Miss 3 Pts  
+4206              NaN          NaN  
+4207              NaN          NaN  
+
+[4208 rows x 15 columns]
+
+===== cell 100 42_reconstruct_and_validate_per_game_box =====
+Added 8 synthetic TEAM row(s) for 13 bare (unattributed) team-level turnover(s) that would otherwise be missing from the box score entirely.
+Validating PBP-reconstructed final scores against the schedule:
+
+  Ripon Red Hawks 2026-11-14: PBP 73-70 vs. schedule 73.0-70.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Ripon Red Hawks starters: Jackson Flowers, Jose Gonzales, Keenan Rahn, Michael Asman, Seth Bunders
+  Elmhurst Bluejays 2026-11-18: PBP 65-73 vs. schedule 65.0-73.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Elmhurst Bluejays starters: Aidyn Boone, Dominic Trelenberg, Jack Cherry, Talen Pearson, Vinnie Adjahoungbeta
+  Hope Flying Dutchmen 2026-11-24: PBP 69-68 vs. schedule 69.0-68.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Hope Flying Dutchmen starters: Avery Sanchez, Brendan Cargill, Kyle Blauch, Orion Yant, Tucker Walther
+  Gustavus Adolphus Golden Gusties 2026-11-28: PBP 60-68 vs. schedule 60.0-68.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Gustavus Adolphus Golden Gusties starters: Andrew Quam, Jake Schmitt, Landon Dimler, Myles Barnette, Obinna Izuora
+  Carroll (WI) Pioneers 2026-11-07: PBP 78-74 vs. schedule 78.0-74.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Carroll (WI) Pioneers starters: Dennis Estepp, Greg Smith, Jimmy Tarjan, Michael McNabb, Peyton McKenna
+  Alma Scots 2026-12-12: PBP 81-58 vs. schedule 81.0-58.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Alma Scots starters: Adam Dugener, Donovan Collins, Joss Bradley, Logan St. Martin, Luciano Guerrazzi
+  Cal Lutheran Kingsmen 2026-12-18: PBP 69-65 vs. schedule 69.0-65.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Cal Lutheran Kingsmen starters: Aidan Crawford, Jaden Young, Josh DeVore, Matthew Verkamp, Tony Angelo
+  Caltech Beavers 2026-12-19: PBP 59-47 vs. schedule 59.0-47.0 [OK]
+    UW-Whitewater starters: Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Caltech Beavers starters: Chase Williamson, Finnegan Fancher, Ido Geffen, Pranit Gunjal, Ryan Rodrigue
+  Olivet Comets 2026-12-05: PBP 69-62 vs. schedule 69.0-62.0 [OK]
+    UW-Whitewater starters: Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson
+    Olivet Comets starters: Conner Schipper, Nathan Richardson, Porter Kretschman, Sam Howard, Sean Shenker
+
+9 game(s) reconcile exactly, 0 do not.
+      opponent   game_date           team                  player  started  PTS  FGM  FGA  FG3M  FG3A  FTM  FTA  OREB  DREB  REB  AST  STL  BLK  TO  PF    FG%    3P%    FT%
+23  Alma Scots  2026-12-12  UW-Whitewater  Tyshawn Teague-Johnson     True   19    7    9     2     3    3    4     1     4    5    1    2    1   1   1   77.8   66.7   75.0
+15  Alma Scots  2026-12-12  UW-Whitewater           Collin Madson     True   16    6    7     0     1    4    5     0     2    2    3    1    1   3   3   85.7    0.0   80.0
+10  Alma Scots  2026-12-12     Alma Scots       Luciano Guerrazzi     True   14    5   13     0     1    4    6     2     4    6    2    0    0   0   4   38.5    0.0   66.7
+13  Alma Scots  2026-12-12  UW-Whitewater            Brock Marino    False   10    1    3     0     1    8   12     0     6    6    1    1    0   1   2   33.3    0.0   66.7
+21  Alma Scots  2026-12-12  UW-Whitewater           Rashad Rogers     True   10    4   11     1     2    1    3     3     1    4    0    0    1   1   3   36.4   50.0   33.3
+0   Alma Scots  2026-12-12     Alma Scots            Adam Dugener     True    8    3    9     2     8    0    0     0     0    0    0    1    0   2   2   33.3   25.0    NaN
+1   Alma Scots  2026-12-12     Alma Scots            Dalton Dudas    False    8    3    6     0     0    2    3     2     0    2    0    1    1   1   4   50.0    NaN   66.7
+2   Alma Scots  2026-12-12     Alma Scots         Derian Williams    False    8    2    2     1     1    3    4     0     0    0    0    0    0   0   0  100.0  100.0   75.0
+16  Alma Scots  2026-12-12  UW-Whitewater         Darius Chestnut    False    7    3    5     0     1    1    2     2     0    2    2    3    0   0   1   60.0    0.0   50.0
+12  Alma Scots  2026-12-12     Alma Scots            Raine Rodich    False    6    3    7     0     0    0    2     3     1    4    0    1    0   1   3   42.9    NaN    0.0
+22  Alma Scots  2026-12-12  UW-Whitewater         Trent Grunewald    False    6    2    3     2     3    0    0     3     0    3    0    0    0   0   0   66.7   66.7    NaN
+24  Alma Scots  2026-12-12  UW-Whitewater         Zavier Castillo    False    6    2    3     2     2    0    0     1     0    1    2    0    0   1   1   66.7  100.0    NaN
+18  Alma Scots  2026-12-12  UW-Whitewater           Kelton McEwen     True    5    1    7     1     3    2    2     0     2    2    3    0    0   0   2   14.3   33.3  100.0
+9   Alma Scots  2026-12-12     Alma Scots        Logan St. Martin     True    4    2    5     0     0    0    0     4     3    7    1    0    0   2   2   40.0    NaN    NaN
+3   Alma Scots  2026-12-12     Alma Scots         Donovan Collins     True    3    1    4     1     4    0    0     0     3    3    0    0    0   1   1   25.0   25.0    NaN
+  ... 176 more row(s) of 191 (SHOW_ROWS = 15)
+
+Found 0 official box-score file(s) to cross-validate against:
+
+Validating PBP-reconstructed per-player box score against the official box-score file, where available:
+
+
+===== cell 102 43_diagnostic =====
+Every played, scouted game in uww_team_schedule has a box score in pbp_box_score. No gaps found.
+
+===== cell 104 44_reconstruct_single_game_box_score_by_5_man =====
+Validating lineup-level PTS totals against the schedule:
+
+  Ripon Red Hawks 2026-11-14: lineup box score 73-70 vs. schedule 73.0-70.0 [OK]
+  Elmhurst Bluejays 2026-11-18: lineup box score 65-73 vs. schedule 65.0-73.0 [OK]
+  Hope Flying Dutchmen 2026-11-24: lineup box score 69-68 vs. schedule 69.0-68.0 [OK]
+  Gustavus Adolphus Golden Gusties 2026-11-28: lineup box score 60-68 vs. schedule 60.0-68.0 [OK]
+  Carroll (WI) Pioneers 2026-11-07: lineup box score 78-74 vs. schedule 78.0-74.0 [OK]
+  Alma Scots 2026-12-12: lineup box score 81-58 vs. schedule 81.0-58.0 [OK]
+  Cal Lutheran Kingsmen 2026-12-18: lineup box score 69-65 vs. schedule 69.0-65.0 [OK]
+  Caltech Beavers 2026-12-19: lineup box score 59-47 vs. schedule 59.0-47.0 [OK]
+  Olivet Comets 2026-12-05: lineup box score 69-62 vs. schedule 69.0-62.0 [OK]
+      opponent   game_date        team                                                                 lineup    MIN   +/-  PTS  FGM  FGA  FG3M  FG3A  FTM  FTA  OREB  DREB  REB  AST  STL  BLK  TO  PF    FG%    3P%  \
+5   Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Donovan Collins, Joss Bradley, Logan St. Martin, Luc...  13.53 -18.0   18    8   21     2     8    0    0     5     7   12    3    0    0   4   5   38.1   25.0   
+16  Alma Scots  2026-12-12  Alma Scots  Dalton Dudas, Donovan Collins, Elijah Sykes, Preston Malpass, Rain...   2.92   4.0    8    4    5     0     1    0    0     0     3    3    0    0    0   0   2   80.0    0.0   
+17  Alma Scots  2026-12-12  Alma Scots  Dalton Dudas, Elijah Sykes, Joss Bradley, Luciano Guerrazzi, Raine...   4.08   1.0    6    2    7     0     1    2    4     5     0    5    1    1    1   1   4   28.6    0.0   
+2   Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Dalton Dudas, Elijah Sykes, Geo Cannon, Luciano Guer...   0.90   3.0    5    1    1     1     1    2    2     0     0    0    1    0    0   0   1  100.0  100.0   
+12  Alma Scots  2026-12-12  Alma Scots  Dalton Dudas, Derian Williams, Elijah Sykes, Jaxon Jurmu, Joshua O...   1.20  -0.0    4    1    1     1     1    1    2     1     0    1    1    0    0   0   0  100.0  100.0   
+13  Alma Scots  2026-12-12  Alma Scots  Dalton Dudas, Derian Williams, Elijah Sykes, Luciano Guerrazzi, Ra...   2.15  -3.0    4    2    3     0     0    0    0     1     0    1    1    0    0   2   1   66.7    NaN   
+3   Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Dalton Dudas, Elijah Sykes, Joss Bradley, Luciano Gu...   1.27  -1.0    3    1    1     1     1    0    0     0     0    0    1    0    0   1   1  100.0  100.0   
+0   Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Dalton Dudas, Donovan Collins, Joss Bradley, Logan S...   1.59  -0.0    2    1    2     0     0    0    0     0     0    0    0    0    0   1   0   50.0    NaN   
+1   Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Dalton Dudas, Donovan Collins, Luciano Guerrazzi, Ra...   0.73   2.0    2    1    1     0     0    0    0     0     0    0    0    1    0   0   0  100.0    NaN   
+14  Alma Scots  2026-12-12  Alma Scots  Dalton Dudas, Derian Williams, Geo Cannon, Jaxon Jurmu, Joshua Ozi...   1.52  -0.0    2    0    2     0     0    2    3     1     1    2    0    1    0   1   1    0.0    NaN   
+18  Alma Scots  2026-12-12  Alma Scots  Derian Williams, Elijah Sykes, Logan St. Martin, Luciano Guerrazzi...   0.67  -0.0    2    1    2     0     0    0    0     1     1    2    0    0    0   0   1   50.0    NaN   
+10  Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Elijah Sykes, Luciano Guerrazzi, Preston Malpass, Ra...   1.33   1.0    1    0    3     0     2    1    2     3     2    5    0    0    0   0   1    0.0    0.0   
+11  Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Joss Bradley, Logan St. Martin, Luciano Guerrazzi, R...   0.38   1.0    1    0    1     0     1    1    2     2     1    3    0    0    0   0   0    0.0    0.0   
+4   Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Dalton Dudas, Joss Bradley, Luciano Guerrazzi, Raine...   0.30  -2.0    0    0    0     0     0    0    0     0     0    0    0    0    0   0   1    NaN    NaN   
+6   Alma Scots  2026-12-12  Alma Scots  Adam Dugener, Donovan Collins, Joss Bradley, Luciano Guerrazzi, Pr...   0.67  -0.0    0    0    1     0     1    0    0     0     0    0    0    0    0   0   1    0.0    0.0   
+
+      FT%  
+5     NaN  
+16    NaN  
+17   50.0  
+2   100.0  
+12   50.0  
+13    NaN  
+3     NaN  
+0     NaN  
+1     NaN  
+14   66.7  
+18    NaN  
+10   50.0  
+11   50.0  
+4     NaN  
+6     NaN  
+  ... 285 more row(s) of 300 (SHOW_ROWS = 15)
+
+===== cell 106 45_aggregate_upcoming_opponent_5_man_lineup =====
+Coe Kohawks season 5-man lineup box scores (9 game(s) of PBP data, 137 distinct units):
+                                                                                     lineup  \
+0          C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss   
+1                Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr   
+2              Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr   
+3                  Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss   
+4                Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr, Zach Strauss   
+..                                                                                      ...   
+132           Aleks Jajic, Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch   
+133                 Aleks Jajic, Austin Beeson, Dominic Rhoden, Jay Akin, Kaleb Wilgenbusch   
+134              Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Will Wehr, Zach Strauss   
+135  Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch   
+136                      Amani Robinson, Benno Cooper, Jay Akin, Joseph Haubert, Levi Rubin   
+
+     GP   MIN   +/-  PTS  FGM  FGA   FG%  FG3M  FG3A  ...  FTA    FT%  OREB  \
+0     9  65.3  31.0  146   59  106  55.7    15    27  ...   25   52.0    22   
+1     5  24.5   3.0   41   17   41  41.5     3    10  ...    5   80.0     9   
+2     7  19.5  14.0   36   15   33  45.5     3    12  ...    4   75.0     4   
+3     5  13.7   2.0   20    8   22  36.4     1     7  ...    4   75.0     7   
+4     6  11.1   3.0   21    7   14  50.0     2     5  ...    6   83.3     2   
+..   ..   ...   ...  ...  ...  ...   ...   ...   ...  ...  ...    ...   ...   
+132   1   0.1   0.0    0    0    0   NaN     0     0  ...    0    NaN     0   
+133   1   0.0  -2.0    0    0    0   NaN     0     0  ...    0    NaN     0   
+134   1   0.0   2.0    2    0    0   NaN     0     0  ...    2  100.0     0   
+135   1   0.0   0.0    0    0    0   NaN     0     0  ...    0    NaN     0   
+136   1   0.0   0.0    0    0    0   NaN     0     0  ...    0    NaN     0   
+
+     DREB  REB  AST  STL  BLK  TO  PF  
+0      45   67   34   10    3  16  19  
+1      15   24    7    7    0   8   9  
+2      15   19   10    4    4   2   9  
+3      10   17    4    3    1   4   3  
+4       9   11    5    3    1   6   1  
+..    ...  ...  ...  ...  ...  ..  ..  
+132     0    0    0    0    0   0   0  
+133     0    0    0    0    0   0   1  
+134     0    0    0    0    0   0   0  
+135     0    0    0    0    0   0   0  
+136     0    0    0    0    0   0   0  
+
+[137 rows x 22 columns]
+
+===== cell 108 46_frame_capture =====
