@@ -1,7 +1,7 @@
 scouted_opponent,team,possessions,ends_on_pass_pct,ppp_ends_on_pass,ppp_no_final_pass,tracked_possessions,avg_passes,poss_0_1,ppp_0_1,poss_2_3,ppp_2_3,poss_4_plus,ppp_4_plus
 Coe Kohawks,Alma Scots,182,16,0.63,0.7,0,,0,,0,,0,
 Coe Kohawks,Augustana (IL) Vikings,83,14,0.42,0.73,0,,0,,0,,0,
-Coe Kohawks,Cal Lutheran Kingsmen,84,6,1.68,1.01,0,,0,,0,,0,
+Coe Kohawks,Cal Lutheran Kingsmen,154,9,1.6,0.9,0,,0,,0,,0,
 Coe Kohawks,Caltech Beavers,81,23,0.63,0.62,0,,0,,0,,0,
 Coe Kohawks,Carleton College Knights,81,16,0.69,0.78,0,,0,,0,,0,
 Coe Kohawks,Carroll (WI) Pioneers,93,9,1.12,0.79,10,2.6,2,0.0,6,0.0,2,1.5
@@ -13,13 +13,14 @@ Coe Kohawks,Gustavus Adolphus Golden Gusties,70,11,0.88,0.96,0,,0,,0,,0,
 Coe Kohawks,Hamline Pipers,155,12,1.62,1.06,0,,0,,0,,0,
 Coe Kohawks,Hope College Flying Dutchmen,85,19,0.81,0.88,0,,0,,0,,0,
 Coe Kohawks,Hope Flying Dutchmen,81,16,1.08,0.79,0,,0,,0,,0,
+Coe Kohawks,Milwaukee School of Engineering,84,18,0.92,0.64,0,,0,,0,,0,
 Coe Kohawks,North Central (MN) Rams,68,19,1.18,0.5,0,,0,,0,,0,
 Coe Kohawks,Olivet Comets,161,7,0.87,0.89,0,,0,,0,,0,
 Coe Kohawks,Ripon Red Hawks,76,17,1.15,0.86,0,,0,,0,,0,
-Coe Kohawks,St. Norbert Green Knights,165,13,1.2,1.04,0,,0,,0,,0,
+Coe Kohawks,St. Norbert Green Knights,248,14,1.11,0.93,0,,0,,0,,0,
 Coe Kohawks,St. Olaf Oles,75,19,1.06,0.59,0,,0,,0,,0,
 Coe Kohawks,St. Scholastica Saints,79,13,0.54,0.85,0,,0,,0,,0,
-Coe Kohawks,UW-Whitewater,578,13,1.17,0.81,1,8.0,0,,0,,1,0.0
+Coe Kohawks,UW-Whitewater,655,13,1.18,0.83,1,8.0,0,,0,,1,0.0
 Coe Kohawks,Wisconsin Lutheran Warriors,83,22,1.16,0.84,0,,0,,0,,0,
 Coe Kohawks,Wisconsin-(Eau Claire) Blugold,147,22,1.4,0.98,0,,0,,0,,0,
 Coe Kohawks,Wisconsin-(Oshkosh) Titans,89,16,0.96,0.86,0,,0,,0,,0,

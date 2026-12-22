@@ -6384,3 +6384,39 @@ batch is rebuilt. Backup: `parser/Claude outputs/streamlit_app_before_teamtag_20
   union of the view's games. The no-callback fallback saves the split files directly (download buttons on failure).
 - Tested offline on the real batches: 665 Platteville plays from 7 games, all Platteville offense, videos found; a 3-clip
   save from 2 games became 2 files, each with only its own game's clips. Not yet seen in the running app.
+
+
+## 2026-12-21 -- Film Tagging: Defense starts on Man-to-Man
+
+CONFIRMED CHANGE (requested: "Most teams play Man-to-Man defense and our tagging coaches want to default it to always that
+instead of having it be blank"). `streamlit_app.py` only.
+- `FT_FIELD_DEFAULTS = {"defense": "Man-to-Man"}` (beside `_pr_app_packages`); `_ft_apply_defaults` fills it into every Film
+  Tagging batch (`play_tag` packages, so the Team view too) where a field has no coach answer and no automatic answer, spelled
+  as the batch's own list spells it. Title-check batches are untouched. Add {field: value} pairs to default other fields.
+- It acts like an automatic answer left alone: shown as plain "Man-to-Man" (no "!" -- it is a standing default, not the
+  model's guess), saved with verdict "right", prefilled and accepted_default, so 47 takes it as the clip's tag and 53 (Tag
+  model) does not learn from it. Changing it or setting it to -- works as before. Answers carry `"default": true`.
+- A clip saved with NOTHING on it but untouched defaults is still "nothing to tag" (recorded as skipped, as since 11/16):
+  `_pr_payload` drops those default-only answers first, so clicking Next through a free-throw clip doesn't tag it Man-to-Man.
+
+
+## 2026-12-21 -- Film Tagging: the "1" hot key for a play call
+
+CONFIRMED CHANGE (requested: "I want the coaches to be able to use the "1" key to create their own hot-key ... set the play
+call to whatever text they enter. Then they could use that hot key for each possession until they re-set it").
+`streamlit_app.py` only, in the Film Tagging browser script.
+- The purple Previous / Next bar has a "1 =" box. Pressing **1** (not while typing in a box) puts that text into the clip on
+  screen's play-call "or type another answer" box -- a typed answer wins over the list, so it is the play call when the block
+  is saved. The bar flashes "play call: <text>"; with the box empty it says so and focuses it.
+- The text is kept in the browser (localStorage "ftHot1", in-memory fallback) until the coach changes or empties it, so it
+  carries across blocks, games, the Team view and refreshes. Enter / Esc in the box just leaves it (no Next).
+- Python hands the script each clip's play-call box key (`_pck`, the widget key `<kp>_t_<run>_<pi>_<fi>_ft` -> class
+  `.st-key-...`); the value is set with the native input setter + input / change events so Streamlit's form sees it.
+- JS checked with `node --check`; not yet seen in the running app.
+
+
+## 2026-12-21 -- parser_models exports up to 4 games a run
+
+CONFIRMED CHANGE (requested: "Change it from exporting 2 games to exporting 4 games in parser_models"):
+`VISION_MAX_GAMES_PER_RUN = 4` in parser_nb (was 2). 46 already takes the first N games of its ordered list, so nothing else
+changed. A Synergy Editor export is roughly 10-15 minutes a game plus capture, so a run with 4 new games is that much longer.

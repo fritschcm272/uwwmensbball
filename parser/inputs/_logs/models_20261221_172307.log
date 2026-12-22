@@ -1905,3 +1905,1332 @@ Coe Kohawks season 5-man lineup box scores (9 game(s) of PBP data, 137 distinct 
 [137 rows x 22 columns]
 
 ===== cell 108 46_frame_capture =====
+Frame archive: 32,487 tracking frame(s) are packed in clip videos -- unpacked automatically when a step reads them.
+  [time] 46a_frame_archive: 1.3 min
+  [gap] 43 s since the line above
+  [bank] FastScout game ZIp-WBjgTsezMOnJ02IMxA: no Synergy video link on its page yet (FastScout can post it a day or two late) -- skipped this run; page saved in inputs/_bank/fastscout_ZIp-WBjgTsezMOnJ02IMxA.html
+  [gap] 31 s since the line above
+  [bank] FastScout game fcj5vFysTVORJtnfhwFq0g: no Synergy video link on its page yet (FastScout can post it a day or two late) -- skipped this run; page saved in inputs/_bank/fastscout_fcj5vFysTVORJtnfhwFq0g.html
+  [gap] 31 s since the line above
+  [bank] FastScout game iWfPRCJ2R6axMMQGuaOjsQ: no Synergy video link on its page yet (FastScout can post it a day or two late) -- skipped this run; page saved in inputs/_bank/fastscout_iWfPRCJ2R6axMMQGuaOjsQ.html
+  [gap] 31 s since the line above
+  [bank] FastScout game wYW287CQRGa3V2yHAuQtiQ: UW-Stevens Point Pointers vs Coe Kohawks on 2026-12-20 -- no Synergy link on FastScout, looking it up on Synergy's games pages
+  [gap] 31 s since the line above
+  [bank] FastScout game lnGTFG2zRZWl6euy3ST5GQ: MSOE Raiders vs Coe Kohawks on 2026-12-19 -- no Synergy link on FastScout, looking it up on Synergy's games pages
+  [gap] 31 s since the line above
+  [bank] FastScout game pYhIWGTuTXC72WycgnPR-Q: no Synergy video link on its page yet (FastScout can post it a day or two late) -- skipped this run; page saved in inputs/_bank/fastscout_pYhIWGTuTXC72WycgnPR-Q.html
+  [gap] 18 s since the line above
+  [synergy] UW-Whitewater's 2026-2027 games page: 34 game(s)
+  [synergy] Coe Kohawks's 2026-2027 games page: 34 game(s)
+  [synergy] 2026-12-20 Coe Kohawks vs UW-Stevens Point Pointers: Synergy game 6ac6ed019674c5f41670bf8e (not on FastScout yet)
+  [bank] UW-Stevens Point Pointers vs Coe Kohawks 2026-12-20: Synergy game 6ac6ed019674c5f41670bf8e
+  [bank] MSOE Raiders vs Coe Kohawks 2026-12-19: Synergy game 6ac006fcc868879c1f694ef1
+  [bank] 6abd2ce95a45fd3c2e441189: St. Scholastica Saints vs Wisconsin-(River Falls) Falcons on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6abc2e9c5676e45fb3fa628e: Gustavus Adolphus vs Wisconsin-(Platteville) Pioneers on 2026-12-12 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ab8194c211bee6ed9ce80be: Hope College Flying Dutchmen vs Wisconsin-(Platteville) Pioneers on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ab8be88d87a12f99c5b7185: Wisconsin-(Platteville) Pioneers vs Olivet Comets on 2026-12-04 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6abd25e20176c722b4b4d11e: Hamline Pipers vs Wisconsin-(River Falls) Falcons on 2026-12-09 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ac00955df179fe22a4305ad: St. Norbert Green Knights vs Wisconsin-(Eau Claire) Blugold on 2026-11-18 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6abd25e20176c722b4b4d115: Hamline Pipers vs Wisconsin-(Eau Claire) Blugold on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ac00955df179fe22a4305ae: St. Norbert Green Knights vs Wisconsin-(Oshkosh) Titans on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ac006fcc868879c1f694ef4: Synergy lineups for 237 clip(s) -> inputs/_bank/6ac006fcc868879c1f694ef4_lineups.csv
+  [bank] banked game 6ac006fcc868879c1f694ef4: Synergy's box score didn't show both teams' starters (found 0) -- saved its page in inputs/_bank for a look
+  [bank] 6ac6ed019674c5f41670bf8e: Synergy lineups for 215 clip(s) -> inputs/_bank/6ac6ed019674c5f41670bf8e_lineups.csv
+  [bank] banked game 6ac6ed019674c5f41670bf8e: starters from Synergy -- UWStevensPoint: Seth Miron, Cal Krohn, Josiah Butler, Carter Combs, Max Raimer; CoeCollege: Dominic Rhoden, Jackson Bowman, Will Wehr, Kaleb Wilgenbusch, Kanyon Bryte
+  [bank] 6ac006fcc868879c1f694ef1: Synergy lineups for 219 clip(s) -> inputs/_bank/6ac006fcc868879c1f694ef1_lineups.csv
+  [bank] banked game 6ac006fcc868879c1f694ef1: starters from Synergy -- MSOE: Joey Jendusa, Ethan Johnson, Isaac Wit, Cam Morel, CJ Valente; CoeCollege: Kanyon Bryte, Jackson Bowman, Dominic Rhoden, Kaleb Wilgenbusch, Will Wehr
+  [bank] 6ac6ebd45f0868330fda44bf: Synergy lineups for 222 clip(s) -> inputs/_bank/6ac6ebd45f0868330fda44bf_lineups.csv
+  [bank] Coe College Kohawks vs Wisconsin-(Platteville) Pioneers: Synergy's box score didn't show both teams' starters (found 0) -- saved its page in inputs/_bank for a look
+  [bank] 6ab8194c211bee6ed9ce80be: Synergy lineups for 189 clip(s) -> inputs/_bank/6ab8194c211bee6ed9ce80be_lineups.csv
+  [bank] Hope College Flying Dutchmen vs Wisconsin-(Platteville) Pioneers: Synergy's box score didn't show both teams' starters (found 0) -- saved its page in inputs/_bank for a look
+  [bank] 6ab8be88d87a12f99c5b7185: Synergy lineups for 229 clip(s) -> inputs/_bank/6ab8be88d87a12f99c5b7185_lineups.csv
+  [bank] Wisconsin-(Platteville) Pioneers vs Olivet Comets: Synergy's box score didn't show both teams' starters (found 0) -- saved its page in inputs/_bank for a look
+  [bank] 6ac6ebd45f0868330fda44be: Synergy lineups for 212 clip(s) -> inputs/_bank/6ac6ebd45f0868330fda44be_lineups.csv
+  [bank] Wisconsin-(Platteville) Pioneers vs Augustana (IL) Vikings: Synergy's box score didn't show both teams' starters (found 0) -- saved its page in inputs/_bank for a look
+  [bank] 6abd25e20176c722b4b4d115: Synergy lineups for 199 clip(s) -> inputs/_bank/6abd25e20176c722b4b4d115_lineups.csv
+  [bank] Hamline Pipers vs Wisconsin-(Eau Claire) Blugold: Synergy's box score didn't show both teams' starters (found 0) -- saved its page in inputs/_bank for a look
+  [bank] 6ac00955df179fe22a4305ae: Synergy lineups for 225 clip(s) -> inputs/_bank/6ac00955df179fe22a4305ae_lineups.csv
+  [bank] St. Norbert Green Knights vs Wisconsin-(Oshkosh) Titans: Synergy's box score didn't show both teams' starters (found 0) -- saved its page in inputs/_bank for a look
+  [bank] banked game 6ac6ed019674c5f41670bf8e (banked): already captured under its normal label -- not registered again
+  [bank] banked game 6ac006fcc868879c1f694ef1 (banked): already captured under its normal label -- not registered again
+  [bank] 2026-12-09 Coe College Kohawks vs Wisconsin-(Platteville) Pioneers (banked for Wisconsin-(Platteville) Pioneers): already captured under its normal label -- not registered again
+  [frames] 2026-12-09 Coe Kohawks vs UW-Platteville Pioneers: this game is already captured under another page of it -- not captured again
+  [gap] 159 s since the line above
+Frame capture: VISION_ALSO_GAMES '12_5_26 Cal Lutheran Kingsmen vs Caltech Beavers' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_9_26 Coe College Kohawks vs Wisconsin-(Platteville) Pioneers' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_5_26 St. Scholastica Saints vs Wisconsin-(River Falls) Falcons' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_12_26 Gustavus Adolphus vs Wisconsin-(Platteville) Pioneers' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '11_14_26 Concordia (WI) Falcons vs Wisconsin-(Platteville) Pioneers' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '11_13_26 Wisconsin-(Platteville) Pioneers vs Carleton College Knights' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_5_26 Hope College Flying Dutchmen vs Wisconsin-(Platteville) Pioneers' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_4_26 Wisconsin-(Platteville) Pioneers vs Olivet Comets' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '11_24_26 Wisconsin-(Platteville) Pioneers vs Augustana (IL) Vikings' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_9_26 Hamline Pipers vs Wisconsin-(River Falls) Falcons' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '11_18_26 St. Norbert Green Knights vs Wisconsin-(Eau Claire) Blugold' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_5_26 Hamline Pipers vs Wisconsin-(Eau Claire) Blugold' -- already captured, or not one of the games in the window
+Frame capture: VISION_ALSO_GAMES '12_5_26 St. Norbert Green Knights vs Wisconsin-(Oshkosh) Titans' -- already captured, or not one of the games in the window
+Frame capture: game pages still to capture -- 1 of UWW's, 2 banked, 1 of the upcoming opponent's (Coe Kohawks); in that order, oldest first.
+  1. 2026-12-18 Cal Lutheran Kingsmen
+  2. banked game 6ac006fcc868879c1f694ef4 (banked)
+  3. banked game 6ac862d5782e5b131936e666 (banked)  (a later run)
+  4. 2026-12-19 Coe Kohawks vs MSOE Raiders  (a later run)
+Frame capture: 2 more untagged game page(s) wait for later runs (VISION_MAX_GAMES_PER_RUN = 2).
+Frame capture: 2 game page(s) (all clips)
+  [gap] 24 s since the line above
+  [export] 2026-12-18 Cal Lutheran Kingsmen: no Synergy export yet -- exporting it with Synergy Editor into F:\Backups\uwwmensbball_tracking
+  [editor] box score open: https://apps.synergysports.com/basketball/games/6ac2b48a1a5fa629f21d6138/boxscore
+  [editor] game title on Synergy: UWWhitewater@CalLutheran - Dec 18, 2026
+  [editor] full-game playlist 6b29b98e0b5b759c4aa1e0fb (made directly)
+  [editor] link: sst-editor://OpenEdit?playlistId=6b29b98e0b5b759c4aa1e0fb&maxclips=500&bFullGame=1&title=UWWhitewater@CalLutheran%20-%20Dec%2018,%202026
+  [editor] Windows opens sst-editor:// links with: "C:\Users\frits\AppData\Local\Synergy.Editor.Basketball\current\Synergy.Editor.Basketball.exe" "%1"
+  [editor] sent to Synergy Editor -- it should open on this game in a few seconds.
+  [gap] 45 s since the line above
+  [export] disk: 1402.6 GB free; this game's export is about ? GB (no clip lengths on file -- assuming 17.0 GB, the biggest whole game so far), + 2 GB kept free = 19.0 GB needed
+  [export] Synergy Editor window: 'Synergy Editor' -- giving the game 148 s more to load
+  [gap] 151 s since the line above
+  [export] export window open: 'Export - Edit - UWWhitewater@CalLutheran - Dec 18, 2026'
+  [export] Location was: 'F:\\Backups\\uwwmensbball_tracking'
+  [export] Location set: F:\Backups\uwwmensbball_tracking
+  [export] options: MP4 + CSV: on; CSV only: off; Copy of Edit: off; Include Text Overlay (full clip only): off; Combine into single file: off; clips: All clips
+  [export] OK pressed -- Synergy Editor is exporting the clips to F:\Backups\uwwmensbball_tracking
+  [export] new in the folder after 2 s: ['UWWhitewater@CalLutheran - Dec 18, 2026'] (the export keeps going in Synergy Editor)
+  [export] 2026-12-18 Cal Lutheran Kingsmen: export 'UWWhitewater@CalLutheran - Dec 18, 2026'
+  [export] UWWhitewater@CalLutheran - Dec 18, 2026: 0 of 209 clip videos written...
+  [gap] 60 s since the line above
+  [export] UWWhitewater@CalLutheran - Dec 18, 2026: 31 of 209 clip videos written...
+  [gap] 60 s since the line above
+  [export] UWWhitewater@CalLutheran - Dec 18, 2026: 72 of 209 clip videos written...
+  [gap] 60 s since the line above
+  [export] UWWhitewater@CalLutheran - Dec 18, 2026: 113 of 209 clip videos written...
+  [gap] 60 s since the line above
+  [export] UWWhitewater@CalLutheran - Dec 18, 2026: 137 of 209 clip videos written...
+  [gap] 60 s since the line above
+  [export] UWWhitewater@CalLutheran - Dec 18, 2026: 183 of 209 clip videos written...
+  [gap] 52 s since the line above
+  [export] closed Synergy Editor's export box ('Export: UWWhitewater@CalLutheran - Dec 18, 2026')
+  [export] Synergy folder sizes: C:\Users\frits\AppData\Local\Synergy.Editor.Basketball = 0.4 GB (current 0.2 GB, packages 0.1 GB); C:\Users\frits\AppData\Local\SynergyEditor = 0.7 GB (wichserjj08@uww.edu 0.6 GB, FritschCM27@gmail.com 0.0 GB, production 0.0 GB, telemetry 0.0 GB); F:\uwwmensbball_temp\com.synergysportstech.editor = 0.0 GB (); F:\uwwmensbball_temp\SynergyEditor = 0.0 GB ()
+  [export] no Synergy cache folder found to clear (looked under AppData, Temp, ProgramData, your home folder and the drives' top level) -- Synergy folders seen: C:\Users\frits\AppData\Local\Synergy.Editor.Basketball; C:\Users\frits\AppData\Local\SynergyEditor; F:\uwwmensbball_temp\com.synergysportstech.editor; F:\uwwmensbball_temp\SynergyEditor. Set SYNERGY_CACHE_DIR to the folder Synergy Editor's settings show for its cache.
+  [export] 2026-12-18 Cal Lutheran Kingsmen: 209 clips in the export (172 after skipping free throws); tracking frames 1920 wide, 4 a second
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 5 / 172 clips (2%) -- 0.1 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 10 / 172 clips (5%) -- 0.2 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 15 / 172 clips (8%) -- 0.3 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 20 / 172 clips (11%) -- 0.4 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 25 / 172 clips (14%) -- 0.5 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 30 / 172 clips (17%) -- 0.6 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 35 / 172 clips (20%) -- 0.7 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 40 / 172 clips (23%) -- 0.8 min so far, ~3 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 45 / 172 clips (26%) -- 0.9 min so far, ~2 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 50 / 172 clips (29%) -- 1.0 min so far, ~2 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 55 / 172 clips (31%) -- 1.1 min so far, ~2 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 60 / 172 clips (34%) -- 1.2 min so far, ~2 min left
+  [gap] 16 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 65 / 172 clips (37%) -- 1.5 min so far, ~2 min left
+  [gap] 24 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 70 / 172 clips (40%) -- 1.9 min so far, ~3 min left
+  [gap] 11 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 75 / 172 clips (43%) -- 2.1 min so far, ~3 min left
+  [gap] 11 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 80 / 172 clips (46%) -- 2.2 min so far, ~3 min left
+  [gap] 12 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 85 / 172 clips (49%) -- 2.4 min so far, ~3 min left
+  [gap] 12 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 90 / 172 clips (52%) -- 2.6 min so far, ~2 min left
+  [gap] 12 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 95 / 172 clips (55%) -- 2.8 min so far, ~2 min left
+  [gap] 11 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 100 / 172 clips (58%) -- 3.0 min so far, ~2 min left
+  [gap] 11 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 105 / 172 clips (61%) -- 3.2 min so far, ~2 min left
+  [gap] 12 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 110 / 172 clips (63%) -- 3.4 min so far, ~2 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 115 / 172 clips (66%) -- 3.5 min so far, ~2 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 120 / 172 clips (69%) -- 3.7 min so far, ~2 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 125 / 172 clips (72%) -- 3.8 min so far, ~1 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 130 / 172 clips (75%) -- 4.0 min so far, ~1 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 135 / 172 clips (78%) -- 4.1 min so far, ~1 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 140 / 172 clips (81%) -- 4.3 min so far, ~1 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 145 / 172 clips (84%) -- 4.4 min so far, ~1 min left
+  [gap] 10 s since the line above
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 150 / 172 clips (87%) -- 4.6 min so far, ~1 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 155 / 172 clips (90%) -- 4.7 min so far, ~1 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 160 / 172 clips (93%) -- 4.9 min so far, ~0 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 165 / 172 clips (95%) -- 5.0 min so far, ~0 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 170 / 172 clips (98%) -- 5.1 min so far, ~0 min left
+    [frame capture] 2026-12-18 Cal Lutheran Kingsmen: 172 / 172 clips (100%) -- 5.1 min so far, ~0 min left
+  [gap] 38 s since the line above
+  [export] 2026-12-18 Cal Lutheran Kingsmen: 172 clip(s) from the export, 0 kept from the earlier web capture (343s)
+  [gap] 29 s since the line above
+  [export] banked game 6ac006fcc868879c1f694ef4 (banked): no Synergy export yet -- exporting it with Synergy Editor into F:\Backups\uwwmensbball_tracking
+  [editor] box score open: https://apps.synergysports.com/basketball/games/6ac006fcc868879c1f694ef4/boxscore
+  [editor] game title on Synergy: StNorbert@MSOE - Dec 16, 2026
+  [editor] full-game playlist 6b29bd390b5b759c4aa1e10f (made directly)
+  [editor] link: sst-editor://OpenEdit?playlistId=6b29bd390b5b759c4aa1e10f&maxclips=500&bFullGame=1&title=StNorbert@MSOE%20-%20Dec%2016,%202026
+  [editor] Windows opens sst-editor:// links with: "C:\Users\frits\AppData\Local\Synergy.Editor.Basketball\current\Synergy.Editor.Basketball.exe" "%1"
+  [editor] sent to Synergy Editor -- it should open on this game in a few seconds.
+  [export] disk: 1407.0 GB free; this game's export is about ? GB (no clip lengths on file -- assuming 17.0 GB, the biggest whole game so far), + 2 GB kept free = 19.0 GB needed
+  [export] Synergy Editor window: 'Synergy Editor' -- giving the game 148 s more to load
+  [gap] 151 s since the line above
+  [export] export window open: 'Export - Edit - StNorbert@MSOE - Dec 16, 2026'
+  [export] Location was: 'F:\\Backups\\uwwmensbball_tracking'
+  [export] Location set: F:\Backups\uwwmensbball_tracking
+  [export] options: MP4 + CSV: on; CSV only: off; Copy of Edit: off; Include Text Overlay (full clip only): off; Combine into single file: off; clips: All clips
+  [export] OK pressed -- Synergy Editor is exporting the clips to F:\Backups\uwwmensbball_tracking
+  [export] new in the folder after 2 s: ['StNorbert@MSOE - Dec 16, 2026'] (the export keeps going in Synergy Editor)
+  [export] banked game 6ac006fcc868879c1f694ef4 (banked): export 'StNorbert@MSOE - Dec 16, 2026'
+  [export] StNorbert@MSOE - Dec 16, 2026: 0 of 237 clip videos written...
+  [gap] 60 s since the line above
+  [export] StNorbert@MSOE - Dec 16, 2026: 33 of 237 clip videos written...
+  [gap] 60 s since the line above
+  [export] StNorbert@MSOE - Dec 16, 2026: 79 of 237 clip videos written...
+  [gap] 60 s since the line above
+  [export] StNorbert@MSOE - Dec 16, 2026: 125 of 237 clip videos written...
+  [gap] 60 s since the line above
+  [export] StNorbert@MSOE - Dec 16, 2026: 154 of 237 clip videos written...
+  [gap] 60 s since the line above
+  [export] StNorbert@MSOE - Dec 16, 2026: 203 of 237 clip videos written...
+  [gap] 62 s since the line above
+  [export] closed Synergy Editor's export box ('Export: StNorbert@MSOE - Dec 16, 2026')
+  [export] Synergy folder sizes: C:\Users\frits\AppData\Local\Synergy.Editor.Basketball = 0.4 GB (current 0.2 GB, packages 0.1 GB); C:\Users\frits\AppData\Local\SynergyEditor = 0.7 GB (wichserjj08@uww.edu 0.7 GB, FritschCM27@gmail.com 0.0 GB, production 0.0 GB, telemetry 0.0 GB); F:\uwwmensbball_temp\com.synergysportstech.editor = 0.0 GB (); F:\uwwmensbball_temp\SynergyEditor = 0.0 GB ()
+  [export] no Synergy cache folder found to clear (looked under AppData, Temp, ProgramData, your home folder and the drives' top level) -- Synergy folders seen: C:\Users\frits\AppData\Local\Synergy.Editor.Basketball; C:\Users\frits\AppData\Local\SynergyEditor; F:\uwwmensbball_temp\com.synergysportstech.editor; F:\uwwmensbball_temp\SynergyEditor. Set SYNERGY_CACHE_DIR to the folder Synergy Editor's settings show for its cache.
+  [export] banked game 6ac006fcc868879c1f694ef4 (banked): 237 clips in the export (183 after skipping free throws); tracking frames 1920 wide, 4 a second
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 5 / 183 clips (2%) -- 0.1 min so far, ~5 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 10 / 183 clips (5%) -- 0.2 min so far, ~4 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 15 / 183 clips (8%) -- 0.4 min so far, ~4 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 20 / 183 clips (10%) -- 0.5 min so far, ~4 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 25 / 183 clips (13%) -- 0.6 min so far, ~4 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 30 / 183 clips (16%) -- 0.7 min so far, ~4 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 35 / 183 clips (19%) -- 0.8 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 40 / 183 clips (21%) -- 0.9 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 45 / 183 clips (24%) -- 1.1 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 50 / 183 clips (27%) -- 1.1 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 55 / 183 clips (30%) -- 1.2 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 60 / 183 clips (32%) -- 1.4 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 65 / 183 clips (35%) -- 1.5 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 70 / 183 clips (38%) -- 1.6 min so far, ~3 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 75 / 183 clips (40%) -- 1.7 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 80 / 183 clips (43%) -- 1.8 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 85 / 183 clips (46%) -- 1.9 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 90 / 183 clips (49%) -- 2.0 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 95 / 183 clips (51%) -- 2.2 min so far, ~2 min left
+  [gap] 11 s since the line above
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 100 / 183 clips (54%) -- 2.4 min so far, ~2 min left
+  [gap] 11 s since the line above
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 105 / 183 clips (57%) -- 2.5 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 110 / 183 clips (60%) -- 2.7 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 115 / 183 clips (62%) -- 2.8 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 120 / 183 clips (65%) -- 2.9 min so far, ~2 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 125 / 183 clips (68%) -- 3.0 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 130 / 183 clips (71%) -- 3.1 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 135 / 183 clips (73%) -- 3.2 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 140 / 183 clips (76%) -- 3.3 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 145 / 183 clips (79%) -- 3.4 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 150 / 183 clips (81%) -- 3.5 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 155 / 183 clips (84%) -- 3.6 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 160 / 183 clips (87%) -- 3.8 min so far, ~1 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 165 / 183 clips (90%) -- 3.9 min so far, ~0 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 170 / 183 clips (92%) -- 4.0 min so far, ~0 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 175 / 183 clips (95%) -- 4.1 min so far, ~0 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 180 / 183 clips (98%) -- 4.2 min so far, ~0 min left
+    [frame capture] banked game 6ac006fcc868879c1f694ef4 (banked): 183 / 183 clips (100%) -- 4.3 min so far, ~0 min left
+  [gap] 41 s since the line above
+  [export] banked game 6ac006fcc868879c1f694ef4 (banked): 183 clip(s) from the export, 0 kept from the earlier web capture (296s)
+  [bank] 6ac006fcc868879c1f694ef4: Milwaukee School of Engineering vs St. Norbert Green Knights on 2026-12-16 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6abd2ce95a45fd3c2e441189: St. Scholastica Saints vs Wisconsin-(River Falls) Falcons on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6abc2e9c5676e45fb3fa628e: Gustavus Adolphus vs Wisconsin-(Platteville) Pioneers on 2026-12-12 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ab8194c211bee6ed9ce80be: Hope College Flying Dutchmen vs Wisconsin-(Platteville) Pioneers on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ab8be88d87a12f99c5b7185: Wisconsin-(Platteville) Pioneers vs Olivet Comets on 2026-12-04 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6abd25e20176c722b4b4d11e: Hamline Pipers vs Wisconsin-(River Falls) Falcons on 2026-12-09 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ac00955df179fe22a4305ad: St. Norbert Green Knights vs Wisconsin-(Eau Claire) Blugold on 2026-11-18 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6abd25e20176c722b4b4d115: Hamline Pipers vs Wisconsin-(Eau Claire) Blugold on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  [bank] 6ac00955df179fe22a4305ae: St. Norbert Green Knights vs Wisconsin-(Oshkosh) Titans on 2026-12-05 -- couldn't tell which team we play: add "for" to its BANK_GAMES entry
+  Frames are under ./inputs\_vision_frames -- open a few to check they show the play.
+  [gap] 30 s since the line above
+  [export] PLAYER_TRACKING_GAMES: 169 clip(s) now have 8 tracking frames a second (10,933 in-between frames added; the old frames are unchanged) -- VISION_TRACK_FPS_TRACKING
+Clips with frames: 10759 of 10897 in uww_clip_frames.csv -- 124 with capture errors (see the 'error' column)
+  (15 more row(s) with errors are from an old TEST capture of 2026-03-06 Loras Duhawks -- replaced when that game is captured)
+  [synergy] Coe Kohawks: 2031 possession(s) from Synergy in 9 of 9 game(s)
+  Capture errors (first 3): clip video not in the export (the export stopped before it, or it is still being written) | clip video not in the export (the export stopped before it, or it is still being written) | clip video not in the export (the export stopped before it, or it is still being written)
+  [time] 46_frame_capture: 39.6 min
+
+===== cell 110 47_play_calls =====
+  Film: last season's (2025-26) play-by-play added for the film cells -- UWW 29 game(s). The brief cells see this season's only.
+  [gap] 64 s since the line above
+  Synergy exports: Alma@Earlham - Nov 22, 2026\Export.csv: AC@EAC 2026-11-22 has no coach tags (titles are player names) -- not added
+  Synergy exports: Alma@UWWhitewater - Dec 12, 2026\Export.csv: AC@WWW 2026-12-12 has no coach tags (titles are player names) -- not added
+  Synergy exports: AndersonIND@Hope - Nov 6, 2026\Export.csv: AND@HCD 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: Beloit@Carroll(WI) - Nov 12, 2025\Export.csv: BEL@CAR 2025-11-12 has no coach tags (titles are player names) -- not added
+  Synergy exports: Beloit@Ripon - Feb 21, 2026\Export.csv: BEL@RIP 2026-02-21 has no coach tags (titles are player names) -- not added
+  Synergy exports: BuenaVista@GustavusAdolphus - Nov 24, 2026\Export.csv: BV@GUS 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: CalLutheran@GeorgeFox - Nov 24, 2026\Export.csv: CLU@GFU 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: CalLutheran@Whittier - Dec 2, 2026\Export.csv: CLU@WC 2026-12-02 has no coach tags (titles are player names) -- not added
+  Synergy exports: Caltech@CalLutheran - Dec 5, 2026\Export.csv: CIT@CLU 2026-12-05 has no coach tags (titles are player names) -- not added
+  Synergy exports: CarletonCollege@UWPlatteville - Nov 13, 2026\Export.csv: CCK@WPL 2026-11-13 has no coach tags (titles are player names) -- not added
+  Synergy exports: Carroll(WI)@Elmhurst - Feb 24, 2026\Export.csv: CAR@EC 2026-02-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: Carroll(WI)@Wash(StLouis) - Nov 7, 2025\Export.csv: CAR@WAS 2025-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: Concordia(WI)@UWPlatteville - Nov 14, 2026\Export.csv: CWI@WPL 2026-11-14 has no coach tags (titles are player names) -- not added
+  Synergy exports: DePauw@Elmhurst - Nov 11, 2026\Export.csv: DPU@EC 2026-11-11 has no coach tags (titles are player names) -- not added
+  Synergy exports: Elmhurst@Hope - Nov 14, 2026\Export.csv: EC@HCD 2026-11-14 has no coach tags (titles are player names) -- not added
+  Synergy exports: Elmhurst@Ripon - Nov 7, 2026\Export.csv: EC@RIP 2026-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: Franklin@Hope - Nov 7, 2026\Export.csv: FC@HCD 2026-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: Franklin@OlivetCollege - Nov 6, 2026\Export.csv: FC@OLI 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: GustavusAdolphus@TransylvaniaUni - Nov 6, 2026\Export.csv: GUS@TRA 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: GustavusAdolphus@Wash(StLouis) - Nov 7, 2026\Export.csv: GUS@WAS 2026-11-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: HamlinePipers@UWRiverFalls - Dec 9, 2026\Export.csv: HAM@WRF 2026-12-09 has no coach tags (titles are player names) -- not added
+  Synergy exports: HardinSimmons@OlivetCollege - Nov 28, 2026\Export.csv: HSU@OLI 2026-11-28 has no coach tags (titles are player names) -- not added
+  Synergy exports: Hope@NorthCentralIL - Nov 17, 2026\Export.csv: HCD@NCC 2026-11-17 has no coach tags (titles are player names) -- not added
+  Synergy exports: Hope@UWPlatteville - Dec 5, 2026\Export.csv: HCD@WPL 2026-12-05 has no coach tags (titles are player names) -- not added
+  Synergy exports: Hope@UWWhitewater - Nov 24, 2026\Export.csv: HCD@WWW 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: HowardPayne@OlivetCollege - Nov 30, 2026\Export.csv: HPU@OLI 2026-11-30 has no coach tags (titles are player names) -- not added
+  Synergy exports: Linfield@Caltech - Nov 23, 2026\Export.csv: LC@CIT 2026-11-23 has no coach tags (titles are player names) -- not added
+  Synergy exports: MarianWI@MSOE - Feb 26, 2026\Export.csv: MAR@MSE 2026-02-26 has no coach tags (titles are player names) -- not added
+  Synergy exports: Millikin@WheatonIL - Feb 21, 2026\Export.csv: MIL@WHE 2026-02-21 has no coach tags (titles are player names) -- not added
+  Synergy exports: OhioNorthern@Alma - Dec 5, 2026\Export.csv: ONU@AC 2026-12-05 has no coach tags (titles are player names) -- not added
+  Synergy exports: OlivetCollege@SaginawValley - Nov 20, 2026\Export.csv: OLI@SVS 2026-11-20 has no coach tags (titles are player names) -- not added
+  Synergy exports: OlivetCollege@TransylvaniaUni - Nov 15, 2026\Export.csv: OLI@TRA 2026-11-15 has no coach tags (titles are player names) -- not added
+  Synergy exports: OlivetCollege@UWPlatteville - Dec 4, 2026\Export.csv: OLI@WPL 2026-12-04 has no coach tags (titles are player names) -- not added
+  Synergy exports: OlivetCollege@UWWhitewater - Dec 5, 2026\Export.csv: OLI@WWW 2026-12-05 has no coach tags (titles are player names) -- not added
+  Synergy exports: PEVGAS\Export.csv: THI@WPL 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: RF\Export.csv: BLC@WRF 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: Ripon@UWWhitewater - Nov 14, 2026\Export.csv: RIP@WWW 2026-11-14 has no coach tags (titles are player names) -- not added
+  Synergy exports: Rockford@Alma - Nov 21, 2026\Export.csv: ROC@AC 2026-11-21 has no coach tags (titles are player names) -- not added
+  Synergy exports: StNorbert@MSOE - Dec 16, 2026\Export.csv: SNK@MSE 2026-12-16 has no coach tags (titles are player names) -- not added
+  Synergy exports: StScholastica@UWRiverFalls - Dec 5, 2026\Export.csv: STS@WRF 2026-12-05 has no coach tags (titles are player names) -- not added
+  Synergy exports: Thiel@UWPlatteville - Nov 6, 2026\Export.csv: THI@WPL 2026-11-06 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWEauClaire@HamlinePipers - Dec 5, 2026\Export.csv: WEC@HAM 2026-12-05 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWEauClaire@StNorbert - Nov 18, 2026\Export.csv: WEC@SNK 2026-11-18 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWOshkosh@StNorbert - Dec 5, 2026\Export.csv: WOS@SNK 2026-12-05 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWPlatteville@AugustanaIL - Nov 24, 2026\Export.csv: WPL@AUI 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWPlatteville@CoeCollege - Dec 9, 2026\Export.csv: WPL@COE 2026-12-09 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWPlatteville@GustavusAdolphus - Dec 12, 2026\Export.csv: WPL@GUS 2026-12-12 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWWhitewater@CalLutheran - Dec 18, 2026\Export.csv: WWW@CLU 2026-12-18 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWWhitewater@Elmhurst - Nov 18, 2026\Export.csv: WWW@EC 2026-11-18 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWWhitewater@GustavusAdolphus - Nov 28, 2026\Export.csv: WWW@GUS 2026-11-28 has no coach tags (titles are player names) -- not added
+  Synergy exports: UWWhitewater@Wash(StLouis) - Mar 7, 2026\Export.csv: WWW@WAS 2026-03-07 has no coach tags (titles are player names) -- not added
+  Synergy exports: WheatonIL@NorthPark - Feb 24, 2026\Export.csv: WHE@NP 2026-02-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: WisLutheran@Alma - Nov 24, 2026\Export.csv: WLU@AC 2026-11-24 has no coach tags (titles are player names) -- not added
+  Synergy exports: _uncoded\Elmhurst@Hope - Nov 14, 2026 (2)\Export.csv: EC@HCD 2026-11-14 has no coach tags (titles are player names) -- not added
+  Synergy exports: _uncoded\Elmhurst@Hope - Nov 14, 2026\Export.csv: EC@HCD 2026-11-14 has no coach tags (titles are player names) -- not added
+  [play calls] untagged clips onto the play-by-play: game 1 of 59 (194 clip(s), Nov 24, 20)
+  [play calls] untagged clips onto the play-by-play: game 2 of 59 (211 clip(s), Nov 21, 20)
+  [play calls] untagged clips onto the play-by-play: game 3 of 59 (184 clip(s), Nov 22, 20)
+  [play calls] untagged clips onto the play-by-play: game 4 of 59 (201 clip(s), Nov 6, 202)
+  [play calls] untagged clips onto the play-by-play: game 5 of 59 (212 clip(s), Nov 7, 202)
+  [play calls] untagged clips onto the play-by-play: game 6 of 59 (178 clip(s), Nov 14, 20)
+  [play calls] untagged clips onto the play-by-play: game 7 of 59 (185 clip(s), Nov 17, 20)
+  [play calls] untagged clips onto the play-by-play: game 8 of 59 (173 clip(s), Dec 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 9 of 59 (241 clip(s), Nov 30, 20)
+  [play calls] untagged clips onto the play-by-play: game 10 of 59 (187 clip(s), Nov 15, 20)
+  [play calls] untagged clips onto the play-by-play: game 11 of 59 (198 clip(s), Dec 4, 202)
+  [play calls] untagged clips onto the play-by-play: game 12 of 59 (178 clip(s), Nov 7, 202)
+  [play calls] untagged clips onto the play-by-play: game 13 of 59 (175 clip(s), Nov 14, 20)
+  [play calls] untagged clips onto the play-by-play: game 14 of 59 (184 clip(s), Nov 13, 20)
+  [play calls] untagged clips onto the play-by-play: game 15 of 59 (167 clip(s), Nov 24, 20)
+  [play calls] untagged clips onto the play-by-play: game 16 of 59 (209 clip(s), Dec 12, 20)
+  [play calls] untagged clips onto the play-by-play: game 17 of 59 (164 clip(s), Dec 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 18 of 59 (161 clip(s), Dec 9, 202)
+  [play calls] untagged clips onto the play-by-play: game 19 of 59 (164 clip(s), Dec 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 20 of 59 (195 clip(s), Nov 11, 20)
+  [play calls] untagged clips onto the play-by-play: game 21 of 59 (183 clip(s), Dec 16, 20)
+  [play calls] untagged clips onto the play-by-play: game 22 of 59 (169 clip(s), Nov 18, 20)
+  [play calls] untagged clips onto the play-by-play: game 23 of 59 (185 clip(s), Dec 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 24 of 59 (242 clip(s), Nov 24, 20)
+  [play calls] untagged clips onto the play-by-play: game 25 of 59 (183 clip(s), Dec 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 26 of 59 (191 clip(s), Dec 2, 202)
+  [play calls] untagged clips onto the play-by-play: game 27 of 59 (190 clip(s), Nov 14, 20)
+  [play calls] untagged clips onto the play-by-play: game 28 of 59 (179 clip(s), Nov 24, 20)
+  [play calls] untagged clips onto the play-by-play: game 29 of 59 (190 clip(s), Dec 9, 202)
+  [play calls] untagged clips onto the play-by-play: game 30 of 59 (191 clip(s), Nov 7, 202)
+  [play calls] untagged clips onto the play-by-play: game 31 of 59 (171 clip(s), Nov 18, 20)
+  [play calls] untagged clips onto the play-by-play: game 32 of 59 (201 clip(s), Nov 20, 20)
+  [play calls] untagged clips onto the play-by-play: game 33 of 59 (196 clip(s), Nov 6, 202)
+  [play calls] untagged clips onto the play-by-play: game 34 of 59 (175 clip(s), Dec 29, 20)
+  [play calls] untagged clips onto the play-by-play: game 35 of 59 (221 clip(s), Nov 7, 202)
+  [play calls] untagged clips onto the play-by-play: game 36 of 59 (178 clip(s), Nov 12, 20)
+  [play calls] untagged clips onto the play-by-play: game 37 of 59 (174 clip(s), Dec 19, 20)
+  [play calls] untagged clips onto the play-by-play: game 38 of 59 (179 clip(s), Feb 21, 20)
+  [play calls] untagged clips onto the play-by-play: game 39 of 59 (175 clip(s), Feb 21, 20)
+  [play calls] untagged clips onto the play-by-play: game 40 of 59 (165 clip(s), Feb 20, 20)
+  [play calls] untagged clips onto the play-by-play: game 41 of 59 (73 clip(s), Nov 7, 202)
+  [play calls] untagged clips onto the play-by-play: game 42 of 59 (196 clip(s), Jan 2, 202)
+  [play calls] untagged clips onto the play-by-play: game 43 of 59 (244 clip(s), Feb 24, 20)
+  [play calls] untagged clips onto the play-by-play: game 44 of 59 (160 clip(s), Feb 24, 20)
+  [play calls] untagged clips onto the play-by-play: game 45 of 59 (179 clip(s), Feb 23, 20)
+  [play calls] untagged clips onto the play-by-play: game 46 of 59 (191 clip(s), Feb 26, 20)
+  [play calls] untagged clips onto the play-by-play: game 47 of 59 (1 clip(s), Mar 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 48 of 59 (167 clip(s), Mar 7, 202)
+  [play calls] untagged clips onto the play-by-play: game 49 of 59 (200 clip(s), Nov 28, 20)
+  [play calls] untagged clips onto the play-by-play: game 50 of 59 (185 clip(s), Dec 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 51 of 59 (194 clip(s), Dec 12, 20)
+  [play calls] untagged clips onto the play-by-play: game 52 of 59 (184 clip(s), Nov 24, 20)
+  [play calls] untagged clips onto the play-by-play: game 53 of 59 (204 clip(s), Nov 6, 202)
+  [play calls] untagged clips onto the play-by-play: game 54 of 59 (175 clip(s), Dec 5, 202)
+  [play calls] untagged clips onto the play-by-play: game 55 of 59 (197 clip(s), Nov 6, 202)
+  [play calls] untagged clips onto the play-by-play: game 56 of 59 (174 clip(s), Nov 28, 20)
+  [play calls] untagged clips onto the play-by-play: game 57 of 59 (167 clip(s), Nov 23, 20)
+  [play calls] untagged clips onto the play-by-play: game 58 of 59 (172 clip(s), Dec 18, 20)
+  [play calls] untagged clips onto the play-by-play: game 59 of 59 (197 clip(s), Nov 7, 202)
+  Captured clips with no Title: 9996 clip(s) from 57 game(s) not in uww_plays.csv added as play calls (1324 placed on the play-by-play clock through the video-tagging match; the rest have no half / clock, so no lineups). The app's Play review is where they get tagged.
+  Blank Team on 592 clip(s) (Synergy's Non Shooting Foul clips): filled with the named player's own team -- 583 from his other clips in the game, 3 from the play-by-play (he drew the foul, so his team had the ball)
+  Play clips by game type: UWW 2686 clip(s) in 19 game(s), Opponent 0 clip(s) in 0 game(s), Other 9860 clip(s) in 53 game(s)
+  [gap] 42 s since the line above
+  [saves] fetched branch 'saves': 1 new saved review file(s) copied into data/play_review_saves (325 on the branch; its newest commit: 2026-12-21 17:20:08 -0600  Play review: 2026-12-05|Caltech@CalLutheran by Guest)
+  [saves] 314 saved review file(s) read from play_review_saves:
+    2025-11-07|Carroll(WI)@Wash(StLouis): 19 file(s) by Coach Jake, Corey, Corey2, Corey4, Coreyplay3, coreyplay2 (latest 2026-11-04 17:00 UTC) -- 50 play(s) with coach answers
+    2025-11-12|Beloit@Carroll(WI): 3 file(s) by Coach Jake (latest 2026-11-04 20:04 UTC) -- 22 play(s) with coach answers
+    2025-12-30|WWW@COE: 1 file(s) by Corey (latest 2026-10-05 13:45 UTC) -- 20 play(s) with coach answers
+    2026-01-03|WOS@WWW: 12 file(s) by Corey, someone (latest 2026-10-10 00:18 UTC) -- 77 play(s) with coach answers
+    2026-02-21|Beloit@Ripon: 2 file(s) by Coach Jake (latest 2026-11-06 17:33 UTC) -- 24 play(s) with coach answers
+    2026-02-21|Millikin@WheatonIL: 4 file(s) by Corey (latest 2026-10-28 16:15 UTC) -- 1 play(s) with coach answers
+    2026-02-24|Carroll(WI)@Elmhurst: 6 file(s) by Coach Jake (latest 2026-11-02 17:29 UTC) -- 50 play(s) with coach answers
+    2026-02-24|WheatonIL@NorthPark: 7 file(s) by Coach Jake, Corey (latest 2026-10-27 14:07 UTC) -- 115 play(s) with coach answers
+    2026-02-26|MarianWI@MSOE: 2 file(s) by Coach Jake, CoreyTEST (latest 2026-10-21 15:41 UTC) -- 14 play(s) with coach answers
+    2026-03-07|UWWhitewater@Wash(StLouis): 20 file(s) by COACH JAKE, Coach Jake, Corey (latest 2026-10-27 13:54 UTC) -- 137 play(s) with coach answers
+    2026-11-06|AndersonIND@Hope: 1 file(s) by Guest (latest 2026-11-27 16:08 UTC) -- 0 play(s) with coach answers
+    2026-11-06|Franklin@OlivetCollege: 12 file(s) by Guest (latest 2026-12-04 14:54 UTC) -- 138 play(s) with coach answers
+    2026-11-06|GustavusAdolphus@TransylvaniaUni: 1 file(s) by Guest (latest 2026-11-27 16:11 UTC) -- 0 play(s) with coach answers
+    2026-11-06|Thiel@UWPlatteville: 8 file(s) by Corey, JT (latest 2026-11-18 17:11 UTC) -- 1 play(s) with coach answers
+    2026-11-07|Elmhurst@Ripon: 5 file(s) by Coach Jake (latest 2026-11-09 17:58 UTC) -- 57 play(s) with coach answers
+    2026-11-07|Franklin@Hope: 2 file(s) by Guest (latest 2026-11-27 16:06 UTC) -- 20 play(s) with coach answers
+    2026-11-07|GustavusAdolphus@Wash(StLouis): 5 file(s) by Guest (latest 2026-11-29 02:04 UTC) -- 79 play(s) with coach answers
+    2026-11-07|UWWhitewater@Carroll(WI): 10 file(s) by Coach Jake, Corey, Guest (latest 2026-11-29 02:02 UTC) -- 41 play(s) with coach answers
+    2026-11-07|WWW@CAR: 1 file(s) by Corey (latest 2026-11-16 16:06 UTC) -- 0 play(s) with coach answers
+    2026-11-11|DePauw@Elmhurst: 9 file(s) by JT (latest 2026-11-13 18:26 UTC) -- 83 play(s) with coach answers
+    2026-11-14|Elmhurst@Hope: 4 file(s) by Guest, JT (latest 2026-11-18 19:09 UTC) -- 41 play(s) with coach answers
+    2026-11-14|Ripon@UWWhitewater: 9 file(s) by JT (latest 2026-11-17 21:02 UTC) -- 168 play(s) with coach answers
+    2026-11-15|OlivetCollege@TransylvaniaUni: 12 file(s) by Guest (latest 2026-12-04 02:26 UTC) -- 123 play(s) with coach answers
+    2026-11-17|Hope@NorthCentralIL: 10 file(s) by Guest (latest 2026-11-20 18:48 UTC) -- 185 play(s) with coach answers
+    2026-11-18|UWWhitewater@Elmhurst: 9 file(s) by Guest (latest 2026-11-20 16:57 UTC) -- 171 play(s) with coach answers
+    2026-11-21|Rockford@Alma: 1 file(s) by Guest (latest 2026-12-11 01:02 UTC) -- 0 play(s) with coach answers
+    2026-11-22|Alma@Earlham: 13 file(s) by Guest (latest 2026-12-10 16:13 UTC) -- 138 play(s) with coach answers
+    2026-11-24|BuenaVista@GustavusAdolphus: 1 file(s) by Guest (latest 2026-11-27 16:03 UTC) -- 0 play(s) with coach answers
+    2026-11-24|CalLutheran@GeorgeFox: 1 file(s) by Guest (latest 2026-12-11 01:03 UTC) -- 0 play(s) with coach answers
+    2026-11-24|Hope@UWWhitewater: 10 file(s) by Guest (latest 2026-11-30 04:56 UTC) -- 182 play(s) with coach answers
+    2026-11-24|UWPlatteville@AugustanaIL: 7 file(s) by Guest (latest 2026-12-21 19:53 UTC) -- 58 play(s) with coach answers
+    2026-11-24|WisLutheran@Alma: 16 file(s) by Guest (latest 2026-12-11 01:02 UTC) -- 147 play(s) with coach answers
+    2026-11-28|HardinSimmons@OlivetCollege: 11 file(s) by Guest (latest 2026-12-04 02:11 UTC) -- 144 play(s) with coach answers
+    2026-11-28|UWWhitewater@GustavusAdolphus: 18 file(s) by Guest (latest 2026-12-04 14:54 UTC) -- 140 play(s) with coach answers
+    2026-11-30|HowardPayne@OlivetCollege: 1 file(s) by Guest (latest 2026-12-04 02:11 UTC) -- 0 play(s) with coach answers
+    2026-12-02|CalLutheran@Whittier: 1 file(s) by Guest (latest 2026-12-11 01:03 UTC) -- 0 play(s) with coach answers
+    2026-12-05|Caltech@CalLutheran: 1 file(s) by Guest (latest 2026-12-21 23:20 UTC) -- 0 play(s) with coach answers
+    2026-12-05|OhioNorthern@Alma: 15 file(s) by Guest (latest 2026-12-10 13:48 UTC) -- 138 play(s) with coach answers
+    2026-12-05|OlivetCollege@UWWhitewater: 12 file(s) by Guest (latest 2026-12-07 17:42 UTC) -- 129 play(s) with coach answers
+    2026-12-05|UWOshkosh@StNorbert: 5 file(s) by Guest (latest 2026-12-21 20:24 UTC) -- 69 play(s) with coach answers
+    2026-12-09|UWPlatteville@CoeCollege: 9 file(s) by Guest (latest 2026-12-21 18:58 UTC) -- 138 play(s) with coach answers
+    2026-12-12|Alma@UWWhitewater: 14 file(s) by Guest (latest 2026-12-17 04:33 UTC) -- 139 play(s) with coach answers
+    2026-12-12|UWPlatteville@GustavusAdolphus: 4 file(s) by Guest (latest 2026-12-21 19:23 UTC) -- 69 play(s) with coach answers
+  Film Tagging: answers saved before the tracking reset, and test saves, are set aside (TITLE_CHECKS_BEFORE_RESET = True uses the old ones again):
+    - 2026-01-03|WOS@WWW by unknown coach, saved 2026-10-01T17:23:50.635Z -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by unknown coach, saved 2026-09-30T18:14:20.554Z -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by unknown coach, saved 2026-10-01T19:48:37.750Z -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by Corey, saved 2026-10-07T19:03:11+00:00 -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by Corey, saved 2026-10-09T00:23:56+00:00 -- before the restart on the Synergy exports
+    - 2026-01-03|WOS@WWW by Corey, saved 2026-10-10T00:18:04+00:00 -- before the restart on the Synergy exports
+    - 2026-02-26|MarianWI@MSOE by CoreyTEST, saved 2026-10-13T21:18:09+00:00 -- a test save
+  Skipped in the app: 148 clip(s) the coaches marked "skip" -- not tagged and not offered again, but still counted as possessions in every table; 357 put back by PLAY_TAG_UNSKIP
+  App tags: 1087 clip(s) tagged in the app (no Title) and 1 coach Title(s) corrected in the app -- used in every play-call table like a Title; 21 play(s) with more than one action recorded
+  Press into a half-court defense: 17 clip(s) split into the press and the defense -- e.g. '2-2-1 into 2-3' -> 2-3 Zone + 2-2-1 Press, '2-2-1 Press Into Man' -> Man-to-Man + Token Press
+  [gap] 10 s since the line above
+  Lineups: 1219 clip(s) with no matched play-by-play event got their uww lineup from the game clock
+  Lineups: 1219 clip(s) with no matched play-by-play event got their opp lineup from the game clock
+  Skipped in the app: 2633 clip(s) the coaches marked "skip" -- not tagged and not offered again, but still counted as possessions in every table (2276 of them from 16 whole game(s) skipped)
+  App tags: 2025 clip(s) tagged in the app (no Title) and 0 coach Title(s) corrected in the app -- used in every play-call table like a Title; 92 play(s) with more than one action recorded
+  Press into a half-court defense: 56 clip(s) split into the press and the defense -- e.g. '2-2-1 Press Into 2-3' -> 2-3 Zone + 2-2-1 Press, 'Diamond into 2-3' -> 2-3 Zone + Diamond Press, '2-2-1 into 2-3' -> 2-3 Zone + 2-2-1 Press, '2-2-1 Press Into Man' -> Man-to-Man + 2-2-1 Press
+  [gap] 56 s since the line above
+  Banked games: 3067 clip(s) kept for Film Tagging / tracking, left out of every scouting table until their team is the upcoming opponent
+  Frames matched to 10759 of 12546 clip(s) (10897 captured).
+    captured page '2025-11-07 Carroll (WI) Pioneers vs Washingto': 221 clip(s), 221 matched to tagged clips
+    captured page '2025-11-07 Ripon Red Hawks vs UW-Whitewater W': 175 clip(s), 73 matched to tagged clips
+    captured page '2025-11-12 Carroll (WI) Pioneers vs Beloit Bu': 182 clip(s), 178 matched to tagged clips
+    captured page '2025-12-20 Alma Scots': 174 clip(s), 174 matched to tagged clips
+    captured page '2025-12-30 Coe Kohawks': 175 clip(s), 175 matched to tagged clips
+    captured page '2026-01-03 UW-Oshkosh Titans': 196 clip(s), 196 matched to tagged clips
+    captured page '2026-02-21 MSOE Raiders vs Aurora Spartans': 165 clip(s), 165 matched to tagged clips
+    captured page '2026-02-21 Ripon Red Hawks vs Beloit Buccanee': 175 clip(s), 175 matched to tagged clips
+    captured page '2026-02-21 Wheaton (IL) Thunder vs Millikin B': 179 clip(s), 179 matched to tagged clips
+    captured page '2026-02-24 Carroll (WI) Pioneers vs Elmhurst ': 176 clip(s), 160 matched to tagged clips
+    captured page '2026-02-24 MSOE Raiders vs Lakeland Muskies': 179 clip(s), 179 matched to tagged clips
+    captured page '2026-02-24 Wheaton (IL) Thunder vs North Park': 244 clip(s), 244 matched to tagged clips
+    captured page '2026-02-26 MSOE Raiders vs Marian (WI) Sabres': 191 clip(s), 191 matched to tagged clips
+    captured page '2026-03-06 Loras Duhawks': 15 clip(s), 1 matched to tagged clips
+    captured page '2026-03-07 Washington-St. Louis Bears': 167 clip(s), 167 matched to tagged clips
+    captured page '2026-11-06 Gustavus Adolphus Golden Gusties v': 197 clip(s), 197 matched to tagged clips
+    captured page '2026-11-06 Hope Flying Dutchmen vs Anderson (': 201 clip(s), 201 matched to tagged clips
+    captured page '2026-11-06 Olivet Comets vs Franklin Grizzlie': 204 clip(s), 204 matched to tagged clips
+    captured page '2026-11-06 Wisconsin-(Platteville) Pioneers v': 197 clip(s), 196 matched to tagged clips
+    captured page '2026-11-07 Carroll (WI) Pioneers': 191 clip(s), 191 matched to tagged clips
+    captured page '2026-11-07 Gustavus Adolphus Golden Gusties v': 197 clip(s), 197 matched to tagged clips
+    captured page '2026-11-07 Hope College Flying Dutchmen vs Fr': 212 clip(s), 212 matched to tagged clips
+    captured page '2026-11-07 Ripon Red Hawks vs Elmhurst Blueja': 178 clip(s), 178 matched to tagged clips
+    captured page '2026-11-11 Elmhurst Bluejays vs DePauw Tigers': 195 clip(s), 195 matched to tagged clips
+    captured page '2026-11-14 Elmhurst Bluejays vs Hope Flying D': 178 clip(s), 178 matched to tagged clips
+    captured page '2026-11-14 Ripon Red Hawks': 175 clip(s), 175 matched to tagged clips
+    captured page '2026-11-17 Hope Flying Dutchmen vs North Cent': 185 clip(s), 185 matched to tagged clips
+    captured page '2026-11-18 Elmhurst Bluejays': 171 clip(s), 171 matched to tagged clips
+    captured page '2026-11-23 Caltech Beavers vs Linfield Wildca': 167 clip(s), 167 matched to tagged clips
+    captured page '2026-11-24 Gustavus Adolphus vs Buena Vista B': 168 clip(s), 167 matched to tagged clips
+    captured page '2026-11-24 Hope Flying Dutchmen': 184 clip(s), 184 matched to tagged clips
+    captured page '2026-11-28 Gustavus Adolphus Golden Gusties': 174 clip(s), 174 matched to tagged clips
+    captured page '2026-11-28 Olivet Comets vs Hardin-Simmons Co': 200 clip(s), 200 matched to tagged clips
+    captured page '2026-12-05 Alma Scots vs Ohio Northern Polar ': 185 clip(s), 185 matched to tagged clips
+    captured page '2026-12-05 Olivet Comets': 175 clip(s), 175 matched to tagged clips
+    captured page '2026-12-12 Alma Scots': 194 clip(s), 194 matched to tagged clips
+    captured page '2026-12-18 Cal Lutheran Kingsmen': 172 clip(s), 172 matched to tagged clips
+    captured page 'banked game 6ab807b91605a5d96cca9064 (banked)': 194 clip(s), 194 matched to tagged clips
+    captured page 'banked game 6ab807ba1605a5d96cca906c (banked)': 211 clip(s), 211 matched to tagged clips
+    captured page 'banked game 6ab808e56b01d67f9f75ecdc (banked)': 184 clip(s), 184 matched to tagged clips
+    captured page 'banked game 6ab8194c211bee6ed9ce80be (banked)': 173 clip(s), 173 matched to tagged clips
+    captured page 'banked game 6ab8bd5d0414c244b2d5973c (banked)': 241 clip(s), 241 matched to tagged clips
+    captured page 'banked game 6ab8be88d87a12f99c5b7184 (banked)': 187 clip(s), 187 matched to tagged clips
+    captured page 'banked game 6ab8be88d87a12f99c5b7185 (banked)': 198 clip(s), 198 matched to tagged clips
+    captured page 'banked game 6abc2b19e604532b55781421 (banked)': 184 clip(s), 184 matched to tagged clips
+    captured page 'banked game 6abc2e9c5676e45fb3fa628e (banked)': 209 clip(s), 209 matched to tagged clips
+    captured page 'banked game 6abd25e20176c722b4b4d115 (banked)': 164 clip(s), 164 matched to tagged clips
+    captured page 'banked game 6abd25e20176c722b4b4d11e (banked)': 161 clip(s), 161 matched to tagged clips
+    captured page 'banked game 6abd2ce95a45fd3c2e441189 (banked)': 164 clip(s), 164 matched to tagged clips
+    captured page 'banked game 6ac006fcc868879c1f694ef4 (banked)': 183 clip(s), 183 matched to tagged clips
+    captured page 'banked game 6ac00955df179fe22a4305ad (banked)': 169 clip(s), 169 matched to tagged clips
+    captured page 'banked game 6ac00955df179fe22a4305ae (banked)': 185 clip(s), 185 matched to tagged clips
+    captured page 'banked game 6ac0c4d4742566b6edfad444 (banked)': 242 clip(s), 242 matched to tagged clips
+    captured page 'banked game 6ac2b48a1a5fa629f21d6137 (banked)': 183 clip(s), 183 matched to tagged clips
+    captured page 'banked game 6ac2b5b64f3523dd1cc0e357 (banked)': 191 clip(s), 191 matched to tagged clips
+    captured page 'banked game 6ac6eaa9f34389564523160e (banked)': 190 clip(s), 190 matched to tagged clips
+    captured page 'banked game 6ac6ebd45f0868330fda44be (banked)': 179 clip(s), 179 matched to tagged clips
+    captured page 'banked game 6ac6ebd45f0868330fda44bf (banked)': 190 clip(s), 190 matched to tagged clips
+    captured page 'banked game 6ad30069ab39d18c7c695219 (banked)': 201 clip(s), 201 matched to tagged clips
+    tagged game 2025-11-14 WWW@STC: 138 clip(s), NO frames -- capture it (Frame capture, VISION_ONLY_GAME = that game)
+    tagged game 2025-11-15 EC@WWW: 167 clip(s), NO frames -- capture it (Frame capture, VISION_ONLY_GAME = that game)
+    tagged game 2026-01-03 WEC@WSP: 140 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+    tagged game 2026-11-07 Cal@WST: 167 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+    tagged game 2026-11-08 BV@WPL: 183 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+    tagged game 2026-11-08 WRF@CCK: 170 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+    tagged game 2026-11-13 WRF@SOO: 158 clip(s), NO frames -- capture it (Frame capture, VISION_ONLY_GAME = that game)
+    tagged game 2026-11-17 WRF@NOR: 183 clip(s), NO frames -- capture it (Frame capture, VISION_ONLY_GAME = that game)
+    tagged game 2026-11-20 WRF@Cen: 173 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+    tagged game 2026-11-21 WRF@WHE: 149 clip(s), no frames -- a game between two other teams (not UWW or the upcoming opponent), which Frame capture doesn't capture; used from its Titles only
+  (frame check: 2025-11-14 WWW@STC came in from a Synergy Export.csv -- coach tags only, no frames needed)
+  (frame check: 2025-11-15 EC@WWW came in from a Synergy Export.csv -- coach tags only, no frames needed)
+  (frame check: 34 non-possession line(s) (free throws, no violation) in 2025-12-20 WWW@AC have no clip on Synergy's page and are not counted)
+  (frame check: 36 non-possession line(s) (free throws, no violation) in 2025-12-30 WWW@COE have no clip on Synergy's page and are not counted)
+  (frame check: 1 non-possession line(s) (free throws, no violation) in 2026-01-03 WOS@WWW have no clip on Synergy's page and are not counted)
+  (frame check: 2026-11-13 WRF@SOO came in from a Synergy Export.csv -- coach tags only, no frames needed)
+  (frame check: 2026-11-17 WRF@NOR came in from a Synergy Export.csv -- coach tags only, no frames needed)
+  Motion: 984 possession(s) with Motion in the play call -- kept as the coaches tagged them (family noted for the Motion breakdown table only)
+  [gap] 153 s since the line above
+  [bank] Cal Lutheran Kingsmen vs Caltech Beavers: Synergy lineups -- both fives found for 181 of 183 clip(s)
+  [gap] 184 s since the line above
+  [bank] Coe College Kohawks vs Wisconsin-(Platteville) Pioneers: Synergy lineups -- both fives found for 0 of 351 clip(s)
+  [bank] Coe College Kohawks vs Wisconsin-(Platteville) Pioneers: play-by-play 12_9_26 Coe College Kohawks vs Wisconsin-(Platteville) Pioneers_pbp.html; both fives found for 274 of 351 clip(s)
+  [gap] 186 s since the line above
+  [bank] Concordia (WI) Falcons vs Wisconsin-(Platteville) Pioneers: Synergy lineups -- both fives found for 237 of 532 clip(s)
+  [gap] 527 s since the line above
+  [bank] Wisconsin-(Platteville) Pioneers vs Augustana (IL) Vikings: Synergy lineups -- both fives found for 0 of 373 clip(s)
+  [bank] Wisconsin-(Platteville) Pioneers vs Augustana (IL) Vikings: play-by-play 11_24_26 Wisconsin-(Platteville) Pioneers vs Augustana (IL) Vikings_pbp.html; both fives found for 297 of 373 clip(s)
+  [synergy] 2026-11-07 Franklin@Hope: Synergy lineups -- both fives found for 203 of 212 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 Elmhurst@Ripon: Synergy lineups -- both fives found for 177 of 264 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 AndersonIND@Hope: Synergy lineups -- both fives found for 0 of 201 clip(s) with none from the play-by-play
+  [synergy] 2026-11-11 DePauw@Elmhurst: Synergy lineups -- both fives found for 190 of 195 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 GustavusAdolphus@Wash(StLouis): Synergy lineups -- both fives found for 194 of 197 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 GustavusAdolphus@TransylvaniaUni: Synergy lineups -- both fives found for 195 of 197 clip(s) with none from the play-by-play
+  [synergy] 2026-11-14 Elmhurst@Hope: Synergy lineups -- both fives found for 177 of 178 clip(s) with none from the play-by-play
+  [synergy] 2026-11-17 Hope@NorthCentralIL: Synergy lineups -- both fives found for 215 of 275 clip(s) with none from the play-by-play
+  [synergy] 2026-11-15 OlivetCollege@TransylvaniaUni: Synergy lineups -- both fives found for 185 of 187 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 Franklin@OlivetCollege: Synergy lineups -- both fives found for 0 of 204 clip(s) with none from the play-by-play
+  [synergy] 2026-11-20 OlivetCollege@SaginawValley: Synergy lineups -- both fives found for 198 of 201 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 BuenaVista@GustavusAdolphus: Synergy lineups -- both fives found for 166 of 167 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 WisLutheran@Alma: Synergy lineups -- both fives found for 0 of 160 clip(s) with none from the play-by-play
+  [synergy] 2026-11-22 Alma@Earlham: Synergy lineups -- both fives found for 0 of 184 clip(s) with none from the play-by-play
+  [synergy] 2026-11-28 HardinSimmons@OlivetCollege: Synergy lineups -- both fives found for 199 of 200 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 CalLutheran@GeorgeFox: Synergy lineups -- both fives found for 0 of 259 clip(s) with none from the play-by-play
+  [synergy] 2026-11-30 HowardPayne@OlivetCollege: Synergy lineups -- both fives found for 237 of 241 clip(s) with none from the play-by-play
+  [synergy] 2026-11-21 Rockford@Alma: Synergy lineups -- both fives found for 209 of 211 clip(s) with none from the play-by-play
+  [synergy] 2026-12-02 CalLutheran@Whittier: Synergy lineups -- both fives found for 188 of 191 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 Caltech@CalLutheran: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 OhioNorthern@Alma: Synergy lineups -- both fives found for 0 of 185 clip(s) with none from the play-by-play
+  [synergy] 2026-11-23 Linfield@Caltech: Synergy lineups -- both fives found for 159 of 166 clip(s) with none from the play-by-play
+  [synergy] 2026-12-09 UWPlatteville@CoeCollege: Synergy lineups -- both fives found for 0 of 45 clip(s) with none from the play-by-play
+  [synergy] 2026-11-08 BuenaVista@UWPlatteville: Synergy lineups -- both fives found for 181 of 183 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 Calvin@UWStout: Synergy lineups -- both fives found for 166 of 167 clip(s) with none from the play-by-play
+  [synergy] 2026-12-09 HamlinePipers@UWRiverFalls: Synergy lineups -- both fives found for 32 of 32 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 StScholastica@UWRiverFalls: Synergy lineups -- both fives found for 162 of 164 clip(s) with none from the play-by-play
+  [synergy] 2026-11-21 UWRiverFalls@WheatonIL: Synergy lineups -- both fives found for 149 of 149 clip(s) with none from the play-by-play
+  [synergy] 2026-11-20 UWRiverFalls@Central (IA): Synergy lineups -- both fives found for 171 of 173 clip(s) with none from the play-by-play
+  [synergy] 2026-11-17 UWRiverFalls@NorthCentralMN: Synergy lineups -- both fives found for 136 of 148 clip(s) with none from the play-by-play
+  [synergy] 2026-11-13 UWRiverFalls@StOlaf: Synergy lineups -- both fives found for 155 of 158 clip(s) with none from the play-by-play
+  [synergy] 2026-11-08 UWRiverFalls@CarletonCollege: Synergy lineups -- both fives found for 170 of 170 clip(s) with none from the play-by-play
+  [synergy] 2026-12-12 UWPlatteville@GustavusAdolphus: Synergy lineups -- both fives found for 205 of 208 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 Hope@UWPlatteville: Synergy lineups -- both fives found for 0 of 173 clip(s) with none from the play-by-play
+  [synergy] 2026-12-04 OlivetCollege@UWPlatteville: Synergy lineups -- both fives found for 0 of 198 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 UWPlatteville@AugustanaIL: Synergy lineups -- both fives found for 0 of 36 clip(s) with none from the play-by-play
+  [synergy] 2026-11-14 Concordia(WI)@UWPlatteville: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-13 CarletonCollege@UWPlatteville: Synergy lineups -- both fives found for 134 of 134 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 Thiel@UWPlatteville: Synergy lineups -- both fives found for 196 of 196 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 UWEauClaire@HamlinePipers: Synergy lineups -- both fives found for 0 of 164 clip(s) with none from the play-by-play
+  [synergy] 2026-12-16 StNorbert@MSOE: Synergy lineups -- both fives found for 0 of 183 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 UWOshkosh@StNorbert: Synergy lineups -- both fives found for 0 of 185 clip(s) with none from the play-by-play
+  [synergy] 2026-11-18 UWEauClaire@StNorbert: Synergy lineups -- both fives found for 167 of 168 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 UWWhitewater@Carroll(WI): Synergy play ids -- 191 of 191 clip(s) matched
+  [synergy] 2026-11-28 UWWhitewater@GustavusAdolphus: Synergy play ids -- 174 of 174 clip(s) matched
+  [synergy] 2026-11-18 UWWhitewater@Elmhurst: Synergy play ids -- 171 of 171 clip(s) matched
+  [synergy] 2026-12-12 Alma@UWWhitewater: Synergy play ids -- 194 of 194 clip(s) matched
+  [synergy] 2026-11-24 Hope@UWWhitewater: Synergy play ids -- 184 of 184 clip(s) matched
+  [synergy] 2026-12-05 OlivetCollege@UWWhitewater: Synergy play ids -- 175 of 175 clip(s) matched
+  [synergy] 2026-11-14 Ripon@UWWhitewater: Synergy play ids -- 175 of 175 clip(s) matched
+  [synergy] 2026-11-07 Franklin@Hope: Synergy play ids -- 212 of 212 clip(s) matched
+  [synergy] 2026-11-07 Elmhurst@Ripon: Synergy play ids -- 178 of 178 clip(s) matched
+  [synergy] 2026-11-06 AndersonIND@Hope: Synergy play ids -- 201 of 201 clip(s) matched
+  [synergy] 2026-11-11 DePauw@Elmhurst: Synergy play ids -- 187 of 195 clip(s) matched
+  [synergy] 2026-11-07 GustavusAdolphus@Wash(StLouis): Synergy play ids -- 197 of 197 clip(s) matched
+  [synergy] 2026-11-06 GustavusAdolphus@TransylvaniaUni: Synergy play ids -- 197 of 197 clip(s) matched
+  [synergy] 2026-11-14 Elmhurst@Hope: Synergy play ids -- 178 of 178 clip(s) matched
+  [synergy] 2026-11-17 Hope@NorthCentralIL: Synergy play ids -- 184 of 184 clip(s) matched
+  [synergy] 2026-11-15 OlivetCollege@TransylvaniaUni: Synergy play ids -- 187 of 187 clip(s) matched
+  [synergy] 2026-11-06 Franklin@OlivetCollege: Synergy play ids -- 204 of 204 clip(s) matched
+  [synergy] 2026-11-20 OlivetCollege@SaginawValley: Synergy play ids -- 201 of 201 clip(s) matched
+  [synergy] 2026-11-24 BuenaVista@GustavusAdolphus: Synergy play ids -- 167 of 167 clip(s) matched
+  [synergy] 2026-11-24 WisLutheran@Alma: Synergy play ids -- 194 of 194 clip(s) matched
+  [synergy] 2026-11-22 Alma@Earlham: Synergy play ids -- 184 of 184 clip(s) matched
+  [synergy] 2026-11-28 HardinSimmons@OlivetCollege: Synergy play ids -- 200 of 200 clip(s) matched
+  [synergy] 2026-11-24 CalLutheran@GeorgeFox: Synergy play ids -- 242 of 242 clip(s) matched
+  [synergy] 2026-11-30 HowardPayne@OlivetCollege: Synergy play ids -- 241 of 241 clip(s) matched
+  [synergy] 2026-11-21 Rockford@Alma: Synergy play ids -- 211 of 211 clip(s) matched
+  [synergy] 2026-12-02 CalLutheran@Whittier: Synergy play ids -- 191 of 191 clip(s) matched
+  [synergy] 2026-12-05 Caltech@CalLutheran: Synergy play ids -- 183 of 183 clip(s) matched
+  [synergy] 2026-12-05 OhioNorthern@Alma: Synergy play ids -- 185 of 185 clip(s) matched
+  [synergy] 2026-11-23 Linfield@Caltech: Synergy play ids -- 166 of 166 clip(s) matched
+  [synergy] 2026-12-09 UWPlatteville@CoeCollege: Synergy play ids -- 190 of 190 clip(s) matched
+  [synergy] 2026-11-08 BuenaVista@UWPlatteville: Synergy play ids -- 182 of 183 clip(s) matched
+  [synergy] 2026-11-07 Calvin@UWStout: Synergy play ids -- 167 of 167 clip(s) matched
+  [synergy] 2026-12-09 HamlinePipers@UWRiverFalls: Synergy play ids -- 161 of 161 clip(s) matched
+  [synergy] 2026-12-05 StScholastica@UWRiverFalls: Synergy play ids -- 164 of 164 clip(s) matched
+  [synergy] 2026-11-21 UWRiverFalls@WheatonIL: Synergy play ids -- 149 of 149 clip(s) matched
+  [synergy] 2026-11-20 UWRiverFalls@Central (IA): Synergy play ids -- 173 of 173 clip(s) matched
+  [synergy] 2026-11-17 UWRiverFalls@NorthCentralMN: Synergy play ids -- 183 of 278 clip(s) matched
+  [synergy] 2026-11-13 UWRiverFalls@StOlaf: Synergy play ids -- 158 of 158 clip(s) matched
+  [synergy] 2026-11-08 UWRiverFalls@CarletonCollege: Synergy play ids -- 170 of 170 clip(s) matched
+  [synergy] 2026-12-12 UWPlatteville@GustavusAdolphus: Synergy play ids -- 208 of 208 clip(s) matched
+  [synergy] 2026-12-05 Hope@UWPlatteville: Synergy play ids -- 173 of 173 clip(s) matched
+  [synergy] 2026-12-04 OlivetCollege@UWPlatteville: Synergy play ids -- 198 of 198 clip(s) matched
+  [synergy] 2026-11-24 UWPlatteville@AugustanaIL: Synergy play ids -- 179 of 179 clip(s) matched
+  [synergy] 2026-11-14 Concordia(WI)@UWPlatteville: Synergy play ids -- 190 of 190 clip(s) matched
+  [synergy] 2026-11-13 CarletonCollege@UWPlatteville: Synergy play ids -- 183 of 183 clip(s) matched
+  [synergy] 2026-11-06 Thiel@UWPlatteville: Synergy play ids -- 196 of 196 clip(s) matched
+  [synergy] 2026-12-05 UWEauClaire@HamlinePipers: Synergy play ids -- 164 of 164 clip(s) matched
+  [synergy] 2026-12-16 StNorbert@MSOE: Synergy play ids -- 183 of 183 clip(s) matched
+  [synergy] 2026-12-05 UWOshkosh@StNorbert: Synergy play ids -- 185 of 185 clip(s) matched
+  [synergy] 2026-11-18 UWEauClaire@StNorbert: Synergy play ids -- 168 of 168 clip(s) matched
+    [scrape] navigating to https://fastscout.fastmodelsports.com/teams/Tf82n-BsQy-fDE2CZMqpiA?league=NCAAB-III&season=26
+  [gap] 11 s since the line above
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/Tf82n-BsQy-fDE2CZMqpiA/analytics/dashboard?league=NCAAB-III&season=26 -- clicking 'SCHEDULE' tab
+  [gap] 37 s since the line above
+    [scrape] (non-fatal) second stats table never loaded, proceeding with schedule table only: TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("td div[data-id]") to be visible
+    62 × locator resolved to 24 elements. Proceeding with the first one: <div data-id="OQ9GtNHMRn6FUQgOHU_3Bw">Jeremiah Trimm</div>
+
+    [scrape] landed on https://fastscout.fastmodelsports.com/teams/Tf82n-BsQy-fDE2CZMqpiA/games?league=NCAAB-III&season=26
+  [export lineups] 2026-11-08 BV@WPL: no FastScout play-by-play yet -- the game isn't on Buena Vista Beavers's 26 FastScout schedule yet (or has no box score)
+  [export lineups] 2026-11-07 Cal@WST: FastScout play-by-play 11_7_26 Calvin Knights @ UW-Stout Blue Devils_pbp.html; both fives for 0 of 1 clip(s)
+  [export lineups] 2026-11-20 WRF@Cen: FastScout play-by-play 11_20_26 UW-River Falls @ Central (IA) Dutch_pbp.html; both fives for 0 of 2 clip(s)
+  [export lineups] 2026-11-17 WRF@NOR: FastScout play-by-play 11_17_26 Hope Flying Dutchmen @ North Central (IL) Cardinals_pbp.html; both fives for 0 of 9 clip(s)
+  [export lineups] 2026-11-13 WRF@SOO: FastScout play-by-play 11_13_26 UW-River Falls @ St. Olaf Oles_pbp.html; both fives for 0 of 3 clip(s)
+  Player names: 209 clip(s) given the play-by-play's capitals (e.g. 'Mcewen' = 'McEwen')
+  [lineups] 443 clip(s) had a five that can't be right (four names, or the man on the play not in either five) -- left blank: WisLutheran@Alma 154, HamlinePipers@UWRiverFalls 129, WRF@NOR 38, Hope@UWWhitewater 27, UWWhitewater@Wash(StLouis) 19, CarletonCollege@UWPlatteville 14, Alma@UWWhitewater 9, UWWhitewater@CalLutheran 8, WWW@STC 8, UWWhitewater@Carroll(WI) 6, UWPlatteville@AugustanaIL 6, UWWhitewater@GustavusAdolphus 4, HowardPayne@OlivetCollege 4, Ripon@UWWhitewater 2, BV@WPL 2, UWPlatteville@CoeCollege 2, Franklin@Hope 2, EC@WWW 2, WWW@AC 2, OlivetCollege@UWWhitewater 1, UWWhitewater@Elmhurst 1, UWWhitewater@Ripon 1, CalLutheran@Whittier 1, GustavusAdolphus@Wash(StLouis) 1
+  [synergy] 2026-11-07 UWWhitewater@Carroll(WI): Synergy lineups -- both fives found for 6 of 6 clip(s) with none from the play-by-play
+  [synergy] 2026-11-28 UWWhitewater@GustavusAdolphus: Synergy lineups -- both fives found for 0 of 4 clip(s) with none from the play-by-play
+  [synergy] 2026-11-18 UWWhitewater@Elmhurst: Synergy lineups -- both fives found for 1 of 1 clip(s) with none from the play-by-play
+  [synergy] 2026-12-12 Alma@UWWhitewater: Synergy lineups -- both fives found for 0 of 9 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 Hope@UWWhitewater: Synergy lineups -- both fives found for 24 of 27 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 OlivetCollege@UWWhitewater: Synergy lineups -- both fives found for 0 of 1 clip(s) with none from the play-by-play
+  [synergy] 2026-11-14 Ripon@UWWhitewater: Synergy lineups -- both fives found for 2 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 Franklin@Hope: Synergy lineups -- both fives found for 2 of 11 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 Elmhurst@Ripon: Synergy lineups -- both fives found for 0 of 1 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 AndersonIND@Hope: Synergy lineups -- both fives found for 0 of 201 clip(s) with none from the play-by-play
+  [synergy] 2026-11-11 DePauw@Elmhurst: Synergy lineups -- both fives found for 0 of 5 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 GustavusAdolphus@Wash(StLouis): Synergy lineups -- both fives found for 1 of 4 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 GustavusAdolphus@TransylvaniaUni: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-14 Elmhurst@Hope: Synergy lineups -- both fives found for 0 of 1 clip(s) with none from the play-by-play
+  [synergy] 2026-11-17 Hope@NorthCentralIL: Synergy lineups -- both fives found for 38 of 51 clip(s) with none from the play-by-play
+  [synergy] 2026-11-15 OlivetCollege@TransylvaniaUni: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-06 Franklin@OlivetCollege: Synergy lineups -- both fives found for 0 of 204 clip(s) with none from the play-by-play
+  [synergy] 2026-11-20 OlivetCollege@SaginawValley: Synergy lineups -- both fives found for 0 of 3 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 BuenaVista@GustavusAdolphus: Synergy lineups -- both fives found for 0 of 1 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 WisLutheran@Alma: Synergy lineups -- both fives found for 0 of 314 clip(s) with none from the play-by-play
+  [synergy] 2026-11-22 Alma@Earlham: Synergy lineups -- both fives found for 0 of 184 clip(s) with none from the play-by-play
+  [synergy] 2026-11-28 HardinSimmons@OlivetCollege: Synergy lineups -- both fives found for 0 of 1 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 CalLutheran@GeorgeFox: Synergy lineups -- both fives found for 0 of 333 clip(s) with none from the play-by-play
+  [synergy] 2026-11-30 HowardPayne@OlivetCollege: Synergy lineups -- both fives found for 4 of 8 clip(s) with none from the play-by-play
+  [synergy] 2026-11-21 Rockford@Alma: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-12-02 CalLutheran@Whittier: Synergy lineups -- both fives found for 1 of 4 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 Caltech@CalLutheran: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 OhioNorthern@Alma: Synergy lineups -- both fives found for 0 of 185 clip(s) with none from the play-by-play
+  [synergy] 2026-11-23 Linfield@Caltech: Synergy lineups -- both fives found for 0 of 7 clip(s) with none from the play-by-play
+  [synergy] 2026-12-09 UWPlatteville@CoeCollege: Synergy lineups -- both fives found for 0 of 47 clip(s) with none from the play-by-play
+  [synergy] 2026-11-08 BuenaVista@UWPlatteville: Synergy lineups -- both fives found for 2 of 4 clip(s) with none from the play-by-play
+  [synergy] 2026-11-07 Calvin@UWStout: Synergy lineups -- both fives found for 0 of 1 clip(s) with none from the play-by-play
+  [synergy] 2026-12-09 HamlinePipers@UWRiverFalls: Synergy lineups -- both fives found for 129 of 129 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 StScholastica@UWRiverFalls: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-20 UWRiverFalls@Central (IA): Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-17 UWRiverFalls@NorthCentralMN: Synergy lineups -- both fives found for 0 of 12 clip(s) with none from the play-by-play
+  [synergy] 2026-11-13 UWRiverFalls@StOlaf: Synergy lineups -- both fives found for 0 of 3 clip(s) with none from the play-by-play
+  [synergy] 2026-12-12 UWPlatteville@GustavusAdolphus: Synergy lineups -- both fives found for 0 of 3 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 Hope@UWPlatteville: Synergy lineups -- both fives found for 0 of 173 clip(s) with none from the play-by-play
+  [synergy] 2026-12-04 OlivetCollege@UWPlatteville: Synergy lineups -- both fives found for 0 of 198 clip(s) with none from the play-by-play
+  [synergy] 2026-11-24 UWPlatteville@AugustanaIL: Synergy lineups -- both fives found for 0 of 42 clip(s) with none from the play-by-play
+  [synergy] 2026-11-14 Concordia(WI)@UWPlatteville: Synergy lineups -- both fives found for 0 of 2 clip(s) with none from the play-by-play
+  [synergy] 2026-11-13 CarletonCollege@UWPlatteville: Synergy lineups -- both fives found for 14 of 14 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 UWEauClaire@HamlinePipers: Synergy lineups -- both fives found for 0 of 164 clip(s) with none from the play-by-play
+  [synergy] 2026-12-16 StNorbert@MSOE: Synergy lineups -- both fives found for 0 of 183 clip(s) with none from the play-by-play
+  [synergy] 2026-12-05 UWOshkosh@StNorbert: Synergy lineups -- both fives found for 0 of 185 clip(s) with none from the play-by-play
+  [synergy] 2026-11-18 UWEauClaire@StNorbert: Synergy lineups -- both fives found for 0 of 1 clip(s) with none from the play-by-play
+  [lineups] 50 clip(s) had a five that can't be right (four names, or the man on the play not in either five) -- left blank: WRF@NOR 38, HowardPayne@OlivetCollege 4, BV@WPL 2, Franklin@Hope 2, UWWhitewater@Carroll(WI) 2, CalLutheran@Whittier 1, GustavusAdolphus@Wash(StLouis) 1
+  Play calls: 133 clip(s) typed '<call>-<action>' split into the call and its actions (e.g. 'Motion-DS-Cobra' = Motion + Down Screen, Cobra)
+  Play calls: 3 clip(s) had a trailing action taken out of the name and put with the play's actions (Twirl, Swirl) -- e.g. 'Twins Right Twirl' = 'Twins Right' + Twirl
+  Play-call / formation names: 415 clip(s) written the same way as the most-used spelling (e.g. 'Blob #1' = 'BLOB #1', 'I-Form' = 'I Form', '4-1' = '41', '30 Snap' = 'Snap 30', '--' = No Formation)
+F:\uwwmensbball\parser\parser_lib\47_play_calls.py:5200: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise in a future error of pandas. Value '['Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow' 'Flow']' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[_m, "play_call_as_tagged"] = _snap_call[_m]
+F:\uwwmensbball\parser\parser_lib\47_play_calls.py:5206: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise in a future error of pandas. Value 'Left' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  df.loc[_bl, "play_call_sub"] = _sub
+  Play-call remap: "<call> - <action>" answers split into the call and its main action -- Motion + Zoom (19)
+  Play-call remap, learned patterns (calls with no row of their own): #2 -> Set #2 (6); #1 -> Set #1 (14); #4 -> Set #4 (2); #3 -> Set #3 (2)
+  Play-call remap (play_call_remap.csv): 680 clip(s) in 42 of 105 listed call(s) now carry the Situation / Formation / Play Call the coaches gave; the tagged call is kept in play_call_as_tagged
+  (remap: no clips use 60 listed call(s): Motion-ds, Motion-ds-rhino, Motion - Zoom, Motion-ds-cobra, Gold-Flip It, Twins Left-Pitch, Stagger, Motion-Cobra ...)
+  Play Call Subcategory: 197 clip(s) -- Motion Ball Screen (38), SLOB Motion Slob Motion (35), Motion Blob Motion (33), 41 Motion 41 Motion (28), Twins Left (17), Over Over (12), Motion Spread (7), Twins Right (5)
+  This season only (2026-27): 4503 of 5753 clip(s) go into the brief's and the app's play-call tables (last season's 1250 stay for Film Tagging / tracking -- BRIEF_THIS_SEASON_ONLY = False uses them too)
+  Team baselines (all film, this season): Coe College Kohawks offense 0.73 (81 poss); Coe College Kohawks defense 1.02 (73 poss); UW-Whitewater offense 0.89 (583 poss); UW-Whitewater defense 0.85 (554 poss)
+  play_call_summary: 215 offensive row(s), 316 defensive.
+  screen_coverage: 96 tagged screen coverage(s) -- Unknown: 50, Defenses UWW faced: 29, UWW defense: 17
+  Motion breakdown: 23 team x family row(s); 57 Motion play(s) tagged with no action (uww_motion_needs_action -- Analytics > Film Tagging lists them)
+  screen defense by defender: 0 row(s) (defenders with 2+ tagged screens); action reads: 41 row(s) from Film Tagging's Actions / Players -- 12 team(s), 3 defender reaction row(s); screen help (Tagger): 2 help(s) by 2 defender(s)
+UWW games: 2686 clip(s) across 16 game(s); decoded {'No call': 1328, 'App tag': 680, 'Untagged': 372, 'Clean': 270, 'Partial': 29, 'Needs review': 7}; matched to play-by-play 1184/2686 ({'synergy string': 876, 'player + clock': 160, 'clip order + player': 74, 'clock + result': 49, 'clip order + foul by the defense': 25}).
+  First unmatched clips (date, period, clock, player, result):
+    game_date period  Clock           player        result
+0  2025-12-20     H1    NaN  Donovan Collins  No Violation
+1  2025-12-20     H1  19:39  Donovan Collins    Make 3 Pts
+2  2025-12-20     H1  19:11     Brock Marino    Miss 2 Pts
+3  2025-12-20     H1  19:11     Brock Marino    Miss 2 Pts
+4  2025-12-20     H1  18:57  Korbin Heitzman      Turnover
+5  2025-12-20     H1    NaN    Collin Madson  No Violation
+  ... 1,496 more row(s) of 1,502 (SHOW_ROWS = 6)
+  Most-called: {'5 Out Motion': 137, 'Motion': 65, 'Gold': 41, 'Flow': 38, 'BLOB': 33, 'Ball Screen': 25}
+  Shot clock estimated for 1184/2686 clip(s) (needs a matched pbp event).
+  Defense tagged on 1485/2686 clip(s): {'Man-to-Man': 1405, '2-3 Zone': 79, 'ZONE': 1}; press on 304, coverage called on 1544.
+    Possessions: 1360 offensive, 1326 defensive -> 751 defense-faced tag(s), 734 defense-played tag(s).
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  CLIP ORDER CHECK: 53 clip(s) sit at a spot in the game video that doesn't match their game clock (captured at the wrong place?):
+     game_date              game_code period  clip_number  video_start_s   clock                                                            description
+0   2026-11-14     Ripon@UWWhitewater     H1           17          220.1  1001.0                     3 Keenan Rahn > Non Possession > Non Shooting Foul
+1   2026-11-14     Ripon@UWWhitewater     H1           43          692.5   707.0               15 Collin Madson > No Play Type > To Basket > Make 2 Pts
+2   2026-11-14     Ripon@UWWhitewater     H1           53          870.8   590.0  12 Tyshawn Teague-Johnson > P&R Ball Handler > Left P&R > Side > D...
+3   2026-11-14     Ripon@UWWhitewater     H1           55          888.0   565.0  42 Jack Field > Post-Up > Right Block > Right Shoulder > Dribble M...
+4   2026-11-14     Ripon@UWWhitewater     H2          160         2939.3   576.0  5 Isaiah Robinson > P&R Ball Handler > Left P&R > Side > Dribble O...
+5   2026-11-14     Ripon@UWWhitewater     H2          178         3288.5   205.0             5 Isaiah Robinson > Offensive Rebound > Long > Run Offense
+6   2026-11-14     Ripon@UWWhitewater     H2          180         3309.2   385.0  11 Sam Leoni > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > ...
+7   2026-11-18  UWWhitewater@Elmhurst     H1           27         1741.1   878.0  2 Luke Smith > Transition > Left Wing > Dribble Jumper > Long/3pt ...
+8   2026-11-18  UWWhitewater@Elmhurst     H1           80         2859.5   349.0  2 Kelton Mcewen > Off Screen > To Shooter's Left > Straight > No D...
+9   2026-11-18  UWWhitewater@Elmhurst     H2          173         5964.3   523.0  1 Dominic Trelenberg > Post-Up > Left Block > Right Shoulder > Dri...
+10  2026-11-18  UWWhitewater@Elmhurst     H2          201         6619.1   236.0  2 Kelton Mcewen > P&R Ball Handler > High P&R > Dribble Off Pick >...
+11  2026-11-18  UWWhitewater@Elmhurst     H2          221         7337.9    61.0  2 Kelton Mcewen > P&R Ball Handler > Right P&R > Side > Go Away fr...
+12  2026-11-18  UWWhitewater@Elmhurst     H2          222         7344.7    46.0                               40 Aidyn Boone > No Play Type > Turnover
+13  2026-11-18  UWWhitewater@Elmhurst     H2          223         7374.5    38.0  5 Isaiah Robinson > P&R Ball Handler > High P&R > Dribble Off Pick...
+14  2026-11-24      Hope@UWWhitewater     H1           51         1046.2   535.0  15 Collin Madson > P&R Ball Handler > High P&R > Go Away from Pick...
+  ... 38 more row(s) of 53 (SHOW_ROWS = 15)
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  [time] 47_play_calls: 22.7 min
+
+===== cell 112 48_jersey_number_recognizer =====
+
+===== cell 114 49_jersey_number_reader_test =====
+
+===== cell 117 50c_outfit_check =====
+
+===== cell 119 50d_reid_check =====
+
+===== cell 120 50_player_tracking =====
+  [tracking] filled 213 team lineup(s) for clips with no game clock, from the clips just before and after them (same five on both sides = nobody subbed)
+  [reuse] uww_player_tracks: the last run's 1,593 row(s)
+  [reuse] uww_tracking_report: the last run's 1 row(s)
+  [reuse] uww_trk_event_candidates: the last run's 9 row(s)
+  [reuse] uww_trk_lineup_slots: the last run's 70 row(s)
+  [reuse] player tracking (switched off this run): the last run's results put back on 180 clip(s) (18 column(s))
+  Passes per possession: 11 tracked possession(s) with an estimated pass count; 573 of 4053 possession(s) end on a pass (Synergy 'Ball Delivered') -> uww_pass_counts / uww_pass_summary
+
+===== cell 122 50b_detector_compare =====
+
+===== cell 123  =====
+
+===== cell 125 51_court_mapping =====
+  [court] step 1: reading calibration files from ./inputs\court_calibration and your Downloads folder...
+  [gap] 38 s since the line above
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (325 on the branch; its newest commit: 2026-12-21 17:20:08 -0600  Play review: 2026-12-05|Caltech@CalLutheran by Guest)
+  [court]   found 12 calibration file(s): 2025-12-20|WWW@AC (8 frame(s)), 2026-11-07|WWW@CAR (2 frame(s)), 2025-11-12|Beloit@Carroll(WI) (8 frame(s)), 2026-11-07|UWWhitewater@Carroll(WI) (8 frame(s)), 2026-11-14|Elmhurst@Hope (8 frame(s)), 2026-11-06|AndersonIND@Hope (8 frame(s)), 2026-11-06|Thiel@UWPlatteville (8 frame(s)), 2026-11-14|Ripon@UWWhitewater (8 frame(s)), 2025-11-07|Carroll(WI)@Wash(StLouis) (8 frame(s)), 2026-11-07|GustavusAdolphus@Wash(StLouis) (8 frame(s)), 2026-11-06|GustavusAdolphus@TransylvaniaUni (8 frame(s)), 2026-02-21|Millikin@WheatonIL (8 frame(s))
+  [gap] 92 s since the line above
+  [court]   27 calibrated frame(s) are no longer on disk (e.g. Nov_12_2025_Beloit@Carroll_WI/track1920v2/1_11dc45af_t040a.jpg) -- that calibration can't be used; if a gym has none left, a new calibration page is written below
+  [court]   gym 'AC': 7 usable calibrated frame(s), average click error 0.12 ft
+  [court]   gym 'CAR': 2 usable calibrated frame(s), average click error 0.64 ft
+  [court]   gym 'Carroll(WI)': 8 usable calibrated frame(s), average click error 0.98 ft
+  [court]   gym 'Hope': 16 usable calibrated frame(s), average click error 0.35 ft
+  [court]   gym 'UWPlatteville': 5 usable calibrated frame(s), average click error 0.31 ft
+  [court]   gym 'UWWhitewater': 8 usable calibrated frame(s), average click error 1.11 ft
+  [court]   gym 'Wash(StLouis)': 16 usable calibrated frame(s), average click error 0.27 ft
+  [court] step 2: 2026-11-07|UWWhitewater@Carroll(WI): placing 896 frame(s) on the court (896 already done in an earlier run, 0 to match against 8 calibrated frame(s))...
+  [court]   2026-11-07|UWWhitewater@Carroll(WI): 896 of 896 frame(s) on the court (100%, 886 of them chained from the frame before or after)
+  [court] step 2: 2026-11-07|WWW@CAR: placing 328 frame(s) on the court (328 already done in an earlier run, 0 to match against 2 calibrated frame(s))...
+  [gap] 32 s since the line above
+  [court]   2026-11-07|WWW@CAR: 327 of 328 frame(s) on the court (100%, 326 of them chained from the frame before or after)
+  [court] step 2: 2026-11-14|Ripon@UWWhitewater: placing 253 frame(s) on the court (253 already done in an earlier run, 0 to match against 8 calibrated frame(s))...
+  [gap] 18 s since the line above
+  [court]   2026-11-14|Ripon@UWWhitewater: 253 of 253 frame(s) on the court (100%, 251 of them chained from the frame before or after)
+  [court] step 3: moving 1,593 player track(s) onto the court...
+  [court] step 4: turning every possession so the offense attacks the same basket...
+  2026-11-07|UWWhitewater@Carroll(WI): 100% of 896 frames on the court (886 via the frame before); calibration error 0.98 ft over 8 frame(s); 99% of mapped players land on the court.
+  2026-11-07|WWW@CAR: 100% of 328 frames on the court (326 via the frame before); calibration error 0.64 ft over 2 frame(s); 86% of mapped players land on the court.
+  2026-11-14|Ripon@UWWhitewater: 100% of 253 frames on the court (251 via the frame before); calibration error 1.11 ft over 8 frame(s); 100% of mapped players land on the court.
+  [time] 51_court_mapping: 3.0 min
+
+===== cell 127 53_tag_model =====
+Tag model: 12,546 clip(s) to learn from / predict (5,753 in the play calls, 6,793 from other teams' games); 10 field(s); TAG_MODEL_RETRAIN = False
+  [tag model 0.0 min] checking the libraries...
+  [tag model 0.0 min] reading the coaches' answers from their Titles...
+  [tag model 0.0 min] adding the answers saved in the app (Film Tagging / Play review)...
+  [gap] 31 s since the line above
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (325 on the branch; its newest commit: 2026-12-21 17:20:08 -0600  Play review: 2026-12-05|Caltech@CalLutheran by Guest)
+  [tag model] review answers: 66 added as labels where the coach's Title had none, 280 overriding the coach's Title (TAG_MODEL_REVIEW_OVERRIDES_TITLE)
+  [tag model] new answers typed in reviews (not seen before -- check for typos): defense: '2-2-1 Press Into 2-3'; defense: '2-2-1 Press Into Man'; defense: '2-2-1 into 2-3'; defense: 'Diamond into 2-3'; defense: 'Press into 2-3'; formation: '5'; formation: 'Motion'; formation: 'There's not really one'; offball_coverage: 'Jam'; offball_coverage: 'No screens'; play_call: '30 Snap'; play_call: '53 Ram'
+  [tag model 0.6 min] frames: checking every clip's 5 frames are on disk, then turning new ones into numbers...
+  [gap] 60 s since the line above
+    frames: 10,759 clip(s) with all their frames; 44,240 frame(s) already turned into numbers (saved), 1,775 new
+  [tag model] encoding 1775 new frame(s) (~5-11 min on a laptop)...
+  [gap] 27 s since the line above
+  [tag model] loading image model facebook/dinov2-small (downloads once)...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]
+  [gap] 26 s since the line above
+    frames turned into numbers (image model): 48 / 1,775 (2%) -- 0.4 min so far, ~15.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 96 / 1,775 (5%) -- 0.8 min so far, ~13.9 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 144 / 1,775 (8%) -- 1.1 min so far, ~12.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 192 / 1,775 (10%) -- 1.5 min so far, ~12.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 240 / 1,775 (13%) -- 1.8 min so far, ~11.7 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 288 / 1,775 (16%) -- 2.2 min so far, ~11.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 336 / 1,775 (18%) -- 2.5 min so far, ~10.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 384 / 1,775 (21%) -- 2.9 min so far, ~10.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 432 / 1,775 (24%) -- 3.2 min so far, ~10.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 480 / 1,775 (27%) -- 3.6 min so far, ~9.7 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 528 / 1,775 (29%) -- 3.9 min so far, ~9.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 576 / 1,775 (32%) -- 4.3 min so far, ~8.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 624 / 1,775 (35%) -- 4.6 min so far, ~8.5 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 672 / 1,775 (37%) -- 5.0 min so far, ~8.2 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 720 / 1,775 (40%) -- 5.3 min so far, ~7.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 768 / 1,775 (43%) -- 5.7 min so far, ~7.4 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 816 / 1,775 (45%) -- 6.0 min so far, ~7.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 864 / 1,775 (48%) -- 6.4 min so far, ~6.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 912 / 1,775 (51%) -- 6.7 min so far, ~6.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 960 / 1,775 (54%) -- 7.1 min so far, ~6.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,008 / 1,775 (56%) -- 7.4 min so far, ~5.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,056 / 1,775 (59%) -- 7.8 min so far, ~5.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,104 / 1,775 (62%) -- 8.1 min so far, ~4.9 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 1,152 / 1,775 (64%) -- 8.5 min so far, ~4.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,200 / 1,775 (67%) -- 8.8 min so far, ~4.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,248 / 1,775 (70%) -- 9.2 min so far, ~3.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,296 / 1,775 (73%) -- 9.5 min so far, ~3.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,344 / 1,775 (75%) -- 9.9 min so far, ~3.2 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 1,392 / 1,775 (78%) -- 10.2 min so far, ~2.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,440 / 1,775 (81%) -- 10.6 min so far, ~2.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,488 / 1,775 (83%) -- 10.9 min so far, ~2.1 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 1,536 / 1,775 (86%) -- 11.3 min so far, ~1.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,584 / 1,775 (89%) -- 11.6 min so far, ~1.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,632 / 1,775 (91%) -- 12.0 min so far, ~1.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,680 / 1,775 (94%) -- 12.3 min so far, ~0.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,728 / 1,775 (97%) -- 12.7 min so far, ~0.3 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 1,775 / 1,775 (100%) -- 13.0 min so far
+  [gap] 43 s since the line above
+  Frames: 10759 clip(s) captured (uww_clip_frames.csv) -> 10759 matched to a clip in uww_plays.csv -> 10759 with all 5 frames -> 9203 found on disk -> 9203 turned into numbers
+    frames NOT on disk (these clips are still used from their Titles, just without pictures; re-export the game from Synergy to bring them back): 2025-11-07 Carroll(WI)@Wash(StLouis) 221 clip(s); 2025-11-07 UWWhitewater@Ripon 10 clip(s); 2025-11-07 WWW@RIP 63 clip(s); 2025-11-12 Beloit@Carroll(WI) 178 clip(s); 2026-02-20 Aurora@MSOE 165 clip(s); 2026-02-21 Beloit@Ripon 175 clip(s); 2026-02-21 Millikin@WheatonIL 179 clip(s); 2026-02-23 Lakeland(WI)@MSOE 179 clip(s); 2026-02-24 Carroll(WI)@Elmhurst 160 clip(s); 2026-02-24 WheatonIL@NorthPark 58 clip(s); 2026-03-06 Loras@UWWhitewater 1 clip(s); 2026-03-07 UWWhitewater@Wash(StLouis) 167 clip(s)
+Tag model: 4976 coach-tagged clip(s) across 45 game(s) (2387 from other teams' games); frames for 9203 clip(s).
+  [tag model 15.8 min] positions: where the players are in each clip's frames...
+  [gap] 35 s since the line above
+    positions: 9,203 clip(s) with all their frames; players already found in 44,240 frame(s) (saved), 1,775 new
+  [positions] finding players in 1775 new frame(s)...
+  [positions] loading detector yolo11n.pt (downloads once)...
+  [gap] 21 s since the line above
+    frames searched for players (detector): 200 / 1,775 (11%) -- 0.3 min so far, ~2.7 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 424 / 1,775 (23%) -- 0.7 min so far, ~2.2 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 648 / 1,775 (36%) -- 1.0 min so far, ~1.8 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 872 / 1,775 (49%) -- 1.4 min so far, ~1.4 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,088 / 1,775 (61%) -- 1.7 min so far, ~1.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,264 / 1,775 (71%) -- 2.0 min so far, ~0.8 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 1,408 / 1,775 (79%) -- 2.4 min so far, ~0.6 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,544 / 1,775 (86%) -- 2.7 min so far, ~0.4 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 1,672 / 1,775 (94%) -- 3.1 min so far, ~0.2 min left
+  [gap] 17 s since the line above
+    frames searched for players (detector): 1,775 / 1,775 (100%) -- 3.4 min so far
+  [tag model 19.8 min] positions: each clip's player layout (teams by jersey color, spacing, where on the floor) -- 8,848 of 9,203 clip(s) saved from earlier runs, 355 to work out...
+  [gap] 20 s since the line above
+    clips' player layout worked out: 52 / 355 (14%) -- 0.3 min so far, ~2.0 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 109 / 355 (30%) -- 0.7 min so far, ~1.5 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 164 / 355 (46%) -- 1.0 min so far, ~1.2 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 221 / 355 (62%) -- 1.3 min so far, ~0.8 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 277 / 355 (78%) -- 1.7 min so far, ~0.5 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 334 / 355 (94%) -- 2.0 min so far, ~0.1 min left
+    clips' player layout worked out: 355 / 355 (100%) -- 2.1 min so far
+  [tag model 22.0 min] positions: drawing 12 check picture(s)...
+  Positions: players found in 9203 clip(s), ~10.9 player(s) per frame on average (10 on the floor + refs = best case). Check the boxes: ./inputs\_tag_model\position_checks
+  [tag model 22.0 min] putting each clip's inputs together (play-by-play context, frames, positions)...
+  [tag model] 20 coach-tagged play(s) kept OUT of training for validation (TAG_MODEL_VALIDATION_PLAYS; list in ./inputs\_tag_model\validation_plays.csv)
+  [tag model 22.1 min] checking which fields' training data changed since their saved models (12,546 clips x 156 inputs)...
+  [tag model 22.1 min] the 10 fields, one at a time...
+  [tag model 22.1 min] field 1/10: formation...
+    formation: reused (unchanged) -- 1 s
+  [tag model 22.1 min] field 2/10: play_call...
+    play_call: reused (unchanged) -- 0 s
+  [tag model 22.1 min] field 3/10: defense...
+    defense: reused (unchanged) -- 0 s
+  [tag model 22.1 min] field 4/10: press...
+    press: reused (unchanged) -- 0 s
+  [tag model 22.1 min] field 5/10: situation...
+    situation: reused (unchanged) -- 0 s
+  [tag model 22.1 min] field 6/10: primary_action...
+    primary_action: reused (unchanged) -- 0 s
+  [tag model 22.1 min] field 7/10: ball_screen_coverage...
+    ball_screen_coverage: reused (unchanged) -- 0 s
+  [tag model 22.1 min] field 8/10: offball_coverage...
+    offball_coverage: reused (unchanged) -- 0 s
+  [tag model 22.1 min] field 9/10: screener...
+    screener: reused (unchanged) -- 1 s
+  [tag model 22.1 min] field 10/10: screen_defender...
+    screen_defender: reused (unchanged) -- 0 s
+  transition possessions: 815 clip(s) get no play call / formation suggestion
+  [tag model 22.1 min] scoring the validation plays and writing the report...
+  [tag model] on the 20 validation plays (never trained on): formation 7/9 (confident: 75% of 4); play_call 3/12 (confident: 25% of 12); defense 19/20 (confident: 95% of 20); press 13/20 (confident: 65% of 20); situation 14/20 (confident: 86% of 14); primary_action 1/4; ball_screen_coverage 0/2 (confident: 0% of 2); screener 2/2 (confident: 100% of 2)
+  formation               59% right (always-most-common: 58%)  n=694  | confident on 75%, 66% right  [context]  (unchanged -- reused)
+  play_call               63% right (always-most-common: 63%)  n=862  | confident on 66%, 69% right  -> using most common answer (Motion) -- model not better yet  (unchanged -- reused)
+  defense                 99% right (always-most-common: 99%)  n=1960  | confident on 100%, 99% right  -> using most common answer (Man-to-Man) -- model not better yet  (unchanged -- reused)
+  press                   86% right (always-most-common: 86%)  n=1959  | confident on 98%, 87% right  -> using most common answer (None) -- model not better yet  (unchanged -- reused)
+  situation               77% right (always-most-common: 63%)  n=2388  | confident on 91%, 78% right  [context]  (unchanged -- reused)
+  primary_action          65% right (always-most-common: 52%)  n=641  | confident on 62%, 76% right  [context]  (unchanged -- reused)
+  ball_screen_coverage    30% right (always-most-common: 30%)  n=221  | confident on 35%, 34% right  [context+frames]  (unchanged -- reused)
+  offball_coverage        72% right (always-most-common: 57%)  n=74  | confident on 65%, 79% right  [context+positions]  (unchanged -- reused)
+  screener                74% right (always-most-common: 20%)  n=46  | confident on 80%, 84% right  [context]  (unchanged -- reused)
+  screen_defender         16% right (always-most-common: 29%)  n=55  | confident on 67%, 22% right  -> using most common answer (#5) -- model not better yet  (unchanged -- reused)
+  Scored on: each of 25 tagged games held out in turn
+  Tag model -- where the time went (22.1 min in all):
+     15.3 min  frames: checking every clip's 5 frames are on disk, then turning new ones into numbers
+      6.2 min  positions: where the players are in each clip's frames
+      0.6 min  adding the answers saved in the app (Film Tagging / Play review)
+      0.1 min  the 10 fields, one at a time
+      0.0 min  putting each clip's inputs together (play-by-play context, frames, positions)
+      0.0 min  checking which fields' training data changed since their saved models (12,546 clips x 156 inputs)
+      0.0 min  checking the libraries
+  Automatic answers used for untagged plays / prefilled in Film Tagging: defense, situation, primary_action, offball_coverage, screener | offered as 'not sure' only: formation, play_call, press, ball_screen_coverage, screen_defender
+  Tag model history: 8 field(s) changed since the last run -> uww_tag_model_history.csv (the app: Analytics > Film Tagging > How good is the automatic tagging?)
+  Suggested Titles: 5753 clip(s), 3164 of them not tagged by a coach yet.
+  [time] 53_tag_model: 22.2 min
+
+===== cell 129 54_tracking_insights =====
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (325 on the branch; its newest commit: 2026-12-21 17:20:08 -0600  Play review: 2026-12-05|Caltech@CalLutheran by Guest)
+Tracking insights: matchups 19, help 10, screens 10, screen_coverage 12, screen_pairs 4, sets 1, set_clips 8, inbounds 0, zone_press 0, coverage_execution 10, spacing 1, roles 238, clips 13, matchups_raw 185, help_raw 675, matchups_by_game 22, help_by_game 12, screen_coverage_by_game 14, screen_pairs_by_game 5, sets_by_game 1, inbounds_by_game 0, zone_press_by_game 0, coverage_execution_by_game 12, spacing_by_game 2
+
+===== cell 131 55_court_insights =====
+  [court] tracked shots: 0 placed, 6 set aside (spot didn't match the shot in the play-by-play)
+  [court] five back: 1 transition shot(s); 0 with all five defenders on film one second before the shot
+Court insights: 13 possession(s) on the court -- shots 6, shot_zones 0, heat 491, screens 10, screen_zones 9, help 10, zone_press 0, spacing 1, diagrams 12, report 3, uww_transition_five_back 1, uww_transition_five_back_summary 1, shot_zones_by_game 0, heat_by_game 670, screen_zones_by_game 9, help_by_game 12, zone_press_by_game 0, spacing_by_game 2, uww_transition_five_back_summary_by_game 1
+  Check: 17% of 6 tracked shots land on the right side of the 3-pt line for what Synergy called them (low = the court mapping or the shooter pick needs work).
+
+===== cell 133 55c_play_review =====
+Film Tagging: checking which of 4,948 captured clip(s) still have their film on disk...
+Film Tagging: reading the coaches' saved answers...
+Film Tagging: answer lists -- Situation 25, Formation 61, Play call 356, Play call subcategory 22, Main action 86, Defense 12, Press 13, Ball-screen coverage 20, Off-ball coverage 26, Screener 170, Screen defender 39
+Film Tagging: removed the open batch for 2026-01-03 UWOshkosh@UWWhitewater from the app -- not part of this run (answers already saved are kept)
+Film Tagging: 2026-11-18 UWEauClaire@StNorbert: open batch -- offense / defense and lineups updated on 1 play(s)
+Film Tagging: 2026-11-24 UWPlatteville@AugustanaIL: making the video of each of 106 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 0 / 106 (0%) -- 0.0 min so far
+  [gap] 39 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 4 / 106 (3%) -- 0.7 min so far, ~16.6 min left
+  [gap] 12 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 5 / 106 (4%) -- 0.9 min so far, ~17.2 min left
+  [gap] 43 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 9 / 106 (8%) -- 1.6 min so far, ~16.9 min left
+  [gap] 17 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 10 / 106 (9%) -- 1.8 min so far, ~17.7 min left
+  [gap] 34 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 15 / 106 (14%) -- 2.4 min so far, ~14.6 min left
+  [gap] 34 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 18 / 106 (16%) -- 3.0 min so far, ~14.5 min left
+  [gap] 16 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 20 / 106 (18%) -- 3.2 min so far, ~13.9 min left
+  [gap] 39 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 23 / 106 (21%) -- 3.9 min so far, ~14.0 min left
+  [gap] 18 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 25 / 106 (23%) -- 4.2 min so far, ~13.6 min left
+  [gap] 42 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 29 / 106 (27%) -- 4.9 min so far, ~13.0 min left
+  [gap] 11 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 30 / 106 (28%) -- 5.1 min so far, ~12.8 min left
+  [gap] 33 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 33 / 106 (31%) -- 5.6 min so far, ~12.4 min left
+  [gap] 20 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 35 / 106 (33%) -- 5.9 min so far, ~12.1 min left
+  [gap] 33 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 38 / 106 (35%) -- 6.5 min so far, ~11.6 min left
+  [gap] 13 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 40 / 106 (37%) -- 6.7 min so far, ~11.1 min left
+  [gap] 35 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 43 / 106 (40%) -- 7.3 min so far, ~10.7 min left
+  [gap] 13 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 45 / 106 (42%) -- 7.5 min so far, ~10.2 min left
+  [gap] 36 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 48 / 106 (45%) -- 8.1 min so far, ~9.8 min left
+  [gap] 28 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 50 / 106 (47%) -- 8.6 min so far, ~9.6 min left
+  [gap] 34 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 53 / 106 (50%) -- 9.2 min so far, ~9.2 min left
+  [gap] 29 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 55 / 106 (51%) -- 9.6 min so far, ~8.9 min left
+  [gap] 39 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 58 / 106 (54%) -- 10.3 min so far, ~8.5 min left
+  [gap] 20 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 60 / 106 (56%) -- 10.6 min so far, ~8.1 min left
+  [gap] 31 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 62 / 106 (58%) -- 11.1 min so far, ~7.9 min left
+  [gap] 44 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 65 / 106 (61%) -- 11.9 min so far, ~7.5 min left
+  [gap] 31 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 68 / 106 (64%) -- 12.4 min so far, ~6.9 min left
+  [gap] 18 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 70 / 106 (66%) -- 12.7 min so far, ~6.5 min left
+  [gap] 43 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 73 / 106 (68%) -- 13.4 min so far, ~6.1 min left
+  [gap] 14 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 75 / 106 (70%) -- 13.6 min so far, ~5.6 min left
+  [gap] 31 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 79 / 106 (74%) -- 14.1 min so far, ~4.8 min left
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 80 / 106 (75%) -- 14.3 min so far, ~4.6 min left
+  [gap] 37 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 83 / 106 (78%) -- 14.9 min so far, ~4.1 min left
+  [gap] 32 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 85 / 106 (80%) -- 15.4 min so far, ~3.8 min left
+  [gap] 38 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 89 / 106 (83%) -- 16.1 min so far, ~3.1 min left
+  [gap] 15 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 90 / 106 (84%) -- 16.3 min so far, ~2.9 min left
+  [gap] 43 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 94 / 106 (88%) -- 17.0 min so far, ~2.2 min left
+  [gap] 13 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 95 / 106 (89%) -- 17.2 min so far, ~2.0 min left
+  [gap] 31 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 99 / 106 (93%) -- 17.8 min so far, ~1.3 min left
+  [gap] 16 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 100 / 106 (94%) -- 18.0 min so far, ~1.1 min left
+  [gap] 31 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 103 / 106 (97%) -- 18.5 min so far, ~0.5 min left
+  [gap] 26 s since the line above
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 105 / 106 (99%) -- 19.0 min so far, ~0.2 min left
+  [film tagging] UWPlatteville@AugustanaIL play videos made: 106 / 106 (100%) -- 19.1 min so far
+  [clip cache] UWPlatteville@AugustanaIL: 0 play video(s) copied from the cache, 106 newly made
+  [film tagging] copying UWPlatteville@AugustanaIL's batch into the app's data folder...
+  [gap] 19 s since the line above
+  [play review] copied to the app: ../data\play_tag\tag_2026_11_24_UWPlatteville_AugustanaIL (309 MB) -- commit and push it with the data
+Film Tagging: 2026-11-24 UWPlatteville@AugustanaIL: 106 clip(s) to tag -- every untagged possession, both teams (of 106 untagged) -- in the app: Analytics > Film Tagging
+Film Tagging: 2026-11-24 WisLutheran@Alma -- a coach skipped the whole game in the app, so it has no batch (194 clip(s) left untagged on purpose; PLAY_TAG_UNSKIP brings it back)
+  [gap] 36 s since the line above
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (325 on the branch; its newest commit: 2026-12-21 17:20:08 -0600  Play review: 2026-12-05|Caltech@CalLutheran by Guest)
+Film Tagging: 2026-12-05 Caltech@CalLutheran -- a coach skipped the whole game in the app, so it has no batch (183 clip(s) left untagged on purpose; PLAY_TAG_UNSKIP brings it back)
+Film Tagging: 2026-12-05 UWOshkosh@StNorbert: making the video of each of 111 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] UWOshkosh@StNorbert play videos made: 0 / 111 (0%) -- 0.0 min so far
+  [gap] 36 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 3 / 111 (2%) -- 0.6 min so far, ~21.8 min left
+  [gap] 25 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 5 / 111 (4%) -- 1.0 min so far, ~21.6 min left
+  [gap] 43 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 9 / 111 (8%) -- 1.7 min so far, ~19.6 min left
+  [gap] 13 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 10 / 111 (9%) -- 1.9 min so far, ~19.7 min left
+  [gap] 45 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 13 / 111 (11%) -- 2.7 min so far, ~20.4 min left
+  [gap] 20 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 15 / 111 (13%) -- 3.0 min so far, ~19.5 min left
+  [gap] 31 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 18 / 111 (16%) -- 3.6 min so far, ~18.4 min left
+  [gap] 38 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 20 / 111 (18%) -- 4.2 min so far, ~19.1 min left
+  [gap] 33 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 22 / 111 (19%) -- 4.7 min so far, ~19.2 min left
+  [gap] 44 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 25 / 111 (22%) -- 5.5 min so far, ~18.9 min left
+  [gap] 39 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 28 / 111 (25%) -- 6.1 min so far, ~18.2 min left
+  [gap] 17 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 30 / 111 (27%) -- 6.4 min so far, ~17.3 min left
+  [gap] 36 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 33 / 111 (29%) -- 7.0 min so far, ~16.6 min left
+  [gap] 21 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 35 / 111 (31%) -- 7.4 min so far, ~16.0 min left
+  [gap] 36 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 38 / 111 (34%) -- 8.0 min so far, ~15.3 min left
+  [gap] 35 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 40 / 111 (36%) -- 8.5 min so far, ~15.2 min left
+  [gap] 35 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 42 / 111 (37%) -- 9.1 min so far, ~15.0 min left
+  [gap] 34 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 45 / 111 (40%) -- 9.7 min so far, ~14.2 min left
+  [gap] 43 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 49 / 111 (44%) -- 10.4 min so far, ~13.2 min left
+  [film tagging] UWOshkosh@StNorbert play videos made: 50 / 111 (45%) -- 10.5 min so far, ~12.8 min left
+  [gap] 40 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 53 / 111 (47%) -- 11.2 min so far, ~12.2 min left
+  [gap] 24 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 55 / 111 (49%) -- 11.6 min so far, ~11.8 min left
+  [gap] 45 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 59 / 111 (53%) -- 12.3 min so far, ~10.9 min left
+  [gap] 11 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 60 / 111 (54%) -- 12.5 min so far, ~10.6 min left
+  [gap] 37 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 62 / 111 (55%) -- 13.1 min so far, ~10.4 min left
+  [gap] 39 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 65 / 111 (58%) -- 13.8 min so far, ~9.7 min left
+  [gap] 36 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 67 / 111 (60%) -- 14.4 min so far, ~9.4 min left
+  [gap] 30 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 70 / 111 (63%) -- 14.9 min so far, ~8.7 min left
+  [gap] 34 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 74 / 111 (66%) -- 15.4 min so far, ~7.7 min left
+  [gap] 11 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 75 / 111 (67%) -- 15.6 min so far, ~7.5 min left
+  [gap] 37 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 79 / 111 (71%) -- 16.2 min so far, ~6.6 min left
+  [gap] 13 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 80 / 111 (72%) -- 16.5 min so far, ~6.4 min left
+  [gap] 40 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 84 / 111 (75%) -- 17.1 min so far, ~5.5 min left
+  [gap] 14 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 85 / 111 (76%) -- 17.4 min so far, ~5.3 min left
+  [gap] 33 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 89 / 111 (80%) -- 17.9 min so far, ~4.4 min left
+  [gap] 12 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 90 / 111 (81%) -- 18.1 min so far, ~4.2 min left
+  [gap] 31 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 93 / 111 (83%) -- 18.6 min so far, ~3.6 min left
+  [gap] 28 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 95 / 111 (85%) -- 19.1 min so far, ~3.2 min left
+  [gap] 36 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 99 / 111 (89%) -- 19.7 min so far, ~2.4 min left
+  [film tagging] UWOshkosh@StNorbert play videos made: 100 / 111 (90%) -- 19.8 min so far, ~2.2 min left
+  [gap] 30 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 104 / 111 (93%) -- 20.3 min so far, ~1.4 min left
+  [film tagging] UWOshkosh@StNorbert play videos made: 105 / 111 (94%) -- 20.4 min so far, ~1.2 min left
+  [gap] 32 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 109 / 111 (98%) -- 20.9 min so far, ~0.4 min left
+  [film tagging] UWOshkosh@StNorbert play videos made: 110 / 111 (99%) -- 21.1 min so far, ~0.2 min left
+  [gap] 11 s since the line above
+  [film tagging] UWOshkosh@StNorbert play videos made: 111 / 111 (100%) -- 21.3 min so far
+  [clip cache] UWOshkosh@StNorbert: 0 play video(s) copied from the cache, 111 newly made
+  [film tagging] copying UWOshkosh@StNorbert's batch into the app's data folder...
+  [gap] 35 s since the line above
+  [play review] copied to the app: ../data\play_tag\tag_2026_12_05_UWOshkosh_StNorbert (314 MB) -- commit and push it with the data
+Film Tagging: 2026-12-05 UWOshkosh@StNorbert: 111 clip(s) to tag -- every untagged possession, both teams (of 111 untagged) -- in the app: Analytics > Film Tagging
+  [gap] 33 s since the line above
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (325 on the branch; its newest commit: 2026-12-21 17:20:08 -0600  Play review: 2026-12-05|Caltech@CalLutheran by Guest)
+Film Tagging: 2026-12-09 UWPlatteville@CoeCollege: making the video of each of 38 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] UWPlatteville@CoeCollege play videos made: 0 / 38 (0%) -- 0.0 min so far
+  [film tagging] UWPlatteville@CoeCollege play videos made: 25 / 38 (65%) -- 0.1 min so far, ~0.0 min left
+  [film tagging] UWPlatteville@CoeCollege play videos made: 38 / 38 (100%) -- 0.1 min so far
+  [clip cache] UWPlatteville@CoeCollege: 38 play video(s) copied from the cache, 0 newly made
+  [film tagging] copying UWPlatteville@CoeCollege's batch into the app's data folder...
+  [play review] copied to the app: ../data\play_tag\tag_2026_12_09_UWPlatteville_CoeCollege (70 MB) -- commit and push it with the data
+Film Tagging: 2026-12-09 UWPlatteville@CoeCollege: 38 clip(s) to tag -- every untagged possession, both teams (of 38 untagged) -- in the app: Analytics > Film Tagging
+Film Tagging: 2026-12-12 UWPlatteville@GustavusAdolphus: making the video of each of 129 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 0 / 129 (0%) -- 0.0 min so far
+  [gap] 33 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 5 / 129 (3%) -- 0.5 min so far, ~13.5 min left
+  [gap] 32 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 10 / 129 (7%) -- 1.1 min so far, ~12.8 min left
+  [gap] 35 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 14 / 129 (10%) -- 1.6 min so far, ~13.5 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 15 / 129 (11%) -- 1.8 min so far, ~13.5 min left
+  [gap] 33 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 18 / 129 (13%) -- 2.3 min so far, ~14.3 min left
+  [gap] 21 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 20 / 129 (15%) -- 2.7 min so far, ~14.5 min left
+  [gap] 33 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 24 / 129 (18%) -- 3.2 min so far, ~14.0 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 25 / 129 (19%) -- 3.4 min so far, ~14.0 min left
+  [gap] 35 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 28 / 129 (21%) -- 3.9 min so far, ~14.2 min left
+  [gap] 13 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 30 / 129 (23%) -- 4.2 min so far, ~13.7 min left
+  [gap] 32 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 33 / 129 (25%) -- 4.7 min so far, ~13.6 min left
+  [gap] 28 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 35 / 129 (27%) -- 5.1 min so far, ~13.8 min left
+  [gap] 30 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 38 / 129 (29%) -- 5.7 min so far, ~13.5 min left
+  [gap] 14 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 40 / 129 (31%) -- 5.9 min so far, ~13.1 min left
+  [gap] 35 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 44 / 129 (34%) -- 6.5 min so far, ~12.5 min left
+  [gap] 11 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 45 / 129 (34%) -- 6.6 min so far, ~12.4 min left
+  [gap] 32 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 49 / 129 (37%) -- 7.2 min so far, ~11.7 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 50 / 129 (38%) -- 7.3 min so far, ~11.6 min left
+  [gap] 32 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 54 / 129 (41%) -- 7.9 min so far, ~10.9 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 55 / 129 (42%) -- 8.0 min so far, ~10.7 min left
+  [gap] 33 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 59 / 129 (45%) -- 8.5 min so far, ~10.1 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 60 / 129 (46%) -- 8.6 min so far, ~9.9 min left
+  [gap] 30 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 64 / 129 (49%) -- 9.1 min so far, ~9.3 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 65 / 129 (50%) -- 9.2 min so far, ~9.1 min left
+  [gap] 35 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 69 / 129 (53%) -- 9.8 min so far, ~8.5 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 70 / 129 (54%) -- 9.9 min so far, ~8.4 min left
+  [gap] 37 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 75 / 129 (58%) -- 10.5 min so far, ~7.6 min left
+  [gap] 38 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 79 / 129 (61%) -- 11.2 min so far, ~7.1 min left
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 80 / 129 (62%) -- 11.3 min so far, ~6.9 min left
+  [gap] 33 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 83 / 129 (64%) -- 11.8 min so far, ~6.6 min left
+  [gap] 15 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 85 / 129 (65%) -- 12.1 min so far, ~6.2 min left
+  [gap] 38 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 90 / 129 (69%) -- 12.7 min so far, ~5.5 min left
+  [gap] 35 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 94 / 129 (72%) -- 13.3 min so far, ~4.9 min left
+  [gap] 31 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 98 / 129 (75%) -- 13.8 min so far, ~4.4 min left
+  [gap] 16 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 100 / 129 (77%) -- 14.1 min so far, ~4.1 min left
+  [gap] 39 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 104 / 129 (80%) -- 14.7 min so far, ~3.5 min left
+  [gap] 17 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 105 / 129 (81%) -- 15.0 min so far, ~3.4 min left
+  [gap] 40 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 109 / 129 (84%) -- 15.6 min so far, ~2.9 min left
+  [gap] 11 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 110 / 129 (85%) -- 15.8 min so far, ~2.7 min left
+  [gap] 37 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 114 / 129 (88%) -- 16.4 min so far, ~2.2 min left
+  [gap] 14 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 115 / 129 (89%) -- 16.7 min so far, ~2.0 min left
+  [gap] 34 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 118 / 129 (91%) -- 17.2 min so far, ~1.6 min left
+  [gap] 16 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 120 / 129 (93%) -- 17.5 min so far, ~1.3 min left
+  [gap] 37 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 123 / 129 (95%) -- 18.1 min so far, ~0.9 min left
+  [gap] 13 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 125 / 129 (96%) -- 18.3 min so far, ~0.6 min left
+  [gap] 30 s since the line above
+  [film tagging] UWPlatteville@GustavusAdolphus play videos made: 129 / 129 (100%) -- 18.9 min so far
+  [clip cache] UWPlatteville@GustavusAdolphus: 0 play video(s) copied from the cache, 129 newly made
+  [film tagging] copying UWPlatteville@GustavusAdolphus's batch into the app's data folder...
+  [gap] 29 s since the line above
+  [play review] copied to the app: ../data\play_tag\tag_2026_12_12_UWPlatteville_GustavusAdolphus (359 MB) -- commit and push it with the data
+Film Tagging: 2026-12-12 UWPlatteville@GustavusAdolphus: 129 clip(s) to tag -- every untagged possession, both teams (of 129 untagged) -- in the app: Analytics > Film Tagging
+Film Tagging: 2026-12-16 StNorbert@MSOE: making the video of each of 183 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] StNorbert@MSOE play videos made: 0 / 183 (0%) -- 0.0 min so far
+  [gap] 38 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 4 / 183 (2%) -- 0.6 min so far, ~28.3 min left
+  [gap] 10 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 5 / 183 (2%) -- 0.8 min so far, ~28.6 min left
+  [gap] 34 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 10 / 183 (5%) -- 1.4 min so far, ~23.6 min left
+  [gap] 38 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 14 / 183 (7%) -- 2.0 min so far, ~24.2 min left
+  [film tagging] StNorbert@MSOE play videos made: 15 / 183 (8%) -- 2.1 min so far, ~24.1 min left
+  [gap] 31 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 19 / 183 (10%) -- 2.7 min so far, ~23.0 min left
+  [film tagging] StNorbert@MSOE play videos made: 20 / 183 (10%) -- 2.8 min so far, ~22.7 min left
+  [gap] 32 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 24 / 183 (13%) -- 3.3 min so far, ~21.9 min left
+  [film tagging] StNorbert@MSOE play videos made: 25 / 183 (13%) -- 3.4 min so far, ~21.6 min left
+  [gap] 34 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 28 / 183 (15%) -- 4.0 min so far, ~22.0 min left
+  [gap] 15 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 30 / 183 (16%) -- 4.2 min so far, ~21.6 min left
+  [gap] 34 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 34 / 183 (18%) -- 4.8 min so far, ~21.1 min left
+  [film tagging] StNorbert@MSOE play videos made: 35 / 183 (19%) -- 4.9 min so far, ~20.9 min left
+  [gap] 45 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 38 / 183 (20%) -- 5.7 min so far, ~21.7 min left
+  [gap] 18 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 40 / 183 (21%) -- 6.0 min so far, ~21.4 min left
+  [gap] 38 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 43 / 183 (23%) -- 6.6 min so far, ~21.6 min left
+  [gap] 26 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 45 / 183 (24%) -- 7.1 min so far, ~21.6 min left
+  [gap] 36 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 49 / 183 (26%) -- 7.7 min so far, ~21.0 min left
+  [film tagging] StNorbert@MSOE play videos made: 50 / 183 (27%) -- 7.8 min so far, ~20.7 min left
+  [gap] 38 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 54 / 183 (29%) -- 8.4 min so far, ~20.1 min left
+  [gap] 11 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 55 / 183 (30%) -- 8.6 min so far, ~20.0 min left
+  [gap] 35 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 58 / 183 (31%) -- 9.2 min so far, ~19.8 min left
+  [gap] 20 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 60 / 183 (32%) -- 9.5 min so far, ~19.5 min left
+  [gap] 38 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 64 / 183 (34%) -- 10.2 min so far, ~18.9 min left
+  [gap] 10 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 65 / 183 (35%) -- 10.3 min so far, ~18.7 min left
+  [gap] 46 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 68 / 183 (37%) -- 11.1 min so far, ~18.7 min left
+  [gap] 21 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 70 / 183 (38%) -- 11.4 min so far, ~18.4 min left
+  [gap] 36 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 73 / 183 (39%) -- 12.0 min so far, ~18.1 min left
+  [gap] 15 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 75 / 183 (40%) -- 12.3 min so far, ~17.7 min left
+  [gap] 32 s since the line above
+  [film tagging] StNorbert@MSOE play videos made: 79 / 183 (43%) -- 12.8 min so far, ~16.9 min left

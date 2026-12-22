@@ -6912,7 +6912,13 @@ def _pr_payload(d, store, coach, kp, part=None, actions=False, only=None):
                                    "prefilled": bool(pre and not touched),
                                    # untouched automatic answer on a clip with no coach tag: it's the clip's tag, but the
                                    # tag model doesn't learn from it (it would only be learning its own guess)
-                                   "accepted_default": bool(pre and not touched and f.get("coach") in (None, ""))})
+                                   "accepted_default": bool(pre and not touched and f.get("coach") in (None, "")),
+                                   "default": bool(f.get("default"))})
+        # (12/21) an untouched FT_FIELD_DEFAULTS answer alone is not a tag: the clip still had nothing on it
+        if actions and part != "players" and _n_before[1:] == (len(out.get("actions") or []), len(out.get("actions_cleared") or [])):
+            _new_ = out["answers"][_n_before[0]:]
+            if _new_ and all(a_.get("default") and a_.get("prefilled") for a_ in _new_):
+                del out["answers"][_n_before[0]:]
         if actions and part != "players" and _n_before == (len(out["answers"]), len(out.get("actions") or []),
                                                             len(out.get("actions_cleared") or [])):
             out.setdefault("skipped", []).append(pl["clip_key"])      # saved with nothing on it: nothing to tag here
@@ -8150,6 +8156,8 @@ def _ft_field_widgets(d, pi, store, kp, ui=st):
         # not something a coach has confirmed; on a Title check it stays "\u2713"
         _mark = "\u2757" if "/play_tag/" in str(d.get("_dir", "")).replace(os.sep, "/") else "\u2713"
         auto_opt = (f"{_mark} {auto}" + ("" if sure_f else " (unsure)")) if auto else None
+        if auto and f.get("default") and auto == f.get("auto"):
+            auto_opt = auto                                # (12/21) a standing default (FT_FIELD_DEFAULTS), not a guess
         # CONFIRMED CHANGE (requested: never just "Motion"): a "Motion" guess carries which Motion it likely is
         if auto_opt and f.get("field") == "play_call" and str(f.get("note") or "").startswith("likely"):
             auto_opt += f" \u2014 {f['note']}"
@@ -9369,7 +9377,8 @@ def _ft_page(_foot=None):
             _ft_rerun()
     _lo, _hi = _blk * FT_SAVE_EVERY, min(len(_all), (_blk + 1) * FT_SAVE_EVERY)
     st.caption(f"{sum(_bdone)} of {_nb} group(s) of {FT_SAVE_EVERY} saved (✅). **Enter** or **Next clip** = next clip, "
-               "**space** = play / pause, **M** = 2x, **N** = rewind. "
+               "**space** = play / pause, **M** = 2x, **N** = rewind, **1** = your hot-key play call (type it in the "
+               "**1 =** box on the purple bar). "
                f"The last clip's Next saves these {FT_SAVE_EVERY} and opens the next {FT_SAVE_EVERY}.")
     _bid = f"{d.get('slug')}_{d.get('run')}{_sit_sfx}{_hsfx}_{_blk}"
     _form = _form_no_enter(f"ft_form_{_bid}")
@@ -9387,10 +9396,19 @@ def _ft_page(_foot=None):
                        if _all[i_].get("clip") and not (_all[i_].get("clip_kind") == "video"
                                                         and _ft_direct_url(os.path.join(d["_dir"], _all[i_]["clip"])))],
                       f"{_bid}_next")
+    # CONFIRMED CHANGE (requested 12/21: "I want the coaches to be able to use the "1" key to create their own hot-key ... set
+    # the play call to whatever text they enter. Then they could use that hot key for each possession until they re-set it").
+    # The purple bar has a "1 =" box: whatever is typed there is what the 1 key puts in the current clip's play-call "or type"
+    # box (a typed answer wins over the list, so it is the clip's play call when the block is saved). The text is kept in the
+    # browser (localStorage) until the coach changes or empties it, so it carries across blocks, games and refreshes.
+    _pck = []
+    for _pi in range(_lo, _hi):
+        _fi_pc = next((i_ for i_, f_ in enumerate(_all[_pi].get("fields", [])) if f_.get("field") == "play_call"), None)
+        _pck.append(f"{kp}_t_{d.get('run')}_{_pi}_{_fi_pc}_ft" if _fi_pc is not None else "")
     # the browser side: one clip shown at a time, a Previous / Next bar, Enter = next, space = play / pause, M = 2x, N = rewind
     try:
         import streamlit.components.v1 as _kv1
-        _kv1.html("""<script>(function(){var P=window.parent,D=P.document,BID=%s,N=%d;
+        _kv1.html("""<script>(function(){var P=window.parent,D=P.document,BID=%s,N=%d,PCK=%s;
 if(P.__ftBid!==BID){P.__ftBid=BID;P.__ftCur=0;P.__ftNeedScroll=true;}
 function boxes(){var o=[];for(var i=0;i<N;i++){var b=D.querySelector('.st-key-ftclip_'+i);if(b)o.push(b);}return o;}
 function saveBtn(){var bs=D.querySelectorAll('button');for(var i=0;i<bs.length;i++){if((bs[i].innerText||'').trim().indexOf('Save clips')===0)return bs[i];}return null;}
@@ -9421,6 +9439,20 @@ if(!D.getElementById('ftnav')){var bar=D.createElement('div');bar.id='ftnav';
 bar.style.cssText='position:fixed;bottom:14px;left:50%%;transform:translateX(-50%%);z-index:99999;background:#4E2A84;color:#fff;padding:8px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3);font-family:sans-serif';
 bar.innerHTML='<button id="ftnav-prev" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer">\u25c0 Previous clip</button><span id="ftnav-lab"></span><span id="ftnav-spd" style="font-weight:700"></span><button id="ftnav-next" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer;font-weight:700">Next clip \u25b6</button>';
 D.body.appendChild(bar);}
+/* (12/21) the "1 =" hot-key box, added to a bar drawn by an older script too */
+if(!D.getElementById('ftnav-hot1')){var _hw=D.createElement('span');_hw.style.cssText='display:flex;align-items:center;gap:4px;margin-left:6px';
+_hw.innerHTML='<b>1 =</b><input id="ftnav-hot1" placeholder="hot key: play call" title="Type a play call here; then the 1 key puts it in the clip on screen" style="width:160px;padding:5px 6px;border-radius:6px;border:0">';
+var _nx0=D.getElementById('ftnav-next');if(_nx0)_nx0.before(_hw);else D.getElementById('ftnav').appendChild(_hw);}
+(function(){var h=D.getElementById('ftnav-hot1');if(!h)return;if(h.value===''){try{h.value=P.localStorage.getItem('ftHot1')||'';}catch(_e){h.value=P.__ftHot1||'';}}
+h.oninput=function(){P.__ftHot1=h.value;try{P.localStorage.setItem('ftHot1',h.value);}catch(_e){}};})();
+P.__ftHotPCK=PCK;
+P.__ftHot=function(){var h=D.getElementById('ftnav-hot1'),v=h?h.value.trim():'';var sp=D.getElementById('ftnav-spd');
+function say(t){if(sp){sp.textContent=t;P.setTimeout(function(){if(sp.textContent===t)sp.textContent='';},1800);}}
+if(!v){say('type a play call in 1 = first');if(h)h.focus();return;}
+var k=(P.__ftHotPCK||[])[P.__ftCur];var box=k?D.querySelector('.st-key-'+k+' input'):null;
+if(!box){say('no play call box on this clip');return;}
+var setv=Object.getOwnPropertyDescriptor(P.HTMLInputElement.prototype,'value').set;setv.call(box,v);
+box.dispatchEvent(new P.Event('input',{bubbles:true}));box.dispatchEvent(new P.Event('change',{bubbles:true}));say('play call: '+v);};
 if(!D.getElementById('ftnav-spd')){var _sp=D.createElement('span');_sp.id='ftnav-spd';_sp.style.fontWeight='700';var _lb=D.getElementById('ftnav-lab');if(_lb)_lb.after(_sp);}
 /* CONFIRMED BUG (fixed; "switch to the Elmhurst vs Ripon game and you'll see that it doesn't work"): the button clicks, the
    Enter / space listener and the show-hide timer belonged to the FIRST script's little frame; switching games removes that
@@ -9434,6 +9466,8 @@ if(t&&t.getAttribute('aria-selected')!=='true')return false;if(p.hidden)return f
 if(P.__ftKeyFn){try{D.removeEventListener('keydown',P.__ftKeyFn,true);}catch(_e){}}P.__ftKeyFn=function(e){if(!P.__ftOnScreen||!P.__ftOnScreen())return;
 var a=D.activeElement,tg=a?a.tagName:'';if(a&&a.getAttribute('aria-expanded')==='true')return;
 var typing=(tg==='INPUT'&&a.getAttribute('role')!=='combobox')||tg==='TEXTAREA'||(a&&a.isContentEditable);
+if(a&&a.id==='ftnav-hot1'){if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();e.stopPropagation();a.blur();}return;}
+if(e.key==='1'&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();e.stopPropagation();if(!e.repeat)P.__ftHot();return;}
 if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();e.stopPropagation();if(typing){a.blur();setTimeout(function(){P.__ftNext();},250);}else{P.__ftNext();}}
 else if((e.key===' '||e.code==='Space')&&!typing){var bx=boxes(),b=bx[P.__ftCur];var v=b?b.querySelector('video'):null;if(!v)return;e.preventDefault();if(P.__ftMode==='rw'){P.__ftStopSpeed();return;}if(v.paused){v.play();}else{v.pause();}}
 else if((e.code==='KeyM'||e.code==='KeyN')&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){var bx2=boxes(),b2=bx2[P.__ftCur];var v2=b2?b2.querySelector('video'):null;if(!v2)return;e.preventDefault();e.stopPropagation();if(e.repeat)return;P.__ftSpeed(v2,e.code==='KeyM'?'ff':'rw');}};D.addEventListener('keydown',P.__ftKeyFn,true);
@@ -9442,7 +9476,7 @@ if(!P.__ftWatch2){P.__ftWatch2=P.setInterval(P.Function("var b=document.getEleme
    to clip 2 -- so the bar and Enter switched off after the first Next. It now checks the box that holds the clips.) */
 /* (12/3) the script now runs before the clips are drawn: it keeps hiding the clips that are not current as they arrive,
    for up to 3 minutes (cheap: it only hides / shows, and moves the page only when the clip changes) */
-var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInterval(iv);},250);})();</script>""" % (json.dumps(_bid), _hi - _lo), height=0)
+var t=0,iv=setInterval(function(){show(!!P.__ftNeedScroll);if(++t>720)clearInterval(iv);},250);})();</script>""" % (json.dumps(_bid), _hi - _lo, json.dumps(_pck)), height=0)
     except Exception:
         pass
     with _form:
@@ -17915,6 +17949,26 @@ def _pr_fill_labels(d):
         pass
 
 
+# CONFIRMED CHANGE (requested 12/21: "Most teams play Man-to-Man defense and our tagging coaches want to default it to always
+# that instead of having it be blank"). In a Film Tagging batch, a field with no coach answer and no automatic answer starts
+# on this value. It behaves like an automatic answer the coach accepts by leaving it alone (saved as the clip's tag,
+# prefilled + accepted_default, so the Tag model never learns from it); changing it or setting it to -- works as before.
+# A clip saved with nothing on it but such a default is still "nothing to tag" (see _pr_payload). Add a field here to give
+# it a default too: {field: value}.
+FT_FIELD_DEFAULTS = {"defense": "Man-to-Man"}
+
+
+def _ft_apply_defaults(d):
+    """Fill FT_FIELD_DEFAULTS into a Film Tagging batch's empty fields (spelled as the batch's own list spells it)."""
+    for fld, val in (globals().get("FT_FIELD_DEFAULTS") or {}).items():
+        _voc = (d.get("vocab") or {}).get(fld) or []
+        val = next((v for v in _voc if _pr_norm(v) == _pr_norm(val)), val)
+        for p in d.get("plays", []):
+            for f_ in p.get("fields", []):
+                if f_.get("field") == fld and f_.get("coach") in (None, "") and f_.get("auto") in (None, ""):
+                    f_["auto"], f_["sure"], f_["default"] = val, True, True
+
+
 def _pr_app_packages(folder="play_review"):
     out = []
     for f in glob.glob(os.path.join(DATA_DIR, folder, "*", "review.json")):
@@ -17929,6 +17983,8 @@ def _pr_app_packages(folder="play_review"):
             d["run_real"] = d.get("run")
             d["run"] = f"{d['slug']}_{d.get('run')}"
             _pr_fill_labels(d)
+            if folder == "play_tag":
+                _ft_apply_defaults(d)
             out.append(d)
         except Exception:
             continue
