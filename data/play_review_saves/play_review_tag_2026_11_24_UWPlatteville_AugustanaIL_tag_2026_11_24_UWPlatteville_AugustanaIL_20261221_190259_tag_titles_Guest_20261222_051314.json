@@ -1,0 +1,18 @@
+{
+ "game": "2026-11-24|UWPlatteville@AugustanaIL",
+ "run": "20261221_190259_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T05:13:14+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [],
+ "skipped": [
+  "2026-11-24|126|42 Brady Ward > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-24|143|1 Kaden MacKenzie > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+  "2026-11-24|145|1 Kaden MacKenzie > Transition > Turnover",
+  "2026-11-24|164|20 Sawyer Schipper > Transition > Right Wing > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+  "2026-11-24|191|1 Kaden MacKenzie > Offensive Rebound > Long > Turnover",
+  "2026-11-24|209|24 Ben Forbes > Transition > First Middle > To Basket > Make 2 Pts"
+ ],
+ "team_view": "Wisconsin-(Platteville) Pioneers"
+}
