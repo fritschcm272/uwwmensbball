@@ -6420,3 +6420,29 @@ call to whatever text they enter. Then they could use that hot key for each poss
 CONFIRMED CHANGE (requested: "Change it from exporting 2 games to exporting 4 games in parser_models"):
 `VISION_MAX_GAMES_PER_RUN = 4` in parser_nb (was 2). 46 already takes the first N games of its ordered list, so nothing else
 changed. A Synergy Editor export is roughly 10-15 minutes a game plus capture, so a run with 4 new games is that much longer.
+
+
+## 2026-12-22 -- "Every game in Film Tagging" counts Synergy playlist-export tags
+
+CONFIRMED CHANGE (requested: "In the 'Every game in Film Tagging -- tagged and skipped' table ... make sure to include any of
+the tagging that was done within a Synergy playlist export as well"). `streamlit_app.py`, `_ft_games_summary` only.
+- A game tagged in a coach's Synergy export (uww_play_calls rows with `tag_format` other than "App", e.g. Legacy /
+  Structured) is listed even with no Film Tagging batch or save -- status "Tagged in Synergy". Such games usually have no
+  video, so a game with no captured clips now counts all of its clips (before: captured clips only, so they read 0).
+- Two new columns split "Tagged": "In Film Tagging" (tag_format "App" plus app saves since the last parser run) and "In
+  Synergy export". The totals line and the footnote say so; exhibitions are left out of the parser's counts.
+- Checked offline on the real data: WRF@NOR (183) and WRF@SOO (158) now appear, 100% tagged in Synergy; the Film Tagging
+  games' numbers are unchanged.
+- (12/22, requested: "change the "1" key in film tagging to be for filling in the formation and pressing the "2" key for
+  filling in the play call") `FT_HOTKEYS = {"1": ("formation", ...), "2": ("play_call", ...)}` beside FT_SAVE_EVERY; the bar
+  draws one "<key> =" box per entry (rebuilt when the map changes), each key fills that field's "or type" box on the clip on
+  screen. Stored per FIELD (localStorage "ftHot_formation", "ftHot_play_call"), so the old play-call text in "ftHot1" does
+  not land in the formation box. Add a key by adding an entry. JS checked with node --check.
+
+
+## 2026-12-22 -- parser/inputs/uww_clip_frames.csv is no longer in git
+
+GitHub Desktop refused the commit: uww_clip_frames.csv reached 105 MB (GitHub's limit is 100 MB; it was 99.6 MB at its last
+commit). The app never reads it -- only the parser, from disk. Added to .gitignore and `git rm --cached` (index only; the
+file stays on disk and the parser is unaffected). The next commit records it as deleted from the repo; history keeps the old
+copies. Do not re-add it. If another parser/inputs file nears 100 MB, treat it the same way.

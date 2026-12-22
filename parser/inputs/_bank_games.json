@@ -50,7 +50,12 @@
   "pmV1wZIPRVOtxermxjth8A": "6ac00955df179fe22a4305ad",
   "bixUsvh4QpmHj8c3KYANYA": "6ac006fcc868879c1f694ef4",
   "wYW287CQRGa3V2yHAuQtiQ": "6ac6ed019674c5f41670bf8e",
-  "lnGTFG2zRZWl6euy3ST5GQ": "6ac006fcc868879c1f694ef1"
+  "lnGTFG2zRZWl6euy3ST5GQ": "6ac006fcc868879c1f694ef1",
+  "8TASAWhcS02m244p-8JuUQ": "6b20447dad22a292e1ca08fd",
+  "S_OvtWLnThaOalPgYyVcWw": "6ac5032a291be9e781e9d57e",
+  "UzHmbTZvTda6PiFhylggzw": "6abc2c44a32af70fb7db17bb",
+  "20CZAFkgRW2izFlO63xOrw": "6ac6e850553aba94a169ce07",
+  "eO_khZ6mQuKKyEGMjrWewQ": "6abd2bbc717eaab3c31511ca"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -407,7 +412,10 @@
     "Zach Strauss",
     "C. Reece Breitenbach"
    ]
-  }
+  },
+  "date": "2026-11-21",
+  "label": "Elmhurst University Bluejays vs Coe College Kohawks",
+  "for": ""
  },
  "6abd25e20176c722b4b4d11e": {
   "starters": {
@@ -500,6 +508,71 @@
  "6ac006fcc868879c1f694ef4": {
   "date": "2026-12-16",
   "label": "Milwaukee School of Engineering vs St. Norbert Green Knights",
+  "for": ""
+ },
+ "6b20447dad22a292e1ca08fd": {
+  "starters": {
+   "BattenUniversity": [
+    "Malcolm Velmar",
+    "Brayden Thorne",
+    "Jeremiah Boateng",
+    "Paul Anderson",
+    "Demeir Pollard"
+   ],
+   "UWOshkosh": [
+    "Michael Metcalf-Grassman",
+    "Joey LaChapell",
+    "Brandon Beck",
+    "Riley Rindfleisch",
+    "Aiden Hawkinson"
+   ]
+  },
+  "date": "2026-12-13",
+  "label": "Batten University Marlins vs Wisconsin-(Oshkosh) Titans",
+  "for": ""
+ },
+ "6ac5032a291be9e781e9d57e": {
+  "starters": {
+   "NCWesleyan": [
+    "Markquan Gilbert",
+    "Nasir Johnson",
+    "Rashod Smith",
+    "Omari Bolden",
+    "James Jones"
+   ],
+   "UWOshkosh": [
+    "Joey LaChapell",
+    "Brandon Beck",
+    "Michael Metcalf-Grassman",
+    "Aiden Hawkinson",
+    "Riley Rindfleisch"
+   ]
+  },
+  "date": "2026-12-12",
+  "label": "Wisconsin-(Oshkosh) Titans vs North Carolina Wesleyan Battling Bishops",
+  "for": ""
+ },
+ "6abd2bbc717eaab3c31511ca": {
+  "starters": {
+   "UWEauClaire": [
+    "Roan Demovsky",
+    "Tyler Haney",
+    "Luke Reder",
+    "Marley Baah-Yeboah",
+    "Roman Richards"
+   ],
+   "StOlaf": [
+    "Cooper Carlson",
+    "Jack Frigstad",
+    "AJ Uhl",
+    "Jaxon Strinmoen",
+    "Chris Willis"
+   ]
+  }
+ },
+ "6abc2c44a32af70fb7db17bb": {
+  "date": "2026-12-09",
+  "label": "Wisconsin-(Eau Claire) Blugold vs Carleton College Knights",
   "for": ""
  }
 }

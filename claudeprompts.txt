@@ -16,4 +16,7 @@ Please update CLAUDE.md with everything that we've done in this chat.
 
 - I want you to look through every single part of the newest Alma scouting brief and list out anything that you think isn't correct, is confusing or should not be in the report.  I also want you to give me recommendations of things that are not currently in the report that we do, and do not, have data available for yet but could get closer to giving the coaches what they actually need.  Use as much time and usage as you need to go through everything.
 
-- I want you to look at the latest scouting brief for Cal Lutheran and tell me if you believe the Keys To Victory are in the correct ranking order of what would be most useful for a head coach that is trying to game plan on offense and defense.  Do you also believe that the correct bullet points are listed.
+- I want you to look at the latest scouting brief for Cal Lutheran and tell me if you believe the Keys To Victory are in the correct ranking order of what would be most useful for a head coach that is trying to game plan on offense and defense.  Do you also believe that the correct bullet points are listed.  Make sure to read the output from the latest scouting_brief run because it may list errors that need to be checked.
+
+
+- Tell me why each of the games in the GAMES list did not get exported and put into the film tagging app.

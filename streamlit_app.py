@@ -8508,6 +8508,7 @@ FT_PAGE_SIZE = 20          # Film Tagging: plays per page (requested: "only 20 p
 # save wins, by time) and the accuracy report work exactly as before -- they just see one "coach". The other sections
 # (player checks, starters, coverage plans, court calibration) still ask for a name.
 FT_GUEST_COACH = "Guest"
+FT_HOTKEYS = {"1": ("formation", "formation"), "2": ("play_call", "play call")}   # Film Tagging hot keys: key -> (field, label)
 FT_SAVE_EVERY = 20         # Film Tagging: one clip at a time, saved every 20 clips (CONFIRMED CHANGE (requested: "Make it only save every 20 clips instead of every 10"); was 10)
 
 
@@ -8916,7 +8917,7 @@ def _ft_footer(lines):
     # CONFIRMED CHANGE (requested 12/15): every game that has been in Film Tagging, with what was tagged and skipped -- at the
     # bottom with the other expanders ("Put that expander at the bottom of the page with the others"). Closed by default,
     # built from the saves the page already read (_FT_LAST_DOCS), so the page stays quick.
-    with st.expander("Every game in Film Tagging -- tagged and skipped", expanded=False):
+    with st.expander("Every game in Film Tagging -- tagged and skipped (Synergy export tags included)", expanded=False):
         try:
             _fts = _ft_games_summary(_FT_LAST_DOCS if _FT_LAST_DOCS is not None else _pr_save_docs(), _pr_app_packages("play_tag"))
         except Exception as _fte:
@@ -8947,13 +8948,15 @@ def _ft_footer(lines):
             if _fts.empty:
                 st.caption("No game matches these filters.")
                 return
-            _tt = _fts[["Possessions", "Tagged", "Skipped", "Not tagged yet"]].apply(pd.to_numeric, errors="coerce").sum()
-            st.caption(f"{len(_fts)} games · {int(_tt['Tagged']):,} possessions tagged · {int(_tt['Skipped']):,} skipped "
+            _tt = _fts[["Possessions", "Tagged", "In Synergy export", "Skipped", "Not tagged yet"]].apply(pd.to_numeric, errors="coerce").sum()
+            st.caption(f"{len(_fts)} games · {int(_tt['Tagged']):,} possessions tagged "
+                       f"({int(_tt['In Synergy export']):,} of them in a Synergy export) · {int(_tt['Skipped']):,} skipped "
                        f"· {int(_tt['Not tagged yet']):,} not tagged yet.")
             st.dataframe(_fts, hide_index=True, use_container_width=True,
                          column_config={"% tagged": st.column_config.ProgressColumn("% tagged", min_value=0, max_value=100,
                                                                                     format="%d%%")})
-            st.caption("Tagged = saved with an answer or an action. Skipped = saved with nothing on it, or the whole game "
+            st.caption("Tagged = saved with an answer or an action in Film Tagging, or tagged in a Synergy playlist export "
+                       "(the Title field) -- the two columns after it split the count. Skipped = saved with nothing on it, or the whole game "
                        "skipped. Possessions come from the parser's last run when the game is in it, otherwise from the clips "
                        "saved and still in the game's batch -- so a game the parser no longer carries can show fewer than it "
                        "had. Saves made since the last parser run already count here.")
@@ -9000,26 +9003,39 @@ def _ft_games_summary(docs=None, batches=None):
         if g:
             info.setdefault(g, {"tag": set(), "skip": {}, "saves": 0, "last": ""})
             left.setdefault(g, set()).update(str(p.get("clip_key")) for p in d.get("plays", []) if p.get("clip_key"))
-    if not info:
-        return pd.DataFrame()
     # the game's captured clips as of the parser's last run (only the current scouting context is in that file)
-    caught, caught_tag, caught_skip = {}, {}, {}
+    # CONFIRMED CHANGE (requested 12/22: "make sure to include any of the tagging that was done within a Synergy playlist
+    # export as well"). A game whose clips came from a coach-tagged Synergy export (tag_format other than "App", often with no
+    # video and so no Film Tagging batch) is listed too, and every row says how many of its tags came from Film Tagging and
+    # how many from the Synergy export. A game with no captured clips counts all of its clips. Exhibitions are left out.
+    caught, caught_tag, caught_skip, syn_tag, app_tag = {}, {}, {}, {}, {}
     try:
         pc = load_table("uww_play_calls")
         if not pc.empty and {"game_date", "game_code", "clip_number"} <= set(pc.columns):
+            if "exhibition" in pc.columns:
+                pc = pc[~pc["exhibition"].astype(str).str.lower().eq("true")]
             _cap = pd.Series(False, index=pc.index)
             for c in ("track_files", "frame_files"):
                 if c in pc.columns:
                     _cap |= pc[c].notna()
-            pc = pc[_cap].drop_duplicates(["game_date", "game_code", "clip_number"])
+            _gk0 = pc["game_date"].astype(str).str[:10] + "|" + pc["game_code"].astype(str)
+            _has_cap = set(_gk0[_cap])
+            pc = pc[_cap | ~_gk0.isin(_has_cap)].drop_duplicates(["game_date", "game_code", "clip_number"])
             _gk = pc["game_date"].astype(str).str[:10] + "|" + pc["game_code"].astype(str)
             caught = _gk.value_counts().to_dict()
             _sk = pc["skipped"].astype(str).str.lower().eq("true") if "skipped" in pc.columns else pd.Series(False, index=pc.index)
             _tg = (pc["decode_quality"].astype(str).ne("Untagged") & ~_sk) if "decode_quality" in pc.columns else pd.Series(False, index=pc.index)
             caught_tag = _gk[_tg].value_counts().to_dict()      # tagged by the parser's count (Synergy Title tags too)
             caught_skip = _gk[_sk].value_counts().to_dict()
+            _tf = pc["tag_format"].astype(str) if "tag_format" in pc.columns else pd.Series("", index=pc.index)
+            app_tag = _gk[_tg & _tf.eq("App")].value_counts().to_dict()
+            syn_tag = _gk[_tg & ~_tf.eq("App")].value_counts().to_dict()
+            for g in syn_tag:                                   # a game tagged only in a Synergy export
+                info.setdefault(g, {"tag": set(), "skip": {}, "saves": 0, "last": ""})
     except Exception:
-        caught, caught_tag, caught_skip = {}, {}, {}
+        caught, caught_tag, caught_skip, syn_tag, app_tag = {}, {}, {}, {}, {}
+    if not info:
+        return pd.DataFrame()
     whole = _ft_skipped_games(docs)
     rows = []
     for g, r in info.items():
@@ -9033,11 +9049,15 @@ def _ft_games_summary(docs=None, batches=None):
         n_tag = max(len(tag), int(caught_tag.get(g, 0)))
         n_skip = (total - n_tag) if whole_skip else max(len(skip), int(caught_skip.get(g, 0)))
         n_left = 0 if whole_skip else max(total - n_tag - n_skip, 0)
+        n_syn = int(syn_tag.get(g, 0))
+        n_app = max(n_tag - n_syn, len(tag), int(app_tag.get(g, 0))) if n_tag else 0
         status = ("Skipped whole game" if whole_skip else
                   "Open batch" if left.get(g) and n_left else
+                  "Tagged in Synergy" if n_syn and not r["saves"] and not left.get(g) and not n_left else
                   "Done" if total and not n_left else "Not in a batch now")
         _d, _, _c = g.partition("|")
-        rows.append({"Date": _d, "Game": _c or g, "Possessions": total or None, "Tagged": n_tag, "Skipped": n_skip,
+        rows.append({"Date": _d, "Game": _c or g, "Possessions": total or None, "Tagged": n_tag,
+                     "In Film Tagging": min(n_app, n_tag), "In Synergy export": n_syn, "Skipped": n_skip,
                      "Not tagged yet": n_left if total else None,
                      "% tagged": round(100 * n_tag / total) if total else None,
                      "Status": status, "Last save": r["last"] or "--"})
@@ -9377,8 +9397,9 @@ def _ft_page(_foot=None):
             _ft_rerun()
     _lo, _hi = _blk * FT_SAVE_EVERY, min(len(_all), (_blk + 1) * FT_SAVE_EVERY)
     st.caption(f"{sum(_bdone)} of {_nb} group(s) of {FT_SAVE_EVERY} saved (✅). **Enter** or **Next clip** = next clip, "
-               "**space** = play / pause, **M** = 2x, **N** = rewind, **1** = your hot-key play call (type it in the "
-               "**1 =** box on the purple bar). "
+               "**space** = play / pause, **M** = 2x, **N** = rewind, "
+               + ", ".join(f"**{k_}** = your hot-key {l_}" for k_, (_f_, l_) in FT_HOTKEYS.items())
+               + " (type them in the boxes on the purple bar). "
                f"The last clip's Next saves these {FT_SAVE_EVERY} and opens the next {FT_SAVE_EVERY}.")
     _bid = f"{d.get('slug')}_{d.get('run')}{_sit_sfx}{_hsfx}_{_blk}"
     _form = _form_no_enter(f"ft_form_{_bid}")
@@ -9401,10 +9422,15 @@ def _ft_page(_foot=None):
     # The purple bar has a "1 =" box: whatever is typed there is what the 1 key puts in the current clip's play-call "or type"
     # box (a typed answer wins over the list, so it is the clip's play call when the block is saved). The text is kept in the
     # browser (localStorage) until the coach changes or empties it, so it carries across blocks, games and refreshes.
-    _pck = []
-    for _pi in range(_lo, _hi):
-        _fi_pc = next((i_ for i_, f_ in enumerate(_all[_pi].get("fields", [])) if f_.get("field") == "play_call"), None)
-        _pck.append(f"{kp}_t_{d.get('run')}_{_pi}_{_fi_pc}_ft" if _fi_pc is not None else "")
+    # CONFIRMED CHANGE (requested 12/22: "change the "1" key in film tagging to be for filling in the formation and pressing the
+    # "2" key for filling in the play call"). FT_HOTKEYS maps a key to the field it fills; the bar gets one box per key.
+    _pck = {}
+    for _hk, (_hf, _hl) in FT_HOTKEYS.items():
+        _ks = []
+        for _pi in range(_lo, _hi):
+            _fi_h = next((i_ for i_, f_ in enumerate(_all[_pi].get("fields", [])) if f_.get("field") == _hf), None)
+            _ks.append(f"{kp}_t_{d.get('run')}_{_pi}_{_fi_h}_ft" if _fi_h is not None else "")
+        _pck[_hk] = {"field": _hf, "label": _hl, "keys": _ks}
     # the browser side: one clip shown at a time, a Previous / Next bar, Enter = next, space = play / pause, M = 2x, N = rewind
     try:
         import streamlit.components.v1 as _kv1
@@ -9439,20 +9465,25 @@ if(!D.getElementById('ftnav')){var bar=D.createElement('div');bar.id='ftnav';
 bar.style.cssText='position:fixed;bottom:14px;left:50%%;transform:translateX(-50%%);z-index:99999;background:#4E2A84;color:#fff;padding:8px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3);font-family:sans-serif';
 bar.innerHTML='<button id="ftnav-prev" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer">\u25c0 Previous clip</button><span id="ftnav-lab"></span><span id="ftnav-spd" style="font-weight:700"></span><button id="ftnav-next" style="padding:6px 12px;border-radius:6px;border:0;cursor:pointer;font-weight:700">Next clip \u25b6</button>';
 D.body.appendChild(bar);}
-/* (12/21) the "1 =" hot-key box, added to a bar drawn by an older script too */
-if(!D.getElementById('ftnav-hot1')){var _hw=D.createElement('span');_hw.style.cssText='display:flex;align-items:center;gap:4px;margin-left:6px';
-_hw.innerHTML='<b>1 =</b><input id="ftnav-hot1" placeholder="hot key: play call" title="Type a play call here; then the 1 key puts it in the clip on screen" style="width:160px;padding:5px 6px;border-radius:6px;border:0">';
-var _nx0=D.getElementById('ftnav-next');if(_nx0)_nx0.before(_hw);else D.getElementById('ftnav').appendChild(_hw);}
-(function(){var h=D.getElementById('ftnav-hot1');if(!h)return;if(h.value===''){try{h.value=P.localStorage.getItem('ftHot1')||'';}catch(_e){h.value=P.__ftHot1||'';}}
-h.oninput=function(){P.__ftHot1=h.value;try{P.localStorage.setItem('ftHot1',h.value);}catch(_e){}};})();
+/* (12/21; 12/22 one box per FT_HOTKEYS key: 1 = formation, 2 = play call) the hot-key boxes, rebuilt when the keys change */
+(function(){var sig=Object.keys(PCK).map(function(k){return k+':'+PCK[k].field;}).join(',');var old=D.getElementById('ftnav-hots');
+var o1=D.getElementById('ftnav-hot1');if(o1&&o1.parentNode)o1.parentNode.remove();
+if(old&&old.dataset.sig!==sig){old.remove();old=null;}
+if(!old){var w=D.createElement('span');w.id='ftnav-hots';w.dataset.sig=sig;w.style.cssText='display:flex;align-items:center;gap:6px;margin-left:6px';
+Object.keys(PCK).forEach(function(k){var s=D.createElement('span');s.style.cssText='display:flex;align-items:center;gap:3px';
+s.innerHTML='<b>'+k+' =</b><input data-hk="'+k+'" placeholder="'+PCK[k].label+'" title="Type a '+PCK[k].label+' here; then the '+k+' key puts it in the clip on screen" style="width:130px;padding:5px 6px;border-radius:6px;border:0">';w.appendChild(s);});
+var nx=D.getElementById('ftnav-next');if(nx)nx.before(w);else D.getElementById('ftnav').appendChild(w);}
+Object.keys(PCK).forEach(function(k){var h=D.querySelector('#ftnav-hots input[data-hk="'+k+'"]');if(!h)return;var sk='ftHot_'+PCK[k].field;
+if(h.value===''){var v='';try{v=P.localStorage.getItem(sk)||'';}catch(_e){v=(P.__ftHotVals||{})[sk]||'';}h.value=v;}
+h.oninput=function(){P.__ftHotVals=P.__ftHotVals||{};P.__ftHotVals[sk]=h.value;try{P.localStorage.setItem(sk,h.value);}catch(_e){}};});})();
 P.__ftHotPCK=PCK;
-P.__ftHot=function(){var h=D.getElementById('ftnav-hot1'),v=h?h.value.trim():'';var sp=D.getElementById('ftnav-spd');
+P.__ftHot=function(k){var c=(P.__ftHotPCK||{})[k];if(!c)return;var h=D.querySelector('#ftnav-hots input[data-hk="'+k+'"]'),v=h?h.value.trim():'';var sp=D.getElementById('ftnav-spd');
 function say(t){if(sp){sp.textContent=t;P.setTimeout(function(){if(sp.textContent===t)sp.textContent='';},1800);}}
-if(!v){say('type a play call in 1 = first');if(h)h.focus();return;}
-var k=(P.__ftHotPCK||[])[P.__ftCur];var box=k?D.querySelector('.st-key-'+k+' input'):null;
-if(!box){say('no play call box on this clip');return;}
+if(!v){say('type a '+c.label+' in '+k+' = first');if(h)h.focus();return;}
+var bk=c.keys[P.__ftCur];var box=bk?D.querySelector('.st-key-'+bk+' input'):null;
+if(!box){say('no '+c.label+' box on this clip');return;}
 var setv=Object.getOwnPropertyDescriptor(P.HTMLInputElement.prototype,'value').set;setv.call(box,v);
-box.dispatchEvent(new P.Event('input',{bubbles:true}));box.dispatchEvent(new P.Event('change',{bubbles:true}));say('play call: '+v);};
+box.dispatchEvent(new P.Event('input',{bubbles:true}));box.dispatchEvent(new P.Event('change',{bubbles:true}));say(c.label+': '+v);};
 if(!D.getElementById('ftnav-spd')){var _sp=D.createElement('span');_sp.id='ftnav-spd';_sp.style.fontWeight='700';var _lb=D.getElementById('ftnav-lab');if(_lb)_lb.after(_sp);}
 /* CONFIRMED BUG (fixed; "switch to the Elmhurst vs Ripon game and you'll see that it doesn't work"): the button clicks, the
    Enter / space listener and the show-hide timer belonged to the FIRST script's little frame; switching games removes that
@@ -9466,8 +9497,8 @@ if(t&&t.getAttribute('aria-selected')!=='true')return false;if(p.hidden)return f
 if(P.__ftKeyFn){try{D.removeEventListener('keydown',P.__ftKeyFn,true);}catch(_e){}}P.__ftKeyFn=function(e){if(!P.__ftOnScreen||!P.__ftOnScreen())return;
 var a=D.activeElement,tg=a?a.tagName:'';if(a&&a.getAttribute('aria-expanded')==='true')return;
 var typing=(tg==='INPUT'&&a.getAttribute('role')!=='combobox')||tg==='TEXTAREA'||(a&&a.isContentEditable);
-if(a&&a.id==='ftnav-hot1'){if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();e.stopPropagation();a.blur();}return;}
-if(e.key==='1'&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();e.stopPropagation();if(!e.repeat)P.__ftHot();return;}
+if(a&&a.dataset&&a.dataset.hk){if(e.key==='Enter'||e.key==='Escape'){e.preventDefault();e.stopPropagation();a.blur();}return;}
+if((P.__ftHotPCK||{})[e.key]&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();e.stopPropagation();if(!e.repeat)P.__ftHot(e.key);return;}
 if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();e.stopPropagation();if(typing){a.blur();setTimeout(function(){P.__ftNext();},250);}else{P.__ftNext();}}
 else if((e.key===' '||e.code==='Space')&&!typing){var bx=boxes(),b=bx[P.__ftCur];var v=b?b.querySelector('video'):null;if(!v)return;e.preventDefault();if(P.__ftMode==='rw'){P.__ftStopSpeed();return;}if(v.paused){v.play();}else{v.pause();}}
 else if((e.code==='KeyM'||e.code==='KeyN')&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){var bx2=boxes(),b2=bx2[P.__ftCur];var v2=b2?b2.querySelector('video'):null;if(!v2)return;e.preventDefault();e.stopPropagation();if(e.repeat)return;P.__ftSpeed(v2,e.code==='KeyM'?'ff':'rw');}};D.addEventListener('keydown',P.__ftKeyFn,true);

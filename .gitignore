@@ -24,3 +24,6 @@ parser/inputs/_browser_profile/
 parser/inputs/_synergy_code.txt
 parser/inputs/_synergy_code.txt.used
 parser/inputs/_synergy_lockout.txt
+
+# (12/22) the parser's captured-clip list passed GitHub's 100 MB limit; the app never reads it, it stays on disk only
+parser/inputs/uww_clip_frames.csv
