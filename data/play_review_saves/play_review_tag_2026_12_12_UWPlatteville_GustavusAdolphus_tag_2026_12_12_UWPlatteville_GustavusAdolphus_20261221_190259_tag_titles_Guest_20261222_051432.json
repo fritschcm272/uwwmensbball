@@ -1,0 +1,31 @@
+{
+ "game": "2026-12-12|UWPlatteville@GustavusAdolphus",
+ "run": "20261221_190259_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T05:14:32+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [],
+ "skipped": [
+  "2026-12-12|5|0 Logan Luxem > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-12-12|12|24 Ben Forbes > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-12-12|19|0 Logan Luxem > Offensive Rebound > Long > Run Offense",
+  "2026-12-12|32|0 Logan Luxem > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-12-12|33|24 Ben Forbes > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-12|38|12 Broker Buschor > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts Foul > 0 Pts",
+  "2026-12-12|45|12 Broker Buschor > Offensive Rebound > Short > Run Offense",
+  "2026-12-12|69|32 Thomas Moffett > Offensive Rebound > Long > Run Offense",
+  "2026-12-12|94|12 Broker Buschor > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-12|97|12 Broker Buschor > Transition > Left Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-12-12|106|0 Logan Luxem > Transition > Ballhandler > Foul",
+  "2026-12-12|118|12 Broker Buschor > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-12-12|128|12 Broker Buschor > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-12-12|155|1 Kaden MacKenzie > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-12|164|11 Conley Schauf > Offensive Rebound > Long > Foul",
+  "2026-12-12|193|1 Kaden MacKenzie > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-12|216|12 Broker Buschor > Transition > Right Wing > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-12-12|233|12 Broker Buschor > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-12-12|239|12 Broker Buschor > Offensive Rebound > Short > Scoring Attempt > Short to < 17' > Make 2 Pts"
+ ],
+ "team_view": "Wisconsin-(Platteville) Pioneers"
+}
