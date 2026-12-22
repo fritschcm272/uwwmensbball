@@ -1,0 +1,17 @@
+{
+ "game": "2026-11-24|UWPlatteville@AugustanaIL",
+ "run": "20261221_190259_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T05:12:52+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [],
+ "skipped": [
+  "2026-11-24|86|24 Ben Forbes > Offensive Rebound > Short > Scoring Attempt > At Basket > Foul",
+  "2026-11-24|91|12 Broker Buschor > Offensive Rebound > Long > Run Offense",
+  "2026-11-24|106|22 Max Lucey > Transition > Left Wing > Turnover",
+  "2026-11-24|115|1 Kaden MacKenzie > Transition > Ballhandler > Turnover",
+  "2026-11-24|125|5 Lucas Rameker > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+ ],
+ "team_view": "Wisconsin-(Platteville) Pioneers"
+}
