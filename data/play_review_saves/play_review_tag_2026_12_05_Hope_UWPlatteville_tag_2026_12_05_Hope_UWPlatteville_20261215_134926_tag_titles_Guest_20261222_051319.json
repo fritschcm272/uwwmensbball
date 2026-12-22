@@ -1,0 +1,17 @@
+{
+ "game": "2026-12-05|Hope@UWPlatteville",
+ "run": "20261215_134926_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T05:13:19+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [],
+ "skipped": [
+  "2026-12-05|86|24 Ben Forbes > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-12-05|95|1 Kaden MacKenzie > Transition > Right Wing > To Basket > Make 2 Pts",
+  "2026-12-05|101|1 Kaden MacKenzie > Transition > Ballhandler > To Basket > Foul",
+  "2026-12-05|118|24 Ben Forbes > Transition > First Middle > To Basket > Make 2 Pts",
+  "2026-12-05|138|5 Lucas Rameker > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+ ],
+ "team_view": "Wisconsin-(Platteville) Pioneers"
+}

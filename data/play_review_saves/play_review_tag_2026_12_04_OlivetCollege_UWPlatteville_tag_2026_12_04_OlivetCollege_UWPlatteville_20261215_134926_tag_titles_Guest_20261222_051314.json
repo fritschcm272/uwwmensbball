@@ -1,0 +1,26 @@
+{
+ "game": "2026-12-04|OlivetCollege@UWPlatteville",
+ "run": "20261215_134926_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T05:13:14+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [],
+ "skipped": [
+  "2026-12-04|7|24 Ben Forbes > Offensive Rebound > Short > Run Offense",
+  "2026-12-04|15|5 Lucas Rameker > Offensive Rebound > Long > Run Offense",
+  "2026-12-04|47|25 Max Leifker > Transition > First Middle > To Basket > Miss 2 Pts",
+  "2026-12-04|51|42 Brady Ward > Offensive Rebound > Short > Run Offense",
+  "2026-12-04|84|40 James Seagreaves > Offensive Rebound > Long > Run Offense",
+  "2026-12-04|110|1 Kaden MacKenzie > Offensive Rebound > Short > Run Offense",
+  "2026-12-04|139|24 Ben Forbes > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-12-04|158|24 Ben Forbes > Transition > Trailer > To Basket > Foul",
+  "2026-12-04|170|22 Max Lucey > Offensive Rebound > Short > Scoring Attempt > At Basket > Make 2 Pts",
+  "2026-12-04|172|0 Logan Luxem > Transition > Left Wing > To Basket > Make 2 Pts",
+  "2026-12-04|182|5 Lucas Rameker > Offensive Rebound > Short > Run Offense",
+  "2026-12-04|196|32 Thomas Moffett > Transition > Left Wing > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-12-04|200|0 Logan Luxem > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-12-04|202|32 Thomas Moffett > Transition > Left Wing > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+ ],
+ "team_view": "Wisconsin-(Platteville) Pioneers"
+}

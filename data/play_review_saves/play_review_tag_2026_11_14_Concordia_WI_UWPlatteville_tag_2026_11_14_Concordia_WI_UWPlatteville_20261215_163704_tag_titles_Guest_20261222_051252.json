@@ -1,0 +1,27 @@
+{
+ "game": "2026-11-14|Concordia(WI)@UWPlatteville",
+ "run": "20261215_163704_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T05:12:52+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [],
+ "skipped": [
+  "2026-11-14|6|24 Ben Forbes > Offensive Rebound > Short > Run Offense",
+  "2026-11-14|10|22 Max Lucey > Offensive Rebound > Short > Run Offense",
+  "2026-11-14|37|42 Brady Ward > Offensive Rebound > Short > Scoring Attempt > At Basket > Miss 2 Pts",
+  "2026-11-14|38|42 Brady Ward > Offensive Rebound > Short > Run Offense",
+  "2026-11-14|63|20 Sawyer Schipper > Offensive Rebound > Short > Run Offense",
+  "2026-11-14|66|22 Max Lucey > Transition > Trailer > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+  "2026-11-14|75|2 Cooper Grimm > Offensive Rebound > Short > Turnover",
+  "2026-11-14|82|25 Max Leifker > Offensive Rebound > Long > Run Offense",
+  "2026-11-14|99|1 Kaden MacKenzie > Transition > Ballhandler > To Basket > Miss 2 Pts",
+  "2026-11-14|110|1 Kaden MacKenzie > Offensive Rebound > Long > Run Offense",
+  "2026-11-14|144|0 Logan Luxem > Transition > Ballhandler > To Basket > Foul",
+  "2026-11-14|156|1 Kaden MacKenzie > Transition > Ballhandler > To Basket > Make 2 Pts",
+  "2026-11-14|183|2 Cooper Grimm > Transition > Right Wing > To Basket > Miss 2 Pts",
+  "2026-11-14|194|5 Lucas Rameker > Offensive Rebound > Long > Run Offense",
+  "2026-11-14|207|21 Xavier Porter > Transition > Ballhandler > To Basket > Miss 2 Pts"
+ ],
+ "team_view": "Wisconsin-(Platteville) Pioneers"
+}
