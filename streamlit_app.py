@@ -8508,7 +8508,8 @@ FT_PAGE_SIZE = 20          # Film Tagging: plays per page (requested: "only 20 p
 # save wins, by time) and the accuracy report work exactly as before -- they just see one "coach". The other sections
 # (player checks, starters, coverage plans, court calibration) still ask for a name.
 FT_GUEST_COACH = "Guest"
-FT_HOTKEYS = {"1": ("formation", "formation"), "2": ("play_call", "play call")}   # Film Tagging hot keys: key -> (field, label)
+# Film Tagging hot keys: key -> (field, label). (12/22, requested: "Also add a "3" key for ball screen coverage")
+FT_HOTKEYS = {"1": ("formation", "formation"), "2": ("play_call", "play call"), "3": ("ball_screen_coverage", "ball screen coverage")}
 FT_SAVE_EVERY = 20         # Film Tagging: one clip at a time, saved every 20 clips (CONFIRMED CHANGE (requested: "Make it only save every 20 clips instead of every 10"); was 10)
 
 

@@ -6446,3 +6446,6 @@ GitHub Desktop refused the commit: uww_clip_frames.csv reached 105 MB (GitHub's 
 commit). The app never reads it -- only the parser, from disk. Added to .gitignore and `git rm --cached` (index only; the
 file stays on disk and the parser is unaffected). The next commit records it as deleted from the repo; history keeps the old
 copies. Do not re-add it. If another parser/inputs file nears 100 MB, treat it the same way.
+- (12/22, requested: "Also add a "3" key for ball screen coverage") FT_HOTKEYS gained "3" -> ball_screen_coverage. It fills
+  the play-level "Ball screen coverage" or-type box; a typed answer there counts (the list path in _pr_payload), but a
+  coverage in the clip's Actions table still wins, as before.
