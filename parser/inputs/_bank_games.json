@@ -503,7 +503,10 @@
     "Kaleb Wilgenbusch",
     "Will Wehr"
    ]
-  }
+  },
+  "date": "2026-12-19",
+  "label": "Coe College Kohawks vs Milwaukee School of Engineering",
+  "for": "Coe College Kohawks"
  },
  "6ac006fcc868879c1f694ef4": {
   "date": "2026-12-16",
@@ -568,11 +571,19 @@
     "Jaxon Strinmoen",
     "Chris Willis"
    ]
-  }
+  },
+  "date": "2026-11-30",
+  "label": "St. Olaf Oles vs Wisconsin-(Eau Claire) Blugold",
+  "for": ""
  },
  "6abc2c44a32af70fb7db17bb": {
   "date": "2026-12-09",
   "label": "Wisconsin-(Eau Claire) Blugold vs Carleton College Knights",
+  "for": ""
+ },
+ "6ac6e850553aba94a169ce07": {
+  "date": "2026-11-21",
+  "label": "Wisconsin-(Eau Claire) Blugold vs North Park Vikings",
   "for": ""
  }
 }

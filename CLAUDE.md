@@ -6449,3 +6449,22 @@ copies. Do not re-add it. If another parser/inputs file nears 100 MB, treat it t
 - (12/22, requested: "Also add a "3" key for ball screen coverage") FT_HOTKEYS gained "3" -> ball_screen_coverage. It fills
   the play-level "Ball screen coverage" or-type box; a typed answer there counts (the list path in _pr_payload), but a
   coverage in the clip's Actions table still wins, as before.
+
+
+## 2026-12-22 -- Film Tagging dropdowns cut to fixed lists (Situation, Formation)
+
+Corey marked every dropdown option Keep / Change / Remove in the Sheet "Film Tagging dropdown lists"
+(https://claude.ai/artifact/Dji9K9Y7uRZcPzQq2HhMLw; source CSV in parser/Claude outputs/film_tagging_dropdowns_20261222.csv,
+built from the `vocab` of every data/play_tag batch). Done so far: Situation and Formation.
+- `FT_FIELD_OPTIONS` (streamlit_app.py, beside FT_FIELD_DEFAULTS): a field listed there offers only those choices, in that
+  order; `_ft_apply_defaults` swaps them into every Film Tagging batch's vocab. Situation: Half court, ATO, BLOB, SLOB,
+  Opener, Opener (2), None. Formation: 5 Out, 4-1, 3-2, Horns, BOX, Diamond, I FORM, Spread, Knicks, 77, ISO.
+- Dropdown only: saved tags are untouched, an old answer outside the list still shows on its own clip, the "or type" box takes
+  anything, the parser is unchanged. Transition / Offensive rebound left the Situation list on purpose (marked Remove); the
+  Situation FILTER still finds them from Synergy's play type.
+- Still to do when Corey marks them: Play call, Play call subcategory, Defense (+ press), Ball screen coverage -- and, if he
+  wants, merging old spellings in the saved tags (that would be a parser rename map, e.g. PLAY_CALL_RENAMES).
+- (12/22, requested: "I reordered the defense dropdowns and would like it that way in the app") `FT_FIELD_ORDER["defense"]`:
+  the order from the Sheet (Man-to-Man, Token Press, 1-3-1 ... ZONE, then the press answers), nothing removed. Applied in
+  `_ft_field_widgets` after the defense and press lists are merged; each answer is still saved to its own field (defense or
+  press). Man-to-Man is also the default, so it shows first either way.

@@ -21,8 +21,10 @@ UWW,Coe Kohawks,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#34 Jackson Flo
 UWW,Coe Kohawks,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Pop,2,1,0.0,50.0
 UWW,Coe Kohawks,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Roll,1,1,0.0,25.0
 UWW,Coe Kohawks,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Slip,1,1,2.0,25.0
-Banked,Coe Kohawks,St. Norbert Green Knights,St. Norbert Green Knights,Offense,Screener,Cam Lathos,Ball Screen,Pop,1,1,3.0,100.0
-Banked,Coe Kohawks,St. Norbert Green Knights,St. Norbert Green Knights,Offense,Screener,Cole Uhlenbrauck,Ball Screen,Pop,1,1,0.0,100.0
+Banked,Coe Kohawks,St. Norbert Green Knights,St. Norbert Green Knights,Offense,Screener,Cam Lathos,Ball Screen,Pop,2,2,2.5,100.0
+Banked,Coe Kohawks,St. Norbert Green Knights,St. Norbert Green Knights,Offense,Screener,Cole Uhlenbrauck,Ball Screen,Pop,2,2,1.5,100.0
+Banked,Coe Kohawks,St. Norbert Green Knights,St. Norbert Green Knights,Offense,Screener,Mason Freiburger,Ball Screen,Roll,1,1,2.0,100.0
+Banked,Coe Kohawks,St. Norbert Green Knights,St. Norbert Green Knights,Offense,Screener,Will Stuckey,Ball Screen,Pop,1,1,2.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#1 JR Lukenbill,Ball Screen,Slip,1,1,0.0,100.0
@@ -32,11 +34,21 @@ UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,B
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,20.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,20.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0
+UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Ball Screen,Pop,1,1,0.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#5 Isaiah Robinson,Down Screen,Pop,1,1,0.0,100.0
 Banked,Coe Kohawks,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Andrew Rocksvold,Ball Screen,Roll,1,1,1.4,50.0
 Banked,Coe Kohawks,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Andrew Rocksvold,Ball Screen,Slip,1,1,0.0,50.0
 Banked,Coe Kohawks,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Roll,2,1,1.5,40.0
 Banked,Coe Kohawks,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Slip,2,1,2.0,40.0
 Banked,Coe Kohawks,Wisconsin Lutheran Warriors,Wisconsin Lutheran Warriors,Offense,Screener,Bryce Appel,Ball Screen,Pop,1,1,3.0,20.0
+Banked,Coe Kohawks,Wisconsin-(Oshkosh) Titans,Wisconsin-(Oshkosh) Titans,Offense,Screener,#20 Austin Ambrose,Ball Screen,Roll,1,1,0.0,100.0
+Banked,Coe Kohawks,Wisconsin-(Oshkosh) Titans,Wisconsin-(Oshkosh) Titans,Offense,Screener,Tristan Johanknecht,Ball Screen,Roll,1,1,2.0,100.0
 Banked,Coe Kohawks,Wisconsin-(Platteville) Pioneers,Wisconsin-(Platteville) Pioneers,Offense,Screener,Ben Forbes,Ball Screen,Roll,1,1,0.0,100.0
 Banked,Coe Kohawks,Wisconsin-(Platteville) Pioneers,Wisconsin-(Platteville) Pioneers,Offense,Screener,James Seagreaves,Ball Screen,Roll,1,1,2.0,100.0
+Banked,Coe Kohawks,Wisconsin-(Platteville) Pioneers,Wisconsin-(Platteville) Pioneers,Offense,Screener,Kaden MacKenzie,Ball Screen,Pop,1,1,0.0,100.0
+Banked,Coe Kohawks,Wisconsin-(River Falls) Falcons,Wisconsin-(River Falls) Falcons,Offense,Screener,Daniel Cleary,Ball Screen,Pop,1,1,0.0,50.0
+Banked,Coe Kohawks,Wisconsin-(River Falls) Falcons,Wisconsin-(River Falls) Falcons,Offense,Screener,Daniel Cleary,Ball Screen,Slip,1,1,0.0,50.0
+Banked,Coe Kohawks,Wisconsin-(River Falls) Falcons,Wisconsin-(River Falls) Falcons,Offense,Screener,Drew Tengblad,Ball Screen,Pop,1,1,3.0,100.0
+Banked,Coe Kohawks,Wisconsin-(River Falls) Falcons,Wisconsin-(River Falls) Falcons,Offense,Screener,Jacob Hoefs,Ball Screen,Slip,1,1,0.0,100.0
+Banked,Coe Kohawks,Wisconsin-(River Falls) Falcons,Wisconsin-(River Falls) Falcons,Offense,Screener,Micah Thompson,Ball Screen,Roll,1,1,2.0,100.0
+Banked,Coe Kohawks,Wisconsin-(River Falls) Falcons,Wisconsin-(River Falls) Falcons,Offense,Screener,Reid Tengblad,Ball Screen,Roll,1,1,0.0,100.0

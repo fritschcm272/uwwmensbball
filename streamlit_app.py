@@ -8150,6 +8150,10 @@ def _ft_field_widgets(d, pi, store, kp, ui=st):
             _sp = _sv.get((pi, pfi))
             if _sp and not _no_press(_sp):
                 saved = _sp
+        _ord = (globals().get("FT_FIELD_ORDER") or {}).get(f.get("field"))
+        if _ord:                                       # (12/22) the coaches' own order (FT_FIELD_ORDER); the rest after
+            _pos = {_pr_norm(v): i for i, v in enumerate(_ord)}
+            vocab_f = sorted(vocab_f, key=lambda v: _pos.get(_pr_norm(v), len(_pos)))
         kind_of = (lambda v: "press" if (merged and v and _pr_norm(v) in _press_set) else "def")
         known = [v for v in vocab_f if v != auto]
         # requested: on a Tag batch (clips nobody has tagged) the automatic answer is marked "!" -- it's the model's guess,
@@ -17989,9 +17993,31 @@ def _pr_fill_labels(d):
 # it a default too: {field: value}.
 FT_FIELD_DEFAULTS = {"defense": "Man-to-Man"}
 
+# CONFIRMED CHANGE (requested 12/22: Corey marked the Film Tagging dropdown lists Keep / Remove in the "Film Tagging dropdown
+# lists" Sheet -- "I have updated that list for situations and formations"). A field listed here offers ONLY these choices in
+# Film Tagging's dropdown, in this order, instead of every answer ever used. Nothing saved is changed: an old answer outside
+# the list still shows on its own clip, the "or type" box still takes anything, and the parser reads tags as before.
+# Fields not listed keep the full list. Add a field when its list is decided.
+FT_FIELD_OPTIONS = {
+    "situation": ["Half court", "ATO", "BLOB", "SLOB", "Opener", "Opener (2)", "None"],
+    "formation": ["5 Out", "4-1", "3-2", "Horns", "BOX", "Diamond", "I FORM", "Spread", "Knicks", "77", "ISO"],
+}
+# (requested 12/22: "I reordered the defense dropdowns and would like it that way in the app") the ORDER of a dropdown, with
+# nothing removed. Defense is one list in the app (the defense answers and the press answers together), so its order names
+# both; each answer is still saved to its own field (defense or press) as before. Anything not named goes after, as it was.
+FT_FIELD_ORDER = {
+    "defense": ["Man-to-Man", "Token Press", "1-3-1", "2-2-1 into 2-3", "2-2-1 Press Into 2-3", "2-2-1 Press Into Man",
+                "2-3 Zone", "Diamond into 2-3", "Diamond-Man", "Matchup Zone", "Press into 2-3", "PRESS(m2m)", "ZONE",
+                "1-2 Press", "1-2-1-1 Press", "1-2-2 Press", "2-2-1", "2-2-1 Press", "5OUT", "Diamond Press",
+                "Full-court M2M Press", "None", "PINCH", "Press", "Run & Jump"],
+}
+
 
 def _ft_apply_defaults(d):
-    """Fill FT_FIELD_DEFAULTS into a Film Tagging batch's empty fields (spelled as the batch's own list spells it)."""
+    """Fill FT_FIELD_DEFAULTS into a Film Tagging batch's empty fields (spelled as the batch's own list spells it), and
+    replace the dropdown list of every FT_FIELD_OPTIONS field with its fixed list."""
+    for fld, opts in (globals().get("FT_FIELD_OPTIONS") or {}).items():
+        d.setdefault("vocab", {})[fld] = list(opts)
     for fld, val in (globals().get("FT_FIELD_DEFAULTS") or {}).items():
         _voc = (d.get("vocab") or {}).get(fld) or []
         val = next((v for v in _voc if _pr_norm(v) == _pr_norm(val)), val)
