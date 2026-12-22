@@ -1,0 +1,24 @@
+{
+ "game": "2026-12-04|OlivetCollege@UWPlatteville",
+ "run": "20261215_134926_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T04:56:19+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [
+  {
+   "clip_key": "2026-12-04|6|5 Lucas Rameker > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip_number": 6,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "2-3 Zone",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": true
+  }
+ ],
+ "team_view": "Wisconsin-(Platteville) Pioneers"
+}
