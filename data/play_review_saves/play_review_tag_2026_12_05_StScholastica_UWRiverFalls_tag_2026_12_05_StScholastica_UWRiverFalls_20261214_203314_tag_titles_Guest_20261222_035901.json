@@ -1,0 +1,79 @@
+{
+ "game": "2026-12-05|StScholastica@UWRiverFalls",
+ "run": "20261214_203314_tag",
+ "coach": "Guest",
+ "saved": "2026-12-22T03:59:01+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [
+  {
+   "clip_key": "2026-12-05|198|14 Reggie Postel > No Play Type > Foul",
+   "clip_number": 198,
+   "field": "situation",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "SLOB",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": false
+  },
+  {
+   "clip_key": "2026-12-05|198|14 Reggie Postel > No Play Type > Foul",
+   "clip_number": 198,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "right",
+   "correct": null,
+   "prefilled": true,
+   "accepted_default": true,
+   "default": true
+  },
+  {
+   "clip_key": "2026-12-05|202|30 Drew Tengblad > Non Possession > Out of Bound Timeout",
+   "clip_number": 202,
+   "field": "press",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "1-2-2 Press",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": false
+  },
+  {
+   "clip_key": "2026-12-05|203|3 Owen Havlik > No Play Type > Foul",
+   "clip_number": 203,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Diamond-Man",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": true
+  },
+  {
+   "clip_key": "2026-12-05|213|14 Reggie Postel > No Play Type > Foul",
+   "clip_number": 213,
+   "field": "press",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Full-court M2M Press",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": false
+  }
+ ],
+ "skipped": [
+  "2026-12-05|218|10 Arhan Bayramlar > Non Possession > No Violation"
+ ],
+ "team_view": "Wisconsin-(River Falls) Falcons"
+}
