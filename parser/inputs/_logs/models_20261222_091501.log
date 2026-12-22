@@ -2891,3 +2891,695 @@ Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]
     frames turned into numbers (image model): 1,440 / 7,300 (19%) -- 11.6 min so far, ~47.0 min left
   [gap] 20 s since the line above
     frames turned into numbers (image model): 1,488 / 7,300 (20%) -- 11.9 min so far, ~46.5 min left
+  [gap] 26 s since the line above
+    frames turned into numbers (image model): 1,536 / 7,300 (21%) -- 12.3 min so far, ~46.3 min left
+  [gap] 24 s since the line above
+    frames turned into numbers (image model): 1,584 / 7,300 (21%) -- 12.7 min so far, ~45.9 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 1,632 / 7,300 (22%) -- 13.1 min so far, ~45.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,680 / 7,300 (23%) -- 13.4 min so far, ~45.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,728 / 7,300 (23%) -- 13.8 min so far, ~44.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,776 / 7,300 (24%) -- 14.1 min so far, ~44.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,824 / 7,300 (24%) -- 14.5 min so far, ~43.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 1,872 / 7,300 (25%) -- 14.8 min so far, ~43.1 min left
+  [gap] 27 s since the line above
+    frames turned into numbers (image model): 1,936 / 7,300 (26%) -- 15.3 min so far, ~42.4 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 1,984 / 7,300 (27%) -- 15.7 min so far, ~42.0 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 2,032 / 7,300 (27%) -- 16.0 min so far, ~41.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,080 / 7,300 (28%) -- 16.4 min so far, ~41.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,128 / 7,300 (29%) -- 16.7 min so far, ~40.6 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 2,176 / 7,300 (29%) -- 17.1 min so far, ~40.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,224 / 7,300 (30%) -- 17.4 min so far, ~39.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,272 / 7,300 (31%) -- 17.8 min so far, ~39.4 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 2,320 / 7,300 (31%) -- 18.1 min so far, ~38.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,368 / 7,300 (32%) -- 18.5 min so far, ~38.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,416 / 7,300 (33%) -- 18.8 min so far, ~38.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,464 / 7,300 (33%) -- 19.2 min so far, ~37.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,512 / 7,300 (34%) -- 19.5 min so far, ~37.2 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 2,560 / 7,300 (35%) -- 19.9 min so far, ~36.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,608 / 7,300 (35%) -- 20.2 min so far, ~36.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,656 / 7,300 (36%) -- 20.6 min so far, ~36.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,704 / 7,300 (37%) -- 20.9 min so far, ~35.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,752 / 7,300 (37%) -- 21.3 min so far, ~35.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,800 / 7,300 (38%) -- 21.6 min so far, ~34.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,848 / 7,300 (39%) -- 22.0 min so far, ~34.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,896 / 7,300 (39%) -- 22.3 min so far, ~34.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,944 / 7,300 (40%) -- 22.7 min so far, ~33.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 2,992 / 7,300 (40%) -- 23.1 min so far, ~33.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,040 / 7,300 (41%) -- 23.4 min so far, ~32.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,088 / 7,300 (42%) -- 23.8 min so far, ~32.4 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 3,136 / 7,300 (42%) -- 24.1 min so far, ~32.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,184 / 7,300 (43%) -- 24.5 min so far, ~31.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,232 / 7,300 (44%) -- 24.8 min so far, ~31.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,280 / 7,300 (44%) -- 25.2 min so far, ~30.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,328 / 7,300 (45%) -- 25.5 min so far, ~30.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,376 / 7,300 (46%) -- 25.9 min so far, ~30.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,424 / 7,300 (46%) -- 26.2 min so far, ~29.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,472 / 7,300 (47%) -- 26.6 min so far, ~29.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,520 / 7,300 (48%) -- 26.9 min so far, ~28.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,568 / 7,300 (48%) -- 27.2 min so far, ~28.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,616 / 7,300 (49%) -- 27.6 min so far, ~28.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,664 / 7,300 (50%) -- 27.9 min so far, ~27.7 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 3,712 / 7,300 (50%) -- 28.3 min so far, ~27.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,760 / 7,300 (51%) -- 28.6 min so far, ~27.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,808 / 7,300 (52%) -- 29.0 min so far, ~26.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,856 / 7,300 (52%) -- 29.3 min so far, ~26.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,904 / 7,300 (53%) -- 29.7 min so far, ~25.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 3,952 / 7,300 (54%) -- 30.0 min so far, ~25.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,000 / 7,300 (54%) -- 30.4 min so far, ~25.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,048 / 7,300 (55%) -- 30.7 min so far, ~24.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,096 / 7,300 (56%) -- 31.1 min so far, ~24.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,144 / 7,300 (56%) -- 31.4 min so far, ~23.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,192 / 7,300 (57%) -- 31.8 min so far, ~23.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,240 / 7,300 (58%) -- 32.1 min so far, ~23.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,288 / 7,300 (58%) -- 32.5 min so far, ~22.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,336 / 7,300 (59%) -- 32.8 min so far, ~22.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,384 / 7,300 (60%) -- 33.2 min so far, ~22.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,432 / 7,300 (60%) -- 33.5 min so far, ~21.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,480 / 7,300 (61%) -- 33.9 min so far, ~21.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,528 / 7,300 (62%) -- 34.2 min so far, ~21.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,576 / 7,300 (62%) -- 34.6 min so far, ~20.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,624 / 7,300 (63%) -- 34.9 min so far, ~20.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,672 / 7,300 (64%) -- 35.3 min so far, ~19.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,720 / 7,300 (64%) -- 35.6 min so far, ~19.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,768 / 7,300 (65%) -- 36.0 min so far, ~19.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,816 / 7,300 (65%) -- 36.3 min so far, ~18.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,864 / 7,300 (66%) -- 36.7 min so far, ~18.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,912 / 7,300 (67%) -- 37.0 min so far, ~18.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 4,960 / 7,300 (67%) -- 37.4 min so far, ~17.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,008 / 7,300 (68%) -- 37.7 min so far, ~17.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,056 / 7,300 (69%) -- 38.1 min so far, ~16.9 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 5,104 / 7,300 (69%) -- 38.4 min so far, ~16.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,152 / 7,300 (70%) -- 38.8 min so far, ~16.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,200 / 7,300 (71%) -- 39.1 min so far, ~15.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,248 / 7,300 (71%) -- 39.5 min so far, ~15.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,296 / 7,300 (72%) -- 39.8 min so far, ~15.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,344 / 7,300 (73%) -- 40.2 min so far, ~14.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,392 / 7,300 (73%) -- 40.5 min so far, ~14.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,440 / 7,300 (74%) -- 40.9 min so far, ~14.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,488 / 7,300 (75%) -- 41.2 min so far, ~13.6 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 5,536 / 7,300 (75%) -- 41.6 min so far, ~13.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,584 / 7,300 (76%) -- 41.9 min so far, ~12.9 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 5,632 / 7,300 (77%) -- 42.3 min so far, ~12.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,680 / 7,300 (77%) -- 42.7 min so far, ~12.2 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 5,728 / 7,300 (78%) -- 43.0 min so far, ~11.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,776 / 7,300 (79%) -- 43.4 min so far, ~11.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,824 / 7,300 (79%) -- 43.7 min so far, ~11.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,872 / 7,300 (80%) -- 44.1 min so far, ~10.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,920 / 7,300 (81%) -- 44.4 min so far, ~10.4 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 5,968 / 7,300 (81%) -- 44.8 min so far, ~10.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,016 / 7,300 (82%) -- 45.1 min so far, ~9.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,064 / 7,300 (83%) -- 45.5 min so far, ~9.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,112 / 7,300 (83%) -- 45.8 min so far, ~8.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,160 / 7,300 (84%) -- 46.2 min so far, ~8.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,208 / 7,300 (85%) -- 46.5 min so far, ~8.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,256 / 7,300 (85%) -- 46.9 min so far, ~7.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,304 / 7,300 (86%) -- 47.2 min so far, ~7.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,352 / 7,300 (87%) -- 47.6 min so far, ~7.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,400 / 7,300 (87%) -- 47.9 min so far, ~6.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,448 / 7,300 (88%) -- 48.3 min so far, ~6.4 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 6,496 / 7,300 (88%) -- 48.6 min so far, ~6.0 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 6,544 / 7,300 (89%) -- 49.0 min so far, ~5.7 min left
+  [gap] 24 s since the line above
+    frames turned into numbers (image model): 6,592 / 7,300 (90%) -- 49.4 min so far, ~5.3 min left
+  [gap] 24 s since the line above
+    frames turned into numbers (image model): 6,640 / 7,300 (90%) -- 49.8 min so far, ~4.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,688 / 7,300 (91%) -- 50.1 min so far, ~4.6 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,736 / 7,300 (92%) -- 50.5 min so far, ~4.2 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,784 / 7,300 (92%) -- 50.8 min so far, ~3.9 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,832 / 7,300 (93%) -- 51.2 min so far, ~3.5 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,880 / 7,300 (94%) -- 51.5 min so far, ~3.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,928 / 7,300 (94%) -- 51.9 min so far, ~2.8 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 6,976 / 7,300 (95%) -- 52.2 min so far, ~2.4 min left
+  [gap] 22 s since the line above
+    frames turned into numbers (image model): 7,024 / 7,300 (96%) -- 52.6 min so far, ~2.1 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 7,072 / 7,300 (96%) -- 53.0 min so far, ~1.7 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 7,120 / 7,300 (97%) -- 53.3 min so far, ~1.3 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 7,168 / 7,300 (98%) -- 53.7 min so far, ~1.0 min left
+  [gap] 21 s since the line above
+    frames turned into numbers (image model): 7,216 / 7,300 (98%) -- 54.0 min so far, ~0.6 min left
+  [gap] 20 s since the line above
+    frames turned into numbers (image model): 7,264 / 7,300 (99%) -- 54.3 min so far, ~0.3 min left
+  [gap] 15 s since the line above
+    frames turned into numbers (image model): 7,300 / 7,300 (100%) -- 54.6 min so far
+  [gap] 47 s since the line above
+  Frames: 12219 clip(s) captured (uww_clip_frames.csv) -> 12219 matched to a clip in uww_plays.csv -> 12219 with all 5 frames -> 10663 found on disk -> 10663 turned into numbers
+    frames NOT on disk (these clips are still used from their Titles, just without pictures; re-export the game from Synergy to bring them back): 2025-11-07 Carroll(WI)@Wash(StLouis) 221 clip(s); 2025-11-07 UWWhitewater@Ripon 10 clip(s); 2025-11-07 WWW@RIP 63 clip(s); 2025-11-12 Beloit@Carroll(WI) 178 clip(s); 2026-02-20 Aurora@MSOE 165 clip(s); 2026-02-21 Beloit@Ripon 175 clip(s); 2026-02-21 Millikin@WheatonIL 179 clip(s); 2026-02-23 Lakeland(WI)@MSOE 179 clip(s); 2026-02-24 Carroll(WI)@Elmhurst 160 clip(s); 2026-02-24 WheatonIL@NorthPark 58 clip(s); 2026-03-06 Loras@UWWhitewater 1 clip(s); 2026-03-07 UWWhitewater@Wash(StLouis) 167 clip(s)
+Tag model: 5550 coach-tagged clip(s) across 53 game(s) (2066 from other teams' games); frames for 10663 clip(s).
+  [tag model 56.7 min] positions: where the players are in each clip's frames...
+  [gap] 27 s since the line above
+    positions: 10,663 clip(s) with all their frames; players already found in 46,015 frame(s) (saved), 7,300 new
+  [positions] finding players in 7300 new frame(s)...
+  [positions] loading detector yolo11n.pt (downloads once)...
+  [gap] 21 s since the line above
+    frames searched for players (detector): 168 / 7,300 (2%) -- 0.3 min so far, ~14.3 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 320 / 7,300 (4%) -- 0.7 min so far, ~14.7 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 480 / 7,300 (6%) -- 1.0 min so far, ~14.5 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 640 / 7,300 (8%) -- 1.4 min so far, ~14.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 800 / 7,300 (10%) -- 1.7 min so far, ~13.8 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 960 / 7,300 (13%) -- 2.0 min so far, ~13.5 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,112 / 7,300 (15%) -- 2.4 min so far, ~13.3 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,256 / 7,300 (17%) -- 2.7 min so far, ~13.2 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,400 / 7,300 (19%) -- 3.1 min so far, ~13.0 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,544 / 7,300 (21%) -- 3.4 min so far, ~12.8 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 1,688 / 7,300 (23%) -- 3.8 min so far, ~12.5 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 1,832 / 7,300 (25%) -- 4.1 min so far, ~12.3 min left
+  [gap] 22 s since the line above
+    frames searched for players (detector): 1,952 / 7,300 (26%) -- 4.5 min so far, ~12.3 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 2,048 / 7,300 (28%) -- 4.8 min so far, ~12.4 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 2,192 / 7,300 (30%) -- 5.2 min so far, ~12.1 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 2,336 / 7,300 (32%) -- 5.5 min so far, ~11.7 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 2,480 / 7,300 (33%) -- 5.9 min so far, ~11.4 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 2,600 / 7,300 (35%) -- 6.2 min so far, ~11.2 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 2,744 / 7,300 (37%) -- 6.5 min so far, ~10.9 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 2,888 / 7,300 (39%) -- 6.9 min so far, ~10.5 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 3,032 / 7,300 (41%) -- 7.2 min so far, ~10.2 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 3,176 / 7,300 (43%) -- 7.6 min so far, ~9.8 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 3,320 / 7,300 (45%) -- 7.9 min so far, ~9.5 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 3,464 / 7,300 (47%) -- 8.3 min so far, ~9.1 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 3,608 / 7,300 (49%) -- 8.6 min so far, ~8.8 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 3,752 / 7,300 (51%) -- 8.9 min so far, ~8.4 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 3,896 / 7,300 (53%) -- 9.3 min so far, ~8.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 4,040 / 7,300 (55%) -- 9.6 min so far, ~7.8 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 4,176 / 7,300 (57%) -- 10.0 min so far, ~7.5 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 4,320 / 7,300 (59%) -- 10.3 min so far, ~7.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 4,464 / 7,300 (61%) -- 10.6 min so far, ~6.8 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 4,600 / 7,300 (63%) -- 11.0 min so far, ~6.4 min left
+  [gap] 22 s since the line above
+    frames searched for players (detector): 4,736 / 7,300 (64%) -- 11.3 min so far, ~6.1 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 4,880 / 7,300 (66%) -- 11.7 min so far, ~5.8 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 5,024 / 7,300 (68%) -- 12.0 min so far, ~5.4 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 5,168 / 7,300 (70%) -- 12.3 min so far, ~5.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 5,312 / 7,300 (72%) -- 12.7 min so far, ~4.8 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 5,456 / 7,300 (74%) -- 13.0 min so far, ~4.4 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 5,592 / 7,300 (76%) -- 13.4 min so far, ~4.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 5,736 / 7,300 (78%) -- 13.7 min so far, ~3.7 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 5,872 / 7,300 (80%) -- 14.1 min so far, ~3.4 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 6,008 / 7,300 (82%) -- 14.4 min so far, ~3.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 6,152 / 7,300 (84%) -- 14.7 min so far, ~2.8 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 6,296 / 7,300 (86%) -- 15.1 min so far, ~2.4 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 6,440 / 7,300 (88%) -- 15.4 min so far, ~2.1 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 6,592 / 7,300 (90%) -- 15.8 min so far, ~1.7 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 6,736 / 7,300 (92%) -- 16.1 min so far, ~1.3 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 6,880 / 7,300 (94%) -- 16.4 min so far, ~1.0 min left
+  [gap] 21 s since the line above
+    frames searched for players (detector): 7,008 / 7,300 (96%) -- 16.8 min so far, ~0.7 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 7,152 / 7,300 (97%) -- 17.1 min so far, ~0.4 min left
+  [gap] 20 s since the line above
+    frames searched for players (detector): 7,300 / 7,300 (100%) -- 17.5 min so far
+  [tag model 74.7 min] positions: each clip's player layout (teams by jersey color, spacing, where on the floor) -- 9,203 of 10,663 clip(s) saved from earlier runs, 1,460 to work out...
+  [gap] 20 s since the line above
+    clips' player layout worked out: 53 / 1,460 (3%) -- 0.3 min so far, ~8.9 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 108 / 1,460 (7%) -- 0.7 min so far, ~8.4 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 166 / 1,460 (11%) -- 1.0 min so far, ~7.9 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 225 / 1,460 (15%) -- 1.3 min so far, ~7.4 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 283 / 1,460 (19%) -- 1.7 min so far, ~7.0 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 338 / 1,460 (23%) -- 2.0 min so far, ~6.7 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 395 / 1,460 (27%) -- 2.3 min so far, ~6.3 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 454 / 1,460 (31%) -- 2.7 min so far, ~5.9 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 511 / 1,460 (35%) -- 3.0 min so far, ~5.6 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 569 / 1,460 (38%) -- 3.4 min so far, ~5.3 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 627 / 1,460 (42%) -- 3.7 min so far, ~4.9 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 686 / 1,460 (46%) -- 4.0 min so far, ~4.5 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 745 / 1,460 (51%) -- 4.4 min so far, ~4.2 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 804 / 1,460 (55%) -- 4.7 min so far, ~3.8 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 862 / 1,460 (59%) -- 5.0 min so far, ~3.5 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 919 / 1,460 (62%) -- 5.4 min so far, ~3.2 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 975 / 1,460 (66%) -- 5.7 min so far, ~2.8 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,031 / 1,460 (70%) -- 6.0 min so far, ~2.5 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,087 / 1,460 (74%) -- 6.4 min so far, ~2.2 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,147 / 1,460 (78%) -- 6.7 min so far, ~1.8 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,206 / 1,460 (82%) -- 7.0 min so far, ~1.5 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,262 / 1,460 (86%) -- 7.4 min so far, ~1.2 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,317 / 1,460 (90%) -- 7.7 min so far, ~0.8 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,374 / 1,460 (94%) -- 8.1 min so far, ~0.5 min left
+  [gap] 20 s since the line above
+    clips' player layout worked out: 1,430 / 1,460 (97%) -- 8.4 min so far, ~0.2 min left
+  [gap] 11 s since the line above
+    clips' player layout worked out: 1,460 / 1,460 (100%) -- 8.6 min so far
+  [tag model 83.3 min] positions: drawing 12 check picture(s)...
+  Positions: players found in 10663 clip(s), ~11.1 player(s) per frame on average (10 on the floor + refs = best case). Check the boxes: ./inputs\_tag_model\position_checks
+  [tag model 83.3 min] putting each clip's inputs together (play-by-play context, frames, positions)...
+  [tag model] 20 coach-tagged play(s) kept OUT of training for validation (TAG_MODEL_VALIDATION_PLAYS; list in ./inputs\_tag_model\validation_plays.csv)
+  [tag model 83.3 min] checking which fields' training data changed since their saved models (14,006 clips x 156 inputs)...
+  [tag model 83.4 min] the 10 fields, one at a time...
+  [tag model 83.4 min] field 1/10: formation...
+    formation: reused (unchanged) -- 1 s
+  [tag model 83.4 min] field 2/10: play_call...
+    play_call: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 3/10: defense...
+    defense: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 4/10: press...
+    press: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 5/10: situation...
+    situation: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 6/10: primary_action...
+    primary_action: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 7/10: ball_screen_coverage...
+    ball_screen_coverage: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 8/10: offball_coverage...
+    offball_coverage: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 9/10: screener...
+    screener: reused (unchanged) -- 0 s
+  [tag model 83.4 min] field 10/10: screen_defender...
+    screen_defender: reused (unchanged) -- 0 s
+  transition possessions: 1032 clip(s) get no play call / formation suggestion
+  [tag model 83.4 min] scoring the validation plays and writing the report...
+  [tag model] on the 20 validation plays (never trained on): formation 7/9 (confident: 75% of 4); play_call 3/12 (confident: 25% of 12); defense 19/20 (confident: 95% of 20); press 13/20 (confident: 65% of 20); situation 14/20 (confident: 86% of 14); primary_action 1/4; ball_screen_coverage 1/2 (confident: 50% of 2); screener 2/2 (confident: 100% of 2)
+  formation               59% right (always-most-common: 58%)  n=694  | confident on 75%, 66% right  [context]  (unchanged -- reused)
+  play_call               63% right (always-most-common: 63%)  n=862  | confident on 66%, 69% right  -> using most common answer (Motion) -- model not better yet  (unchanged -- reused)
+  defense                 99% right (always-most-common: 99%)  n=1960  | confident on 100%, 99% right  -> using most common answer (Man-to-Man) -- model not better yet  (unchanged -- reused)
+  press                   86% right (always-most-common: 86%)  n=1959  | confident on 98%, 87% right  -> using most common answer (None) -- model not better yet  (unchanged -- reused)
+  situation               77% right (always-most-common: 63%)  n=2388  | confident on 91%, 78% right  [context]  (unchanged -- reused)
+  primary_action          65% right (always-most-common: 52%)  n=641  | confident on 62%, 76% right  [context]  (unchanged -- reused)
+  ball_screen_coverage    30% right (always-most-common: 30%)  n=221  | confident on 35%, 34% right  [context+frames]  (unchanged -- reused)
+  offball_coverage        72% right (always-most-common: 57%)  n=74  | confident on 65%, 79% right  [context+positions]  (unchanged -- reused)
+  screener                74% right (always-most-common: 20%)  n=46  | confident on 80%, 84% right  [context]  (unchanged -- reused)
+  screen_defender         16% right (always-most-common: 29%)  n=55  | confident on 67%, 22% right  -> using most common answer (#5) -- model not better yet  (unchanged -- reused)
+  Scored on: each of 25 tagged games held out in turn
+  Tag model -- where the time went (83.4 min in all):
+     56.1 min  frames: checking every clip's 5 frames are on disk, then turning new ones into numbers
+     26.6 min  positions: where the players are in each clip's frames
+      0.6 min  adding the answers saved in the app (Film Tagging / Play review)
+      0.0 min  the 10 fields, one at a time
+      0.0 min  checking which fields' training data changed since their saved models (14,006 clips x 156 inputs)
+      0.0 min  putting each clip's inputs together (play-by-play context, frames, positions)
+  Automatic answers used for untagged plays / prefilled in Film Tagging: defense, situation, primary_action, offball_coverage, screener | offered as 'not sure' only: formation, play_call, press, ball_screen_coverage, screen_defender
+  Tag model history: 1 field(s) changed since the last run -> uww_tag_model_history.csv (the app: Analytics > Film Tagging > How good is the automatic tagging?)
+  Suggested Titles: 7352 clip(s), 3868 of them not tagged by a coach yet.
+  [time] 53_tag_model: 83.4 min
+
+===== cell 129 54_tracking_insights =====
+  [saves] fetched branch 'saves': 2 new saved review file(s) copied into data/play_review_saves (405 on the branch; its newest commit: 2026-12-22 11:21:28 -0600  Play review: 2026-11-18|UWEauClaire@StNorbert by Guest)
+Tracking insights: matchups 19, help 10, screens 10, screen_coverage 12, screen_pairs 4, sets 1, set_clips 8, inbounds 0, zone_press 0, coverage_execution 10, spacing 1, roles 238, clips 13, matchups_raw 185, help_raw 675, matchups_by_game 22, help_by_game 12, screen_coverage_by_game 14, screen_pairs_by_game 5, sets_by_game 1, inbounds_by_game 0, zone_press_by_game 0, coverage_execution_by_game 12, spacing_by_game 2
+
+===== cell 131 55_court_insights =====
+  [court] tracked shots: 0 placed, 6 set aside (spot didn't match the shot in the play-by-play)
+  [court] five back: 1 transition shot(s); 0 with all five defenders on film one second before the shot
+Court insights: 13 possession(s) on the court -- shots 6, shot_zones 0, heat 491, screens 10, screen_zones 9, help 10, zone_press 0, spacing 1, diagrams 12, report 3, uww_transition_five_back 1, uww_transition_five_back_summary 1, shot_zones_by_game 0, heat_by_game 670, screen_zones_by_game 9, help_by_game 12, zone_press_by_game 0, spacing_by_game 2, uww_transition_five_back_summary_by_game 1
+  Check: 17% of 6 tracked shots land on the right side of the 3-pt line for what Synergy called them (low = the court mapping or the shooter pick needs work).
+
+===== cell 133 55c_play_review =====
+Film Tagging: checking which of 6,225 captured clip(s) still have their film on disk...
+Film Tagging: reading the coaches' saved answers...
+Film Tagging: answer lists -- Situation 25, Formation 69, Play call 506, Play call subcategory 24, Main action 102, Defense 12, Press 13, Ball-screen coverage 22, Off-ball coverage 26, Screener 191, Screen defender 40
+Film Tagging: removed the open batch for 2026-01-03 UWOshkosh@UWWhitewater from the app -- not part of this run (answers already saved are kept)
+Film Tagging: 2026-11-13 CarletonCollege@UWPlatteville -- a coach skipped the whole game in the app, so it has no batch (184 clip(s) left untagged on purpose; PLAY_TAG_UNSKIP brings it back)
+Film Tagging: 2026-11-14 Concordia(WI)@UWPlatteville -- a coach skipped the whole game in the app, so it has no batch (190 clip(s) left untagged on purpose; PLAY_TAG_UNSKIP brings it back)
+Film Tagging: 2026-11-18 UWEauClaire@StNorbert: making the video of each of 131 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] UWEauClaire@StNorbert play videos made: 0 / 131 (0%) -- 0.0 min so far
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 5 / 131 (3%) -- 0.6 min so far, ~14.9 min left
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 9 / 131 (6%) -- 1.2 min so far, ~16.1 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 10 / 131 (7%) -- 1.3 min so far, ~15.9 min left
+  [gap] 30 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 13 / 131 (9%) -- 1.8 min so far, ~16.5 min left
+  [gap] 11 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 15 / 131 (11%) -- 2.0 min so far, ~15.5 min left
+  [gap] 37 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 18 / 131 (13%) -- 2.6 min so far, ~16.5 min left
+  [gap] 20 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 20 / 131 (15%) -- 3.0 min so far, ~16.4 min left
+  [gap] 38 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 24 / 131 (18%) -- 3.6 min so far, ~16.0 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 25 / 131 (19%) -- 3.7 min so far, ~15.6 min left
+  [gap] 33 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 29 / 131 (22%) -- 4.2 min so far, ~14.9 min left
+  [gap] 13 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 30 / 131 (22%) -- 4.4 min so far, ~14.9 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 33 / 131 (25%) -- 5.0 min so far, ~14.7 min left
+  [gap] 17 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 35 / 131 (26%) -- 5.2 min so far, ~14.4 min left
+  [gap] 38 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 38 / 131 (29%) -- 5.9 min so far, ~14.4 min left
+  [gap] 16 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 40 / 131 (30%) -- 6.1 min so far, ~14.0 min left
+  [gap] 35 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 44 / 131 (33%) -- 6.7 min so far, ~13.3 min left
+  [gap] 15 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 45 / 131 (34%) -- 7.0 min so far, ~13.3 min left
+  [gap] 31 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 50 / 131 (38%) -- 7.5 min so far, ~12.1 min left
+  [gap] 40 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 54 / 131 (41%) -- 8.2 min so far, ~11.6 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 55 / 131 (41%) -- 8.3 min so far, ~11.5 min left
+  [gap] 39 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 59 / 131 (45%) -- 8.9 min so far, ~10.9 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 60 / 131 (45%) -- 9.1 min so far, ~10.7 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 63 / 131 (48%) -- 9.6 min so far, ~10.4 min left
+  [gap] 13 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 65 / 131 (49%) -- 9.8 min so far, ~10.0 min left
+  [gap] 40 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 69 / 131 (52%) -- 10.5 min so far, ~9.4 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 70 / 131 (53%) -- 10.6 min so far, ~9.2 min left
+  [gap] 38 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 74 / 131 (56%) -- 11.2 min so far, ~8.6 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 75 / 131 (57%) -- 11.4 min so far, ~8.5 min left
+  [gap] 35 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 79 / 131 (60%) -- 12.0 min so far, ~7.9 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 80 / 131 (61%) -- 12.1 min so far, ~7.7 min left
+  [gap] 31 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 84 / 131 (64%) -- 12.6 min so far, ~7.1 min left
+  [gap] 14 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 85 / 131 (64%) -- 12.9 min so far, ~7.0 min left
+  [gap] 30 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 88 / 131 (67%) -- 13.4 min so far, ~6.5 min left
+  [gap] 16 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 90 / 131 (68%) -- 13.6 min so far, ~6.2 min left
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 95 / 131 (72%) -- 14.2 min so far, ~5.4 min left
+  [gap] 34 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 99 / 131 (75%) -- 14.8 min so far, ~4.8 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 100 / 131 (76%) -- 14.9 min so far, ~4.6 min left
+  [gap] 33 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 103 / 131 (78%) -- 15.5 min so far, ~4.2 min left
+  [gap] 20 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 105 / 131 (80%) -- 15.8 min so far, ~3.9 min left
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 109 / 131 (83%) -- 16.4 min so far, ~3.3 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 110 / 131 (83%) -- 16.5 min so far, ~3.2 min left
+  [gap] 38 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 114 / 131 (87%) -- 17.2 min so far, ~2.6 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 115 / 131 (87%) -- 17.3 min so far, ~2.4 min left
+  [gap] 39 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 119 / 131 (90%) -- 17.9 min so far, ~1.8 min left
+  [gap] 18 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 120 / 131 (91%) -- 18.2 min so far, ~1.7 min left
+  [gap] 40 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 124 / 131 (94%) -- 18.9 min so far, ~1.1 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 125 / 131 (95%) -- 19.0 min so far, ~0.9 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 129 / 131 (98%) -- 19.5 min so far, ~0.3 min left
+  [film tagging] UWEauClaire@StNorbert play videos made: 130 / 131 (99%) -- 19.7 min so far, ~0.2 min left
+  [gap] 15 s since the line above
+  [film tagging] UWEauClaire@StNorbert play videos made: 131 / 131 (100%) -- 19.9 min so far
+  [clip cache] UWEauClaire@StNorbert: 0 play video(s) copied from the cache, 131 newly made
+  [film tagging] copying UWEauClaire@StNorbert's batch into the app's data folder...
+  [gap] 25 s since the line above
+  [play review] copied to the app: ../data\play_tag\tag_2026_11_18_UWEauClaire_StNorbert (339 MB) -- commit and push it with the data
+Film Tagging: 2026-11-18 UWEauClaire@StNorbert: 131 clip(s) to tag -- every untagged possession, both teams (of 131 untagged) -- in the app: Analytics > Film Tagging
+Film Tagging: 2026-11-21 CoeCollege@Elmhurst: making the video of each of 3 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] CoeCollege@Elmhurst play videos made: 0 / 3 (0%) -- 0.0 min so far
+  [gap] 18 s since the line above
+  [film tagging] CoeCollege@Elmhurst play videos made: 3 / 3 (100%) -- 0.3 min so far
+  [clip cache] CoeCollege@Elmhurst: 0 play video(s) copied from the cache, 3 newly made
+  [film tagging] copying CoeCollege@Elmhurst's batch into the app's data folder...
+  [play review] copied to the app: ../data\play_tag\tag_2026_11_21_CoeCollege_Elmhurst (5 MB) -- commit and push it with the data
+Film Tagging: 2026-11-21 CoeCollege@Elmhurst: 3 clip(s) to tag -- every untagged possession, both teams (of 3 untagged) -- in the app: Analytics > Film Tagging
+Film Tagging: 2026-11-21 UWEauClaire@NorthPark: making the video of each of 169 play(s) for the app (ones made on an earlier run are copied from the clip cache)...
+  [film tagging] UWEauClaire@NorthPark play videos made: 0 / 169 (0%) -- 0.0 min so far
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 3 / 169 (1%) -- 0.6 min so far, ~32.8 min left
+  [gap] 26 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 5 / 169 (2%) -- 1.0 min so far, ~33.5 min left
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 8 / 169 (4%) -- 1.6 min so far, ~32.7 min left
+  [gap] 13 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 10 / 169 (5%) -- 1.8 min so far, ~29.4 min left
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 13 / 169 (7%) -- 2.5 min so far, ~29.4 min left
+  [gap] 19 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 15 / 169 (8%) -- 2.8 min so far, ~28.4 min left
+  [gap] 34 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 18 / 169 (10%) -- 3.3 min so far, ~28.1 min left
+  [gap] 18 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 20 / 169 (11%) -- 3.6 min so far, ~27.1 min left
+  [gap] 34 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 23 / 169 (13%) -- 4.2 min so far, ~26.7 min left
+  [gap] 18 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 25 / 169 (14%) -- 4.5 min so far, ~26.0 min left
+  [gap] 40 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 28 / 169 (16%) -- 5.2 min so far, ~26.1 min left
+  [gap] 29 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 30 / 169 (17%) -- 5.7 min so far, ~26.3 min left
+  [gap] 34 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 33 / 169 (19%) -- 6.2 min so far, ~25.7 min left
+  [gap] 21 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 35 / 169 (20%) -- 6.6 min so far, ~25.2 min left
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 38 / 169 (22%) -- 7.2 min so far, ~24.7 min left
+  [gap] 24 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 40 / 169 (23%) -- 7.6 min so far, ~24.4 min left
+  [gap] 40 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 43 / 169 (25%) -- 8.2 min so far, ~24.1 min left
+  [gap] 23 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 45 / 169 (26%) -- 8.6 min so far, ~23.7 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 47 / 169 (27%) -- 9.2 min so far, ~23.8 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 50 / 169 (29%) -- 9.7 min so far, ~23.1 min left
+  [gap] 35 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 54 / 169 (31%) -- 10.3 min so far, ~21.9 min left
+  [gap] 14 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 55 / 169 (32%) -- 10.5 min so far, ~21.8 min left
+  [gap] 34 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 59 / 169 (34%) -- 11.1 min so far, ~20.7 min left
+  [gap] 13 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 60 / 169 (35%) -- 11.3 min so far, ~20.5 min left
+  [gap] 34 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 64 / 169 (37%) -- 11.9 min so far, ~19.5 min left
+  [gap] 19 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 65 / 169 (38%) -- 12.2 min so far, ~19.5 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 68 / 169 (40%) -- 12.7 min so far, ~18.9 min left
+  [gap] 26 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 70 / 169 (41%) -- 13.2 min so far, ~18.6 min left
+  [gap] 38 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 74 / 169 (43%) -- 13.8 min so far, ~17.7 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 75 / 169 (44%) -- 13.9 min so far, ~17.5 min left
+  [gap] 30 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 78 / 169 (46%) -- 14.5 min so far, ~16.9 min left
+  [gap] 28 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 80 / 169 (47%) -- 14.9 min so far, ~16.6 min left
+  [gap] 30 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 83 / 169 (49%) -- 15.4 min so far, ~16.0 min left
+  [gap] 16 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 85 / 169 (50%) -- 15.7 min so far, ~15.5 min left
+  [gap] 40 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 89 / 169 (52%) -- 16.4 min so far, ~14.7 min left
+  [gap] 10 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 90 / 169 (53%) -- 16.5 min so far, ~14.5 min left
+  [gap] 36 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 94 / 169 (55%) -- 17.1 min so far, ~13.7 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 95 / 169 (56%) -- 17.2 min so far, ~13.4 min left
+  [gap] 31 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 99 / 169 (58%) -- 17.7 min so far, ~12.5 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 100 / 169 (59%) -- 17.9 min so far, ~12.3 min left
+  [gap] 42 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 104 / 169 (61%) -- 18.6 min so far, ~11.6 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 105 / 169 (62%) -- 18.7 min so far, ~11.4 min left
+  [gap] 46 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 109 / 169 (64%) -- 19.5 min so far, ~10.7 min left
+  [gap] 10 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 110 / 169 (65%) -- 19.6 min so far, ~10.5 min left
+  [gap] 39 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 114 / 169 (67%) -- 20.3 min so far, ~9.8 min left
+  [gap] 16 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 115 / 169 (68%) -- 20.5 min so far, ~9.6 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 118 / 169 (69%) -- 21.1 min so far, ~9.1 min left
+  [gap] 25 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 120 / 169 (71%) -- 21.5 min so far, ~8.8 min left
+  [gap] 45 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 124 / 169 (73%) -- 22.3 min so far, ~8.1 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 125 / 169 (73%) -- 22.4 min so far, ~7.9 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 129 / 169 (76%) -- 22.9 min so far, ~7.1 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 130 / 169 (76%) -- 23.1 min so far, ~6.9 min left
+  [gap] 35 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 135 / 169 (79%) -- 23.7 min so far, ~6.0 min left
+  [gap] 45 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 139 / 169 (82%) -- 24.4 min so far, ~5.3 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 140 / 169 (82%) -- 24.5 min so far, ~5.1 min left
+  [gap] 46 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 143 / 169 (84%) -- 25.3 min so far, ~4.6 min left
+  [gap] 32 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 145 / 169 (85%) -- 25.8 min so far, ~4.3 min left
+  [gap] 43 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 149 / 169 (88%) -- 26.5 min so far, ~3.6 min left
+  [film tagging] UWEauClaire@NorthPark play videos made: 150 / 169 (88%) -- 26.6 min so far, ~3.4 min left
+  [gap] 31 s since the line above
+  [film tagging] UWEauClaire@NorthPark play videos made: 151 / 169 (89%) -- 27.2 min so far, ~3.2 min left
