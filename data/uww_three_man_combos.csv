@@ -205,6 +205,9 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Adam Awender, Jay Akin, Joey Cook",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adam Awender, Jay Akin, Levi Rubin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adam Awender, Joey Cook, Levi Rubin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Adin Kurak, Benno Cooper, Jay Akin",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Adin Kurak, Benno Cooper, Levi Rubin",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Adin Kurak, Benno Cooper, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, C. Reece Breitenbach, Dominic Rhoden",1.4,5.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, C. Reece Breitenbach, Jackson Newell",1.4,5.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, C. Reece Breitenbach, Kaleb Wilgenbusch",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -217,19 +220,25 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Adin Kurak, Jackson Newell, Kanyon Bryte",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, Jackson Newell, Will Wehr",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, Jackson Newell, Zach Strauss",3.3,8.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Adin Kurak, Jay Akin, Levi Rubin",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Adin Kurak, Jay Akin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, Kaleb Wilgenbusch, Kanyon Bryte",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, Kaleb Wilgenbusch, Will Wehr",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, Kaleb Wilgenbusch, Zach Strauss",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Adin Kurak, Kanyon Bryte, Zach Strauss",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Adin Kurak, Levi Rubin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Amani Robinson, Austin Beeson",0.6000000000000001,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Amani Robinson, Blake Colvin",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Amani Robinson, Dominic Rhoden",2.4,5.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Ethan Anderson",2.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Amani Robinson, Ethan Anderson",3.9,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Amani Robinson, Jackson Bowman",1.2000000000000002,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Amani Robinson, Jackson Newell",2.2,2.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Kaleb Wilgenbusch",5.5,7.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Amani Robinson, Jay Akin",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Amani Robinson, Kaleb Wilgenbusch",6.8,11.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Amani Robinson, Kanyon Bryte",2.8,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Will Wehr",2.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Amani Robinson, Levi Rubin",1.6,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Amani Robinson, Will Wehr",3.5999999999999996,8.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Amani Robinson, Wyatt Srsen",1.9,4.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Amani Robinson, Zach Strauss",5.8,8.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Austin Beeson, Blake Colvin",2.1,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Austin Beeson, C. Reece Breitenbach",1.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -246,48 +255,55 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Aleks Jajic, Blake Colvin, Ethan Anderson",0.9,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Blake Colvin, Jackson Newell",1.2000000000000002,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Blake Colvin, Wyatt Srsen",1.7000000000000002,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden",5.2,17.0,10.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Jackson Newell",1.4,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden",6.300000000000001,17.0,8.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, C. Reece Breitenbach, Jackson Newell",2.5,0.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, C. Reece Breitenbach, Kaleb Wilgenbusch",5.4,12.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, C. Reece Breitenbach, Kanyon Bryte",7.4,21.0,12.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, C. Reece Breitenbach, Will Wehr",1.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, C. Reece Breitenbach, Zach Strauss",5.0,13.0,9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Dominic Rhoden, Jackson Bowman",5.1,3.0,-5.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Jackson Newell",0.30000000000000004,2.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Dominic Rhoden, Jackson Newell",1.4000000000000001,2.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Dominic Rhoden, Jay Akin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Dominic Rhoden, Kaleb Wilgenbusch",8.3,10.0,-9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Dominic Rhoden, Kanyon Bryte",12.7,31.0,9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Will Wehr",5.9,12.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Dominic Rhoden, Will Wehr",7.0,12.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Dominic Rhoden, Zach Strauss",12.6,22.0,3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Ethan Anderson, Jackson Newell",1.5999999999999999,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Jay Akin",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Ethan Anderson, Jay Akin",1.7,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Ethan Anderson, Kaleb Wilgenbusch",2.5999999999999996,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Levi Rubin",1.2999999999999998,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Ethan Anderson, Levi Rubin",2.9,5.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Ethan Anderson, Will Wehr",2.5999999999999996,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Wyatt Srsen",0.9,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Ethan Anderson, Wyatt Srsen",1.5,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Bowman, Kaleb Wilgenbusch",5.3,3.0,-3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Bowman, Will Wehr",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Bowman, Zach Strauss",5.9,4.0,-4.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Newell, Jay Akin",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Newell, Kaleb Wilgenbusch",3.9,0.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Newell, Levi Rubin",1.2999999999999998,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Newell, Will Wehr",1.1,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Jackson Newell, Will Wehr",2.2,2.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Newell, Wyatt Srsen",0.8,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jackson Newell, Zach Strauss",1.7999999999999998,2.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Jay Akin, Kaleb Wilgenbusch",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jay Akin, Levi Rubin",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Jay Akin, Levi Rubin",1.7,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Kaleb Wilgenbusch, Kanyon Bryte",6.9,14.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Kaleb Wilgenbusch, Will Wehr",4.5,4.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Kaleb Wilgenbusch, Will Wehr",5.8,8.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Kaleb Wilgenbusch, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Kaleb Wilgenbusch, Zach Strauss",9.9,9.0,1.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Kanyon Bryte, Will Wehr",6.0,12.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Kanyon Bryte, Zach Strauss",10.5,23.0,11.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Levi Rubin, Wyatt Srsen",0.6,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Aleks Jajic, Will Wehr, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Aleks Jajic, Will Wehr, Zach Strauss",2.9,6.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Austin Beeson, Blake Colvin",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Austin Beeson, Coehn Nitzel",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Austin Beeson, Dominic Rhoden",1.4000000000000001,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Austin Beeson, Ethan Anderson",1.0,1.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Austin Beeson, Jackson Bowman",0.3,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Austin Beeson, Jackson Newell",0.6000000000000001,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Austin Beeson, Joey Cook",2.2,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Austin Beeson, Kanyon Bryte",1.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Austin Beeson, Levi Rubin",1.7999999999999998,4.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Will Wehr",0.4,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Austin Beeson, Will Wehr",1.8,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Austin Beeson, Zach Strauss",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Benno Cooper, Jay Akin",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Benno Cooper, Joseph Haubert",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -300,19 +316,24 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Amani Robinson, C. Reece Breitenbach, Zach Strauss",2.9000000000000004,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Coehn Nitzel, Joey Cook",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Coehn Nitzel, Levi Rubin",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Jackson Bowman",7.7,4.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Dominic Rhoden, Jackson Bowman",10.3,8.0,-7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Dominic Rhoden, Jackson Newell",3.1,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Kaleb Wilgenbusch",2.5,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Kanyon Bryte",7.7,5.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Will Wehr",1.5,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Dominic Rhoden, Kaleb Wilgenbusch",3.2,5.0,0.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Dominic Rhoden, Kanyon Bryte",9.5,8.0,-3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Dominic Rhoden, Will Wehr",5.9,9.0,-3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Dominic Rhoden, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Dominic Rhoden, Zach Strauss",8.0,8.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Ethan Anderson, Jay Akin",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Ethan Anderson, Joey Cook",1.5,1.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Ethan Anderson, Kaleb Wilgenbusch",2.8,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Ethan Anderson, Levi Rubin",0.6,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Ethan Anderson, Levi Rubin",2.2,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Ethan Anderson, Will Wehr",3.1999999999999997,5.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Ethan Anderson, Wyatt Srsen",0.6,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jackson Bowman, Jackson Newell",2.0,2.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch",3.9000000000000004,7.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jackson Bowman, Kanyon Bryte",4.8,5.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Jackson Bowman, Will Wehr",2.5999999999999996,4.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Jackson Bowman, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jackson Bowman, Zach Strauss",8.0,11.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jackson Newell, Joseph Haubert",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jackson Newell, Kaleb Wilgenbusch",2.4,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -322,7 +343,7 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Amani Robinson, Jay Akin, Joey Cook",0.8,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jay Akin, Joseph Haubert",1.4,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Jay Akin, Kaleb Wilgenbusch",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jay Akin, Levi Rubin",1.4,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Jay Akin, Levi Rubin",2.4,10.0,10.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Joey Cook, Joseph Haubert",0.8,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Joey Cook, Kaleb Wilgenbusch",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Joey Cook, Levi Rubin",2.6,7.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -330,46 +351,54 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Amani Robinson, Joseph Haubert, Kaleb Wilgenbusch",1.6,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Joseph Haubert, Levi Rubin",1.4,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Joseph Haubert, Will Wehr",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte",7.0,14.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte",7.7,17.0,9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Kaleb Wilgenbusch, Levi Rubin",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kaleb Wilgenbusch, Will Wehr",7.199999999999999,11.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Kaleb Wilgenbusch, Will Wehr",9.2,18.0,6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Kaleb Wilgenbusch, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Kaleb Wilgenbusch, Zach Strauss",8.5,15.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kanyon Bryte, Will Wehr",3.4,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Kanyon Bryte, Will Wehr",5.2,7.0,1.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Kanyon Bryte, Zach Strauss",10.1,15.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Levi Rubin, Wyatt Srsen",0.6,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Amani Robinson, Will Wehr, Wyatt Srsen",3.5999999999999996,6.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Amani Robinson, Will Wehr, Zach Strauss",1.9,2.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Blake Colvin, Ethan Anderson",0.9,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Blake Colvin, Jackson Newell",1.2000000000000002,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Blake Colvin, Jackson Bowman",1.4,0.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Blake Colvin, Jackson Newell",2.0,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Blake Colvin, Kanyon Bryte",0.6,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Blake Colvin, Will Wehr",1.4,0.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Blake Colvin, Wyatt Srsen",1.7000000000000002,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden",5.300000000000001,8.0,-7.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Jackson Bowman",9.6,12.0,-10.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Jackson Newell",6.6,6.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden",8.0,12.0,-10.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, C. Reece Breitenbach, Jackson Bowman",11.9,15.0,-12.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, C. Reece Breitenbach, Jackson Newell",7.6,7.0,-7.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, C. Reece Breitenbach, Kaleb Wilgenbusch",1.4,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Kanyon Bryte",7.1,6.0,-7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, C. Reece Breitenbach, Kanyon Bryte",9.2,10.0,-10.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, C. Reece Breitenbach, Zach Strauss",5.5,4.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Coehn Nitzel, Joey Cook",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Coehn Nitzel, Levi Rubin",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Jackson Bowman",18.0,27.0,-23.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Jackson Newell",12.9,24.0,-11.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Dominic Rhoden, Jackson Bowman",22.599999999999998,34.0,-30.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Dominic Rhoden, Jackson Newell",16.9,28.0,-14.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Dominic Rhoden, Jay Akin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Dominic Rhoden, Kaleb Wilgenbusch",7.0,9.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Kanyon Bryte",14.2,23.0,-4.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Will Wehr",9.4,17.0,2.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Dominic Rhoden, Kanyon Bryte",20.2,32.0,-8.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Dominic Rhoden, Will Wehr",13.299999999999999,21.0,-1.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Dominic Rhoden, Wyatt Srsen",1.4,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Dominic Rhoden, Zach Strauss",5.5,12.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Ethan Anderson, Jackson Newell",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Ethan Anderson, Joey Cook",1.0,1.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Ethan Anderson, Levi Rubin",1.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Ethan Anderson, Will Wehr",0.4,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Ethan Anderson, Wyatt Srsen",0.9,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Jackson Newell",10.5,20.0,-11.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Jackson Bowman, Jackson Newell",13.0,20.0,-18.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Jackson Bowman, Kaleb Wilgenbusch",5.6,4.0,-9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Kanyon Bryte",14.0,19.0,-7.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Will Wehr",5.1,13.0,6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Jackson Bowman, Kanyon Bryte",17.2,24.0,-14.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Jackson Bowman, Will Wehr",8.1,15.0,-2.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Jackson Bowman, Wyatt Srsen",0.7,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Jackson Bowman, Zach Strauss",10.7,22.0,0.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Jackson Newell, Kaleb Wilgenbusch",5.6,6.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Kanyon Bryte",3.6,5.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Jackson Newell, Kanyon Bryte",5.8999999999999995,9.0,3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Jackson Newell, Levi Rubin",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Will Wehr",5.9,11.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Wyatt Srsen",0.8,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Jackson Newell, Will Wehr",8.7,13.0,-4.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Jackson Newell, Wyatt Srsen",1.8,4.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Jackson Newell, Zach Strauss",9.4,17.0,-4.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Jay Akin, Kaleb Wilgenbusch",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Joey Cook, Levi Rubin",1.7999999999999998,4.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -377,7 +406,8 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Austin Beeson, Kaleb Wilgenbusch, Kanyon Bryte",5.0,6.0,-1.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Kaleb Wilgenbusch, Will Wehr",1.2,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Kaleb Wilgenbusch, Zach Strauss",0.7,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Kanyon Bryte, Will Wehr",7.4,18.0,7.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Kanyon Bryte, Will Wehr",10.799999999999999,20.0,2.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Austin Beeson, Kanyon Bryte, Wyatt Srsen",1.1,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Kanyon Bryte, Zach Strauss",5.2,7.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Austin Beeson, Will Wehr, Zach Strauss",2.8,10.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Benno Cooper, Blake Colvin, Jay Akin",1.0,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -387,14 +417,24 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Benno Cooper, Jay Akin, Joey Cook",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Benno Cooper, Jay Akin, John Elbe",0.8,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Benno Cooper, Jay Akin, Joseph Haubert",0.6000000000000001,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Jay Akin, Levi Rubin",1.3,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Benno Cooper, Jay Akin, Levi Rubin",2.2,0.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Benno Cooper, Jay Akin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Benno Cooper, Joey Cook, Levi Rubin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Benno Cooper, John Elbe, Joseph Haubert",0.4,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Benno Cooper, John Elbe, Levi Rubin",0.4,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Benno Cooper, Joseph Haubert, Levi Rubin",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Benno Cooper, Levi Rubin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Dominic Rhoden, Jackson Bowman",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Dominic Rhoden, Jackson Newell",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Dominic Rhoden, Will Wehr",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Ethan Anderson, Joey Cook",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Ethan Anderson, Levi Rubin",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Ethan Anderson, Wyatt Srsen",1.2,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Jackson Bowman, Jackson Newell",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Jackson Bowman, Kaleb Wilgenbusch",0.5,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Jackson Bowman, Kanyon Bryte",1.1,2.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Jackson Bowman, Will Wehr",2.1,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Jackson Newell, Will Wehr",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Jackson Newell, Wyatt Srsen",0.8,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Jay Akin, John Elbe",0.8,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Jay Akin, Joseph Haubert",0.6000000000000001,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -404,60 +444,66 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Blake Colvin, John Elbe, Joseph Haubert",0.4,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, John Elbe, Levi Rubin",0.4,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Joseph Haubert, Levi Rubin",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Kaleb Wilgenbusch, Kanyon Bryte",0.5,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Kaleb Wilgenbusch, Will Wehr",0.5,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Blake Colvin, Kanyon Bryte, Will Wehr",1.1,2.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Blake Colvin, Levi Rubin, Wyatt Srsen",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson",2.5,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman",96.39999999999999,202.0,18.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell",27.8,53.0,3.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman",99.89999999999999,211.0,22.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell",32.9,59.0,-2.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch",23.2,33.0,-13.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Kanyon Bryte",97.39999999999999,193.0,15.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Will Wehr",2.7,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Zach Strauss",85.69999999999999,187.0,32.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Dominic Rhoden, Kanyon Bryte",103.7,208.0,16.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Dominic Rhoden, Will Wehr",5.2,3.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Dominic Rhoden, Zach Strauss",88.5,198.0,41.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Ethan Anderson, Jackson Bowman",1.9,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Ethan Anderson, Kanyon Bryte",2.5,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Ethan Anderson, Will Wehr",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Jackson Newell",21.599999999999998,42.0,1.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Jackson Bowman, Jackson Newell",22.2,42.0,1.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Jackson Bowman, Joseph Haubert",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Jackson Bowman, Kaleb Wilgenbusch",19.8,30.0,-14.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Kanyon Bryte",91.39999999999999,186.0,16.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Jackson Bowman, Kanyon Bryte",94.3,195.0,20.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Jackson Bowman, Will Wehr",1.7000000000000002,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Zach Strauss",89.5,195.0,30.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch",13.9,14.0,-5.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Kanyon Bryte",20.0,30.0,3.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Will Wehr",7.3,15.0,5.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Zach Strauss",24.2,54.0,9.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Jackson Bowman, Zach Strauss",90.7,201.0,36.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch",16.0,14.0,-12.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Jackson Newell, Kanyon Bryte",25.5,36.0,-7.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Jackson Newell, Will Wehr",9.8,15.0,-2.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Jackson Newell, Zach Strauss",27.9,59.0,5.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Joseph Haubert, Kanyon Bryte",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Joseph Haubert, Zach Strauss",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte",28.5,50.0,-7.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kaleb Wilgenbusch, Zach Strauss",15.5,26.0,-7.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kanyon Bryte, Will Wehr",7.6,15.0,5.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kanyon Bryte, Zach Strauss",97.69999999999999,199.0,27.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte",30.6,50.0,-14.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Kaleb Wilgenbusch, Zach Strauss",17.6,26.0,-14.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Kanyon Bryte, Will Wehr",9.0,15.0,0.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
+"C. Reece Breitenbach, Kanyon Bryte, Zach Strauss",102.6,210.0,29.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
 "C. Reece Breitenbach, Will Wehr, Zach Strauss",6.5,16.0,6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Coehn Nitzel, Joey Cook, Levi Rubin",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Ethan Anderson, Jackson Bowman",1.9,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Ethan Anderson, Kanyon Bryte",2.5,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Ethan Anderson, Will Wehr",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Jackson Newell",57.199999999999996,113.0,1.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Joey Cook",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch",64.4,108.0,4.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Kanyon Bryte",119.3,232.0,12.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Will Wehr",51.7,99.0,7.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Wyatt Srsen",3.8,11.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Zach Strauss",107.8,227.0,12.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Joey Cook",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",48.6,89.0,25.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Kanyon Bryte",37.4,63.0,8.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Will Wehr",43.3,82.0,21.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Wyatt Srsen",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Zach Strauss",45.0,96.0,-9.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Bowman, Jackson Newell",61.3,115.0,-7.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Bowman, Joey Cook",5.8999999999999995,9.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch",74.1,118.0,-4.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Bowman, Kanyon Bryte",132.9,253.0,6.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Bowman, Will Wehr",64.7,111.0,-8.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Bowman, Wyatt Srsen",6.8,15.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Bowman, Zach Strauss",111.3,235.0,15.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Newell, Joey Cook",3.8,5.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",51.8,91.0,18.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Newell, Kanyon Bryte",43.699999999999996,72.0,4.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Newell, Will Wehr",50.2,86.0,10.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Newell, Wyatt Srsen",2.6999999999999997,8.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Jackson Newell, Zach Strauss",46.6,101.0,-6.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Jay Akin, Kaleb Wilgenbusch",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Joey Cook, Zach Strauss",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte",59.4,105.0,3.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kaleb Wilgenbusch, Will Wehr",48.2,95.0,33.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Joey Cook, Kaleb Wilgenbusch",1.8,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Joey Cook, Kanyon Bryte",4.1,4.0,-8.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Joey Cook, Zach Strauss",5.1,7.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte",68.6,116.0,-4.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Kaleb Wilgenbusch, Will Wehr",57.8,106.0,28.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Kaleb Wilgenbusch, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Kaleb Wilgenbusch, Zach Strauss",15.200000000000001,19.0,-11.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kanyon Bryte, Will Wehr",56.7,109.0,9.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kanyon Bryte, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kanyon Bryte, Zach Strauss",102.39999999999999,200.0,9.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Kanyon Bryte, Will Wehr",68.3,120.0,0.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Kanyon Bryte, Wyatt Srsen",3.2,7.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Kanyon Bryte, Zach Strauss",107.5,213.0,15.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Dominic Rhoden, Will Wehr, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Will Wehr, Zach Strauss",24.0,49.0,-12.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Dominic Rhoden, Wyatt Srsen, Zach Strauss",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Jackson Bowman, Kanyon Bryte",1.9,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -467,7 +513,7 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Ethan Anderson, Jackson Newell, Will Wehr",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Jay Akin, Joey Cook",0.2,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Jay Akin, Joseph Haubert",0.2,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jay Akin, Levi Rubin",0.8999999999999999,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Ethan Anderson, Jay Akin, Levi Rubin",1.9,8.0,6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Joey Cook, Joseph Haubert",0.8,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Joey Cook, Kaleb Wilgenbusch",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Joey Cook, Levi Rubin",1.7,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -477,34 +523,40 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Ethan Anderson, Joseph Haubert, Wyatt Srsen",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Kaleb Wilgenbusch, Will Wehr",3.0999999999999996,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Ethan Anderson, Kanyon Bryte, Will Wehr",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Levi Rubin, Wyatt Srsen",0.8999999999999999,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Joey Cook",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",41.5,72.0,13.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Ethan Anderson, Levi Rubin, Wyatt Srsen",1.5,0.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Jackson Newell, Joey Cook",3.3,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",44.2,74.0,10.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Bowman, Jackson Newell, Kanyon Bryte",6.9,8.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Will Wehr",34.1,63.0,13.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Wyatt Srsen",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Zach Strauss",42.199999999999996,91.0,0.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Joey Cook, Zach Strauss",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Jackson Newell, Will Wehr",38.1,65.0,5.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Jackson Newell, Wyatt Srsen",2.0,7.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Jackson Newell, Zach Strauss",42.699999999999996,91.0,0.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Joey Cook, Kaleb Wilgenbusch",1.3,2.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Joey Cook, Kanyon Bryte",3.0999999999999996,4.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Joey Cook, Zach Strauss",5.6,7.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Bowman, Joseph Haubert, Kanyon Bryte",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Bowman, Joseph Haubert, Zach Strauss",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",42.8,77.0,-1.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kaleb Wilgenbusch, Will Wehr",47.5,96.0,30.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",50.8,87.0,-6.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Kaleb Wilgenbusch, Will Wehr",56.9,106.0,23.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Bowman, Kaleb Wilgenbusch, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",29.6,55.0,3.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kanyon Bryte, Will Wehr",31.7,65.0,2.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kanyon Bryte, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kanyon Bryte, Zach Strauss",91.69999999999999,192.0,26.0,8.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",30.1,55.0,3.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Kanyon Bryte, Will Wehr",40.0,73.0,-7.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Kanyon Bryte, Wyatt Srsen",2.5,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Kanyon Bryte, Zach Strauss",95.2,200.0,29.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Bowman, Will Wehr, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Bowman, Will Wehr, Zach Strauss",27.2,58.0,-3.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Bowman, Wyatt Srsen, Zach Strauss",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Newell, Jay Akin, Levi Rubin",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Joey Cook, Zach Strauss",2.8,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Joey Cook, Kaleb Wilgenbusch",3.0,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Joey Cook, Kanyon Bryte",2.5,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Joey Cook, Zach Strauss",4.8,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Newell, Joseph Haubert, Kaleb Wilgenbusch",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Newell, Joseph Haubert, Will Wehr",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",38.6,65.0,14.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kaleb Wilgenbusch, Will Wehr",53.4,100.0,38.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",35.699999999999996,59.0,0.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kanyon Bryte, Will Wehr",38.199999999999996,73.0,21.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kanyon Bryte, Zach Strauss",40.699999999999996,65.0,-2.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",43.199999999999996,67.0,5.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Kaleb Wilgenbusch, Will Wehr",55.6,102.0,35.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",39.8,61.0,-5.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Kanyon Bryte, Will Wehr",40.8,75.0,18.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Kanyon Bryte, Wyatt Srsen",0.7,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jackson Newell, Kanyon Bryte, Zach Strauss",45.9,72.0,-4.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Newell, Will Wehr, Zach Strauss",44.699999999999996,81.0,5.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jackson Newell, Wyatt Srsen, Zach Strauss",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jay Akin, Joey Cook, Joseph Haubert",1.0,6.0,6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
@@ -514,16 +566,21 @@ lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40
 "Jay Akin, Joseph Haubert, Kaleb Wilgenbusch",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jay Akin, Joseph Haubert, Levi Rubin",1.8,10.0,10.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Jay Akin, Kaleb Wilgenbusch, Levi Rubin",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Jay Akin, Levi Rubin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joey Cook, Joseph Haubert, Levi Rubin",1.6,6.0,6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joey Cook, Joseph Haubert, Wyatt Srsen",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Joey Cook, Kaleb Wilgenbusch, Kanyon Bryte",3.3,4.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joey Cook, Kaleb Wilgenbusch, Will Wehr",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Joey Cook, Kaleb Wilgenbusch, Zach Strauss",2.0,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Joey Cook, Kanyon Bryte, Zach Strauss",3.8,4.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joey Cook, Levi Rubin, Wyatt Srsen",0.8999999999999999,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joseph Haubert, Kaleb Wilgenbusch, Levi Rubin",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joseph Haubert, Kaleb Wilgenbusch, Will Wehr",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joseph Haubert, Kanyon Bryte, Zach Strauss",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Joseph Haubert, Levi Rubin, Wyatt Srsen",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",46.7,83.0,18.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",54.6,94.0,16.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Kaleb Wilgenbusch, Kanyon Bryte, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",40.8,65.0,-3.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",44.4,67.0,-8.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Kaleb Wilgenbusch, Will Wehr, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Kaleb Wilgenbusch, Will Wehr, Zach Strauss",28.299999999999997,49.0,9.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
 "Kanyon Bryte, Will Wehr, Zach Strauss",41.4,83.0,9.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False

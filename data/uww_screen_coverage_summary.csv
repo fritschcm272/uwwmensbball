@@ -21,29 +21,51 @@ UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage
 UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,shad,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
 UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Flare,Screen x coverage,,Through,1,100,True,#23 JIMMY TARJAN,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
 UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Screen,Screen x coverage,,press,1,100,True,(no jersey),1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,15,60,False,,9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,15,20,False,,3,3,3,0.67,33.3,3,0,[app] Transition (Flat Hedge) | [app] Horns #2: Man-to-Man (Flat Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,15,13,False,,2,2,2,1.5,50.0,2,0,"bs:m2m(switch,switch) | [app] defense: Man-to-Man (Switch)"
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat hedge,15,7,False,,1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,26,35,False,,9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,26,23,False,,6,3,6,0.83,33.3,6,0,"[app] Motion: Man-to-Man (Switch) | bs:m2m(switch,switch)"
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,26,15,False,,4,4,4,1.0,50.0,4,0,[app] Motion: Man-to-Man (Flat Hedge) | [app] Transition (Flat Hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,26,8,False,,2,1,2,2.0,100.0,2,0,[app] Motion: Man-to-Man (Drop)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),switch,26,8,False,,2,1,2,1.5,100.0,1,1,[app] Motion: Man-to-Man (switch)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat,26,4,False,,1,1,1,0.0,0.0,1,0,[app] Motion: Man-to-Man (Flat)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat hedge,26,4,False,,1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Hard Hedge,26,4,False,,1,1,1,3.0,100.0,1,0,[app] Motion: Man-to-Man (Hard Hedge)
 UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,2,50,True,,1,1,1,0.0,0.0,1,0,:m2m(press)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,15,60,False,(no jersey),9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,15,20,False,(no jersey),3,3,3,0.67,33.3,3,0,[app] Transition (Flat Hedge) | [app] Horns #2: Man-to-Man (Flat Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,15,13,False,(no jersey),2,2,2,1.5,50.0,2,0,"bs:m2m(switch,switch) | [app] defense: Man-to-Man (Switch)"
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat hedge,15,7,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,26,35,False,(no jersey),9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,26,23,False,(no jersey),6,3,6,0.83,33.3,6,0,"[app] Motion: Man-to-Man (Switch) | bs:m2m(switch,switch)"
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,26,15,False,(no jersey),4,4,4,1.0,50.0,4,0,[app] Motion: Man-to-Man (Flat Hedge) | [app] Transition (Flat Hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Drop,26,8,False,(no jersey),2,1,2,2.0,100.0,2,0,[app] Motion: Man-to-Man (Drop)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,switch,26,8,False,(no jersey),2,1,2,1.5,100.0,1,1,[app] Motion: Man-to-Man (switch)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat,26,4,False,(no jersey),1,1,1,0.0,0.0,1,0,[app] Motion: Man-to-Man (Flat)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat hedge,26,4,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
+UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Hard Hedge,26,4,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Motion: Man-to-Man (Hard Hedge)
 UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
 UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Screen x coverage,,press,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,:m2m(press)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Jam,47,26,False,,12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,47,19,False,,9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,47,17,False,,8,3,7,0.86,28.6,7,0,"[app] defense (Drop) | bs:m2m(over,drop)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,47,17,False,,8,3,8,1.62,62.5,8,0,bs:m2m(switch) | bs:m2m(SWITCH)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,47,15,False,,7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,47,6,False,,3,3,2,1.5,50.0,2,0,"bs:m2m(over,drop) | bs:M2m(over,drop)"
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,2,100,True,,2,1,2,1.0,50.0,2,0,:m2m(press)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Jam,47,26,False,(no jersey),12,1,11,0.93,42.9,7,2,[app] Motion: Token Press - Man-to-Man (Jam) | [app] Motion (Jam)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,47,19,False,(no jersey),9,1,9,0.67,25.0,8,0,[app] defense (Flat Hedge) | [app] Motion: Token Press - Man-to-Man (Flat Hedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Drop,47,17,False,(no jersey),8,3,7,0.86,28.6,7,0,"[app] defense (Drop) | bs:m2m(over,drop)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Switch,47,17,False,(no jersey),8,3,8,1.62,62.5,8,0,bs:m2m(switch) | bs:m2m(SWITCH)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,High Hedge,47,15,False,(no jersey),7,1,7,1.06,50.0,6,0,[app] Motion: Man-to-Man (High Hedge) | [app] Offensive rebound Horns Motion: Man-to-Man (High Hedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Over,47,6,False,(no jersey),3,3,2,1.5,50.0,2,0,"bs:m2m(over,drop) | bs:M2m(over,drop)"
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,press,2,100,True,(no jersey),2,1,2,1.0,50.0,2,0,:m2m(press)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,47,28,False,,13,4,12,0.82,33.3,9,1,"bs:m2m(over,drop) | BS:m2m(drop)"
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,47,21,False,,10,2,10,1.54,75.0,8,1,[app] Motion: Man-to-Man (High Hedge) | 41(B2):m2m(high hedge)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,47,15,False,,7,3,6,1.3,50.0,4,0,bs:m2m(switch) | bs:m2m(SWITCH)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,47,11,False,,5,3,5,0.6,25.0,4,0,"bs:m2m(over,drop) | bs:m2m2m(over)"
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Under,47,11,False,,5,2,5,0.8,40.0,5,0,"drag:m2m(under,drop) | bs:m2m(drop,under)"
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,47,9,False,,4,2,4,0.5,33.3,3,1,Bs:m2m(flathedge) | [app] defense: Token Press - Man-to-Man (Flat Hedge)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Ice,47,4,False,,2,2,2,1.0,50.0,2,0,dho-pass-cut corner;pinch-split:m2m(ice) | [app] 77 77: Man-to-Man (Ice)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),hh,47,2,False,,1,1,1,3.0,100.0,1,0,5out(bs):m2m(HH)
+Banked,Coe Kohawks,Unknown,Ball screen,DHO,Defender x screen x coverage,(no jersey),Switch,1,100,True,,1,1,1,0.0,0.0,1,0,DHO:m2m(Switch)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),2-3,7,29,False,,2,1,2,0.0,0.0,2,0,:2-2-1(2-3)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,7,29,False,,2,1,2,1.0,50.0,2,0,:m2m(press)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Over,7,14,False,,1,1,1,0.0,0.0,1,0,":m2m(over,drop)"
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,7,14,False,,1,1,1,1.4,,0,0,:m2m(switch)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),backdoor,7,14,False,,1,1,0,,,0,1,swing-pinch-away-split:m2m (((BACKDOOR)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Drop,47,28,False,(no jersey),13,4,12,0.82,33.3,9,1,"bs:m2m(over,drop) | BS:m2m(drop)"
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,High Hedge,47,21,False,(no jersey),10,2,10,1.54,75.0,8,1,[app] Motion: Man-to-Man (High Hedge) | 41(B2):m2m(high hedge)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Switch,47,15,False,(no jersey),7,3,6,1.3,50.0,4,0,bs:m2m(switch) | bs:m2m(SWITCH)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Over,47,11,False,(no jersey),5,3,5,0.6,25.0,4,0,"bs:m2m(over,drop) | bs:m2m2m(over)"
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Under,47,11,False,(no jersey),5,2,5,0.8,40.0,5,0,"drag:m2m(under,drop) | bs:m2m(drop,under)"
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,47,9,False,(no jersey),4,2,4,0.5,33.3,3,1,Bs:m2m(flathedge) | [app] defense: Token Press - Man-to-Man (Flat Hedge)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Ice,47,4,False,(no jersey),2,2,2,1.0,50.0,2,0,dho-pass-cut corner;pinch-split:m2m(ice) | [app] 77 77: Man-to-Man (Ice)
+Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,hh,47,2,False,(no jersey),1,1,1,3.0,100.0,1,0,5out(bs):m2m(HH)
+Banked,Coe Kohawks,Unknown,Ball screen,DHO,Screen x coverage,,Switch,1,100,True,(no jersey),1,1,1,0.0,0.0,1,0,DHO:m2m(Switch)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,2-3,7,29,False,(no jersey),2,1,2,0.0,0.0,2,0,:2-2-1(2-3)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,press,7,29,False,(no jersey),2,1,2,1.0,50.0,2,0,:m2m(press)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,Over,7,14,False,(no jersey),1,1,1,0.0,0.0,1,0,":m2m(over,drop)"
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,Switch,7,14,False,(no jersey),1,1,1,1.4,,0,0,:m2m(switch)
+Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,backdoor,7,14,False,(no jersey),1,1,0,,,0,1,swing-pinch-away-split:m2m (((BACKDOOR)

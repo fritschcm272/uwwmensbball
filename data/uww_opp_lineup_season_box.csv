@@ -1,7 +1,7 @@
 lineup,GP,MIN,+/-,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,REB,AST,STL,BLK,TO,PF,FG%,3P%,FT%
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",8,64.1,25.0,140,57,104,13,25,13,25,22,44,66,32,9,3,16,18,54.8,52.0,52.0
-"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",4,17.8,7.0,35,15,31,3,9,2,3,6,11,17,6,6,0,6,6,48.4,33.3,66.7
-"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",6,17.3,17.0,34,15,31,3,11,1,1,4,14,18,10,4,2,1,8,48.4,27.3,100.0
+"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",9,65.3,31.0,146,59,106,15,27,13,25,22,45,67,34,10,3,16,19,55.7,55.6,52.0
+"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",5,24.5,3.0,41,17,41,3,10,4,5,9,15,24,7,7,0,8,9,41.5,30.0,80.0
+"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",7,19.5,14.0,36,15,33,3,12,3,4,4,15,19,10,4,4,2,9,45.5,25.0,75.0
 "Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",5,13.7,2.0,20,8,22,1,7,3,4,7,10,17,4,3,1,4,3,36.4,14.3,75.0
 "Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr, Zach Strauss",6,11.1,3.0,21,7,14,2,5,5,6,2,9,11,5,3,1,6,1,50.0,40.0,83.3
 "C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",3,8.7,7.0,27,10,16,4,6,3,3,1,5,6,6,4,0,1,2,62.5,66.7,100.0
@@ -12,106 +12,127 @@ lineup,GP,MIN,+/-,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,REB,AST,STL,BLK,TO,PF,
 "C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",4,5.8,-6.0,11,4,5,1,1,2,2,2,3,5,2,1,0,4,5,80.0,100.0,100.0
 "C. Reece Breitenbach, Jackson Newell, Kanyon Bryte, Will Wehr, Zach Strauss",2,5.3,6.0,14,5,10,3,5,1,2,2,2,4,4,3,0,0,1,50.0,60.0,50.0
 "C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",2,5.1,-3.0,5,2,8,1,4,0,1,1,4,5,1,3,0,1,3,25.0,25.0,0.0
+"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",2,4.8,-7.0,7,3,7,1,3,0,0,1,2,3,1,1,0,3,4,42.9,33.3,
+"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Zach Strauss",4,4.8,-4.0,7,3,6,1,4,0,0,0,3,3,2,1,1,1,4,50.0,25.0,
 "C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",4,4.8,2.0,7,2,5,1,2,2,3,1,6,7,1,2,1,2,1,40.0,50.0,66.7
 "Aleks Jajic, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",2,4.5,-4.0,2,1,11,0,2,0,0,3,5,8,1,1,1,0,0,9.1,0.0,
 "C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",2,4.2,-7.0,2,1,4,0,3,0,0,0,1,1,1,0,0,2,1,25.0,0.0,
 "Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",2,4.1,-5.0,10,4,6,2,4,0,0,0,1,1,2,0,1,1,4,66.7,50.0,
+"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr",3,3.9,-3.0,5,2,6,0,2,1,2,0,1,1,2,2,2,2,2,33.3,0.0,50.0
 "Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",2,3.9,-7.0,5,1,7,1,2,2,2,1,3,4,1,1,1,0,1,14.3,50.0,100.0
 "Austin Beeson, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",2,3.5,-4.0,3,0,6,0,1,3,4,1,2,3,0,1,1,1,3,0.0,0.0,75.0
+"C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",2,3.4,-8.0,2,1,6,0,3,0,2,2,2,4,1,0,0,1,1,16.7,0.0,0.0
 "Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",2,3.4,-3.0,6,3,5,0,1,0,1,1,4,5,0,0,0,2,2,60.0,0.0,0.0
-"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr",2,3.4,-1.0,5,2,5,0,1,1,2,0,1,1,2,2,2,1,1,40.0,0.0,50.0
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Zach Strauss",3,3.2,-7.0,2,1,4,0,3,0,0,0,2,2,1,1,1,1,4,25.0,0.0,
-"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",1,3.1,-5.0,4,2,4,0,2,0,0,1,2,3,1,0,0,3,2,50.0,0.0,
 "Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Kanyon Bryte, Zach Strauss",2,3.1,7.0,9,4,7,1,3,0,0,2,1,3,1,3,0,1,2,57.1,33.3,
 "C. Reece Breitenbach, Jackson Bowman, Joseph Haubert, Kanyon Bryte, Zach Strauss",1,2.9,2.0,6,2,3,2,2,0,0,0,1,1,0,0,0,2,1,66.7,100.0,
+"Austin Beeson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",2,2.8,0.0,4,2,6,0,2,0,0,3,2,5,1,0,0,2,2,33.3,0.0,
 "Dominic Rhoden, Jackson Bowman, Jackson Newell, Joey Cook, Zach Strauss",1,2.8,-1.0,5,1,1,1,1,2,4,2,2,4,1,1,0,2,0,100.0,100.0,50.0
 "Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",1,2.8,0.0,4,1,3,0,0,2,2,1,1,2,0,0,0,1,1,33.3,,100.0
+"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell",3,2.8,-2.0,4,2,5,0,2,0,0,1,1,2,1,0,0,1,2,40.0,0.0,
 "Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",2,2.7,1.0,7,1,3,1,2,4,4,1,2,3,1,1,0,2,0,33.3,50.0,100.0
+"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",2,2.6,-4.0,1,0,4,0,2,1,4,2,0,2,0,0,0,0,2,0.0,0.0,25.0
 "Austin Beeson, C. Reece Breitenbach, Jackson Bowman, Kanyon Bryte, Zach Strauss",1,2.5,-2.0,2,1,3,0,1,0,0,0,2,2,1,0,0,1,0,33.3,0.0,
 "Aleks Jajic, Dominic Rhoden, Kanyon Bryte, Will Wehr, Zach Strauss",1,2.4,1.0,6,2,3,0,1,2,3,1,1,2,0,0,0,0,0,66.7,0.0,66.7
+"Dominic Rhoden, Jackson Bowman, Joey Cook, Kanyon Bryte, Zach Strauss",1,2.3,-3.0,2,1,3,0,1,0,0,0,2,2,1,0,0,1,0,33.3,0.0,
 "Aleks Jajic, Amani Robinson, Ethan Anderson, Kaleb Wilgenbusch, Will Wehr",1,2.3,0.0,4,2,4,0,1,0,0,0,2,2,1,0,0,1,1,50.0,0.0,
-"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell",2,2.2,-2.0,4,2,4,0,1,0,0,1,0,1,1,0,0,1,1,50.0,0.0,
-"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Wyatt Srsen",1,2.1,1.0,4,1,3,0,0,2,2,2,2,4,0,0,0,1,1,33.3,,100.0
+"Amani Robinson, Dominic Rhoden, Jackson Bowman, Will Wehr, Wyatt Srsen",1,2.3,-5.0,2,1,3,0,0,0,0,1,0,1,0,1,0,2,0,33.3,,
+"Amani Robinson, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",2,2.2,2.0,5,2,4,1,1,0,0,0,3,3,1,1,1,1,1,50.0,100.0,
 "Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte",1,2.1,3.0,8,2,3,0,0,4,5,2,2,4,0,1,0,0,1,66.7,,80.0
 "Adin Kurak, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,2.1,-2.0,3,1,1,0,0,1,2,1,1,2,1,0,0,1,1,100.0,,50.0
+"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Wyatt Srsen",1,2.1,1.0,4,1,3,0,0,2,2,2,2,4,0,0,0,1,1,33.3,,100.0
 "Amani Robinson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",1,2.0,-1.0,2,0,1,0,0,2,3,0,2,2,0,0,0,2,0,0.0,,66.7
-"C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson, Jackson Bowman, Kanyon Bryte",1,1.9,7.0,7,3,4,1,2,0,0,0,2,2,3,1,0,0,0,75.0,50.0,
 "Aleks Jajic, C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.9,2.0,4,1,3,0,0,2,2,1,2,3,1,0,1,0,0,33.3,,100.0
 "Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",1,1.9,1.0,2,1,3,0,2,0,2,1,3,4,1,0,0,1,1,33.3,0.0,0.0
+"C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson, Jackson Bowman, Kanyon Bryte",1,1.9,7.0,7,3,4,1,2,0,0,0,2,2,3,1,0,0,0,75.0,50.0,
 "Amani Robinson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",1,1.9,1.0,1,0,2,0,0,1,3,0,1,1,0,1,0,0,1,0.0,,33.3
 "Austin Beeson, C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Zach Strauss",1,1.8,-1.0,2,1,2,0,1,0,0,0,1,1,1,0,0,0,1,50.0,0.0,
 "Aleks Jajic, Amani Robinson, Dominic Rhoden, Kanyon Bryte, Zach Strauss",1,1.8,-1.0,2,0,1,0,0,2,3,1,1,2,0,0,0,0,1,0.0,,66.7
-"Dominic Rhoden, Jackson Bowman, Jackson Newell, Wyatt Srsen, Zach Strauss",1,1.7,1.0,7,2,4,1,2,2,3,1,2,3,1,1,0,2,3,50.0,50.0,66.7
 "Aleks Jajic, Austin Beeson, Dominic Rhoden, Kanyon Bryte, Will Wehr",1,1.7,5.0,6,3,3,0,0,0,0,0,3,3,0,0,0,0,2,100.0,,
-"Austin Beeson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",1,1.6,-2.0,2,1,1,0,0,0,0,0,0,0,1,0,0,1,2,100.0,,
-"Aleks Jajic, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",1,1.6,-6.0,0,0,1,0,0,0,0,0,1,1,0,0,0,2,3,0.0,,
+"Dominic Rhoden, Jackson Bowman, Jackson Newell, Wyatt Srsen, Zach Strauss",1,1.7,1.0,7,2,4,1,2,2,3,1,2,3,1,1,0,2,3,50.0,50.0,66.7
 "Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",1,1.6,-3.0,0,0,2,0,0,0,0,2,1,3,0,0,0,1,0,0.0,,
-"Amani Robinson, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",1,1.5,0.0,2,1,3,0,0,0,0,0,2,2,1,0,1,0,0,33.3,,
+"Aleks Jajic, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",1,1.6,-6.0,0,0,1,0,0,0,0,0,1,1,0,0,0,2,3,0.0,,
+"Jackson Newell, Joey Cook, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.5,2.0,2,1,2,0,1,0,0,0,2,2,0,0,0,0,0,50.0,0.0,
 "Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",2,1.4,-5.0,1,0,2,0,1,1,1,1,0,1,0,0,0,2,1,0.0,0.0,100.0
-"Aleks Jajic, Amani Robinson, Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",1,1.4,0.0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,,,
 "Aleks Jajic, Austin Beeson, C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch",1,1.4,-3.0,0,0,4,0,0,0,0,2,1,3,0,0,0,0,2,0.0,,
-"Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.3,2.0,4,1,1,0,0,2,3,0,2,2,1,0,0,0,0,100.0,,66.7
-"Amani Robinson, C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.3,2.0,4,0,1,0,0,4,4,0,0,0,0,1,0,0,0,0.0,,100.0
+"Aleks Jajic, Amani Robinson, Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",1,1.4,0.0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,,,
 "Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",1,1.3,1.0,4,1,1,1,1,1,4,2,0,2,1,0,0,0,0,100.0,100.0,25.0
-"C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.3,-1.0,2,1,2,0,0,0,2,1,2,3,1,0,0,0,0,50.0,,0.0
+"Amani Robinson, C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.3,2.0,4,0,1,0,0,4,4,0,0,0,0,1,0,0,0,0.0,,100.0
+"Aleks Jajic, Amani Robinson, Kaleb Wilgenbusch, Will Wehr, Wyatt Srsen",1,1.3,0.0,4,2,2,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,
+"Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.3,2.0,4,1,1,0,0,2,3,0,2,2,1,0,0,0,0,100.0,,66.7
 "Austin Beeson, Dominic Rhoden, Jackson Newell, Will Wehr, Zach Strauss",1,1.3,-1.0,2,1,2,0,1,0,0,0,1,1,0,0,0,1,0,50.0,0.0,
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",1,1.2,1.0,1,0,2,0,1,1,4,2,0,2,0,0,0,0,0,0.0,0.0,25.0
-"Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",1,1.2,2.0,2,1,4,0,1,0,1,3,1,4,0,0,0,0,0,25.0,0.0,0.0
 "C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Kanyon Bryte",1,1.2,0.0,2,1,2,0,0,0,0,0,2,2,0,0,0,0,1,50.0,,
+"Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",1,1.2,2.0,2,1,4,0,1,0,1,3,1,4,0,0,0,0,0,25.0,0.0,0.0
+"Amani Robinson, Austin Beeson, Coehn Nitzel, Joey Cook, Levi Rubin",1,1.2,4.0,4,2,3,0,0,0,0,1,2,3,0,1,0,0,0,66.7,,
 "Austin Beeson, C. Reece Breitenbach, Jackson Newell, Kanyon Bryte, Zach Strauss",1,1.2,0.0,0,0,0,0,0,0,0,0,2,2,0,0,1,2,1,,,
 "Adin Kurak, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Zach Strauss",1,1.2,5.0,5,2,2,1,1,0,0,0,2,2,2,0,1,0,0,100.0,100.0,
-"Amani Robinson, Austin Beeson, Coehn Nitzel, Joey Cook, Levi Rubin",1,1.2,4.0,4,2,3,0,0,0,0,1,2,3,0,1,0,0,0,66.7,,
-"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kanyon Bryte, Zach Strauss",1,1.1,0.0,0,0,1,0,0,0,0,1,1,2,0,0,0,1,2,0.0,,
+"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Will Wehr",1,1.1,-2.0,0,0,1,0,1,0,0,0,1,1,0,0,1,1,0,0.0,0.0,
 "C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",1,1.1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,
-"Amani Robinson, Jackson Newell, Joseph Haubert, Kaleb Wilgenbusch, Will Wehr",1,1.0,3.0,3,1,1,1,1,0,1,0,1,1,1,1,0,0,0,100.0,100.0,0.0
+"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kanyon Bryte, Zach Strauss",1,1.1,0.0,0,0,1,0,0,0,0,1,1,2,0,0,0,1,2,0.0,,
+"Amani Robinson, Austin Beeson, Dominic Rhoden, Kanyon Bryte, Will Wehr",1,1.1,-2.0,0,0,0,0,0,0,1,0,1,1,0,0,0,1,2,,,0.0
+"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr",2,1.0,-4.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,2,0.0,0.0,
 "Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch",1,1.0,-2.0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0.0,,
+"Aleks Jajic, Amani Robinson, Ethan Anderson, Jay Akin, Levi Rubin",1,1.0,3.0,3,1,1,1,1,0,1,0,0,0,1,2,0,0,0,100.0,100.0,0.0
+"Amani Robinson, Jackson Newell, Joseph Haubert, Kaleb Wilgenbusch, Will Wehr",1,1.0,3.0,3,1,1,1,1,0,1,0,1,1,1,1,0,0,0,100.0,100.0,0.0
+"Dominic Rhoden, Jackson Newell, Joey Cook, Kaleb Wilgenbusch, Kanyon Bryte",1,1.0,-4.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0.0,0.0,
 "Aleks Jajic, Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,1.0,2.0,2,1,1,0,0,0,0,0,1,1,1,0,0,0,0,100.0,,
-"Aleks Jajic, Austin Beeson, Blake Colvin, Ethan Anderson, Wyatt Srsen",1,0.9,1.0,3,1,2,1,2,0,0,1,0,1,1,0,0,0,1,50.0,50.0,
 "Amani Robinson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Zach Strauss",1,0.9,0.0,0,0,2,0,0,0,0,1,1,2,0,1,0,0,1,0.0,,
-"Aleks Jajic, Austin Beeson, Blake Colvin, Jackson Newell, Wyatt Srsen",1,0.8,0.0,3,1,1,1,1,0,0,0,0,0,0,0,0,0,0,100.0,100.0,
+"Adin Kurak, Benno Cooper, Jay Akin, Levi Rubin, Rylen Stiegelmeyer",1,0.9,-3.0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0.0,,
+"Aleks Jajic, Austin Beeson, Blake Colvin, Ethan Anderson, Wyatt Srsen",1,0.9,1.0,3,1,2,1,2,0,0,1,0,1,1,0,0,0,1,50.0,50.0,
 "Aleks Jajic, Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",1,0.8,1.0,1,0,0,0,0,1,2,1,1,2,0,0,0,0,0,,,50.0
-"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",1,0.8,-2.0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,1,0.0,0.0,
-"Amani Robinson, C. Reece Breitenbach, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",1,0.8,-1.0,2,1,1,0,0,0,0,0,1,1,1,0,0,0,1,100.0,,
 "Amani Robinson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Zach Strauss",1,0.8,0.0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0.0,,
+"Aleks Jajic, Austin Beeson, Blake Colvin, Jackson Newell, Wyatt Srsen",1,0.8,0.0,3,1,1,1,1,0,0,0,0,0,0,0,0,0,0,100.0,100.0,
 "Amani Robinson, Jay Akin, Joey Cook, Joseph Haubert, Levi Rubin",1,0.8,3.0,3,1,1,1,1,0,0,0,1,1,1,0,0,0,0,100.0,100.0,
-"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Will Wehr",1,0.8,-2.0,2,0,0,0,0,2,2,0,1,1,0,0,0,2,1,,,100.0
+"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",1,0.8,-2.0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,1,0.0,0.0,
 "Austin Beeson, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss",1,0.8,3.0,3,1,1,1,1,0,0,0,1,1,1,1,0,1,0,100.0,100.0,
+"Amani Robinson, C. Reece Breitenbach, Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",1,0.8,-1.0,2,1,1,0,0,0,0,0,1,1,1,0,0,0,1,100.0,,
+"Austin Beeson, Blake Colvin, Jackson Bowman, Jackson Newell, Will Wehr",1,0.8,-2.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0.0,0.0,
 "Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",1,0.8,3.0,3,1,1,0,0,1,2,1,1,2,1,0,0,0,0,100.0,,50.0
+"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Will Wehr",1,0.8,-2.0,2,0,0,0,0,2,2,0,1,1,0,0,0,2,1,,,100.0
+"Dominic Rhoden, Jackson Bowman, Joey Cook, Kaleb Wilgenbusch, Kanyon Bryte",1,0.8,-1.0,2,0,0,0,0,2,4,1,0,1,0,0,0,0,0,,,50.0
+"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Kanyon Bryte, Zach Strauss",1,0.7,2.0,2,0,0,0,0,2,2,0,1,1,0,0,0,0,0,,,100.0
+"Aleks Jajic, Ethan Anderson, Jackson Newell, Jay Akin, Levi Rubin",1,0.7,0.0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,
+"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Kaleb Wilgenbusch",1,0.7,-3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,
 "Austin Beeson, Jackson Bowman, Kanyon Bryte, Will Wehr, Zach Strauss",1,0.7,5.0,5,1,2,0,0,3,3,1,1,2,0,1,0,0,0,50.0,,100.0
 "Austin Beeson, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",1,0.7,0.0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,1,0.0,0.0,
 "Adam Awender, Benno Cooper, Jay Akin, Joey Cook, Levi Rubin",1,0.7,-1.0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,1,0.0,0.0,
-"Aleks Jajic, Ethan Anderson, Jackson Newell, Jay Akin, Levi Rubin",1,0.7,0.0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,
-"C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Kanyon Bryte, Zach Strauss",1,0.7,2.0,2,0,0,0,0,2,2,0,1,1,0,0,0,0,0,,,100.0
-"Adam Awender, Aleks Jajic, Austin Beeson, Jackson Newell, Kaleb Wilgenbusch",1,0.7,-3.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,
-"Ethan Anderson, Joey Cook, Joseph Haubert, Levi Rubin, Wyatt Srsen",1,0.6,0.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0.0,0.0,
-"C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson, Kanyon Bryte, Will Wehr",1,0.6,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,,,
-"Amani Robinson, Jay Akin, Joseph Haubert, Kaleb Wilgenbusch, Levi Rubin",1,0.6,4.0,4,2,4,0,0,0,0,1,0,1,0,1,0,0,0,50.0,,
-"Aleks Jajic, Austin Beeson, Ethan Anderson, Jackson Newell, Levi Rubin",1,0.6,0.0,0,0,2,0,2,0,0,1,1,2,0,0,0,0,0,0.0,0.0,
+"Austin Beeson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Wyatt Srsen",1,0.7,1.0,1,0,0,0,0,1,2,1,1,2,0,0,0,0,0,,,50.0
 "Amani Robinson, Austin Beeson, Ethan Anderson, Joey Cook, Levi Rubin",1,0.6,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,,,
-"Amani Robinson, Ethan Anderson, Joey Cook, Kaleb Wilgenbusch, Will Wehr",1,0.5,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,,,
+"Ethan Anderson, Joey Cook, Joseph Haubert, Levi Rubin, Wyatt Srsen",1,0.6,0.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0.0,0.0,
+"Aleks Jajic, Austin Beeson, Ethan Anderson, Jackson Newell, Levi Rubin",1,0.6,0.0,0,0,2,0,2,0,0,1,1,2,0,0,0,0,0,0.0,0.0,
+"Austin Beeson, Blake Colvin, Jackson Bowman, Kanyon Bryte, Will Wehr",1,0.6,-3.0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,,,0.0
+"Aleks Jajic, Amani Robinson, Ethan Anderson, Levi Rubin, Wyatt Srsen",1,0.6,-2.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,
+"Amani Robinson, Jay Akin, Joseph Haubert, Kaleb Wilgenbusch, Levi Rubin",1,0.6,4.0,4,2,4,0,0,0,0,1,0,1,0,1,0,0,0,50.0,,
+"C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson, Kanyon Bryte, Will Wehr",1,0.6,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,,,
+"Blake Colvin, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",1,0.5,0.0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,100.0,,
+"Jackson Bowman, Jackson Newell, Joey Cook, Kaleb Wilgenbusch, Zach Strauss",1,0.5,0.0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,0,0.0,0.0,
 "C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr",1,0.5,-2.0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,,,
-"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",2,0.4,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,
-"Benno Cooper, Blake Colvin, Jay Akin, John Elbe, Levi Rubin",1,0.4,-2.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0.0,0.0,
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Will Wehr, Zach Strauss",1,0.4,2.0,2,0,0,0,0,2,4,1,2,3,0,0,0,1,0,,,50.0
-"Aleks Jajic, Amani Robinson, Dominic Rhoden, Jackson Bowman, Zach Strauss",1,0.4,1.0,1,0,0,0,0,1,2,1,0,1,0,0,0,0,0,,,50.0
+"Amani Robinson, Ethan Anderson, Joey Cook, Kaleb Wilgenbusch, Will Wehr",1,0.5,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,,,
 "Amani Robinson, Austin Beeson, Ethan Anderson, Joey Cook, Will Wehr",1,0.4,1.0,1,0,0,0,0,1,2,1,0,1,0,1,0,0,0,,,50.0
-"Aleks Jajic, Amani Robinson, Austin Beeson, Blake Colvin, Jackson Newell",1,0.4,0.0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,,,0.0
 "Benno Cooper, Blake Colvin, Jay Akin, John Elbe, Joseph Haubert",1,0.4,-1.0,0,0,1,0,1,0,0,0,1,1,0,0,0,0,1,0.0,0.0,
-"Aleks Jajic, Ethan Anderson, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",1,0.3,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Will Wehr, Zach Strauss",1,0.4,2.0,2,0,0,0,0,2,4,1,2,3,0,0,0,1,0,,,50.0
+"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Wyatt Srsen",1,0.4,0.0,2,0,0,0,0,2,2,0,0,0,0,0,0,0,0,,,100.0
+"Benno Cooper, Blake Colvin, Jay Akin, John Elbe, Levi Rubin",1,0.4,-2.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0.0,0.0,
+"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",2,0.4,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,
+"Aleks Jajic, Amani Robinson, Dominic Rhoden, Jackson Bowman, Zach Strauss",1,0.4,1.0,1,0,0,0,0,1,2,1,0,1,0,0,0,0,0,,,50.0
+"Aleks Jajic, Amani Robinson, Austin Beeson, Blake Colvin, Jackson Newell",1,0.4,0.0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,,,0.0
+"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte",1,0.4,-1.0,1,0,0,0,0,1,2,0,0,0,0,0,0,0,1,,,50.0
 "Adam Awender, Aleks Jajic, Austin Beeson, C. Reece Breitenbach, Kanyon Bryte",1,0.3,0.0,0,0,0,0,0,0,0,0,1,1,0,0,0,2,1,,,
+"Aleks Jajic, Ethan Anderson, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",1,0.3,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
 "Aleks Jajic, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",1,0.3,0.0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0.0,0.0,
 "Blake Colvin, Ethan Anderson, Joey Cook, Levi Rubin, Wyatt Srsen",1,0.3,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
-"Aleks Jajic, Amani Robinson, Dominic Rhoden, Jackson Newell, Zach Strauss",1,0.2,1.0,2,1,1,0,0,0,0,0,1,1,0,0,0,0,1,100.0,,
-"Aleks Jajic, Dominic Rhoden, Jackson Bowman, Will Wehr, Zach Strauss",1,0.2,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
+"Amani Robinson, Austin Beeson, Dominic Rhoden, Jackson Bowman, Will Wehr",1,0.3,2.0,2,0,0,0,0,2,2,0,1,1,0,0,0,0,0,,,100.0
+"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Wyatt Srsen",1,0.3,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
 "Aleks Jajic, Amani Robinson, Austin Beeson, Jackson Newell, Zach Strauss",1,0.2,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
-"Adin Kurak, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",1,0.2,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
-"Adin Kurak, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",1,0.2,0.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,
+"Aleks Jajic, Amani Robinson, Dominic Rhoden, Jackson Newell, Zach Strauss",1,0.2,1.0,2,1,1,0,0,0,0,0,1,1,0,0,0,0,1,100.0,,
 "Ethan Anderson, Jay Akin, Joey Cook, Joseph Haubert, Levi Rubin",1,0.2,3.0,3,1,1,1,1,0,0,0,1,1,1,0,0,0,0,100.0,100.0,
+"Adin Kurak, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",1,0.2,0.0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0.0,,
 "Benno Cooper, Blake Colvin, Jay Akin, Joseph Haubert, Levi Rubin",1,0.2,0.0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,,,
-"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr",1,0.2,-1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
-"Aleks Jajic, Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",1,0.1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"Blake Colvin, Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr",1,0.2,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,
+"Adin Kurak, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Will Wehr",1,0.2,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
+"Aleks Jajic, Dominic Rhoden, Jackson Bowman, Will Wehr, Zach Strauss",1,0.2,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
 "Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss",1,0.1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
+"Aleks Jajic, Austin Beeson, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",1,0.1,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
 "Aleks Jajic, Austin Beeson, Dominic Rhoden, Jay Akin, Kaleb Wilgenbusch",1,0.0,-2.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,
 "Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Will Wehr, Zach Strauss",1,0.0,2.0,2,0,0,0,0,2,2,0,0,0,0,0,0,0,0,,,100.0
-"Amani Robinson, Benno Cooper, Jay Akin, Joseph Haubert, Levi Rubin",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
 "Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,
+"Amani Robinson, Benno Cooper, Jay Akin, Joseph Haubert, Levi Rubin",1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,

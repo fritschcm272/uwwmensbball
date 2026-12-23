@@ -1,23 +1,23 @@
 scouted_opponent,side,team,action,possessions,pct,tagged_possessions,games,order
-Coe Kohawks,Banked,Alma Scots,No action tagged,42,56.8,74,1,0
-Coe Kohawks,Banked,Alma Scots,Ball screen (any),22,29.7,74,1,1
-Coe Kohawks,Banked,Alma Scots,"DHO / handoff (incl. Zoom, Pistol, Give)",5,6.8,74,1,2
-Coe Kohawks,Banked,Alma Scots,Swing / ball reversal,0,0.0,74,1,3
-Coe Kohawks,Banked,Alma Scots,Pinch post (throw / pass to the pinch),0,0.0,74,1,4
-Coe Kohawks,Banked,Alma Scots,Down screen,3,4.1,74,1,5
-Coe Kohawks,Banked,Alma Scots,Isolation,0,0.0,74,1,6
-Coe Kohawks,Banked,Alma Scots,Post entry / throw to the 5,0,0.0,74,1,7
-Coe Kohawks,Banked,Alma Scots,Split action (incl. split scissors),0,0.0,74,1,8
-Coe Kohawks,Banked,Alma Scots,Over,0,0.0,74,1,9
-Coe Kohawks,Banked,Alma Scots,"Cuts (backdoor, slot, shallow, flash)",0,0.0,74,1,10
-Coe Kohawks,Banked,Alma Scots,Flare,2,2.7,74,1,11
-Coe Kohawks,Banked,Alma Scots,Stagger,0,0.0,74,1,12
-Coe Kohawks,Banked,Alma Scots,Cross / back screen,0,0.0,74,1,13
-Coe Kohawks,Banked,Alma Scots,Scissors,0,0.0,74,1,14
-Coe Kohawks,Banked,Alma Scots,Pass to corner,0,0.0,74,1,15
-Coe Kohawks,Banked,Alma Scots,Ghost,0,0.0,74,1,16
-Coe Kohawks,Banked,Alma Scots,Rifle,0,0.0,74,1,17
-Coe Kohawks,Banked,Alma Scots,Wide pin,0,0.0,74,1,18
+Coe Kohawks,Banked,Alma Scots,No action tagged,44,61.1,72,1,0
+Coe Kohawks,Banked,Alma Scots,Ball screen (any),20,27.8,72,1,1
+Coe Kohawks,Banked,Alma Scots,"DHO / handoff (incl. Zoom, Pistol, Give)",5,6.9,72,1,2
+Coe Kohawks,Banked,Alma Scots,Swing / ball reversal,0,0.0,72,1,3
+Coe Kohawks,Banked,Alma Scots,Pinch post (throw / pass to the pinch),0,0.0,72,1,4
+Coe Kohawks,Banked,Alma Scots,Down screen,3,4.2,72,1,5
+Coe Kohawks,Banked,Alma Scots,Isolation,0,0.0,72,1,6
+Coe Kohawks,Banked,Alma Scots,Post entry / throw to the 5,0,0.0,72,1,7
+Coe Kohawks,Banked,Alma Scots,Split action (incl. split scissors),0,0.0,72,1,8
+Coe Kohawks,Banked,Alma Scots,Over,0,0.0,72,1,9
+Coe Kohawks,Banked,Alma Scots,"Cuts (backdoor, slot, shallow, flash)",0,0.0,72,1,10
+Coe Kohawks,Banked,Alma Scots,Flare,0,0.0,72,1,11
+Coe Kohawks,Banked,Alma Scots,Stagger,0,0.0,72,1,12
+Coe Kohawks,Banked,Alma Scots,Cross / back screen,0,0.0,72,1,13
+Coe Kohawks,Banked,Alma Scots,Scissors,0,0.0,72,1,14
+Coe Kohawks,Banked,Alma Scots,Pass to corner,0,0.0,72,1,15
+Coe Kohawks,Banked,Alma Scots,Ghost,0,0.0,72,1,16
+Coe Kohawks,Banked,Alma Scots,Rifle,0,0.0,72,1,17
+Coe Kohawks,Banked,Alma Scots,Wide pin,0,0.0,72,1,18
 Coe Kohawks,Banked,Central (IA),No action tagged,75,94.9,79,1,0
 Coe Kohawks,Banked,Central (IA),Ball screen (any),0,0.0,79,1,1
 Coe Kohawks,Banked,Central (IA),"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,79,1,2
@@ -56,6 +56,25 @@ Coe Kohawks,Banked,Coe College Kohawks,Pass to corner,0,0.0,73,1,15
 Coe Kohawks,Banked,Coe College Kohawks,Ghost,0,0.0,73,1,16
 Coe Kohawks,Banked,Coe College Kohawks,Rifle,0,0.0,73,1,17
 Coe Kohawks,Banked,Coe College Kohawks,Wide pin,0,0.0,73,1,18
+Coe Kohawks,Banked,Earlham College Quakers,No action tagged,43,65.2,66,1,0
+Coe Kohawks,Banked,Earlham College Quakers,Ball screen (any),16,24.2,66,1,1
+Coe Kohawks,Banked,Earlham College Quakers,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,66,1,2
+Coe Kohawks,Banked,Earlham College Quakers,Swing / ball reversal,0,0.0,66,1,3
+Coe Kohawks,Banked,Earlham College Quakers,Pinch post (throw / pass to the pinch),0,0.0,66,1,4
+Coe Kohawks,Banked,Earlham College Quakers,Down screen,3,4.5,66,1,5
+Coe Kohawks,Banked,Earlham College Quakers,Isolation,0,0.0,66,1,6
+Coe Kohawks,Banked,Earlham College Quakers,Post entry / throw to the 5,0,0.0,66,1,7
+Coe Kohawks,Banked,Earlham College Quakers,Split action (incl. split scissors),0,0.0,66,1,8
+Coe Kohawks,Banked,Earlham College Quakers,Over,0,0.0,66,1,9
+Coe Kohawks,Banked,Earlham College Quakers,"Cuts (backdoor, slot, shallow, flash)",0,0.0,66,1,10
+Coe Kohawks,Banked,Earlham College Quakers,Flare,4,6.1,66,1,11
+Coe Kohawks,Banked,Earlham College Quakers,Stagger,0,0.0,66,1,12
+Coe Kohawks,Banked,Earlham College Quakers,Cross / back screen,0,0.0,66,1,13
+Coe Kohawks,Banked,Earlham College Quakers,Scissors,0,0.0,66,1,14
+Coe Kohawks,Banked,Earlham College Quakers,Pass to corner,0,0.0,66,1,15
+Coe Kohawks,Banked,Earlham College Quakers,Ghost,0,0.0,66,1,16
+Coe Kohawks,Banked,Earlham College Quakers,Rifle,0,0.0,66,1,17
+Coe Kohawks,Banked,Earlham College Quakers,Wide pin,0,0.0,66,1,18
 Coe Kohawks,Banked,North Central (MN) Rams,No action tagged,89,97.8,91,1,0
 Coe Kohawks,Banked,North Central (MN) Rams,Ball screen (any),1,1.1,91,1,1
 Coe Kohawks,Banked,North Central (MN) Rams,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,91,1,2
@@ -75,44 +94,25 @@ Coe Kohawks,Banked,North Central (MN) Rams,Pass to corner,0,0.0,91,1,15
 Coe Kohawks,Banked,North Central (MN) Rams,Ghost,0,0.0,91,1,16
 Coe Kohawks,Banked,North Central (MN) Rams,Rifle,0,0.0,91,1,17
 Coe Kohawks,Banked,North Central (MN) Rams,Wide pin,0,0.0,91,1,18
-Coe Kohawks,Banked,St. Norbert Green Knights,No action tagged,53,39.8,133,2,0
-Coe Kohawks,Banked,St. Norbert Green Knights,Ball screen (any),32,24.1,133,2,1
-Coe Kohawks,Banked,St. Norbert Green Knights,"DHO / handoff (incl. Zoom, Pistol, Give)",15,11.3,133,2,2
-Coe Kohawks,Banked,St. Norbert Green Knights,Swing / ball reversal,2,1.5,133,2,3
-Coe Kohawks,Banked,St. Norbert Green Knights,Pinch post (throw / pass to the pinch),0,0.0,133,2,4
-Coe Kohawks,Banked,St. Norbert Green Knights,Down screen,13,9.8,133,2,5
-Coe Kohawks,Banked,St. Norbert Green Knights,Isolation,0,0.0,133,2,6
-Coe Kohawks,Banked,St. Norbert Green Knights,Post entry / throw to the 5,0,0.0,133,2,7
-Coe Kohawks,Banked,St. Norbert Green Knights,Split action (incl. split scissors),0,0.0,133,2,8
-Coe Kohawks,Banked,St. Norbert Green Knights,Over,1,0.8,133,2,9
-Coe Kohawks,Banked,St. Norbert Green Knights,"Cuts (backdoor, slot, shallow, flash)",0,0.0,133,2,10
-Coe Kohawks,Banked,St. Norbert Green Knights,Flare,16,12.0,133,2,11
-Coe Kohawks,Banked,St. Norbert Green Knights,Stagger,6,4.5,133,2,12
-Coe Kohawks,Banked,St. Norbert Green Knights,Cross / back screen,0,0.0,133,2,13
-Coe Kohawks,Banked,St. Norbert Green Knights,Scissors,0,0.0,133,2,14
-Coe Kohawks,Banked,St. Norbert Green Knights,Pass to corner,0,0.0,133,2,15
-Coe Kohawks,Banked,St. Norbert Green Knights,Ghost,0,0.0,133,2,16
-Coe Kohawks,Banked,St. Norbert Green Knights,Rifle,0,0.0,133,2,17
-Coe Kohawks,Banked,St. Norbert Green Knights,Wide pin,0,0.0,133,2,18
-Coe Kohawks,Banked,St. Olaf Oles,No action tagged,74,89.2,83,1,0
-Coe Kohawks,Banked,St. Olaf Oles,Ball screen (any),0,0.0,83,1,1
-Coe Kohawks,Banked,St. Olaf Oles,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,83,1,2
-Coe Kohawks,Banked,St. Olaf Oles,Swing / ball reversal,0,0.0,83,1,3
-Coe Kohawks,Banked,St. Olaf Oles,Pinch post (throw / pass to the pinch),0,0.0,83,1,4
-Coe Kohawks,Banked,St. Olaf Oles,Down screen,0,0.0,83,1,5
-Coe Kohawks,Banked,St. Olaf Oles,Isolation,0,0.0,83,1,6
-Coe Kohawks,Banked,St. Olaf Oles,Post entry / throw to the 5,0,0.0,83,1,7
-Coe Kohawks,Banked,St. Olaf Oles,Split action (incl. split scissors),0,0.0,83,1,8
-Coe Kohawks,Banked,St. Olaf Oles,Over,0,0.0,83,1,9
-Coe Kohawks,Banked,St. Olaf Oles,"Cuts (backdoor, slot, shallow, flash)",0,0.0,83,1,10
-Coe Kohawks,Banked,St. Olaf Oles,Flare,0,0.0,83,1,11
-Coe Kohawks,Banked,St. Olaf Oles,Stagger,0,0.0,83,1,12
-Coe Kohawks,Banked,St. Olaf Oles,Cross / back screen,0,0.0,83,1,13
-Coe Kohawks,Banked,St. Olaf Oles,Scissors,0,0.0,83,1,14
-Coe Kohawks,Banked,St. Olaf Oles,Pass to corner,0,0.0,83,1,15
-Coe Kohawks,Banked,St. Olaf Oles,Ghost,0,0.0,83,1,16
-Coe Kohawks,Banked,St. Olaf Oles,Rifle,0,0.0,83,1,17
-Coe Kohawks,Banked,St. Olaf Oles,Wide pin,0,0.0,83,1,18
+Coe Kohawks,Banked,St. Norbert Green Knights,No action tagged,28,40.6,69,1,0
+Coe Kohawks,Banked,St. Norbert Green Knights,Ball screen (any),18,26.1,69,1,1
+Coe Kohawks,Banked,St. Norbert Green Knights,"DHO / handoff (incl. Zoom, Pistol, Give)",9,13.0,69,1,2
+Coe Kohawks,Banked,St. Norbert Green Knights,Swing / ball reversal,1,1.4,69,1,3
+Coe Kohawks,Banked,St. Norbert Green Knights,Pinch post (throw / pass to the pinch),0,0.0,69,1,4
+Coe Kohawks,Banked,St. Norbert Green Knights,Down screen,5,7.2,69,1,5
+Coe Kohawks,Banked,St. Norbert Green Knights,Isolation,0,0.0,69,1,6
+Coe Kohawks,Banked,St. Norbert Green Knights,Post entry / throw to the 5,0,0.0,69,1,7
+Coe Kohawks,Banked,St. Norbert Green Knights,Split action (incl. split scissors),0,0.0,69,1,8
+Coe Kohawks,Banked,St. Norbert Green Knights,Over,1,1.4,69,1,9
+Coe Kohawks,Banked,St. Norbert Green Knights,"Cuts (backdoor, slot, shallow, flash)",0,0.0,69,1,10
+Coe Kohawks,Banked,St. Norbert Green Knights,Flare,6,8.7,69,1,11
+Coe Kohawks,Banked,St. Norbert Green Knights,Stagger,4,5.8,69,1,12
+Coe Kohawks,Banked,St. Norbert Green Knights,Cross / back screen,0,0.0,69,1,13
+Coe Kohawks,Banked,St. Norbert Green Knights,Scissors,0,0.0,69,1,14
+Coe Kohawks,Banked,St. Norbert Green Knights,Pass to corner,0,0.0,69,1,15
+Coe Kohawks,Banked,St. Norbert Green Knights,Ghost,0,0.0,69,1,16
+Coe Kohawks,Banked,St. Norbert Green Knights,Rifle,0,0.0,69,1,17
+Coe Kohawks,Banked,St. Norbert Green Knights,Wide pin,0,0.0,69,1,18
 Coe Kohawks,Banked,Wheaton (IL),No action tagged,69,92.0,75,1,0
 Coe Kohawks,Banked,Wheaton (IL),Ball screen (any),0,0.0,75,1,1
 Coe Kohawks,Banked,Wheaton (IL),"DHO / handoff (incl. Zoom, Pistol, Give)",1,1.3,75,1,2
@@ -132,25 +132,25 @@ Coe Kohawks,Banked,Wheaton (IL),Pass to corner,0,0.0,75,1,15
 Coe Kohawks,Banked,Wheaton (IL),Ghost,0,0.0,75,1,16
 Coe Kohawks,Banked,Wheaton (IL),Rifle,0,0.0,75,1,17
 Coe Kohawks,Banked,Wheaton (IL),Wide pin,0,0.0,75,1,18
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,No action tagged,40,54.8,73,1,0
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Ball screen (any),31,42.5,73,1,1
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,"DHO / handoff (incl. Zoom, Pistol, Give)",2,2.7,73,1,2
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Swing / ball reversal,0,0.0,73,1,3
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Pinch post (throw / pass to the pinch),0,0.0,73,1,4
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Down screen,0,0.0,73,1,5
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Isolation,0,0.0,73,1,6
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Post entry / throw to the 5,0,0.0,73,1,7
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Split action (incl. split scissors),0,0.0,73,1,8
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Over,0,0.0,73,1,9
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,"Cuts (backdoor, slot, shallow, flash)",0,0.0,73,1,10
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Flare,0,0.0,73,1,11
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Stagger,0,0.0,73,1,12
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Cross / back screen,0,0.0,73,1,13
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Scissors,0,0.0,73,1,14
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Pass to corner,0,0.0,73,1,15
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Ghost,0,0.0,73,1,16
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Rifle,0,0.0,73,1,17
-Coe Kohawks,Banked,Wisconsin Lutheran Warriors,Wide pin,0,0.0,73,1,18
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,No action tagged,6,15.8,38,1,0
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Ball screen (any),26,68.4,38,1,1
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,"DHO / handoff (incl. Zoom, Pistol, Give)",9,23.7,38,1,2
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Swing / ball reversal,0,0.0,38,1,3
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Pinch post (throw / pass to the pinch),0,0.0,38,1,4
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Down screen,0,0.0,38,1,5
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Isolation,0,0.0,38,1,6
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Post entry / throw to the 5,0,0.0,38,1,7
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Split action (incl. split scissors),0,0.0,38,1,8
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Over,1,2.6,38,1,9
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,"Cuts (backdoor, slot, shallow, flash)",1,2.6,38,1,10
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Flare,5,13.2,38,1,11
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Stagger,0,0.0,38,1,12
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Cross / back screen,0,0.0,38,1,13
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Scissors,0,0.0,38,1,14
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Pass to corner,0,0.0,38,1,15
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Ghost,0,0.0,38,1,16
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Rifle,0,0.0,38,1,17
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Wide pin,0,0.0,38,1,18
 Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,No action tagged,33,45.8,72,1,0
 Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,Ball screen (any),21,29.2,72,1,1
 Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,"DHO / handoff (incl. Zoom, Pistol, Give)",11,15.3,72,1,2
@@ -170,44 +170,44 @@ Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,Pass to corner,1,1.4,72,1,15
 Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,Ghost,0,0.0,72,1,16
 Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,Rifle,0,0.0,72,1,17
 Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,Wide pin,0,0.0,72,1,18
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,No action tagged,218,49.8,438,7,0
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Ball screen (any),79,18.0,438,7,1
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,"DHO / handoff (incl. Zoom, Pistol, Give)",23,5.3,438,7,2
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Swing / ball reversal,12,2.7,438,7,3
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Pinch post (throw / pass to the pinch),0,0.0,438,7,4
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Down screen,14,3.2,438,7,5
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Isolation,0,0.0,438,7,6
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Post entry / throw to the 5,0,0.0,438,7,7
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Split action (incl. split scissors),2,0.5,438,7,8
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Over,17,3.9,438,7,9
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,"Cuts (backdoor, slot, shallow, flash)",17,3.9,438,7,10
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Flare,13,3.0,438,7,11
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Stagger,0,0.0,438,7,12
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Cross / back screen,2,0.5,438,7,13
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Scissors,0,0.0,438,7,14
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Pass to corner,1,0.2,438,7,15
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Ghost,0,0.0,438,7,16
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Rifle,0,0.0,438,7,17
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Wide pin,0,0.0,438,7,18
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,No action tagged,316,68.3,463,6,0
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Ball screen (any),84,18.1,463,6,1
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,"DHO / handoff (incl. Zoom, Pistol, Give)",27,5.8,463,6,2
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Swing / ball reversal,7,1.5,463,6,3
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Pinch post (throw / pass to the pinch),4,0.9,463,6,4
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Down screen,6,1.3,463,6,5
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Isolation,0,0.0,463,6,6
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Post entry / throw to the 5,0,0.0,463,6,7
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Split action (incl. split scissors),4,0.9,463,6,8
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Over,2,0.4,463,6,9
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,"Cuts (backdoor, slot, shallow, flash)",11,2.4,463,6,10
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Flare,8,1.7,463,6,11
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Stagger,1,0.2,463,6,12
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Cross / back screen,0,0.0,463,6,13
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Scissors,0,0.0,463,6,14
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Pass to corner,7,1.5,463,6,15
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Ghost,0,0.0,463,6,16
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Rifle,0,0.0,463,6,17
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Wide pin,0,0.0,463,6,18
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,No action tagged,173,61.3,282,4,0
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Ball screen (any),46,16.3,282,4,1
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,"DHO / handoff (incl. Zoom, Pistol, Give)",14,5.0,282,4,2
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Swing / ball reversal,8,2.8,282,4,3
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Pinch post (throw / pass to the pinch),0,0.0,282,4,4
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Down screen,6,2.1,282,4,5
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Isolation,0,0.0,282,4,6
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Post entry / throw to the 5,0,0.0,282,4,7
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Split action (incl. split scissors),1,0.4,282,4,8
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Over,8,2.8,282,4,9
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,"Cuts (backdoor, slot, shallow, flash)",8,2.8,282,4,10
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Flare,7,2.5,282,4,11
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Stagger,0,0.0,282,4,12
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Cross / back screen,2,0.7,282,4,13
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Scissors,0,0.0,282,4,14
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Pass to corner,1,0.4,282,4,15
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Ghost,0,0.0,282,4,16
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Rifle,0,0.0,282,4,17
+Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Wide pin,0,0.0,282,4,18
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,No action tagged,261,67.3,388,5,0
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Ball screen (any),75,19.3,388,5,1
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,"DHO / handoff (incl. Zoom, Pistol, Give)",22,5.7,388,5,2
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Swing / ball reversal,7,1.8,388,5,3
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Pinch post (throw / pass to the pinch),4,1.0,388,5,4
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Down screen,5,1.3,388,5,5
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Isolation,0,0.0,388,5,6
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Post entry / throw to the 5,0,0.0,388,5,7
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Split action (incl. split scissors),4,1.0,388,5,8
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Over,2,0.5,388,5,9
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,"Cuts (backdoor, slot, shallow, flash)",10,2.6,388,5,10
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Flare,7,1.8,388,5,11
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Stagger,1,0.3,388,5,12
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Cross / back screen,0,0.0,388,5,13
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Scissors,0,0.0,388,5,14
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Pass to corner,7,1.8,388,5,15
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Ghost,0,0.0,388,5,16
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Rifle,0,0.0,388,5,17
+Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Wide pin,0,0.0,388,5,18
 Coe Kohawks,UWW,UW-Whitewater,No action tagged,431,66.4,649,8,0
 Coe Kohawks,UWW,UW-Whitewater,Ball screen (any),119,18.3,649,8,1
 Coe Kohawks,UWW,UW-Whitewater,"DHO / handoff (incl. Zoom, Pistol, Give)",31,4.8,649,8,2
