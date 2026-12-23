@@ -8616,7 +8616,7 @@ def _ft_saved_clip_keys(d, docs=None):
 # same clip number): the situation a coach already tagged, else what the film itself says (Synergy's Transition / Offensive
 # Rebound play type, the model's BLOB / SLOB guess), else Half court -- plus the game-clock situations, which come from the
 # play-by-play and are known before anything is tagged: Clutch (last 5 min, margin <= 8), Leading / Trailing by 10+.
-_FT_SIT_ORDER = ["Half court", "Transition", "Offensive rebound", "BLOB", "SLOB", "Clutch moments",
+_FT_SIT_ORDER = ["Half court", "Transition", "Offensive rebound", "BLOB", "SLOB", "BLOB / SLOB (likely)", "Clutch moments",
                  "Leading by 10+", "Trailing by 10+"]
 
 
@@ -8628,6 +8628,23 @@ def _ft_situation_tags(d):
         if pc is None or pc.empty or not gd or not gc:
             return {}
         g = pc[(pc["game_date"].astype(str).str[:10] == gd[:10]) & (pc["game_code"].astype(str).str.lower() == gc.lower())]
+        # CONFIRMED CHANGE (requested 12/22: "I believe that there are BLOB and SLOB possessions showing up in the film tagging
+        # situation of Half Court" -> "Yes, let's do that"). Checked against the 3,018 coach-tagged situations: 11% of possessions
+        # are BLOB / SLOB, and the model's guess found 14 of 324. A clip whose previous clip in the game was the SAME team's
+        # non-shooting foul, Synergy "No Violation" or "Non Possession" (a whistle, the ball stays with them) is an inbound
+        # about 7 times in 10 and finds about 7 in 10 of them. Such an untagged clip is "BLOB / SLOB (likely)", not Half court;
+        # a coach's own situation always wins.
+        _likely_ob = set()
+        try:
+            _gs = g.assign(_cn=pd.to_numeric(g["clip_number"], errors="coerce")).dropna(subset=["_cn"]).sort_values("_cn")
+            _gs = _gs.drop_duplicates("_cn")
+            _prev_s = _gs["synergy_string"].astype(str).str.lower().shift(1)
+            _prev_o = _gs["offense_team"].astype(str).shift(1)
+            _hit = (_prev_o == _gs["offense_team"].astype(str)) & _prev_s.str.contains(
+                r"non shooting foul|no violation|non possession", regex=True, na=False)
+            _likely_ob = {int(x) for x in _gs.loc[_hit, "_cn"]}
+        except Exception:
+            _likely_ob = set()
         out = {}
         for _, r in g.iterrows():
             no = pd.to_numeric(r.get("clip_number"), errors="coerce")
@@ -8651,7 +8668,8 @@ def _ft_situation_tags(d):
                 st_ = str(r.get("synergy_play_type") or "").strip().lower()
                 pred = str(r.get("pred_situation") or "").strip().upper()
                 base = ("Transition" if st_ == "transition" else "Offensive rebound" if st_ == "offensive rebound"
-                        else pred if pred in ("BLOB", "SLOB") else "Half court")
+                        else pred if pred in ("BLOB", "SLOB")
+                        else "BLOB / SLOB (likely)" if int(no) in _likely_ob else "Half court")
             tags = {base}
             gs = str(r.get("game_situation") or "")
             if gs.startswith("Clutch"):
@@ -9319,7 +9337,8 @@ def _ft_page(_foot=None):
                      key=lambda t_: (not re.search(r"whitewater", t_, re.I), t_))
     if _team_view:
         _teams_ = [t_ for t_ in _teams_ if t_ == d["_team"]] or _teams_
-    _SIT_TEAM_ORDER = ["Half court", "Transition", "Offensive rebound", "BLOB", "SLOB", "Ball screens", "Clutch moments",
+    _SIT_TEAM_ORDER = ["Half court", "Transition", "Offensive rebound", "BLOB", "SLOB", "BLOB / SLOB (likely)", "Ball screens",
+                       "Clutch moments",
                        "Leading by 10+", "Trailing by 10+"]
     _sit_all = [o_ for t_ in _teams_ for o_ in [f"{t_} offense"] + [f"{t_} \u2014 {s_}" for s_ in _SIT_TEAM_ORDER]]
     if not _teams_:                                      # no team known for any clip: the old, team-less list
@@ -9338,7 +9357,9 @@ def _ft_page(_foot=None):
         # (12/3) no counts in the picker's text -- they change with every save and would reset the picker (see the Game
         # list above); they are a caption under it instead
         _sit = st.selectbox("Situation", _sit_opts, key=_sit_key,
-                            help="Tag only some of this game's clips. Half court / Transition / Offensive rebound / BLOB / SLOB "
+                            help="Tag only some of this game's clips. BLOB / SLOB (likely) = untagged clips right after the same team's "
+                                 "non-shooting foul or a ball knocked out of bounds (about 7 in 10 are inbounds). "
+                                 "Half court / Transition / Offensive rebound / BLOB / SLOB "
                                  "come from what is already tagged, or the film itself where nothing is tagged yet (the "
                                  "BLOB / SLOB list is only as complete as the tagging); Clutch moments (last 5 min, margin 8 "
                                  "or less) and Leading / Trailing by 10+ come from the score and clock, so they are complete.")

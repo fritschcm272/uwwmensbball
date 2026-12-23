@@ -6468,3 +6468,18 @@ built from the `vocab` of every data/play_tag batch). Done so far: Situation and
   the order from the Sheet (Man-to-Man, Token Press, 1-3-1 ... ZONE, then the press answers), nothing removed. Applied in
   `_ft_field_widgets` after the defense and press lists are merged; each answer is still saved to its own field (defense or
   press). Man-to-Man is also the default, so it shows first either way.
+
+
+## 2026-12-22 -- Film Tagging Situation: "BLOB / SLOB (likely)"
+
+Corey: "I believe that there are BLOB and SLOB possessions showing up in the film tagging situation of Half Court" -- true.
+Checked against the 3,018 coach-tagged situations in uww_play_calls: 10.7% are BLOB / SLOB (324), and the untagged fallback
+(Synergy play type, then pred_situation) found 14 of them; 298 read "Half court". The previous clip in the same game is the
+tell: the SAME offense's non-shooting foul (122 OB / 34 not), Synergy "No Violation" (92 / 49) or "Non Possession" (9 / 4)
+-> about 72% precise, 69% recall.
+- `_ft_situation_tags` (streamlit_app.py): an untagged clip that would fall to "Half court" and follows such a clip is
+  "BLOB / SLOB (likely)" -- its own Situation choice (in _FT_SIT_ORDER and the per-team list), out of Half court. A coach's
+  play_situation, Synergy's Transition / Offensive rebound and a BLOB / SLOB model guess all still come first.
+- Filter only: no tag is written and the parser is unchanged. Checked on UWW @ Cal Lutheran (12/18): 18 clips moved.
+- Possible later step: feed the same "previous clip" signal to the parser's situation model (pred_situation) or to the
+  BLOB/SLOB rows of the briefs' untagged estimates.
