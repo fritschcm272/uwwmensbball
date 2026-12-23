@@ -360,7 +360,13 @@ def _bank_batch_open(k):
         return True
     _data = (globals().get("APP_DATA_DIR") or globals().get("OUTPUT_DIR")
              or _pm_os.path.join(_pm_os.getcwd(), "..", "data"))
-    _words = [w for w in _pm_re.split(r"[^a-z]+", str(k.get("label") or "").lower()) if len(w) > 3]
+    # CONFIRMED BUG (fixed 12/22: "Why is it still doing things like this for games that are in the past?" -- Alma vs
+    # Earlham (11/22) was still banked, and 47 spent minutes on its lineups every run). "college" from "Earlham College
+    # Quakers" is inside "CoeCollege" of that day's Hamilton @ Coe batch, so the game looked open. Words that name no one
+    # team are not matched on.
+    _generic = {"college", "university", "univ", "state", "saint", "saints", "tech", "institute", "christian", "lutheran",
+                "wisconsin", "illinois", "north", "south", "east", "west", "central"}
+    _words = [w for w in _pm_re.split(r"[^a-z]+", str(k.get("label") or "").lower()) if len(w) > 3 and w not in _generic]
     _pref = "tag_" + _date
     try:
         _names = [n for n in _pm_os.listdir(_pm_os.path.join(_data, "play_tag")) if n.startswith(_pref)]

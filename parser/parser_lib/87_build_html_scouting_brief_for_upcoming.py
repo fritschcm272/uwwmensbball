@@ -1882,6 +1882,8 @@ table.pcs-bk td:first-child { width: 55%; }
 a.ktvclip:hover::after { border-left-color: #4b2e83; }
 @media print { a.ktvclip { display: none; } }
 /* (12/6) red arrow: open these untagged clips in the app's Film Tagging */
+.tagnext ol.tn-list, .tagnext ul.tn-list { margin: 4px 0 0 18px; padding: 0; }
+.tagnext ol.tn-list li, .tagnext ul.tn-list li { margin: 0 0 8px; white-space: normal; }
 a.ktvtag { display: inline-block; position: relative; width: 16px; height: 12px; margin-left: 3px; vertical-align: -1px;
            text-decoration: none; border-radius: 3px; }
 a.ktvtag::after { content: ""; position: absolute; left: 5px; top: 2px; width: 0; height: 0;
@@ -5790,7 +5792,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         mm = re.match(r"\s*\d+\s+([^>]+?)\s*>\s*(.*?)(?:\s*>\s*\d+ [A-Z][^>]*>.*)?$", str(sy))
         return (mm.group(1), mm.group(2)) if mm else ("", "")
 
-    def _kt_transition_line(m, name, team=None):
+    def _kt_transition_line(m, name, team=None, ours=False):
         """(12/5) the transition trips HE finished (Synergy credits a possession to the man who ends it): where he was, what he
         did, and how that compares with his team -> dict or None.
         CONFIRMED CHANGE (requested 12/5, Sam Howard: "I need to know why this one is rated so high. If he is finishing more in
@@ -5862,7 +5864,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         target = rank <= 2 and t_share >= 0.15
         # CONFIRMED CHANGE (requested 12/19: "Yes, make all those changes" -- the Coe before/after): a short label, then the
         # rate before the sample -- "Their transition target: he gets to the rim on 80% of his trips, 1.02 PPP (20 trips)"
-        lead = (f"Their transition target: he {_KT_TR_VERB.get(top, top)} on {round(100 * sh)}% of his trips"
+        # CONFIRMED BUG (fixed 12/22, the Coe brief: Madson's card said "Their transition target") -- our players say "Our"
+        lead = (f"{'Our' if ours else 'Their'} transition target: he {_KT_TR_VERB.get(top, top)} on {round(100 * sh)}% of his trips"
                 if target else f"In transition he {_KT_TR_VERB.get(top, top)} on {round(100 * sh)}% of his trips")
         lead += (f", {ppp:.2f} PPP ({n} trips)" if pts else f" ({n} trips)")
         lane_txt = ", ".join(f"{l} {c}" for l, c in lanes.most_common(4))
@@ -6091,7 +6094,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 # Synergy string. When it is built, transition is "split" -- the "used most as a transition player" line then
                 # describes only, and this line carries the advice (it no longer says "make him keep doing it").
                 try:
-                    _tr = _kt_transition_line(m, name, _KT_TEAM_OFF.get((side, _norm(name))))
+                    _tr = _kt_transition_line(m, name, _KT_TEAM_OFF.get((side, _norm(name))), ours=(side == "UWW"))
                     if _tr:
                         _split.add("transition")
                         _add("off", _tr["text"], _tr["todo"], "Film: Synergy play types", _tr["edge"], _tr["edge_lab"],
@@ -8778,9 +8781,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 return [(k, f"{r['mean']:.2f} PPP, {int(r['count'])} Poss{_ar(k)}") for k, r in g.head(2).iterrows()]
             out = list(_first)
             pl = _stats("play_call")
-            l1 = (f"Be aware of when they run {_ktv_and([f'{_sb_esc(_sb_clean(k))} ({v})' for k, v in pl])}." if pl else
-                  "No play calls tagged on these yet.")
-            out.append(l1 + _ktv_untag_flag(base[_blank("play_call")], "plays"))
+            # (12/22, requested: "Build all of that" -- the Coe review) the "N plays / actions untagged" flags left the cards:
+            # they rode on 3-possession lines. "What to tag next" (NEEDS TAGGING) ranks what to tag instead.
+            if pl:
+                out.append(f"Be aware of when they run {_ktv_and([f'{_sb_esc(_sb_clean(k))} ({v})' for k, v in pl])}.")
             ac = _stats("primary_action")
 
             def _art(a):
@@ -8794,8 +8798,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 else:
                     l2 = f"Be aware of when he finishes off {_ktv_and([f'{_sb_esc(_art(k))} ({v})' for k, v in ac], 'or')}."
             else:
-                l2 = "No actions tagged on these yet."
-            out.append(l2 + _ktv_untag_flag(base[_blank("primary_action")], "actions"))
+                l2 = ""
+            if l2:
+                out.append(l2)
             return t, out
         except Exception as _pce:
             print(f"  [brief] short KTV card for {pn} skipped ({type(_pce).__name__}: {_pce})", flush=True)
@@ -9097,7 +9102,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     # rim / roll / three) is not a second key: the team key takes this tendency's score when it is higher.
                     try:
                         _tw = {"post": r"post", "cut": r"\bcut", "driv": r"driv|inside", "rim": r"rim|inside", "roll": r"\broll",
-                               "three": r"three", "transition": r"transition|sprint back"}
+                               "three": r"three", "transition": r"transition|sprint back",
+                               # (12/22, the Coe review: "Bryte: Not a three-point shooter" (80) sat above "Don't allow Coe to
+                               # drive to the basket, Bryte most of all" (73)) -- sagging off a non-shooter IS protecting the
+                               # paint, so a drive / paint key that names him covers it
+                               "not a three": r"driv|paint|rim|inside"}
                         _tk = [rx_ for w_, rx_ in _tw.items() if w_ in str(_b["head"]).lower()]
                         # (12/19, the Coe brief: "Rhoden: when in transition, they are trying to find him" led the Personnel card
                         # while "Sprint back after our misses" already said "Rhoden finishes the most of theirs") -- a key that
@@ -14118,7 +14127,169 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     note="Off-ball screens: tag over/under/switch/fight-through on down screens, pin downs and staggers. "
                          "Value: Medium-to-low; pairs with Ball Screen Coverage.")
 
+    # =====================================================================================================
+    # WHAT TO TAG NEXT -- CONFIRMED CHANGE (requested 12/22: "I'm really looking for ways to flag things that might not currently
+    # be high on the tendencies lists, but could be if we knew more information about it" -> "Yes. Build all of that.").
+    # The small "N plays untagged" flags on the Keys to Victory cards rode on whatever a 3-possession line happened to be about.
+    # This ranks what the tagging coach should do next by how much a tag could change the game plan:
+    #     value = how much it matters to us x how big the gap already looks x how thin the tagged sample is
+    # Every candidate is built from the opponent's this-season clips (uww_play_calls) and names its clips, with the red arrow
+    # into Film Tagging (and the purple one into Synergy) from _ktv_untag_flag. Kinds of candidate:
+    #   coverage   ball screens run AGAINST them with no coverage tagged -- weighed by how much of OUR offense is ball screens
+    #   defense    their defensive possessions with no defense tagged (zone v man) -- "Man-to-Man" is Film Tagging's default
+    #   play type  a Synergy play type of their offense with a gap from their average, whose play call / action isn't tagged
+    #   inbounds   likely BLOB / SLOB (the previous clip was their own non-shooting foul / No Violation) with no situation
+    # BRIEF_TAG_NEXT_MAX (6) rows; BRIEF_TAG_NEXT = False turns the list off.
+    # =====================================================================================================
+    def _tag_next_rows():
+        out = []
+        x = _pcc_all.copy() if isinstance(_pcc_all, pd.DataFrame) else pd.DataFrame()
+        if x.empty or "offense_team" not in x.columns:
+            return out
+        if "skipped" in x.columns:
+            x = x[~x["skipped"].astype(str).str.lower().eq("true")]
+        x = x[uww_is_possession(x)]
+        _same = (lambda t: uww_same_team(str(t), str(short))) if "uww_same_team" in globals() else \
+            (lambda t: _norm(short).split()[0] in _norm(t))
+        _offm = x["offense_team"].astype(str).map(_same)
+        _defm = x["defense_team"].astype(str).map(_same) if "defense_team" in x.columns else pd.Series(False, index=x.index)
+        _usm = x["offense_team"].astype(str).str.contains("whitewater", case=False, na=False)
+        _blank = lambda col: (x[col].fillna("").astype(str).str.strip().str.lower().isin(  # noqa: E731
+            {"", "nan", "none", "--", "no play call", "no action", "no coverage"}) if col in x.columns
+            else pd.Series(True, index=x.index))
+        _pt = x["synergy_play_type"].astype(str) if "synergy_play_type" in x.columns else pd.Series("", index=x.index)
+        _pts = pd.to_numeric(x.get("points", pd.Series(0, index=x.index)), errors="coerce").fillna(0.0)
+        _bs = _pt.str.contains(r"P&R", regex=True, na=False)
+        sur = _sb_strip_mascot(short)
+        # 1) how they guard ball screens -- matters as much as our offense uses ball screens
+        _us_n = int(_usm.sum())
+        _us_bs = float((_usm & _bs).sum()) / _us_n if _us_n else 0.0
+        _vb = x[_defm & _bs]
+        if len(_vb) >= 5:
+            _miss = _vb[_blank("defense_coverage").loc[_vb.index]]
+            if len(_miss):
+                _f = len(_miss) / len(_vb)
+                out.append({"value": 1.6 * _us_bs * _f + 0.15 * _f, "rows": _miss, "noun": "coverages",
+                            "what": f"How {sur} guard ball screens -- tag the coverage (drop, hedge, switch, ice ...)",
+                            "why": f"{len(_vb) - len(_miss)} of the {len(_vb)} ball screens run against them have a coverage "
+                                   f"tagged, and ball screens are {100 * _us_bs:.0f}% of our offense.",
+                            "moves": "how we attack their ball-screen defense; HOW THEY GUARD SCREENS"})
+        # 2) zone or man
+        _vd = x[_defm]
+        if len(_vd) >= 20 and "defense_type" in x.columns:
+            _miss = _vd[_blank("defense_type").loc[_vd.index]]
+            if len(_miss) >= 10:
+                _f = len(_miss) / len(_vd)
+                _z = _vd["defense_type"].astype(str).str.contains("zone|2-3|1-3-1|matchup", case=False, na=False).sum()
+                out.append({"value": 0.55 * _f, "rows": _miss, "noun": "defenses",
+                            "what": f"Is {sur}'s defense man or zone -- tag the defense on their defensive possessions",
+                            "why": f"{len(_miss)} of their {len(_vd)} defensive possessions have no defense tagged"
+                                   + (f" ({int(_z)} tagged as zone so far)" if _z else "")
+                                   + ". Film Tagging starts every clip on Man-to-Man, so check it, don't click through it.",
+                            "moves": "WHAT TO PLAY THEM IN, our zone offense keys"})
+        # 3) their play types: a gap from their average that the play calls / actions could explain
+        _vo = x[_offm]
+        if len(_vo) >= 30:
+            _avg = _tb("Opponent", "offense", "all")       # the brief's one all-film average (the one-average rule)
+            if _avg is None:
+                _avg = float(_pts[_vo.index].mean())
+            for pt, g in _vo.groupby(_pt[_vo.index]):
+                if pt.lower() in ("", "nan", "none", "no play type", "non possession") or len(g) < 10:
+                    continue
+                _p = float(_pts[g.index].mean())
+                _miss = g[(_blank("play_call") & _blank("primary_action")).loc[g.index]]
+                if len(_miss) < 5:
+                    continue
+                _share = len(g) / len(_vo)
+                _f = len(_miss) / len(g)
+                _gap = abs(_p - _avg)
+                v = 2.2 * _gap * _share * _f + 0.25 * _share * _f
+                if v < 0.03:
+                    continue
+                _dir = "above" if _p > _avg else "below"
+                out.append({"value": v, "rows": _miss, "noun": "plays",
+                            "what": f"Their {pt.lower()} possessions -- tag the play call and the primary action",
+                            # (no "their 0.85 average" here: the keys already print their average, and a second pool's
+                            # number is what 87b's one-average rule flags -- the gap says the same thing)
+                            "why": f"{_p:.2f} PPP ({len(g)} Poss), {_gap:.2f} {_dir} what they score overall, {100 * _share:.0f}% "
+                                   f"of their offense; {len(_miss)} have no play call or action, so what they run into it is unknown.",
+                            "moves": f"the {pt.lower()} key, their go-to play call, player tendencies on {pt.lower()}"})
+        # 4) inbounds
+        try:
+            _g = x.assign(_cn=pd.to_numeric(x["clip_number"], errors="coerce")).dropna(subset=["_cn"])
+            _g = _g.sort_values(["game_date", "game_code", "_cn"])
+            _prev_s = _g.groupby(["game_date", "game_code"])["synergy_string"].shift(1).astype(str).str.lower()
+            _prev_o = _g.groupby(["game_date", "game_code"])["offense_team"].shift(1).astype(str)
+            _ob = (_prev_o == _g["offense_team"].astype(str)) & _prev_s.str.contains(
+                r"non shooting foul|no violation|non possession", regex=True, na=False)
+            _ob = _ob.reindex(x.index, fill_value=False)
+            _miss = x[_offm & _ob & _blank("play_situation")]
+            if len(_miss) >= 4:
+                _share = float((_offm & _ob).sum()) / max(1, int(_offm.sum()))
+                out.append({"value": 0.9 * _share + 0.02, "rows": _miss, "noun": "situations",
+                            "what": "Their likely BLOB / SLOB plays -- tag the situation and the play call",
+                            "why": f"{len(_miss)} possessions right after their own non-shooting foul or a ball knocked out of "
+                                   "bounds have no situation tagged (about 7 in 10 such clips are inbounds plays).",
+                            "moves": "the BLOB / SLOB and after-timeout keys"})
+        except Exception:
+            pass
+        return sorted(out, key=lambda r: -r["value"])
+
+    def _tag_next_ours():
+        """CONFIRMED CHANGE (requested 12/22: "Make sure it includes a note if any of our games haven't been tagged"). Every
+        UW-Whitewater game this season with possessions nobody has tagged (ours and theirs, not skipped), newest first, each with
+        its count and the red / purple arrows -- always shown under the ranked list, whatever made the top rows."""
+        try:
+            x = _pcc_all.copy() if isinstance(_pcc_all, pd.DataFrame) else pd.DataFrame()
+            if x.empty or "decode_quality" not in x.columns:
+                return ""
+            if "skipped" in x.columns:
+                x = x[~x["skipped"].astype(str).str.lower().eq("true")]
+            x = x[uww_is_possession(x)]
+            _ours = (x["offense_team"].astype(str).str.contains("whitewater", case=False, na=False)
+                     | x.get("defense_team", pd.Series("", index=x.index)).astype(str).str.contains("whitewater", case=False, na=False))
+            x = x[_ours]
+            if x.empty:
+                return ""
+            _un = x["decode_quality"].astype(str).isin(["Untagged", "", "nan"])
+            items = []
+            for (gd, gc), g in sorted(x.groupby([x["game_date"].astype(str).str[:10], x["game_code"].astype(str)]),
+                                      key=lambda kv: kv[0][0], reverse=True):
+                u = g[_un.loc[g.index]]
+                if len(u) < int(globals().get("BRIEF_TAG_NEXT_OURS_MIN", 5)):
+                    continue
+                _dl = (pd.Timestamp(gd).strftime("%b ") + str(pd.Timestamp(gd).day)) if gd[:4].isdigit() else gd
+                items.append(f'<li><b>{_sb_esc(gc)}</b> ({_dl}) \u2014 {len(g)} possessions on film:'
+                             f'{_ktv_untag_flag(u, "plays")}</li>')
+            if not items:
+                return ('<p class="mini tn-ours">Our games: every UW-Whitewater game this season is tagged.</p>')
+            return ('<div class="pc-sub tn-ours">Our games not fully tagged</div>'
+                    '<p class="mini">Our own tags drive what we run, our lineup PPP and the "Attack them with ..." keys.</p>'
+                    '<ul class="tn-list">' + "".join(items) + "</ul>")
+        except Exception as _toe:
+            print(f"  [brief] our untagged games note skipped ({type(_toe).__name__}: {_toe})", flush=True)
+            return ""
+
+    _tagnext_html = []
+    if bool(globals().get("BRIEF_TAG_NEXT", True)) and not _an["on"]:
+        try:
+            _tn = _tag_next_rows()[:int(globals().get("BRIEF_TAG_NEXT_MAX", 6))]
+            if _tn:
+                _h = ['<div class="card tagnext"><div class="pc-sub">\U0001f3f7\ufe0f What to tag next</div>'
+                      '<p class="mini">Ranked by how much a tag could change the game plan: how much it matters to us, how '
+                      'big the gap already looks, and how thin the tagged sample is. The red arrow opens the clips in Film '
+                      'Tagging, the purple one in Synergy.</p><ol class="tn-list">']
+                for r in _tn:
+                    _h.append(f'<li><b>{_sb_esc(r["what"])}</b>{_ktv_untag_flag(r["rows"], r["noun"])}'
+                              f'<div class="mini">{_sb_esc(r["why"])} Could move: {_sb_esc(r["moves"])}.</div></li>')
+                _h.append("</ol>" + _tag_next_ours() + "</div>")
+                _tagnext_html = ["".join(_h)]
+                print(f"  What to tag next: " + "; ".join(f"{r['what'].split(' -- ')[0]} ({len(r['rows'])})" for r in _tn), flush=True)
+        except Exception as _tne:
+            print(f"  [brief] What to tag next skipped ({type(_tne).__name__}: {_tne})", flush=True)
+
     _staff_html = capture(_staff_input_tables)
+    _staff_html = list(_tagnext_html) + list(_staff_html or [])     # (12/22) What to tag next leads the section
     if _staff_html:
         page_break()
         section("\U0001f52c NEEDS TAGGING OR STAFF INPUT" + footnote(

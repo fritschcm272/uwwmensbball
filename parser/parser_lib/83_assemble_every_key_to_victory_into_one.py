@@ -2026,6 +2026,7 @@ try:
                     except Exception:
                         _tpool = pd.DataFrame()
                     _giver = None
+                    _gl2 = []          # (12/22) the gaps as PRINTED (pooled rates), for the key's impact -- see below
                     for _m_ in re.finditer(r"([^;:.]+?): (\d+) TO in (\d+) uses \(([\d.]+)% vs ([\d.]+)%[^.;]*", ". ".join(_keep_s)):
                         _a, _t_, _u_, _rate, _ovr = (_m_.group(1).strip(), int(_m_.group(2)), int(_m_.group(3)), float(_m_.group(4)),
                                                      float(_m_.group(5)))
@@ -2067,8 +2068,16 @@ try:
                         if _giver and not _sent:
                             _sx += "; " + _giver.rstrip(".")
                         _sent.append(_sx + "." + (" " + _ours_ if _ours_ else ""))
+                        _gl2.append(float(_rate) - float(_ovr))
+                        if _r and _r["uses"] >= 5 and _us_to is not None:
+                            _gl2.append(100 * _r["to"] / _r["uses"] - _us_to)
                     _rs_to = " ".join(_sent) or _rs_to
-                    _imp_to = _ktv_clip(0.15 + (sum(_gl) / len(_gl)) / 20) if _gl else None
+                    # CONFIRMED BUG (fixed 12/22, the Coe KTV review: "Pressure the actions they turn it over on" scored 73 on
+                    # "16% of their ball screens against 14% on everything"). The impact came from section 30's film-only gaps
+                    # (ISO 30% v 13%, ball screens 23% v 13%) while the card printed the pooled rates, where ISO dropped out and
+                    # the ball-screen gap was 2 points. It now comes from the gaps the card shows.
+                    _gl_use = _gl2 if _sent else _gl
+                    _imp_to = _ktv_clip(0.15 + (sum(_gl_use) / len(_gl_use)) / 20) if _gl_use else None
                 _ktv_add("\U0001f4ca", _k.get("title"), _k.get("supporting_stats"),
                          _rs_to, "Data-Driven", "Defense", impact=_imp_to)
 except Exception as _e:
@@ -7018,7 +7027,7 @@ try:
             _cat_ = "Offense" if _tp_ == "paint" else "Defense"     # (12/19) see the paint line above
             _cand = [r for r in _ktv_rows if str(r.get("category")) == _cat_ and r.get("source") == "Data-Driven"
                      and r.get("brief_eligible", True)
-                     and (_tp_ != "paint" or re.search(r"rim|paint|drive|inside|post|cut|roll", str(r.get("headline")), re.I))]
+                     and (_tp_ != "paint" or re.search(r"rim|paint|drive|inside|post|roll", str(r.get("headline")), re.I))]
             _host = next((r for r in sorted(_cand, key=ktv_priority, reverse=True) if ktv_topic(r.get("headline")) and
                           str(ktv_topic(r.get("headline"))).split("|")[0] == _tp_), None) \
                 or next(iter(sorted(_cand, key=ktv_priority, reverse=True)), None)
@@ -7026,6 +7035,8 @@ try:
                 # second, right after the key's own finding, so the card (4 lines) shows it
                 _ps_ = [x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", str(_host.get("reasoning") or "").strip()) if x]
                 _at = 1 + (1 if len(_ps_) > 1 and _ps_[1].startswith("Except ") else 0)   # after a shooter exception too
+                if _tp_ == "paint":
+                    _at = len(_ps_)    # (12/22, the Coe review) last on an offense key: it split "they give up ... / we score ..."
                 _host["reasoning"] = " ".join(_ps_[:_at] + [_ln] + _ps_[_at:]).strip() if _ps_ else _ln
                 _host["evidence"] = (str(_host.get("evidence") or "").rstrip() + "\nLineup shape: " + _ln).strip()
 except Exception as _she:

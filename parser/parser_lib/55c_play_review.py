@@ -2243,7 +2243,10 @@ def _tag_reopen(pc, vocab, min_c):
                 _blank = lambda cols: tagged.reindex(columns=cols).fillna("").astype(str).apply(  # noqa: E731
                     lambda r: not any(c.strip() and c.strip().lower() not in ("nan", "none", "--", "no play call") for c in r), axis=1)
                 _miss = {"plays": _blank(["play_call"]), "actions": _blank(["primary_action", "play_actions"]),
-                         "coverages": _blank(["coach_ball_screen_coverage", "coverage_faced", "defense_coverage", "coverage_played"])}
+                         "coverages": _blank(["coach_ball_screen_coverage", "coverage_faced", "defense_coverage", "coverage_played"]),
+                         # (12/22) the brief's "What to tag next" also flags defenses (man / zone) that are still blank
+                         "defenses": _blank(["coach_defense", "defense_type", "defense_played", "defense_faced"]),
+                         "situations": _blank(["coach_situation", "play_situation"])}
                 _gk = tagged["game_date"].astype(str).str[:10] + "|" + tagged["game_code"].astype(str) + "|" \
                     + pd.to_numeric(tagged["clip_number"], errors="coerce").fillna(-1).astype(int).astype(str)
                 _bw = pd.Series(False, index=tagged.index)

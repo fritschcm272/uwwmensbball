@@ -12,3 +12,7 @@ https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.
 Call log:
   - waiting for locator(""table"") to be visible
 ",2026-12-16T19:34:18
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abd25e20176c722b4b4d11f%2ffullgamevideo%2fclips,Hamline Pipers,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-22T21:06:59

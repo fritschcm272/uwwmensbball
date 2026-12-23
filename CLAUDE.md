@@ -6483,3 +6483,65 @@ tell: the SAME offense's non-shooting foul (122 OB / 34 not), Synergy "No Violat
 - Filter only: no tag is written and the parser is unchanged. Checked on UWW @ Cal Lutheran (12/18): 18 clips moved.
 - Possible later step: feed the same "previous clip" signal to the parser's situation model (pred_situation) or to the
   BLOB/SLOB rows of the briefs' untagged estimates.
+
+
+## 2026-12-22 -- a done banked game stayed banked because of the word "college"
+
+Corey: "Why is it still doing things like this for games that are in the past?" -- 47 printing "[bank] Alma Scots vs Earlham
+College Quakers: ... both fives found for 321 of 395 clip(s)" on every run. Alma vs Earlham (11/22) is in no GAMES list and
+has no Film Tagging batch, but `_bank_batch_open` (00_parser_modes.py) matched it to that day's tag_2026_11_22_Hamilton_CoeCollege
+batch: "college" from "Earlham College" is inside "CoeCollege". The 11/19 rule (a remembered game stays banked only while its
+batch is open) therefore kept it, and 47 re-attached its lineups (FastScout play-by-play fallback) every run.
+- Fix: words that name no one team (college, university, state, saint(s), tech, institute, christian, lutheran, wisconsin,
+  illinois, north / south / east / west, central) are not matched on. Checked against inputs/_bank_games.json: Alma vs
+  Earlham is now dropped; every game whose batch is really open still matches.
+- Backup: parser/Claude outputs/00_before_bankwords_20261222.py.
+
+
+## 2026-12-22 -- Coe KTV review (brief_20261222_192308), three fixes
+
+Corey asked again whether the Coe keys are in the right order, whether the bullets are right, and whether the brief's
+"tag this" flags point at the most important things. Brief check: clean (3 notes). Fixed:
+- 83 "Pressure the actions they turn it over on" scored 73 on "16% of their ball screens against 14% on everything": its
+  impact came from section 30's film-only gaps (ISO 30% v 13%, ball screens 23% v 13%), not the pooled rates the card prints.
+  Now `_gl2` = the gaps as printed. In the Coe harness it left the top of the Defense card; "Take away their cuts" took its place.
+- 83 "They play without a true big" landed on "Attack them with spot-ups and cuts" (the host regex had "cut") and split its
+  "they give up / we score" pair. Host regex: rim|paint|drive|inside|post|roll; on an offense key the line goes LAST.
+  Coe has no such key, so the line is left out.
+- 87 our own players' cards said "Their transition target" (Madson). `_kt_transition_line(..., ours=side == "UWW")`.
+Backups: parser/Claude outputs/83_before_coe2_20261222.py, 87_before_coe2_20261222.py.
+
+Tagging analysis (told Corey, nothing built yet): Coe's offense 177 of 469 possessions tagged, defense 175 of 305; Hamilton
+(186) and MSOE 12/19 (184) are untagged; 0 of 33 ball screens run AGAINST Coe have a coverage tagged; 118 of 175 tagged Coe
+defensive possessions have no defense type. Proposed: a "What to tag next" list ranked by how much a tag could move a key
+(edge size x usage x how thin the tagged sample is), with the clips linked.
+Also seen: 54_tracking_insights took 46.4 min of the 76-min brief run.
+
+
+## 2026-12-22 -- "What to tag next" (requested: "Yes. Build all of that.")
+
+87 `_tag_next_rows()` / `_tagnext_html`: a ranked list that leads NEEDS TAGGING OR STAFF INPUT (BRIEF_TAG_NEXT = False turns it
+off; BRIEF_TAG_NEXT_MAX = 6 rows; not in analysis-mode team reports). value = how much it matters to us x how big the gap
+already looks x how thin the tagged sample is. Built from the opponent's this-season clips (_pcc_all, possessions, not
+skipped). Candidates:
+- coverage: ball screens run AGAINST them with no defense_coverage, weighed by our own ball-screen share of offense.
+- defense: their defensive possessions with no defense_type (Film Tagging defaults to Man-to-Man: "check it, don't click
+  through it").
+- play type: each Synergy play type of their offense (10+ Poss, 5+ untagged) -- gap from their all-film average (_tb) x share
+  x untagged share; the line prints the GAP, not a second "their average" (87b's one-average rule).
+- inbounds: likely BLOB / SLOB (previous clip = their own non-shooting foul / No Violation / Non Possession) with no situation.
+Each row reuses `_ktv_untag_flag` (red arrow -> Film Tagging clips, purple -> Synergy; saved-but-blank clips -> uww_brief_retag.csv
+with field coverages / defenses / plays / situations). 55c's fix-saved-plays now understands "defenses" and "situations".
+Coe harness: ball-screen coverage (18, 0 of 18 tagged, ball screens 24% of our offense), man or zone (94 of 143), spot-up (43),
+post-up (21), transition (38), P&R ball handler (60). Caltech: man or zone first.
+Also:
+- The KTV player cards lost their "N plays / actions untagged" flags and the "No play calls / actions tagged on these yet"
+  lines (they rode on 3-possession lines); the "Be aware of ..." lines stay.
+- Coverage check: a tendency "Not a three-point shooter" is covered by a drive / paint / rim key that names him (Bryte), so it
+  folds into that key instead of outranking it.
+Backups: parser/Claude outputs/55c_before_tagnext_20261222.py (87/83 backups from the same day's Coe review).
+Not built (said so): Rhoden's high-volume ball-screen line weighting; a small-sample discount on "Late and close"; 54's 46 min.
+- (12/22, requested: "Make sure it includes a note if any of our games haven't been tagged") `_tag_next_ours()`: under the
+  ranked list, always, "Our games not fully tagged" -- every UW-Whitewater game this season with 5+ (BRIEF_TAG_NEXT_OURS_MIN)
+  untagged possessions (ours or theirs, not skipped), newest first, with red / purple arrows; or "every UW-Whitewater game this
+  season is tagged". Coe harness: UWWhitewater@Caltech (Dec 19), 152 of 152 untagged.
