@@ -1,10 +1,10 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,127,0.81,2
-Alma Scots,offense,half court,120,0.816,2
-Alma Scots,offense,transition,7,0.714,2
-Alma Scots,defense,all,121,0.848,2
-Alma Scots,defense,half court,116,0.858,2
-Alma Scots,defense,transition,5,0.6,2
+Alma Scots,offense,all,63,0.693,1
+Alma Scots,offense,half court,61,0.716,1
+Alma Scots,offense,transition,2,0.0,1
+Alma Scots,defense,all,62,0.958,1
+Alma Scots,defense,half court,59,0.956,1
+Alma Scots,defense,transition,3,1.0,1
 Batten University Marlins,offense,all,91,0.815,1
 Batten University Marlins,offense,half court,83,0.853,1
 Batten University Marlins,offense,transition,8,0.425,1
@@ -46,18 +46,12 @@ Coe College Kohawks,offense,transition,3,0.0,1
 Coe College Kohawks,defense,all,59,0.912,2
 Coe College Kohawks,defense,half court,57,0.944,2
 Coe College Kohawks,defense,transition,2,0.0,1
-Coe Kohawks,offense,all,240,0.849,2
-Coe Kohawks,offense,half court,202,0.831,2
-Coe Kohawks,offense,transition,38,0.947,2
-Coe Kohawks,defense,all,84,0.666,1
-Coe Kohawks,defense,half court,72,0.55,1
-Coe Kohawks,defense,transition,12,1.358,1
-Earlham College Quakers,offense,all,59,0.732,1
-Earlham College Quakers,offense,half court,57,0.758,1
-Earlham College Quakers,offense,transition,2,0.0,1
-Earlham College Quakers,defense,all,64,0.925,1
-Earlham College Quakers,defense,half court,59,0.919,1
-Earlham College Quakers,defense,transition,5,1.0,1
+Coe Kohawks,offense,all,318,0.792,3
+Coe Kohawks,offense,half court,277,0.773,3
+Coe Kohawks,offense,transition,41,0.922,3
+Coe Kohawks,defense,all,161,0.878,2
+Coe Kohawks,defense,half court,141,0.837,2
+Coe Kohawks,defense,transition,20,1.165,2
 Elmhurst Bluejays,offense,all,79,0.837,1
 Elmhurst Bluejays,offense,half court,68,0.795,1
 Elmhurst Bluejays,offense,transition,11,1.091,1
@@ -95,9 +89,9 @@ Hope Flying Dutchmen,offense,transition,18,1.111,1
 Hope Flying Dutchmen,defense,all,87,0.846,1
 Hope Flying Dutchmen,defense,half court,69,0.792,1
 Hope Flying Dutchmen,defense,transition,18,1.054,1
-MSOE Raiders,defense,all,158,0.792,1
-MSOE Raiders,defense,half court,133,0.775,1
-MSOE Raiders,defense,transition,25,0.88,1
+MSOE Raiders,defense,all,160,0.77,1
+MSOE Raiders,defense,half court,135,0.758,1
+MSOE Raiders,defense,transition,25,0.832,1
 North Carolina Wesleyan Battling Bishops,offense,all,77,0.73,1
 North Carolina Wesleyan Battling Bishops,offense,half court,62,0.697,1
 North Carolina Wesleyan Battling Bishops,offense,transition,15,0.867,1
@@ -142,6 +136,12 @@ St. Olaf Oles,defense,transition,3,2.0,1
 St. Scholastica Saints,defense,all,53,0.898,1
 St. Scholastica Saints,defense,half court,52,0.915,1
 St. Scholastica Saints,defense,transition,1,0.0,1
+UW-Stevens Point Pointers,offense,all,77,1.109,1
+UW-Stevens Point Pointers,offense,half court,69,1.136,1
+UW-Stevens Point Pointers,offense,transition,8,0.875,1
+UW-Stevens Point Pointers,defense,all,76,0.658,1
+UW-Stevens Point Pointers,defense,half court,73,0.644,1
+UW-Stevens Point Pointers,defense,transition,3,1.0,1
 UW-Whitewater,offense,all,650,0.869,9
 UW-Whitewater,offense,half court,567,0.842,9
 UW-Whitewater,offense,transition,83,1.051,9

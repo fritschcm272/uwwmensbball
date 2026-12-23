@@ -1,23 +1,4 @@
 scouted_opponent,side,team,action,possessions,pct,tagged_possessions,games,order
-Coe Kohawks,Banked,Alma Scots,No action tagged,44,61.1,72,1,0
-Coe Kohawks,Banked,Alma Scots,Ball screen (any),20,27.8,72,1,1
-Coe Kohawks,Banked,Alma Scots,"DHO / handoff (incl. Zoom, Pistol, Give)",5,6.9,72,1,2
-Coe Kohawks,Banked,Alma Scots,Swing / ball reversal,0,0.0,72,1,3
-Coe Kohawks,Banked,Alma Scots,Pinch post (throw / pass to the pinch),0,0.0,72,1,4
-Coe Kohawks,Banked,Alma Scots,Down screen,3,4.2,72,1,5
-Coe Kohawks,Banked,Alma Scots,Isolation,0,0.0,72,1,6
-Coe Kohawks,Banked,Alma Scots,Post entry / throw to the 5,0,0.0,72,1,7
-Coe Kohawks,Banked,Alma Scots,Split action (incl. split scissors),0,0.0,72,1,8
-Coe Kohawks,Banked,Alma Scots,Over,0,0.0,72,1,9
-Coe Kohawks,Banked,Alma Scots,"Cuts (backdoor, slot, shallow, flash)",0,0.0,72,1,10
-Coe Kohawks,Banked,Alma Scots,Flare,0,0.0,72,1,11
-Coe Kohawks,Banked,Alma Scots,Stagger,0,0.0,72,1,12
-Coe Kohawks,Banked,Alma Scots,Cross / back screen,0,0.0,72,1,13
-Coe Kohawks,Banked,Alma Scots,Scissors,0,0.0,72,1,14
-Coe Kohawks,Banked,Alma Scots,Pass to corner,0,0.0,72,1,15
-Coe Kohawks,Banked,Alma Scots,Ghost,0,0.0,72,1,16
-Coe Kohawks,Banked,Alma Scots,Rifle,0,0.0,72,1,17
-Coe Kohawks,Banked,Alma Scots,Wide pin,0,0.0,72,1,18
 Coe Kohawks,Banked,Central (IA),No action tagged,75,94.9,79,1,0
 Coe Kohawks,Banked,Central (IA),Ball screen (any),0,0.0,79,1,1
 Coe Kohawks,Banked,Central (IA),"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,79,1,2
@@ -56,25 +37,6 @@ Coe Kohawks,Banked,Coe College Kohawks,Pass to corner,0,0.0,73,1,15
 Coe Kohawks,Banked,Coe College Kohawks,Ghost,0,0.0,73,1,16
 Coe Kohawks,Banked,Coe College Kohawks,Rifle,0,0.0,73,1,17
 Coe Kohawks,Banked,Coe College Kohawks,Wide pin,0,0.0,73,1,18
-Coe Kohawks,Banked,Earlham College Quakers,No action tagged,43,65.2,66,1,0
-Coe Kohawks,Banked,Earlham College Quakers,Ball screen (any),16,24.2,66,1,1
-Coe Kohawks,Banked,Earlham College Quakers,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,66,1,2
-Coe Kohawks,Banked,Earlham College Quakers,Swing / ball reversal,0,0.0,66,1,3
-Coe Kohawks,Banked,Earlham College Quakers,Pinch post (throw / pass to the pinch),0,0.0,66,1,4
-Coe Kohawks,Banked,Earlham College Quakers,Down screen,3,4.5,66,1,5
-Coe Kohawks,Banked,Earlham College Quakers,Isolation,0,0.0,66,1,6
-Coe Kohawks,Banked,Earlham College Quakers,Post entry / throw to the 5,0,0.0,66,1,7
-Coe Kohawks,Banked,Earlham College Quakers,Split action (incl. split scissors),0,0.0,66,1,8
-Coe Kohawks,Banked,Earlham College Quakers,Over,0,0.0,66,1,9
-Coe Kohawks,Banked,Earlham College Quakers,"Cuts (backdoor, slot, shallow, flash)",0,0.0,66,1,10
-Coe Kohawks,Banked,Earlham College Quakers,Flare,4,6.1,66,1,11
-Coe Kohawks,Banked,Earlham College Quakers,Stagger,0,0.0,66,1,12
-Coe Kohawks,Banked,Earlham College Quakers,Cross / back screen,0,0.0,66,1,13
-Coe Kohawks,Banked,Earlham College Quakers,Scissors,0,0.0,66,1,14
-Coe Kohawks,Banked,Earlham College Quakers,Pass to corner,0,0.0,66,1,15
-Coe Kohawks,Banked,Earlham College Quakers,Ghost,0,0.0,66,1,16
-Coe Kohawks,Banked,Earlham College Quakers,Rifle,0,0.0,66,1,17
-Coe Kohawks,Banked,Earlham College Quakers,Wide pin,0,0.0,66,1,18
 Coe Kohawks,Banked,North Central (MN) Rams,No action tagged,89,97.8,91,1,0
 Coe Kohawks,Banked,North Central (MN) Rams,Ball screen (any),1,1.1,91,1,1
 Coe Kohawks,Banked,North Central (MN) Rams,"DHO / handoff (incl. Zoom, Pistol, Give)",0,0.0,91,1,2
@@ -141,7 +103,7 @@ Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Down screen,0,0.0,38,1,5
 Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Isolation,0,0.0,38,1,6
 Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Post entry / throw to the 5,0,0.0,38,1,7
 Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Split action (incl. split scissors),0,0.0,38,1,8
-Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Over,1,2.6,38,1,9
+Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Over,0,0.0,38,1,9
 Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,"Cuts (backdoor, slot, shallow, flash)",1,2.6,38,1,10
 Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Flare,5,13.2,38,1,11
 Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Stagger,0,0.0,38,1,12
