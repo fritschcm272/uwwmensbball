@@ -27,3 +27,6 @@ parser/inputs/_synergy_lockout.txt
 
 # (12/22) the parser's captured-clip list passed GitHub's 100 MB limit; the app never reads it, it stays on disk only
 parser/inputs/uww_clip_frames.csv
+# Tagging Model Feedback clip videos live on the videos branch too (parser 55g)
+data/model_feedback/**/*.mp4
+data/model_feedback/**/*_poster.jpg

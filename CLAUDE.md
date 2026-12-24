@@ -6687,3 +6687,29 @@ finishes better when driving right, we also need to know that information." 87 `
 catches "Drives left (8 of 11) ... · better going right". "(12 of 18 drives)" became "(12 of 18)" to stay under 87b's 35-word
 sentence rule; the "Off the drive" / "Drives ..." parsers ignore the new tail. PPP uses the clip's points (free-throw trips carry
 expected points, e.g. 1.40). Score unchanged.
+
+
+## 2026-12-24 -- Tagging Model Feedback: the ball-screen coverage model, reported and taught every parser_models run
+
+Requested: "I really want to work on getting the ball screen coverages to be accurate ... report to me how well it does, as well as
+create another collapsible section ... called "Tagging Model Feedback" that shows the 5 highest confidence ... and the 5 lowest
+confidence ... clips of ball screen possessions. Give me a way to export the results to feed this information into our models. I would
+like to do this every time parser_models is run."
+- **`55g_coverage_feedback.py`** (new; run from 55c just before the clip-video push, only when RUN_TAG_MODEL). Prints `[coverage model]`
+  lines (shown live, 00 quiet_show): held-out accuracy v always guessing, by coverage, by how sure it was, coaches' feedback so far, how
+  many tagged ball screens have no coverage. Picks the COVERAGE_FEEDBACK_CLIPS (5) most and least sure ball-screen clips with no coverage
+  and with video, never one already answered. Writes `data/model_feedback/coverage/feedback.json` + videos (videos branch, .gitignore'd on
+  main) and a row in `data/uww_coverage_model_history.csv`. It keeps its own small model: when 53 falls back to "always the usual answer"
+  every clip has the same confidence, so 53's own numbers can't rank clips.
+- **App**: `render_tagging_model_feedback()`, an expander under "Every game in Film Tagging". Save writes
+  `play_review_coverage_feedback_<run>_<time>.json` on the saves branch, `kind: "coverage_feedback"`, list `feedback` -- on purpose NOT
+  `answers`, so nothing that reads Film Tagging saves sees it: no clip becomes tagged, no batch changes. CSV export of every answer.
+- **53**: `_tm_feedback_answers()` adds those answers as coverage labels (a coach's own tag always wins).
+- **CONFIRMED BUG (fixed, 53)**: every spelling was its own coverage ("switch", "HIgh Hegde", "under1") and "none" / "No ball screens" were
+  learned as coverages. `_tm_cov_labels` gives each one name for teaching only (tags unchanged); COVERAGE_LABEL_RENAMES adds more.
+- **CONFIRMED BUG (fixed, 53)**: the frame PCA was refit every run, so with TRAIN_MODELS = False a saved model that uses frames read numbers
+  that no longer meant what it had learned. Saved to `_tag_model/frame_pca.joblib` when models train, reused when they don't.
+- **What the offline test found**: 26 Nov model 30% v 30% guessing. With 262 cleaned labels the best of 21 input / setting combinations got 32% v 31%.
+  The model mostly says Switch. Showing it up to 8 tagged clips of the same defense in the same game got 37%. Nothing in the 5 whole-court
+  frames or the Synergy string says much about coverage: more labels first, then pictures of the screen itself.
+- Harness: `~/covwork/run.py auto|false`, `t.py` (app, streamlit AppTest). Not seen in a real run yet.

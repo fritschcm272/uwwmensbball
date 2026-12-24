@@ -2435,7 +2435,8 @@ if RUN_PLAY_REVIEW:
 # Main is only touched AFTER GitHub confirms the push, so no batch is ever left without its videos.
 # VIDEOS_BRANCH = "" turns it all off (videos committed to main as before).
 _VID_IGNORE = ["data/play_tag/**/*.mp4", "data/play_tag/**/*_poster.jpg",
-               "data/play_review/**/*.mp4", "data/play_review/**/*_poster.jpg"]
+               "data/play_review/**/*.mp4", "data/play_review/**/*_poster.jpg",
+               "data/model_feedback/**/*.mp4", "data/model_feedback/**/*_poster.jpg"]   # (12/24) Tagging Model Feedback
 
 
 def _push_clip_videos():
@@ -2459,7 +2460,7 @@ def _push_clip_videos():
         print("  [videos] no 'origin' remote -- clip videos not pushed", flush=True)
         return
     files = []
-    for kind in ("play_tag", "play_review"):
+    for kind in ("play_tag", "play_review", "model_feedback"):
         for pat in ("*.mp4", "*_poster.jpg"):
             files += _gl.glob(os.path.join(app, kind, "*", pat))
     rels = sorted({os.path.relpath(f_, top).replace(os.sep, "/") for f_ in files if os.path.getsize(f_) > 0})
@@ -2668,7 +2669,12 @@ if globals().get("RUN_TAG_QUEUE", True):
         tag_queue()
     except Exception as _e:
         print(f"Film Tagging skipped: {type(_e).__name__}: {_e}")
-if globals().get("RUN_TAG_QUEUE", True) or RUN_PLAY_REVIEW:
+# CONFIRMED CHANGE (requested 12/24): "Tagging Model Feedback" -- the ball-screen coverage model's report and its 5 most / 5
+# least sure clips, every parser_models run (see 55g). Before the push, so its 10 videos go up with the rest.
+_cfb_made = False
+if globals().get("RUN_TAG_MODEL"):
+    run_section("55g_coverage_feedback")
+if globals().get("RUN_TAG_QUEUE", True) or RUN_PLAY_REVIEW or _cfb_made:
     try:
         _pr_refresh_vocab()
     except Exception as _e:

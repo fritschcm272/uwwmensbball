@@ -8922,6 +8922,163 @@ def _ft_page_and_footer():
     foot = []
     _ft_page(foot)
     _ft_footer(foot)
+    try:
+        render_tagging_model_feedback()
+    except Exception as _tfe:
+        st.caption(f"Tagging Model Feedback couldn't be drawn ({type(_tfe).__name__}: {_tfe}).")
+
+
+# CONFIRMED CHANGE (requested 12/24: "create another collapsible section (under "Every game in Film Tagging ...") called
+# "Tagging Model Feedback" that shows the 5 highest confidence of being accurate clips and the 5 lowest confidence of being
+# accurate clips of ball screen possessions. Give me a way to export the results to feed this information into our models").
+# The parser (55g) writes data/model_feedback/coverage/feedback.json and the 10 clips every parser_models run. Save sends the
+# answers to the saves branch as kind "coverage_feedback"; the next parser_models run learns from them. They are NOT Film
+# Tagging saves (no "answers" list), so no clip is marked tagged and no batch changes.
+_TMF_NONE, _TMF_NOBS, _TMF_CANT, _TMF_OTHER = "-- not checked", "No ball screen in this clip", "Can't tell", "Something else (type it)"
+
+
+def _tmf_saved(docs):
+    """{clip key: the latest saved answer, with when / who} from every coverage-feedback save."""
+    out = {}
+    for d in sorted([x for x in docs if isinstance(x, dict) and x.get("kind") == "coverage_feedback"], key=lambda x: str(x.get("saved", ""))):
+        for a in d.get("feedback") or []:
+            if a.get("clip_key"):
+                out[str(a["clip_key"])] = {**a, "saved": str(d.get("saved", "")), "run": d.get("run")}
+    return out
+
+
+def _tmf_video(path, poster):
+    """The clip, loaded only when it is played (ten at once would slow the page). -> False when it has to come through the app."""
+    url = _ft_direct_url(path)
+    if not url:
+        return False
+    pu = _ft_direct_url(poster) if poster else None
+    st.markdown(f'<video src="{html.escape(url, quote=True)}" controls preload="none" playsinline '
+                + (f'poster="{html.escape(pu, quote=True)}" ' if pu else "") + 'style="width:100%"></video>', unsafe_allow_html=True)
+    return True
+
+
+def render_tagging_model_feedback():
+    base = os.path.join(DATA_DIR, "model_feedback", "coverage")
+    with st.expander("\U0001f9e0 Tagging Model Feedback", expanded=False):
+        try:
+            with open(os.path.join(base, "feedback.json"), encoding="utf-8") as fh:
+                d = json.load(fh)
+        except Exception:
+            st.caption("Nothing here yet -- the next parser_models run fills it in.")
+            return
+        saved = _tmf_saved(_pr_save_docs())
+        acc, bl = d.get("accuracy_pct"), d.get("baseline_pct")
+        st.markdown("**How well the model reads ball-screen coverages**")
+        c = st.columns(4)
+        c[0].metric("Model right", f"{acc}%", help=f"On {d.get('clips_scored')} tagged clips, each from a game the model did not learn from.")
+        c[1].metric("Always guessing", f"{bl}%", help=f"What you'd get by saying \"{d.get('usual')}\" every time. The model has to beat this.")
+        c[2].metric("Coverages to learn from", f"{d.get('labels'):,}")
+        c[3].metric("Tagged ball screens with no coverage", f"{d.get('no_coverage'):,}")
+        if d.get("good_enough"):
+            st.success(f"The model beats always guessing by {acc - bl} points, so its coverages are good enough to suggest.")
+        else:
+            st.info(f"Not good enough to suggest yet: it needs to beat always guessing by {float(d.get('min_lift') or 5):.0f} points. "
+                    "More coverages tagged is what helps it most.")
+        judged = {g: [a for a in saved.values() if a.get("group") == g and a.get("verdict") in ("right", "wrong")] for g in ("high", "low")}
+        if judged["high"] or judged["low"]:
+            st.caption("Clips checked here so far: " + " \u00b7 ".join(
+                f"{lab} {sum(a['verdict'] == 'right' for a in judged[g])} of {len(judged[g])} right"
+                for g, lab in (("high", "most sure"), ("low", "least sure")) if judged[g]) + ".")
+        t1, t2, t3 = st.tabs(["Clips to check", "By coverage", "Run by run"])
+        with t2:
+            st.dataframe(pd.DataFrame([{"Coverage": r["coverage"], "Tagged by coaches": r["tagged"], "Model found": r["found"],
+                                        "% found": r["found_pct"], "Times model said it": r["said"], "% right when it said it": r["said_right_pct"],
+                                        "Most often called": r["mixed_up_with"] or "--"} for r in d.get("by_coverage") or []]),
+                         hide_index=True, use_container_width=True)
+            st.caption("How often it was right, by how sure it was: " + " \u00b7 ".join(
+                f"{b['sure']}: {b['right_pct']}% of {b['clips']} clips" for b in d.get("by_confidence") or []))
+        with t3:
+            h = load_table("uww_coverage_model_history")
+            if h.empty:
+                st.caption("Starts with the next parser_models run.")
+            else:
+                h = h.assign(run_at=pd.to_datetime(h["run_at"], errors="coerce", utc=True).dt.strftime("%Y-%m-%d %H:%M")).iloc[::-1]
+                st.dataframe(h[["run_at", "accuracy_pct", "baseline_pct", "clips_scored", "labels", "no_coverage"]].rename(columns={
+                    "run_at": "Run (UTC)", "accuracy_pct": "Model right %", "baseline_pct": "Always guessing %", "clips_scored": "Clips scored",
+                    "labels": "Coverages to learn from", "no_coverage": "Ball screens with no coverage"}), hide_index=True, use_container_width=True)
+        with t1:
+            clips = d.get("clips") or []
+            if not clips:
+                st.caption("No ball-screen clip with video is waiting for a coverage.")
+            opts = [str(o) for o in d.get("options") or []]
+            run = str(d.get("run"))
+            with st.form(f"tmf_{run}"):
+                for g, head in (("high", "Most sure"), ("low", "Least sure")):
+                    rows = [x for x in clips if x.get("group") == g]
+                    if not rows:
+                        continue
+                    st.markdown(f"**{head}** -- the {len(rows)} ball screens the model is {head.lower()} about")
+                    for x in rows:
+                        k = str(x["clip_key"])
+                        was = saved.get(k)
+                        cv, cq = st.columns([3, 2])
+                        path = os.path.join(base, str(x.get("clip")))
+                        with cv:
+                            if not _tmf_video(path, os.path.join(base, x["poster"]) if x.get("poster") else None):
+                                _lp = _clip_here(path)
+                                if _lp:
+                                    st.video(_lp)
+                                else:
+                                    st.caption("The clip isn't on GitHub yet (it goes up at the end of a parser_models run)."
+                                               + (f" [Open the game in Synergy]({x['synergy_url']})" if x.get("synergy_url") else ""))
+                        with cq:
+                            st.markdown(f"**{x['pred']}** \u00b7 {100 * float(x['conf']):.0f}% sure  \n"
+                                        f"Next: {x['second']}, {100 * float(x['second_conf']):.0f}%")
+                            _g = str(x.get("game") or "").partition("|")
+                            st.caption(f"{x.get('offense') or '?'} on offense, {x.get('defense') or '?'} defending  \n"
+                                       f"{_g[0]} {_g[2]} \u00b7 clip {x.get('clip_number')} \u00b7 {x.get('clock') or ''}")
+                            ch = [_TMF_NONE, f"Right: {x['pred']}"] + [o for o in opts if o != x["pred"]] + [_TMF_OTHER, _TMF_NOBS, _TMF_CANT]
+                            idx = 0
+                            if was:
+                                v = was.get("verdict")
+                                cur = (ch[1] if v == "right" else _TMF_NOBS if v == "no ball screen" else _TMF_CANT if v == "can't tell"
+                                       else str(was.get("coverage")))
+                                idx = ch.index(cur) if cur in ch else ch.index(_TMF_OTHER)
+                            st.selectbox("What was the coverage?", ch, index=idx, key=f"tmf_{run}_{k}")
+                            st.text_input("Something else", value=(str(was.get("coverage") or "") if was and ch[idx] == _TMF_OTHER else ""),
+                                          key=f"tmf_o_{run}_{k}", placeholder="only if it isn't in the list", label_visibility="collapsed")
+                            if was:
+                                st.caption(f"\u2705 saved {was['saved'][:16].replace('T', ' ')} UTC")
+                        st.divider()
+                go = st.form_submit_button("Save for the models", type="primary", disabled=not clips)
+            if go:
+                fb = []
+                for x in clips:
+                    k = str(x["clip_key"])
+                    a = st.session_state.get(f"tmf_{run}_{k}", _TMF_NONE)
+                    typed = str(st.session_state.get(f"tmf_o_{run}_{k}") or "").strip()
+                    if a == _TMF_NONE or (a == _TMF_OTHER and not typed):
+                        continue
+                    cov = (x["pred"] if a.startswith("Right: ") else typed if a == _TMF_OTHER else None if a in (_TMF_NOBS, _TMF_CANT) else a)
+                    v = ("no ball screen" if a == _TMF_NOBS else "can't tell" if a == _TMF_CANT else
+                         "right" if _pr_norm(cov) == _pr_norm(x["pred"]) else "wrong")
+                    fb.append({"clip_key": k, "game": x.get("game"), "clip_number": x.get("clip_number"), "group": x["group"],
+                               "pred": x["pred"], "conf": x["conf"], "verdict": v, "coverage": cov})
+                if not fb:
+                    st.warning("Pick an answer on at least one clip first.")
+                else:
+                    now = pd.Timestamp.now(tz="UTC")
+                    out = {"kind": "coverage_feedback", "game": "Tagging Model Feedback", "run": run, "coach": FT_GUEST_COACH,
+                           "saved": now.isoformat(timespec="seconds"), "feedback": fb}
+                    fn = f"play_review_coverage_feedback_{run}_{now.strftime('%Y%m%d_%H%M%S')}.json"
+                    ok, msg = _pr_github_save(fn, out)
+                    if ok:
+                        saved.update({a["clip_key"]: {**a, "saved": out["saved"], "run": run} for a in fb})
+                        st.success(f"Saved {len(fb)} answer(s). The next parser_models run learns from them and brings 10 new clips.")
+                    else:
+                        st.warning(f"Couldn't save to GitHub ({msg}). Download the file and put it in data/play_review_saves instead.")
+                        st.download_button("Download the file", json.dumps(out, indent=1), file_name=fn, mime="application/json", key="tmf_dl")
+            if saved:
+                st.download_button(f"Export every answer so far ({len(saved)}, CSV)",
+                                   pd.DataFrame(list(saved.values())).to_csv(index=False), file_name="tagging_model_feedback.csv",
+                                   mime="text/csv", key="tmf_csv")
+            st.caption("These answers only teach the model. They don't tag the clip or change anything in Film Tagging above.")
 
 
 def _ft_footer(lines):

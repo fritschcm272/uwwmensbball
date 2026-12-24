@@ -2612,7 +2612,7 @@ def _saves_summary(d):
             except Exception as e:
                 bad.append(f"{os.path.basename(f)} ({os.path.getsize(f)} bytes, {type(e).__name__})")
                 continue
-            if isinstance(doc, dict) and doc.get("kind") in ("coverage_plan", "court_calibration"):
+            if isinstance(doc, dict) and doc.get("kind") in ("coverage_plan", "court_calibration", "coverage_feedback"):
                 continue                     # not a review (coverage plans / court calibrations saved in the app)
             g = per.setdefault(str(doc.get("game") or "?"), {"n": 0, "coaches": set(), "latest": "", "plays": set(),
                                                                 "changed": 0})

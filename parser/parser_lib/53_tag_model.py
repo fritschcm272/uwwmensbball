@@ -221,6 +221,80 @@ def _tm_labels(pc):
     return lab
 
 
+# ---- Coverages: one spelling each, and the coaches' feedback answers ------------------------------------------
+# CONFIRMED BUG (fixed 12/24, requested: "I really want to work on getting the ball screen coverages to be accurate"). The
+# coverage model was taught every spelling as its own coverage ("switch", "HIgh Hegde", "under1" = Under by #1) and learned
+# "none" / "No ball screens" as if they were coverages. For TEACHING the model only -- the tags themselves are never changed --
+# each answer is brought to one name: capitals, punctuation, a bracket note and the defender's number are ignored, close typos
+# go to the known name, and "no screen" answers are left out. COVERAGE_LABEL_RENAMES: extra ones by hand.
+COVERAGE_LABEL_RENAMES = globals().get("COVERAGE_LABEL_RENAMES") or {"hh": "High Hedge", "flat": "Flat Hedge"}
+_TM_COV_FIELDS = ("ball_screen_coverage", "offball_coverage")
+
+
+def _tm_cov_key(v):
+    s = re.sub(r"\([^)]*\)", "", str(v)).lower()
+    return re.sub(r"(?<=[a-z])\d{1,2}$", "", re.sub(r"[^a-z0-9]+", "", s))
+
+
+def _tm_cov_labels(y):
+    """A column of coverage answers, each under one name (None where there was no screen to cover)."""
+    import difflib
+    y = y.where(~y.astype(str).str.match(r"(?i)^\s*(no\b.*|none|n\s*/?\s*a|-+)\s*$"))
+    names = {}
+    for t in ("_PT_BALL_COVERAGE", "_PT_EITHER_COVERAGE", "_PT_OFFBALL_COVERAGE"):
+        for code, val in (globals().get(t) or {}).items():
+            if not str(val[0]).lower().startswith("no "):
+                names.setdefault(_tm_cov_key(code), val[0])
+                names.setdefault(_tm_cov_key(val[0]), val[0])
+    used = {}
+    for v, n in y.dropna().astype(str).str.strip().value_counts().items():
+        used.setdefault(_tm_cov_key(v), (v, 0))
+        used[_tm_cov_key(v)] = (used[_tm_cov_key(v)][0], used[_tm_cov_key(v)][1] + int(n))
+    names.update({k: v for k, (v, n) in used.items() if n >= 3 and _tm_cov_key(names.get(k, v)) == k})   # the coaches' own spelling
+    names.update({_tm_cov_key(k): v for k, v in COVERAGE_LABEL_RENAMES.items()})
+
+    def one(v):
+        if v is None or (isinstance(v, float) and pd.isna(v)):
+            return None
+        k = _tm_cov_key(v)
+        if k in names:
+            return names[k]
+        near = difflib.get_close_matches(k, list(names), 1, 0.85) if len(k) > 4 else []
+        return names[near[0]] if near else str(v).strip()
+    return y.map(one).astype(object)
+
+
+def _tm_fb_key(k):
+    """A clip key that reads the same whatever table the clip came from: date only, whole clip number."""
+    k = _pl_ckey_norm(k) if "_pl_ckey_norm" in globals() else str(k)
+    d_, sep, rest = k.partition("|")
+    return d_[:10] + sep + rest
+
+
+def _tm_feedback_answers():
+    """The app's "Tagging Model Feedback" answers -> {clip key: the latest answer}. Saved as kind "coverage_feedback" with no
+    "answers" list on purpose: nothing that reads Film Tagging saves sees them, so no clip becomes tagged or leaves a batch."""
+    out = {}
+    try:
+        files = glob.glob(os.path.join(_play_review_file_saves(), "*coverage_feedback*.json"))
+    except Exception:
+        return out
+    docs = []
+    for f in files:
+        try:
+            with open(f, encoding="utf-8") as fh:
+                d = json.load(fh)
+        except Exception:
+            continue
+        if isinstance(d, dict) and d.get("kind") == "coverage_feedback":
+            docs.append(d)
+    for d in sorted(docs, key=lambda x: str(x.get("saved", ""))):
+        for a in d.get("feedback") or []:
+            if a.get("clip_key") and a.get("verdict") in ("right", "wrong", "no ball screen", "can't tell"):
+                out[_tm_fb_key(a["clip_key"])] = a
+    return out
+
+
 # ---- Which game each clip is from, and matching a game by its file-style name -------------------------------
 def _tm_game_key(pc):
     teams = pc.apply(lambda r: " v ".join(sorted([str(r.get("offense_team")), str(r.get("defense_team"))])), axis=1)
@@ -350,7 +424,28 @@ def _tm_frame_matrix(pc):
     raw = np.stack([np.concatenate([cache[f].astype(np.float32) for f in fl]) for fl in lists[ok]])
     from sklearn.decomposition import PCA
     k = int(min(TAG_MODEL_FRAME_PCA, raw.shape[0] - 1, raw.shape[1]))
-    comp = PCA(n_components=k, random_state=0).fit_transform(raw)
+    # CONFIRMED BUG (fixed 12/24): the 32 frame numbers were worked out afresh on every run, so with TRAIN_MODELS = False a
+    # saved model that uses frames (coverage did) read numbers that no longer meant what it had learned. The recipe is now
+    # saved when models train and reused when they don't.
+    _pca_path = os.path.join(TAG_MODEL_DIR, "frame_pca.joblib")
+    _pca = None
+    if globals().get("TAG_MODEL_RETRAIN") is False and os.path.exists(_pca_path):
+        try:
+            import joblib as _pj
+            _pca = _pj.load(_pca_path)
+            _pca = _pca if _pca.n_components_ == k and _pca.n_features_in_ == raw.shape[1] else None
+        except Exception:
+            _pca = None
+    if _pca is None:
+        _pca = PCA(n_components=k, random_state=0).fit(raw)
+        if globals().get("TAG_MODEL_RETRAIN") is not False:
+            try:
+                import joblib as _pj
+                os.makedirs(TAG_MODEL_DIR, exist_ok=True)
+                _pj.dump(_pca, _pca_path)
+            except Exception as _pe:
+                print(f"  [tag model] frame recipe not saved ({type(_pe).__name__}: {_pe})", flush=True)
+    comp = _pca.transform(raw)
     fm = pd.DataFrame(0.0, index=pc.index, columns=[f"frame_pc{i}" for i in range(k)])
     fm.loc[ok[ok].index] = comp
     fm["has_frames"] = ok.astype(float)
@@ -782,6 +877,26 @@ if RUN_TAG_MODEL and not _tm_src.empty:
     if _tm_new_answers:
         print(f"  [tag model] new answers typed in reviews (not seen before -- check for typos): "
               + "; ".join(sorted(set(_tm_new_answers))[:12]), flush=True)
+    # (12/24) the coverage fields: the coaches' feedback answers, then one spelling per coverage (see _tm_cov_labels)
+    _tm_best_by_field = {}
+    try:
+        _fb = {k: (a.get("coverage") or a.get("pred")) for k, a in _tm_feedback_answers().items() if a.get("verdict") in ("right", "wrong")}
+        _fbc = "label_ball_screen_coverage"
+        if _fb:
+            _fbk = pd.Series([_tm_fb_key(f"{a}|{b}|{c}") for a, b, c in zip(_tm_src["game_date"], _tm_src["clip_number"], _tm_src["synergy_string"])],
+                             index=_tm_src.index).map(_fb)
+            _new = _fbk.notna() & _tm_lab[_fbc].isna()
+            _tm_lab[_fbc] = _tm_lab[_fbc].where(~_new, _fbk)
+            print(f"  [coverage model] {int(_new.sum())} answer(s) from Tagging Model Feedback added to what it learns from", flush=True)
+        for _cf_ in _TM_COV_FIELDS:
+            _cc = TAG_MODEL_TARGETS.get(_cf_)
+            if not _cc or _cc not in _tm_lab.columns:
+                continue
+            _b4 = _tm_lab[_cc].dropna().astype(str).nunique()
+            _tm_lab[_cc] = _tm_cov_labels(_tm_lab[_cc])
+            print(f"  [tag model] {_cf_}: {_b4} spellings -> {_tm_lab[_cc].dropna().nunique()} coverages", flush=True)
+    except Exception as _fbe:
+        print(f"  !! [coverage model] coverage answers used as typed ({type(_fbe).__name__}: {_fbe})", flush=True)
     _tm_groups = _tm_game_key(_tm_src)
     _tm_frames = None
     _tm_frame_diag.clear()
@@ -1007,6 +1122,7 @@ if RUN_TAG_MODEL and not _tm_src.empty:
                     if _acc > _best[0]:
                         _best = (_acc, _cval, _p, _c, _how, _s, _set_name)
                 _acc, _cval, _p, _c, _how, _s, _set_name = _best
+                _tm_best_by_field[_field] = (_set_name, _cval, _p, _c)       # (12/24) 55g: Tagging Model Feedback
                 _oof = (_p, _c)                      # each clip predicted WITHOUT learning from its own Title
                 TAG_MODEL_C = _cval
                 _row["features"] = _set_name
