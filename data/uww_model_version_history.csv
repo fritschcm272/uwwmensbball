@@ -768,3 +768,15 @@ Defensive roles,v2026.12.02,2026-12-02,rules + code,191ecad7f055,"7 BBall Index-
 Player tracking,v2026.12.06,2026-12-06,pretrained + code,1ba6f62cc747,"detector yolo11s.pt, pose yolo11n-pose.pt, appearance facebook/dinov2-small (none retrained)",2026-12-06T13:51:23
 Player comparison,v2026.12.06,2026-12-06,rules + code,67345b3b5c91,tag-based similarity; LLM blend off,2026-12-06T13:51:23
 Player comparison,v2026.12.07,2026-12-07,rules + code,17054a790b17,tag-based similarity; LLM blend off,2026-12-06T20:28:13
+Tag model: ball_screen_coverage,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"374 tagged clips, 8 answers learned, one answer only",2026-12-24T06:59:47
+Tag model: defense,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"4667 tagged clips, 4 answers learned",2026-12-24T06:59:47
+Tag model: formation,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"1952 tagged clips, 23 answers learned",2026-12-24T06:59:47
+Tag model: frame_pca,v2026.12.24,2026-12-24,trained,2026-12-24T11:13:41,,2026-12-24T06:59:47
+Tag model: offball_coverage,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"118 tagged clips, 5 answers learned",2026-12-24T06:59:47
+Tag model: play_call,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"2880 tagged clips, 61 answers learned",2026-12-24T06:59:47
+Tag model: press,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"4674 tagged clips, 8 answers learned, one answer only",2026-12-24T06:59:47
+Tag model: primary_action,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"1832 tagged clips, 25 answers learned",2026-12-24T06:59:47
+Tag model: screen_defender,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"94 tagged clips, 7 answers learned, one answer only",2026-12-24T06:59:47
+Tag model: screener,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"445 tagged clips, 20 answers learned",2026-12-24T06:59:47
+Tag model: situation,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"5658 tagged clips, 11 answers learned",2026-12-24T06:59:47
+Tag model (overall),v2026.12.24,2026-12-24,trained,2026-12-24T11:13:41,newest of 11 field model(s); last retrained field: frame_pca,2026-12-24T06:59:47
