@@ -780,3 +780,4 @@ Tag model: screen_defender,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"9
 Tag model: screener,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"445 tagged clips, 20 answers learned",2026-12-24T06:59:47
 Tag model: situation,v2026.12.24,2026-12-24,trained,2026-12-24T05:14:08,"5658 tagged clips, 11 answers learned",2026-12-24T06:59:47
 Tag model (overall),v2026.12.24,2026-12-24,trained,2026-12-24T11:13:41,newest of 11 field model(s); last retrained field: frame_pca,2026-12-24T06:59:47
+Tag model (overall),v2026.12.24.2,2026-12-24,trained,2026-12-24T05:14:08,newest of 10 field model(s); last retrained field: situation,2026-12-24T13:48:32
