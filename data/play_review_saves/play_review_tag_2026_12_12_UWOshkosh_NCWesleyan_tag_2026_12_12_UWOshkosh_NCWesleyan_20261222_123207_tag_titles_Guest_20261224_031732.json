@@ -1,0 +1,24 @@
+{
+ "game": "2026-12-12|UWOshkosh@NCWesleyan",
+ "run": "20261222_123207_tag",
+ "coach": "Guest",
+ "saved": "2026-12-24T03:17:32+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [
+  {
+   "clip_key": "2026-12-12|224|1 Aiden Hawkinson > Non Possession > No Violation",
+   "clip_number": 224,
+   "field": "press",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Token Press",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": false
+  }
+ ],
+ "team_view": "Wisconsin-(Oshkosh) Titans"
+}
