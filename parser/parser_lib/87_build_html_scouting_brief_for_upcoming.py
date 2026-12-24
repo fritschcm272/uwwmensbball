@@ -1600,6 +1600,9 @@ details.kt-d > summary::-webkit-details-marker, details.kt-more > summary::-webk
 details.kt-d > table.kd-sc, details.kt-d2 > table.kd-sc { margin: 2px 0 5px 4px; min-width: 60%; }
 .ktend .kt-t { color: var(--warhawk-purple); margin-right: 4px; }
 .ktend .kt-todo { color: #444; }
+/* (12/23) the formations / play calls behind a tendency or a key */
+.kt-ctx { display: block; font-size: 0.74rem; font-weight: 400; color: #55556a; white-space: normal; margin-top: 2px; }
+.kt-ctx b { font-weight: 600; color: #33334a; }
 .kt-full { font-size: 0.74rem; color: #444; margin: 2px 0 3px 14px; white-space: normal; }
 .kt-also { margin: 2px 0 4px 14px; padding-left: 8px; border-left: 2px solid #ddd3ec; }
 details.kt-d2 > summary { cursor: pointer; list-style: none; font-size: 0.74rem; color: #444; }
@@ -1949,6 +1952,11 @@ details.rosdet > summary .rd-open::before { content: ""; display: inline-block; 
 details.rosdet[open] > summary .rd-open::before { transform: rotate(90deg); }
 details.rosdet > summary .rd-sub { font-size: 0.72rem; color: var(--dim); }
 details.rosdet > summary:hover { background: var(--warhawk-light); }
+/* (12/23) an opponent offense / defense section whose closed bar is its header */
+details.secfold { margin: 14px 0 8px; }
+details.secfold > summary { flex-wrap: wrap; padding: 10px 14px; border-radius: 10px; background: #fff; }
+details.secfold > summary .rd-open { font-size: 1.05rem; letter-spacing: 0.02em; }
+details.secfold > summary .rd-sub { flex-basis: 100%; margin: 4px 0 0 13px; font-size: 0.74rem; color: var(--ink, #333); }
 /* (12/5 distill pass) "Plays like" inside a player card is a quiet line, not a second box inside the card */
 details.simdet { margin: 2px 0 4px; }
 /* (12/5) film v the coaches' report */
@@ -4846,14 +4854,30 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 k1, c1 = fin[1]
                 out_ += ", then " + (f"{c1} passed out" if k1 == "pass" else f"{c1} to the rim" if k1 == "rim" else _kt_cnt(k1, c1))
             return out_
-        m = re.match(r"Off the drive \((\d+) drives\): (right|left) (\d+) of \d+ -- (.+)", b)
+        m = re.match(r"Off the drive \((\d+) drives\): (right|left) (\d+) of \d+ -- (.+?)(?: \u00b7 (?:Finish|By hand): .*)?$", b)
         if m:
             fin = [(_kt_kind(l_), int(c_)) for c_, l_ in
                    re.findall(r"(\d+) (at the rim|pull-ups?|catch-and-shoot threes?|catch-and-shoot jumpers?|pass(?:es)? out|turnovers?)", m.group(4))]
             _dp = {"rim": "mostly to the rim", "pull-up": "mostly pulls up", "pass": "mostly passes out", "turnover": "turns it over",
                    "catch-and-shoot three": "mostly kicks it to a three", "catch-and-shoot": "mostly kicks it to a jumper"}
-            return (f"Drives {m.group(2)} ({m.group(3)} of {m.group(1)})"
-                    + (f", {_dp.get(fin[0][0], fin[0][0])} ({fin[0][1]} of {m.group(1)} drives)" if fin else ""))
+            # (12/23) an even split is "both ways", not a hand: Beck's "Drives right (4 of 8)"
+            _nh_, _n_ = int(m.group(3)), int(m.group(1))
+            _hd_ = (f"Drives both ways ({_nh_ if m.group(2) == 'right' else _n_ - _nh_} right, "
+                    f"{_n_ - _nh_ if m.group(2) == 'right' else _nh_} left)" if _nh_ / max(_n_, 1) < 0.6
+                    else f"Drives {m.group(2)} ({m.group(3)} of {m.group(1)})")
+            _hd_ += (f", {_dp.get(fin[0][0], fin[0][0])} ({fin[0][1]} of {m.group(1)})" if fin else "")
+            # (12/23) how well he finishes them, and the hand he finishes better with
+            _fm = re.search(r" \u00b7 Finish: ([^\u00b7]+)", b)
+            if _fm:
+                _hd_ += ": " + _fm.group(1).strip()
+            _hm = {h_: (int(n_), float(p_)) for h_, n_, p_ in re.findall(r"(right|left) (\d+), (\d+\.\d+) PPP", b.split("By hand:")[-1])} \
+                if "By hand:" in b else {}
+            if len(_hm) == 2 and min(v_[0] for v_ in _hm.values()) >= int(globals().get("BRIEF_KT_HAND_MIN", 3)):
+                _bh = max(_hm, key=lambda h_: _hm[h_][1])
+                _wh = "left" if _bh == "right" else "right"
+                if _hm[_bh][1] - _hm[_wh][1] >= float(globals().get("BRIEF_KT_HAND_GAP", 0.25)):
+                    _hd_ += f" \u00b7 better going {_bh} ({_hm[_bh][1]:.2f} v {_hm[_wh][1]:.2f} PPP)"
+            return _hd_
         m = re.match(r"((?:When in transition|In transition) [^.]+?\(\d+ trips[^)]*\))\. ", b)
         if m:
             return m.group(1)
@@ -5598,13 +5622,127 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                                                                ("fouled" + (f" {v_[2]}" if v_[2] > 1 else "") if v_[2] else "")) if x) + ")")
         return ", ".join(bits)
 
+    # =====================================================================================================
+    # CONFIRMED CHANGE (requested 12/23, Beck's drives in the UW-Oshkosh analysis: "This is an example of a player tendency that I
+    # would want to know which formations or play calls that are happening when he is driving. If that information is not
+    # available yet because a lack of tagging, I would want bullet point or information line there that says it's unknown which
+    # of those happened until tagged. I want this generalized to all keys to victory and player tendencies."). Every offensive
+    # tendency line (by the play type it is about: drives, pull-ups, threes, ball screens, the roll, post-ups, spot-ups, off
+    # screens, handoffs, cuts, isolations) and every key that 83 tied to a set of plays carries one information line: the
+    # formations and play calls those possessions were run out of, or "unknown until tagged" with the red / purple arrows to tag
+    # them. Transition and putbacks are left out: there is no formation or play call in them. Information only -- no score moves.
+    # Only never-tagged clips go to the untagged flag, so nothing saved in Film Tagging is reopened.
+    # =====================================================================================================
+    _KT_CTX_TOPICS = (
+        (r"\bdriv", r"\bdrives? (?:right|left)\b"),
+        (r"pull[- ]?ups?|dribble jumper", r"dribble jumper"),
+        (r"\bthrees?\b|three-point|from three|\b3PA\b|\b3PT\b", r"long/3pt"),
+        (r"ball[- ]screens?|pick[- ]and[- ]roll|\bP&R ball|ball handler", r"^p&r ball handler"),
+        (r"roll man|on the roll|\brolls\b|\bpops?\b|setting screens|screener|\bslips?\b", r"^p&r roll man"),
+        (r"post[- ]?ups?|\bpost\b|shoulder", r"^post-up"),
+        (r"spot[- ]?ups?|on the catch|catch[- ]and[- ]shoot|closeouts?", r"^spot-up"),
+        (r"off (?:the )?screens?|coming off screens|off-ball screens?|\bcurls?\b|\bflares?\b", r"^off screen"),
+        (r"hand ?offs?|\bDHOs?\b", r"^hand off"),
+        (r"\bcuts?\b|cutters?|cutting", r"^cut"),
+        (r"isolations?|\biso\b", r"^isolation"),
+        (r"transition|putbacks?|offensive rebound|o-?boards?|\bglass\b|leaks? out", None),
+    )
+    _KT_CTX_BLANK = {"", "nan", "none", "-", "--", "no formation", "no play call", "unknown"}
+
+    def _kt_ctx_topic(text):
+        """the Synergy part a line is about (lower-case regex), None for transition / putbacks, False for no play type."""
+        best = None
+        for trx, srx in _KT_CTX_TOPICS:
+            mm = re.search(trx, str(text or ""), re.I)
+            if mm and (best is None or mm.start() < best[0]):
+                best = (mm.start(), srx)
+        return False if best is None else best[1]
+
+    def _kt_ctx_rows(m, name, seg_rx):
+        """the rows of m where HIS part of the Synergy string matches seg_rx (not in transition)."""
+        if m is None or not len(m) or "synergy_string" not in m.columns:
+            return m.iloc[0:0] if m is not None else pd.DataFrame()
+        nm, keep = _norm(name), []
+        for ix, sy in m["synergy_string"].astype(str).items():
+            for sg in re.split(r"\s*>\s*(?=\d+ [A-Z][^>]*>)", sy):
+                mm = re.match(r"\s*\d+\s+([^>]+?)\s*>\s*(.*)$", sg)
+                if mm and _norm(mm.group(1)) == nm:
+                    sl = mm.group(2).lower()
+                    if not sl.startswith("transition") and re.search(seg_rx, sl):
+                        keep.append(ix)
+                        break
+        return m.loc[keep]
+
+    def _kt_ctx_from_rows(rows):
+        """the information line (HTML) for a set of possessions: formations and play calls, or unknown until tagged."""
+        try:
+            if rows is None or not len(rows):
+                return ""
+            r = rows
+            if "synergy_string" in r.columns:       # no formation or play call in transition / putbacks
+                _fs = r["synergy_string"].astype(str).str.extract(r"^\s*\d+\s+[^>]+?>\s*([^>]+)", expand=False).fillna("").str.strip().str.lower()
+                r = r[~_fs.str.startswith("transition") & ~_fs.str.startswith("offensive rebound")]
+            r = r[~r.index.duplicated()]
+            if len(r) < int(globals().get("BRIEF_CTX_MIN", 2)):
+                return ""
+            def _col(c):
+                v = r[c].astype(str).str.strip() if c in r.columns else pd.Series("", index=r.index)
+                return v.where(~v.str.lower().isin(_KT_CTX_BLANK), "")
+            fo = _col("play_formation")
+            pc = _col("play_call")
+            def _top(v):
+                v = v[v != ""]
+                if not len(v):
+                    return ""
+                k = v.str.lower().str.replace(r"[^a-z0-9#]", "", regex=True)
+                spell = {kk: g.value_counts().index[0] for kk, g in v.groupby(k)}
+                cnt = k.value_counts()
+                out = [f"{spell[kk]} ({n})" for kk, n in cnt.head(3).items()]
+                return ", ".join(out) + (f", +{len(cnt) - 3} more" if len(cnt) > 3 else "")
+            tf, tp = _top(fo), _top(pc)
+            unk = r[(fo == "") & (pc == "")]
+            dq = unk["decode_quality"].astype(str).str.strip() if "decode_quality" in unk.columns else pd.Series("", index=unk.index)
+            never = unk[dq.isin(["Untagged", "Needs review", "", "nan", "None"])]
+            saved = len(unk) - len(never)
+            try:
+                flag = _ktv_untag_flag(never, "possessions") if len(never) else ""
+            except Exception:
+                flag = (f" {len(never)} possession{'s' if len(never) != 1 else ''} untagged" if len(never) else "")
+            sv = (f" \u00b7 {saved} saved without a formation or play call" if saved else "")
+            if not tf and not tp:
+                return (f'<span class="kt-ctx"><b>Formation and play call:</b> unknown until tagged{flag}{sv}</span>')
+            bits = ([f"<b>Formations:</b> {_sb_esc(tf)}"] if tf else []) + ([f"<b>Play calls:</b> {_sb_esc(tp)}"] if tp else [])
+            return ('<span class="kt-ctx">' + " \u00b7 ".join(bits) + (" \u00b7" + flag if flag else "") + sv + "</span>")
+        except Exception as _cxe:
+            print(f"  [brief] formation / play-call line skipped ({type(_cxe).__name__}: {_cxe})", flush=True)
+            return ""
+
+    def _kt_ctx_html(c):
+        """the information line for one tendency candidate (offense lines with a play type only)."""
+        if not isinstance(c, dict) or c.get("g") != "off" or not c.get("ctx_for"):
+            return ""
+        if "ctx_html" in c:
+            return c["ctx_html"]
+        side_, name_ = c["ctx_for"]
+        srx = _kt_ctx_topic(c.get("text") or c.get("key"))
+        out = ""
+        if srx:
+            m_ = _KT_FILM_M.get((side_, _norm(name_)))
+            out = _kt_ctx_from_rows(_kt_ctx_rows(m_, name_, srx))
+        c["ctx_html"] = out
+        return out
+
     def _kt_drive_line(m, name):
         """(12/5) his drives by hand and what he does off them -> {"text","todo","edge","edge_lab","n"} or None."""
-        rows = []
+        rows, _pts_h = [], {"right": [], "left": []}
         for seg, _p in _kt_segments(m, name):
             dm = re.search(r"\bDrives? (Right|Left)\b", seg)
             if dm:
                 rows.append((dm.group(1).lower(), _kt_finish(seg[dm.end():])))
+                try:
+                    _pts_h[dm.group(1).lower()].append(float(_p) if _p is not None and pd.notna(_p) else 0.0)
+                except Exception:
+                    pass
         n = len(rows)
         if n < int(globals().get("BRIEF_KT_DRIVE_MIN", 4)):
             return None
@@ -5613,6 +5751,36 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         fin = [f for _, f in rows]
         kinds = __import__("collections").Counter(k for k, _ in fin if k != "other")
         text = (f"Off the drive ({n} drives): {hand} {nh} of {n} -- " + _kt_count_txt(fin))
+        # CONFIRMED CHANGE (requested 12/23, Beck in the UW-Oshkosh analysis: "Beck drove right on 4 of 8 but it is making it sound
+        # like he always drives right. I would want to know how well he does driving both ways ... even if it doesn't add to the
+        # overall point total"). Each hand's own drives, PPP and finishes ride after the line as information only; the score is
+        # unchanged.
+        # CONFIRMED CHANGE (requested 12/23: "I also need to know how well he finishes those, either PPP or shooting % ... And if
+        # he drives left more often but finishes better when driving right, we also need to know that information"). " · Finish:"
+        # carries his PPP and shooting on all his drives, then each hand's; the headline says which hand he finishes better with.
+        def _shoot(fl):
+            sh_ = [r_ for k_, r_ in fl if k_ not in ("pass", "turnover", "other") and r_ != "foul"]
+            return sum(1 for r_ in sh_ if r_ == "make"), len(sh_)
+        _allp = _pts_h["right"] + _pts_h["left"]
+        _mk, _sh = _shoot(fin)
+        _fb = []
+        if len(_allp) == n:
+            _fb.append(f"{sum(_allp) / n:.2f} PPP")
+        if _sh:
+            _fb.append(f"{_mk} of {_sh} shooting")
+        _hb = []
+        for _h in ("right", "left"):
+            _fh = [f for h_, f in rows if h_ == _h]
+            if _fh:
+                _pp = _pts_h.get(_h) or []
+                _m2, _s2 = _shoot(_fh)
+                _hb.append(f"{_h} {len(_fh)}" + (f", {sum(_pp) / len(_pp):.2f} PPP" if len(_pp) == len(_fh) else "")
+                           + (f", {_m2} of {_s2} shooting" if _s2 else "")
+                           + " -- " + (_kt_count_txt(_fh) or "no finish tagged"))
+        if _fb:
+            text += " \u00b7 Finish: " + ", ".join(_fb)
+        if len(_hb) == 2:
+            text += " \u00b7 By hand: " + "; ".join(_hb)
         todo_bits = []
         if nh / n >= 0.7:
             todo_bits.append(f"anticipate the {hand} hand")
@@ -6423,7 +6591,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _todo = (f' <span class="kt-todo">\u2014 {_sb_esc(b_["todo"])}</span>' if b_.get("todo") else "")
             _hd = b_["head"] + (f' \u00b7 also: {b_["also"]}' if b_.get("also") else "")
             return (f'<li><details class="kt-d"><summary><span class="kt-k">{lab[e["g"]]}</span><b class="kt-t">{_sb_esc(_hd)}</b>'
-                    f'{_todo}<span class="kt-sc">{e["score"]:.0f}</span></summary>{body}'
+                    f'{_todo}<span class="kt-sc">{e["score"]:.0f}</span>{_kt_ctx_html(b_)}</summary>{body}'
                     f'<table class="kd-sc"><tbody>{tr}</tbody></table></details></li>')
         ents = _kt_group(rows)
         # CONFIRMED CHANGE (requested 12/5: "Only show Key Tendencies that are 75 or higher. All other ones should be in the
@@ -6505,7 +6673,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if sh >= ps and sh >= avg:
                 return "go", f"{where}, let him score: {m.group(2)} PPP when he shoots ({m.group(3)}) v {m.group(4)} when he passes ({m.group(5)})"
             return "coach", f"{where} he is at {max(sh, ps):.2f} PPP ({m.group(1)} Poss) \u2014 get him the ball somewhere else"
-        m = re.match(r"^Off the drive \((\d+) drives\): (right|left) (\d+) of (\d+)(?: -- (.+))?$", t)
+        m = re.match(r"^Off the drive \((\d+) drives\): (right|left) (\d+) of (\d+)(?: -- (.+?))?(?: \u00b7 (?:Finish|By hand): .*)?$", t)
         if m:
             oth = "left" if m.group(2) == "right" else "right"
             det = re.split(r",\s(?![^()]*\))", (m.group(5) or ""))[0].strip()
@@ -6607,7 +6775,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         m = re.match(r"^Best spot: (.+?) \(([\d.]+) PPP\)", t)
         if m:
             return "go", f"Get him {m.group(1)}: {m.group(2)} PPP"
-        m = re.match(r"^Drives (right|left) \((\d+) of (\d+)\)(?:, mostly (.+?) \((\d+) of (\d+) drives\))?", t)
+        m = re.match(r"^Drives (right|left) \((\d+) of (\d+)\)(?:, mostly (.+?) \((\d+) of (\d+)(?: drives)?\))?", t)
         if m:
             oth = "left" if m.group(1) == "right" else "right"
             return "coach", (f"Drives {m.group(1)} on {m.group(2)} of {m.group(3)}" + (f" (mostly {m.group(4)})" if m.group(4) else "")
@@ -6667,6 +6835,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             return _kt_html(rows, extra=extra)
         avg = _tb("UWW", "offense") or 0.87
         seen, groups, subs = set(), {"go": [], "most": [], "coach": []}, {}
+        _ctxm = {}
         for c in rows:
             try:
                 r_ = _ours_line(c, avg)
@@ -6689,15 +6858,16 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             subs.setdefault(grp, []).append(_sub)
             seen.add(k)
             groups[grp].append(s)
+            _ctxm[s] = _kt_ctx_html(c)
         cap = {"go": int(globals().get("BRIEF_OURS_GO", 4)), "most": int(globals().get("BRIEF_OURS_MOST", 2)),
                "coach": int(globals().get("BRIEF_OURS_COACH", 3))}
         lab = {"go": "Go to", "most": "What he does most", "coach": "Coach it"}
-        shown = "".join((f'<li class="ko-h">{lab[gk]}</li>' + "".join(f'<li class="ko-{gk}">{_sb_esc(x)}</li>' for x in groups[gk][:cap[gk]]))
+        shown = "".join((f'<li class="ko-h">{lab[gk]}</li>' + "".join(f'<li class="ko-{gk}">{_sb_esc(x)}{_ctxm.get(x, "")}</li>' for x in groups[gk][:cap[gk]]))
                         for gk in ("go", "most", "coach") if groups[gk])
         rest = [(gk, x) for gk in ("go", "most", "coach") for x in groups[gk][cap[gk]:]]
         more = (f'<details class="kt-more"><summary>{len(rest) + (1 if extra else 0)} more</summary>'
                 + (f'<div class="kt-sim">{extra}</div>' if extra else "")
-                + "<ul>" + "".join(f'<li class="ko-{gk}"><span class="kt-k">{lab[gk]}</span>{_sb_esc(x)}</li>' for gk, x in rest)
+                + "<ul>" + "".join(f'<li class="ko-{gk}"><span class="kt-k">{lab[gk]}</span>{_sb_esc(x)}{_ctxm.get(x, "")}</li>' for gk, x in rest)
                 + "</ul></details>") if (rest or extra) else ""
         return '<div class="ktend ktours"><span class="kt-h">How to use him</span><ul>' + shown + "</ul>" + more + "</div>"
 
@@ -6940,6 +7110,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _present.add("_pop")
                 for c in _all_:
                     c["adj"] = c.get("fold") or _kt_adj(c, _present, _ro_, _rd_)
+                    c["ctx_for"] = (side, name)      # (12/23) the formations / play calls behind the line
                 _rp["ktend"] = _kt_dedupe(_all_)
                 _rp["cfflags"] = _cff
             except Exception as _kie:
@@ -8560,6 +8731,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # puts them into the game's "fix saved plays" batch with the saved answers filled in. The brief prints "!! Run parser_models"
     # when there are any.
     globals()["_SB_RETAG_ROWS"] = []     # reset every build (written at the end of the brief, another scope)
+    globals()["_SB_TAG_COACH_LINE"] = ""   # (12/23) the opponent-offense tagging line, shown in WHAT TO TAG NEXT
     _SB_RETAG = globals()["_SB_RETAG_ROWS"]
 
     def _ft_batches():
@@ -8609,7 +8781,17 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _SB_RETAG.append({"opponent": str(short), "game_date": str(r.get("game_date"))[:10], "game_code": str(r.get("game_code")),
                                   "clip_number": cn, "field": what})
         arrows = ""
-        for slug, cns in by.items():
+        # CONFIRMED CHANGE (requested 12/23: "Why are there so many arrows?" -> "Yes, build those out"). Clips from several
+        # games used to get one red arrow per game. They now get ONE, which opens all of them in Film Tagging in one list
+        # (the app's ?ftk=<batch>:<clip>.<clip>|<batch>:... view; each clip still saves to its own game).
+        if len(by) > 1:
+            _k_all = sum(len(v) for v in by.values())
+            href = app_href(page="analytics", atab="film",
+                            ftk="|".join(f"{sl}:" + ".".join(str(c) for c in sorted(cs)) for sl, cs in sorted(by.items())))
+            if href:
+                tip = f"Tag these {_k_all} clips from {len(by)} games in Film Tagging, in one list"
+                arrows = f'<a class="ktvtag" href="{_sb_esc(href)}"{_SB_NEWTAB} title="{tip}" aria-label="{tip}"></a>'
+        for slug, cns in (by.items() if len(by) <= 1 else []):
             href = app_href(page="analytics", atab="film", ftg=slug, ftc=",".join(str(c) for c in sorted(cns)))
             if href:
                 tip = f"Tag these {len(cns)} clips in Film Tagging" if len(cns) != 1 else "Tag this clip in Film Tagging"
@@ -8764,7 +8946,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 return t, _first
             _blank = lambda col: base[col].fillna("").astype(str).str.strip().str.lower().isin(  # noqa: E731
                 {"", "nan", "none", "--", "no play call", "no action"}) if col in base.columns else pd.Series(True, index=base.index)
-            _mn = int(globals().get("BRIEF_KTV_PLAYER_MIN_POSS", 3))
+            _mn = int(globals().get("BRIEF_KTV_PLAYER_MIN_POSS", 5))   # (12/23: "Motion (1.10 PPP, 4 Poss)" on a card -- 5+)
 
             def _stats(col):
                 x = base[~_blank(col)]
@@ -8976,7 +9158,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 if "skipped" in m.columns:
                     m = m[~m["skipped"].astype(str).str.lower().eq("true")]
                 m = m.assign(_p=pd.to_numeric(m["points"], errors="coerce")).dropna(subset=["_p"]) if len(m) else m
-                _mn = int(globals().get("BRIEF_KTV_PLAYER_MIN_POSS", 3))
+                _mn = int(globals().get("BRIEF_KTV_PLAYER_MIN_POSS", 5))   # (12/23: "Motion (1.10 PPP, 4 Poss)" on a card -- 5+)
                 # CONFIRMED CHANGE (12/6, requested: "Are those the best plays and actions where he gets his 5 of 6 catch 3's from?
                 # That's the only thing that should matter when the headline is about those"). When the headline names a KIND of
                 # three ("Three-point threat on the catch"), the plays and actions are counted over those threes only -- makes of
@@ -9887,6 +10069,39 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     return _h + "." + _ar
             return _h + "."
 
+        def _ktv_key_ctx(k):
+            """(12/23) the formations / play calls behind a key: the plays 83 tied to its sentences, or -- a player-tendency key --
+            his possessions of the play type it is about. '' when the key has no plays behind it."""
+            try:
+                _pm2 = _KT_KTV_META.get(_sb_clean(k.get("headline")))
+                if _pm2 is not None and _sb_clean(k.get("source")) == "Player Tendencies":
+                    _srx = _kt_ctx_topic(_pm2[2] or _sb_clean(k.get("headline")))
+                    if not _srx:
+                        return ""
+                    return _kt_ctx_from_rows(_kt_ctx_rows(_KT_FILM_M.get(("Opponent", _norm(_pm2[0]))), _pm2[0], _srx))
+                _txt = " ".join([_sb_clean(k.get("headline")), _sb_clean(k.get("reasoning"))])
+                _sents = [re.sub(r"\s+", " ", x).strip().rstrip(".!?;:").strip().lower()
+                          for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z0-9])",
+                                            re.sub(r"(?i)from the numbers:\s*", "", _txt)) if x.strip()]
+                _ids = set()
+                for _sk in _sents:
+                    _h = _kcl.get(_sk)
+                    if _h is None:
+                        _h = next((v for kk, v in _kcl.items() if len(kk) >= 25 and _sk.startswith(kk)), None)
+                    if _h is not None:
+                        _ids |= set(str(_h["iids"]).split())
+                    for _frag, _lst in _kcl_in.items():
+                        if _frag == _sk or _frag in _sk:
+                            for _ir in _lst:
+                                _ids |= set(str(_ir["iids"]).split())
+                if not _ids or _pcc_all.empty or "synergy_iid" not in _pcc_all.columns:
+                    return ""
+                _iv = pd.to_numeric(_pcc_all["synergy_iid"], errors="coerce").astype("Int64").astype(str)
+                return _kt_ctx_from_rows(_pcc_all[_iv.isin(_ids)])
+            except Exception as _kce2:
+                print(f"  [brief] key formation / play-call line skipped ({type(_kce2).__name__}: {_kce2})", flush=True)
+                return ""
+
         _ktv_on_card = set()
         if _ktv_cards:
             _kk = ktv.copy()
@@ -10091,6 +10306,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         _kw_html = f'<div class="lc-s ktv-why">{_ktv_bullet(_kw)}</div>' if _kw else ""
                     if _pc_:
                         _kw_html = ('<ul class="ktv-bul">' + "".join(f"<li>{x}</li>" for x in _pc_[1][:_cap]) + "</ul>") if _pc_[1] else ""
+                    _cx_ = _ktv_key_ctx(_kr)          # (12/23) the formations / play calls behind the key
+                    if _cx_:
+                        _kw_html += f'<div class="lc-s">{_cx_}</div>'
                     # (12/6) "how teams defended their ball screens": a red flag + arrow for their ball screens with no coverage tagged
                     if _sb_clean(_kr.get("card_flag")) == "bs_coverage" and not _pcc_all.empty and "synergy_string" in _pcc_all.columns:
                         try:
@@ -10117,7 +10335,8 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _lw_s = [x.strip().rstrip(".") for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)(?<!\bMt\.)(?<!\bvs\.)\s+(?=[A-Z0-9])",
                              re.sub(r"(?i)^from the numbers:\s*", "", _lw)) if x.strip().rstrip(".")]
                     _l1 = (f'<div class="lc-n">{_ktv_key_html(_lead, link=False)[0]}</div>'
-                           + (f'<div class="lc-s ktv-why1">{_sb_esc(_lw_s[0])}.</div>' if _lw_s else ""))
+                           + (f'<div class="lc-s ktv-why1">{_sb_esc(_lw_s[0])}.</div>' if _lw_s else "")
+                           + (f'<div class="lc-s">{_ktv_key_ctx(_lead)}</div>' if _ktv_key_ctx(_lead) else ""))
                     _det = ""
                     if len(_lw_s) > 1:
                         _sn_ = set()
@@ -13893,11 +14112,22 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             _ex = pd.DataFrame({"iid": xb["iid"], "game_name": xb["game_name"].astype(str),
                                 "game_date": xb["game_date"].astype(str).str[:10], "skipped": False}) \
                 if len(xb) and {"iid", "game_name", "game_date"} <= set(xb.columns) else None
-            _flag = _ktv_untag_flag(_ut, "possessions", extra=_ex)
-            tag = ('<p class="mini"><b>For the tagging coach:</b> none of ' + _sb_esc(OPP_UP.title() if OPP_UP.isupper() else OPP_UP)
-                   + "’s offense is coach-tagged yet, so this comes from Synergy’s play types alone. Tag the play call, "
-                   "formation and primary action on their possessions first -- that builds their set breakdown, the play-call keys "
-                   "and how teams have guarded their ball screens." + _flag + "</p>")
+            # CONFIRMED CHANGE (requested 12/23, on the COE OFFENSE header: "This area needs to be cleaned up"). The line said
+            # "none of Coe's offense is coach-tagged yet" with 177 of their possessions tagged, and carried a row of six arrows
+            # plus "+ 338 in 4 games not in Film Tagging". It now says how much IS tagged, in one sentence, and points to
+            # WHAT TO TAG NEXT, which has the clips and the arrows.
+            _nm_ = _sb_esc(OPP_UP.title() if OPP_UP.isupper() else OPP_UP)
+            _n_all, _n_tag = len(mine), len(mine) - len(_ut)
+            _n_syn = len(xb) if len(xb) else 0
+            _tagline = (""
+                   + (f"none of {_nm_}’s {_n_all} possessions on film is coach-tagged yet"
+                      if not _n_tag else f"{_n_tag} of {_nm_}’s {_n_all} possessions on film are coach-tagged")
+                   + (f" ({_n_syn} more in games not in Film Tagging)" if _n_syn else "")
+                   + ", so their offense section comes from Synergy’s play types until more are tagged."
+                   )
+            # (12/23, requested: "COE OFFENSE tagging information should not be in there") the line moved to WHAT TO TAG NEXT
+            globals()["_SB_TAG_COACH_LINE"] = _tagline[:1].upper() + _tagline[1:]
+            tag = ""
             _ogv = lambda pt: (f"{og.loc[pt, 'mean']:.2f}" if pt in og.index and og.loc[pt, "count"] >= 5 else "--")  # noqa: E731
             rows = "".join(f'<tr><td class="l">{_sb_esc(pt)}</td><td>{r["p"]:.2f}</td><td>{int(r["n"])}</td>'
                            f'<td>{100 * r["n"] / len(f):.0f}%</td><td class="l">{_sb_esc(_top1(pt))}</td>'
@@ -14113,7 +14343,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         # REBOUND TENDENCIES removed as a section (requested). The full table stays in the app; the brief
         # carries rebounding only when it's lopsided -- a Keys to Victory key (built in the KTV cell), a Bottom
         # Line sentence, and a roster read on the player doing the crashing. Rules: REBOUND_RULES.
-        staff_table("uww_shot_quality_by_contest", "\U0001f3af SHOT QUALITY BY CONTEST",
+        # CONFIRMED CHANGE (requested 12/23: "I'm not sure this is important information"). Synergy's open / guarded split is
+        # a few dozen shots, a label with no game-plan action, and it was the only thing left in NEEDS TAGGING. It leaves the
+        # brief (the app keeps the table); BRIEF_SHOT_CONTEST = True brings it back.
+        if bool(globals().get("BRIEF_SHOT_CONTEST", False)):
+          staff_table("uww_shot_quality_by_contest", "\U0001f3af SHOT QUALITY BY CONTEST",
                     [("contest_level", "Contest"), ("freq_pct", "%"), ("fg_pct", "FG%"), ("note", "Detail")],   # (12/6, item 49) real rows carry a detail
                     "Contest level isn't tagged beyond Synergy's guarded/open.",
                     note="Shot quality: tag wide open / open / contested / tightly contested on every shot. Value: Medium.")
@@ -14165,6 +14399,24 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         _us_n = int(_usm.sum())
         _us_bs = float((_usm & _bs).sum()) / _us_n if _us_n else 0.0
         _vb = x[_defm & _bs]
+        # (12/23, the UWW offense cards: "Against Over | High Hedge 0.33 PPP on 6, Switch 0.50 PPP on 6") how OUR ball screens
+        # have done against each coverage, from all of our games -- why knowing theirs matters
+        _cov_us = ""
+        try:
+            # the same rows the UWW offense cards print (play_call_summary, "Ball screen coverage faced"), so the numbers agree
+            _cs_ = _sb_d("uww_play_call_summary")
+            _cs_ = _cs_[(_cs_["side"].astype(str) == "UWW") & (_cs_["level"].astype(str) == "Ball screen coverage faced")
+                        & (_cs_.get("possession_side", pd.Series("Offense", index=_cs_.index)).astype(str) != "Defense")]
+            if "scouted_opponent" in _cs_.columns:
+                _cs_ = _cs_[_cs_["scouted_opponent"].astype(str) == str(short)]
+            _cs_ = _cs_.assign(_u=pd.to_numeric(_cs_["uses"], errors="coerce"), _p=pd.to_numeric(_cs_["ppp"], errors="coerce"))
+            _cs_ = _cs_[(_cs_["_u"] >= 4) & ~_cs_["name"].astype(str).str.lower().isin(["", "nan", "none", "no coverage"])]
+            if len(_cs_):
+                _cs_ = _cs_.sort_values("_p").head(3)
+                _cov_us = (" Our ball screens score " + _ktv_and([f"{r['_p']:.2f} PPP against {str(r['name']).lower()} "
+                                                                  f"({int(r['_u'])} Poss)" for _, r in _cs_.iterrows()]) + ".")
+        except Exception:
+            _cov_us = ""
         if len(_vb) >= 5:
             _miss = _vb[_blank("defense_coverage").loc[_vb.index]]
             if len(_miss):
@@ -14172,7 +14424,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 out.append({"value": 1.6 * _us_bs * _f + 0.15 * _f, "rows": _miss, "noun": "coverages",
                             "what": f"How {sur} guard ball screens -- tag the coverage (drop, hedge, switch, ice ...)",
                             "why": f"{len(_vb) - len(_miss)} of the {len(_vb)} ball screens run against them have a coverage "
-                                   f"tagged, and ball screens are {100 * _us_bs:.0f}% of our offense.",
+                                   f"tagged, and ball screens are {100 * _us_bs:.0f}% of our offense." + _cov_us,
                             "moves": "how we attack their ball-screen defense; HOW THEY GUARD SCREENS"})
         # 2) zone or man
         _vd = x[_defm]
@@ -14211,7 +14463,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                             "what": f"Their {pt.lower()} possessions -- tag the play call and the primary action",
                             # (no "their 0.85 average" here: the keys already print their average, and a second pool's
                             # number is what 87b's one-average rule flags -- the gap says the same thing)
-                            "why": f"{_p:.2f} PPP ({len(g)} Poss), {_gap:.2f} {_dir} what they score overall, {100 * _share:.0f}% "
+                            "why": f"{_p:.2f} PPP ({len(g)} Poss), "
+                                   + (f"{_gap:.2f} {_dir} what they score overall" if _gap >= 0.05 else "about what they score overall")
+                                   + f", {100 * _share:.0f}% "
                                    f"of their offense; {len(_miss)} have no play call or action, so what they run into it is unknown.",
                             "moves": f"the {pt.lower()} key, their go-to play call, player tendencies on {pt.lower()}"})
         # 4) inbounds
@@ -14270,26 +14524,109 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             print(f"  [brief] our untagged games note skipped ({type(_toe).__name__}: {_toe})", flush=True)
             return ""
 
+    def _tag_questions():
+        """CONFIRMED CHANGE (requested 12/23: questions like '"Hawk" (1.38, 8) and "Hawkeye" (1.40, 10) are listed as two
+        different play calls -- same set?' "to show up under the WHAT TO TAG NEXT section because that's the person that would
+        look into it"). Questions only the tagging coach can answer, each with a purple arrow to the clips in Synergy:
+          * two play calls of one team whose names look like one set -- one name the start of the other ("Hawk" / "Hawkeye")
+            or nearly the same spelling -- 3+ possessions each; names that differ only by a number ("Horns #1" / "Horns #2",
+            "Snap 10" / "Snap 20") are different sets and are left alone
+          * a team tagged in ONE defense on 95%+ of 30+ tagged defensive possessions: Film Tagging starts every clip on
+            Man-to-Man, so is it real?"""
+        import difflib as _dl
+        out = []
+        x = _pcc_all.copy() if isinstance(_pcc_all, pd.DataFrame) else pd.DataFrame()
+        if x.empty or "play_call" not in x.columns:
+            return ""
+        x = x[uww_is_possession(x)]
+        _key = lambda n: re.sub(r"[^a-z0-9]+", "", str(n).lower())                                  # noqa: E731
+        _nonum = lambda n: re.sub(r"[#\d]+", "", _key(n))                                          # noqa: E731
+        for team, g in x.groupby(x["offense_team"].astype(str)):
+            _who = ("our" if "whitewater" in team.lower()
+                    else ("their" if ("uww_same_team" in globals() and uww_same_team(team, str(short))) else None))
+            if _who is None:
+                continue
+            pc = g["play_call"].fillna("").astype(str).str.strip()
+            pc = pc[~pc.str.lower().isin(["", "nan", "none", "no play call", "--"])]
+            vc = pc.value_counts()
+            vc = vc[vc >= 3]
+            names = list(vc.index)
+            for i, a in enumerate(names):
+                for b in names[i + 1:]:
+                    ka, kb = _key(a), _key(b)
+                    if not ka or not kb or ka == kb:
+                        continue
+                    if re.search(r"\d", ka + kb) and _nonum(a) == _nonum(b):
+                        continue                                    # "Horns #1" / "Horns #2"
+                    # "SLOB" / "SLOB Motion": the longer one is the shorter one plus another WORD -- a variant, not a spelling
+                    _wa, _wb = sorted((str(a).lower().split(), str(b).lower().split()), key=len)
+                    if len(_wb) > len(_wa) and _wb[:len(_wa)] == _wa:
+                        continue
+                    short_, long_ = sorted((ka, kb), key=len)
+                    same = (len(short_) >= 3 and long_.startswith(short_) and not re.search(r"\d", long_[len(short_):])) \
+                        or _dl.SequenceMatcher(None, ka, kb).ratio() >= 0.86
+                    if not same:
+                        continue
+                    pa = pd.to_numeric(g.loc[pc[pc == a].index, "points"], errors="coerce").fillna(0)
+                    pb = pd.to_numeric(g.loc[pc[pc == b].index, "points"], errors="coerce").fillna(0)
+                    rows = g.loc[list(pc[pc.isin([a, b])].index)]
+                    out.append(f'<li>Are {_who} \u201c{_sb_esc(a)}\u201d ({pa.mean():.2f} PPP, {len(pa)} Poss) and '
+                               f'\u201c{_sb_esc(b)}\u201d ({pb.mean():.2f} PPP, {len(pb)} Poss) the same play call?'
+                               f'{_ktv_rows_arrow(rows, f"{a} and {b}")}<div class="mini">If they are, say so and they will be '
+                               "merged (PLAY_CALL_RENAMES), so the brief counts them as one set.</div></li>")
+        if "defense_type" in x.columns and "defense_team" in x.columns:
+            for team, g in x.groupby(x["defense_team"].astype(str)):
+                if not ("whitewater" in team.lower() or ("uww_same_team" in globals() and uww_same_team(team, str(short)))):
+                    continue
+                dt = g["defense_type"].fillna("").astype(str).str.strip()
+                dt = dt[~dt.str.lower().isin(["", "nan", "none"])]
+                if len(dt) >= 30:
+                    top, n_top = dt.value_counts().index[0], int(dt.value_counts().iloc[0])
+                    if n_top / len(dt) >= 0.95:
+                        _nm2 = "our" if "whitewater" in team.lower() else f"{_sb_esc(_sb_strip_mascot(short))}\u2019s"
+                        out.append(f"<li>Is {_nm2} defense really {_sb_esc(top)} on {n_top} of {len(dt)} tagged possessions?"
+                                   f'{_ktv_rows_arrow(g.loc[dt.index], f"{team} defense")}<div class="mini">Film Tagging starts '
+                                   "every clip on Man-to-Man, so a clip saved without looking reads as man. Check a few, "
+                                   "especially presses and zones after a timeout.</div></li>")
+        if not out:
+            return ""
+        return ('<div class="pc-sub tn-ours">Questions for the tagging coach</div><ul class="tn-list">' + "".join(out[:8])
+                + "</ul>")
+
     _tagnext_html = []
     if bool(globals().get("BRIEF_TAG_NEXT", True)) and not _an["on"]:
         try:
             _tn = _tag_next_rows()[:int(globals().get("BRIEF_TAG_NEXT_MAX", 6))]
             if _tn:
-                _h = ['<div class="card tagnext"><div class="pc-sub">\U0001f3f7\ufe0f What to tag next</div>'
-                      '<p class="mini">Ranked by how much a tag could change the game plan: how much it matters to us, how '
+                _tcl = str(globals().get("_SB_TAG_COACH_LINE") or "")
+                _h = ['<div class="card tagnext" id="tagnext">'
+                      + (f'<p class="mini"><b>{_tcl}</b></p>' if _tcl else "")
+                      + '<p class="mini">Ranked by how much a tag could change the game plan: how much it matters to us, how '
                       'big the gap already looks, and how thin the tagged sample is. The red arrow opens the clips in Film '
                       'Tagging, the purple one in Synergy.</p><ol class="tn-list">']
                 for r in _tn:
                     _h.append(f'<li><b>{_sb_esc(r["what"])}</b>{_ktv_untag_flag(r["rows"], r["noun"])}'
                               f'<div class="mini">{_sb_esc(r["why"])} Could move: {_sb_esc(r["moves"])}.</div></li>')
-                _h.append("</ol>" + _tag_next_ours() + "</div>")
+                _h.append("</ol>" + _tag_questions() + _tag_next_ours() + "</div>")
                 _tagnext_html = ["".join(_h)]
                 print(f"  What to tag next: " + "; ".join(f"{r['what'].split(' -- ')[0]} ({len(r['rows'])})" for r in _tn), flush=True)
         except Exception as _tne:
             print(f"  [brief] What to tag next skipped ({type(_tne).__name__}: {_tne})", flush=True)
 
+    # (12/23, "This area needs to be cleaned up") What to tag next is its own section, always open (BRIEF_FIXED_SECTIONS),
+    # right above NEEDS TAGGING, which stays closed
+    # (12/23, requested: "the What to Tag Next should be in a collapsible section") one closed bar, which is its header
+    if _tagnext_html:
+        _tn_n = len(re.findall(r"<li>", (re.search(r"<ol.*?</ol>", _tagnext_html[0], flags=re.S) or re.match("", "")).group(0)))
+        _tn_q = len(re.findall(r"<li>Are |<li>Is ", _tagnext_html[0]))
+        _tn_o = len(re.findall(r"<li>", (re.search(r"Our games not fully tagged</div>.*?<ul class=\"tn-list\">.*?</ul>",
+                                                   _tagnext_html[0], flags=re.S) or re.match("", "")).group(0)))
+        add('<details class="rosdet tcdet secfold" data-ownsect="1"><summary><span class="rd-open">\U0001f3f7\ufe0f WHAT TO TAG NEXT</span>'
+            f'<span class="rd-sub">{_tn_n} thing{"s" if _tn_n != 1 else ""} for the tagging coach, ranked, with the clips'
+            + (f' \u00b7 {_tn_o} of our games not fully tagged' if _tn_o else "")
+            + (f' \u00b7 {_tn_q} question{"s" if _tn_q != 1 else ""}' if _tn_q else "") + '</span>'
+            "</summary>" + _tagnext_html[0] + "</details>")
     _staff_html = capture(_staff_input_tables)
-    _staff_html = list(_tagnext_html) + list(_staff_html or [])     # (12/22) What to tag next leads the section
     if _staff_html:
         page_break()
         section("\U0001f52c NEEDS TAGGING OR STAFF INPUT" + footnote(
@@ -15504,7 +15841,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         and the footer are left alone -- they are not sections and a reader needs them on sight."""
         _is_sect = lambda c: isinstance(c, str) and c.lstrip().startswith('<div class="sect"')
         _is_stop = lambda c: isinstance(c, str) and (_is_sect(c) or c.lstrip().startswith('<div class="divider"')
-                                                     or c.lstrip().startswith('<div class="foot"'))
+                                                     or c.lstrip().startswith('<div class="foot"')
+                                                     # (12/23) a section that is its own closed bar (WHAT TO TAG NEXT)
+                                                     or c.lstrip().startswith('<details class="rosdet tcdet secfold" data-ownsect'))
         out, i = [], 0
         while i < len(chunks):
             if not _is_sect(chunks[i]):
@@ -15529,18 +15868,26 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             # it asks for work, so it is not hidden behind a bar.
             _fold = (("DEFENSE", "BRIEF_OPP_DEFENSE_FOLD") if re.search(r"\bDEFENSE\b", _title) else
                      ("OFFENSE", "BRIEF_OPP_OFFENSE_FOLD") if re.search(r"\bOFFENSE\b", _title) else (None, None))
-            if (_line is not None and not _LV and _fold[0] and bool(globals().get(_fold[1], True))
-                    and "WHITEWATER" not in _title):
+            # (12/23, requested: "make this a collapsible section similar to how the opponents offense looks") OUR offense folds
+            # the same way (BRIEF_UWW_OFFENSE_FOLD); our defense is unchanged
+            _ours_ok = ("WHITEWATER" not in _title
+                        or (_fold[0] == "OFFENSE" and bool(globals().get("BRIEF_UWW_OFFENSE_FOLD", True))))
+            if (_line is not None and not _LV and _fold[0] and bool(globals().get(_fold[1], True)) and _ours_ok):
                 _real = [c for c in _body[1:] if re.sub(r'<div class="pb"></div>|\s', "", str(c))]
                 _tagc = re.findall(r'<p class="mini"><b>For the tagging coach:</b>.*?</p>', str(_line), flags=re.S)
                 _ln = str(_line)
                 for _tc in _tagc:
                     _ln = _ln.replace(_tc, "")
-                out.append(_head)
-                if _tagc:
-                    out.append('<div class="sechead">' + "".join(_tagc) + "</div>")
-                out.append('<details class="rosdet tcdet"><summary><span class="rd-open">Show the '
-                           + _fold[0].title() + ' Details</span></summary>'
+                # CONFIRMED CHANGE (requested 12/23: "I don't need two headers for Offense and Defense. I think the collapsible
+                # area is a good enough header"). The section's header bar is gone: the closed bar IS the header, carrying the
+                # section's own title (icon and all), its footnote marker, and the tagging coach's line under it.
+                _ttl = re.sub(r"<!--.*?-->", "", re.sub(r"<span class=\"lsn\">.*?</span>", "", str(_head), flags=re.S), flags=re.S)
+                _ttl = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _ttl)).strip()
+                _fnm = "".join(re.findall(r"<!--fn:\d+-->", str(_head)))
+                _lsn = "".join(re.findall(r'<span class="lsn">.*?</span>', str(_head), flags=re.S))
+                _sub = "".join(re.sub(r'^<p class="mini">|</p>$', "", t_) for t_ in _tagc)
+                out.append('<details class="rosdet tcdet secfold"><summary><span class="rd-open">' + _sb_esc(_ttl) + _lsn
+                           + "</span>" + _fnm + (f'<span class="rd-sub">{_sub}</span>' if _sub else "") + "</summary>"
                            + _ln + "\n".join(str(c) for c in _real) + (_how3 or "") + "</details>")
                 out.extend(c for c in _body[1:] if c not in _real)
                 i = j

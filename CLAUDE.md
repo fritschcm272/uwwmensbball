@@ -6545,3 +6545,145 @@ Not built (said so): Rhoden's high-volume ball-screen line weighting; a small-sa
   ranked list, always, "Our games not fully tagged" -- every UW-Whitewater game this season with 5+ (BRIEF_TAG_NEXT_OURS_MIN)
   untagged possessions (ours or theirs, not skipped), newest first, with red / purple arrows; or "every UW-Whitewater game this
   season is tagged". Coe harness: UWWhitewater@Caltech (Dec 19), 152 of 152 untagged.
+
+
+## 2026-12-23 -- the COE OFFENSE / NEEDS TAGGING area cleaned up
+
+Requested ("This area needs to be cleaned up", on a screenshot of COE DEFENSE / COE OFFENSE / NEEDS TAGGING):
+- The opponent-offense "For the tagging coach" line said "none of Coe's offense is coach-tagged yet" while 68 of their 309
+  possessions on film were, and carried six arrows plus "+ 338 in 4 games not in Film Tagging". It is now one sentence: how
+  many ARE tagged (and how many more sit in games not in Film Tagging), and a link to What to tag next. The arrows live there.
+  Keep its markup `<p class="mini"><b>For the tagging coach:</b>` -- _sb_collapse finds it by that to keep it out of the fold.
+- WHAT TO TAG NEXT is its own section (id "tagnext"), always open (added to the BRIEF_FIXED_SECTIONS default), right above
+  NEEDS TAGGING OR STAFF INPUT, which stays closed. A play-type row with a gap under 0.05 says "about what they score overall".
+Backup: parser/Claude outputs/87_before_tagclean_20261223.py.
+- (12/23, requested: "I don't need two headers for Offense and Defense. I think the collapsible area is a good enough header")
+  The opponent OFFENSE / DEFENSE fold in _sb_collapse no longer prints the section's header bar: the closed bar
+  (details.rosdet.tcdet.secfold) carries the section's title with its icon, its footnote marker and any season tag, and the
+  tagging coach's line as a second line in the bar. CSS .secfold makes the bar read as a header. Our own sections unchanged.
+- (12/23, requested: "COE OFFENSE tagging information should not be in there. And the What to Tag Next should be in a
+  collapsible section.") The opponent-offense tagging line is no longer in that section's bar: the builder stores it in
+  `_SB_TAG_COACH_LINE` (reset every build) and WHAT TO TAG NEXT prints it first. WHAT TO TAG NEXT is a closed bar
+  (details.secfold, data-ownsect="1" -- _sb_collapse's _is_stop treats that as a section boundary, or it would fold into the
+  section before it): "N things for the tagging coach, ranked, with the clips · M of our games not fully tagged". Removed from
+  the BRIEF_FIXED_SECTIONS default.
+
+
+## 2026-12-23 -- one red arrow per row (requested: "Why are there so many arrows?" -> "Yes, build those out")
+
+A flag's clips from several games got one red Film Tagging arrow PER GAME (a Film Tagging link opened one game), next to
+the purple Synergy arrow -- five arrows on a row with no labels.
+- Brief (87 `_ktv_untag_flag`): clips from 2+ games get ONE red arrow, `?page=analytics&atab=film&ftk=<batch slug>:<clip>.<clip>|
+  <batch slug>:...`. One game keeps the old ftg / ftc link. Applies to every untagged flag, not only What to tag next.
+- App (streamlit_app.py `_ft_page`): `ftk` opens a "Clips from the scouting brief" view -- `_ft_team_batch(..., keep=)` builds
+  it from exactly those clips, whoever had the ball (team None), across the named batches; it rides the Team view machinery,
+  so each save is split back into one file per game. It selects itself once per link (`_ftk_used`), situation "All", and
+  "Show every game again" clears it. Checked offline: 2 + 2 clips from two batches -> a 4-clip view.
+Backup: parser/Claude outputs/streamlit_app_before_ftk_20261223.py.
+
+
+## 2026-12-23 -- SHOT QUALITY BY CONTEST out of the brief
+
+Requested ("I'm not sure this is important information"): Synergy's open / guarded split (Coe: 23 open, 56 guarded shots) has
+no game-plan action and was the only thing NEEDS TAGGING OR STAFF INPUT still showed. `BRIEF_SHOT_CONTEST` (default False)
+skips its staff_table; with nothing left, NEEDS TAGGING does not print at all. The app keeps the table. WHAT TO TAG NEXT is
+unaffected (it is its own section now).
+
+
+## 2026-12-23 -- UWW offense cards v the keys / tendencies; UWW OFFENSE folds
+
+Requested: "Go through the UWW Offensive Cards and make sure that all of these show up in Keys to Victory and Player Tendencies
+correctly. Then make this a collapsible section similar to how the opponents offense looks."
+- 83 "Go to our best play call" ranks LOOKS (Motion - Zoom 1.44, 9 Poss); the cards rank named sets (Hawkeye 1.40, 10 Poss).
+  The key now adds "Our best named set is Hawkeye (1.40 PPP, 10 Poss)" with its clips when the best named set (uw play_call_summary,
+  Play call level, 8+ uses KTV_BEST_SET_MIN, no motion / flow / inbounds, above our average) is a different one.
+- 87 What to tag next's ball-screen coverage row adds how OUR ball screens did against each coverage, from the same
+  play_call_summary rows the Actions card prints ("0.33 PPP against over | high hedge (6 Poss), 0.50 against switch (6) ...").
+- 87 _sb_collapse: UW-WHITEWATER OFFENSE now folds like the opponent's (its closed bar is the header);
+  BRIEF_UWW_OFFENSE_FOLD = False brings the open cards back. Our defense is unchanged.
+Not changed, told Corey: the Clutch card (0.96 PPP, 49 Poss) and the Late-and-close key (1.00, 53) use different pools, as do
+the Tempo card's transition (1.05, 83) and "Run after our stops" (1.06, 106); BLOB 1.15 (35), Snap 0.44 (9) and DHO 0.60 (20)
+have no key.
+Backup: parser/Claude outputs/83_before_uwwcards_20261223.py.
+- (12/23, requested: "Yes do all of those")
+  * `_ktv_uww_card(level, name_rx)` (83): our own side of a key prints the card's number (uww_play_call_summary, side UWW, our
+    offense, this brief's opponent). "Run after our stops" uses the Situation / Transition row; "Late and close" uses the
+    Game situation / Clutch row (the line's link still opens the clips). Coe harness: 1.06 (77) and 1.00 (47), = the cards.
+  * New keys from our own cards: "Limit our <action>s" -- a primary action with 15+ uses and 0.20+ under our average
+    (KTV_OUR_WEAK_MIN / _GAP), who runs it most, and what teams score on it against this opponent; "Lean on our <BLOB / SLOB /
+    ATO> sets" -- 20+ uses and 0.20+ over (KTV_OUR_SIT_MIN / _GAP), our most-run play call there, and how this opponent defends
+    it. Coe: "Limit our handoffs" (0.60, 20 Poss; McEwen 11; teams 0.38 v Coe on 8) 47; "Lean on our BLOB sets" (1.15, 35;
+    Motion 8 at 1.00; teams 0.38 v Coe on 8) 53. One of each at most.
+
+
+## 2026-12-23 -- KTV review of Coe (brief_20261223_170304) and St. Norbert (analysis_20261223_190944)
+
+Both brief checks clean. Fixed:
+- 83 every sentence split skips "St." / "Mt." / "Jr." / "Sr." / "vs." -- the St. Norbert closeout key read "against St. Four or
+  five of their players ... Norbert's 41% as a team." (the lineup-shape line was inserted after "St.").
+- 83 `_ktv_share` now returns its own separator: ": a third of them (45 of 137)" or " (18 of 101)" -- "Cox finishes the most:
+  (18 of 101)" had a stray colon. The "(c of n" link anchors are unchanged.
+- 87 KTV player cards: "Be aware of ..." lines need 5+ possessions (BRIEF_KTV_PLAYER_MIN_POSS 3 -> 5): Bryte's card showed
+  "Motion (1.10 PPP, 4 Poss)" and "a ball screen (1.13 PPP, 3 Poss)".
+- 83 "Against their <defense>: ..." -- impact halved when we are not better against that defense (St. Norbert: man 100%, we
+  score 0.87 against it v our 0.88; the key was 2nd of 36 on our best plays alone).
+Told Corey, not changed: St. Norbert's "Man-to-Man 100%" may be the Film Tagging default (72 of 94 tagged); "Hawk" and
+"Hawkeye" are two play calls (same set?); Bryte / Stuckey / Brown "draws a shooting foul" tendencies rank 75-79 on 7-11 fouls.
+Backups: parser/Claude outputs/83_before_review1223_20261223.py, 87_before_review1223_20261223.py.
+
+
+## 2026-12-23 -- "Questions for the tagging coach" in WHAT TO TAG NEXT
+
+Requested: questions like "Hawk / Hawkeye -- same set?" "to show up under the WHAT TO TAG NEXT section because that's the
+person that would look into it". 87 `_tag_questions()`, under the ranked list (before "Our games not fully tagged"), up to 8,
+each with a purple Synergy arrow on the clips:
+- two play calls of ours or the opponent's (3+ Poss each) that look like one set: one name the start of the other inside a
+  word ("Hawk" / "Hawkeye"), or spelling ratio >= 0.86. Skipped: names differing only by a number ("Horns #1" / "#2",
+  "Snap 10" / "20") and a name that is the other plus another WORD ("SLOB" / "SLOB Motion" -- a variant). Answer -> merge
+  with PLAY_CALL_RENAMES (47 / parser_nb).
+- a team tagged in one defense on 95%+ of 30+ tagged defensive possessions (Film Tagging's Man-to-Man default): "is it real?"
+The bar's summary adds "· N questions". Coe harness: Hawkeye / Hawk; Coe Man-to-Man 49 of 49; ours Man-to-Man 396 of 396.
+
+
+## 2026-12-23 -- drives: both hands, and "both ways"
+
+Requested (Beck, UW-Oshkosh analysis: "Beck drove right on 4 of 8 but it is making it sound like he always drives right. I would
+want to know how well he does driving both ways ... even if it doesn't add to the overall point total"). 87:
+- `_kt_drive_line`: the detail line adds " · By hand: right N, X.XX PPP -- <finishes>; left N, X.XX PPP -- <finishes>" when he
+  has drives both ways. Information only: the edge / score are unchanged.
+- The headline is "Drives both ways (4 right, 4 left), ..." when the stronger hand is under 60% of his drives; otherwise
+  "Drives right (6 of 9), ..." as before. The "Off the drive" parsers (headline builder, UWW how-to-use-him) ignore the tail.
+Coe harness: a 9-right / 9-left driver reads right 1.18 PPP (7 at the rim, fouled 4) v left 0.00 (0 of 5 at the rim, 3 turnovers).
+
+
+## 2026-12-23 -- the formations and play calls behind every tendency and key
+
+Requested (Beck's drives, UW-Oshkosh): "I would want to know which formations or play calls that are happening when he is driving.
+If that information is not available yet because a lack of tagging, I would want bullet point or information line there that says
+it's unknown which of those happened until tagged. I want this generalized to all keys to victory and player tendencies." 87:
+- `_KT_CTX_TOPICS` maps a line's words to the Synergy part it is about (drives, pull-ups, threes, ball screens, the roll, post-ups,
+  spot-ups, off screens, handoffs, cuts, isolations; transition / putbacks -> nothing, they have no formation or call). The
+  earliest match in the line wins.
+- `_kt_ctx_rows(m, name, rx)`: his possessions where HIS part of the string matches (not in transition).
+- `_kt_ctx_from_rows(rows)`: "Formations: 5 Out (22), 4-1 (2) · Play calls: Gold (15), Motion (11), +8 more" (spellings merged
+  ignoring case / punctuation), then the never-tagged ones as the usual `_ktv_untag_flag(..., "possessions")` (red / purple
+  arrows) and "N saved without a formation or play call". None tagged -> "Formation and play call: unknown until tagged" + flag.
+  Only decode_quality Untagged / blank rows go to the flag, so nothing saved is put on the re-tag list. `BRIEF_CTX_MIN` (2).
+- Player tendencies: every offense candidate gets `ctx_for = (side, name)`; the line is drawn under the headline on opponent
+  cards (`_kt_html`) and our "How to use him" cards (`_kt_html_ours`). Information only, no score change.
+- Keys to Victory: `_ktv_key_ctx(k)` -- the plays 83 registered for the key's sentences (`uww_ktv_clip_links`), or, for a
+  player-tendency key, his possessions of that play type. Shown on the card under the lead key and every other key.
+Coe harness: 97 such lines, brief check clean.
+
+
+## 2026-12-23 -- drives say how well he finishes, and which hand he finishes better with
+
+Requested: "I also need to know how well he finishes those, either PPP or shooting % ... And if he drives left more often but
+finishes better when driving right, we also need to know that information." 87 `_kt_drive_line`: the text gains
+" · Finish: 0.59 PPP, 2 of 9 shooting" (all his drives; shooting = his own shots off the drive, fouls left out) and each hand in
+"By hand" gains its shooting. The headline (~4857) reads
+"Drives both ways (9 right, 9 left), mostly to the rim (12 of 18): 0.59 PPP, 2 of 9 shooting · better going right (1.18 v 0.00 PPP)"
+-- the hand part only when each hand has BRIEF_KT_HAND_MIN (3)+ drives and the gap is BRIEF_KT_HAND_GAP (0.25)+ PPP, so it also
+catches "Drives left (8 of 11) ... · better going right". "(12 of 18 drives)" became "(12 of 18)" to stay under 87b's 35-word
+sentence rule; the "Off the drive" / "Drives ..." parsers ignore the new tail. PPP uses the clip's points (free-throw trips carry
+expected points, e.g. 1.40). Score unchanged.

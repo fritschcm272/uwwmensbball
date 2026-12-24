@@ -16,3 +16,39 @@ https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.
 Call log:
   - waiting for locator(""table"") to be visible
 ",2026-12-22T21:06:59
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6aba90f12820a95746fc4d4e%2ffullgamevideo%2fclips,Franklin Grizzlies,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T19:59:45
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2fc8de4f83758d0df1fd%2ffullgamevideo%2fclips,Gustavus Adolphus Golden Gusties,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:00:45
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6eaa8f343895645231609%2ffullgamevideo%2fclips,UW-Platteville Pioneers,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:01:46
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6e97e8b4c50fc4d0bdcb3%2ffullgamevideo%2fclips,UW-Stevens Point Pointers,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:02:47
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6e97e8b4c50fc4d0bdcb4%2ffullgamevideo%2fclips,UW-Stout Blue Devils,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:03:47
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6e7268074e83b0068ac58%2ffullgamevideo%2fclips,UW-Eau Claire Blugolds,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:04:48
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6e97d8b4c50fc4d0bdcad%2ffullgamevideo%2fclips,UW-La Crosse Eagles,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:05:49
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ee2d34559f81e3ab11ca%2ffullgamevideo%2fclips,Coe Kohawks,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:08:15
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ebd55f0868330fda44c7%2ffullgamevideo%2fclips,UW-River Falls Falcons,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-23T20:09:16

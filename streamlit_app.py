@@ -8538,13 +8538,17 @@ def _ft_team_choices(batches):
             if len(bs) >= int(globals().get("FT_TEAM_MIN_GAMES", 2))}
 
 
-def _ft_team_batch(value, team, batches):
+def _ft_team_batch(value, team, batches, keep=None):
     """One batch-shaped view of every play of `team` on offense across `batches`, oldest game first. Each play carries its
-    own game (_src slug, _src_game) and an absolute clip path, so videos, keys and saves still belong to that game."""
+    own game (_src slug, _src_game) and an absolute clip path, so videos, keys and saves still belong to that game.
+    (12/23) keep = {batch slug: {clip numbers}}: exactly those clips, whoever had the ball (team None) -- the brief's links."""
     plays, voc = [], {}
     for b in sorted(batches, key=lambda x: str(x.get("game", ""))):
         for p in b.get("plays", []):
-            if str(p.get("offense") or "").strip() != team:
+            if keep is not None:
+                if int(pd.to_numeric(p.get("clip_number"), errors="coerce") or -1) not in keep.get(str(b.get("slug")), set()):
+                    continue
+            elif str(p.get("offense") or "").strip() != team:
                 continue
             q = dict(p)
             for k in ("clip", "poster"):
@@ -9209,6 +9213,27 @@ def _ft_page(_foot=None):
                 st.session_state[f"ft_sit_{_qd.get('slug')}"] = _qp_fts
     if st.session_state.get("ft_game") not in _opts:
         st.session_state.pop("ft_game", None)              # a game that has gone (tagged, or skipped whole) is not kept
+    # CONFIRMED CHANGE (requested 12/23: "Why are there so many arrows?" -> one red arrow per row). A scouting-brief link can name
+    # clips from SEVERAL games: ?ftk=<batch slug>:<clip>.<clip>|<batch slug>:<clip>... opens exactly those, in one list, the same
+    # view as the Team list (each clip still saves to its own game). "Show every game again" drops it.
+    _ftk_keep = {}
+    try:
+        for _part in str(st.query_params.get("ftk") or "").split("|"):
+            _sl, _, _cs = _part.partition(":")
+            if _sl and _cs:
+                _ftk_keep.setdefault(_sl.strip(), set()).update(int(c_) for c_ in re.findall(r"\d+", _cs))
+    except Exception:
+        _ftk_keep = {}
+    _ftk_b = [x for x in pkgs if str(x.get("slug")) in _ftk_keep]
+    if _ftk_keep and _ftk_b:
+        import hashlib as _hl
+        _lv = "link_" + _hl.md5(str(sorted((k_, sorted(v_)) for k_, v_ in _ftk_keep.items())).encode()).hexdigest()[:10]
+        _team_ch[_lv] = (None, _ftk_b)
+        _team_lab[_lv] = "Clips from the scouting brief"
+        if st.session_state.get("_ftk_used") != _lv:        # once per link, so the coach can still pick another team / game
+            st.session_state["_ftk_used"] = _lv
+            st.session_state["ft_team"] = _lv
+        st.session_state.setdefault(f"ft_sit_{_lv}", "All")
     _tpick = _FT_NO_TEAM
     if _team_ch:
         if st.session_state.get("ft_team") not in [_FT_NO_TEAM] + list(_team_ch):
@@ -9234,7 +9259,20 @@ def _ft_page(_foot=None):
             st.caption(f"\u2022 {label(_d_)}")
         return
     _team_view = pick in _team_ch
-    if _team_view:
+    if _team_view and str(pick).startswith("link_"):
+        d = _ft_team_batch(pick, None, _team_ch[pick][1], keep=_ftk_keep)
+        st.caption(f"Opened from the scouting brief: {len(d['plays'])} clip(s) from {len({p_['_src'] for p_ in d['plays']})} "
+                   "game(s). Each clip is saved to its own game.")
+        if st.button("Show every game again", key=f"ftk_clear_{pick}"):
+            for _qk in ("ftk", "ftg", "fts"):
+                try:
+                    if _qk in st.query_params:
+                        del st.query_params[_qk]
+                except Exception:
+                    pass
+            st.session_state.pop("ft_team", None)
+            _ft_rerun()
+    elif _team_view:
         d = _ft_team_batch(pick, *_team_ch[pick])
         st.caption(f"Every {d['_team']} offensive possession still to tag, from {len(d['_team_srcs'])} games, oldest game "
                    "first. Each clip is saved to its own game, exactly as if you had tagged it from that game.")
