@@ -2621,7 +2621,10 @@ def _push_clip_videos():
             print(f"  [videos] {_i} of {len(_steps)}: {_what} pushed ({time.time() - t0:.0f}s so far)", flush=True)
         if commit is None:
             commit = g("rev-parse", f"refs/remotes/origin/{br}").stdout.strip()
-    if commit and tree and _base and commit != _base:          # the content is on GitHub; drop this run's history
+    # CONFIRMED BUG (fixed 12/24): this last step -- squashing the branch to one parentless commit -- shares no history with what
+    # GitHub has, so git offers EVERY clip again (3,762 files). It hit its 30-minute limit on all of the last runs that pushed,
+    # after the new clips were already up. Off unless VIDEOS_FLATTEN = True: the branch keeps its small step commits instead.
+    if globals().get("VIDEOS_FLATTEN", False) and commit and tree and _base and commit != _base:
         _flat = g("commit-tree", tree, "-m",
                   f"Film Tagging clip videos ({len(rels)} files) -- replaced every parser run").stdout.strip()
         if _flat:

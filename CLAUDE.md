@@ -6713,3 +6713,14 @@ like to do this every time parser_models is run."
   The model mostly says Switch. Showing it up to 8 tagged clips of the same defense in the same game got 37%. Nothing in the 5 whole-court
   frames or the Synergy string says much about coverage: more labels first, then pictures of the screen itself.
 - Harness: `~/covwork/run.py auto|false`, `t.py` (app, streamlit AppTest). Not seen in a real run yet.
+
+
+## 2026-12-24 -- first real run of Tagging Model Feedback (models_20261224_044528, 136 min), and the 30-minute video push
+- Ball-screen coverage: 26% right v 27% always guessing "Switch" (354 clips, 31 games held out in turn). Found Switch 66 of 94, High Hedge
+  12 of 46, Drop 6 of 45, Over 3 of 69, Under 3 of 34, Flat Hedge 2 of 30, Stay 0 of 22, Jam 0 of 14. 75%+ sure: 3 of 6 right. 1,304 ball
+  screens in tagged plays have no coverage; 402 of them were saved in Film Tagging (uww_play_calls, tag_format App).
+- Full retrain, other fields v guessing: primary action 75 v 56, screener 67 v 12, formation 52 v 35 (now trusted), situation 77 v 69,
+  defense 97 v 91, off-ball coverage 58 v 51, play call 46 v 45, press 85 v 85, screen defender 16 v 29.
+- **CONFIRMED BUG (fixed, 55c `_push_clip_videos`)**: the "flatten" push at the end re-offers every clip and timed out after 30 min on every
+  recent run (12/6 to 12/24). The clips themselves were already on GitHub. Off now (VIDEOS_FLATTEN = False); this supersedes the 11/17 note
+  that the flattening push "carries a single commit object". The videos branch now keeps history, so it grows.
