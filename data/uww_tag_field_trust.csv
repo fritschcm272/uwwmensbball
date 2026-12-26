@@ -1,11 +1,11 @@
 field,trusted,why,accuracy_pct,baseline_pct,clips_scored,trained_at
-formation,True,52% vs 35% always guessing on 1867 held-out plays (+17 pts),52,35,1867,2026-12-24T05:14:08
-play_call,False,46% vs 45% always guessing on 2193 held-out plays (+1 pts) -- needs +3 pts on 30+ plays,46,45,2193,2026-12-24T05:14:08
-defense,True,97% vs 91% always guessing on 4656 held-out plays (+6 pts),97,91,4656,2026-12-24T05:14:08
-press,False,model not better than always guessing (85% vs 85%),85,85,4666,2026-12-24T05:14:08
-situation,True,77% vs 69% always guessing on 5622 held-out plays (+8 pts),77,69,5622,2026-12-24T05:14:08
-primary_action,True,75% vs 56% always guessing on 1679 held-out plays (+19 pts),75,56,1679,2026-12-24T05:14:08
-ball_screen_coverage,False,model not better than always guessing (26% vs 27%),26,27,354,2026-12-24T05:14:08
-offball_coverage,True,58% vs 51% always guessing on 95 held-out plays (+7 pts),58,51,95,2026-12-24T05:14:08
-screener,True,67% vs 12% always guessing on 161 held-out plays (+55 pts),67,12,161,2026-12-24T05:14:08
-screen_defender,False,model not better than always guessing (16% vs 29%),16,29,55,2026-12-24T05:14:08
+formation,True,52% vs 35% always guessing on 1867 held-out plays (+17 pts),52,35,1867,2026-12-26T16:25:54
+play_call,False,46% vs 45% always guessing on 2193 held-out plays (+1 pts) -- needs +3 pts on 30+ plays,46,45,2193,2026-12-26T16:25:54
+defense,True,97% vs 91% always guessing on 4656 held-out plays (+6 pts),97,91,4656,2026-12-26T16:25:54
+press,False,model not better than always guessing (85% vs 85%),85,85,4666,2026-12-26T16:25:54
+situation,True,77% vs 69% always guessing on 5622 held-out plays (+8 pts),77,69,5622,2026-12-26T16:25:54
+primary_action,True,75% vs 56% always guessing on 1679 held-out plays (+19 pts),75,56,1679,2026-12-26T16:25:54
+ball_screen_coverage,False,model not better than always guessing (26% vs 27%),26,27,354,2026-12-26T16:25:54
+offball_coverage,True,58% vs 51% always guessing on 95 held-out plays (+7 pts),58,51,95,2026-12-26T16:25:54
+screener,True,67% vs 12% always guessing on 161 held-out plays (+55 pts),67,12,161,2026-12-26T16:25:54
+screen_defender,False,model not better than always guessing (16% vs 29%),16,29,55,2026-12-26T16:25:54

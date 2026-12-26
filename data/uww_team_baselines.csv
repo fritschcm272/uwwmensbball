@@ -1,9 +1,9 @@
 team,end,pool,poss,ppp,games
-Alma Scots,offense,all,63,0.693,1
-Alma Scots,offense,half court,61,0.716,1
+Alma Scots,offense,all,63,0.698,1
+Alma Scots,offense,half court,61,0.721,1
 Alma Scots,offense,transition,2,0.0,1
-Alma Scots,defense,all,62,0.958,1
-Alma Scots,defense,half court,59,0.956,1
+Alma Scots,defense,all,61,1.0,1
+Alma Scots,defense,half court,58,1.0,1
 Alma Scots,defense,transition,3,1.0,1
 Batten University Marlins,offense,all,91,0.815,1
 Batten University Marlins,offense,half court,83,0.853,1
@@ -11,17 +11,14 @@ Batten University Marlins,offense,transition,8,0.425,1
 Batten University Marlins,defense,all,84,0.898,1
 Batten University Marlins,defense,half court,78,0.877,1
 Batten University Marlins,defense,transition,6,1.167,1
-Cal Lutheran Kingsmen,offense,all,17,0.941,1
-Cal Lutheran Kingsmen,offense,half court,17,0.941,1
-Cal Lutheran Kingsmen,defense,all,65,1.034,1
-Cal Lutheran Kingsmen,defense,half court,60,0.987,1
+Cal Lutheran Kingsmen,offense,all,17,1.059,1
+Cal Lutheran Kingsmen,offense,half court,17,1.059,1
+Cal Lutheran Kingsmen,defense,all,65,1.0,1
+Cal Lutheran Kingsmen,defense,half court,60,0.95,1
 Cal Lutheran Kingsmen,defense,transition,5,1.6,1
-Caltech Beavers,offense,all,76,0.618,1
-Caltech Beavers,offense,half court,67,0.597,1
-Caltech Beavers,offense,transition,9,0.778,1
-Caltech Beavers,defense,all,76,0.751,1
-Caltech Beavers,defense,half court,69,0.712,1
-Caltech Beavers,defense,transition,7,1.143,1
+Caltech Beavers,defense,all,52,0.731,1
+Caltech Beavers,defense,half court,51,0.706,1
+Caltech Beavers,defense,transition,1,2.0,1
 Carleton College Knights,offense,all,77,0.706,1
 Carleton College Knights,offense,half court,63,0.603,1
 Carleton College Knights,offense,transition,14,1.171,1
@@ -40,40 +37,29 @@ Central (IA),offense,transition,15,0.893,1
 Central (IA),defense,all,78,0.987,1
 Central (IA),defense,half court,64,0.963,1
 Central (IA),defense,transition,14,1.1,1
-Coe College Kohawks,offense,all,69,0.681,2
-Coe College Kohawks,offense,half court,66,0.712,2
+Coe College Kohawks,offense,all,68,0.662,1
+Coe College Kohawks,offense,half court,65,0.692,1
 Coe College Kohawks,offense,transition,3,0.0,1
-Coe College Kohawks,defense,all,59,0.912,2
-Coe College Kohawks,defense,half court,57,0.944,2
+Coe College Kohawks,defense,all,58,0.928,1
+Coe College Kohawks,defense,half court,56,0.961,1
 Coe College Kohawks,defense,transition,2,0.0,1
-Coe Kohawks,offense,all,318,0.792,3
-Coe Kohawks,offense,half court,277,0.773,3
-Coe Kohawks,offense,transition,41,0.922,3
-Coe Kohawks,defense,all,161,0.878,2
-Coe Kohawks,defense,half court,141,0.837,2
-Coe Kohawks,defense,transition,20,1.165,2
-Elmhurst Bluejays,offense,all,79,0.837,1
-Elmhurst Bluejays,offense,half court,68,0.795,1
-Elmhurst Bluejays,offense,transition,11,1.091,1
-Elmhurst Bluejays,defense,all,67,0.866,1
-Elmhurst Bluejays,defense,half court,55,0.813,1
-Elmhurst Bluejays,defense,transition,12,1.109,1
-Elmhurst University Bluejays,offense,all,1,0.0,1
-Elmhurst University Bluejays,offense,half court,1,0.0,1
-Elmhurst University Bluejays,defense,all,1,2.0,1
-Elmhurst University Bluejays,defense,half court,1,2.0,1
-Gustavus Adolphus Golden Gusties,offense,all,47,0.906,1
-Gustavus Adolphus Golden Gusties,offense,half court,46,0.904,1
-Gustavus Adolphus Golden Gusties,offense,transition,1,1.0,1
-Gustavus Adolphus Golden Gusties,defense,all,63,0.693,1
-Gustavus Adolphus Golden Gusties,defense,half court,60,0.627,1
-Gustavus Adolphus Golden Gusties,defense,transition,3,2.0,1
-Hamilton Continentals,offense,all,84,0.666,1
-Hamilton Continentals,offense,half court,72,0.55,1
-Hamilton Continentals,offense,transition,12,1.358,1
-Hamilton Continentals,defense,all,82,0.96,1
-Hamilton Continentals,defense,half court,69,0.938,1
-Hamilton Continentals,defense,transition,13,1.077,1
+Coe Kohawks,offense,all,122,0.893,3
+Coe Kohawks,offense,half court,122,0.893,3
+Coe Kohawks,defense,all,23,0.565,1
+Coe Kohawks,defense,half court,23,0.565,1
+Elmhurst Bluejays,offense,all,82,0.878,1
+Elmhurst Bluejays,offense,half court,71,0.789,1
+Elmhurst Bluejays,offense,transition,11,1.455,1
+Elmhurst Bluejays,defense,all,67,0.94,1
+Elmhurst Bluejays,defense,half court,55,0.855,1
+Elmhurst Bluejays,defense,transition,12,1.333,1
+Gustavus Adolphus Golden Gusties,offense,all,45,0.933,1
+Gustavus Adolphus Golden Gusties,offense,half court,45,0.933,1
+Gustavus Adolphus Golden Gusties,defense,all,63,0.714,1
+Gustavus Adolphus Golden Gusties,defense,half court,60,0.633,1
+Gustavus Adolphus Golden Gusties,defense,transition,3,2.333,1
+Hamilton Continentals,defense,all,41,0.78,1
+Hamilton Continentals,defense,half court,41,0.78,1
 Hamline Pipers,offense,all,78,1.141,1
 Hamline Pipers,offense,half court,71,1.155,1
 Hamline Pipers,offense,transition,7,1.0,1
@@ -83,15 +69,16 @@ Hamline Pipers,defense,transition,6,0.5,2
 Hope College Flying Dutchmen,defense,all,50,0.728,1
 Hope College Flying Dutchmen,defense,half court,47,0.774,1
 Hope College Flying Dutchmen,defense,transition,3,0.0,1
-Hope Flying Dutchmen,offense,all,81,0.881,1
-Hope Flying Dutchmen,offense,half court,63,0.815,1
-Hope Flying Dutchmen,offense,transition,18,1.111,1
-Hope Flying Dutchmen,defense,all,87,0.846,1
-Hope Flying Dutchmen,defense,half court,69,0.792,1
-Hope Flying Dutchmen,defense,transition,18,1.054,1
-MSOE Raiders,defense,all,160,0.77,1
-MSOE Raiders,defense,half court,135,0.758,1
-MSOE Raiders,defense,transition,25,0.832,1
+Hope Flying Dutchmen,offense,all,81,0.84,1
+Hope Flying Dutchmen,offense,half court,65,0.785,1
+Hope Flying Dutchmen,offense,transition,16,1.062,1
+Hope Flying Dutchmen,defense,all,84,0.821,1
+Hope Flying Dutchmen,defense,half court,66,0.727,1
+Hope Flying Dutchmen,defense,transition,18,1.167,1
+MSOE Raiders,offense,all,23,0.565,1
+MSOE Raiders,offense,half court,23,0.565,1
+MSOE Raiders,defense,all,42,1.071,1
+MSOE Raiders,defense,half court,42,1.071,1
 North Carolina Wesleyan Battling Bishops,offense,all,77,0.73,1
 North Carolina Wesleyan Battling Bishops,offense,half court,62,0.697,1
 North Carolina Wesleyan Battling Bishops,offense,transition,15,0.867,1
@@ -110,18 +97,18 @@ North Park Vikings,offense,transition,10,1.52,1
 North Park Vikings,defense,all,75,1.179,1
 North Park Vikings,defense,half court,66,1.152,1
 North Park Vikings,defense,transition,9,1.378,1
-Olivet Comets,offense,all,50,0.812,1
-Olivet Comets,offense,half court,49,0.788,1
+Olivet Comets,offense,all,51,0.784,1
+Olivet Comets,offense,half court,50,0.76,1
 Olivet Comets,offense,transition,1,2.0,1
-Olivet Comets,defense,all,141,0.777,2
-Olivet Comets,defense,half court,140,0.769,2
+Olivet Comets,defense,all,140,0.751,2
+Olivet Comets,defense,half court,139,0.742,2
 Olivet Comets,defense,transition,1,2.0,1
-Ripon Red Hawks,offense,all,74,0.908,1
-Ripon Red Hawks,offense,half court,62,0.874,1
-Ripon Red Hawks,offense,transition,12,1.083,1
-Ripon Red Hawks,defense,all,85,0.817,1
-Ripon Red Hawks,defense,half court,69,0.818,1
-Ripon Red Hawks,defense,transition,16,0.811,1
+Ripon Red Hawks,offense,all,76,0.895,1
+Ripon Red Hawks,offense,half court,64,0.828,1
+Ripon Red Hawks,offense,transition,12,1.25,1
+Ripon Red Hawks,defense,all,89,0.82,1
+Ripon Red Hawks,defense,half court,73,0.795,1
+Ripon Red Hawks,defense,transition,16,0.938,1
 St. Norbert Green Knights,offense,all,141,1.07,2
 St. Norbert Green Knights,offense,half court,130,1.052,2
 St. Norbert Green Knights,offense,transition,11,1.273,2
@@ -136,18 +123,14 @@ St. Olaf Oles,defense,transition,3,2.0,1
 St. Scholastica Saints,defense,all,53,0.898,1
 St. Scholastica Saints,defense,half court,52,0.915,1
 St. Scholastica Saints,defense,transition,1,0.0,1
-UW-Stevens Point Pointers,offense,all,77,1.109,1
-UW-Stevens Point Pointers,offense,half court,69,1.136,1
-UW-Stevens Point Pointers,offense,transition,8,0.875,1
-UW-Stevens Point Pointers,defense,all,76,0.658,1
-UW-Stevens Point Pointers,defense,half court,73,0.644,1
-UW-Stevens Point Pointers,defense,transition,3,1.0,1
-UW-Whitewater,offense,all,650,0.869,9
-UW-Whitewater,offense,half court,567,0.842,9
-UW-Whitewater,offense,transition,83,1.051,9
-UW-Whitewater,defense,all,576,0.812,9
-UW-Whitewater,defense,half court,501,0.777,9
-UW-Whitewater,defense,transition,75,1.04,8
+UW-Stevens Point Pointers,defense,all,39,0.821,1
+UW-Stevens Point Pointers,defense,half court,39,0.821,1
+UW-Whitewater,offense,all,625,0.874,9
+UW-Whitewater,offense,half court,548,0.834,9
+UW-Whitewater,offense,transition,77,1.156,9
+UW-Whitewater,defense,all,504,0.843,8
+UW-Whitewater,defense,half court,441,0.798,8
+UW-Whitewater,defense,transition,63,1.159,6
 Wheaton (IL),offense,all,70,0.821,1
 Wheaton (IL),offense,half court,51,0.837,1
 Wheaton (IL),offense,transition,19,0.779,1

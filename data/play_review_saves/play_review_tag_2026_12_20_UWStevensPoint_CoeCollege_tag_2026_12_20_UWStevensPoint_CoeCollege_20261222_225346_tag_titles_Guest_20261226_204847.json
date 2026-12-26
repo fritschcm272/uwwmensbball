@@ -1,0 +1,65 @@
+{
+ "game": "2026-12-20|UWStevensPoint@CoeCollege",
+ "run": "20261222_225346_tag",
+ "coach": "Guest",
+ "saved": "2026-12-26T20:48:47+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [
+  {
+   "clip_key": "2026-12-20|209|11 Levi Rubin > Hand Off > From Dribble > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "clip_number": 209,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "DHO",
+   "prefilled": true,
+   "accepted_default": true
+  },
+  {
+   "clip_key": "2026-12-20|209|11 Levi Rubin > Hand Off > From Dribble > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "clip_number": 209,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "right",
+   "correct": null,
+   "prefilled": true,
+   "accepted_default": true,
+   "default": true
+  }
+ ],
+ "actions": [
+  {
+   "clip_key": "2026-12-20|209|11 Levi Rubin > Hand Off > From Dribble > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "clip_number": 209,
+   "action": "DHO",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": null,
+   "screener_action": null,
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [],
+   "prefilled": true
+  }
+ ],
+ "skipped": [
+  "2026-12-20|197|22 Jackson Bowman > ISO > Right > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
+  "2026-12-20|199|40 Wyatt Srsen > ISO > Left > Drives Right > To Basket > Make 2 Pts",
+  "2026-12-20|201|0 Will Wehr > Spot-Up > Drives Left > To Basket > Make 2 Pts",
+  "2026-12-20|203|25 Amani Robinson > Cut > Flash > Miss 2 Pts",
+  "2026-12-20|206|1 Aleks Jajic > No Play Type > Foul",
+  "2026-12-20|213|11 Levi Rubin > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts",
+  "2026-12-20|215|4 Benno Cooper > No Play Type > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts"
+ ],
+ "team_view": "Coe Kohawks"
+}

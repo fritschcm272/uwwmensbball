@@ -7,6 +7,14 @@ Banked,Coe Kohawks,Coe College Kohawks,Coe College Kohawks,Offense,Screener,#22 
 Banked,Coe Kohawks,Coe College Kohawks,Coe College Kohawks,Offense,Screener,#34 Kanyon Bryte,Ball Screen,Roll,2,1,1.7,67.0
 Banked,Coe Kohawks,Coe College Kohawks,Coe College Kohawks,Offense,Screener,#34 Kanyon Bryte,Ball Screen,Pop,1,1,0.0,33.0
 Banked,Coe Kohawks,Coe College Kohawks,Coe College Kohawks,Offense,Screener,#35 Jackson Newell,Ball Screen,Pop,3,1,0.0,100.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#0 Will Wehr,Ball Screen,Slip,1,1,3.0,100.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#22 Jackson Bowman,Ball Screen,Pop,2,2,0.0,40.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#22 Jackson Bowman,Ball Screen,Roll,2,1,0.0,40.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#22 Jackson Bowman,Ball Screen,Slip,1,1,0.0,20.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#34 Kanyon Bryte,Ball Screen,Roll,4,2,1.25,80.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#34 Kanyon Bryte,Ball Screen,Pop,1,1,0.0,20.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#35 Jackson Newell,Ball Screen,Pop,2,2,0.0,67.0
+Opponent,Coe Kohawks,Coe Kohawks,Coe Kohawks,Offense,Screener,#35 Jackson Newell,Ball Screen,Slip,1,1,0.0,33.0
 UWW,Coe Kohawks,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#20 Andy Colvin,Ball Screen,Pop,1,1,0.0,100.0
 UWW,Coe Kohawks,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#21 Talen Pearson,Ball Screen,Pop,1,1,0.0,100.0
 UWW,Coe Kohawks,Elmhurst Bluejays,Elmhurst Bluejays,Offense,Screener,#40 Aidyn Boone,Ball Screen,Pop,1,1,0.0,100.0
@@ -14,6 +22,9 @@ UWW,Coe Kohawks,Gustavus Adolphus Golden Gusties,Gustavus Adolphus Golden Gustie
 UWW,Coe Kohawks,Hope Flying Dutchmen,Hope Flying Dutchmen,Offense,Screener,#24 Carter Goodyke,Ball Screen,Roll,1,1,2.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,Hope Flying Dutchmen,Defense,Off-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,Hope Flying Dutchmen,Defense,On-ball defender,(no number),DHO,Switch,1,1,0.0,100.0
+Opponent,Coe Kohawks,MSOE Raiders,MSOE Raiders,Offense,Screener,#40 CJ Valente,Ball Screen,Pop,1,1,0.0,100.0
+Opponent,Coe Kohawks,MSOE Raiders,MSOE Raiders,Offense,Screener,#50 Ethan Johnson,Ball Screen,Pop,4,1,0.75,80.0
+Opponent,Coe Kohawks,MSOE Raiders,MSOE Raiders,Offense,Screener,#50 Ethan Johnson,Ball Screen,Slip,1,1,2.0,20.0
 UWW,Coe Kohawks,Olivet Comets,Olivet Comets,Offense,Screener,#50 Conner Schipper,Ball Screen,Slip,2,1,0.0,100.0
 UWW,Coe Kohawks,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#34 Jackson Flowers,Ball Screen,Slip,2,1,0.0,100.0
 UWW,Coe Kohawks,Ripon Red Hawks,Ripon Red Hawks,Offense,Screener,#35 Michael Asman,Ball Screen,Pop,2,1,0.0,50.0
@@ -24,9 +35,10 @@ Banked,Coe Kohawks,St. Norbert Green Knights,St. Norbert Green Knights,Offense,S
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#15 Collin Madson,Down Screen,Cobra,1,1,0.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Ball handler (trigger),#5 Isaiah Robinson,Flare,Use it,1,1,0.0,100.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#1 JR Lukenbill,Ball Screen,Slip,1,1,0.0,100.0
-UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#21 Brock Marino,Ball Screen,Roll,4,2,0.75,100.0
+UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#21 Brock Marino,Ball Screen,Roll,6,3,1.17,86.0
+UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#21 Brock Marino,Ball Screen,Pop,1,1,2.0,14.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#25 Taveon Vann,Ball Screen,Roll,2,1,1.5,100.0
-UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,3,3,1.0,60.0
+UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Roll,3,3,1.33,60.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Pop,1,1,0.0,20.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Ball Screen,Slip,1,1,0.0,20.0
 UWW,Coe Kohawks,UW-Whitewater,UW-Whitewater,Offense,Screener,#35 Rashad Rogers,Flare,Pop,1,1,0.0,100.0

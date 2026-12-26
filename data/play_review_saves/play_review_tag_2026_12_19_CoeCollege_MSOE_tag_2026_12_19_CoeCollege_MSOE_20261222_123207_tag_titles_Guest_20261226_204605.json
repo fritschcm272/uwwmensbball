@@ -1,0 +1,119 @@
+{
+ "game": "2026-12-19|CoeCollege@MSOE",
+ "run": "20261222_123207_tag",
+ "coach": "Guest",
+ "saved": "2026-12-26T20:46:05+00:00",
+ "source": "streamlit app",
+ "part": "titles",
+ "answers": [
+  {
+   "clip_key": "2026-12-19|212|5 Zach Strauss > No Play Type > Foul",
+   "clip_number": 212,
+   "field": "formation",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Stack",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": false
+  },
+  {
+   "clip_key": "2026-12-19|212|5 Zach Strauss > No Play Type > Foul",
+   "clip_number": 212,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "right",
+   "correct": null,
+   "prefilled": true,
+   "accepted_default": true,
+   "default": true
+  },
+  {
+   "clip_key": "2026-12-19|215|11 Joey Jendusa > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 50 Ethan Johnson > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts",
+   "clip_number": 215,
+   "field": "primary_action",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Ball Screen",
+   "prefilled": true,
+   "accepted_default": true
+  },
+  {
+   "clip_key": "2026-12-19|215|11 Joey Jendusa > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 50 Ethan Johnson > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts",
+   "clip_number": 215,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "right",
+   "correct": null,
+   "prefilled": true,
+   "accepted_default": true,
+   "default": true
+  },
+  {
+   "clip_key": "2026-12-19|216|3 Dominic Rhoden > No Play Type > Foul",
+   "clip_number": 216,
+   "field": "formation",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Stack",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": false
+  },
+  {
+   "clip_key": "2026-12-19|216|3 Dominic Rhoden > No Play Type > Foul",
+   "clip_number": 216,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "right",
+   "correct": null,
+   "prefilled": true,
+   "accepted_default": true,
+   "default": true
+  }
+ ],
+ "actions": [
+  {
+   "clip_key": "2026-12-19|215|11 Joey Jendusa > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 50 Ethan Johnson > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts",
+   "clip_number": 215,
+   "action": "Ball Screen",
+   "trigger": null,
+   "trigger_action": null,
+   "screener": "Ethan Johnson",
+   "screener_action": "Slip",
+   "coverage": null,
+   "trigger_defender": null,
+   "trigger_defender_action": null,
+   "screen_defender": null,
+   "screen_defender_action": null,
+   "tagger": null,
+   "order": 1,
+   "players": [
+    {
+     "role": "Screener",
+     "offense": "Ethan Johnson",
+     "offense_did": "Slip",
+     "defender": null,
+     "defender_did": null
+    }
+   ],
+   "prefilled": true
+  }
+ ],
+ "skipped": [
+  "2026-12-19|219|11 Joey Jendusa > No Play Type > Dribble Jumper > Long/3pt > Miss 3 Pts"
+ ],
+ "team_view": "Coe Kohawks"
+}

@@ -170,22 +170,41 @@ Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Pass to corner,7,1.8,388,5,15
 Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Ghost,0,0.0,388,5,16
 Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Rifle,0,0.0,388,5,17
 Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Wide pin,0,0.0,388,5,18
-Coe Kohawks,UWW,UW-Whitewater,No action tagged,431,66.4,649,8,0
-Coe Kohawks,UWW,UW-Whitewater,Ball screen (any),119,18.3,649,8,1
-Coe Kohawks,UWW,UW-Whitewater,"DHO / handoff (incl. Zoom, Pistol, Give)",31,4.8,649,8,2
-Coe Kohawks,UWW,UW-Whitewater,Swing / ball reversal,0,0.0,649,8,3
-Coe Kohawks,UWW,UW-Whitewater,Pinch post (throw / pass to the pinch),0,0.0,649,8,4
-Coe Kohawks,UWW,UW-Whitewater,Down screen,36,5.5,649,8,5
-Coe Kohawks,UWW,UW-Whitewater,Isolation,3,0.5,649,8,6
-Coe Kohawks,UWW,UW-Whitewater,Post entry / throw to the 5,0,0.0,649,8,7
-Coe Kohawks,UWW,UW-Whitewater,Split action (incl. split scissors),0,0.0,649,8,8
-Coe Kohawks,UWW,UW-Whitewater,Over,1,0.2,649,8,9
-Coe Kohawks,UWW,UW-Whitewater,"Cuts (backdoor, slot, shallow, flash)",2,0.3,649,8,10
-Coe Kohawks,UWW,UW-Whitewater,Flare,5,0.8,649,8,11
-Coe Kohawks,UWW,UW-Whitewater,Stagger,0,0.0,649,8,12
-Coe Kohawks,UWW,UW-Whitewater,Cross / back screen,0,0.0,649,8,13
-Coe Kohawks,UWW,UW-Whitewater,Scissors,0,0.0,649,8,14
-Coe Kohawks,UWW,UW-Whitewater,Pass to corner,0,0.0,649,8,15
-Coe Kohawks,UWW,UW-Whitewater,Ghost,1,0.2,649,8,16
-Coe Kohawks,UWW,UW-Whitewater,Rifle,0,0.0,649,8,17
-Coe Kohawks,UWW,UW-Whitewater,Wide pin,0,0.0,649,8,18
+Coe Kohawks,Opponent,Coe Kohawks,No action tagged,33,25.6,129,3,0
+Coe Kohawks,Opponent,Coe Kohawks,Ball screen (any),75,58.1,129,3,1
+Coe Kohawks,Opponent,Coe Kohawks,"DHO / handoff (incl. Zoom, Pistol, Give)",13,10.1,129,3,2
+Coe Kohawks,Opponent,Coe Kohawks,Swing / ball reversal,0,0.0,129,3,3
+Coe Kohawks,Opponent,Coe Kohawks,Pinch post (throw / pass to the pinch),0,0.0,129,3,4
+Coe Kohawks,Opponent,Coe Kohawks,Down screen,4,3.1,129,3,5
+Coe Kohawks,Opponent,Coe Kohawks,Isolation,0,0.0,129,3,6
+Coe Kohawks,Opponent,Coe Kohawks,Post entry / throw to the 5,0,0.0,129,3,7
+Coe Kohawks,Opponent,Coe Kohawks,Split action (incl. split scissors),0,0.0,129,3,8
+Coe Kohawks,Opponent,Coe Kohawks,Over,0,0.0,129,3,9
+Coe Kohawks,Opponent,Coe Kohawks,"Cuts (backdoor, slot, shallow, flash)",0,0.0,129,3,10
+Coe Kohawks,Opponent,Coe Kohawks,Flare,5,3.9,129,3,11
+Coe Kohawks,Opponent,Coe Kohawks,Stagger,0,0.0,129,3,12
+Coe Kohawks,Opponent,Coe Kohawks,Cross / back screen,0,0.0,129,3,13
+Coe Kohawks,Opponent,Coe Kohawks,Scissors,1,0.8,129,3,14
+Coe Kohawks,Opponent,Coe Kohawks,Pass to corner,0,0.0,129,3,15
+Coe Kohawks,Opponent,Coe Kohawks,Ghost,4,3.1,129,3,16
+Coe Kohawks,Opponent,Coe Kohawks,Rifle,0,0.0,129,3,17
+Coe Kohawks,Opponent,Coe Kohawks,Wide pin,0,0.0,129,3,18
+Coe Kohawks,UWW,UW-Whitewater,No action tagged,469,65.9,712,9,0
+Coe Kohawks,UWW,UW-Whitewater,Ball screen (any),133,18.7,712,9,1
+Coe Kohawks,UWW,UW-Whitewater,"DHO / handoff (incl. Zoom, Pistol, Give)",38,5.3,712,9,2
+Coe Kohawks,UWW,UW-Whitewater,Swing / ball reversal,0,0.0,712,9,3
+Coe Kohawks,UWW,UW-Whitewater,Pinch post (throw / pass to the pinch),0,0.0,712,9,4
+Coe Kohawks,UWW,UW-Whitewater,Down screen,40,5.6,712,9,5
+Coe Kohawks,UWW,UW-Whitewater,Isolation,3,0.4,712,9,6
+Coe Kohawks,UWW,UW-Whitewater,Post entry / throw to the 5,0,0.0,712,9,7
+Coe Kohawks,UWW,UW-Whitewater,Split action (incl. split scissors),0,0.0,712,9,8
+Coe Kohawks,UWW,UW-Whitewater,Over,1,0.1,712,9,9
+Coe Kohawks,UWW,UW-Whitewater,"Cuts (backdoor, slot, shallow, flash)",2,0.3,712,9,10
+Coe Kohawks,UWW,UW-Whitewater,Flare,5,0.7,712,9,11
+Coe Kohawks,UWW,UW-Whitewater,Stagger,0,0.0,712,9,12
+Coe Kohawks,UWW,UW-Whitewater,Cross / back screen,0,0.0,712,9,13
+Coe Kohawks,UWW,UW-Whitewater,Scissors,0,0.0,712,9,14
+Coe Kohawks,UWW,UW-Whitewater,Pass to corner,0,0.0,712,9,15
+Coe Kohawks,UWW,UW-Whitewater,Ghost,1,0.1,712,9,16
+Coe Kohawks,UWW,UW-Whitewater,Rifle,0,0.0,712,9,17
+Coe Kohawks,UWW,UW-Whitewater,Wide pin,0,0.0,712,9,18

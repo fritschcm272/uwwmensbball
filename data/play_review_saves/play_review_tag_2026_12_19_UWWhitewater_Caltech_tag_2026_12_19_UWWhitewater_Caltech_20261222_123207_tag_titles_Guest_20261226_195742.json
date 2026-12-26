@@ -1,0 +1,53 @@
+{
+ "game": "2026-12-19|UWWhitewater@Caltech",
+ "run": "20261222_123207_tag",
+ "coach": "Guest",
+ "saved": "2026-12-26T19:57:42+00:00",
+ "answers": [
+  {
+   "clip_key": "2026-12-19|180|24 Zavier Castillo > Transition > Leak Outs > To Basket > Make 2 Pts",
+   "clip_number": 180,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "PRESS(m2m)",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": true
+  },
+  {
+   "clip_key": "2026-12-19|186|12 Tyshawn Teague-Johnson > No Play Type > Foul",
+   "clip_number": 186,
+   "field": "defense",
+   "coach": null,
+   "auto": "Man-to-Man",
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "PRESS(m2m)",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": true
+  },
+  {
+   "clip_key": "2026-12-19|191|12 Tyshawn Teague-Johnson > No Play Type > Foul",
+   "clip_number": 191,
+   "field": "press",
+   "coach": null,
+   "auto": null,
+   "auto_conf": null,
+   "verdict": "wrong",
+   "correct": "Full-court M2M Press",
+   "prefilled": false,
+   "accepted_default": false,
+   "default": false
+  }
+ ],
+ "source": "streamlit app",
+ "part": "titles",
+ "skipped": [
+  "2026-12-19|195|14 Mikey Wildes > No Play Type > Foul",
+  "2026-12-19|199|12 Tyshawn Teague-Johnson > Non Possession > No Violation"
+ ]
+}
