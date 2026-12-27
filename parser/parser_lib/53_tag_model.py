@@ -302,7 +302,7 @@ def _tm_fb_key(k):
 
 
 def _tm_feedback_answers():
-    """The app's "Tagging Model Feedback" answers -> {clip key: the latest answer}. Saved as kind "coverage_feedback" with no
+    """The app's "Tagging Ball Screens Model Feedback" answers -> {clip key: the latest answer}. Saved as kind "coverage_feedback" with no
     "answers" list on purpose: nothing that reads Film Tagging saves sees them, so no clip becomes tagged or leaves a batch."""
     out = {}
     for d in _tm_feedback_docs():
@@ -314,7 +314,7 @@ def _tm_feedback_answers():
 
 def _tm_screen_marks():
     """{clip key: the second a coach marked as the screen, or None = he saw no screen to mark}, the latest save winning -- from
-    "Clips to check" (screen_at) and from "Mark the screens" (marks), both in Tagging Model Feedback."""
+    "Clips to check" (screen_at) and from "Mark when the screen happens" (marks), both in Tagging Ball Screens Model Feedback."""
     out = {}
     for d in _tm_feedback_docs():
         for a in d.get("feedback") or []:
@@ -327,7 +327,7 @@ def _tm_screen_marks():
 
 
 def _tm_feedback_docs():
-    """Every Tagging Model Feedback save, oldest first."""
+    """Every Tagging Ball Screens Model Feedback save, oldest first."""
     try:
         files = glob.glob(os.path.join(_play_review_file_saves(), "*coverage_feedback*.json"))
     except Exception:
@@ -941,7 +941,7 @@ if RUN_TAG_MODEL and not _tm_src.empty:
                              index=_tm_src.index).map(_fb)
             _new = _fbk.notna() & _tm_lab[_fbc].isna()
             _tm_lab[_fbc] = _tm_lab[_fbc].where(~_new, _fbk)
-            print(f"  [coverage model] {int(_new.sum())} answer(s) from Tagging Model Feedback added to what it learns from", flush=True)
+            print(f"  [coverage model] {int(_new.sum())} answer(s) from Tagging Ball Screens Model Feedback added to what it learns from", flush=True)
         for _cf_ in _TM_COV_FIELDS:
             _cc = TAG_MODEL_TARGETS.get(_cf_)
             if not _cc or _cc not in _tm_lab.columns:
@@ -1202,7 +1202,7 @@ if RUN_TAG_MODEL and not _tm_src.empty:
                     if _acc > _best[0]:
                         _best = (_acc, _cval, _p, _c, _how, _s, _set_name)
                 _acc, _cval, _p, _c, _how, _s, _set_name = _best
-                _tm_best_by_field[_field] = (_set_name, _cval, _p, _c)       # (12/24) 55g: Tagging Model Feedback
+                _tm_best_by_field[_field] = (_set_name, _cval, _p, _c)       # (12/24) 55g: Tagging Ball Screens Model Feedback
                 _oof = (_p, _c)                      # each clip predicted WITHOUT learning from its own Title
                 TAG_MODEL_C = _cval
                 _row["features"] = _set_name

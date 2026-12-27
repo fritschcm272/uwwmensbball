@@ -1,8 +1,8 @@
-# 55g_coverage_feedback.py -- "Tagging Model Feedback": how good the ball-screen coverage model is, and 10 clips to check.
+# 55g_coverage_feedback.py -- "Tagging Ball Screens Model Feedback": how good the ball-screen coverage model is, and 10 clips to check.
 # Run from 55c, right before the clip videos are pushed (parser_models only: it needs the Tag model's inputs from 53).
 #
 # CONFIRMED CHANGE (requested 12/24: "I really want to work on getting the ball screen coverages to be accurate ... I want you
-# to report to me how well it does, as well as create another collapsible section ... called "Tagging Model Feedback" that shows
+# to report to me how well it does, as well as create another collapsible section ... called "Tagging Ball Screens Model Feedback" that shows
 # the 5 highest confidence of being accurate clips and the 5 lowest confidence of being accurate clips of ball screen
 # possessions. Give me a way to export the results to feed this information into our models. I would like to do this every time
 # parser_models is run."). Every parser_models run:
@@ -315,7 +315,7 @@ def coverage_feedback():
                                        **{f"{q['key']}_{z}": q[z] for q, _ in parts for z in ("accuracy_pct", "baseline_pct")}}])], ignore_index=True).to_csv(hp, index=False)
     except Exception as _he:
         print(f"  [coverage model] history not written ({type(_he).__name__}: {_he})")
-    print(f"  [coverage model] {len(clips)} clip(s) to check in the app: Analytics > Film Tagging > Tagging Model Feedback, at the "
+    print(f"  [coverage model] {len(clips)} clip(s) to check in the app: Analytics > Film Tagging > Tagging Ball Screens Model Feedback, at the "
           f"bottom ({time.time() - t0:.0f} s)", flush=True)
     return bool(clips or to_mark)
 
@@ -328,4 +328,4 @@ if COVERAGE_FEEDBACK and globals().get("RUN_TAG_MODEL") and globals().get("_PARS
     try:
         _cfb_made = coverage_feedback()
     except Exception as _e:
-        print(f"  !! [coverage model] Tagging Model Feedback skipped: {type(_e).__name__}: {_e}", flush=True)
+        print(f"  !! [coverage model] Tagging Ball Screens Model Feedback skipped: {type(_e).__name__}: {_e}", flush=True)

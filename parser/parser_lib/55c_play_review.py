@@ -2441,7 +2441,7 @@ if RUN_PLAY_REVIEW:
 # VIDEOS_BRANCH = "" turns it all off (videos committed to main as before).
 _VID_IGNORE = ["data/play_tag/**/*.mp4", "data/play_tag/**/*_poster.jpg",
                "data/play_review/**/*.mp4", "data/play_review/**/*_poster.jpg",
-               "data/model_feedback/**/*.mp4", "data/model_feedback/**/*_poster.jpg"]   # (12/24) Tagging Model Feedback
+               "data/model_feedback/**/*.mp4", "data/model_feedback/**/*_poster.jpg"]   # (12/24) Tagging Ball Screens Model Feedback
 
 
 def _push_clip_videos():
@@ -2677,7 +2677,7 @@ if globals().get("RUN_TAG_QUEUE", True):
         tag_queue()
     except Exception as _e:
         print(f"Film Tagging skipped: {type(_e).__name__}: {_e}")
-# CONFIRMED CHANGE (requested 12/24): "Tagging Model Feedback" -- the ball-screen coverage model's report and its 5 most / 5
+# CONFIRMED CHANGE (requested 12/24): "Tagging Ball Screens Model Feedback" -- the ball-screen coverage model's report and its 5 most / 5
 # least sure clips, every parser_models run (see 55g). Before the push, so its 10 videos go up with the rest.
 _cfb_made = False
 if globals().get("RUN_TAG_MODEL"):

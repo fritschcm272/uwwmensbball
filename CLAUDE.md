@@ -224,9 +224,9 @@ Corey asked for this list 12/24. Keep it current: add here when something is put
 1. **Close-up pictures of the screen -- built, ON HOLD** (Corey 12/24: "Let's hold off on the close-up run"). `COVERAGE_CLOSEUP_MINUTES = 0` in
    parser_models. To pick up: set 240 for one overnight run (4-5 h for all ~350 tagged coverages; clips are kept), read "learned from:" on
    the `[coverage model]` line, then retest with the saved crops (V-JEPA 2 or another motion model; a learned screen picker).
-2. **Positions instead of pictures (step 3) -- built 12/24, WAITING ON MARKED SCREENS.** Coaches mark them in Tagging Model Feedback > "Mark the
-   screens" (100 clips whose coverage is already tagged; COVERAGE_MARK_CLIPS). At guessed moments the positions are worth nothing (34% v 32%), so wait for
-   ~100+ marks, then set COVERAGE_CLOSEUP_MINUTES = 60 (marked clips go first, 45-70 s each) and read "learned from:".
+2. **Positions instead of pictures (step 3) -- built 12/24, WAITING ON MARKED SCREENS.** Coaches mark them in Tagging Ball Screens Model Feedback > "1. Mark when the screen happens" (100 clips whose coverage is
+   already tagged; COVERAGE_MARK_CLIPS). At guessed moments the positions are worth nothing (34% v 32%), so wait for
+   ~100+ marks, then set COVERAGE_CLOSEUP_MINUTES = 120 (marked clips go first, 45-70 s each) and read "learned from:".
    DECIDED, do not raise again unless Corey does: the ~400 ball screens saved in Film Tagging with no coverage are NOT reopened.
 
 **Waiting on Corey**
@@ -6910,3 +6910,13 @@ by 91 -> 28 in all; UWW clutch clips 108 -> 149; clip order problems 47 -> 0; ma
 UWW offense 0.87 both; Coe 0.72 -> 0.73. No tag, team, side or clip key changed on any of 3,946 clips. Open batches (copies): same plays, only `clock` differs.
 Not seen in a real run. Look for "Game clock: N game(s) lined up". Harness: ~/r47/run.py <47 file> <out> "Coe Kohawks" opp_coe_kohawks.pkl; ~/r47/c3.py, c4.py.
 Backups in parser/Claude outputs: 47_play_calls_before_clock_20261226.py, 55c_play_review_before_clock_20261226.py, 87_before_clock_20261226.py.
+
+## 2026-12-27 -- renamed "Tagging Ball Screens Model Feedback"; marking the screen comes first
+
+Corey: "Name it "Tagging Ball Screens Model Feedback" and how is the coach supposed to inform you of when the ball screen takes place." The marking tab was
+the second tab with no steps, and the app code for it only went up with his 12/27 08:32 commit (the 100 clips went up 12/26). Now: the new name everywhere
+(app, 53, 55c, 55g), "1. Mark when the screen happens" is the first tab with numbered steps, and a yellow line says how many clips are waiting.
+Saves are unchanged (kind "coverage_feedback", list "marks"; nothing reads the "game" text). Tested in a browser with the real 100-clip list.
+Seen working in real runs 12/26: 47's "Game clock: 50 game(s) lined up" (brief and 3 analyses).
+After the 100 are marked: COVERAGE_CLOSEUP_MINUTES = 120 in parser_models, run it, read "learned from:".
+Backup: parser/Claude outputs/streamlit_app_before_ballscreens_name_20261227.py.

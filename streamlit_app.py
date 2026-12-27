@@ -8925,7 +8925,7 @@ def _ft_page_and_footer():
     try:
         render_tagging_model_feedback()
     except Exception as _tfe:
-        st.caption(f"Tagging Model Feedback couldn't be drawn ({type(_tfe).__name__}: {_tfe}).")
+        st.caption(f"Tagging Ball Screens Model Feedback couldn't be drawn ({type(_tfe).__name__}: {_tfe}).")
 
 
 # CONFIRMED CHANGE (requested 12/24: "create another collapsible section (under "Every game in Film Tagging ...") called
@@ -9033,8 +9033,10 @@ def _tmf_mark_tab(d, base, run, marks):
     if not d.get("to_mark"):
         st.caption("Filled in by the next parser_models run.")
         return
-    st.markdown("**These clips already have a coverage.** Play each one, pause when that screen is set, and click \"Mark the screen here\". "
-                "With two screens in a clip, mark the one the tag is about.")
+    st.markdown("1. Play the clip.\n2. **Pause it when the screener is set** and the ball handler is about to use the screen.\n"
+                "3. Click the purple **Mark the screen here** button. The time fills in beside it. To change it, pause somewhere else and click again.\n"
+                "4. After the 10 clips, click **Save and show the next ones**. You can stop any time; clips you skip come back.")
+    st.caption("Two screens in one clip? Mark the one the coverage tag is about. No ball screen? Tick the box under the clip's details.")
     st.caption(f"{len(todo)} left here \u00b7 {sum(v is not None for v in marks.values())} screens marked so far \u00b7 "
                "about 300 is what it takes to teach the model from the players' positions.")
     if not todo:
@@ -9074,7 +9076,7 @@ def _tmf_mark_tab(d, base, run, marks):
         st.warning("Mark the screen on at least one clip first.")
         return
     now = pd.Timestamp.now(tz="UTC")
-    doc = {"kind": "coverage_feedback", "game": "Tagging Model Feedback", "run": run, "coach": FT_GUEST_COACH,
+    doc = {"kind": "coverage_feedback", "game": "Tagging Ball Screens Model Feedback", "run": run, "coach": FT_GUEST_COACH,
            "saved": now.isoformat(timespec="seconds"), "marks": out}
     fn = f"play_review_coverage_feedback_marks_{run}_{now.strftime('%Y%m%d_%H%M%S')}.json"
     ok, msg = _pr_github_save(fn, doc)
@@ -9098,7 +9100,9 @@ def _tmf_video(path, poster):
 
 def render_tagging_model_feedback():
     base = os.path.join(DATA_DIR, "model_feedback", "coverage")
-    with st.expander("\U0001f9e0 Tagging Model Feedback", expanded=False):
+    # CONFIRMED CHANGE (requested 12/27: "Name it "Tagging Ball Screens Model Feedback" and how is the coach supposed to inform you of when the
+    # ball screen takes place"): renamed, and marking the screen is now the FIRST tab, with its steps written out (it was the second).
+    with st.expander("\U0001f9e0 Tagging Ball Screens Model Feedback", expanded=False):
         try:
             with open(os.path.join(base, "feedback.json"), encoding="utf-8") as fh:
                 d = json.load(fh)
@@ -9128,7 +9132,11 @@ def render_tagging_model_feedback():
             st.caption("Clips checked here so far: " + " \u00b7 ".join(
                 f"{lab} {sum(a['verdict'] == 'right' for a in judged[g])} of {len(judged[g])} right"
                 for g, lab in (("high", "most sure"), ("low", "least sure")) if judged[g]) + ".")
-        t1, t4, t2, t3 = st.tabs(["Clips to check", "Mark the screens", "By coverage", "Run by run"])
+        _left = sum(str(x["clip_key"]) not in marks for x in d.get("to_mark") or [])
+        if _left:
+            st.warning(f"**Coaches: {_left} clips need the ball screen marked.** The model has the right coverage for them but doesn't know when "
+                       "in the clip the screen happens. Start with the first tab below.")
+        t4, t1, t2, t3 = st.tabs(["1. Mark when the screen happens", "2. Check the model's guesses", "By coverage", "Run by run"])
         with t4:
             _tmf_mark_tab(d, base, str(d.get("run")), marks)
         with t2:
@@ -9203,7 +9211,7 @@ def render_tagging_model_feedback():
                     st.warning("Pick an answer on at least one clip first.")
                 else:
                     now = pd.Timestamp.now(tz="UTC")
-                    out = {"kind": "coverage_feedback", "game": "Tagging Model Feedback", "run": run, "coach": FT_GUEST_COACH,
+                    out = {"kind": "coverage_feedback", "game": "Tagging Ball Screens Model Feedback", "run": run, "coach": FT_GUEST_COACH,
                            "saved": now.isoformat(timespec="seconds"), "feedback": fb}
                     fn = f"play_review_coverage_feedback_{run}_{now.strftime('%Y%m%d_%H%M%S')}.json"
                     ok, msg = _pr_github_save(fn, out)
