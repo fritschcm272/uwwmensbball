@@ -284,14 +284,14 @@ Carroll (WI) Pioneers,H2,1123.0,UW-Whitewater,Michael McNabb,Miss 2 Pts,,BLOB,Of
 Carroll (WI) Pioneers,H2,1058.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Zona,Offense,2026-11-07,0,Zona,zona:press(m2m),,,Half court
 Carroll (WI) Pioneers,H2,955.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Ball Screen,Offense,2026-11-07,1,Ball Screen,bs:press(m2m),,,Half court
 Carroll (WI) Pioneers,H2,870.0,UW-Whitewater,Collin Madson,Make 2 Pts,,SLOB,Offense,2026-11-07,2,SLOB,slob,,,SLOB
-Carroll (WI) Pioneers,H2,,UW-Whitewater,Isaiah Robinson,No Violation,,Gold,Offense,2026-11-07,,Gold,gold:press(m2m),,,Half court
+Carroll (WI) Pioneers,H2,835.0,UW-Whitewater,Isaiah Robinson,No Violation,,Gold,Offense,2026-11-07,0,Gold,gold:press(m2m),,,Half court
 Carroll (WI) Pioneers,H2,823.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Motion,Offense,2026-11-07,2,Motion,motion-zoom:press(m2m),Zoom,,Half court
 Carroll (WI) Pioneers,H2,773.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Ball Screen,Offense,2026-11-07,0,Ball Screen,"bs:press(m2m)((over,high hedge))",,,Half court
 Carroll (WI) Pioneers,H2,717.0,UW-Whitewater,Lucas Parker,Miss 3 Pts,,BLOB,Offense,2026-11-07,0,BLOB,blob:m2m,,,BLOB
 Carroll (WI) Pioneers,H2,692.0,UW-Whitewater,Jr Lukenbill,Turnover,,Motion,Offense,2026-11-07,0,Motion / no set,motion:m2m,Motion,,Half court
-Carroll (WI) Pioneers,H2,,UW-Whitewater,Zavier Castillo,Kicked Ball,,SLOB,Offense,2026-11-07,0,SLOB,slob,,,SLOB
+Carroll (WI) Pioneers,H2,672.0,UW-Whitewater,Zavier Castillo,Kicked Ball,,SLOB,Offense,2026-11-07,0,SLOB,slob,,,SLOB
 Carroll (WI) Pioneers,H2,664.0,UW-Whitewater,Jr Lukenbill,Make 2 Pts,,BLOB,Offense,2026-11-07,2,BLOB,blob:m2m,,,BLOB
-Carroll (WI) Pioneers,H2,,UW-Whitewater,Collin Madson,No Violation,,Zona,Offense,2026-11-07,,Zona,zona:press(m2m),,,Half court
+Carroll (WI) Pioneers,H2,624.5,UW-Whitewater,Collin Madson,No Violation,,Zona,Offense,2026-11-07,,Zona,zona:press(m2m),,,Half court
 Carroll (WI) Pioneers,H2,609.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,SLOB,Offense,2026-11-07,0,SLOB,slob,,,SLOB
 Carroll (WI) Pioneers,H2,364.0,UW-Whitewater,Michael McNabb,Miss 3 Pts,,SLOB,Offense,2026-11-07,0,SLOB,slob:m2m,,,SLOB
 Carroll (WI) Pioneers,H2,314.0,UW-Whitewater,Jr Lukenbill,Miss 3 Pts,,Ball Screen,Offense,2026-11-07,0,Ball Screen,"bs:press(m2m)((over,high hedge)",,,Half court
@@ -306,209 +306,209 @@ Ripon Red Hawks,H1,1133.0,UW-Whitewater,Rashad Rogers,Turnover,,40 GO,Offense,20
 Ripon Red Hawks,H1,1105.0,UW-Whitewater,Collin Madson,Make 3 Pts,,5 Out Motion,Offense,2026-11-14,3,Motion,[app] 5 Out Motion: Man-to-Man,DHO | Zoom,,Half court
 Ripon Red Hawks,H1,1091.0,UW-Whitewater,Jackson Flowers,Turnover,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
 Ripon Red Hawks,H1,1069.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Twins Left Swirl,Offense,2026-11-14,0,Twins Left Swirl,[app] 5 Out Twins Left Swirl: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,1028.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1,Ball Screen,,Half court
-Ripon Red Hawks,H1,990.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,Secondary,Offense,2026-11-14,3,Secondary,[app] Transition Secondary,,,Transition
+Ripon Red Hawks,H1,1034.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1,Ball Screen,,Half court
+Ripon Red Hawks,H1,1016.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,Secondary,Offense,2026-11-14,3,Secondary,[app] Transition Secondary,,,Transition
 Ripon Red Hawks,H1,1001.0,UW-Whitewater,Keenan Rahn,Non Shooting Foul,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger,,,Half court
-Ripon Red Hawks,H1,941.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,SLOB Motion,Offense,2026-11-14,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Ripon Red Hawks,H1,925.0,UW-Whitewater,Jose Gonzales,Make 2 Pts,,Motion,Offense,2026-11-14,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,913.0,UW-Whitewater,Isaiah Robinson,Turnover,,Twins left,Offense,2026-11-14,0,Twins left,[app] 5 Out Twins left: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,913.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,971.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,SLOB Motion,Offense,2026-11-14,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Ripon Red Hawks,H1,953.0,UW-Whitewater,Jose Gonzales,Make 2 Pts,,Motion,Offense,2026-11-14,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,941.0,UW-Whitewater,Isaiah Robinson,Turnover,,Twins left,Offense,2026-11-14,0,Twins left,[app] 5 Out Twins left: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,925.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Motion: Man-to-Man,,,Half court
 Ripon Red Hawks,H1,913.0,UW-Whitewater,Taveon Vann,Foul,,Secondary,Offense,2026-11-14,1,Secondary,[app] Transition Secondary: Man-to-Man,Ball Screen,,Transition
-Ripon Red Hawks,H1,863.0,UW-Whitewater,Seth Bunders,Turnover,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,848.0,UW-Whitewater,Taveon Vann,Turnover,,Flow,Offense,2026-11-14,0,Flow,[app] Flow: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,834.0,UW-Whitewater,Landon Lee,Turnover,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,820.0,UW-Whitewater,Taveon Vann,Make 2 Pts,,Snap,Offense,2026-11-14,2,Snap,[app] Snap: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,799.0,UW-Whitewater,Landon Lee,Turnover,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,786.0,UW-Whitewater,Darius Chestnut,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,776.0,UW-Whitewater,Christian Wilson,Miss 3 Pts,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,776.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Secondary,Offense,2026-11-14,0,Secondary,[app] Transition Secondary: Man-to-Man,Ball Screen,,Transition
-Ripon Red Hawks,H1,722.0,UW-Whitewater,Collin Madson,Make 2 Pts,,SLOB Motion,Offense,2026-11-14,2,SLOB,[app] SLOB Motion: Man-to-Man,Down Screen,,SLOB
-Ripon Red Hawks,H1,707.0,UW-Whitewater,Christian Wilson,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,678.0,UW-Whitewater,Landon Lee,Miss 3 Pts,,stagger,Offense,2026-11-14,0,stagger,[app] stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,661.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,stagger,Offense,2026-11-14,0,stagger,[app] stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,626.0,UW-Whitewater,Christian Wilson,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,606.0,UW-Whitewater,Darius Chestnut,Foul,,Twins Left,Offense,2026-11-14,1.31,Twins Left,[app] Twins Left: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,546.0,UW-Whitewater,Christian Wilson,Miss 2 Pts,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,493.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,5 Out Motion,Offense,2026-11-14,2,Motion,[app] 5 Out Motion: Man-to-Man,Rhino,,Half court
-Ripon Red Hawks,H1,493.0,UW-Whitewater,Sam Leoni,No Violation,,Stagger,Offense,2026-11-14,,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,493.0,UW-Whitewater,Sam Leoni,Miss 2 Pts,,BLOB Motion,Offense,2026-11-14,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Ripon Red Hawks,H1,456.0,UW-Whitewater,Collin Madson,Foul,,Twins Left,Offense,2026-11-14,1.63,Twins Left,[app] 5 Out Twins Left: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,395.0,UW-Whitewater,Anton Kilde,Turnover,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,383.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Hawkeye,Offense,2026-11-14,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,379.0,UW-Whitewater,Seth Bunders,Make 3 Pts,,Ripon Motion #1,Offense,2026-11-14,3,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,379.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,353.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
-Ripon Red Hawks,H1,279.0,UW-Whitewater,Rashad Rogers,Foul,,Gold,Offense,2026-11-14,3,Gold,[app] Gold: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,254.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,211.0,UW-Whitewater,Seth Bunders,Make 2 Pts,,Ripon Motion #2,Offense,2026-11-14,2,Ripon Motion #2,[app] Ripon Motion #2: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,193.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,zoom,Offense,2026-11-14,3,zoom,[app] 5 Out zoom: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,168.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zoom,Offense,2026-11-14,2,Zoom,[app] 5 Out Zoom: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H1,168.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,168.0,UW-Whitewater,Darius Chestnut,1 Pts,,Cheetah,Offense,2026-11-14,0,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,148.0,UW-Whitewater,Joey Daun,Non Shooting Foul,,Ripon Motion #1,Offense,2026-11-14,,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,125.0,UW-Whitewater,Michael Asman,Miss 3 Pts,,BLOB Motion,Offense,2026-11-14,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Ripon Red Hawks,H1,84.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Pistol,Offense,2026-11-14,0,Pistol,[app] 5 Out Pistol: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,60.0,UW-Whitewater,Michael Asman,Non Shooting Foul,,Ripon Motion #1,Offense,2026-11-14,,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H1,39.0,UW-Whitewater,Jose Gonzales,Make 2 Pts,,BLOB Motion,Offense,2026-11-14,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Ripon Red Hawks,H1,10.0,UW-Whitewater,Jr Lukenbill,Turnover,,30 Snap,Offense,2026-11-14,0,30 Snap,[app] 30 Snap: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,1150.0,UW-Whitewater,Jr Lukenbill,Make 3 Pts,,5 Out Motion,Offense,2026-11-14,3,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,1144.0,UW-Whitewater,Jose Gonzales,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,1084.0,UW-Whitewater,Michael Asman,Make 3 Pts,,Stagger,Offense,2026-11-14,3,Stagger,[app] Opener Stagger: Man-to-Man,Ball Screen,,Opener
-Ripon Red Hawks,H2,1078.0,UW-Whitewater,Collin Madson,Make 3 Pts,,Cheetah,Offense,2026-11-14,3,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,1066.0,UW-Whitewater,Jackson Flowers,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,1035.0,UW-Whitewater,Jackson Flowers,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,1028.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,cobra,,Half court
-Ripon Red Hawks,,,UW-Whitewater,Michael Asman,Make 3 Pts,,Ripon Motion #1,Offense,2026-11-14,3,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,,,UW-Whitewater,Isaiah Robinson,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,958.0,UW-Whitewater,Jose Gonzales,Miss 2 Pts,,Ripon Motion #2,Offense,2026-11-14,0,Ripon Motion #2,[app] Ripon Motion #2: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,954.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,954.0,UW-Whitewater,Michael Asman,Miss 3 Pts,,Ripon Motion #2,Offense,2026-11-14,0,Ripon Motion #2,[app] Ripon Motion #2: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,926.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Twins Right,Offense,2026-11-14,0,Twins Right,[app] Twins Right: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,841.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Zona,Offense,2026-11-14,0,Zona,[app] Zona: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,841.0,UW-Whitewater,Jose Gonzales,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Down Screen,,Half court
-Ripon Red Hawks,H2,841.0,UW-Whitewater,Collin Madson,Foul,,5 Out Motion,Offense,2026-11-14,1,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,787.0,UW-Whitewater,Jackson Flowers,Miss 3 Pts,,Ripon Motion #3,Offense,2026-11-14,0,Ripon Motion #3,[app] Ripon Motion #3: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,754.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,Twins Left,Offense,2026-11-14,0,Twins Left,[app] 5 Out Twins Left: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,712.0,UW-Whitewater,Jackson Flowers,Non Shooting Foul,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,695.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Snap 30,Offense,2026-11-14,0,Snap 30,[app] Snap 30: Man-to-Man,Down Screen,,Half court
-Ripon Red Hawks,H2,692.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,596.0,UW-Whitewater,Jackson Flowers,0 Pts,,Ripon Motion #4,Offense,2026-11-14,2,Ripon Motion #4,[app] Man Ripon Motion #4: Man-to-Man,DHO,,Half court
-Ripon Red Hawks,H2,546.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Twins Right Twirl,Offense,2026-11-14,3,Twins Right Twirl,[app] Twins Right Twirl: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,545.0,UW-Whitewater,Seth Bunders,Make 3 Pts,,Stagger,Offense,2026-11-14,3,Stagger,[app] Stagger: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,545.0,UW-Whitewater,Taveon Vann,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,529.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Set,Offense,2026-11-14,0,Set,[app] Set: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,515.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,Zoom,Offense,2026-11-14,0,Zoom,[app] 5 Out Zoom: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,510.0,UW-Whitewater,Seth Bunders,Miss 2 Pts,,Set,Offense,2026-11-14,0,Set,[app] Set: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,488.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,424.0,UW-Whitewater,Darius Chestnut,Turnover,,Zona,Offense,2026-11-14,0,Zona,[app] Zona: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,333.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,BLOB Motion,Offense,2026-11-14,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Ripon Red Hawks,H2,274.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Gold,Offense,2026-11-14,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,225.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Snap 30,Offense,2026-11-14,0,Snap 30,[app] Snap 30: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,184.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
+Ripon Red Hawks,H1,894.0,UW-Whitewater,Seth Bunders,Turnover,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,876.0,UW-Whitewater,Taveon Vann,Turnover,,Flow,Offense,2026-11-14,0,Flow,[app] Flow: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,863.0,UW-Whitewater,Landon Lee,Turnover,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,848.0,UW-Whitewater,Taveon Vann,Make 2 Pts,,Snap,Offense,2026-11-14,2,Snap,[app] Snap: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,834.0,UW-Whitewater,Landon Lee,Turnover,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,820.0,UW-Whitewater,Darius Chestnut,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,799.0,UW-Whitewater,Christian Wilson,Miss 3 Pts,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,786.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Secondary,Offense,2026-11-14,0,Secondary,[app] Transition Secondary: Man-to-Man,Ball Screen,,Transition
+Ripon Red Hawks,H1,768.0,UW-Whitewater,Collin Madson,Make 2 Pts,,SLOB Motion,Offense,2026-11-14,2,SLOB,[app] SLOB Motion: Man-to-Man,Down Screen,,SLOB
+Ripon Red Hawks,H1,750.0,UW-Whitewater,Christian Wilson,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,722.0,UW-Whitewater,Landon Lee,Miss 3 Pts,,stagger,Offense,2026-11-14,0,stagger,[app] stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,686.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,stagger,Offense,2026-11-14,0,stagger,[app] stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,641.0,UW-Whitewater,Christian Wilson,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,626.0,UW-Whitewater,Darius Chestnut,Foul,,Twins Left,Offense,2026-11-14,1,Twins Left,[app] Twins Left: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,606.0,UW-Whitewater,Christian Wilson,Miss 2 Pts,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,546.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,5 Out Motion,Offense,2026-11-14,2,Motion,[app] 5 Out Motion: Man-to-Man,Rhino,,Half court
+Ripon Red Hawks,H1,535.8,UW-Whitewater,Sam Leoni,No Violation,,Stagger,Offense,2026-11-14,,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,515.0,UW-Whitewater,Sam Leoni,Miss 2 Pts,,BLOB Motion,Offense,2026-11-14,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Ripon Red Hawks,H1,493.0,UW-Whitewater,Collin Madson,Foul,,Twins Left,Offense,2026-11-14,2,Twins Left,[app] 5 Out Twins Left: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,475.0,UW-Whitewater,Anton Kilde,Turnover,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,456.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Hawkeye,Offense,2026-11-14,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,437.0,UW-Whitewater,Seth Bunders,Make 3 Pts,,Ripon Motion #1,Offense,2026-11-14,3,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,411.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,383.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
+Ripon Red Hawks,H1,353.0,UW-Whitewater,Rashad Rogers,Foul,,Gold,Offense,2026-11-14,1,Gold,[app] Gold: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,328.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,298.0,UW-Whitewater,Seth Bunders,Make 2 Pts,,Ripon Motion #2,Offense,2026-11-14,2,Ripon Motion #2,[app] Ripon Motion #2: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,279.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,zoom,Offense,2026-11-14,3,zoom,[app] 5 Out zoom: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,237.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zoom,Offense,2026-11-14,2,Zoom,[app] 5 Out Zoom: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H1,211.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,193.0,UW-Whitewater,Darius Chestnut,1 Pts,,Cheetah,Offense,2026-11-14,3,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,193.0,UW-Whitewater,Joey Daun,Non Shooting Foul,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,173.0,UW-Whitewater,Michael Asman,Miss 3 Pts,,BLOB Motion,Offense,2026-11-14,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Ripon Red Hawks,H1,153.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Pistol,Offense,2026-11-14,0,Pistol,[app] 5 Out Pistol: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,125.0,UW-Whitewater,Michael Asman,Non Shooting Foul,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,122.0,UW-Whitewater,Jose Gonzales,Make 2 Pts,,BLOB Motion,Offense,2026-11-14,2,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Ripon Red Hawks,H1,104.0,UW-Whitewater,Jr Lukenbill,Turnover,,30 Snap,Offense,2026-11-14,0,30 Snap,[app] 30 Snap: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,60.0,UW-Whitewater,Jr Lukenbill,Make 3 Pts,,5 Out Motion,Offense,2026-11-14,3,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H1,39.0,UW-Whitewater,Jose Gonzales,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,1185.0,UW-Whitewater,Michael Asman,Make 3 Pts,,Stagger,Offense,2026-11-14,3,Stagger,[app] Opener Stagger: Man-to-Man,Ball Screen,,Opener
+Ripon Red Hawks,H2,1168.0,UW-Whitewater,Collin Madson,Make 3 Pts,,Cheetah,Offense,2026-11-14,3,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,1150.0,UW-Whitewater,Jackson Flowers,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,1128.0,UW-Whitewater,Jackson Flowers,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,1111.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,cobra,,Half court
+Ripon Red Hawks,H2,1066.0,UW-Whitewater,Michael Asman,Make 3 Pts,,Ripon Motion #1,Offense,2026-11-14,3,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,1054.0,UW-Whitewater,Isaiah Robinson,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,1035.0,UW-Whitewater,Jose Gonzales,Miss 2 Pts,,Ripon Motion #2,Offense,2026-11-14,0,Ripon Motion #2,[app] Ripon Motion #2: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,1019.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,1009.0,UW-Whitewater,Michael Asman,Miss 3 Pts,,Ripon Motion #2,Offense,2026-11-14,0,Ripon Motion #2,[app] Ripon Motion #2: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,981.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Twins Right,Offense,2026-11-14,0,Twins Right,[app] Twins Right: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,926.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Zona,Offense,2026-11-14,0,Zona,[app] Zona: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,910.0,UW-Whitewater,Jose Gonzales,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Down Screen,,Half court
+Ripon Red Hawks,H2,893.0,UW-Whitewater,Collin Madson,Foul,,5 Out Motion,Offense,2026-11-14,2,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,874.0,UW-Whitewater,Jackson Flowers,Miss 3 Pts,,Ripon Motion #3,Offense,2026-11-14,0,Ripon Motion #3,[app] Ripon Motion #3: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,844.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,Twins Left,Offense,2026-11-14,0,Twins Left,[app] 5 Out Twins Left: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,826.0,UW-Whitewater,Jackson Flowers,Non Shooting Foul,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,787.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Snap 30,Offense,2026-11-14,0,Snap 30,[app] Snap 30: Man-to-Man,Down Screen,,Half court
+Ripon Red Hawks,H2,754.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,695.0,UW-Whitewater,Jackson Flowers,0 Pts,,Ripon Motion #4,Offense,2026-11-14,0,Ripon Motion #4,[app] Man Ripon Motion #4: Man-to-Man,DHO,,Half court
+Ripon Red Hawks,H2,668.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Twins Right Twirl,Offense,2026-11-14,3,Twins Right Twirl,[app] Twins Right Twirl: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,651.0,UW-Whitewater,Seth Bunders,Make 3 Pts,,Stagger,Offense,2026-11-14,3,Stagger,[app] Stagger: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,639.0,UW-Whitewater,Taveon Vann,Turnover,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,632.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,Set,Offense,2026-11-14,0,Set,[app] Set: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,618.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,Zoom,Offense,2026-11-14,0,Zoom,[app] 5 Out Zoom: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,596.0,UW-Whitewater,Seth Bunders,Miss 2 Pts,,Set,Offense,2026-11-14,0,Set,[app] Set: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,546.0,UW-Whitewater,Michael Asman,Miss 2 Pts,,Stagger,Offense,2026-11-14,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,529.0,UW-Whitewater,Darius Chestnut,Turnover,,Zona,Offense,2026-11-14,0,Zona,[app] Zona: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,493.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,BLOB Motion,Offense,2026-11-14,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Ripon Red Hawks,H2,461.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Gold,Offense,2026-11-14,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,424.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Snap 30,Offense,2026-11-14,0,Snap 30,[app] Snap 30: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,412.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Motion,Offense,2026-11-14,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
 Ripon Red Hawks,H2,385.0,UW-Whitewater,Sam Leoni,Make 3 Pts,,Motion,Offense,2026-11-14,3,Motion,[app] Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,153.0,UW-Whitewater,Kelton Mcewen,1 Pts,,Cheetah,Offense,2026-11-14,3,Cheetah,[app] Cheetah: Man-to-Man,DHO,,Half court
-Ripon Red Hawks,H2,118.0,UW-Whitewater,Jackson Flowers,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,118.0,UW-Whitewater,Collin Madson,Make 3 Pts,,5 Out Motion,Offense,2026-11-14,3,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,118.0,UW-Whitewater,Nick Ahlquist,Miss 2 Pts,,Set #2,Offense,2026-11-14,0,Set #2,[app] Set #2: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,104.0,UW-Whitewater,Kelton Mcewen,Turnover,,Cheetah,Offense,2026-11-14,0,Cheetah,[app] Cheetah: Man-to-Man,DHO,,Half court
-Ripon Red Hawks,H2,84.0,UW-Whitewater,Michael Asman,Make 2 Pts,,Ripon Motion #1 Motion,Offense,2026-11-14,2,Motion,[app] Ripon Motion #1 Motion: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,59.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,Hawkeye,Offense,2026-11-14,0,Hawkeye,[app] Hawkeye: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,34.0,UW-Whitewater,Michael Asman,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,34.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Pistol,Offense,2026-11-14,2,Pistol,[app] 5 Out Pistol: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,34.0,UW-Whitewater,Michael Asman,Make 2 Pts,,stagger,Offense,2026-11-14,2,stagger,[app] stagger: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,34.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,SLOB Motion,Offense,2026-11-14,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Ripon Red Hawks,H2,34.0,UW-Whitewater,Seth Bunders,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,22.0,UW-Whitewater,Collin Madson,Foul,,5 Out Motion,Offense,2026-11-14,1,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,8.0,UW-Whitewater,Sam Leoni,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
-Ripon Red Hawks,H2,7.0,UW-Whitewater,Darius Chestnut,Make 3 Pts,,5 Out Motion,Offense,2026-11-14,3,Motion,[app] 5 Out Motion: Man-to-Man,RHINO,,Half court
-Ripon Red Hawks,H2,7.0,UW-Whitewater,Keenan Rahn,Make 2 Pts,,Stagger,Offense,2026-11-14,2,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Ripon Red Hawks,H2,7.0,UW-Whitewater,Jr Lukenbill,Miss 3 Pts,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,Cobra,,Half court
+Ripon Red Hawks,H2,364.0,UW-Whitewater,Kelton Mcewen,1 Pts,,Cheetah,Offense,2026-11-14,3,Cheetah,[app] Cheetah: Man-to-Man,DHO,,Half court
+Ripon Red Hawks,H2,345.0,UW-Whitewater,Jackson Flowers,Miss 3 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,333.0,UW-Whitewater,Collin Madson,Make 3 Pts,,5 Out Motion,Offense,2026-11-14,3,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,308.0,UW-Whitewater,Nick Ahlquist,Miss 2 Pts,,Set #2,Offense,2026-11-14,0,Set #2,[app] Set #2: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,290.0,UW-Whitewater,Kelton Mcewen,Turnover,,Cheetah,Offense,2026-11-14,0,Cheetah,[app] Cheetah: Man-to-Man,DHO,,Half court
+Ripon Red Hawks,H2,274.0,UW-Whitewater,Michael Asman,Make 2 Pts,,Ripon Motion #1 Motion,Offense,2026-11-14,2,Motion,[app] Ripon Motion #1 Motion: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,246.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,Hawkeye,Offense,2026-11-14,0,Hawkeye,[app] Hawkeye: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,225.0,UW-Whitewater,Michael Asman,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,205.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Pistol,Offense,2026-11-14,2,Pistol,[app] 5 Out Pistol: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,184.0,UW-Whitewater,Michael Asman,Make 2 Pts,,stagger,Offense,2026-11-14,2,stagger,[app] stagger: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,153.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,SLOB Motion,Offense,2026-11-14,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Ripon Red Hawks,H2,133.0,UW-Whitewater,Seth Bunders,Miss 2 Pts,,Ripon Motion #1,Offense,2026-11-14,0,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,118.0,UW-Whitewater,Collin Madson,Foul,,5 Out Motion,Offense,2026-11-14,2,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,104.0,UW-Whitewater,Sam Leoni,Make 2 Pts,,Ripon Motion #1,Offense,2026-11-14,2,Ripon Motion #1,[app] Ripon Motion #1: Man-to-Man,Ball Screen,,Half court
+Ripon Red Hawks,H2,84.0,UW-Whitewater,Darius Chestnut,Make 3 Pts,,5 Out Motion,Offense,2026-11-14,3,Motion,[app] 5 Out Motion: Man-to-Man,RHINO,,Half court
+Ripon Red Hawks,H2,59.0,UW-Whitewater,Keenan Rahn,Make 2 Pts,,Stagger,Offense,2026-11-14,2,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Ripon Red Hawks,H2,36.0,UW-Whitewater,Jr Lukenbill,Miss 3 Pts,,5 Out Motion,Offense,2026-11-14,0,Motion,[app] 5 Out Motion: Man-to-Man,Cobra,,Half court
 Ripon Red Hawks,H2,8.0,UW-Whitewater,Michael Asman,Make 3 Pts,,EOG SET,Offense,2026-11-14,3,EOG SET,[app] EOG SET: Man-to-Man,Ball Screen,,Half court
 Carroll (WI) Pioneers,H2,427.0,UW-Whitewater,Michael McNabb,Make 2 Pts,,Stagger,Offense,2026-11-07,2,Stagger,[app] Offensive rebound 5 Out Stagger: Man-to-Man,Isolation,,Offensive rebound
 Carroll (WI) Pioneers,H2,242.0,UW-Whitewater,Michael McNabb,No Violation,,Knicks,Offense,2026-11-07,,Knicks,[app] Knicks Knicks: Man-to-Man,,,Half court
 Elmhurst Bluejays,H1,1170.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] Opener 5 Out Motion: Man-to-Man,Ball Screen,,Opener
-Elmhurst Bluejays,H1,1125.0,UW-Whitewater,Dominic Trelenberg,Miss 2 Pts,,STS SET,Offense,2026-11-18,0,STS SET,[app] Opener STS SET: Man-to-Man,,,Opener
-Elmhurst Bluejays,H1,1084.0,UW-Whitewater,Aidyn Boone,Turnover,,Open BS,Offense,2026-11-18,0,Open BS,[app] 5 Out Open BS: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H1,1069.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Run & Jump - Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,1043.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,1135.0,UW-Whitewater,Dominic Trelenberg,Miss 2 Pts,,STS SET,Offense,2026-11-18,0,STS SET,[app] Opener STS SET: Man-to-Man,,,Opener
+Elmhurst Bluejays,H1,1110.0,UW-Whitewater,Aidyn Boone,Turnover,,Open BS,Offense,2026-11-18,0,Open BS,[app] 5 Out Open BS: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,1096.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Run & Jump - Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,1069.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
 Elmhurst Bluejays,H1,1025.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H1,950.0,UW-Whitewater,Aidyn Boone,Turnover,,Post Set,Offense,2026-11-18,0,Post Set,[app] Post Set: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,938.0,UW-Whitewater,Isaiah Robinson,Shot Clock Violation,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Token Press - Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,938.0,UW-Whitewater,Chris Ketchum,Non Shooting Foul,,Zoom,Offense,2026-11-18,1,Zoom,[app] Zoom: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,994.0,UW-Whitewater,Aidyn Boone,Turnover,,Post Set,Offense,2026-11-18,0,Post Set,[app] Post Set: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,974.9,UW-Whitewater,Isaiah Robinson,Shot Clock Violation,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Token Press - Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,962.0,UW-Whitewater,Chris Ketchum,Non Shooting Foul,,Zoom,Offense,2026-11-18,0,Zoom,[app] Zoom: Man-to-Man,,,Half court
 Elmhurst Bluejays,H1,938.0,UW-Whitewater,Chris Ketchum,Foul,,BLOB Motion,Offense,2026-11-18,1,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Elmhurst Bluejays,H1,900.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
+Elmhurst Bluejays,H1,927.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
 Elmhurst Bluejays,H1,900.0,UW-Whitewater,Dominic Trelenberg,Foul,,5 Out Motion,Offense,2026-11-18,2,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,865.0,UW-Whitewater,Collin Madson,Turnover,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
-Elmhurst Bluejays,H1,820.0,UW-Whitewater,Darius Chestnut,Foul,,SLOB Motion,Offense,2026-11-18,1.31,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Elmhurst Bluejays,H1,774.0,UW-Whitewater,EJ Marshall,Make 2 Pts,,set,Offense,2026-11-18,2,set,[app] set: Man-to-Man,,,Half court
-Elmhurst Bluejays,,,UW-Whitewater,Collin Madson,No Violation,,Zona,Offense,2026-11-18,,Zona,[app] Zona: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,760.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Flare,,SLOB
-Elmhurst Bluejays,H1,757.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,STS,Offense,2026-11-18,0,STS,[app] STS: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H1,701.0,UW-Whitewater,Isaiah Robinson,Non Shooting Foul,,Gold,Offense,2026-11-18,,Gold,[app] Gold: Run & Jump - Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,658.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 3 Pts,,STS,Offense,2026-11-18,3,STS,[app] STS: Man-to-Man,Down Screen,,Half court
-Elmhurst Bluejays,H1,647.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,Down Screen,,Half court
-Elmhurst Bluejays,H1,647.0,UW-Whitewater,Luke Smith,Make 2 Pts,,Motion,Offense,2026-11-18,2,Motion,[app] Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,647.0,UW-Whitewater,Isaiah Robinson,Turnover,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H1,555.0,UW-Whitewater,Dominic Trelenberg,Make 2 Pts,,77 BS,Offense,2026-11-18,2,77 BS,[app] 77 77 BS: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,547.0,UW-Whitewater,Jr Lukenbill,Make 2 Pts,,Hawk,Offense,2026-11-18,2,Hawk,[app] Hawk: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,547.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,Go cut-Ball Screen,Offense,2026-11-18,0,Go cut-Ball Screen,[app] 5 Out Go cut-Ball Screen: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H1,514.0,UW-Whitewater,Collin Madson,1 Pts,,Motion,Offense,2026-11-18,3,Motion,[app] Motion: Run & Jump - Man-to-Man,,,Transition
-Elmhurst Bluejays,H1,503.0,UW-Whitewater,Aidyn Boone,Turnover,,Throw 5-over,Offense,2026-11-18,0,Throw 5-over,[app] 5 Out Throw 5-over: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,474.0,UW-Whitewater,EJ Marshall,Non Shooting Foul,,Ball Screen,Offense,2026-11-18,0,Ball Screen,[app] Ball Screen: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,466.0,UW-Whitewater,Vinnie Adjahoungbeta,Miss 2 Pts,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Elmhurst Bluejays,H1,466.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Twins Left,Offense,2026-11-18,0,Twins Left,[app] Twins Left: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H1,427.0,UW-Whitewater,Dominic Trelenberg,Foul,,Ricky Set,Offense,2026-11-18,1.86,Ricky Set,[app] Ricky Set: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,369.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
-Elmhurst Bluejays,H1,349.0,UW-Whitewater,Luke Smith,Make 2 Pts,,Down Screen,Offense,2026-11-18,2,Down Screen,[app] 5 Out Down Screen: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,321.0,UW-Whitewater,Luke Smith,Turnover,,Set,Offense,2026-11-18,0,Set,[app] Set: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,884.0,UW-Whitewater,Collin Madson,Turnover,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
+Elmhurst Bluejays,H1,844.0,UW-Whitewater,Darius Chestnut,Foul,,SLOB Motion,Offense,2026-11-18,2,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Elmhurst Bluejays,H1,820.0,UW-Whitewater,EJ Marshall,Make 2 Pts,,set,Offense,2026-11-18,2,set,[app] set: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,804.2,UW-Whitewater,Collin Madson,No Violation,,Zona,Offense,2026-11-18,,Zona,[app] Zona: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,790.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Flare,,SLOB
+Elmhurst Bluejays,H1,774.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,STS,Offense,2026-11-18,0,STS,[app] STS: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,739.0,UW-Whitewater,Isaiah Robinson,Non Shooting Foul,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Run & Jump - Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,728.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 3 Pts,,STS,Offense,2026-11-18,3,STS,[app] STS: Man-to-Man,Down Screen,,Half court
+Elmhurst Bluejays,H1,701.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,Down Screen,,Half court
+Elmhurst Bluejays,H1,672.0,UW-Whitewater,Luke Smith,Make 2 Pts,,Motion,Offense,2026-11-18,2,Motion,[app] Motion: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,658.0,UW-Whitewater,Isaiah Robinson,Turnover,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,612.0,UW-Whitewater,Dominic Trelenberg,Make 2 Pts,,77 BS,Offense,2026-11-18,2,77 BS,[app] 77 77 BS: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,588.0,UW-Whitewater,Jr Lukenbill,Make 2 Pts,,Hawk,Offense,2026-11-18,2,Hawk,[app] Hawk: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,567.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,Go cut-Ball Screen,Offense,2026-11-18,0,Go cut-Ball Screen,[app] 5 Out Go cut-Ball Screen: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,538.0,UW-Whitewater,Collin Madson,1 Pts,,Motion,Offense,2026-11-18,3,Motion,[app] Motion: Run & Jump - Man-to-Man,,,Transition
+Elmhurst Bluejays,H1,521.0,UW-Whitewater,Aidyn Boone,Turnover,,Throw 5-over,Offense,2026-11-18,0,Throw 5-over,[app] 5 Out Throw 5-over: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,503.0,UW-Whitewater,EJ Marshall,Non Shooting Foul,,Ball Screen,Offense,2026-11-18,0,Ball Screen,[app] Ball Screen: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,498.0,UW-Whitewater,Vinnie Adjahoungbeta,Miss 2 Pts,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Elmhurst Bluejays,H1,483.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Twins Left,Offense,2026-11-18,0,Twins Left,[app] Twins Left: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,446.0,UW-Whitewater,Dominic Trelenberg,Foul,,Ricky Set,Offense,2026-11-18,1,Ricky Set,[app] Ricky Set: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,427.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
+Elmhurst Bluejays,H1,403.0,UW-Whitewater,Luke Smith,Make 2 Pts,,Down Screen,Offense,2026-11-18,2,Down Screen,[app] 5 Out Down Screen: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,369.0,UW-Whitewater,Luke Smith,Turnover,,Set,Offense,2026-11-18,0,Set,[app] Set: Man-to-Man,Ball Screen,,Half court
 Elmhurst Bluejays,H1,349.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Hawkeye,Offense,2026-11-18,3,Hawkeye,[app] Hawkeye: Man-to-Man,Down Screen,,Half court
-Elmhurst Bluejays,H1,302.0,UW-Whitewater,Dominic Trelenberg,Turnover,,Flex Set,Offense,2026-11-18,0,Flex Set,[app] Flex Set: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,285.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Twins left,Offense,2026-11-18,3,Twins left,[app] Twins left: Man-to-Man,DHO,,Half court
-Elmhurst Bluejays,H1,274.0,UW-Whitewater,Luke Smith,Miss 3 Pts,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Elmhurst Bluejays,H1,248.0,UW-Whitewater,DJ Jervier,Miss 2 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,219.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,5 Out Motion,Offense,2026-11-18,2,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,200.0,UW-Whitewater,Luke Smith,Make 2 Pts,,Spread,Offense,2026-11-18,2,Spread,[app] Spread: Man-to-Man,,,Half court
-Elmhurst Bluejays,,,UW-Whitewater,Trent Grunewald,Foul,,5 Out Motion,Offense,2026-11-18,1.2,Motion,[app] 5 Out Motion: Man-to-Man,RHINO,,Half court
-Elmhurst Bluejays,H1,156.0,UW-Whitewater,Vinnie Adjahoungbeta,Miss 3 Pts,,floppy,Offense,2026-11-18,0,floppy,[app] floppy: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,118.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Gold,Offense,2026-11-18,2,Gold,[app] Gold: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,109.0,UW-Whitewater,Andy Colvin,Miss 3 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
-Elmhurst Bluejays,H1,109.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,50.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,Zoom,Offense,2026-11-18,0,Zoom,[app] Zoom: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H1,2.0,UW-Whitewater,Zavier Castillo,Miss 2 Pts,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Elmhurst Bluejays,H1,0.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,Motion,Offense,2026-11-18,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,1190.0,UW-Whitewater,DJ Jervier,Miss 2 Pts,,Rip Screen Set,Offense,2026-11-18,0,Rip Screen Set,[app] Rip Screen Set: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,1090.0,UW-Whitewater,Talen Pearson,Make 3 Pts,,STS Set,Offense,2026-11-18,3,STS Set,[app] Opener STS Set: Man-to-Man,,,Opener
-Elmhurst Bluejays,H2,1085.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,1070.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 3 Pts,,Twirl,Offense,2026-11-18,3,Twirl,[app] 5 Out Twirl: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,1044.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Gold,Offense,2026-11-18,2,Gold,[app] Gold: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,1039.0,UW-Whitewater,Dominic Trelenberg,Make 3 Pts,,zoom,Offense,2026-11-18,3,zoom,[app] zoom: Man-to-Man,Flare,,Half court
-Elmhurst Bluejays,H2,1021.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,1018.0,UW-Whitewater,Isaiah Robinson,Turnover,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,DHO,,BLOB
-Elmhurst Bluejays,H2,989.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,BS,Offense,2026-11-18,0,BS,[app] BS: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,983.0,UW-Whitewater,Aidyn Boone,Turnover,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Down Screen | Ball Screen,,Half court
-Elmhurst Bluejays,H2,944.0,UW-Whitewater,Dominic Trelenberg,Non Shooting Foul,,STS,Offense,2026-11-18,0,STS,[app] STS: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,935.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Hawk,Offense,2026-11-18,0,Hawk,[app] Hawk: Man-to-Man,Down Screen,,Half court
-Elmhurst Bluejays,H2,906.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,40Back,Offense,2026-11-18,0,40Back,[app] 40Back: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,881.0,UW-Whitewater,Talen Pearson,Miss 3 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,835.0,UW-Whitewater,Luke Smith,No Violation,,77 pin,Offense,2026-11-18,,77 pin,[app] 77 77 pin: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,819.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Gold,Offense,2026-11-18,2,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,797.0,UW-Whitewater,Chris Ketchum,Foul,,Motion,Offense,2026-11-18,1.0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,767.0,UW-Whitewater,Collin Madson,1 Pts,,Motion,Offense,2026-11-18,3,Motion,[app] Motion: Man-to-Man,Isolation,,Half court
-Elmhurst Bluejays,H2,732.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 2 Pts,,Rip Set,Offense,2026-11-18,2,Rip Set,[app] Rip Set: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,713.0,UW-Whitewater,Jr Lukenbill,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
-Elmhurst Bluejays,H2,684.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Elmhurst Bluejays,H2,665.0,UW-Whitewater,Luke Smith,Non Shooting Foul,,Zoom flair,Offense,2026-11-18,0,Zoom flair,[app] Zoom flair: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,658.0,UW-Whitewater,Vinnie Adjahoungbeta,Turnover,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Elmhurst Bluejays,H2,658.0,UW-Whitewater,Isaiah Robinson,Make 2 Pts,,Motion-go-bs,Offense,2026-11-18,2,Motion-go-bs,[app] 5 Out Motion-go-bs: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,658.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,640.0,UW-Whitewater,Collin Madson,Turnover,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Elmhurst Bluejays,H2,570.0,UW-Whitewater,Jack Cherry,Foul,,Spread Zoom Motion,Offense,2026-11-18,0,Motion,[app] Spread Zoom Motion: Man-to-Man,DHO,,Half court
-Elmhurst Bluejays,H2,557.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,Motion-over,Offense,2026-11-18,0,Motion-over,[app] 5 Out Motion-over: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,540.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 2 Pts,,Motion Motion,Offense,2026-11-18,2,Motion,[app] Motion Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,468.0,UW-Whitewater,Talen Pearson,Foul,,Set #2,Offense,2026-11-18,0,Set #2,[app] Set #2: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,468.0,UW-Whitewater,Collin Madson,Make 2 Pts,,RAM SCREEN,Offense,2026-11-18,2,RAM SCREEN,[app] RAM SCREEN: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,329.0,UW-Whitewater,Dominic Trelenberg,Turnover,,Flex Set,Offense,2026-11-18,0,Flex Set,[app] Flex Set: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,321.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Twins left,Offense,2026-11-18,3,Twins left,[app] Twins left: Man-to-Man,DHO,,Half court
+Elmhurst Bluejays,H1,302.0,UW-Whitewater,Luke Smith,Miss 3 Pts,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Elmhurst Bluejays,H1,285.0,UW-Whitewater,DJ Jervier,Miss 2 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,248.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,5 Out Motion,Offense,2026-11-18,2,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,237.0,UW-Whitewater,Luke Smith,Make 2 Pts,,Spread,Offense,2026-11-18,2,Spread,[app] Spread: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,219.0,UW-Whitewater,Trent Grunewald,Foul,,5 Out Motion,Offense,2026-11-18,2,Motion,[app] 5 Out Motion: Man-to-Man,RHINO,,Half court
+Elmhurst Bluejays,H1,200.0,UW-Whitewater,Vinnie Adjahoungbeta,Miss 3 Pts,,floppy,Offense,2026-11-18,0,floppy,[app] floppy: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,170.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Gold,Offense,2026-11-18,2,Gold,[app] Gold: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,156.0,UW-Whitewater,Andy Colvin,Miss 3 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
+Elmhurst Bluejays,H1,133.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,118.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,Zoom,Offense,2026-11-18,0,Zoom,[app] Zoom: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,87.0,UW-Whitewater,Zavier Castillo,Miss 2 Pts,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Elmhurst Bluejays,H1,50.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,Motion,Offense,2026-11-18,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H1,36.0,UW-Whitewater,DJ Jervier,Miss 2 Pts,,Rip Screen Set,Offense,2026-11-18,0,Rip Screen Set,[app] Rip Screen Set: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,1190.0,UW-Whitewater,Talen Pearson,Make 3 Pts,,STS Set,Offense,2026-11-18,3,STS Set,[app] Opener STS Set: Man-to-Man,,,Opener
+Elmhurst Bluejays,H2,1159.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,1143.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 3 Pts,,Twirl,Offense,2026-11-18,3,Twirl,[app] 5 Out Twirl: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,1126.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Gold,Offense,2026-11-18,2,Gold,[app] Gold: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,1112.0,UW-Whitewater,Dominic Trelenberg,Make 3 Pts,,zoom,Offense,2026-11-18,3,zoom,[app] zoom: Man-to-Man,Flare,,Half court
+Elmhurst Bluejays,H2,1097.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,1090.0,UW-Whitewater,Isaiah Robinson,Turnover,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,DHO,,BLOB
+Elmhurst Bluejays,H2,1070.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,BS,Offense,2026-11-18,0,BS,[app] BS: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,1044.0,UW-Whitewater,Aidyn Boone,Turnover,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Down Screen | Ball Screen,,Half court
+Elmhurst Bluejays,H2,1021.0,UW-Whitewater,Dominic Trelenberg,Non Shooting Foul,,STS,Offense,2026-11-18,0,STS,[app] STS: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,1004.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Hawk,Offense,2026-11-18,0,Hawk,[app] Hawk: Man-to-Man,Down Screen,,Half court
+Elmhurst Bluejays,H2,961.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,40Back,Offense,2026-11-18,0,40Back,[app] 40Back: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,944.0,UW-Whitewater,Talen Pearson,Miss 3 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,935.0,UW-Whitewater,Luke Smith,No Violation,,77 pin,Offense,2026-11-18,0,77 pin,[app] 77 77 pin: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,881.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Gold,Offense,2026-11-18,2,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,859.0,UW-Whitewater,Chris Ketchum,Foul,,Motion,Offense,2026-11-18,1,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,835.0,UW-Whitewater,Collin Madson,1 Pts,,Motion,Offense,2026-11-18,3,Motion,[app] Motion: Man-to-Man,Isolation,,Half court
+Elmhurst Bluejays,H2,819.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 2 Pts,,Rip Set,Offense,2026-11-18,2,Rip Set,[app] Rip Set: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,797.0,UW-Whitewater,Jr Lukenbill,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
+Elmhurst Bluejays,H2,777.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Elmhurst Bluejays,H2,744.0,UW-Whitewater,Luke Smith,Non Shooting Foul,,Zoom flair,Offense,2026-11-18,0,Zoom flair,[app] Zoom flair: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,732.0,UW-Whitewater,Vinnie Adjahoungbeta,Turnover,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Elmhurst Bluejays,H2,713.0,UW-Whitewater,Isaiah Robinson,Make 2 Pts,,Motion-go-bs,Offense,2026-11-18,2,Motion-go-bs,[app] 5 Out Motion-go-bs: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,696.0,UW-Whitewater,Chris Ketchum,Miss 2 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,670.0,UW-Whitewater,Collin Madson,Turnover,,BLOB Motion,Offense,2026-11-18,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Elmhurst Bluejays,H2,640.0,UW-Whitewater,Jack Cherry,Foul,,Spread Zoom Motion,Offense,2026-11-18,2,Motion,[app] Spread Zoom Motion: Man-to-Man,DHO,,Half court
+Elmhurst Bluejays,H2,624.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,Motion-over,Offense,2026-11-18,0,Motion-over,[app] 5 Out Motion-over: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,599.0,UW-Whitewater,Vinnie Adjahoungbeta,Make 2 Pts,,Motion Motion,Offense,2026-11-18,2,Motion,[app] Motion Motion: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,557.0,UW-Whitewater,Talen Pearson,Foul,,Set #2,Offense,2026-11-18,0,Set #2,[app] Set #2: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,540.0,UW-Whitewater,Collin Madson,Make 2 Pts,,RAM SCREEN,Offense,2026-11-18,2,RAM SCREEN,[app] RAM SCREEN: Man-to-Man,Ball Screen,,Half court
 Elmhurst Bluejays,H2,523.0,UW-Whitewater,Dominic Trelenberg,Miss 2 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,443.0,UW-Whitewater,Aidyn Boone,Miss 2 Pts,,Zoom + Flair,Offense,2026-11-18,0,Zoom + Flair,[app] 5 Out Zoom + Flair: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,419.0,UW-Whitewater,Collin Madson,Foul,,RAM SCREEN,Offense,2026-11-18,1.63,RAM SCREEN,[app] RAM SCREEN: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,378.0,UW-Whitewater,Talen Pearson,No Violation,,Spread Motion,Offense,2026-11-18,,Motion,[app] Spread Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,378.0,UW-Whitewater,Vinnie Adjahoungbeta,Foul,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Elmhurst Bluejays,H2,344.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,53 Ram,Offense,2026-11-18,0,53 Ram,[app] 53 Ram: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,344.0,UW-Whitewater,Luke Smith,Make 3 Pts,,Motion,Offense,2026-11-18,3,Motion,[app] Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,344.0,UW-Whitewater,Collin Madson,Foul,,Twins right,Offense,2026-11-18,2,Twins right,[app] Twins right: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,334.0,UW-Whitewater,Vinnie Adjahoungbeta,Turnover,,Flex,Offense,2026-11-18,2,Flex,[app] Sprad Flex: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,317.0,UW-Whitewater,Kelton Mcewen,Foul,,Twins left,Offense,2026-11-18,3,Twins left,[app] Twins left: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,300.0,UW-Whitewater,Dominic Trelenberg,Foul,,down screen-flex,Offense,2026-11-18,1,down screen-flex,[app] 5 Out down screen-flex: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,259.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,Over,Offense,2026-11-18,3,Over,[app] 5 Out Over: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,236.0,UW-Whitewater,Luke Smith,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,Flare,,Half court
-Elmhurst Bluejays,H2,222.0,UW-Whitewater,Tyshawn Teague-Johnson,No Violation,,Gold,Offense,2026-11-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,485.0,UW-Whitewater,Aidyn Boone,Miss 2 Pts,,Zoom + Flair,Offense,2026-11-18,0,Zoom + Flair,[app] 5 Out Zoom + Flair: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,468.0,UW-Whitewater,Collin Madson,Foul,,RAM SCREEN,Offense,2026-11-18,2,RAM SCREEN,[app] RAM SCREEN: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,447.4,UW-Whitewater,Talen Pearson,No Violation,,Spread Motion,Offense,2026-11-18,,Motion,[app] Spread Motion: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,443.0,UW-Whitewater,Vinnie Adjahoungbeta,Foul,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Elmhurst Bluejays,H2,419.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,53 Ram,Offense,2026-11-18,0,53 Ram,[app] 53 Ram: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,399.0,UW-Whitewater,Luke Smith,Make 3 Pts,,Motion,Offense,2026-11-18,3,Motion,[app] Motion: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,378.0,UW-Whitewater,Collin Madson,Foul,,Twins right,Offense,2026-11-18,2,Twins right,[app] Twins right: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,363.0,UW-Whitewater,Vinnie Adjahoungbeta,Turnover,,Flex,Offense,2026-11-18,0,Flex,[app] Sprad Flex: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,344.0,UW-Whitewater,Kelton Mcewen,Foul,,Twins left,Offense,2026-11-18,2,Twins left,[app] Twins left: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,334.0,UW-Whitewater,Dominic Trelenberg,Foul,,down screen-flex,Offense,2026-11-18,2,down screen-flex,[app] 5 Out down screen-flex: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,317.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,Over,Offense,2026-11-18,3,Over,[app] 5 Out Over: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,302.0,UW-Whitewater,Luke Smith,Miss 3 Pts,,5 Out Motion,Offense,2026-11-18,0,Motion,[app] 5 Out Motion: Man-to-Man,Flare,,Half court
+Elmhurst Bluejays,H2,278.4,UW-Whitewater,Tyshawn Teague-Johnson,No Violation,,Gold,Offense,2026-11-18,,Gold,[app] Gold: Man-to-Man,,,Half court
 Elmhurst Bluejays,H2,236.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Ram 15,Offense,2026-11-18,0,Ram 15,[app] Ram 15: Man-to-Man,Ball Screen,,Half court
-Elmhurst Bluejays,H2,165.0,UW-Whitewater,Dominic Trelenberg,Foul,,Motion,Offense,2026-11-18,0,Motion,[app] Motion,,,Half court
-Elmhurst Bluejays,H2,105.0,UW-Whitewater,Jr Lukenbill,Kicked Ball,,Twins left,Offense,2026-11-18,0,Twins left,[app] Twins left: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,94.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Elmhurst Bluejays,H2,94.0,UW-Whitewater,Dominic Trelenberg,No Violation,,Floppy,Offense,2026-11-18,,Floppy,[app] Floppy: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,68.0,UW-Whitewater,Rashad Rogers,Turnover,,Ram,Offense,2026-11-18,0,Ram,[app] Ram: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,68.0,UW-Whitewater,Luke Smith,Miss 2 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,,,Half court
-Elmhurst Bluejays,H2,15.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Isolation,Offense,2026-11-18,0,Isolation,[app] Isolation: Man-to-Man,Ball Screen,,Half court
+Elmhurst Bluejays,H2,222.0,UW-Whitewater,Dominic Trelenberg,Foul,,Motion,Offense,2026-11-18,2,Motion,[app] Motion,,,Half court
+Elmhurst Bluejays,H2,199.6,UW-Whitewater,Jr Lukenbill,Kicked Ball,,Twins left,Offense,2026-11-18,0,Twins left,[app] Twins left: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,198.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,SLOB Motion,Offense,2026-11-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Elmhurst Bluejays,H2,186.0,UW-Whitewater,Dominic Trelenberg,No Violation,,Floppy,Offense,2026-11-18,,Floppy,[app] Floppy: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,134.0,UW-Whitewater,Rashad Rogers,Turnover,,Ram,Offense,2026-11-18,0,Ram,[app] Ram: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,105.0,UW-Whitewater,Luke Smith,Miss 2 Pts,,Motion,Offense,2026-11-18,0,Motion,[app] Motion: Man-to-Man,,,Half court
+Elmhurst Bluejays,H2,81.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Isolation,Offense,2026-11-18,0,Isolation,[app] Isolation: Man-to-Man,Ball Screen,,Half court
 Elmhurst Bluejays,H2,61.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Iso,Offense,2026-11-18,0,Iso,[app] Iso: Man-to-Man,Ball Screen,,Half court
 Elmhurst Bluejays,H2,38.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,isolation,Offense,2026-11-18,0,isolation,[app] isolation: Man-to-Man,Ball Screen,,Half court
 Washington (St. Louis) Bears,H1,1190.0,UW-Whitewater,Josh Kim,Turnover,,5 Out Motion,Offense,2026-03-07,0,Motion,[app] 5 Out Motion: Man-to-Man (Over),Ball Screen,,Half court
@@ -618,415 +618,461 @@ Washington (St. Louis) Bears,,,UW-Whitewater,Collin Madson,Miss 3 Pts,,Snap 10,O
 Alma Scots,H1,1170.0,UW-Whitewater,Luciano Guerrazzi,Make 2 Pts,,STS,Offense,2026-12-12,2,STS,[app] Horns STS: Man-to-Man,,,Half court
 Alma Scots,H1,1142.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 3 Pts,,Motion-Rhino,Offense,2026-12-12,3,Motion-Rhino,[app] 5 Out Motion-Rhino: Man-to-Man (Switch),,,Half court
 Alma Scots,H1,1122.0,UW-Whitewater,Joss Bradley,Miss 2 Pts,,#2,Offense,2026-12-12,0,#2,[app] Knicks #2: Man-to-Man,,,Half court
-Alma Scots,H1,1064.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 3 Pts,,Pistol,Offense,2026-12-12,3,Pistol,[app] 5 Out Pistol: Man-to-Man (High Hedge),Ball Screen,,Half court
-Alma Scots,H1,1033.0,UW-Whitewater,Joss Bradley,Turnover,,#1,Offense,2026-12-12,0,#1,[app] Knicks #1: Man-to-Man,,,Half court
-Alma Scots,H1,1028.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Cheetah,Offense,2026-12-12,0,Cheetah,[app] Cheetah: Man-to-Man (High Hedge),,,Half court
-Alma Scots,H1,992.0,UW-Whitewater,Joss Bradley,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H1,975.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,Hawk,Offense,2026-12-12,2,Hawk,[app] Hawk: Token Press - Man-to-Man,,,Half court
-Alma Scots,H1,951.0,UW-Whitewater,Luciano Guerrazzi,Make 2 Pts,,#1,Offense,2026-12-12,2,#1,[app] Knicks #1: Man-to-Man,,,Half court
+Alma Scots,H1,1079.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 3 Pts,,Pistol,Offense,2026-12-12,3,Pistol,[app] 5 Out Pistol: Man-to-Man (High Hedge),Ball Screen,,Half court
+Alma Scots,H1,1064.0,UW-Whitewater,Joss Bradley,Turnover,,#1,Offense,2026-12-12,0,#1,[app] Knicks #1: Man-to-Man,,,Half court
+Alma Scots,H1,1033.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Cheetah,Offense,2026-12-12,0,Cheetah,[app] Cheetah: Man-to-Man (High Hedge),,,Half court
+Alma Scots,H1,1014.0,UW-Whitewater,Joss Bradley,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,992.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,Hawk,Offense,2026-12-12,2,Hawk,[app] Hawk: Token Press - Man-to-Man,,,Half court
+Alma Scots,H1,975.0,UW-Whitewater,Luciano Guerrazzi,Make 2 Pts,,#1,Offense,2026-12-12,2,#1,[app] Knicks #1: Man-to-Man,,,Half court
 Alma Scots,H1,951.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,Hawk,Offense,2026-12-12,0,Hawk,[app] Hawk: Token Press - Man-to-Man,,,Half court
-Alma Scots,H1,933.0,UW-Whitewater,Elijah Sykes,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Alma Scots,H1,869.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion (High Hedge),Ball Screen,,Half court
-Alma Scots,H1,844.0,UW-Whitewater,Collin Madson,0 Pts,,Twins Right-Twirl,Offense,2026-12-12,2,Twins Right-Twirl,[app] Twins Right-Twirl: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H1,826.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,#2,Offense,2026-12-12,0,#2,[app] Horns #2,,,Half court
-Alma Scots,H1,789.0,UW-Whitewater,Raine Rodich,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Alma Scots,H1,761.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Twins Left-keep,Offense,2026-12-12,0,Twins Left-keep,[app] Twins Left-keep: Full-court M2M Press - Man-to-Man,,,Half court
-Alma Scots,H1,757.0,UW-Whitewater,Luciano Guerrazzi,Foul,,Motion,Offense,2026-12-12,1.33,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H1,749.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,Flip it-GOLD,Offense,2026-12-12,0,Flip it-GOLD,[app] Flip it-GOLD: Full-court M2M Press - Man-to-Man,Down Screen,,Half court
-Alma Scots,H1,712.0,UW-Whitewater,Brock Marino,Foul,,Motion,Offense,2026-12-12,0,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
-Alma Scots,H1,684.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,STS,Offense,2026-12-12,0,STS,[app] Horns STS: Full-court M2M Press - Man-to-Man,,,Half court
-Alma Scots,H1,583.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Token Press - Man-to-Man,DHO,,Half court
-Alma Scots,H1,467.0,UW-Whitewater,Luciano Guerrazzi,Make 2 Pts,,Ram-Spain,Offense,2026-12-12,2,Ram-Spain,[app] Ram-Spain: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
-Alma Scots,H1,446.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,motion-rhino,Offense,2026-12-12,0,motion-rhino,[app] 5 Out motion-rhino: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H1,416.0,UW-Whitewater,Adam Dugener,Turnover,,#1,Offense,2026-12-12,0,#1,[app] Horns #1: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
-Alma Scots,H1,380.0,UW-Whitewater,Darius Chestnut,Non Shooting Foul,,#1,Offense,2026-12-12,,#1,[app] Horns #1: Full-court M2M Press - Man-to-Man,,,Half court
-Alma Scots,H1,376.0,UW-Whitewater,Dalton Dudas,Make 2 Pts,,SLOB Motion,Offense,2026-12-12,2,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Alma Scots,H1,358.0,UW-Whitewater,Zavier Castillo,Turnover,,Pistol,Offense,2026-12-12,0,Pistol,[app] 5 Out Pistol: Man-to-Man (Drop),Ball Screen,,Half court
-Alma Scots,H1,358.0,UW-Whitewater,Dalton Dudas,Miss 2 Pts,,#1,Offense,2026-12-12,0,#1,[app] Knicks #1: Man-to-Man,,,Half court
-Alma Scots,H1,358.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Zona,Offense,2026-12-12,0,Zona,[app] Zona: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H1,358.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Down Screen,,Half court
-Alma Scots,H1,336.0,UW-Whitewater,Donovan Collins,Make 3 Pts,,Motion,Offense,2026-12-12,3,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
-Alma Scots,H1,336.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zona,Offense,2026-12-12,2,Zona,[app] Zona: Man-to-Man,,,Half court
-Alma Scots,H1,336.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,Spain,Offense,2026-12-12,0,Spain,[app] Spain: Token Press - Man-to-Man,,,Half court
-Alma Scots,,,UW-Whitewater,Rashad Rogers,Make 3 Pts,,Twirl,Offense,2026-12-12,3,Twirl,[app] 5 Out Twirl: Man-to-Man,,,Half court
-Alma Scots,H1,280.0,UW-Whitewater,Elijah Sykes,Miss 2 Pts,,Sts,Offense,2026-12-12,0,Sts,[app] Sts: Token Press - Man-to-Man,DHO,,Half court
-Alma Scots,H1,167.0,UW-Whitewater,Raine Rodich,Miss 2 Pts,,Pinch Motion,Offense,2026-12-12,0,Motion,[app] Pinch Motion: Full-court M2M Press - Man-to-Man,DHO,,Half court
-Alma Scots,H1,127.0,UW-Whitewater,Adam Dugener,Turnover,,Motion,Offense,2026-12-12,0,Motion,[app] ATO Motion: Man-to-Man,Ball Screen,,ATO
-Alma Scots,H1,127.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Flip it-GOLD,Offense,2026-12-12,2,Flip it-GOLD,[app] Flip it-GOLD: Man-to-Man,,,Half court
-Alma Scots,H1,113.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Alma Scots,H1,113.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,FLIP IT-GOLD,Offense,2026-12-12,0,FLIP IT-GOLD,[app] FLIP IT-GOLD: Man-to-Man,,,Half court
-Alma Scots,H1,90.0,UW-Whitewater,Adam Dugener,Make 3 Pts,,#1,Offense,2026-12-12,3,#1,[app] Knicks #1: Full-court M2M Press - Man-to-Man,,,Half court
-Alma Scots,H1,76.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Gold,Offense,2026-12-12,1.06,Gold,[app] Gold: Full-court M2M Press - Man-to-Man,,,Half court
-Alma Scots,,,UW-Whitewater,Luciano Guerrazzi,Foul,,I LOVE THIS,Offense,2026-12-12,1.33,I LOVE THIS,[app] I LOVE THIS: Full-court M2M Press - Man-to-Man,Down Screen,,Half court
-Alma Scots,,,UW-Whitewater,Brock Marino,Foul,,Hawkeye,Offense,2026-12-12,1.04,Hawkeye,[app] Hawkeye: Full-court M2M Press - Man-to-Man,,,Half court
-Alma Scots,H2,1125.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion-bs,Offense,2026-12-12,2,Motion-bs,[app] 5 Out Motion-bs: Token Press - Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,1090.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Alma Scots,H2,1062.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Twister,Offense,2026-12-12,0,Twister,[app] Opener (2) Twister,,,Opener (2)
-Alma Scots,H2,1003.0,UW-Whitewater,Logan St. Martin,Turnover,,#1,Offense,2026-12-12,0,#1,[app] Diamond #1: Man-to-Man (High Hedge),Ball Screen,,Half court
-Alma Scots,H2,1003.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion-Cobra,Offense,2026-12-12,0,Motion-Cobra,[app] 5 Out Motion-Cobra: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,961.0,UW-Whitewater,Rashad Rogers,1 Pts,,Motion-bs,Offense,2026-12-12,3,Motion-bs,[app] 5 Out Motion-bs: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,917.0,UW-Whitewater,Logan St. Martin,Miss 2 Pts,,#2,Offense,2026-12-12,0,#2,[app] Knicks #2,Ball Screen,,Half court
-Alma Scots,H2,905.0,UW-Whitewater,Donovan Collins,Miss 3 Pts,,BLOB Motion,Offense,2026-12-12,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Alma Scots,H2,886.0,UW-Whitewater,Luciano Guerrazzi,Make 2 Pts,,BLOB Motion,Offense,2026-12-12,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Alma Scots,H2,885.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Motion-DHO,Offense,2026-12-12,0,Motion-DHO,[app] 5 Out Motion-DHO,,,Half court
-Alma Scots,H2,846.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,Snap,Offense,2026-12-12,2,Snap,[app] 5 Out Snap,,,Half court
-Alma Scots,H2,837.0,UW-Whitewater,Joss Bradley,Make 3 Pts,,Motion,Offense,2026-12-12,3,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,819.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Snap 30,Offense,2026-12-12,0,Snap 30,[app] 5 Out Snap 30,,,Half court
-Alma Scots,H2,769.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,#4,Offense,2026-12-12,0,#4,[app] Horns #4,,,Half court
-Alma Scots,H2,740.0,UW-Whitewater,Brock Marino,Foul,,Snap 20,Offense,2026-12-12,0,Snap 20,[app] 5 Out Snap 20: Token Press - Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,621.0,UW-Whitewater,Raine Rodich,Miss 2 Pts,,77,Offense,2026-12-12,0,77,[app] 77 77,Ball Screen,,Half court
-Alma Scots,H2,605.0,UW-Whitewater,Collin Madson,Turnover,,BS,Offense,2026-12-12,0,BS,[app] BS: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,565.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,Twins Left,Offense,2026-12-12,2,Twins Left,[app] Twins Left: Full-court M2M Press - Man-to-Man,,,Half court
-Alma Scots,H2,525.0,UW-Whitewater,Elijah Sykes,Make 2 Pts,,BLOB Motion,Offense,2026-12-12,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Alma Scots,H2,525.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Twins Left-Keep,Offense,2026-12-12,0,Twins Left-Keep,[app] Twins Left-Keep: Man-to-Man,,,Half court
-Alma Scots,H2,514.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,bs,Offense,2026-12-12,0,bs,[app] 5 Out bs,,,Half court
-Alma Scots,H2,505.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,DHO,,SLOB
-Alma Scots,H2,483.0,UW-Whitewater,Preston Malpass,Make 2 Pts,,STS,Offense,2026-12-12,2,STS,[app] STS: Man-to-Man,,,Half court
-Alma Scots,H2,468.0,UW-Whitewater,Brock Marino,Miss 3 Pts,,Zona,Offense,2026-12-12,0,Zona,[app] Zona: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,446.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,STS,Offense,2026-12-12,0,STS,[app] STS: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,415.0,UW-Whitewater,Dalton Dudas,Make 2 Pts,,Knicks Motion,Offense,2026-12-12,2,Motion,[app] Knicks Motion: Man-to-Man,,,Half court
-Alma Scots,H2,346.0,UW-Whitewater,Brock Marino,Foul,,Flip it-GOLD,Offense,2026-12-12,1,Flip it-GOLD,[app] Flip it-GOLD,,,Half court
-Alma Scots,H2,345.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,77,Offense,2026-12-12,0,77,[app] 77 77: Man-to-Man,Down Screen,,Half court
-Alma Scots,H2,305.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,Horns Motion,Offense,2026-12-12,0,Motion,[app] Horns Motion: Man-to-Man,DHO,,Half court
-Alma Scots,H2,305.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,WTF,Offense,2026-12-12,0,WTF,[app] WTF: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,305.0,UW-Whitewater,Donovan Collins,Miss 3 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,278.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Twins Left-Wrap,Offense,2026-12-12,0,Twins Left-Wrap,[app] Twins Left-Wrap: Full-court M2M Press - Man-to-Man,,,ATO
-Alma Scots,H2,192.0,UW-Whitewater,Joss Bradley,Miss 2 Pts,,#1,Offense,2026-12-12,0,#1,[app] Knicks #1: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,176.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,153.0,UW-Whitewater,Brock Marino,Foul,,5 Out Motion,Offense,2026-12-12,1.04,Motion,[app] 5 Out Motion,,,Half court
-Alma Scots,H2,104.0,UW-Whitewater,Dalton Dudas,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
-Alma Scots,H2,76.0,UW-Whitewater,Darius Chestnut,Make 2 Pts,,Gold,Offense,2026-12-12,2,Gold,[app] Gold,,,Half court
-Alma Scots,H2,33.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Gold,Offense,2026-12-12,3,Gold,[app] Gold,,,Half court
+Alma Scots,H1,939.0,UW-Whitewater,Elijah Sykes,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Alma Scots,H1,895.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion (High Hedge),Ball Screen,,Half court
+Alma Scots,H1,858.0,UW-Whitewater,Collin Madson,0 Pts,,Twins Right-Twirl,Offense,2026-12-12,0,Twins Right-Twirl,[app] Twins Right-Twirl: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,850.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,#2,Offense,2026-12-12,0,#2,[app] Horns #2,,,Half court
+Alma Scots,H1,826.0,UW-Whitewater,Raine Rodich,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Alma Scots,H1,802.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Twins Left-keep,Offense,2026-12-12,0,Twins Left-keep,[app] Twins Left-keep: Full-court M2M Press - Man-to-Man,,,Half court
+Alma Scots,H1,789.0,UW-Whitewater,Luciano Guerrazzi,Foul,,Motion,Offense,2026-12-12,1,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,761.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,Flip it-GOLD,Offense,2026-12-12,0,Flip it-GOLD,[app] Flip it-GOLD: Full-court M2M Press - Man-to-Man,Down Screen,,Half court
+Alma Scots,H1,749.0,UW-Whitewater,Brock Marino,Foul,,Motion,Offense,2026-12-12,1,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
+Alma Scots,H1,712.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,STS,Offense,2026-12-12,0,STS,[app] Horns STS: Full-court M2M Press - Man-to-Man,,,Half court
+Alma Scots,H1,644.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Token Press - Man-to-Man,DHO,,Half court
+Alma Scots,H1,583.0,UW-Whitewater,Luciano Guerrazzi,Make 2 Pts,,Ram-Spain,Offense,2026-12-12,2,Ram-Spain,[app] Ram-Spain: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,562.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,motion-rhino,Offense,2026-12-12,0,motion-rhino,[app] 5 Out motion-rhino: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,547.0,UW-Whitewater,Adam Dugener,Turnover,,#1,Offense,2026-12-12,0,#1,[app] Horns #1: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,535.8,UW-Whitewater,Darius Chestnut,Non Shooting Foul,,#1,Offense,2026-12-12,,#1,[app] Horns #1: Full-court M2M Press - Man-to-Man,,,Half court
+Alma Scots,H1,507.0,UW-Whitewater,Dalton Dudas,Make 2 Pts,,SLOB Motion,Offense,2026-12-12,2,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Alma Scots,H1,488.0,UW-Whitewater,Zavier Castillo,Turnover,,Pistol,Offense,2026-12-12,0,Pistol,[app] 5 Out Pistol: Man-to-Man (Drop),Ball Screen,,Half court
+Alma Scots,H1,467.0,UW-Whitewater,Dalton Dudas,Miss 2 Pts,,#1,Offense,2026-12-12,0,#1,[app] Knicks #1: Man-to-Man,,,Half court
+Alma Scots,H1,446.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Zona,Offense,2026-12-12,0,Zona,[app] Zona: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,427.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Down Screen,,Half court
+Alma Scots,H1,416.0,UW-Whitewater,Donovan Collins,Make 3 Pts,,Motion,Offense,2026-12-12,3,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
+Alma Scots,H1,397.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zona,Offense,2026-12-12,2,Zona,[app] Zona: Man-to-Man,,,Half court
+Alma Scots,H1,380.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,Spain,Offense,2026-12-12,0,Spain,[app] Spain: Token Press - Man-to-Man,,,Half court
+Alma Scots,H1,358.0,UW-Whitewater,Rashad Rogers,Make 3 Pts,,Twirl,Offense,2026-12-12,3,Twirl,[app] 5 Out Twirl: Man-to-Man,,,Half court
+Alma Scots,H1,338.0,UW-Whitewater,Elijah Sykes,Miss 2 Pts,,Sts,Offense,2026-12-12,0,Sts,[app] Sts: Token Press - Man-to-Man,DHO,,Half court
+Alma Scots,H1,293.0,UW-Whitewater,Raine Rodich,Miss 2 Pts,,Pinch Motion,Offense,2026-12-12,0,Motion,[app] Pinch Motion: Full-court M2M Press - Man-to-Man,DHO,,Half court
+Alma Scots,H1,262.0,UW-Whitewater,Adam Dugener,Turnover,,Motion,Offense,2026-12-12,0,Motion,[app] ATO Motion: Man-to-Man,Ball Screen,,ATO
+Alma Scots,H1,244.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Flip it-GOLD,Offense,2026-12-12,2,Flip it-GOLD,[app] Flip it-GOLD: Man-to-Man,,,Half court
+Alma Scots,H1,224.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Alma Scots,H1,208.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,FLIP IT-GOLD,Offense,2026-12-12,0,FLIP IT-GOLD,[app] FLIP IT-GOLD: Man-to-Man,,,Half court
+Alma Scots,H1,147.0,UW-Whitewater,Adam Dugener,Make 3 Pts,,#1,Offense,2026-12-12,3,#1,[app] Knicks #1: Full-court M2M Press - Man-to-Man,,,Half court
+Alma Scots,H1,127.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Gold,Offense,2026-12-12,2,Gold,[app] Gold: Full-court M2M Press - Man-to-Man,,,Half court
+Alma Scots,H1,113.0,UW-Whitewater,Luciano Guerrazzi,Foul,,I LOVE THIS,Offense,2026-12-12,2,I LOVE THIS,[app] I LOVE THIS: Full-court M2M Press - Man-to-Man,Down Screen,,Half court
+Alma Scots,H1,90.0,UW-Whitewater,Brock Marino,Foul,,Hawkeye,Offense,2026-12-12,2,Hawkeye,[app] Hawkeye: Full-court M2M Press - Man-to-Man,,,Half court
+Alma Scots,H1,53.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion-bs,Offense,2026-12-12,2,Motion-bs,[app] 5 Out Motion-bs: Token Press - Man-to-Man,Ball Screen,,Half court
+Alma Scots,H1,14.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Alma Scots,H2,1194.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Twister,Offense,2026-12-12,0,Twister,[app] Opener (2) Twister,,,Opener (2)
+Alma Scots,H2,1138.0,UW-Whitewater,Logan St. Martin,Turnover,,#1,Offense,2026-12-12,0,#1,[app] Diamond #1: Man-to-Man (High Hedge),Ball Screen,,Half court
+Alma Scots,H2,1125.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion-Cobra,Offense,2026-12-12,2,Motion-Cobra,[app] 5 Out Motion-Cobra: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,1090.0,UW-Whitewater,Rashad Rogers,1 Pts,,Motion-bs,Offense,2026-12-12,3,Motion-bs,[app] 5 Out Motion-bs: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,1075.0,UW-Whitewater,Logan St. Martin,Miss 2 Pts,,#2,Offense,2026-12-12,0,#2,[app] Knicks #2,Ball Screen,,Half court
+Alma Scots,H2,1046.0,UW-Whitewater,Donovan Collins,Miss 3 Pts,,BLOB Motion,Offense,2026-12-12,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Alma Scots,H2,1028.0,UW-Whitewater,Luciano Guerrazzi,Make 2 Pts,,BLOB Motion,Offense,2026-12-12,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Alma Scots,H2,1003.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Motion-DHO,Offense,2026-12-12,1,Motion-DHO,[app] 5 Out Motion-DHO,,,Half court
+Alma Scots,H2,961.0,UW-Whitewater,Rashad Rogers,Make 2 Pts,,Snap,Offense,2026-12-12,2,Snap,[app] 5 Out Snap,,,Half court
+Alma Scots,H2,938.0,UW-Whitewater,Joss Bradley,Make 3 Pts,,Motion,Offense,2026-12-12,3,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,917.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Snap 30,Offense,2026-12-12,0,Snap 30,[app] 5 Out Snap 30,,,Half court
+Alma Scots,H2,890.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,#4,Offense,2026-12-12,0,#4,[app] Horns #4,,,Half court
+Alma Scots,H2,867.0,UW-Whitewater,Brock Marino,Foul,,Snap 20,Offense,2026-12-12,2,Snap 20,[app] 5 Out Snap 20: Token Press - Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,783.0,UW-Whitewater,Raine Rodich,Miss 2 Pts,,77,Offense,2026-12-12,0,77,[app] 77 77,Ball Screen,,Half court
+Alma Scots,H2,773.0,UW-Whitewater,Collin Madson,Turnover,,BS,Offense,2026-12-12,0,BS,[app] BS: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,749.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,Twins Left,Offense,2026-12-12,2,Twins Left,[app] Twins Left: Full-court M2M Press - Man-to-Man,,,Half court
+Alma Scots,H2,719.0,UW-Whitewater,Elijah Sykes,Make 2 Pts,,BLOB Motion,Offense,2026-12-12,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Alma Scots,H2,701.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Twins Left-Keep,Offense,2026-12-12,0,Twins Left-Keep,[app] Twins Left-Keep: Man-to-Man,,,Half court
+Alma Scots,H2,682.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,bs,Offense,2026-12-12,0,bs,[app] 5 Out bs,,,Half court
+Alma Scots,H2,674.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,SLOB Motion,Offense,2026-12-12,0,SLOB,[app] SLOB Motion: Man-to-Man,DHO,,SLOB
+Alma Scots,H2,649.0,UW-Whitewater,Preston Malpass,Make 2 Pts,,STS,Offense,2026-12-12,2,STS,[app] STS: Man-to-Man,,,Half court
+Alma Scots,H2,621.0,UW-Whitewater,Brock Marino,Miss 3 Pts,,Zona,Offense,2026-12-12,0,Zona,[app] Zona: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,605.0,UW-Whitewater,Elijah Sykes,Miss 3 Pts,,STS,Offense,2026-12-12,0,STS,[app] STS: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,572.0,UW-Whitewater,Dalton Dudas,Make 2 Pts,,Knicks Motion,Offense,2026-12-12,2,Motion,[app] Knicks Motion: Man-to-Man,,,Half court
+Alma Scots,H2,525.0,UW-Whitewater,Brock Marino,Foul,,Flip it-GOLD,Offense,2026-12-12,0,Flip it-GOLD,[app] Flip it-GOLD,,,Half court
+Alma Scots,H2,514.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,77,Offense,2026-12-12,0,77,[app] 77 77: Man-to-Man,Down Screen,,Half court
+Alma Scots,H2,483.0,UW-Whitewater,Adam Dugener,Miss 3 Pts,,Horns Motion,Offense,2026-12-12,0,Motion,[app] Horns Motion: Man-to-Man,DHO,,Half court
+Alma Scots,H2,468.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,WTF,Offense,2026-12-12,0,WTF,[app] WTF: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,446.0,UW-Whitewater,Donovan Collins,Miss 3 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,388.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Twins Left-Wrap,Offense,2026-12-12,0,Twins Left-Wrap,[app] Twins Left-Wrap: Full-court M2M Press - Man-to-Man,,,ATO
+Alma Scots,H2,346.0,UW-Whitewater,Joss Bradley,Miss 2 Pts,,#1,Offense,2026-12-12,0,#1,[app] Knicks #1: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,327.0,UW-Whitewater,Luciano Guerrazzi,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,305.0,UW-Whitewater,Brock Marino,Foul,,5 Out Motion,Offense,2026-12-12,2,Motion,[app] 5 Out Motion,,,Half court
+Alma Scots,H2,285.0,UW-Whitewater,Dalton Dudas,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
+Alma Scots,H2,261.0,UW-Whitewater,Darius Chestnut,Make 2 Pts,,Gold,Offense,2026-12-12,2,Gold,[app] Gold,,,Half court
+Alma Scots,H2,192.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Gold,Offense,2026-12-12,3,Gold,[app] Gold,,,Half court
 Alma Scots,H2,82.0,UW-Whitewater,Zavier Castillo,Miss 2 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion,Ball Screen,,Half court
 Alma Scots,H2,33.0,UW-Whitewater,Zay Howard,Miss 3 Pts,,Motion,Offense,2026-12-12,0,Motion,[app] Motion,Ball Screen,,Half court
 Hope Flying Dutchmen,H1,1182.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Twister,Offense,2026-11-24,0,Twister,[app] 5 Out Twister: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,1107.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,5 Out Motion,Offense,2026-11-24,0,Motion,[app] 5 Out Motion: Man-to-Man (Switch),DHO,,Half court
-Hope Flying Dutchmen,H1,1083.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] Motion,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,1097.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] Motion,Ball Screen,,Half court
 Hope Flying Dutchmen,H1,1066.0,UW-Whitewater,Isaiah Robinson,Foul,,Motion-Go,Offense,2026-11-24,1,Motion-Go,[app] 5 Out Motion-Go: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H1,1021.0,UW-Whitewater,Kyle Blauch,Turnover,,Horns Motion,Offense,2026-11-24,0,Motion,[app] Horns Motion: Man-to-Man (High Hedge),,,Half court
-Hope Flying Dutchmen,H1,1005.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,Cheetah,Offense,2026-11-24,0,Cheetah,[app] 5 Out Cheetah: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,957.0,UW-Whitewater,Orion Yant,Make 2 Pts,,Diamond Motion,Offense,2026-11-24,2,Motion,[app] Diamond Motion: Man-to-Man (High Hedge),,,Half court
-Hope Flying Dutchmen,H1,955.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,Motion-Ds,Offense,2026-11-24,0,Motion-Ds,[app] 5 Out Motion-Ds: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H1,942.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,BLOB Motion,Offense,2026-11-24,2,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Hope Flying Dutchmen,H1,923.0,UW-Whitewater,Orion Yant,Miss 2 Pts,,Clear,Offense,2026-11-24,0,Clear,[app] Horns Clear: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,886.0,UW-Whitewater,Orion Yant,Turnover,,Knicks,Offense,2026-11-24,0,Knicks,[app] Knicks Knicks: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H1,848.0,UW-Whitewater,Orion Yant,Miss 2 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,H1,810.0,UW-Whitewater,Carter Goodyke,Make 2 Pts,,BLOB Motion,Offense,2026-11-24,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Hope Flying Dutchmen,H1,795.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man (High Hedge),,,Half court
-Hope Flying Dutchmen,H1,770.0,UW-Whitewater,Sean Wesolek,Make 3 Pts,,#1,Offense,2026-11-24,3,#1,[app] Horns #1: Man-to-Man (Flat hedge),Ball Screen,,Half court
-Hope Flying Dutchmen,H1,764.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Snap,Offense,2026-11-24,0,Snap,[app] 5 Out Snap: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H1,726.0,UW-Whitewater,Jared Ryg,Miss 3 Pts,,#2,Offense,2026-11-24,0,#2,[app] Horns #2: Man-to-Man (Flat Hedge),,,Half court
-Hope Flying Dutchmen,H1,654.0,UW-Whitewater,Brady Miller,Make 3 Pts,,5 Out Motion,Offense,2026-11-24,3,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,632.0,UW-Whitewater,Brock Marino,Turnover,,Hawkeye,Offense,2026-11-24,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,620.0,UW-Whitewater,Brendan Cargill,Miss 3 Pts,,STS,Offense,2026-11-24,0,STS,[app] Box STS: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,599.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,Gold,Offense,2026-11-24,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,584.0,UW-Whitewater,Isaiah Robinson,Turnover,,Motion-DS,Offense,2026-11-24,0,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man (Switch),Ball Screen,,Half court
-Hope Flying Dutchmen,H1,568.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion-ds-rhino,Offense,2026-11-24,2,Motion-ds-rhino,[app] 5 Out Motion-ds-rhino: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,1042.0,UW-Whitewater,Kyle Blauch,Turnover,,Horns Motion,Offense,2026-11-24,0,Motion,[app] Horns Motion: Man-to-Man (High Hedge),,,Half court
+Hope Flying Dutchmen,H1,1021.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,Cheetah,Offense,2026-11-24,0,Cheetah,[app] 5 Out Cheetah: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,979.0,UW-Whitewater,Orion Yant,Make 2 Pts,,Diamond Motion,Offense,2026-11-24,2,Motion,[app] Diamond Motion: Man-to-Man (High Hedge),,,Half court
+Hope Flying Dutchmen,H1,957.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,Motion-Ds,Offense,2026-11-24,0,Motion-Ds,[app] 5 Out Motion-Ds: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,955.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,BLOB Motion,Offense,2026-11-24,2,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Hope Flying Dutchmen,H1,942.0,UW-Whitewater,Orion Yant,Miss 2 Pts,,Clear,Offense,2026-11-24,0,Clear,[app] Horns Clear: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,900.0,UW-Whitewater,Orion Yant,Turnover,,Knicks,Offense,2026-11-24,0,Knicks,[app] Knicks Knicks: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,865.0,UW-Whitewater,Orion Yant,Miss 2 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H1,848.0,UW-Whitewater,Carter Goodyke,Make 2 Pts,,BLOB Motion,Offense,2026-11-24,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Hope Flying Dutchmen,H1,810.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man (High Hedge),,,Half court
+Hope Flying Dutchmen,H1,795.0,UW-Whitewater,Sean Wesolek,Make 3 Pts,,#1,Offense,2026-11-24,3,#1,[app] Horns #1: Man-to-Man (Flat hedge),Ball Screen,,Half court
+Hope Flying Dutchmen,H1,770.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Snap,Offense,2026-11-24,0,Snap,[app] 5 Out Snap: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,743.0,UW-Whitewater,Jared Ryg,Miss 3 Pts,,#2,Offense,2026-11-24,0,#2,[app] Horns #2: Man-to-Man (Flat Hedge),,,Half court
+Hope Flying Dutchmen,H1,697.0,UW-Whitewater,Brady Miller,Make 3 Pts,,5 Out Motion,Offense,2026-11-24,3,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,673.0,UW-Whitewater,Brock Marino,Turnover,,Hawkeye,Offense,2026-11-24,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,654.0,UW-Whitewater,Brendan Cargill,Miss 3 Pts,,STS,Offense,2026-11-24,0,STS,[app] Box STS: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,632.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,Gold,Offense,2026-11-24,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,599.0,UW-Whitewater,Isaiah Robinson,Turnover,,Motion-DS,Offense,2026-11-24,0,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man (Switch),Ball Screen,,Half court
+Hope Flying Dutchmen,H1,584.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion-ds-rhino,Offense,2026-11-24,2,Motion-ds-rhino,[app] 5 Out Motion-ds-rhino: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,535.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,BLOB Motion,Offense,2026-11-24,3,BLOB,[app] BLOB Motion,Ball Screen,,BLOB
-Hope Flying Dutchmen,H1,466.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,BLOB Diamond,Offense,2026-11-24,0,BLOB,[app] BLOB Diamond Diamond: Man-to-Man,,,BLOB
-Hope Flying Dutchmen,H1,404.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,Pistol,Offense,2026-11-24,0,Pistol,[app] 5 Out Pistol: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,386.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,#4,Offense,2026-11-24,0,#4,[app] Horns #4: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H1,360.0,UW-Whitewater,Orion Yant,Make 2 Pts,,Back Door,Offense,2026-11-24,2,Back Door,[app] Horns Back Door: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H1,348.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,5 Out Motion,Offense,2026-11-24,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H1,322.0,UW-Whitewater,Avery Sanchez,Non Shooting Foul,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man (High Hedge),,,Half court
-Hope Flying Dutchmen,H1,277.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,5 Out Motion,Offense,2026-11-24,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,262.0,UW-Whitewater,Sean Wesolek,Turnover,,77,Offense,2026-11-24,0,77,[app] 77 77: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,261.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,Gold-Flip It,Offense,2026-11-24,0,Gold-Flip It,[app] 5 Out Gold-Flip It: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,191.0,UW-Whitewater,Orion Yant,Miss 2 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,491.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,BLOB Diamond,Offense,2026-11-24,0,BLOB,[app] BLOB Diamond Diamond: Man-to-Man,,,BLOB
+Hope Flying Dutchmen,H1,436.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,Pistol,Offense,2026-11-24,0,Pistol,[app] 5 Out Pistol: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,409.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,#4,Offense,2026-11-24,0,#4,[app] Horns #4: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,386.0,UW-Whitewater,Orion Yant,Make 2 Pts,,Back Door,Offense,2026-11-24,2,Back Door,[app] Horns Back Door: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,369.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,5 Out Motion,Offense,2026-11-24,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,360.0,UW-Whitewater,Avery Sanchez,Non Shooting Foul,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man (High Hedge),,,Half court
+Hope Flying Dutchmen,H1,322.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,5 Out Motion,Offense,2026-11-24,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,310.0,UW-Whitewater,Sean Wesolek,Turnover,,77,Offense,2026-11-24,0,77,[app] 77 77: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,277.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,Gold-Flip It,Offense,2026-11-24,0,Gold-Flip It,[app] 5 Out Gold-Flip It: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,213.0,UW-Whitewater,Orion Yant,Miss 2 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H1,191.0,UW-Whitewater,Kelton Mcewen,Foul,,Motion,Offense,2026-11-24,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,H1,163.0,UW-Whitewater,Orion Yant,Foul,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
-Hope Flying Dutchmen,,,UW-Whitewater,Kelton Mcewen,Turnover,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,114.0,UW-Whitewater,Tyshawn Teague-Johnson,No Violation,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,102.0,UW-Whitewater,Brock Marino,1 Pts,,SLOB Motion,Offense,2026-11-24,3,SLOB,[app] SLOB Motion,Ball Screen,,SLOB
-Hope Flying Dutchmen,H1,73.0,UW-Whitewater,Tucker Walther,Miss 3 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,39.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Motion-DS,Offense,2026-11-24,3,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H1,1.0,UW-Whitewater,Brady Miller,Turnover,,#3,Offense,2026-11-24,0,#3,[app] Horns #3: Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,,,UW-Whitewater,Collin Madson,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,Down Screen,,Half court
-Hope Flying Dutchmen,H2,1143.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,1084.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Twins Left Keep,Offense,2026-11-24,0,Twins Left Keep,[app] 5 Out Twins Left Keep: Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,H2,1039.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,1023.0,UW-Whitewater,Rashad Rogers,Non Shooting Foul,,Motion,Offense,2026-11-24,2,Motion,[app] Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,1023.0,UW-Whitewater,Kyle Blauch,Make 2 Pts,,Post Iso,Offense,2026-11-24,2,Post Iso,[app] 41 Post Iso: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,1013.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,pistol,Offense,2026-11-24,2,pistol,[app] 5 Out pistol: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,986.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,Motion,Offense,2026-11-24,2,Motion,[app] Motion: Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,H2,963.0,UW-Whitewater,Collin Madson,Foul,,Wing,Offense,2026-11-24,2,Wing,[app] 5 Out Wing: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,901.0,UW-Whitewater,Sean Wesolek,Turnover,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,891.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Hawkeye,Offense,2026-11-24,2,Hawkeye,[app] Hawkeye: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,866.0,UW-Whitewater,Tucker Walther,Make 3 Pts,,#3,Offense,2026-11-24,3,#3,[app] Horns #3: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,839.0,UW-Whitewater,Darius Chestnut,Make 2 Pts,,Motion-Cobra,Offense,2026-11-24,2,Motion-Cobra,[app] 5 Out Motion-Cobra: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,828.0,UW-Whitewater,Tucker Walther,Make 2 Pts,,Post Iso,Offense,2026-11-24,2,Post Iso,[app] 41 Post Iso: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,812.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Pistol,Offense,2026-11-24,0,Pistol,[app] 5 Out Pistol: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,791.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Motion-DS,Offense,2026-11-24,2,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H1,148.4,UW-Whitewater,Kelton Mcewen,Turnover,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,151.0,UW-Whitewater,Tyshawn Teague-Johnson,No Violation,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,114.0,UW-Whitewater,Brock Marino,1 Pts,,SLOB Motion,Offense,2026-11-24,3,SLOB,[app] SLOB Motion,Ball Screen,,SLOB
+Hope Flying Dutchmen,H1,102.0,UW-Whitewater,Tucker Walther,Miss 3 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,73.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Motion-DS,Offense,2026-11-24,3,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H1,44.0,UW-Whitewater,Brady Miller,Turnover,,#3,Offense,2026-11-24,0,#3,[app] Horns #3: Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H1,44.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,Down Screen,,Half court
+Hope Flying Dutchmen,H1,1.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-ds,Offense,2026-11-24,0,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,1160.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Twins Left Keep,Offense,2026-11-24,0,Twins Left Keep,[app] 5 Out Twins Left Keep: Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H2,1116.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,1096.0,UW-Whitewater,Rashad Rogers,Non Shooting Foul,,Motion,Offense,2026-11-24,0,Motion,[app] Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,1070.0,UW-Whitewater,Kyle Blauch,Make 2 Pts,,Post Iso,Offense,2026-11-24,2,Post Iso,[app] 41 Post Iso: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,1050.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,pistol,Offense,2026-11-24,0,pistol,[app] 5 Out pistol: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,1039.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,Motion,Offense,2026-11-24,2,Motion,[app] Motion: Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H2,1023.0,UW-Whitewater,Collin Madson,Foul,,Wing,Offense,2026-11-24,2,Wing,[app] 5 Out Wing: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,1013.0,UW-Whitewater,Sean Wesolek,Turnover,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,986.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Hawkeye,Offense,2026-11-24,2,Hawkeye,[app] Hawkeye: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,963.0,UW-Whitewater,Tucker Walther,Make 3 Pts,,#3,Offense,2026-11-24,3,#3,[app] Horns #3: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,943.0,UW-Whitewater,Darius Chestnut,Make 2 Pts,,Motion-Cobra,Offense,2026-11-24,2,Motion-Cobra,[app] 5 Out Motion-Cobra: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,927.0,UW-Whitewater,Tucker Walther,Make 2 Pts,,Post Iso,Offense,2026-11-24,2,Post Iso,[app] 41 Post Iso: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,901.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Pistol,Offense,2026-11-24,0,Pistol,[app] 5 Out Pistol: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,866.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Motion-DS,Offense,2026-11-24,2,Motion-DS,[app] 5 Out Motion-DS: Man-to-Man,Ball Screen,,Half court
 Hope Flying Dutchmen,H2,839.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,41 Motion,Offense,2026-11-24,2,Motion,[app] 41 Motion: Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,H2,772.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,ISO,Offense,2026-11-24,0,ISO,[app] ISO ISO,Isolation,,Half court
-Hope Flying Dutchmen,H2,768.0,UW-Whitewater,Brady Miller,Turnover,,Set,Offense,2026-11-24,0,Set,[app] I form Set: Man-to-Man,Down Screen,,Half court
-Hope Flying Dutchmen,H2,751.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Hawk,Offense,2026-11-24,0,Hawk,[app] 5 Out Hawk: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,678.0,UW-Whitewater,Carter Goodyke,Make 2 Pts,,41 Motion,Offense,2026-11-24,2,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,665.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Motion-DS-Rhino,Offense,2026-11-24,3,Motion-DS-Rhino,[app] 5 Out Motion-DS-Rhino: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,659.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Stagger,Offense,2026-11-24,3,Stagger,[app] 41 Stagger: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,640.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,Cheetah,Offense,2026-11-24,0,Cheetah,[app] 5 Out Cheetah: Man-to-Man,Down Screen,,Half court
-Hope Flying Dutchmen,H2,570.0,UW-Whitewater,Orion Yant,Turnover,,Stagger,Offense,2026-11-24,0,Stagger,[app] 41 Stagger: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,570.0,UW-Whitewater,Jr Lukenbill,Make 2 Pts,,Gold-Flip it,Offense,2026-11-24,2,Gold-Flip it,[app] 5 Out Gold-Flip it: Token Press - Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,569.0,UW-Whitewater,Carter Bishop,Miss 3 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,,,UW-Whitewater,Brady Miller,Foul,,41 Motion,Offense,2026-11-24,1.33,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,499.0,UW-Whitewater,Darius Chestnut,Turnover,,Motion,Offense,2026-11-24,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,460.0,UW-Whitewater,Isaiah Robinson,No Violation,,Gold,Offense,2026-11-24,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,415.0,UW-Whitewater,Brady Miller,Miss 3 Pts,,BLOB Motion,Offense,2026-11-24,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Hope Flying Dutchmen,H2,409.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
-Hope Flying Dutchmen,H2,377.0,UW-Whitewater,Brady Miller,Make 2 Pts,,Re screen Set,Offense,2026-11-24,2,Re screen Set,[app] Pinch Re screen Set: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,377.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,5 Out Motion,Offense,2026-11-24,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,332.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,Pitch Series,Offense,2026-11-24,0,Pitch Series,[app] 5 Out Pitch Series: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,270.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,BACK DOOR,Offense,2026-11-24,2,BACK DOOR,[app] 41 BACK DOOR: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,241.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Motion-ds-cobra,Offense,2026-11-24,0,Motion-ds-cobra,[app] 5 Out Motion-ds-cobra: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,206.0,UW-Whitewater,Sean Wesolek,Miss 2 Pts,,post Iso,Offense,2026-11-24,0,post Iso,[app] 41 post Iso: Man-to-Man,,,Half court
-Hope Flying Dutchmen,,,UW-Whitewater,Collin Madson,Turnover,,Motion-Zoom,Offense,2026-11-24,0,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,H2,150.0,UW-Whitewater,Avery Sanchez,Make 3 Pts,,41 Motion,Offense,2026-11-24,3,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,146.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Motion-ds-rhino,Offense,2026-11-24,0,Motion-ds-rhino,[app] 5 Out Motion-ds-rhino: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,118.0,UW-Whitewater,Avery Sanchez,Miss 3 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,64.0,UW-Whitewater,Carter Bishop,Miss 2 Pts,,rescreen,Offense,2026-11-24,0,rescreen,[app] I form rescreen: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,H2,40.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Gold,Offense,2026-11-24,2,Gold,[app] 5 Out Gold: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,,,UW-Whitewater,Carter Bishop,No Violation,,41 Motion,Offense,2026-11-24,,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,828.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,ISO,Offense,2026-11-24,0,ISO,[app] ISO ISO,Isolation,,Half court
+Hope Flying Dutchmen,H2,812.0,UW-Whitewater,Brady Miller,Turnover,,Set,Offense,2026-11-24,0,Set,[app] I form Set: Man-to-Man,Down Screen,,Half court
+Hope Flying Dutchmen,H2,792.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Hawk,Offense,2026-11-24,0,Hawk,[app] 5 Out Hawk: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,751.0,UW-Whitewater,Carter Goodyke,Make 2 Pts,,41 Motion,Offense,2026-11-24,2,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,734.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Motion-DS-Rhino,Offense,2026-11-24,3,Motion-DS-Rhino,[app] 5 Out Motion-DS-Rhino: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,721.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Stagger,Offense,2026-11-24,3,Stagger,[app] 41 Stagger: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,705.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,Cheetah,Offense,2026-11-24,0,Cheetah,[app] 5 Out Cheetah: Man-to-Man,Down Screen,,Half court
+Hope Flying Dutchmen,H2,640.0,UW-Whitewater,Orion Yant,Turnover,,Stagger,Offense,2026-11-24,0,Stagger,[app] 41 Stagger: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,616.0,UW-Whitewater,Jr Lukenbill,Make 2 Pts,,Gold-Flip it,Offense,2026-11-24,2,Gold-Flip it,[app] 5 Out Gold-Flip it: Token Press - Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,595.0,UW-Whitewater,Carter Bishop,Miss 3 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,570.0,UW-Whitewater,Brady Miller,Foul,,41 Motion,Offense,2026-11-24,1,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,561.0,UW-Whitewater,Darius Chestnut,Turnover,,Motion,Offense,2026-11-24,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,537.2,UW-Whitewater,Isaiah Robinson,No Violation,,Gold,Offense,2026-11-24,,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,499.0,UW-Whitewater,Brady Miller,Miss 3 Pts,,BLOB Motion,Offense,2026-11-24,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Hope Flying Dutchmen,H2,466.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] Offensive rebound Motion,Ball Screen,,Offensive rebound
+Hope Flying Dutchmen,H2,440.0,UW-Whitewater,Brady Miller,Make 2 Pts,,Re screen Set,Offense,2026-11-24,2,Re screen Set,[app] Pinch Re screen Set: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,419.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,5 Out Motion,Offense,2026-11-24,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,386.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,Pitch Series,Offense,2026-11-24,0,Pitch Series,[app] 5 Out Pitch Series: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,366.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,BACK DOOR,Offense,2026-11-24,2,BACK DOOR,[app] 41 BACK DOOR: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,350.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Motion-ds-cobra,Offense,2026-11-24,1,Motion-ds-cobra,[app] 5 Out Motion-ds-cobra: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,332.0,UW-Whitewater,Sean Wesolek,Miss 2 Pts,,post Iso,Offense,2026-11-24,0,post Iso,[app] 41 post Iso: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,314.2,UW-Whitewater,Collin Madson,Turnover,,Motion-Zoom,Offense,2026-11-24,0,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H2,291.0,UW-Whitewater,Avery Sanchez,Make 3 Pts,,41 Motion,Offense,2026-11-24,3,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,270.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Motion-ds-rhino,Offense,2026-11-24,0,Motion-ds-rhino,[app] 5 Out Motion-ds-rhino: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,241.0,UW-Whitewater,Avery Sanchez,Miss 3 Pts,,#1,Offense,2026-11-24,0,#1,[app] Horns #1: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,206.0,UW-Whitewater,Carter Bishop,Miss 2 Pts,,rescreen,Offense,2026-11-24,0,rescreen,[app] I form rescreen: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,177.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Gold,Offense,2026-11-24,2,Gold,[app] 5 Out Gold: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,H2,168.0,UW-Whitewater,Carter Bishop,No Violation,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
 Hope Flying Dutchmen,H2,150.0,UW-Whitewater,Brady Miller,Miss 3 Pts,,SLOB Motion,Offense,2026-11-24,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
 Hope Flying Dutchmen,H2,118.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Twins Left-Pitch,Offense,2026-11-24,0,Twins Left-Pitch,[app] 5 Out Twins Left-Pitch: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,99.0,UW-Whitewater,Orion Yant,Non Shooting Foul,,Pinch Motion,Offense,2026-11-24,0,Motion,[app] Pinch Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,H2,0.0,UW-Whitewater,Brady Miller,Turnover,,BLOB Motion,Offense,2026-11-24,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Hope Flying Dutchmen,H2,116.0,UW-Whitewater,Orion Yant,Non Shooting Foul,,Pinch Motion,Offense,2026-11-24,0,Motion,[app] Pinch Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,82.0,UW-Whitewater,Brady Miller,Turnover,,BLOB Motion,Offense,2026-11-24,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Hope Flying Dutchmen,H2,64.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zona,Offense,2026-11-24,2,Zona,[app] Horns Zona: Man-to-Man,,,Half court
+Hope Flying Dutchmen,H2,40.0,UW-Whitewater,Brendan Cargill,Turnover,,Bs Cont,Offense,2026-11-24,0,Bs Cont,[app] Horns Bs Cont: Token Press - Man-to-Man,DHO,,Half court
+Hope Flying Dutchmen,H2,16.4,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Zona,Offense,2026-11-24,0,Zona,[app] ATO Zona: Man-to-Man,DHO,,ATO
+Hope Flying Dutchmen,H2,3.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,BLOB Motion,Offense,2026-11-24,0,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
 Hope Flying Dutchmen,OT,272.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zona,Offense,2026-11-24,2,Zona,[app] Horns Zona: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,237.0,UW-Whitewater,Brendan Cargill,Turnover,,Bs Cont,Offense,2026-11-24,0,Bs Cont,[app] Horns Bs Cont: Token Press - Man-to-Man,DHO,,Half court
-Hope Flying Dutchmen,OT,219.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Zona,Offense,2026-11-24,0,Zona,[app] ATO Zona: Man-to-Man,DHO,,ATO
-Hope Flying Dutchmen,OT,219.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,BLOB Motion,Offense,2026-11-24,1,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Hope Flying Dutchmen,OT,132.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Zona,Offense,2026-11-24,2,Zona,[app] Horns Zona: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,132.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,Stagger,Offense,2026-11-24,0,Stagger,[app] 41 Stagger: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,132.0,UW-Whitewater,Collin Madson,Foul,,Motion-Twist,Offense,2026-11-24,1,Motion-Twist,[app] 5 Out Motion-Twist: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,71.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,41 Motion,Offense,2026-11-24,2,Motion,[app] 41 Motion: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,OT,50.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Wing,Offense,2026-11-24,0,Wing,[app] 5 Out Wing: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,OT,48.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,48.0,UW-Whitewater,Isaiah Robinson,Foul,,Hawk,Offense,2026-11-24,3,Hawk,[app] 5 Out Hawk: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,13.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Stagger,Offense,2026-11-24,3,Stagger,[app] 41 Stagger: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,13.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,pistol,Offense,2026-11-24,0,pistol,[app] 5 Out pistol: Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,OT,13.0,UW-Whitewater,Brady Miller,Turnover,,Set,Offense,2026-11-24,0,Set,[app] 41 Set: Man-to-Man,,,Half court
-Hope Flying Dutchmen,OT,2.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Hawkeye,Offense,2026-11-24,0,Hawkeye,[app] 5 Out Hawkeye: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,237.0,UW-Whitewater,Brady Miller,Miss 2 Pts,,Stagger,Offense,2026-11-24,0,Stagger,[app] 41 Stagger: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,219.0,UW-Whitewater,Collin Madson,Foul,,Motion-Twist,Offense,2026-11-24,1,Motion-Twist,[app] 5 Out Motion-Twist: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,203.0,UW-Whitewater,Brendan Cargill,Make 2 Pts,,41 Motion,Offense,2026-11-24,2,Motion,[app] 41 Motion: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,OT,185.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Wing,Offense,2026-11-24,0,Wing,[app] 5 Out Wing: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,OT,161.0,UW-Whitewater,Avery Sanchez,Miss 2 Pts,,41 Motion,Offense,2026-11-24,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,132.0,UW-Whitewater,Isaiah Robinson,Foul,,Hawk,Offense,2026-11-24,1,Hawk,[app] 5 Out Hawk: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,108.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Stagger,Offense,2026-11-24,3,Stagger,[app] 41 Stagger: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,91.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,pistol,Offense,2026-11-24,0,pistol,[app] 5 Out pistol: Man-to-Man,Ball Screen,,Half court
+Hope Flying Dutchmen,OT,71.0,UW-Whitewater,Brady Miller,Turnover,,Set,Offense,2026-11-24,0,Set,[app] 41 Set: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,50.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Hawkeye,Offense,2026-11-24,0,Hawkeye,[app] 5 Out Hawkeye: Man-to-Man,,,Half court
 Hope Flying Dutchmen,OT,30.0,UW-Whitewater,Brendan Cargill,Make 3 Pts,,Motion,Offense,2026-11-24,3,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
-Hope Flying Dutchmen,,,UW-Whitewater,Isaiah Robinson,Kicked Ball,,Motion-ds-cobra,Offense,2026-11-24,0,Motion-ds-cobra,[app] 5 Out Motion-ds-cobra: Man-to-Man,,,Half court
+Hope Flying Dutchmen,OT,22.6,UW-Whitewater,Isaiah Robinson,Kicked Ball,,Motion-ds-cobra,Offense,2026-11-24,0,Motion-ds-cobra,[app] 5 Out Motion-ds-cobra: Man-to-Man,,,Half court
 Hope Flying Dutchmen,OT,2.0,UW-Whitewater,Brendan Cargill,Miss 3 Pts,,Motion,Offense,2026-11-24,0,Motion,[app] EOG Motion: Man-to-Man,DHO,,EOG
-Olivet Comets,H1,1114.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Flare,,Half court
-Olivet Comets,H1,1034.0,UW-Whitewater,Sean Shenker,Make 2 Pts,,Motion,Offense,2026-12-05,2,Motion,[app] Motion: Man-to-Man (Flat Hedge),Ball Screen,,Half court
+Olivet Comets,H1,1138.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Flare,,Half court
+Olivet Comets,H1,1056.0,UW-Whitewater,Sean Shenker,Make 2 Pts,,Motion,Offense,2026-12-05,2,Motion,[app] Motion: Man-to-Man (Flat Hedge),Ball Screen,,Half court
 Olivet Comets,H1,931.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,Flare,,Half court
-Olivet Comets,H1,889.0,UW-Whitewater,Sam Howard,No Violation,,Stack,Offense,2026-12-05,0,Stack,[app] Stack,,,Half court
-Olivet Comets,H1,863.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,Motion,Offense,2026-12-05,2,Motion,[app] Motion,Down Screen,,Half court
-Olivet Comets,H1,794.0,UW-Whitewater,Alex Genuise,Miss 3 Pts,,Chin Motion,Offense,2026-12-05,0,Motion,[app] Chin Motion: Man-to-Man,Ball Screen,,Half court
-Olivet Comets,H1,680.0,UW-Whitewater,Lee Hardy,Miss 2 Pts,,Chin Motion,Offense,2026-12-05,0,Motion,[app] Chin Motion: Man-to-Man,,,Half court
-Olivet Comets,H1,654.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,Chin Motion,Offense,2026-12-05,0,Motion,[app] Chin Motion: Man-to-Man,,,Half court
-Olivet Comets,H1,608.0,UW-Whitewater,Lee Hardy,Miss 2 Pts,,Peak,Offense,2026-12-05,0,Peak,[app] Chin Peak: Man-to-Man,,,Half court
-Olivet Comets,H1,552.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,Horns Motion,Offense,2026-12-05,0,Motion,[app] Horns Motion: Man-to-Man,,,Half court
-Olivet Comets,H1,514.0,UW-Whitewater,Porter Kretschman,Miss 2 Pts,,DHO,Offense,2026-12-05,0,DHO,[app] 41 DHO: Man-to-Man,,,Half court
-Olivet Comets,H1,466.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,41 Motion,Offense,2026-12-05,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Olivet Comets,H1,390.0,UW-Whitewater,Nathan Richardson,Miss 3 Pts,,Pin,Offense,2026-12-05,0,Pin,[app] 32 Pin: Man-to-Man,Down Screen,,Half court
-Olivet Comets,H1,344.0,UW-Whitewater,Mike Okello,Foul,,41 Motion,Offense,2026-12-05,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
-Olivet Comets,H1,185.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,,,Half court
-Olivet Comets,H1,163.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion,Offense,2026-12-05,2,Motion,[app] Motion: 2-3 Zone,Ball Screen,,Half court
-Olivet Comets,H1,152.0,UW-Whitewater,Nathan Richardson,Make 2 Pts,,Pin,Offense,2026-12-05,2,Pin,[app] 32 Pin: Man-to-Man,,,Half court
-Olivet Comets,H1,85.0,UW-Whitewater,Collin Madson,Foul,,BLOB Motion,Offense,2026-12-05,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Olivet Comets,H1,12.0,UW-Whitewater,Conner Schipper,Foul,,SLOB Motion,Offense,2026-12-05,1.6,SLOB,[app] SLOB Motion: Man-to-Man,Down Screen,,SLOB
-Olivet Comets,H2,1188.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Horns Motion,Offense,2026-12-05,0,Motion,[app] Horns Motion: Man-to-Man,Ball Screen,,Half court
-Olivet Comets,H2,1147.0,UW-Whitewater,Sean Shenker,Make 2 Pts,,"""Fist""",Offense,2026-12-05,2,"""Fist""","[app] ""Fist"": Man-to-Man",Ball Screen,,Half court
-Olivet Comets,H2,1045.0,UW-Whitewater,Conner Schipper,Foul,,Stack,Offense,2026-12-05,2,Stack,[app] Stack: Man-to-Man,,,Half court
-Olivet Comets,H2,970.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Pin,Offense,2026-12-05,0,Pin,[app] 32 Pin: Man-to-Man,Ball Screen,,Half court
-Olivet Comets,H2,929.0,UW-Whitewater,Conner Schipper,Make 2 Pts,,Stack,Offense,2026-12-05,2,Stack,[app] Stack: Man-to-Man,,,Half court
-Olivet Comets,H2,899.0,UW-Whitewater,Sean Shenker,Make 3 Pts,,Stack,Offense,2026-12-05,3,Stack,[app] Stack: Man-to-Man,,,Half court
-Olivet Comets,H2,883.0,UW-Whitewater,Conner Schipper,Make 3 Pts,,Stack,Offense,2026-12-05,3,Stack,[app] Stack: Man-to-Man,,,Half court
-Olivet Comets,H2,720.0,UW-Whitewater,Sean Shenker,Miss 2 Pts,,SLOB Motion,Offense,2026-12-05,0,SLOB,[app] SLOB Motion: Man-to-Man,DHO,,SLOB
-Olivet Comets,H2,696.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Chin,Offense,2026-12-05,0,Chin,[app] Chin Chin: Man-to-Man,,,Half court
-Olivet Comets,H2,669.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,DHO,,Half court
-Olivet Comets,H2,629.0,UW-Whitewater,Mike Okello,Miss 2 Pts,,Stagger,Offense,2026-12-05,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
-Olivet Comets,H2,598.0,UW-Whitewater,Porter Kretschman,Non Shooting Foul,,Fist,Offense,2026-12-05,0,Fist,[app] Fist: Man-to-Man,,,Half court
-Olivet Comets,H2,530.0,UW-Whitewater,Nathan Richardson,Turnover,,Chin,Offense,2026-12-05,0,Chin,[app] Chin Chin: Man-to-Man,,,Half court
+Olivet Comets,H1,905.3,UW-Whitewater,Sam Howard,No Violation,,Stack,Offense,2026-12-05,,Stack,[app] Stack,,,Half court
+Olivet Comets,H1,889.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion,Down Screen,,Half court
+Olivet Comets,H1,809.0,UW-Whitewater,Alex Genuise,Miss 3 Pts,,Chin Motion,Offense,2026-12-05,0,Motion,[app] Chin Motion: Man-to-Man,Ball Screen,,Half court
+Olivet Comets,H1,719.0,UW-Whitewater,Lee Hardy,Miss 2 Pts,,Chin Motion,Offense,2026-12-05,0,Motion,[app] Chin Motion: Man-to-Man,,,Half court
+Olivet Comets,H1,680.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,Chin Motion,Offense,2026-12-05,0,Motion,[app] Chin Motion: Man-to-Man,,,Half court
+Olivet Comets,H1,629.0,UW-Whitewater,Lee Hardy,Miss 2 Pts,,Peak,Offense,2026-12-05,0,Peak,[app] Chin Peak: Man-to-Man,,,Half court
+Olivet Comets,H1,587.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,Horns Motion,Offense,2026-12-05,0,Motion,[app] Horns Motion: Man-to-Man,,,Half court
+Olivet Comets,H1,536.0,UW-Whitewater,Porter Kretschman,Miss 2 Pts,,DHO,Offense,2026-12-05,0,DHO,[app] 41 DHO: Man-to-Man,,,Half court
+Olivet Comets,H1,497.0,UW-Whitewater,Sam Howard,Miss 2 Pts,,41 Motion,Offense,2026-12-05,0,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Olivet Comets,H1,436.0,UW-Whitewater,Nathan Richardson,Miss 3 Pts,,Pin,Offense,2026-12-05,0,Pin,[app] 32 Pin: Man-to-Man,Down Screen,,Half court
+Olivet Comets,H1,390.0,UW-Whitewater,Mike Okello,Foul,,41 Motion,Offense,2026-12-05,2,Motion,[app] 41 Motion: Man-to-Man,,,Half court
+Olivet Comets,H1,260.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,,,Half court
+Olivet Comets,H1,235.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Motion,Offense,2026-12-05,2,Motion,[app] Motion: 2-3 Zone,Ball Screen,,Half court
+Olivet Comets,H1,215.0,UW-Whitewater,Nathan Richardson,Make 2 Pts,,Pin,Offense,2026-12-05,2,Pin,[app] 32 Pin: Man-to-Man,,,Half court
+Olivet Comets,H1,95.0,UW-Whitewater,Collin Madson,Foul,,BLOB Motion,Offense,2026-12-05,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Olivet Comets,H1,85.0,UW-Whitewater,Conner Schipper,Foul,,SLOB Motion,Offense,2026-12-05,1,SLOB,[app] SLOB Motion: Man-to-Man,Down Screen,,SLOB
+Olivet Comets,H1,44.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Horns Motion,Offense,2026-12-05,0,Motion,[app] Horns Motion: Man-to-Man,Ball Screen,,Half court
+Olivet Comets,H1,1.0,UW-Whitewater,Sean Shenker,Make 2 Pts,,"""Fist""",Offense,2026-12-05,2,"""Fist""","[app] ""Fist"": Man-to-Man",Ball Screen,,Half court
+Olivet Comets,H2,1124.0,UW-Whitewater,Conner Schipper,Foul,,Stack,Offense,2026-12-05,1,Stack,[app] Stack: Man-to-Man,,,Half court
+Olivet Comets,H2,1081.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Pin,Offense,2026-12-05,0,Pin,[app] 32 Pin: Man-to-Man,Ball Screen,,Half court
+Olivet Comets,H2,1045.0,UW-Whitewater,Conner Schipper,Make 2 Pts,,Stack,Offense,2026-12-05,2,Stack,[app] Stack: Man-to-Man,,,Half court
+Olivet Comets,H2,995.0,UW-Whitewater,Sean Shenker,Make 3 Pts,,Stack,Offense,2026-12-05,3,Stack,[app] Stack: Man-to-Man,,,Half court
+Olivet Comets,H2,949.0,UW-Whitewater,Conner Schipper,Make 3 Pts,,Stack,Offense,2026-12-05,3,Stack,[app] Stack: Man-to-Man,,,Half court
+Olivet Comets,H2,859.0,UW-Whitewater,Sean Shenker,Miss 2 Pts,,SLOB Motion,Offense,2026-12-05,0,SLOB,[app] SLOB Motion: Man-to-Man,DHO,,SLOB
+Olivet Comets,H2,820.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Chin,Offense,2026-12-05,0,Chin,[app] Chin Chin: Man-to-Man,,,Half court
+Olivet Comets,H2,786.0,UW-Whitewater,Sam Howard,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,DHO,,Half court
+Olivet Comets,H2,752.0,UW-Whitewater,Mike Okello,Miss 2 Pts,,Stagger,Offense,2026-12-05,0,Stagger,[app] Stagger: Man-to-Man,,,Half court
+Olivet Comets,H2,706.0,UW-Whitewater,Porter Kretschman,Non Shooting Foul,,Fist,Offense,2026-12-05,0,Fist,[app] Fist: Man-to-Man,,,Half court
+Olivet Comets,H2,656.0,UW-Whitewater,Nathan Richardson,Turnover,,Chin,Offense,2026-12-05,0,Chin,[app] Chin Chin: Man-to-Man,,,Half court
 Olivet Comets,H2,614.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Token Press - Man-to-Man,DHO,,Half court
-Olivet Comets,H2,384.0,UW-Whitewater,Conner Schipper,Turnover,,Post ISO,Offense,2026-12-05,0,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
-Olivet Comets,H2,293.0,UW-Whitewater,Alex Genuise,Make 3 Pts,,Pin,Offense,2026-12-05,3,Pin,[app] 32 Pin: Man-to-Man,,,ATO
-Olivet Comets,H2,218.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,DHO,,Half court
-Olivet Comets,H2,202.0,UW-Whitewater,Conner Schipper,1 Pts,,Post ISO,Offense,2026-12-05,3,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
-Olivet Comets,H2,160.0,UW-Whitewater,Alex Genuise,Miss 3 Pts,,Fist,Offense,2026-12-05,0,Fist,[app] Fist: Man-to-Man,Ball Screen,,Half court
-Olivet Comets,H2,117.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Down Screen,,Half court
-Olivet Comets,H2,86.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Post ISO,Offense,2026-12-05,0,Post ISO,[app] Post ISO: Man-to-Man,,,ATO
-Olivet Comets,H2,5.0,UW-Whitewater,Levi Stambaugh,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Olivet Comets,,,UW-Whitewater,Conner Schipper,Make 2 Pts,,Post ISO,Offense,2026-12-05,2,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
-Olivet Comets,,,UW-Whitewater,Conner Schipper,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
+Olivet Comets,H2,497.0,UW-Whitewater,Conner Schipper,Turnover,,Post ISO,Offense,2026-12-05,0,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
+Olivet Comets,H2,435.0,UW-Whitewater,Alex Genuise,Make 3 Pts,,Pin,Offense,2026-12-05,3,Pin,[app] 32 Pin: Man-to-Man,,,ATO
+Olivet Comets,H2,363.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Stack,Offense,2026-12-05,0,Stack,[app] Stack: Man-to-Man,DHO,,Half court
+Olivet Comets,H2,322.0,UW-Whitewater,Conner Schipper,1 Pts,,Post ISO,Offense,2026-12-05,3,Post ISO,[app] Post ISO: Man-to-Man,,,ATO
+Olivet Comets,H2,275.0,UW-Whitewater,Alex Genuise,Miss 3 Pts,,Fist,Offense,2026-12-05,0,Fist,[app] Fist: Man-to-Man,Ball Screen,,Half court
+Olivet Comets,H2,206.0,UW-Whitewater,Sean Shenker,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Down Screen,,Half court
+Olivet Comets,H2,189.0,UW-Whitewater,Conner Schipper,Miss 2 Pts,,Post ISO,Offense,2026-12-05,0,Post ISO,[app] Post ISO: Man-to-Man,,,ATO
+Olivet Comets,H2,57.0,UW-Whitewater,Levi Stambaugh,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Olivet Comets,H2,40.0,UW-Whitewater,Conner Schipper,Make 2 Pts,,Post ISO,Offense,2026-12-05,2,Post ISO,[app] Post ISO: Man-to-Man,,,Half court
+Olivet Comets,H2,19.0,UW-Whitewater,Conner Schipper,Miss 3 Pts,,Motion,Offense,2026-12-05,0,Motion,[app] Motion: Token Press - Man-to-Man,Ball Screen,,Half court
 Gustavus Adolphus Golden Gusties,H1,1181.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
 Gustavus Adolphus Golden Gusties,H1,1162.0,UW-Whitewater,Andrew Quam,Miss 3 Pts,,Over-Split,Offense,2026-11-28,0,Over-Split,[app] Spread Over-Split: Man-to-Man,,,Half court
 Gustavus Adolphus Golden Gusties,H1,1130.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man (Switch),,,Half court
 Gustavus Adolphus Golden Gusties,H1,1107.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,53,Offense,2026-11-28,0,53,[app] I Form 53: Man-to-Man (Switch),,,Half court
 Gustavus Adolphus Golden Gusties,H1,1078.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Over-Split,Offense,2026-11-28,0,Over-Split,[app] Spread Over-Split: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,1013.0,UW-Whitewater,Andrew Quam,Miss 2 Pts,,Away-Split,Offense,2026-11-28,0,Away-Split,[app] Spread Away-Split: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,999.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,951.0,UW-Whitewater,Isaiah Robinson,Shot Clock Violation,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,928.0,UW-Whitewater,Landon Dimler,Turnover,,Zoom,Offense,2026-11-28,0,Zoom,[app] Spread Zoom: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,913.0,UW-Whitewater,Jr Lukenbill,Miss 3 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man (High Hedge),Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,891.0,UW-Whitewater,Jake Schmitt,Miss 2 Pts,,Motion,Offense,2026-11-28,0,Motion,[app] Motion: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,879.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 3 Pts,,Gold,Offense,2026-11-28,3,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,849.0,UW-Whitewater,Obinna Izuora,Make 3 Pts,,Booty,Offense,2026-11-28,3,Booty,[app] I form Booty: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,847.0,UW-Whitewater,Collin Madson,0 Pts,,Motion-DS-Rhino,Offense,2026-11-28,2,Motion-DS-Rhino,[app] 5 Out Motion-DS-Rhino: Token Press - 2-2-1 Press Into Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,817.0,UW-Whitewater,Jake Schmitt,Make 2 Pts,,BLOB Motion,Offense,2026-11-28,2,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Gustavus Adolphus Golden Gusties,H1,802.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,799.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Gustavus Adolphus Golden Gusties,H1,771.0,UW-Whitewater,Andrew Quam,Turnover,,Motion,Offense,2026-11-28,0,Motion,[app] Motion: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,763.0,UW-Whitewater,Brock Marino,Non Shooting Foul,,Hawkeye,Offense,2026-11-28,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,723.0,UW-Whitewater,Kelton Mcewen,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,710.0,UW-Whitewater,Andrew Quam,Miss 2 Pts,,Post Iso,Offense,2026-11-28,0,Post Iso,[app] Spread Post Iso: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,667.0,UW-Whitewater,Obinna Izuora,Miss 3 Pts,,Ball Screen,Offense,2026-11-28,0,Ball Screen,[app] 41 Ball Screen: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,662.0,UW-Whitewater,Brock Marino,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: 2-2-1 - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,626.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Gold,Offense,2026-11-28,3,Gold,[app] 5 Out Gold: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,597.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Iso,Offense,2026-11-28,0,Iso,[app] Iso: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,591.0,UW-Whitewater,Luke Paddock,Miss 3 Pts,,Flow,Offense,2026-11-28,0,Flow,[app] Flow: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,624.0,UW-Whitewater,Luke Paddock,Turnover,,BLOB Motion,Offense,2026-11-28,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
-Gustavus Adolphus Golden Gusties,H1,537.0,UW-Whitewater,Landon Dimler,No Violation,,Booty,Offense,2026-11-28,0,Booty,[app] I Form Booty: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,521.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Twins Right-Twist,Offense,2026-11-28,,Twins Right-Twist,[app] 5 Out Twins Right-Twist: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,509.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Gustavus Adolphus Golden Gusties,H1,490.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,ISO,Offense,2026-11-28,0,ISO,[app] ISO: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,480.0,UW-Whitewater,Max Buslee,Miss 3 Pts,,Over,Offense,2026-11-28,0,Over,[app] Spread Over: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,414.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Clear,Offense,2026-11-28,2,Clear,[app] 5 Out Clear: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,407.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Iso,Offense,2026-11-28,0,Iso,[app] 41 Iso: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,379.0,UW-Whitewater,John Mueller,Miss 2 Pts,,Stagger,Offense,2026-11-28,0,Stagger,[app] 5 Out Stagger: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,372.0,UW-Whitewater,Landon Dimler,Turnover,,BLOB Ball Screen,Offense,2026-11-28,0,BLOB,[app] BLOB 5 Out Ball Screen: Token Press - Man-to-Man (High Hedge),,,BLOB
-Gustavus Adolphus Golden Gusties,H1,363.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Flow,Offense,2026-11-28,0,Flow,[app] 5 Out Flow: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,321.0,UW-Whitewater,Myles Barnette,Non Shooting Foul,,ISO,Offense,2026-11-28,,ISO,[app] Foul ISO: Man-to-Man,,,Foul
-Gustavus Adolphus Golden Gusties,H1,382.0,UW-Whitewater,Myles Barnette,Non Shooting Foul,,SLOB Stagger,Offense,2026-11-28,0,SLOB,[app] SLOB Spread Stagger: Man-to-Man,,,SLOB
-Gustavus Adolphus Golden Gusties,H1,297.0,UW-Whitewater,Jake Schmitt,Make 3 Pts,,SLOB 5 Out Motion,Offense,2026-11-28,3,SLOB,[app] SLOB 5 Out Motion: Man-to-Man,,,SLOB
-Gustavus Adolphus Golden Gusties,H1,252.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-DS-Cobra-Punch,Offense,2026-11-28,0,Motion-DS-Cobra-Punch,[app] 5 Out Motion-DS-Cobra-Punch: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,231.0,UW-Whitewater,Collin Madson,Turnover,,BLOB Isolation,Offense,2026-11-28,0,BLOB,[app] BLOB Isolation: Man-to-Man,,,BLOB
-Gustavus Adolphus Golden Gusties,H1,202.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Gustavus Adolphus Golden Gusties,H1,178.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,Motion-DS-Cobra-Post,Offense,2026-11-28,0,Motion-DS-Cobra-Post,[app] Offensive rebound 5 Out Motion-DS-Cobra-Post: Token Press - Man-to-Man,,,Offensive rebound
-Gustavus Adolphus Golden Gusties,H1,166.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,BLOB Motion,Offense,2026-11-28,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
-Gustavus Adolphus Golden Gusties,H1,166.0,UW-Whitewater,Collin Madson,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,DHO,,Half court
-Gustavus Adolphus Golden Gusties,H1,166.0,UW-Whitewater,Myles Barnette,Non Shooting Foul,,Hawkeye,Offense,2026-11-28,1,Hawkeye,[app] Transition 5 Out Hawkeye: Man-to-Man,,,Transition
-Gustavus Adolphus Golden Gusties,H1,156.0,UW-Whitewater,Jake Schmitt,Make 3 Pts,,Motion,Offense,2026-11-28,3,Motion,[app] Motion,Down Screen,,Half court
-Gustavus Adolphus Golden Gusties,H1,122.0,UW-Whitewater,Kelton Mcewen,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,105.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,103.0,UW-Whitewater,Landon Dimler,No Violation,,Zoom-Flair,Offense,2026-11-28,,Zoom-Flair,[app] Spread Zoom-Flair: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,58.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Cheetah,Offense,2026-11-28,0,Cheetah,[app] 5 Out Cheetah: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H1,39.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,Booty-Clear,Offense,2026-11-28,2,Booty-Clear,[app] I form Booty-Clear,,,Half court
-Gustavus Adolphus Golden Gusties,H1,14.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,Motion-Zoom,Offense,2026-11-28,0,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,1160.0,UW-Whitewater,Drew Kolander,Miss 3 Pts,,Zoom-Sci,Offense,2026-11-28,0,Zoom-Sci,[app] Spread Zoom-Sci: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,1150.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,1107.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Iso,Offense,2026-11-28,0,Iso,[app] Iso: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,1056.0,UW-Whitewater,Collin Madson,Make 2 Pts,,23,Offense,2026-11-28,2,23,[app] Ram 23: Token Press - Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,1054.0,UW-Whitewater,Andrew Quam,Miss 3 Pts,,Spread Motion,Offense,2026-11-28,0,Motion,[app] Spread Motion: Man-to-Man,DHO,,Half court
-Gustavus Adolphus Golden Gusties,H2,1054.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,23,Offense,2026-11-28,0,23,[app] Ram 23: Man-to-Man,Flare,,Half court
-Gustavus Adolphus Golden Gusties,H2,1054.0,UW-Whitewater,Obinna Izuora,Miss 3 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,1045.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Gold-Twist,Offense,2026-11-28,0,Gold-Twist,[app] 5 Out Gold-Twist: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,1045.0,UW-Whitewater,Obinna Izuora,Miss 2 Pts,,Flair,Offense,2026-11-28,0,Flair,[app] Spread Flair: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,967.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,ISO,Offense,2026-11-28,0,ISO,[app] ISO: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,932.0,UW-Whitewater,Brock Marino,Turnover,,BLOB 20s,Offense,2026-11-28,0,BLOB,[app] BLOB 20s: Man-to-Man,,,BLOB
-Gustavus Adolphus Golden Gusties,H2,912.0,UW-Whitewater,Drew Kolander,Make 2 Pts,,ISO,Offense,2026-11-28,2,ISO,[app] ISO: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,896.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,860.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,Down Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,831.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,817.0,UW-Whitewater,Jake Schmitt,Turnover,,Post,Offense,2026-11-28,0,Post,[app] Spread Post: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,791.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Motion-DS-Twist,Offense,2026-11-28,3,Motion-DS-Twist,[app] 5 Out Motion-DS-Twist: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,794.0,UW-Whitewater,Andrew Quam,Foul,,Ball Screen,Offense,2026-11-28,1.6,Ball Screen,[app] Spread Ball Screen: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,749.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,728.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Gustavus Adolphus Golden Gusties,H2,680.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,Gold,Offense,2026-11-28,2,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,674.0,UW-Whitewater,Tavian Crawford,Make 3 Pts,,Ball Screen,Offense,2026-11-28,3,Ball Screen,[app] 41 Ball Screen: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,647.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,620.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Motion-DS-Cobra,Offense,2026-11-28,0,Motion-DS-Cobra,[app] 5 Out Motion-DS-Cobra: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,620.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Motion,Offense,2026-11-28,0,Motion,[app] Motion: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,599.0,UW-Whitewater,Myles Barnette,Non Shooting Foul,,Booty,Offense,2026-11-28,2,Booty,[app] I form Booty: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,526.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,496.0,UW-Whitewater,Collin Madson,Foul,,Gold-Flip,Offense,2026-11-28,1,Gold-Flip,[app] 5 Out Gold-Flip: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,492.0,UW-Whitewater,Andrew Quam,Make 2 Pts,,Booty,Offense,2026-11-28,2,Booty,[app] I form Booty: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,500.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,5 Out Motion,Offense,2026-11-28,3,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,478.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Booty,Offense,2026-11-28,0,Booty,[app] I form Booty: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,466.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Gold,Offense,2026-11-28,3,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,447.0,UW-Whitewater,Andrew Quam,Miss 3 Pts,,41 Motion,Offense,2026-11-28,0,Motion,[app] 41 Motion: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,442.0,UW-Whitewater,Rashad Rogers,Foul,,Secondary,Offense,2026-11-28,0,Secondary,[app] Transition Secondary,Ball Screen,,Transition
-Gustavus Adolphus Golden Gusties,H2,371.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,315.0,UW-Whitewater,Collin Madson,Foul,,Motion-DS-Cobra-Punch,Offense,2026-11-28,1.63,Motion-DS-Cobra-Punch,[app] 5 Out Motion-DS-Cobra-Punch: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,270.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,Spread Motion,Offense,2026-11-28,2,Motion,[app] Spread Motion,,,Half court
-Gustavus Adolphus Golden Gusties,H2,270.0,UW-Whitewater,Trent Grunewald,Turnover,,Twister,Offense,2026-11-28,0,Twister,[app] Twister: Token Press - Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,244.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,223.0,UW-Whitewater,Jake Schmitt,Miss 2 Pts,,Post ISO,Offense,2026-11-28,0,Post ISO,[app] Spread Post ISO: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,194.0,UW-Whitewater,Trent Grunewald,No Violation,,Flow,Offense,2026-11-28,,Flow,[app] Flow: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,166.0,UW-Whitewater,Jake Schmitt,Foul,,Post ISO Set,Offense,2026-11-28,2,Post ISO Set,[app] Spread Post ISO Set: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,128.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Cheetah,Offense,2026-11-28,0,Cheetah,[app] 5 Out Cheetah: Token Press - Man-to-Man,DHO,,Half court
-Gustavus Adolphus Golden Gusties,H2,71.0,UW-Whitewater,Obinna Izuora,Make 2 Pts,,Bs-DS,Offense,2026-11-28,2,Bs-DS,[app] 5 Out Bs-DS: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,59.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,59.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,Spread Motion,Offense,2026-11-28,2,Motion,[app] Spread Motion: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,59.0,UW-Whitewater,Collin Madson,Foul,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,50.0,UW-Whitewater,Myles Barnette,Turnover,,Spread Motion,Offense,2026-11-28,0,Motion,[app] Spread Motion: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,21.0,UW-Whitewater,Andrew Quam,Miss 2 Pts,,Spread Motion,Offense,2026-11-28,0,Motion,[app] Spread Motion: Run & Jump - Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,H2,21.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Secondary,Offense,2026-11-28,0,Secondary,[app] Secondary: Man-to-Man,,,Half court
-Gustavus Adolphus Golden Gusties,H2,12.0,UW-Whitewater,Collin Madson,Make 3 Pts,,ISO,Offense,2026-11-28,3,ISO,[app] 5 Out ISO: Man-to-Man,Ball Screen,,Half court
-Gustavus Adolphus Golden Gusties,,,UW-Whitewater,Collin Madson,Make 3 Pts,,Iso,Offense,2026-11-28,3,Iso,[app] Iso: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,1036.0,UW-Whitewater,Andrew Quam,Miss 2 Pts,,Away-Split,Offense,2026-11-28,0,Away-Split,[app] Spread Away-Split: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,1013.0,UW-Whitewater,Rashad Rogers,Miss 3 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,988.3,UW-Whitewater,Isaiah Robinson,Shot Clock Violation,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,951.0,UW-Whitewater,Landon Dimler,Turnover,,Zoom,Offense,2026-11-28,0,Zoom,[app] Spread Zoom: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,928.0,UW-Whitewater,Jr Lukenbill,Miss 3 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man (High Hedge),Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,913.0,UW-Whitewater,Jake Schmitt,Miss 2 Pts,,Motion,Offense,2026-11-28,0,Motion,[app] Motion: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,891.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 3 Pts,,Gold,Offense,2026-11-28,3,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,879.0,UW-Whitewater,Obinna Izuora,Make 3 Pts,,Booty,Offense,2026-11-28,3,Booty,[app] I form Booty: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,847.0,UW-Whitewater,Collin Madson,0 Pts,,Motion-DS-Rhino,Offense,2026-11-28,0,Motion-DS-Rhino,[app] 5 Out Motion-DS-Rhino: Token Press - 2-2-1 Press Into Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,834.0,UW-Whitewater,Jake Schmitt,Make 2 Pts,,BLOB Motion,Offense,2026-11-28,2,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Gustavus Adolphus Golden Gusties,H1,817.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,802.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Gustavus Adolphus Golden Gusties,H1,790.0,UW-Whitewater,Andrew Quam,Turnover,,Motion,Offense,2026-11-28,0,Motion,[app] Motion: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,771.0,UW-Whitewater,Brock Marino,Non Shooting Foul,,Hawkeye,Offense,2026-11-28,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,737.0,UW-Whitewater,Kelton Mcewen,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,723.0,UW-Whitewater,Andrew Quam,Miss 2 Pts,,Post Iso,Offense,2026-11-28,0,Post Iso,[app] Spread Post Iso: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,696.0,UW-Whitewater,Obinna Izuora,Miss 3 Pts,,Ball Screen,Offense,2026-11-28,0,Ball Screen,[app] 41 Ball Screen: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,667.0,UW-Whitewater,Brock Marino,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: 2-2-1 - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,638.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Gold,Offense,2026-11-28,3,Gold,[app] 5 Out Gold: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,626.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Iso,Offense,2026-11-28,0,Iso,[app] Iso: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,597.0,UW-Whitewater,Luke Paddock,Miss 3 Pts,,Flow,Offense,2026-11-28,0,Flow,[app] Flow: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,579.0,UW-Whitewater,Luke Paddock,Turnover,,BLOB Motion,Offense,2026-11-28,0,BLOB,[app] BLOB Motion: Man-to-Man,Down Screen,,BLOB
+Gustavus Adolphus Golden Gusties,H1,563.6,UW-Whitewater,Landon Dimler,No Violation,,Booty,Offense,2026-11-28,,Booty,[app] I Form Booty: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,537.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Twins Right-Twist,Offense,2026-11-28,0,Twins Right-Twist,[app] 5 Out Twins Right-Twist: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,521.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Gustavus Adolphus Golden Gusties,H1,509.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,ISO,Offense,2026-11-28,0,ISO,[app] ISO: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,496.0,UW-Whitewater,Max Buslee,Miss 3 Pts,,Over,Offense,2026-11-28,0,Over,[app] Spread Over: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,459.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Clear,Offense,2026-11-28,2,Clear,[app] 5 Out Clear: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,448.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Iso,Offense,2026-11-28,0,Iso,[app] 41 Iso: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,414.0,UW-Whitewater,John Mueller,Miss 2 Pts,,Stagger,Offense,2026-11-28,0,Stagger,[app] 5 Out Stagger: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,394.0,UW-Whitewater,Landon Dimler,Turnover,,BLOB Ball Screen,Offense,2026-11-28,0,BLOB,[app] BLOB 5 Out Ball Screen: Token Press - Man-to-Man (High Hedge),,,BLOB
+Gustavus Adolphus Golden Gusties,H1,379.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Flow,Offense,2026-11-28,1,Flow,[app] 5 Out Flow: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,355.0,UW-Whitewater,Myles Barnette,Non Shooting Foul,,ISO,Offense,2026-11-28,0,ISO,[app] Foul ISO: Man-to-Man,,,Foul
+Gustavus Adolphus Golden Gusties,H1,360.9,UW-Whitewater,Myles Barnette,Non Shooting Foul,,SLOB Stagger,Offense,2026-11-28,,SLOB,[app] SLOB Spread Stagger: Man-to-Man,,,SLOB
+Gustavus Adolphus Golden Gusties,H1,355.0,UW-Whitewater,Jake Schmitt,Make 3 Pts,,SLOB 5 Out Motion,Offense,2026-11-28,3,SLOB,[app] SLOB 5 Out Motion: Man-to-Man,,,SLOB
+Gustavus Adolphus Golden Gusties,H1,321.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-DS-Cobra-Punch,Offense,2026-11-28,0,Motion-DS-Cobra-Punch,[app] 5 Out Motion-DS-Cobra-Punch: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,298.3,UW-Whitewater,Collin Madson,Turnover,,BLOB Isolation,Offense,2026-11-28,0,BLOB,[app] BLOB Isolation: Man-to-Man,,,BLOB
+Gustavus Adolphus Golden Gusties,H1,252.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Gustavus Adolphus Golden Gusties,H1,231.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,Motion-DS-Cobra-Post,Offense,2026-11-28,0,Motion-DS-Cobra-Post,[app] Offensive rebound 5 Out Motion-DS-Cobra-Post: Token Press - Man-to-Man,,,Offensive rebound
+Gustavus Adolphus Golden Gusties,H1,220.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,BLOB Motion,Offense,2026-11-28,2,BLOB,[app] BLOB Motion: Man-to-Man,Ball Screen,,BLOB
+Gustavus Adolphus Golden Gusties,H1,208.0,UW-Whitewater,Collin Madson,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,DHO,,Half court
+Gustavus Adolphus Golden Gusties,H1,202.0,UW-Whitewater,Myles Barnette,Non Shooting Foul,,Hawkeye,Offense,2026-11-28,0,Hawkeye,[app] Transition 5 Out Hawkeye: Man-to-Man,,,Transition
+Gustavus Adolphus Golden Gusties,H1,193.0,UW-Whitewater,Jake Schmitt,Make 3 Pts,,Motion,Offense,2026-11-28,3,Motion,[app] Motion,Down Screen,,Half court
+Gustavus Adolphus Golden Gusties,H1,156.0,UW-Whitewater,Kelton Mcewen,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,136.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,127.3,UW-Whitewater,Landon Dimler,No Violation,,Zoom-Flair,Offense,2026-11-28,,Zoom-Flair,[app] Spread Zoom-Flair: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,105.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Cheetah,Offense,2026-11-28,0,Cheetah,[app] 5 Out Cheetah: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,88.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,Booty-Clear,Offense,2026-11-28,2,Booty-Clear,[app] I form Booty-Clear,,,Half court
+Gustavus Adolphus Golden Gusties,H1,58.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,Motion-Zoom,Offense,2026-11-28,0,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,39.0,UW-Whitewater,Drew Kolander,Miss 3 Pts,,Zoom-Sci,Offense,2026-11-28,0,Zoom-Sci,[app] Spread Zoom-Sci: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,14.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H1,0.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Iso,Offense,2026-11-28,0,Iso,[app] Iso: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,1160.0,UW-Whitewater,Collin Madson,Make 2 Pts,,23,Offense,2026-11-28,2,23,[app] Ram 23: Token Press - Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,1150.0,UW-Whitewater,Andrew Quam,Miss 3 Pts,,Spread Motion,Offense,2026-11-28,0,Motion,[app] Spread Motion: Man-to-Man,DHO,,Half court
+Gustavus Adolphus Golden Gusties,H2,1120.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,23,Offense,2026-11-28,0,23,[app] Ram 23: Man-to-Man,Flare,,Half court
+Gustavus Adolphus Golden Gusties,H2,1107.0,UW-Whitewater,Obinna Izuora,Miss 3 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,1078.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Gold-Twist,Offense,2026-11-28,0,Gold-Twist,[app] 5 Out Gold-Twist: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,1056.0,UW-Whitewater,Obinna Izuora,Miss 2 Pts,,Flair,Offense,2026-11-28,0,Flair,[app] Spread Flair: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,1032.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,ISO,Offense,2026-11-28,0,ISO,[app] ISO: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,1016.0,UW-Whitewater,Brock Marino,Turnover,,BLOB 20s,Offense,2026-11-28,0,BLOB,[app] BLOB 20s: Man-to-Man,,,BLOB
+Gustavus Adolphus Golden Gusties,H2,1003.0,UW-Whitewater,Drew Kolander,Make 2 Pts,,ISO,Offense,2026-11-28,2,ISO,[app] ISO: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,976.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,940.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Man-to-Man,Down Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,912.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,896.0,UW-Whitewater,Jake Schmitt,Turnover,,Post,Offense,2026-11-28,0,Post,[app] Spread Post: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,880.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Motion-DS-Twist,Offense,2026-11-28,3,Motion-DS-Twist,[app] 5 Out Motion-DS-Twist: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,860.0,UW-Whitewater,Andrew Quam,Foul,,Ball Screen,Offense,2026-11-28,2,Ball Screen,[app] Spread Ball Screen: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,847.0,UW-Whitewater,Kelton Mcewen,Non Shooting Foul,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,831.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,SLOB Motion,Offense,2026-11-28,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Gustavus Adolphus Golden Gusties,H2,794.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,Gold,Offense,2026-11-28,2,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,777.0,UW-Whitewater,Tavian Crawford,Make 3 Pts,,Ball Screen,Offense,2026-11-28,3,Ball Screen,[app] 41 Ball Screen: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,753.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,728.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Motion-DS-Cobra,Offense,2026-11-28,0,Motion-DS-Cobra,[app] 5 Out Motion-DS-Cobra: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,702.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Motion,Offense,2026-11-28,0,Motion,[app] Motion: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,687.6,UW-Whitewater,Myles Barnette,Non Shooting Foul,,Booty,Offense,2026-11-28,,Booty,[app] I form Booty: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,647.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,620.0,UW-Whitewater,Collin Madson,Foul,,Gold-Flip,Offense,2026-11-28,2,Gold-Flip,[app] 5 Out Gold-Flip: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,599.0,UW-Whitewater,Andrew Quam,Make 2 Pts,,Booty,Offense,2026-11-28,2,Booty,[app] I form Booty: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,573.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,5 Out Motion,Offense,2026-11-28,3,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,555.0,UW-Whitewater,Myles Barnette,Miss 2 Pts,,Booty,Offense,2026-11-28,0,Booty,[app] I form Booty: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,526.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Gold,Offense,2026-11-28,3,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,508.0,UW-Whitewater,Andrew Quam,Miss 3 Pts,,41 Motion,Offense,2026-11-28,0,Motion,[app] 41 Motion: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,496.0,UW-Whitewater,Rashad Rogers,Foul,,Secondary,Offense,2026-11-28,1,Secondary,[app] Transition Secondary,Ball Screen,,Transition
+Gustavus Adolphus Golden Gusties,H2,447.0,UW-Whitewater,Tyshawn Teague-Johnson,Turnover,,Gold,Offense,2026-11-28,0,Gold,[app] 5 Out Gold: Token Press - Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,429.0,UW-Whitewater,Collin Madson,Foul,,Motion-DS-Cobra-Punch,Offense,2026-11-28,2,Motion-DS-Cobra-Punch,[app] 5 Out Motion-DS-Cobra-Punch: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,399.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,Spread Motion,Offense,2026-11-28,2,Motion,[app] Spread Motion,,,Half court
+Gustavus Adolphus Golden Gusties,H2,375.0,UW-Whitewater,Trent Grunewald,Turnover,,Twister,Offense,2026-11-28,0,Twister,[app] Twister: Token Press - Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,349.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-11-28,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,315.0,UW-Whitewater,Jake Schmitt,Miss 2 Pts,,Post ISO,Offense,2026-11-28,0,Post ISO,[app] Spread Post ISO: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,303.3,UW-Whitewater,Trent Grunewald,No Violation,,Flow,Offense,2026-11-28,,Flow,[app] Flow: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,270.0,UW-Whitewater,Jake Schmitt,Foul,,Post ISO Set,Offense,2026-11-28,2,Post ISO Set,[app] Spread Post ISO Set: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,252.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Cheetah,Offense,2026-11-28,0,Cheetah,[app] 5 Out Cheetah: Token Press - Man-to-Man,DHO,,Half court
+Gustavus Adolphus Golden Gusties,H2,223.0,UW-Whitewater,Obinna Izuora,Make 2 Pts,,Bs-DS,Offense,2026-11-28,2,Bs-DS,[app] 5 Out Bs-DS: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,194.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,166.0,UW-Whitewater,Myles Barnette,Make 2 Pts,,Spread Motion,Offense,2026-11-28,2,Motion,[app] Spread Motion: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,143.0,UW-Whitewater,Collin Madson,Foul,,5 Out Motion,Offense,2026-11-28,0,Motion,[app] 5 Out Motion: Token Press - Man-to-Man,,,ATO
+Gustavus Adolphus Golden Gusties,H2,129.0,UW-Whitewater,Myles Barnette,Turnover,,Spread Motion,Offense,2026-11-28,0,Motion,[app] Spread Motion: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,97.0,UW-Whitewater,Andrew Quam,Miss 2 Pts,,Spread Motion,Offense,2026-11-28,0,Motion,[app] Spread Motion: Run & Jump - Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,81.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Secondary,Offense,2026-11-28,0,Secondary,[app] Secondary: Man-to-Man,,,Half court
+Gustavus Adolphus Golden Gusties,H2,28.0,UW-Whitewater,Collin Madson,Make 3 Pts,,ISO,Offense,2026-11-28,3,ISO,[app] 5 Out ISO: Man-to-Man,Ball Screen,,Half court
+Gustavus Adolphus Golden Gusties,H2,12.0,UW-Whitewater,Collin Madson,Make 3 Pts,,Iso,Offense,2026-11-28,3,Iso,[app] Iso: Man-to-Man,Ball Screen,,Half court
 Cal Lutheran Kingsmen,H1,1162.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Motion,Offense,2026-12-18,0,Motion,[app] 5 Motion: Man-to-Man,,,Half court
 Cal Lutheran Kingsmen,H1,1115.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,Motion-Clear-bs 52,Offense,2026-12-18,0,Motion-Clear-bs 52,[app] 5 Out Motion-Clear-bs 52: Full-court M2M Press - Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,1072.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Tran-Drag,Offense,2026-12-18,3,Tran-Drag,[app] Tran-Drag: Man-to-Man,DHO,,Half court
+Cal Lutheran Kingsmen,H1,1083.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,Tran-Drag,Offense,2026-12-18,3,Tran-Drag,[app] Tran-Drag: Man-to-Man,DHO,,Half court
 Cal Lutheran Kingsmen,H1,1048.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Motion- zoom,Offense,2026-12-18,2,Motion- zoom,[app] 5 Out Motion- zoom: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,1019.0,UW-Whitewater,Matthew Verkamp,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Drop),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,1000.0,UW-Whitewater,Darius Chestnut,Turnover,,Twins Left-Keep,Offense,2026-12-18,0,Twins Left-Keep,[app] 5 Out Twins Left-Keep: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,907.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,869.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
-Cal Lutheran Kingsmen,H1,848.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Pistol,Offense,2026-12-18,0,Pistol,[app] 5 Out Pistol: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,779.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,711.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,BS,Offense,2026-12-18,0,BS,[app] 5 Out BS: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,666.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Hawkeye,Offense,2026-12-18,3,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,634.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,Motion-cobra,Offense,2026-12-18,0,Motion-cobra,[app] 5 Out Motion-cobra: Man-to-Man,,,ATO
-Cal Lutheran Kingsmen,H1,613.0,UW-Whitewater,Collin Madson,Make 3 Pts,,BLOB Box Motion,Offense,2026-12-18,3,BLOB,[app] BLOB Box Motion: Man-to-Man,Ball Screen,,BLOB
-Cal Lutheran Kingsmen,H1,578.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,5 Out Motion,Offense,2026-12-18,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,550.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Motion-fox,Offense,2026-12-18,3,Motion-fox,[app] 5 Out Motion-fox: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,533.0,UW-Whitewater,Tony Angelo,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Drop),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,518.0,UW-Whitewater,Zavier Castillo,Miss 3 Pts,,BS,Offense,2026-12-18,0,BS,[app] 5 Out BS: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,496.0,UW-Whitewater,Collin Madson,Make 2 Pts,,53 Ram,Offense,2026-12-18,2,53 Ram,[app] I form 53 Ram: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,496.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] I form 53 Ram: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,412.0,UW-Whitewater,Tony Angelo,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,397.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,,,ATO
-Cal Lutheran Kingsmen,H1,369.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Offensive rebound Motion: Man-to-Man,DHO,,Offensive rebound
-Cal Lutheran Kingsmen,H1,369.0,UW-Whitewater,Aidan Crawford,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Flat),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,369.0,UW-Whitewater,Brock Marino,Make 2 Pts,,Tran-Drag,Offense,2026-12-18,2,Tran-Drag,[app] Tran-Drag: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,323.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Cheetah,Offense,2026-12-18,2,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,226.0,UW-Whitewater,Zavier Castillo,Make 2 Pts,,Cheetah,Offense,2026-12-18,2,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,209.0,UW-Whitewater,Joseph Seifu,Make 3 Pts,,Motion,Offense,2026-12-18,3,Motion,[app] Motion: Man-to-Man (switch),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,185.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Motion-clear,Offense,2026-12-18,0,Motion-clear,[app] 5 Out Motion-clear: Man-to-Man,DHO,,Half court
-Cal Lutheran Kingsmen,H1,158.0,UW-Whitewater,Zavier Castillo,Miss 3 Pts,,Twins Left-Keep,Offense,2026-12-18,0,Twins Left-Keep,[app] Twins Left-Keep: Full-court M2M Press - Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H1,132.0,UW-Whitewater,Matthew Verkamp,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,107.0,UW-Whitewater,Joseph Seifu,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (switch),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,80.0,UW-Whitewater,Zavier Castillo,Miss 2 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,ATO
+Cal Lutheran Kingsmen,H1,1039.0,UW-Whitewater,Matthew Verkamp,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Drop),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,1019.0,UW-Whitewater,Darius Chestnut,Turnover,,Twins Left-Keep,Offense,2026-12-18,0,Twins Left-Keep,[app] 5 Out Twins Left-Keep: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,925.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,907.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
+Cal Lutheran Kingsmen,H1,869.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Pistol,Offense,2026-12-18,0,Pistol,[app] 5 Out Pistol: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,818.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,765.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,BS,Offense,2026-12-18,0,BS,[app] 5 Out BS: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,711.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Hawkeye,Offense,2026-12-18,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,681.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,Motion-cobra,Offense,2026-12-18,0,Motion-cobra,[app] 5 Out Motion-cobra: Man-to-Man,,,ATO
+Cal Lutheran Kingsmen,H1,666.0,UW-Whitewater,Collin Madson,Make 3 Pts,,BLOB Box Motion,Offense,2026-12-18,3,BLOB,[app] BLOB Box Motion: Man-to-Man,Ball Screen,,BLOB
+Cal Lutheran Kingsmen,H1,634.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,5 Out Motion,Offense,2026-12-18,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,591.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Motion-fox,Offense,2026-12-18,3,Motion-fox,[app] 5 Out Motion-fox: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,578.0,UW-Whitewater,Tony Angelo,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Drop),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,562.0,UW-Whitewater,Zavier Castillo,Miss 3 Pts,,BS,Offense,2026-12-18,0,BS,[app] 5 Out BS: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,533.0,UW-Whitewater,Collin Madson,Make 2 Pts,,53 Ram,Offense,2026-12-18,2,53 Ram,[app] I form 53 Ram: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,500.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] I form 53 Ram: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,467.0,UW-Whitewater,Tony Angelo,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,446.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,,,ATO
+Cal Lutheran Kingsmen,H1,441.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Offensive rebound Motion: Man-to-Man,DHO,,Offensive rebound
+Cal Lutheran Kingsmen,H1,431.0,UW-Whitewater,Aidan Crawford,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Flat),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,412.0,UW-Whitewater,Brock Marino,Make 2 Pts,,Tran-Drag,Offense,2026-12-18,2,Tran-Drag,[app] Tran-Drag: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,380.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Cheetah,Offense,2026-12-18,2,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,345.0,UW-Whitewater,Zavier Castillo,Make 2 Pts,,Cheetah,Offense,2026-12-18,2,Cheetah,[app] Cheetah: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,323.0,UW-Whitewater,Joseph Seifu,Make 3 Pts,,Motion,Offense,2026-12-18,3,Motion,[app] Motion: Man-to-Man (switch),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,304.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,Motion-clear,Offense,2026-12-18,0,Motion-clear,[app] 5 Out Motion-clear: Man-to-Man,DHO,,Half court
+Cal Lutheran Kingsmen,H1,247.0,UW-Whitewater,Zavier Castillo,Miss 3 Pts,,Twins Left-Keep,Offense,2026-12-18,0,Twins Left-Keep,[app] Twins Left-Keep: Full-court M2M Press - Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,226.0,UW-Whitewater,Matthew Verkamp,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,185.0,UW-Whitewater,Joseph Seifu,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (switch),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,168.0,UW-Whitewater,Zavier Castillo,Miss 2 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,ATO
 Cal Lutheran Kingsmen,H1,132.0,UW-Whitewater,Isaiah Robinson,Turnover,,5 Out Motion,Offense,2026-12-18,0,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,28.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,51 Ram,Offense,2026-12-18,0,51 Ram,[app] I form 51 Ram: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H1,0.0,UW-Whitewater,Matthew Verkamp,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,1177.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Hawk,Offense,2026-12-18,0,Hawk,[app] Hawk: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,1084.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,53 Ram,Offense,2026-12-18,,53 Ram,[app] 53 Ram: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,1065.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,SLOB Motion,Offense,2026-12-18,3,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Cal Lutheran Kingsmen,H2,1017.0,UW-Whitewater,Matthew Verkamp,Make 3 Pts,,Motion,Offense,2026-12-18,3,Motion,[app] Motion: Man-to-Man (Hard Hedge),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,999.0,UW-Whitewater,Kelton Mcewen,Turnover,,Twins Left,Offense,2026-12-18,0,Twins Left,[app] Twins Left: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,999.0,UW-Whitewater,Tony Angelo,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,968.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-12-18,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,921.0,UW-Whitewater,Collin Madson,Make 3 Pts,,Twirl,Offense,2026-12-18,3,Twirl,[app] 5 Out Twirl: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,910.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Zona,Offense,2026-12-18,0,Zona,[app] Zona: Full-court M2M Press - Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,766.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,SLOB Motion,Offense,2026-12-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
-Cal Lutheran Kingsmen,H2,766.0,UW-Whitewater,Jaden Young,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,766.0,UW-Whitewater,Collin Madson,Foul,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,717.0,UW-Whitewater,Matthew Verkamp,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Flat Hedge),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,709.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Motion-zoom,Offense,2026-12-18,0,Motion-zoom,[app] 5 Out Motion-zoom: Man-to-Man,Flare,,Half court
-Cal Lutheran Kingsmen,H2,650.0,UW-Whitewater,Brock Marino,Make 2 Pts,,Hawkeye,Offense,2026-12-18,2,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H1,107.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,51 Ram,Offense,2026-12-18,0,51 Ram,[app] I form 51 Ram: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,80.0,UW-Whitewater,Matthew Verkamp,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H1,28.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 3 Pts,,Hawk,Offense,2026-12-18,0,Hawk,[app] Hawk: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,1151.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] 53 Ram: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,1151.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,SLOB Motion,Offense,2026-12-18,3,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Cal Lutheran Kingsmen,H2,1110.0,UW-Whitewater,Matthew Verkamp,Make 3 Pts,,Motion,Offense,2026-12-18,3,Motion,[app] Motion: Man-to-Man (Hard Hedge),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,1088.0,UW-Whitewater,Kelton Mcewen,Turnover,,Twins Left,Offense,2026-12-18,0,Twins Left,[app] Twins Left: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,1084.0,UW-Whitewater,Tony Angelo,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,1065.0,UW-Whitewater,Rashad Rogers,Turnover,,5 Out Motion,Offense,2026-12-18,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,1017.0,UW-Whitewater,Collin Madson,Make 3 Pts,,Twirl,Offense,2026-12-18,3,Twirl,[app] 5 Out Twirl: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,968.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Zona,Offense,2026-12-18,0,Zona,[app] Zona: Full-court M2M Press - Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,861.0,UW-Whitewater,Isaiah Robinson,Miss 2 Pts,,SLOB Motion,Offense,2026-12-18,0,SLOB,[app] SLOB Motion: Man-to-Man,Ball Screen,,SLOB
+Cal Lutheran Kingsmen,H2,841.0,UW-Whitewater,Jaden Young,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,823.0,UW-Whitewater,Collin Madson,Foul,,53 Ram,Offense,2026-12-18,2,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,795.0,UW-Whitewater,Matthew Verkamp,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man (Flat Hedge),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,774.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Motion-zoom,Offense,2026-12-18,0,Motion-zoom,[app] 5 Out Motion-zoom: Man-to-Man,Flare,,Half court
+Cal Lutheran Kingsmen,H2,745.0,UW-Whitewater,Brock Marino,Make 2 Pts,,Hawkeye,Offense,2026-12-18,2,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
 Cal Lutheran Kingsmen,H2,717.0,UW-Whitewater,Darius Chestnut,Make 2 Pts,,Hawk,Offense,2026-12-18,2,Hawk,[app] Hawk: Man-to-Man,Down Screen,,Half court
-Cal Lutheran Kingsmen,H2,564.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Twins Left-Wrap,Offense,2026-12-18,3,Twins Left-Wrap,[app] Twins Left-Wrap: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,530.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,53 Ram,Offense,2026-12-18,3,53 Ram,[app] 53 Ram: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,501.0,UW-Whitewater,Cade Collins,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,485.0,UW-Whitewater,Darius Chestnut,Turnover,,Gold-Flip it,Offense,2026-12-18,0,Gold-Flip it,[app] Gold-Flip it: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,485.0,UW-Whitewater,Joseph Seifu,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,485.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Hawk,Offense,2026-12-18,2,Hawk,[app] Hawk: Man-to-Man,Down Screen,,Half court
-Cal Lutheran Kingsmen,H2,435.0,UW-Whitewater,Collin Madson,No Violation,,53 Ram,Offense,2026-12-18,,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,408.0,UW-Whitewater,Collin Madson,Turnover,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] 53 Ram: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,352.0,UW-Whitewater,Trent Grunewald,Make 2 Pts,,Zona,Offense,2026-12-18,2,Zona,[app] Zona: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,287.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,Hawkeye,Offense,2026-12-18,3,Hawkeye,[app] Hawkeye: Man-to-Man,,,ATO
-Cal Lutheran Kingsmen,H2,265.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,260.0,UW-Whitewater,Zavier Castillo,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
-Cal Lutheran Kingsmen,H2,247.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Motion-Zoom,Offense,2026-12-18,3,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,Down Screen,,Half court
-Cal Lutheran Kingsmen,H2,195.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold-BD,Offense,2026-12-18,0,Gold-BD,[app] Gold-BD: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,112.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,101.0,UW-Whitewater,Brock Marino,Make 2 Pts,,Zoom-Flair?,Offense,2026-12-18,2,Zoom-Flair?,[app] ATO 5 Out Zoom-Flair?: Man-to-Man,,,ATO
-Cal Lutheran Kingsmen,H2,80.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,Zoom,Offense,2026-12-18,0,Zoom,[app] 5 Out Zoom: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,58.0,UW-Whitewater,Brock Marino,Turnover,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
-Cal Lutheran Kingsmen,H2,35.0,UW-Whitewater,Aidan Crawford,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
-Cal Lutheran Kingsmen,H2,9.0,UW-Whitewater,Cody Shen,Foul,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
-Cal Lutheran Kingsmen,,,UW-Whitewater,Danny Ryan,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,668.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Twins Left-Wrap,Offense,2026-12-18,3,Twins Left-Wrap,[app] Twins Left-Wrap: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,627.0,UW-Whitewater,Kelton Mcewen,Make 3 Pts,,53 Ram,Offense,2026-12-18,3,53 Ram,[app] 53 Ram: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,592.0,UW-Whitewater,Cade Collins,Miss 2 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,575.0,UW-Whitewater,Darius Chestnut,Turnover,,Gold-Flip it,Offense,2026-12-18,0,Gold-Flip it,[app] Gold-Flip it: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,564.0,UW-Whitewater,Joseph Seifu,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,543.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Hawk,Offense,2026-12-18,2,Hawk,[app] Hawk: Man-to-Man,Down Screen,,Half court
+Cal Lutheran Kingsmen,H2,510.6,UW-Whitewater,Collin Madson,No Violation,,53 Ram,Offense,2026-12-18,,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,501.0,UW-Whitewater,Collin Madson,Turnover,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] 53 Ram: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,459.0,UW-Whitewater,Trent Grunewald,Make 2 Pts,,Zona,Offense,2026-12-18,2,Zona,[app] Zona: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,408.0,UW-Whitewater,Isaiah Robinson,Make 3 Pts,,Hawkeye,Offense,2026-12-18,3,Hawkeye,[app] Hawkeye: Man-to-Man,,,ATO
+Cal Lutheran Kingsmen,H2,352.0,UW-Whitewater,Isaiah Robinson,Miss 3 Pts,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,336.0,UW-Whitewater,Zavier Castillo,Turnover,,Motion,Offense,2026-12-18,0,Motion,[app] Offensive rebound Motion: Man-to-Man,Ball Screen,,Offensive rebound
+Cal Lutheran Kingsmen,H2,308.0,UW-Whitewater,Trent Grunewald,Make 3 Pts,,Motion-Zoom,Offense,2026-12-18,3,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,Down Screen,,Half court
+Cal Lutheran Kingsmen,H2,267.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,Gold-BD,Offense,2026-12-18,0,Gold-BD,[app] Gold-BD: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,247.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,53 Ram,Offense,2026-12-18,0,53 Ram,[app] I form 53 Ram: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,195.0,UW-Whitewater,Brock Marino,Make 2 Pts,,Zoom-Flair?,Offense,2026-12-18,2,Zoom-Flair?,[app] ATO 5 Out Zoom-Flair?: Man-to-Man,,,ATO
+Cal Lutheran Kingsmen,H2,135.0,UW-Whitewater,Darius Chestnut,Miss 3 Pts,,Zoom,Offense,2026-12-18,0,Zoom,[app] 5 Out Zoom: Full-court M2M Press - Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,112.0,UW-Whitewater,Brock Marino,Turnover,,Gold,Offense,2026-12-18,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Cal Lutheran Kingsmen,H2,101.0,UW-Whitewater,Aidan Crawford,Miss 3 Pts,,Motion,Offense,2026-12-18,0,Motion,[app] Motion: Man-to-Man (Switch),Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,27.0,UW-Whitewater,Cody Shen,Foul,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Cal Lutheran Kingsmen,H2,13.0,UW-Whitewater,Danny Ryan,Make 2 Pts,,Motion,Offense,2026-12-18,2,Motion,[app] Motion: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,1173.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,Motion-rhino,Offense,2026-12-19,0,Motion-rhino,[app] 5 Out Motion-rhino: Man-to-Man,,,Half court
+Caltech Beavers,H1,1097.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Motion-ds-bs,Offense,2026-12-19,0,Motion-ds-bs,[app] 5 Out Motion-ds-bs: Man-to-Man,,,Half court
+Caltech Beavers,H1,1055.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Zoom,Offense,2026-12-19,0,Zoom,[app] 5 Out Zoom: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,999.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,52 Ram,Offense,2026-12-19,2,52 Ram,[app] Ram 52 Ram: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,964.0,UW-Whitewater,Darius Chestnut,0 Pts,,bs,Offense,2026-12-19,0,bs,[app] 5 Out bs: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,919.0,UW-Whitewater,Collin Madson,Foul,,Motion-ds,Offense,2026-12-19,2,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,DHO,,ATO
+Caltech Beavers,H1,885.0,UW-Whitewater,Luke Paddock,Miss 3 Pts,,Cheetah,Offense,2026-12-19,0,Cheetah,[app] 5 Out Cheetah: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,836.0,UW-Whitewater,Luke Paddock,Miss 2 Pts,,51 Ram,Offense,2026-12-19,0,51 Ram,[app] Ram 51 Ram: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,770.0,UW-Whitewater,Zavier Castillo,Miss 2 Pts,,5 Out Motion,Offense,2026-12-19,0,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
+Caltech Beavers,H1,700.0,UW-Whitewater,Brock Marino,Non Shooting Foul,,Hawk,Offense,2026-12-19,0,Hawk,[app] Hawk: Man-to-Man,,,Half court
+Caltech Beavers,H1,629.0,UW-Whitewater,Luke Paddock,Make 2 Pts,,Motion-bs,Offense,2026-12-19,2,Motion-bs,[app] 5 Out Motion-bs: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,568.0,UW-Whitewater,Rashad Rogers,Miss 2 Pts,,Motion-GO,Offense,2026-12-19,0,Motion-GO,[app] 5 Out Motion-GO: Man-to-Man,,,Half court
+Caltech Beavers,H1,536.0,UW-Whitewater,Darius Chestnut,Miss 2 Pts,,Cheetah,Offense,2026-12-19,0,Cheetah,[app] 5 Out Cheetah: Man-to-Man,DHO,,Half court
+Caltech Beavers,H1,491.0,UW-Whitewater,Rashad Rogers,Turnover,,Motion-Rhino,Offense,2026-12-19,0,Motion-Rhino,[app] 5 Out Motion-Rhino: Man-to-Man,,,Half court
+Caltech Beavers,H1,418.0,UW-Whitewater,Trent Grunewald,Miss 3 Pts,,Motion-Dho,Offense,2026-12-19,0,Motion-Dho,[app] 5 Out Motion-Dho: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,390.5,UW-Whitewater,Tyshawn Teague-Johnson,No Violation,,Hawk,Offense,2026-12-19,,Hawk,[app] 5 Out Hawk: Man-to-Man,,,Half court
+Caltech Beavers,H1,311.0,UW-Whitewater,Brock Marino,Make 2 Pts,,Motion-ds,Offense,2026-12-19,2,Motion-ds,[app] 5 Out Motion-ds: Man-to-Man,,,Half court
+Caltech Beavers,H1,276.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Snap 10,Offense,2026-12-19,0,Snap 10,[app] 5 Out Snap 10: Man-to-Man,Down Screen,,Half court
+Caltech Beavers,H1,230.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Snap 30,Offense,2026-12-19,2,Snap 30,[app] 5 Out Snap 30: Man-to-Man,,,Half court
+Caltech Beavers,H1,183.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,Motion-Zoom,Offense,2026-12-19,0,Motion-Zoom,[app] 5 Out Motion-Zoom: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H1,60.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,Gold,Offense,2026-12-19,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H1,7.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,53 Ram,Offense,2026-12-19,0,53 Ram,[app] Ram 53 Ram: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H2,1156.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,Gold,Offense,2026-12-19,0,Gold,[app] Opener (2) Gold: Man-to-Man,,,Opener (2)
+Caltech Beavers,H2,1135.6,UW-Whitewater,Kelton Mcewen,No Violation,,Gold,Offense,2026-12-19,,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H2,1073.4,UW-Whitewater,Kelton Mcewen,Kicked Ball,,Gold-Flip it,Offense,2026-12-19,0,Gold-Flip it,[app] Gold-Flip it: Man-to-Man,,,Half court
+Caltech Beavers,H2,1039.0,UW-Whitewater,Rashad Rogers,Non Shooting Foul,,5 Out Motion,Offense,2026-12-19,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Caltech Beavers,H2,955.0,UW-Whitewater,Tyshawn Teague-Johnson,Non Shooting Foul,,Motion-Rhino,Offense,2026-12-19,0,Motion-Rhino,[app] 5 Out Motion-Rhino: Man-to-Man,,,Half court
+Caltech Beavers,H2,884.0,UW-Whitewater,Tyshawn Teague-Johnson,Non Shooting Foul,,Ram 51,Offense,2026-12-19,0,Ram 51,[app] Ram Ram 51: Man-to-Man,,,Half court
+Caltech Beavers,H2,838.0,UW-Whitewater,Brock Marino,Make 2 Pts,,5 Out Motion,Offense,2026-12-19,2,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Caltech Beavers,H2,808.0,UW-Whitewater,Brock Marino,Make 2 Pts,,5 Out Motion,Offense,2026-12-19,2,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H2,785.0,UW-Whitewater,Collin Madson,Non Shooting Foul,,5 Out Motion,Offense,2026-12-19,0,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Caltech Beavers,H2,731.0,UW-Whitewater,Brock Marino,Foul,,Hawkeye,Offense,2026-12-19,0,Hawkeye,[app] Hawkeye: Man-to-Man,,,Half court
+Caltech Beavers,H2,683.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,Gold,Offense,2026-12-19,2,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H2,639.0,UW-Whitewater,Luke Paddock,Miss 2 Pts,,Gold,Offense,2026-12-19,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H2,590.0,UW-Whitewater,Tyshawn Teague-Johnson,Foul,,Gold,Offense,2026-12-19,2,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H2,549.0,UW-Whitewater,Brock Marino,Foul,,5 Out Motion,Offense,2026-12-19,1,Motion,[app] 5 Out Motion: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H2,498.0,UW-Whitewater,Zavier Castillo,Make 2 Pts,,5 Out Motion,Offense,2026-12-19,2,Motion,[app] 5 Out Motion: Man-to-Man,DHO,,Half court
+Caltech Beavers,H2,463.0,UW-Whitewater,Zavier Castillo,Miss 2 Pts,,Gold,Offense,2026-12-19,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H2,435.0,UW-Whitewater,Tyshawn Teague-Johnson,Make 2 Pts,,5 Out Motion,Offense,2026-12-19,2,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Caltech Beavers,H2,390.0,UW-Whitewater,Tyshawn Teague-Johnson,Miss 2 Pts,,DG,Offense,2026-12-19,0,DG,[app] ATO 5 Out DG: Man-to-Man,,,ATO
+Caltech Beavers,H2,339.0,UW-Whitewater,Brock Marino,Miss 3 Pts,,40 Hawk,Offense,2026-12-19,0,40 Hawk,[app] 40 Hawk: Man-to-Man,,,Half court
+Caltech Beavers,H2,285.0,UW-Whitewater,Luke Paddock,Make 3 Pts,,Gold,Offense,2026-12-19,3,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H2,245.0,UW-Whitewater,Luke Paddock,Make 3 Pts,,Hawkeye,Offense,2026-12-19,3,Hawkeye,[app] Hawkeye: Man-to-Man,Ball Screen,,Half court
+Caltech Beavers,H2,229.2,UW-Whitewater,Luke Paddock,No Violation,,5 Out Motion,Offense,2026-12-19,,Motion,[app] 5 Out Motion: Man-to-Man,,,Half court
+Caltech Beavers,H2,147.0,UW-Whitewater,Trent Grunewald,Miss 2 Pts,,Gold,Offense,2026-12-19,0,Gold,[app] Gold: Man-to-Man,,,Half court
+Caltech Beavers,H2,95.0,UW-Whitewater,Luke Paddock,Turnover,,Gold,Offense,2026-12-19,0,Gold,[app] Gold: Man-to-Man,Ball Screen,,Half court

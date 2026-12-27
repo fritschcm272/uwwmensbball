@@ -1,3 +1,5 @@
 opponent,file,severity,check,detail
-Coe Kohawks,scouting_brief_Coe_Kohawks.html,note,numbers,"""0 of 0"" in: ... 0 of 1, pull-up in isolation 0 of 0 (fouled 1) -- 11 of 29 in all..."
-Coe Kohawks,scouting_brief_Coe_Kohawks.html,note,consistency,"our defense average (all) is printed as 0.81, 0.83 -- one pool, one number"
+Coe Kohawks,scouting_brief_Coe_Kohawks.html,note,numbers,"""0 of 0"" in: ... 0 of 1, pull-up in isolation 0 of 0 (fouled 1), attacks the close..."
+Coe Kohawks,scouting_brief_Coe_Kohawks.html,note,numbers,"""0 of 0"" in: ... 0 of 1, pull-up in isolation 0 of 0 (fouled 1), attacks the close..."
+Coe Kohawks,scouting_brief_Coe_Kohawks.html,problem,consistency,"our offense average (all) is printed as 0.85, 0.87 -- one pool, one number"
+Coe Kohawks,scouting_brief_Coe_Kohawks.html,problem,consistency,"their offense average (all) is printed as 0.84, 0.89 -- one pool, one number"

@@ -1,4 +1,3 @@
 opponent,situation,ppp,primary_actions,note,is_sample
-Coe Kohawks,Leading by 10+,0.85,"Slows down, more Hi-Lo DHO",Stops running in transition,True
-Coe Kohawks,Trailing by 10+,1.15,"More ball screens, faster pace",Dominic Rhoden takes over possessions,True
-Coe Kohawks,"Clutch (last 5 min, margin ≤ 8)",0.97,Isolation for Dominic Rhoden,Goes away from their sets late,True
+Coe Kohawks,Leading by 10+,0.93,"Motion (13x), 77 (4x)",29 Poss (their overall 0.89 PPP),False
+Coe Kohawks,Trailing by 10+,0.9,Motion (30x),30 Poss (their overall 0.89 PPP),False

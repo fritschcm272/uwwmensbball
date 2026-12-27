@@ -1,6 +1,7 @@
 opponent,clip_group,clips,who_watches,is_sample
-Coe Kohawks,Their base offense (5-Out Motion),6,Whole team,True
-Coe Kohawks,Kanyon Bryte post touches and offensive rebounds,5,Bigs,True
-Coe Kohawks,BLOB / SLOB / ATO,8,Whole team,True
-Coe Kohawks,Their ball-screen coverage vs us-type guards,5,Guards,True
-Coe Kohawks,Press break and 1-2-1-1,4,Whole team,True
+Coe Kohawks,Motion (Half court),56,Whole team -- scout team runs it,False
+Coe Kohawks,Ram (Half court),9,Whole team -- scout team runs it,False
+Coe Kohawks,Zaga (Half court),8,Whole team -- scout team runs it,False
+Coe Kohawks,UCLA (Half court),6,Whole team -- scout team runs it,False
+Coe Kohawks,Spain (Opener (2)),2,Whole team,False
+Coe Kohawks,Chin Motion (Opener (2)),1,Whole team,False
