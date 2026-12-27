@@ -1,0 +1,105 @@
+{
+ "kind": "coverage_feedback",
+ "game": "Tagging Ball Screens Model Feedback",
+ "run": "20261227_183022",
+ "coach": "Guest",
+ "saved": "2026-12-27T20:13:36+00:00",
+ "marks": [
+  {
+   "clip_key": "2026-02-24|28|4 Mike Vuckovic > Hand Off > From Stationary > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "screen_at": 6.8,
+   "ball_xy": [
+    0.744,
+    0.447
+   ],
+   "big_xy": [
+    0.608,
+    0.438
+   ]
+  },
+  {
+   "clip_key": "2026-11-07|70|30 Seth Bunders > ISO > Right > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "screen_at": 13.2,
+   "ball_xy": [
+    0.354,
+    0.596
+   ],
+   "big_xy": [
+    0.321,
+    0.551
+   ]
+  },
+  {
+   "clip_key": "2026-12-05|15|13 Mike Okello > ISO > Left > Drives Right > Defense Commits > Turnover",
+   "screen_at": 14.6,
+   "ball_xy": [
+    0.237,
+    0.582
+   ],
+   "big_xy": [
+    0.32,
+    0.564
+   ]
+  },
+  {
+   "clip_key": "2026-11-28|3|15 Collin Madson > No Play Type > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts",
+   "screen_at": 19.4,
+   "ball_xy": [
+    0.258,
+    0.318
+   ],
+   "big_xy": [
+    0.322,
+    0.369
+   ]
+  },
+  {
+   "clip_key": "2026-11-11|30|10 Chris Ketchum > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+   "screen_at": 1.6,
+   "ball_xy": [
+    0.769,
+    0.614
+   ],
+   "big_xy": [
+    0.713,
+    0.581
+   ]
+  },
+  {
+   "clip_key": "2026-11-11|6|40 Aidyn Boone > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
+   "screen_at": null
+  },
+  {
+   "clip_key": "2026-02-26|6|4 Mason Dopirak > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts",
+   "screen_at": null
+  },
+  {
+   "clip_key": "2026-11-28|16|15 Collin Madson > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Jr Lukenbill > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "screen_at": 18.3,
+   "ball_xy": [
+    0.103,
+    0.744
+   ],
+   "big_xy": [
+    0.148,
+    0.597
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|6|2 Kelton Mcewen > Hand Off > From Dribble > Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
+   "screen_at": null
+  },
+  {
+   "clip_key": "2026-11-07|18|34 Jackson Flowers > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+   "screen_at": 6.4,
+   "ball_xy": [
+    0.84,
+    0.586
+   ],
+   "big_xy": [
+    0.684,
+    0.546
+   ]
+  }
+ ]
+}
