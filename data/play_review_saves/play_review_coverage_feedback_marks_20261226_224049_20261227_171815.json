@@ -1,0 +1,49 @@
+{
+ "kind": "coverage_feedback",
+ "game": "Tagging Model Feedback",
+ "run": "20261226_224049",
+ "coach": "Guest",
+ "saved": "2026-12-27T17:18:15+00:00",
+ "marks": [
+  {
+   "clip_key": "2026-01-03|116|2 Joey LaChapell > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Nate Nazos > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "screen_at": 7.0
+  },
+  {
+   "clip_key": "2026-12-18|117|0 Tony Angelo > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Jaden Young > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Make 2 Pts",
+   "screen_at": 17.1
+  },
+  {
+   "clip_key": "2026-12-12|22|1 Elijah Sykes > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Luciano Guerrazzi > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "screen_at": 9.4
+  },
+  {
+   "clip_key": "2026-12-05|11|11 Sean Shenker > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "screen_at": 3.9
+  },
+  {
+   "clip_key": "2026-11-28|30|12 Porter Kretschman > Non Possession > Non Shooting Foul",
+   "screen_at": 12.1
+  },
+  {
+   "clip_key": "2026-11-24|75|22 Trey Luehring > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Turnover",
+   "screen_at": 14.9
+  },
+  {
+   "clip_key": "2026-11-07|17|2 Kelton Mcewen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 25 Taveon Vann > P&R Roll Man > Rolls to Basket > Foul",
+   "screen_at": 14.6
+  },
+  {
+   "clip_key": "2026-01-03|136|21 Carter Thomas > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
+   "screen_at": 5.1
+  },
+  {
+   "clip_key": "2026-12-18|139|15 Cody Shen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Joseph Seifu > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "screen_at": 9.2
+  },
+  {
+   "clip_key": "2026-12-12|96|0 Adam Dugener > Non Possession > No Violation",
+   "screen_at": 12.6
+  }
+ ]
+}
