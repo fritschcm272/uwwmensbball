@@ -1247,6 +1247,12 @@ def _pl_team_label(csv_team, labels):
     # enough. The mascot (a label's last word) no longer decides a match on its own: the school's words must overlap, unless
     # the clip's Team is the mascot alone. Carroll (WI) Pioneers / UW-Platteville Pioneers had the same exposure.
     best, score = None, 0
+    # (12/26) a school FastScout writes as its initials: "Milwaukee School of Engineering" = "MSOE Raiders"
+    _ini = "".join(w[0] for w in re.findall(r"[a-z]+", str(csv_team).lower()))
+    for lab in labels:
+        _l0 = (re.findall(r"[A-Za-z]+", str(lab)) or [""])[0]
+        if len(_l0) >= 3 and _l0.isupper() and _l0.lower() == _ini:
+            return lab
     for lab in labels:
         lw_l = [w for w in re.findall(r"[a-z]+", str(lab).lower()) if len(w) > 2]
         lw = set(lw_l)
@@ -1257,6 +1263,189 @@ def _pl_team_label(csv_team, labels):
         if s > score:
             best, score = lab, s
     return best
+
+
+# CONFIRMED BUG (fixed 12/26, "Correct everything"): the half and clock on a clip came from Synergy's own log, and that clock runs fast --
+# 0:00 in the Hope game with 1:22 left to play, Coe @ MSOE almost two minutes off; only 28% of our shots and turnovers were within
+# 10 s of the play-by-play, and once Synergy's clock ran out the rest of the half was logged as the next one. Everything matched BY
+# that clock ("player + clock", "clock + result") could land on another play. A game's clips and its play-by-play are both in game
+# order, so they are now lined up play by play -- same player, same result, never going back in time -- and each clip takes the
+# half and clock of its play; clips with no play of their own are placed between their neighbors by where they are in the video.
+# Synergy's own half / clock are kept (synergy_period, synergy_clock_s): its lineup and play-id files are on that clock.
+import numpy as np
+
+_PL_CLOCK_LOG = []
+
+
+def _pl_align_game(C, E):
+    """One game's clips and play-by-play -> ({clip: event} pairs, {clip: (period, seconds left)}), or None when they don't line up."""
+    if C.empty or E is None or E.empty or not {"event_order", "event_type", "player", "period", "time_remaining_seconds"} <= set(E.columns):
+        return None
+    E = E.assign(_eo=pd.to_numeric(E["event_order"], errors="coerce"), es_=pd.to_numeric(E["time_remaining_seconds"], errors="coerce"))
+    E = E[E["_eo"].notna() & E["es_"].notna() & E["period"].notna()].sort_values("_eo", kind="stable")
+    pers, start = list(dict.fromkeys(E["period"].astype(str))), {}
+    if not pers:
+        return None
+    length = lambda q: 300.0 if str(q).upper().startswith("OT") else 1200.0
+    t0 = 0.0
+    for q in sorted(pers, key=lambda q: (0 if q == "H1" else 1 if q == "H2" else 2, q)):
+        start[q] = t0
+        t0 += length(q)
+
+    def back(e_):
+        q = [k for k in sorted(start, key=start.get) if start[k] <= e_ + 1e-6][-1]
+        if e_ <= start[q] + 1e-6 and start[q] > 0:                   # exactly the end of the half before
+            q = [k for k in sorted(start, key=start.get) if start[k] < start[q]][-1]
+        return q, round(max(0.0, start[q] + length(q) - e_), 1)
+    nm = lambda x: re.sub(r"[^a-z]", "", str(x or "").lower())
+    kind = {"made_shot": "make", "missed_shot": "miss", "turnover": "turn", "free_throw_made": "ft", "free_throw_missed": "ft"}
+    plays, seen_ft = [], None
+    for i, r in zip(E.index, E.itertuples(index=False)):
+        k = kind.get(str(r.event_type))
+        if not k or not nm(r.player):
+            continue
+        el = start[str(r.period)] + length(r.period) - r.es_
+        if k == "ft":                                               # a trip to the line is one play: its first free throw
+            if seen_ft == (nm(r.player), el):
+                continue
+            seen_ft = (nm(r.player), el)
+        plays.append((i, el, nm(r.player), k))
+
+    def ck(v):
+        t = str(v or "").strip().lower()
+        if t.startswith(("make", "miss")):
+            return t[:4]
+        if t.startswith("turnover"):
+            return "turn"
+        return "ft" if (t.startswith("foul") or t == "shooting foul" or re.match(r"^\d pts?$", t)) else None
+    cn = pd.to_numeric(C["clip_number"], errors="coerce") if "clip_number" in C.columns else pd.Series(np.nan, index=C.index)
+    vid = pd.to_numeric(C["_vs"], errors="coerce") if "_vs" in C.columns else pd.Series(np.nan, index=C.index)
+    use_vid = vid.notna().mean() >= 0.9
+    pos = (vid if use_vid else cn).dropna().sort_values(kind="stable")
+    if len(pos) < 20:
+        return None
+    cl = [(i, x, nm(C.at[i, "player"]), ck(C.at[i, "result"])) for i, x in pos.items()]
+    cl = [c for c in cl if c[2] and c[3]]
+    half, sv = None, pos.to_numpy()
+    if use_vid and len(sv) > 40:                                    # halftime, when it is in the video: 5+ minutes with no play
+        gp = np.diff(sv)
+        lo, hi = int(len(sv) * .3), int(len(sv) * .7)
+        b = lo + int(np.argmax(gp[lo:hi]))
+        if gp[b] >= 300:
+            half = (sv[b] + sv[b + 1]) / 2
+    desc = E["video_description"].map(_pl_norm).to_dict() if "video_description" in E.columns else {}
+    sig = {i: _pl_norm(C.at[i, "synergy_string"]) for i, *_ in cl} if "synergy_string" in C.columns else {}
+    N, M = len(cl), len(plays)
+    ok = lambda c, p: c[2] == p[2] and c[3] == p[3] and (half is None or (c[1] < half) == (p[1] <= 1200))
+    wt = lambda c, p: (0.9 if c[3] == "ft" else 1.0) + (0.01 if sig.get(c[0]) and sig.get(c[0]) == desc.get(p[0]) else 0.0)
+    S = [[0.0] * (M + 1) for _ in range(N + 1)]
+    for x in range(N - 1, -1, -1):
+        c, row, nxt = cl[x], S[x], S[x + 1]
+        for y in range(M - 1, -1, -1):
+            v = nxt[y] if nxt[y] >= row[y + 1] else row[y + 1]
+            if ok(c, plays[y]):
+                w = nxt[y + 1] + wt(c, plays[y])
+                v = w if w > v else v
+            row[y] = v
+    x = y = 0
+    got = {}
+    while x < N and y < M:
+        c, p = cl[x], plays[y]
+        if ok(c, p) and abs(S[x][y] - S[x + 1][y + 1] - wt(c, p)) < 1e-9:
+            got[c[0]] = (c[1], p[1], p[0])
+            x, y = x + 1, y + 1
+        elif S[x + 1][y] >= S[x][y + 1]:
+            x += 1
+        else:
+            y += 1
+    if len(got) < 15 or len(got) < 0.5 * min(N, M):
+        return None                                                 # not the same game, or too little to go by
+    ax, ae = [g[0] for g in got.values()], list(np.maximum.accumulate([g[1] for g in got.values()]))
+    if half is not None:
+        ax += [float(sv[sv < half][-1]) + 5, float(sv[sv > half][0]) - 15]
+        ae += [1199.0, 1200.5]
+    o = np.argsort(ax, kind="stable")
+    ax, ae = np.array(ax, float)[o], np.array(ae, float)[o]
+    clock = {}
+    for i, x in pos.items():
+        if i in got:
+            e = E.loc[got[i][2]]
+            clock[i] = (e["period"], float(e["es_"]))
+        elif x < ax[0]:
+            clock[i] = back(max(1.0, ae[0] - 15))
+        elif x > ax[-1]:
+            q, c_ = back(ae[-1])
+            clock[i] = (q, max(0.0, c_ - 15))
+        else:
+            clock[i] = back(float(np.interp(x, ax, ae)))
+    return {i: g[2] for i, g in got.items()}, clock
+
+
+def _pl_syn_clock(r):
+    """The clip's half and clock as Synergy logged them (its lineup / play-id files use that clock)."""
+    s_ = pd.to_numeric(r.get("synergy_clock_s"), errors="coerce")
+    if pd.notna(s_):
+        return r.get("synergy_period"), s_
+    return r.get("period"), pd.to_numeric(r.get("time_remaining_seconds"), errors="coerce")
+
+
+def _pl_true_clock(clips, by_game):
+    """Every game's clips on the play-by-play's clock -> (clips, {clip: event} for all of them, the games that were lined up)."""
+    clips = clips.copy()
+    if "synergy_clock_s" not in clips.columns:
+        clips["synergy_period"], clips["synergy_clock_s"] = clips["period"], clips["time_remaining_seconds"]
+    pairs, done = {}, set()
+    if clips.empty or "clip_number" not in clips.columns:
+        return clips, pairs, done
+    clips["period"], clips["time_remaining_seconds"] = clips["period"].astype(object), clips["time_remaining_seconds"].astype(object)
+    # (the fuller copy of a game first: UWW @ Carroll is on file under two codes, and a play goes to one clip only)
+    for (gd, gc), C in sorted(clips.groupby(["game_date", _pl_txt(clips["game_code"])]), key=lambda kv: -len(kv[1])):
+        E = by_game.get(gd)
+        try:
+            hit = _pl_align_game(C, E) if E is not None else None
+        except Exception as e:
+            print(f"  (game clock: {gd} {gc} left on Synergy's -- {type(e).__name__}: {e})", flush=True)
+            hit = None
+        if not hit:
+            continue
+        was = pd.to_numeric(C["synergy_clock_s"], errors="coerce")
+        off = [abs(hit[1][i][1] - was[i]) for i in hit[0] if pd.notna(was[i]) and str(hit[1][i][0]) == str(C.at[i, "synergy_period"])]
+        pairs.update(hit[0])
+        done.add((gd, gc))
+        for i, (q, c_) in hit[1].items():
+            clips.at[i, "period"], clips.at[i, "time_remaining_seconds"] = q, c_
+        _PL_CLOCK_LOG.append((str(gd), gc, len(hit[0]), float(np.median(off)) if off else 0.0))
+    return clips, pairs, done
+
+
+def _pl_shared_points(clips, ev, scoring):
+    """{clip: points} for clips that share a team and a clock time: every basket / free throw goes to ONE of them.
+    CONFIRMED BUG (fixed 12/26, "Correct everything"): each of them got everything scored at that moment -- a foul on the floor and the
+    three made off the inbound at 3:55 counted 6 points, a missed three and the putback both counted the basket. A score goes to the clip
+    matched to that very play, else to the same player's clip, else to the last clip before it."""
+    out = {}
+    if scoring.empty or "event_order" not in ev.columns:
+        return out
+    hit = clips[clips["event_index"].notna()]
+    if hit.empty:
+        return out
+    k = ["game_date", "team", "period", "time_remaining_seconds"]
+    at = ev.loc[list(hit["event_index"])]
+    tab = pd.DataFrame({"clip": list(hit.index), "event": list(at.index), "who": at["player"].astype(str).str.lower().values,
+                        "o": pd.to_numeric(at["event_order"], errors="coerce").values, "gc": hit["game_code"].astype(str).values,
+                        **{c: at[c].values for c in k}})
+    made = {key: g for key, g in scoring.groupby(k)}
+    for key, g in tab.groupby(k + ["gc"]):                          # (a game on file under two codes: each copy is counted by itself)
+        if len(g) < 2:
+            continue
+        out.update({c: 0 for c in g["clip"]})
+        g = g.sort_values("o")
+        for i, s_ in (made[key[:4]].iterrows() if key[:4] in made else ()):
+            o, who = pd.to_numeric(s_["event_order"], errors="coerce"), str(s_["player"]).lower()
+            own, same, before = g[g["event"] == i], g[g["who"] == who], g[g["o"] <= o]
+            pick = own if len(own) else (same.iloc[[(same["o"] - o).abs().argmin()]] if len(same) else before.tail(1) if len(before) else g.head(1))
+            out[pick["clip"].iloc[0]] += int(s_["_pts"])
+    return out
 
 
 def _pl_match(clips, events, offense_label_for):
@@ -1281,7 +1470,21 @@ def _pl_match(clips, events, offense_label_for):
     _ft_rates = _pl_ft_rates(events)     # (12/5) free-throw rates for the shooting fouls the play-by-play didn't match
     by_game = {g: grp for g, grp in ev.groupby("game_date")} if not ev.empty else {}
     used = set()
+    clips, _pairs, _lined = _pl_true_clock(clips, by_game)
+    for i, e_ in _pairs.items():                       # the plays lined up in game order come first
+        c, e = clips.loc[i], ev.loc[e_]
+        team = offense_label_for(c, set(by_game[c["game_date"]]["team"].dropna().unique())) or c["team"]
+        if team is not None and str(team) != str(e["team"]):
+            continue                                   # (the same name on both teams)
+        if e_ in used:
+            continue
+        clips.at[i, "team"] = team if team is not None else e["team"]
+        clips.at[i, "event_index"] = e_
+        clips.at[i, "matched_by"] = "synergy string" if e["_desc"] and e["_desc"] == _pl_norm(c.get("synergy_string")) else "game order"
+        used.add(e_)
     for i, c in clips.iterrows():
+        if pd.notna(c["event_index"]):
+            continue
         grp = by_game.get(c["game_date"])
         if grp is None:
             continue
@@ -1311,6 +1514,8 @@ def _pl_match(clips, events, offense_label_for):
                 best, how = same.index[0], "player + clock"
             else:
                 near = cand[cand["_ok"] & (cand["_dt"] <= 3)].sort_values("_dt")
+                if (c["game_date"], str(c.get("game_code"))) in _lined:
+                    near = near.iloc[0:0]              # lined up already: another player's play is not this one
                 if not near.empty:
                     best, how = near.index[0], "clock + result"
         if best is not None:
@@ -1360,9 +1565,15 @@ def _pl_match(clips, events, offense_label_for):
                 clips.at[i, "matched_by"] = how_
                 e = ev.loc[best]
                 for col in ("period", "time_remaining_seconds", "time_remaining"):
-                    if col in clips.columns and col in e.index and (pd.isna(c.get(col)) or c.get(col) in (None, "")):
+                    if col in clips.columns and col in e.index and ((c["game_date"], str(c.get("game_code"))) in _lined
+                                                                    or pd.isna(c.get(col)) or c.get(col) in (None, "")):
                         clips.at[i, col] = e[col]
     # Points from the play-by-play: everything the offense scored at the matched event's clock stamp.
+    for i in clips.index[clips["matched_by"].eq("player + clock")]:
+        if (clips.at[i, "game_date"], str(clips.at[i, "game_code"])) in _lined:
+            _e = ev.loc[clips.at[i, "event_index"]]
+            clips.at[i, "period"], clips.at[i, "time_remaining_seconds"] = _e["period"], _e["time_remaining_seconds"]
+    clips["time_remaining_seconds"] = pd.to_numeric(clips["time_remaining_seconds"], errors="coerce")
     scoring = ev[ev["event_type"].isin(["made_shot", "free_throw_made"])].copy() if not ev.empty else pd.DataFrame()
     pts_at = {}
     if not scoring.empty:
@@ -1370,6 +1581,7 @@ def _pl_match(clips, events, offense_label_for):
             lambda r: 1 if r["event_type"] == "free_throw_made"
             else int(pd.to_numeric(pd.Series([r.get("shot_type")]), errors="coerce").fillna(2).iloc[0]), axis=1)
         pts_at = scoring.groupby(["game_date", "team", "period", "time_remaining_seconds"])["_pts"].sum().to_dict()
+    _split = _pl_shared_points(clips, ev, scoring)
     # the matched event's event_order -- a stable link from a clip to its play-by-play row (the app's play-by-play
     # opens each play's possession replay with it; requested)
     clips["pbp_event_order"] = pd.NA
@@ -1377,7 +1589,8 @@ def _pl_match(clips, events, offense_label_for):
         if pd.notna(c["event_index"]):
             e = ev.loc[c["event_index"]]
             clips.at[i, "pbp_event_order"] = e.get("event_order")
-            clips.at[i, "points"] = int(pts_at.get((e["game_date"], e["team"], e["period"], e["time_remaining_seconds"]), 0))
+            clips.at[i, "points"] = (_split[i] if i in _split else
+                                     int(pts_at.get((e["game_date"], e["team"], e["period"], e["time_remaining_seconds"]), 0)))
             clips.at[i, "points_source"] = "play-by-play"
         else:
             p = _pl_result_points(c["result"])
@@ -1437,6 +1650,73 @@ def _pl_ft_estimate(c, rates):
     if pct is None:
         pct, how = float(globals().get("PL_FT_PCT_DEFAULT", 0.70)), "a default"
     return round(base + n_ft * pct, 2), f"estimated free throws ({n_ft} at {how} {100 * pct:.0f}%)"
+
+
+def _pl_situation_by_clock(clips, events):
+    """The game situation (clutch, up / down 10+) of clips with no play of their own, from the score at their moment.
+    CONFIRMED BUG (fixed 12/26, "Correct everything"): only a clip matched to a play had one, so 21 of our possessions sitting between
+    two clutch possessions were missing from every clutch number."""
+    out = clips["game_situation"].copy() if "game_situation" in clips.columns else pd.Series(None, index=clips.index, dtype=object)
+    need = {"game_date", "period", "time_remaining_seconds", "uww_score", "opp_score", "event_order"}
+    if events is None or events.empty or not need <= set(events.columns):
+        return out
+    ev = events[events["uww_score"].notna() & events["opp_score"].notna() & events["time_remaining_seconds"].notna()]
+    games = {k: g.sort_values("event_order") for k, g in ev.groupby("game_date")}
+    rank = lambda q: {"H1": 1, "H2": 2}.get(str(q), 3 + (int(str(q)[2:] or 1) if str(q).startswith("OT") else 0))
+    n = 0
+    for i in clips.index[clips["event_index"].isna() & clips["time_remaining_seconds"].notna() & clips["period"].notna()]:
+        g = games.get(clips.at[i, "game_date"])
+        if g is None:
+            continue
+        q, t = rank(clips.at[i, "period"]), float(clips.at[i, "time_remaining_seconds"])
+        rk = g["period"].map(rank)
+        before = g[(rk < q) | ((rk == q) & (pd.to_numeric(g["time_remaining_seconds"], errors="coerce") > t))]
+        u, o = (before.iloc[-1]["uww_score"], before.iloc[-1]["opp_score"]) if len(before) else (0, 0)
+        out.at[i] = _gs_situation({"uww_score": u, "opp_score": o, "period": clips.at[i, "period"], "time_remaining_seconds": t})
+        n += out.at[i] is not None
+    if n:
+        print(f"  Game situation from the clock and score for {n} clip(s) with no play of their own", flush=True)
+    return out
+
+
+def _pl_saved_clocks(clips):
+    """Games of teams we aren't scouting this run (Film Tagging's games for later opponents) on the real clock too, from the play-by-play
+    an earlier run saved for either team (inputs\\_film_pbp\\<season>\\opp_*.pkl). Only the half and clock: nothing is matched."""
+    try:
+        root, frames = os.path.join(INPUT_DIR, "_film_pbp"), []
+        days = set(pd.to_datetime(clips["game_date"], errors="coerce").dt.strftime("%Y-%m-%d").dropna())
+        for f in sorted(glob.glob(os.path.join(root, "*", "opp_*.pkl"))):
+            try:
+                e = pd.read_pickle(f)
+            except Exception:
+                continue
+            if not isinstance(e, pd.DataFrame) or e.empty or "game_date" not in e.columns:
+                continue
+            e = e[pd.to_datetime(e["game_date"], errors="coerce").dt.strftime("%Y-%m-%d").isin(days)]
+            frames += [g for _, g in e.groupby("game_date")]
+        out = clips
+        for E in frames:                                            # one team's one game: only the clips it lines up with move
+            d = pd.to_datetime(E["game_date"].iloc[0]).strftime("%Y-%m-%d")
+            m = pd.to_datetime(out["game_date"], errors="coerce").dt.strftime("%Y-%m-%d").eq(d)
+            if "_clk_done" in out.columns:
+                m &= ~out["_clk_done"].eq(True)
+            if not m.any():
+                continue
+            sub, _, done = _pl_true_clock(out[m], {k: E for k in out.loc[m, "game_date"].unique()})
+            out = out.copy() if out is clips else out
+            for c in ("synergy_period", "synergy_clock_s", "_clk_done"):
+                if c not in out.columns:
+                    out[c] = None
+            for c in ("period", "time_remaining_seconds", "synergy_period", "synergy_clock_s"):
+                out[c] = out[c].astype(object)
+                out.loc[sub.index, c] = sub[c]
+            ok = [(k, str(g)) in done for k, g in zip(sub["game_date"], sub["game_code"])]
+            out.loc[sub.index[ok], "_clk_done"] = True
+        out["time_remaining_seconds"] = pd.to_numeric(out["time_remaining_seconds"], errors="coerce")
+        return out.drop(columns=["_clk_done"], errors="ignore")
+    except Exception as e:
+        print(f"  (game clock of the other games left on Synergy's -- {type(e).__name__}: {e})", flush=True)
+        return clips
 
 
 def _pl_lineup_for(clips, events, lineup_col):
@@ -3645,7 +3925,8 @@ def _pl_untagged_from_frames(tagged):
                          "player": str(r.get("player") or "").strip(), "result": str(r.get("result") or "").strip(),
                          "game_code": r.get("clip_game"), "synergy_string": desc,
                          "synergy_play_type": (re.findall(r"^\s*\d*\s*[^>]+>\s*([^>]+?)\s*(?:>|$)", desc) or [None])[0],
-                         "clip_number": int(n), "_file": "(captured clips, no Title)", "_untagged": True,
+                         "clip_number": int(n), "_vs": r.get("video_start_s"),
+                         "_file": "(captured clips, no Title)", "_untagged": True,
                          "_bank": _bk is not None})
     out = pd.DataFrame(rows)
     if not out.empty:
@@ -3775,6 +4056,7 @@ if not _pl_uww.empty:
     _pl_uww["defense_lineup"] = _pl_uww_their5.where(_pl_uww_off, _pl_uww["on_court_lineup"])
     _pl_uww["personnel_grouping_type"] = _pl_uww["on_court_lineup"].apply(lambda lu: _pg_grouping_label(lu, _pg_uww_bigs))
     _pl_uww["game_situation"] = _pl_lineup_for(_pl_uww, pbp_events, "game_situation")
+    _pl_uww["game_situation"] = _pl_situation_by_clock(_pl_uww, pbp_events)
     _pl_uww["shot_clock_used"] = _pl_lineup_for(_pl_uww, pbp_events, "shot_clock_used")
     _pl_uww["shot_clock_max"] = _pl_lineup_for(_pl_uww, pbp_events, "shot_clock_max")
     _pl_uww = _pl_infer_situation(_pl_uww, pbp_events)
@@ -3783,6 +4065,25 @@ if not _pl_uww.empty:
 
 # ---- Upcoming opponent --------------------------------------------------------------------------------
 _pl_opp_raw = _pl_split["Opponent"]
+# CONFIRMED BUG (fixed 12/26, found with "Why am I missing a lot of the Offensive stuff from the latest COE, St. Norberts, and
+# Hamline scouting reports"): a clip whose Team matched no known name was treated like a BLANK Team -- "assumed offense" of the
+# scouted team. All 84 of MSOE's possessions in Coe @ MSOE counted as Coe's, and with no play-by-play every River Falls
+# possession counted as Hamline's. In a game where other clips do name the scouted team, a different name is the other team.
+_PL_OPP_GAMES = set()
+if upcoming_opponent_short and not _pl_opp_raw.empty and "Team" in _pl_opp_raw.columns:
+    for _, _pog in _pl_opp_raw.groupby(_pl_txt(_pl_opp_raw["game_code"]) + "|" + _pl_txt(_pl_opp_raw["game_date"])):
+        if any(_pl_team_label(t_, {upcoming_opponent_short}) for t_ in _pog["Team"].dropna().astype(str).unique()):
+            _PL_OPP_GAMES.add((str(_pog["game_code"].iloc[0]), str(_pog["game_date"].iloc[0])))
+
+
+def _pl_opp_offense_label(c, labels):
+    lab = _pl_team_label(c["Team"], labels)
+    t = "" if pd.isna(c["Team"]) else str(c["Team"]).strip()
+    if lab is None and t and (str(c.get("game_code")), str(c.get("game_date"))) in _PL_OPP_GAMES:
+        return t
+    return lab
+
+
 _pl_opp_roster = (set(pbp_events_upcoming["player"].dropna().astype(str))
                   if not pbp_events_upcoming.empty else set())
 _pl_opp = _pl_decode_all(_pl_opp_raw, _pl_opp_roster | set(_pl_opp_raw.get("player", [])))
@@ -3800,8 +4101,7 @@ if not _pl_opp.empty:
                             f"check the Team column. Opponent play calls skipped.")
         _pl_opp = pd.DataFrame()
 if not _pl_opp.empty:
-    _pl_opp = _pl_match(_pl_opp, pbp_events_upcoming,
-                        lambda c, labels: _pl_team_label(c["Team"], labels))
+    _pl_opp = _pl_match(_pl_opp, pbp_events_upcoming, _pl_opp_offense_label)
     _pl_opp["side"] = "Opponent"
     _pl_opp = _pl_possession_side(_pl_opp, upcoming_opponent_short)
     _pl_opp_off = _pl_opp["possession_side"] == "Offense"
@@ -3809,6 +4109,11 @@ if not _pl_opp.empty:
     _pl_up_opp = (pbp_events_upcoming.dropna(subset=["game_date"]).groupby("game_date")["opponent"].first().to_dict()
                   if not pbp_events_upcoming.empty else {})
     _pl_opp["opponent"] = _pl_opp["game_date"].map(_pl_up_opp)
+    # (12/26) no play-by-play for the date: the other team is the one its clips name
+    for _, _oi in _pl_opp[_pl_opp["opponent"].isna()].groupby(["game_code", "game_date"], dropna=False).groups.items():
+        _on = _pl_opp.loc[_oi][~_pl_opp_off.loc[_oi]]["team"].dropna().astype(str)
+        if len(_on):
+            _pl_opp.loc[_oi, "opponent"] = _on.mode().iloc[0]
     # CONFIRMED BUG (fixed; MSOE film: 91 of MSOE's own possessions had no offense team, so every offense-only read --
     # their sets, the go-to-set key, film coverage -- skipped them). A clip with a blank Team is taken as the upcoming
     # opponent's offense (_pl_possession_side), but offense_team was copied from that blank Team. It now names them.
@@ -3826,6 +4131,7 @@ if not _pl_opp.empty:
     _pl_opp["defense_lineup"] = _pl_opp_their5.where(_pl_opp_off, _pl_opp["on_court_lineup"])
     _pl_opp["personnel_grouping_type"] = _pl_opp["on_court_lineup"].apply(lambda lu: _pg_grouping_label(lu, _pg_opp_bigs))
     _pl_opp["game_situation"] = _pl_lineup_for(_pl_opp, pbp_events_upcoming, "game_situation")
+    _pl_opp["game_situation"] = _pl_situation_by_clock(_pl_opp, pbp_events_upcoming)
     _pl_opp["shot_clock_used"] = _pl_lineup_for(_pl_opp, pbp_events_upcoming, "shot_clock_used")
     _pl_opp["shot_clock_max"] = _pl_lineup_for(_pl_opp, pbp_events_upcoming, "shot_clock_max")
     _pl_opp = _pl_infer_situation(_pl_opp, pbp_events_upcoming)
@@ -3839,6 +4145,7 @@ if not _pl_other.empty:
     # No play-by-play for these games: points come from the Result tag, situation from Synergy.
     _pl_other = _pl_match(_pl_other, pd.DataFrame(columns=["team", "player", "game_date", "event_type"]),
                           lambda c, labels: (str(c["Team"]).strip() if pd.notna(c["Team"]) else None) or None)
+    _pl_other = _pl_saved_clocks(_pl_other)
     _pl_other["side"] = "Other"
     _pl_other["possession_side"] = "Offense"   # from the point of view of the team with the ball
     _pl_other["team"] = _pl_txt(_pl_other["Team"]).str.strip()
@@ -3862,6 +4169,12 @@ if not _pl_other.empty:
             _pl_other.loc[_bm, "side"] = "Banked"
             print(f"  Banked games: {int(_bm.sum())} clip(s) kept for Film Tagging / tracking, left out of every scouting "
                   "table until their team is the upcoming opponent", flush=True)
+
+if _PL_CLOCK_LOG:
+    _pcl = pd.DataFrame(_PL_CLOCK_LOG, columns=["date", "game", "plays", "off"])
+    print(f"  Game clock: {len(_pcl)} game(s) lined up with the play-by-play, {int(_pcl['plays'].sum())} plays; Synergy's own clock was off by "
+          f"{_pcl['off'].median():.0f} s in the usual game, most in "
+          + ", ".join(f"{r_.game} ({r_.off:.0f} s)" for r_ in _pcl.sort_values("off", ascending=False).head(3).itertuples()), flush=True)
 
 for _df_name in ("pbp_events", "pbp_events_upcoming"):
     _df = globals()[_df_name]
@@ -3935,6 +4248,7 @@ PLAY_CALL_COLS = [
     "play_call_as_tagged",     # CONFIRMED CHANGE 11/23: the call as tagged, when play_call_remap.csv changed it
     "side", "scouted_opponent", "offense_team", "defense_team", "opponent", "game_date", "game_code", "period",
     "time_remaining_seconds", "player", "result", "points", "points_source", "matched_event", "matched_by",
+    "synergy_period", "synergy_clock_s",       # (12/26) as Synergy logged them; period / time_remaining_seconds are the real ones
     "play_title", "play_call", "play_series", "play_situation", "play_formation", "play_set", "play_actions",
     "primary_action", "play_location", "finish_spot", "featured_player", "decode_quality", "decode_note",
     # Film Tagging's Actions table (requested): what started each action and what each screener did
@@ -4113,7 +4427,7 @@ if isinstance(globals().get("clip_frames"), pd.DataFrame) and not clip_frames.em
         # clip number 0) -- no capture can fill it. It is counted and named, and doesn't stop the run
         # (FRAMES_COUNT_DUPLICATES = True counts them as gaps again).
         if len(_miss) and len(_miss) < len(_g) and not globals().get("FRAMES_COUNT_DUPLICATES", False):
-            _k = ["period", "time_remaining_seconds", "player", "result", "synergy_string"]
+            _k = ["synergy_period", "synergy_clock_s", "player", "result", "synergy_string"]
             if all(c in _g.columns for c in _k):
                 _have = set(map(tuple, _g[_g["frame_files"].notna()][_k].astype(str).values))
                 _dup = _miss[_k].astype(str).apply(tuple, axis=1).isin(_have)
@@ -4262,6 +4576,42 @@ if _n_mot:
 # are rebuilt from the substitutions (the same rule as the on-court lineups section: each half's starters = players whose
 # first event isn't a sub-in, then subs applied in order), and each banked clip gets the fives on the floor at its half /
 # clock (Synergy export) -- offense_lineup / defense_lineup, which Film Tagging shows.
+def _syn_name_fit(team, syn):
+    """How well a team's name fits Synergy's short one: the letters of its words found in it ("Coe Kohawks" in "CoeCollege" = 3,
+    "Cal Lutheran Kingsmen" in "CalLutheran" = 11, in "Caltech" = 3; a school known by its initials counts too: MSOE)."""
+    flat = re.sub(r"[^a-z]+", "", str(syn or "").lower())
+    w = [x for x in re.findall(r"[a-z]+", str(team or "").lower())]
+    n = sum(len(x) for x in {x for x in w if len(x) > 2 and x not in ("the", "college", "university", "uni", "wisconsin")} if x in flat)
+    ini = "".join(x[0] for x in w)
+    return n or (len(ini) if len(ini) >= 3 and flat.startswith(ini) else 0)
+
+
+def _syn_side(team, off, dfn):
+    """Which of a possession's two Synergy teams this is: "offense", "defense", or None when neither (or both alike) fits.
+    CONFIRMED BUG (fixed 12/26, "Correct everything"): only words of 4+ letters were compared, so "Coe Kohawks" never fit "CoeCollege" and
+    the two fives were written the wrong way round on 76 of Coe's 78 possessions against Stevens Point."""
+    a, b = _syn_name_fit(team, off), _syn_name_fit(team, dfn)
+    return "offense" if a > b else "defense" if b > a else None
+
+
+def _syn_same_game(df, names):
+    """True for the clips whose two teams are this Synergy game's two teams (a game a day apart against somebody else is not it:
+    Coe @ MSOE on 12/19 took players from Coe v Stevens Point on 12/20)."""
+    names = [n for n in dict.fromkeys(str(x) for x in names if isinstance(x, str) and x.strip())][:2]
+    if len(names) < 2:
+        return pd.Series(True, index=df.index)
+    memo = {}
+
+    def fits(o, d):
+        o, d = (o if isinstance(o, str) else ""), (d if isinstance(d, str) else "")
+        if (o, d) not in memo:
+            so, sd = _syn_side(o, *names) if o else None, _syn_side(d, *names) if d else None
+            memo[(o, d)] = (so is not None or not o) and (sd is not None or not d) and bool(so or sd) and not (so and so == sd)
+        return memo[(o, d)]
+    dcol = "defense_team" if "defense_team" in df.columns else "opponent"
+    return pd.Series([fits(o, d) for o, d in zip(df["offense_team"], df[dcol])], index=df.index, dtype=bool)
+
+
 def _bank_words_t(name):
     return {w for w in re.split(r"[^a-z]+", str(name or "").lower()) if len(w) > 3
             and w not in ("pioneers", "college", "university", "wisconsin")}
@@ -4389,6 +4739,9 @@ def _bank_attach_lineups(df):
             try:
                 _L = pd.read_csv(_lp, dtype={"description": str, "offense": str, "defense": str,
                                              "offense_lineup": str, "defense_lineup": str})
+                m &= _syn_same_game(df, _L["offense"].dropna().unique())
+                if not m.any():
+                    continue
                 _nd = lambda x: re.sub(r"[^a-z0-9]+", "", str(x).lower())
                 _by_d = {}
                 for _, lr in _L.iterrows():
@@ -4400,20 +4753,16 @@ def _bank_attach_lineups(df):
                     r = df.loc[i]
                     hit = (_by_d.get(_nd(r.get("synergy_string"))) or [None])[0]
                     if hit is None:
-                        pr_, ck_ = _per(r.get("period")), pd.to_numeric(r.get("time_remaining_seconds"), errors="coerce")
+                        pr_, ck_ = _per(_pl_syn_clock(r)[0]), _pl_syn_clock(r)[1]
                         if pd.notna(pr_) and pd.notna(ck_):
                             c_ = _L[(pd.to_numeric(_L["period"], errors="coerce") == pr_)].copy()
-                            ow = _bank_words_t(r.get("offense_team"))
-                            c_ = c_[[any(w in re.sub(r"[^a-z]+", "", str(o).lower()) for w in ow) for o in c_["offense"]]] if ow else c_
+                            c_ = c_[[_syn_side(r.get("offense_team"), o, d) != "defense" for o, d in zip(c_["offense"], c_["defense"])]]
                             c_["d"] = (pd.to_numeric(c_["clock_s"], errors="coerce") - ck_).abs()
                             c_ = c_[c_["d"] <= 10].sort_values("d")
                             hit = c_.iloc[0] if len(c_) else None
                     if hit is None:
                         continue
-                    ow = _bank_words_t(r.get("offense_team"))
-                    # (Synergy's short names run words together -- "UWPlatteville" -- so a word found INSIDE it counts)
-                    _ho = re.sub(r"[^a-z]+", "", str(hit["offense"]).lower())
-                    same = (not ow) or any(w in _ho for w in ow)
+                    same = _syn_side(r.get("offense_team"), hit["offense"], hit["defense"]) != "defense"
                     ol, dl = (hit["offense_lineup"], hit["defense_lineup"]) if same else (hit["defense_lineup"], hit["offense_lineup"])
                     if isinstance(ol, str) and isinstance(dl, str):
                         df.at[i, "offense_lineup"], df.at[i, "defense_lineup"] = ol, dl
@@ -4474,10 +4823,9 @@ def _syn_attach_lineups(df):
         lp = os.path.join(INPUT_DIR, "_bank", f"{gid}_lineups.csv")
         if not os.path.exists(lp) or not g.get("date"):
             continue
-        blob = _flat(f"{g.get('home')} {g.get('home_short')} {g.get('away')} {g.get('away_short')}")
         gd_ = pd.to_datetime(df["game_date"], errors="coerce").dt.strftime("%Y-%m-%d")
         m = (gd_ == g["date"]) & df["offense_lineup"].isna()
-        m &= pd.Series([any(w in blob for w in _bank_words_t(t)) for t in df["offense_team"]], index=df.index)
+        m &= _syn_same_game(df, (g.get("home_short") or g.get("home"), g.get("away_short") or g.get("away")))
         if not m.any():
             continue
         L = pd.read_csv(lp, dtype={"description": str, "offense": str, "defense": str, "offense_lineup": str, "defense_lineup": str})
@@ -4488,19 +4836,17 @@ def _syn_attach_lineups(df):
         for i in df.index[m]:
             r = df.loc[i]
             hit = (by_d.get(_nd(r.get("synergy_string"))) or [None])[0]
-            ow = _bank_words_t(r.get("offense_team"))
             if hit is None:
-                pr_, ck_ = _per(r.get("period")), pd.to_numeric(r.get("time_remaining_seconds"), errors="coerce")
+                pr_, ck_ = _per(_pl_syn_clock(r)[0]), _pl_syn_clock(r)[1]
                 if pd.notna(pr_) and pd.notna(ck_):
                     c_ = L[pd.to_numeric(L["period"], errors="coerce") == pr_].copy()
-                    if ow:
-                        c_ = c_[[any(w in _flat(o) for w in ow) for o in c_["offense"]]]
+                    c_ = c_[[_syn_side(r.get("offense_team"), o, d) != "defense" for o, d in zip(c_["offense"], c_["defense"])]]
                     c_["d"] = (pd.to_numeric(c_["clock_s"], errors="coerce") - ck_).abs()
                     c_ = c_[c_["d"] <= 10].sort_values("d")
                     hit = c_.iloc[0] if len(c_) else None
             if hit is None:
                 continue
-            same = (not ow) or any(w in _flat(hit["offense"]) for w in ow)
+            same = _syn_side(r.get("offense_team"), hit["offense"], hit["defense"]) != "defense"
             ol, dl = (hit["offense_lineup"], hit["defense_lineup"]) if same else (hit["defense_lineup"], hit["offense_lineup"])
             if isinstance(ol, str) and isinstance(dl, str):
                 df.at[i, "offense_lineup"], df.at[i, "defense_lineup"] = ol, dl
@@ -4545,14 +4891,10 @@ def _syn_attach_iids(df):
             continue
         if "iid" not in L.columns or L["iid"].isna().all():
             continue
-        blob = _flat(f"{g.get('home')} {g.get('home_short')} {g.get('away')} {g.get('away_short')}")
         m = gd_all == g["date"]
         if not m.any():
             continue
-        okt = lambda t: bool(_bank_words_t(t)) and any(w in blob for w in _bank_words_t(t))
-        m &= pd.Series([okt(o) and (okt(d) if pd.notna(d) else True)
-                        for o, d in zip(df["offense_team"], df["defense_team"] if "defense_team" in df.columns else df["opponent"])],
-                       index=df.index)
+        m &= _syn_same_game(df, (g.get("home_short") or g.get("home"), g.get("away_short") or g.get("away")))
         if not m.any():
             continue
         L["_n"] = L["description"].map(_nd)
@@ -4567,7 +4909,7 @@ def _syn_attach_iids(df):
             if c_.empty:
                 continue
             if len(c_) > 1:
-                pr_, ck_ = _per(r.get("period")), pd.to_numeric(r.get("time_remaining_seconds"), errors="coerce")
+                pr_, ck_ = _per(_pl_syn_clock(r)[0]), _pl_syn_clock(r)[1]
                 if pd.notna(pr_) and pd.notna(ck_):
                     t_ = c_[pd.to_numeric(c_["period"], errors="coerce") == pr_].copy()
                     t_["_d"] = (pd.to_numeric(t_["clock_s"], errors="coerce") - ck_).abs()
@@ -6817,6 +7159,10 @@ def _clip_order_check(pc):
     if pc.empty or not need <= set(pc.columns):
         return pd.DataFrame()
     d = pc.dropna(subset=["video_start_s", "time_remaining_seconds"]).copy()
+    if {"synergy_clock_s", "event_index"} <= set(d.columns):        # (a clock worked out from the clip's place in the game proves nothing here)
+        d = d[d["synergy_clock_s"].notna() | d["event_index"].notna()]
+    elif {"synergy_clock_s", "matched_event"} <= set(d.columns):
+        d = d[d["synergy_clock_s"].notna() | d["matched_event"].astype(str).eq("True")]
     d["video_start_s"] = pd.to_numeric(d["video_start_s"], errors="coerce")
     d = d.dropna(subset=["video_start_s"])
     bad = []

@@ -1,0 +1,217 @@
+# 55g_coverage_feedback.py -- "Tagging Model Feedback": how good the ball-screen coverage model is, and 10 clips to check.
+# Run from 55c, right before the clip videos are pushed (parser_models only: it needs the Tag model's inputs from 53).
+#
+# CONFIRMED CHANGE (requested 12/24: "I really want to work on getting the ball screen coverages to be accurate ... I want you
+# to report to me how well it does, as well as create another collapsible section ... called "Tagging Model Feedback" that shows
+# the 5 highest confidence of being accurate clips and the 5 lowest confidence of being accurate clips of ball screen
+# possessions. Give me a way to export the results to feed this information into our models. I would like to do this every time
+# parser_models is run."). Every parser_models run:
+#   1. scores the coverage model on games it never learned from, against always guessing the usual coverage, by coverage and
+#      by how sure it was (printed with "[coverage model]" and written to uww_coverage_model_history.csv);
+#   2. picks the ball-screen clips with no coverage tagged that it is MOST and LEAST sure about (COVERAGE_FEEDBACK_CLIPS each),
+#      makes their videos and writes <data>/model_feedback/coverage/feedback.json for the app;
+#   3. learns from the answers saved there (53 _tm_feedback_answers) on the next run. A clip answered once is not shown again.
+# These answers teach the model ONLY. They are not Film Tagging saves: no clip is marked tagged, no batch changes.
+# With TRAIN_MODELS = False the model settings picked at the last training are kept; only this small coverage model is refit
+# (a few seconds), so the answers saved since still count.
+
+COVERAGE_FEEDBACK = globals().get("COVERAGE_FEEDBACK", True)
+COVERAGE_FEEDBACK_CLIPS = int(globals().get("COVERAGE_FEEDBACK_CLIPS", 5))      # clips at each end
+_CFB_FIELD = "ball_screen_coverage"
+_CFB_BS_RX = re.compile(r"P&R|Pick and Pop", re.I)
+
+
+def _cfb_ball_screen(src):
+    """The clips with a ball screen in them: Synergy says so, or a coach tagged a Ball Screen action."""
+    out = src["synergy_string"].fillna("").astype(str).str.contains(_CFB_BS_RX)
+    for c in ("primary_action", "play_actions"):
+        if c in src.columns:
+            out |= src[c].fillna("").astype(str).str.contains(r"ball ?screen", case=False, regex=True)
+    # a dead-ball clip (no shot, no turnover) is not a possession to grade
+    return out & ~src["synergy_string"].fillna("").astype(str).str.contains("Non Possession|No Violation", case=False, regex=True)
+
+
+def _cfb_score_tables(y, p, c):
+    """(by coverage, by how sure it was) from the held-out predictions."""
+    ok = p == y
+    by = []
+    for cov, n in y.value_counts().items():
+        i, j = y == cov, p == cov
+        miss = p[i & ~ok].value_counts()
+        by.append({"coverage": cov, "tagged": int(n), "found": int((i & ok).sum()),
+                   "found_pct": round(100 * float(ok[i].mean())), "said": int(j.sum()),
+                   "said_right_pct": round(100 * float(ok[j].mean())) if j.any() else None,
+                   "mixed_up_with": (f"{miss.index[0]} ({int(miss.iloc[0])})" if len(miss) else "")})
+    bands = []
+    for lo, hi, lab in ((0, .4, "under 40%"), (.4, .5, "40-49%"), (.5, .6, "50-59%"), (.6, .75, "60-74%"), (.75, 1.01, "75% or more")):
+        i = (c >= lo) & (c < hi)
+        if i.any():
+            bands.append({"sure": lab, "clips": int(i.sum()), "right_pct": round(100 * float(ok[i].mean()))})
+    return by, bands
+
+
+def _cfb_checked(answers):
+    """How the coaches judged earlier feedback clips: {"high": [right, judged], "low": [right, judged]}."""
+    out = {"high": [0, 0], "low": [0, 0]}
+    for a in answers.values():
+        g = a.get("group")
+        if g in out and a.get("verdict") in ("right", "wrong"):
+            out[g][1] += 1
+            out[g][0] += a["verdict"] == "right"
+    return out
+
+
+def coverage_feedback():
+    need = ("_tm_X", "_tm_src", "_tm_lab", "_tm_groups", "_tm_sets", "_tm_keys", "_tm_valid", "_tm_excl", "_tm_hold")
+    if not all(k in globals() for k in need) or len(_tm_X) != len(_tm_src):
+        return False
+    t0 = time.time()
+    col = TAG_MODEL_TARGETS[_CFB_FIELD]
+    y = _tm_lab[col].where(~_tm_excl & ~_tm_valid).astype(object)
+    vc = y.value_counts()
+    y = y.where(y.isin(vc[vc >= TAG_MODEL_MIN_CLASS_EXAMPLES].index))
+    n_lab = int(y.notna().sum())
+    if n_lab < TAG_MODEL_MIN_TRAIN_ROWS or y.dropna().nunique() < 2:
+        print(f"  [coverage model] not enough coverages tagged to learn from yet ({n_lab})", flush=True)
+        return False
+    # ---- the settings: the ones 53 just picked, else the last ones picked
+    keep = os.path.join(TAG_MODEL_DIR, "coverage_feedback_settings.json")
+    best = (globals().get("_tm_best_by_field") or {}).get(_CFB_FIELD)
+    if best:
+        name, cval, p, c = best
+        try:
+            with open(keep, "w", encoding="utf-8") as fh:
+                json.dump({"set": name, "c": cval}, fh)
+        except OSError:
+            pass
+    else:
+        try:
+            with open(keep, encoding="utf-8") as fh:
+                _k = json.load(fh)
+            name, cval = _k["set"], float(_k["c"])
+        except Exception:
+            name, cval = "context", 0.2
+        if name not in _tm_sets:
+            name = "context"
+        globals()["TAG_MODEL_C"] = cval
+        p, c, _ = _tm_score(_tm_X[_tm_sets[name]], y, _tm_groups, None)
+    s = p.notna() & y.notna()
+    if not s.any():
+        print("  [coverage model] nothing could be scored (coverages from one game only)", flush=True)
+        return False
+    acc = 100 * float((p[s] == y[s]).mean())
+    usual = y[s].value_counts().index[0]
+    base = 100 * float((y[s] == usual).mean())
+    by, bands = _cfb_score_tables(y[s], p[s], c[s].astype(float))
+    answers = _tm_feedback_answers()
+    chk = _cfb_checked(answers)
+    bs = _cfb_ball_screen(_tm_src)
+    skip = _tm_src["skipped"].astype(str).str.lower().eq("true") if "skipped" in _tm_src.columns else pd.Series(False, index=_tm_src.index)
+    if "exhibition" in _tm_src.columns:
+        skip |= _tm_src["exhibition"].astype(str).str.lower().isin(["true", "1"])
+    no_cov = bs & _tm_lab[col].isna() & ~skip
+    dq = _tm_src["decode_quality"].astype(str) if "decode_quality" in _tm_src.columns else pd.Series("", index=_tm_src.index)
+    n_gap = int((no_cov & ~dq.isin(["Untagged", "Needs review", "nan", "None", ""])).sum())
+    lift = float(globals().get("TAG_TRUST_MIN_LIFT", 5))
+    state = ("good enough to suggest" if acc - base >= lift else "not good enough to suggest yet")
+    # ---- the report
+    print(f"  [coverage model] ball-screen coverage: {acc:.0f}% right on {int(s.sum())} clips from games it never learned from; "
+          f"always guessing \"{usual}\" gets {base:.0f}% -- {state}", flush=True)
+    print("  [coverage model]   by coverage: " + "; ".join(
+        f"{r['coverage']} {r['found']} of {r['tagged']}" for r in by), flush=True)
+    print("  [coverage model]   by how sure it was: " + "; ".join(
+        f"{b['sure']}: {b['right_pct']}% right on {b['clips']}" for b in bands), flush=True)
+    if chk["high"][1] or chk["low"][1]:
+        print("  [coverage model]   coaches' feedback so far: most sure clips "
+              f"{chk['high'][0]} of {chk['high'][1]} right, least sure clips {chk['low'][0]} of {chk['low'][1]} right", flush=True)
+    print(f"  [coverage model]   {n_lab} coverages to learn from; {n_gap} ball screens in tagged plays still have no coverage", flush=True)
+    # ---- the clips
+    globals()["TAG_MODEL_C"] = cval
+    cols = _tm_sets[name]
+    tr = y.notna() & ~_tm_hold
+    m = _tm_pipeline(_tm_X[cols]).fit(_tm_X.loc[tr, cols], y[tr])
+    key = _tm_keys.map(_tm_fb_key)
+    cand = no_cov & ~key.isin(set(answers)) & ~key.duplicated()
+    has = lambda c_: (_tm_src[c_].fillna("").astype(str).str.len() > 0) if c_ in _tm_src.columns else pd.Series(False, index=_tm_src.index)
+    cand &= has("track_files") | has("frame_files")
+    clips, dest = [], os.path.join(_pr_app_dir(), "model_feedback", "coverage")
+    tmp = tempfile.mkdtemp(prefix="play_tag_coverage_feedback_")
+    try:
+        if cand.any():
+            pr = m.predict_proba(_tm_X.loc[cand, cols])
+            top = np.sort(pr, axis=1)[:, ::-1]
+            o = np.argsort(-pr, axis=1)
+            pred = pd.DataFrame({"pred": m.classes_[o[:, 0]], "conf": top[:, 0], "second": m.classes_[o[:, 1]],
+                                 "second_conf": top[:, 1]}, index=_tm_src.index[cand])
+            used = set()
+            for group, asc in (("high", False), ("low", True)):
+                got = 0
+                for i, r_ in pred.sort_values("conf", ascending=asc, kind="stable").head(12 * COVERAGE_FEEDBACK_CLIPS).iterrows():
+                    if got >= COVERAGE_FEEDBACK_CLIPS:
+                        break
+                    if i in used:
+                        continue
+                    r = _tm_src.loc[i]
+                    files = [f for f in str(r.get("track_files") if pd.notna(r.get("track_files")) else "").split(";") if f] or \
+                            [f for f in str(r.get("frame_files") if pd.notna(r.get("frame_files")) else "").split(";") if f]
+                    fid = hashlib.sha1(key[i].encode("utf-8")).hexdigest()[:12]
+                    try:
+                        vid = _pr_clip_cached(files, [], None, os.path.join(tmp, f"clip_{fid}"))
+                    except Exception as _ce:
+                        print(f"  [coverage model] a clip's video was not made ({type(_ce).__name__}: {_ce})")
+                        vid = None
+                    if not vid or not str(vid).endswith(".mp4"):
+                        continue                              # no video: nothing to check it from
+                    used.add(i)
+                    got += 1
+                    clk = pd.to_numeric(r.get("time_remaining_seconds"), errors="coerce")
+                    url, pos = _pr_synergy(r)
+                    clips.append({"clip_key": key[i], "group": group, "rank": got, "pred": str(r_["pred"]),
+                                  "conf": round(float(r_["conf"]), 3), "second": str(r_["second"]),
+                                  "second_conf": round(float(r_["second_conf"]), 3), "clip": vid,
+                                  "poster": (f"clip_{fid}_poster.jpg" if os.path.exists(os.path.join(tmp, f"clip_{fid}_poster.jpg")) else None),
+                                  "game": f"{str(r.get('game_date'))[:10]}|{r.get('game_code')}",
+                                  "clip_number": (int(r["clip_number"]) if pd.notna(r.get("clip_number")) else None),
+                                  "clock": (f"{r.get('period', '')} {int(clk // 60)}:{int(clk % 60):02d}" if pd.notna(clk) else ""),
+                                  "offense": (str(r.get("offense_team")) if pd.notna(r.get("offense_team")) else ""),
+                                  "defense": (str(r.get("defense_team")) if pd.notna(r.get("defense_team")) else ""),
+                                  "synergy": str(r.get("synergy_string") or ""), "synergy_url": url,
+                                  "synergy_pos": (int(pos) if pd.notna(pos) else None)})
+        now = pd.Timestamp.now(tz="UTC")
+        std = list(dict.fromkeys(list(vc.index[vc >= 3]) + ["Over", "Under", "Switch", "Drop", "High Hedge", "Flat Hedge", "Jam", "Ice"]))
+        doc = {"kind": "coverage_feedback", "run": now.strftime("%Y%m%d_%H%M%S"), "built": now.isoformat(timespec="seconds"),
+               "accuracy_pct": round(acc), "baseline_pct": round(base), "usual": usual, "clips_scored": int(s.sum()),
+               "labels": n_lab, "no_coverage": n_gap, "good_enough": bool(acc - base >= lift), "min_lift": lift,
+               "by_coverage": by, "by_confidence": bands, "checked": chk, "options": std, "clips": clips}
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        with open(os.path.join(tmp, "feedback.json"), "w", encoding="utf-8") as fh:
+            json.dump(doc, fh, indent=1, default=str)
+        if os.path.isdir(dest):
+            shutil.rmtree(dest, ignore_errors=True)
+        shutil.copytree(tmp, dest, dirs_exist_ok=True)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    # ---- one row a run, so the app can show whether it is getting better
+    hp = os.path.join(_pr_app_dir(), "uww_coverage_model_history.csv")
+    try:
+        old = pd.read_csv(hp) if os.path.exists(hp) else pd.DataFrame()
+        pd.concat([old, pd.DataFrame([{"run_at": doc["built"], "accuracy_pct": doc["accuracy_pct"], "baseline_pct": doc["baseline_pct"],
+                                       "clips_scored": doc["clips_scored"], "labels": n_lab, "no_coverage": n_gap,
+                                       "high_right": chk["high"][0], "high_checked": chk["high"][1], "low_right": chk["low"][0],
+                                       "low_checked": chk["low"][1]}])], ignore_index=True).to_csv(hp, index=False)
+    except Exception as _he:
+        print(f"  [coverage model] history not written ({type(_he).__name__}: {_he})")
+    print(f"  [coverage model] {len(clips)} clip(s) to check in the app: Analytics > Film Tagging > Tagging Model Feedback, at the "
+          f"bottom ({time.time() - t0:.0f} s)", flush=True)
+    return bool(clips)
+
+
+import hashlib
+import numpy as np
+
+_cfb_made = False
+if COVERAGE_FEEDBACK and globals().get("RUN_TAG_MODEL") and globals().get("_PARSER_MODE", "models") in ("models", None, ""):
+    try:
+        _cfb_made = coverage_feedback()
+    except Exception as _e:
+        print(f"  !! [coverage model] Tagging Model Feedback skipped: {type(_e).__name__}: {_e}", flush=True)

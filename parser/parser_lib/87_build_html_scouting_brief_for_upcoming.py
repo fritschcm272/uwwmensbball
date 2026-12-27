@@ -1504,6 +1504,7 @@ details.ob-det { margin: 6px 0 10px; }
 .pcs-h .t1, .pcs-r .t1 { background: #f7f5fb; text-align: right; }
 .pcs-h .l, .pcs-r .l { text-align: left; }
 .pcs-r { border-bottom: 1px solid #ece8f2; }
+.pcs-t td.t1, .pcs-t th.t1, .pcs-t td.t1 + td.l, .pcs-t .nw { white-space: nowrap; }
 .pcs-r > summary { cursor: pointer; list-style: none; }
 .pcs-r > summary::-webkit-details-marker { display: none; }
 .pcs-r > summary > span.l { position: relative; padding-left: 22px; font-weight: 600; color: var(--warhawk-purple, #4E2A84); }
@@ -12738,26 +12739,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 # numbers -- game, clip number, half and clock, who finished it, result, the five on the floor -- with a link
                 # to the game in Synergy (the same breakdown link the "Possibly mis-tagged" table uses). No video is embedded:
                 # the brief is one HTML file that gets emailed, and a clip is ~3 MB.
-                _syn_pcs = {}
-                try:
-                    import json as _pcs_json             # this section has no json import of its own
-                    with open(os.path.join(globals().get("INPUT_DIR", "./inputs"), "_synergy_ids.json"),
-                              encoding="utf-8") as _pfh:
-                        for _gid, _g in (_pcs_json.load(_pfh).get("games") or {}).items():
-                            if _g.get("name"):
-                                _syn_pcs[str(_g["name"])] = str(_gid)
-                except Exception:
-                    pass
-
-                def _pcs_sur(lineup):
-                    # (12/6) uww_surname: "St. Martin" was printed "Martin"
-                    return " / ".join(x for x in (uww_surname(_nm) for _nm in str(lineup or "").split(",")) if x)
-
-                def _pcs_clock(period, secs):
-                    _sec = pd.to_numeric(secs, errors="coerce")
-                    if pd.isna(_sec):
-                        return "--" if pd.isna(period) or str(period).lower() == "nan" else str(period)
-                    return f"{period} {int(_sec // 60)}:{int(_sec % 60):02d}"
+                _syn_pcs = _pcs_syn_games()
 
                 def _pcs_clips(label, sits=("Half court", "ATO"), any_call=False):
                     """The clips behind one row: the same side, possessions only, this play call as the coaches tagged it."""
@@ -12802,18 +12784,6 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     _cl = _cl[_hit]
                     return _cl.sort_values(["game_date", "clip_number"], ascending=[False, True]) \
                         if {"game_date", "clip_number"} <= set(_cl.columns) else _cl
-
-                def _pcs_watch(iids, title):
-                    """Synergy's video player (editor-web) opened on these plays. The play page's own "watch" links use exactly
-                    this form for one play: playlistUrl = .../possessionplaylists/statistics/37/clips?expression=<base64 of
-                    "iid eq N">; several plays are joined with " or " (NOT yet confirmed in Synergy -- one play per link is)."""
-                    import base64 as _b64
-                    import urllib.parse as _up
-                    _ex = _b64.b64encode(" or ".join(f"iid eq {i}" for i in iids).encode()).decode()
-                    _api = ("https://basketball.synergysportstech.com/api/possessionplaylists/statistics/37/clips?expression="
-                            + _up.quote(_ex, safe="") + "&sort=gameDate:desc&take=500")
-                    return ("https://editor-web.synergysports.com/video?playlistUrl=" + _up.quote(_api, safe="")
-                            + "&title=" + _up.quote(title))
 
                 # CONFIRMED CHANGE (requested 11/30: "I want to be able to view a small .mp4 video for each of the play calls";
                 # answered "Link to the app"): our own play calls that have a video in FastScout's playbook (55f_play_videos ->
@@ -13033,57 +13003,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 try:
                     _ctab = _clutch_poss("UWW" if _us else "Opponent")
                     if len(_ctab):
-                        _cids = [str(int(float(x))) for x in _ctab.get("synergy_iid", pd.Series(dtype=object)).dropna()]
-                        _cg = _ctab.loc[_ctab.get("synergy_iid", pd.Series(dtype=object)).notna(), "game_code"].astype(str).nunique()
-                        _chead = ""
-                        if _cids:
-                            _chead = ('<div class="pcs-gh"><b>All clutch possessions</b> <span class="mini">'
-                                      f'<a class="applink" href="{_sb_esc(_pcs_watch(_cids, "Clutch situations"))}"{_SB_NEWTAB} '
-                                      f'title="Opens Synergy\u2019s video player on these plays">watch all {len(_cids)} plays '
-                                      f'({_cg} game{"s" if _cg != 1 else ""}) in Synergy</a></span></div>')
-                        _cgs = []
-                        for (_gc, _gdate), _gr in _ctab.groupby([_ctab["game_code"].astype(str), _ctab["game_date"].astype(str)], sort=False):
-                            _opp = _sb_strip_mascot(str(_gr.iloc[0].get("opponent") or "").strip()) or _gc
-                            _sid = _syn_pcs.get(_gc) or next((str(x) for x in _gr.get("synergy_game_id", pd.Series(dtype=object)).dropna()), "")
-                            _gi = [str(int(float(x))) for x in _gr.get("synergy_iid", pd.Series(dtype=object)).dropna()]
-                            if _gi:
-                                _how = (f'<a class="applink" href="{_sb_esc(_pcs_watch(_gi, "Clutch - " + _opp + " " + _gdate))}"{_SB_NEWTAB}>'
-                                        f'watch {len(_gi)} play{"s" if len(_gi) != 1 else ""} in Synergy</a>')
-                            elif _sid:
-                                _how = (f'<a class="applink" href="https://apps.synergysports.com/basketball/games/{_sb_esc(_sid)}/breakdown"'
-                                        f'{_SB_NEWTAB}>open the game in Synergy</a> (play links not fetched yet)')
-                            else:
-                                _how = ""
-                            _ctr = []
-                            for _, _c_ in _gr.iterrows():
-                                _no = pd.to_numeric(_c_.get("clip_number"), errors="coerce")
-                                _pts = pd.to_numeric(_c_.get("points"), errors="coerce")
-                                _res = re.sub(r"^(\d) Pts$", lambda m_: f"Free throws ({m_.group(1)} made)", str(_c_.get("result") or "").strip())
-                                _res_s = _res + (f" ({int(_pts)} pt{'s' if int(_pts) != 1 else ''})" if pd.notna(_pts) and _res else "")
-                                _pcv = _c_.get("play_call")
-                                _pcv = "No play call" if not isinstance(_pcv, str) or not _pcv.strip() or _pcv.strip().lower() == "nan" else _sb_clean(_pcv)
-                                _al = [x.strip() for x in str(_c_.get("play_actions") or "").split("|") if x.strip() and x.strip().lower() != "nan"]
-                                if not _al and str(_c_.get("primary_action") or "").strip().lower() not in ("", "nan", "none"):
-                                    _al = [str(_c_.get("primary_action")).strip()]
-                                # CONFIRMED BUG (fixed 12/15, the Cal Lutheran brief: a clutch row read "... No Violation (1 pt) nan").
-                                # A missing lineup is NaN, which is truthy, so `or` never fell through and "nan" was printed.
-                                _lu5 = next((str(v) for v in (_c_.get("offense_lineup"), _c_.get("on_court_lineup"))
-                                             if isinstance(v, str) and v.strip() and v.strip().lower() != "nan"), "")
-                                _lu5 = _pcs_sur(_lu5) if _lu5 else "--"
-                                _ctr.append(
-                                    f'<tr><td class="t1">{_sb_esc(str(int(_no)) if pd.notna(_no) else "--")}</td>'
-                                    f'<td class="l">{_sb_esc(_pcs_clock(_c_.get("period"), _c_.get("time_remaining_seconds")))}</td>'
-                                    f'<td class="l">{_sb_esc(_pcv)}</td><td class="l">{_sb_esc(", ".join(_al) or "--")}</td>'
-                                    f'<td class="l">{_sb_esc(str(_c_.get("player") or "").strip())}</td>'
-                                    f'<td class="l">{_sb_esc(_res_s)}</td>'
-                                    f'<td class="l">{_sb_esc(_lu5)}</td></tr>')
-                            _cgs.append(
-                                f'<div class="pcs-g"><div class="pcs-gh"><b>vs {_sb_esc(_opp)}</b> <span class="mini">{_sb_esc(_gdate)} \u00b7 '
-                                f'{len(_gr)} possession{"s" if len(_gr) != 1 else ""} \u00b7 {_how}</span></div>'
-                                '<table class="ob-tbl pcs-t"><thead><tr><th class="t1">Clip</th><th class="l">When</th>'
-                                '<th class="l">Play call</th><th class="l">Actions</th><th class="l">Player</th>'
-                                '<th class="l">Result</th><th class="l">Five on the floor</th></tr></thead><tbody>'
-                                + "".join(_ctr) + '</tbody></table></div>')
+                        _cids, _chead, _cgs = _pcs_games(_ctab, "All clutch possessions", "Clutch situations", "Clutch")
                         add('<details class="ob-det"><summary>Clutch situations (' + str(len(_ctab)) + ')</summary><div class="card pcs">'
                             '<div class="pcs-b"><p class="mini">Clutch = second half, 5:00 or less on the clock, score within 8 \u2014 '
                             'the same rule as the clutch lines on the roster cards. This season\u2019s tagged possessions with the ball. '
@@ -13093,6 +13013,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                             + '</p>' + _chead + "".join(_cgs) + '</div></div></details>')
                 except Exception as _cse:
                     print(f"  (clutch situations not shown: {type(_cse).__name__}: {_cse})", flush=True)
+                add(_edge_html(side))
         except Exception as _spe:
             print(f"  (play call summary not shown: {type(_spe).__name__}: {_spe})", flush=True)
         # CONFIRMED CHANGE (requested 11/19: "create an expandable section that lists things that you believe are
@@ -13489,6 +13410,306 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
     # never contradict the table under it (the 11/18 headline bug was exactly that). Rates are shown against the side's
     # own average (team_ppp), never a league number, and no card quotes a tagged-possession denominator (requested
     # earlier: nothing should read "... on 85 tagged").
+    # ---- one list of possessions by game, with its Synergy links (Clutch situations; starts and ends of halves) ----
+    def _pcs_sur(lineup):
+        # (12/6) uww_surname: "St. Martin" was printed "Martin"
+        return " / ".join(x for x in (uww_surname(_nm) for _nm in str(lineup or "").split(",")) if x)
+
+    def _pcs_clock(period, secs):
+        _sec = pd.to_numeric(secs, errors="coerce")
+        if pd.isna(_sec):
+            return "--" if pd.isna(period) or str(period).lower() == "nan" else str(period)
+        return f"{period} {int(_sec // 60)}:{int(_sec % 60):02d}"
+
+    def _pcs_watch(iids, title):
+        """Synergy's video player (editor-web) opened on these plays. The play page's own "watch" links use exactly
+        this form for one play: playlistUrl = .../possessionplaylists/statistics/37/clips?expression=<base64 of
+        "iid eq N">; several plays are joined with " or " (NOT yet confirmed in Synergy -- one play per link is)."""
+        import base64 as _b64
+        import urllib.parse as _up
+        _ex = _b64.b64encode(" or ".join(f"iid eq {i}" for i in iids).encode()).decode()
+        _api = ("https://basketball.synergysportstech.com/api/possessionplaylists/statistics/37/clips?expression="
+                + _up.quote(_ex, safe="") + "&sort=gameDate:desc&take=500")
+        return ("https://editor-web.synergysports.com/video?playlistUrl=" + _up.quote(_api, safe="")
+                + "&title=" + _up.quote(title))
+
+    _pcs_syn_cache = {}
+
+    def _pcs_syn_games():
+        """{game name: Synergy game id}, read once."""
+        if _pcs_syn_cache.get("done"):
+            return _pcs_syn_cache["m"]
+        _syn_pcs = {}
+        try:
+            import json as _pcs_json             # this section has no json import of its own
+            with open(os.path.join(globals().get("INPUT_DIR", "./inputs"), "_synergy_ids.json"),
+                      encoding="utf-8") as _pfh:
+                for _gid, _g in (_pcs_json.load(_pfh).get("games") or {}).items():
+                    if _g.get("name"):
+                        _syn_pcs[str(_g["name"])] = str(_gid)
+        except Exception:
+            pass
+        _pcs_syn_cache.update(done=True, m=_syn_pcs)
+        return _syn_pcs
+
+    # CONFIRMED BUG (fixed 12/26, found building "Starts and ends of halves"): the clock on a clip is Synergy's own log, and it runs
+    # fast -- 0:00 in the Hope game with 1:22 left, Coe @ MSOE almost two minutes off. The play-by-play has the real one. A clip
+    # matched to its play takes that play's clock; the rest are placed between those by where they are in the game video. (The halves
+    # too: once Synergy's clock hits 0:00 early, its next plays are logged as the second half.)
+    _gclk_ev, _gclk_pl = {}, {}
+
+    def _game_clock(t):
+        """-> DataFrame(period, secs) on t's index: the real game clock of each clip (NaN when it can't be placed)."""
+        out = pd.DataFrame({"period": t["period"].astype(object), "secs": pd.to_numeric(t["time_remaining_seconds"], errors="coerce")},
+                           index=t.index)
+        if "synergy_clock_s" in t.columns and t["synergy_clock_s"].notna().any():
+            return out                                              # 47 has already put these on the real clock (12/26)
+        try:
+            if not _gclk_ev:
+                for _sd, _tb in (("UWW", "uww_pbp_events"), ("Opponent", "uww_opponent_prior_games_pbp")):
+                    _e = _sb_d(_tb)
+                    if _e is not None and len(_e) and {"game_date", "event_order", "period", "time_remaining_seconds"} <= set(_e.columns):
+                        for _d, _o, _p, _c, _w, _t in zip(
+                                _e["game_date"].astype(str).str[:10], pd.to_numeric(_e["event_order"], errors="coerce"), _e["period"],
+                                pd.to_numeric(_e["time_remaining_seconds"], errors="coerce"), _e["player"].astype(str), _e["event_type"].astype(str)):
+                            if pd.notna(_o) and pd.notna(_c):
+                                _gclk_ev[(_sd, _d, int(_o))] = (_p, float(_c))
+                                if _t in ("made_shot", "missed_shot", "turnover"):
+                                    _gclk_pl.setdefault((_sd, _d), []).append((_p, float(_c), re.sub(r"[^a-z]", "", _w.lower()), _t[:4]))
+                _gclk_ev.setdefault("read", None)
+            if "pbp_event_order" not in t.columns:
+                return out
+            _o = pd.to_numeric(t["pbp_event_order"], errors="coerce")
+            _hit = [_gclk_ev.get((str(sd), str(d)[:10], int(o))) if pd.notna(o) else None
+                    for sd, d, o in zip(t["side"], t["game_date"], _o)]
+            ev = pd.DataFrame([h if h else (None, np.nan) for h in _hit], columns=["p", "c"], index=t.index)
+            _pn = lambda q: {"H1": 0, "H2": 1200}.get(str(q).upper(), 2400 + 300 * (int(re.sub(r"\D", "", str(q)) or 1) - 1)
+                                                      if str(q).upper().startswith("OT") else None)
+            _len = lambda q: 300.0 if str(q).upper().startswith("OT") else 1200.0
+
+            def _back(e_):                                          # seconds played -> (half, seconds left)
+                if e_ <= 1200:
+                    return "H1", 1200 - e_
+                if e_ <= 2400:
+                    return "H2", 2400 - e_
+                n_ = int((e_ - 2400 - 1e-6) // 300) + 1
+                return ("OT" if n_ == 1 else f"OT{n_}"), 2400 + 300 * n_ - e_
+            el = pd.Series([_pn(q) + _len(q) - c if q is not None and _pn(q) is not None and pd.notna(c) else np.nan
+                            for q, c in zip(ev["p"], ev["c"])], index=t.index, dtype=float)
+            if "matched_by" in t.columns:                            # (matched BY that clock: nothing to go by)
+                el = el.where(~t["matched_by"].astype(str).isin(["clock + result", "player + clock"]))
+            vid = pd.to_numeric(t["video_start_s"], errors="coerce") if "video_start_s" in t.columns else pd.Series(np.nan, index=t.index)
+            for _, ix in t.groupby([t["game_date"].astype(str), t["game_code"].astype(str)], sort=False).groups.items():
+                v = vid.loc[ix].dropna().sort_values(kind="stable")
+                q0 = t.loc[ix[0]]
+                plays = sorted((_pn(p_) + _len(p_) - c_, w_, k_) for p_, c_, w_, k_ in
+                               _gclk_pl.get((str(q0["side"]), str(q0["game_date"])[:10]), []) if _pn(p_) is not None)
+                res = {"make": "made", "miss": "miss", "turn": "turn"}
+                cl = [(q, x, re.sub(r"[^a-z]", "", str(t.at[q, "player"] or "").lower()), res.get(str(t.at[q, "result"] or "")[:4].lower()))
+                      for q, x in v.items()]
+                cl = [c for c in cl if c[2] and c[3]]
+                # halftime, when it is in the video: 5+ minutes with no play in the middle of it. Nothing crosses it.
+                sv, half = v.to_numpy(), None
+                if len(sv) > 40:
+                    gp = np.diff(sv)
+                    lo_i, hi_i = int(len(sv) * .3), int(len(sv) * .7)
+                    b_i = lo_i + int(np.argmax(gp[lo_i:hi_i]))
+                    if gp[b_i] >= 300:
+                        half = (sv[b_i] + sv[b_i + 1]) / 2
+                # both lists run in game order: the longest way to pair them -- same player, same result (make / miss / turnover) --
+                # without going back in time. A play 47 matched on Synergy's own words breaks a tie.
+                N, M = len(cl), len(plays)
+                S = np.zeros((N + 1, M + 1))
+                for x in range(N - 1, -1, -1):
+                    q, vx, w_, k_ = cl[x]
+                    known = el.get(q)
+                    for y in range(M - 1, -1, -1):
+                        e2, w2, k2 = plays[y]
+                        S[x, y] = max(S[x + 1, y], S[x, y + 1])
+                        if w_ == w2 and k_ == k2 and (half is None or (vx < half) == (e2 <= 1200)):
+                            S[x, y] = max(S[x, y], S[x + 1, y + 1] + 1 + (.01 if pd.notna(known) and abs(known - e2) < 1 else 0))
+                x = y = 0
+                got = {}
+                while x < N and y < M:
+                    q, vx, w_, k_ = cl[x]
+                    e2, w2, k2 = plays[y]
+                    if w_ == w2 and k_ == k2 and (half is None or (vx < half) == (e2 <= 1200)) and S[x, y] - S[x + 1, y + 1] >= 1 - 1e-9:
+                        got[q] = (vx, e2)
+                        x, y = x + 1, y + 1
+                    elif S[x + 1, y] >= S[x, y + 1]:
+                        x += 1
+                    else:
+                        y += 1
+                if len(got) < 10:                                    # no video times or no play-by-play: the matched clips only
+                    for q in el.loc[ix].dropna().index:
+                        out.loc[q, ["period", "secs"]] = [ev.loc[q, "p"], ev.loc[q, "c"]]
+                    continue
+                a = pd.DataFrame({"v": [g_[0] for g_ in got.values()], "e": [g_[1] for g_ in got.values()]}, index=list(got))
+                if half is not None:                                 # the half ends / starts at the gap
+                    a = pd.concat([a, pd.DataFrame({"v": [sv[sv < half][-1] + 5, sv[sv > half][0] - 15], "e": [1199.0, 1200.5]},
+                                                   index=["end", "start"])])
+                a = a.sort_values(["v", "e"])
+                for q, x in v.items():
+                    if q in got:
+                        e_ = got[q][1]
+                    elif x < a["v"].iloc[0]:                         # before the first / after the last play we know
+                        e_ = max(0.0, float(a["e"].iloc[0]) - 15)
+                    elif x > a["v"].iloc[-1]:
+                        e_ = float(a["e"].iloc[-1]) + min(15.0, _back(float(a["e"].iloc[-1]))[1])
+                    else:
+                        e_ = float(np.interp(x, a["v"], a["e"]))
+                    out.loc[q, ["period", "secs"]] = list(_back(e_))
+        except Exception as _gce:
+            print(f"  (game clock: Synergy's own used -- {type(_gce).__name__}: {_gce})", flush=True)
+        return out
+
+    _side_clk = {}
+
+    def _side_clock(side):
+        """_game_clock for every clip of one side this season (both teams' possessions), worked out once."""
+        side = "UWW" if side == "UWW" else "Opponent"
+        if side not in _side_clk:
+            _t = _pcc_all[_pcc_all["side"].astype(str) == side]
+            _f = globals().get("season_play_calls")
+            _side_clk[side] = _game_clock(_f(_t) if callable(_f) and len(_t) else _t)
+        return _side_clk[side]
+
+    def _pcs_score(v):
+        """47's game situation in two words, from the side of the team with the ball."""
+        v = str(v or "")
+        return ("within 8" if v.startswith("Clutch") else v.replace("Leading by ", "up ").replace("Trailing by ", "down ")
+                if v.startswith(("Leading", "Trailing")) else "--")
+
+    def _pcs_games(_ctab, head, title, short_title, score=False, untagged=False):
+        """-> (Synergy play ids, the "watch all" line, [one table per game]). score: a Score column; untagged: untagged plays are in
+        the list too (no play call; Synergy's play type stands in for the action)."""
+        _syn_g = _pcs_syn_games()
+        _cids = [str(int(float(x))) for x in _ctab.get("synergy_iid", pd.Series(dtype=object)).dropna()]
+        _cg = _ctab.loc[_ctab.get("synergy_iid", pd.Series(dtype=object)).notna(), "game_code"].astype(str).nunique()
+        _chead = ""
+        if _cids:
+            _chead = (f'<div class="pcs-gh"><b>{_sb_esc(head)}</b> <span class="mini">'
+                      f'<a class="applink" href="{_sb_esc(_pcs_watch(_cids, title))}"{_SB_NEWTAB} '
+                      f'title="Opens Synergy\u2019s video player on these plays">watch all {len(_cids)} plays '
+                      f'({_cg} game{"s" if _cg != 1 else ""}) in Synergy</a></span></div>')
+        _cgs = []
+        for (_gc, _gdate), _gr in _ctab.groupby([_ctab["game_code"].astype(str), _ctab["game_date"].astype(str)], sort=False):
+            _opp = _sb_strip_mascot(str(_gr.iloc[0].get("opponent") or "").strip()) or _gc
+            _sid = _syn_g.get(_gc) or next((str(x) for x in _gr.get("synergy_game_id", pd.Series(dtype=object)).dropna()), "")
+            _gi = [str(int(float(x))) for x in _gr.get("synergy_iid", pd.Series(dtype=object)).dropna()]
+            if _gi:
+                _how = (f'<a class="applink" href="{_sb_esc(_pcs_watch(_gi, short_title + " - " + _opp + " " + _gdate))}"{_SB_NEWTAB}>'
+                        f'watch {len(_gi)} play{"s" if len(_gi) != 1 else ""} in Synergy</a>')
+            elif _sid:
+                _how = (f'<a class="applink" href="https://apps.synergysports.com/basketball/games/{_sb_esc(_sid)}/breakdown"'
+                        f'{_SB_NEWTAB}>open the game in Synergy</a> (play links not fetched yet)')
+            else:
+                _how = ""
+            _ctr = []
+            for _, _c_ in _gr.iterrows():
+                _no = pd.to_numeric(_c_.get("clip_number"), errors="coerce")
+                _pts = pd.to_numeric(_c_.get("points"), errors="coerce")
+                _res = re.sub(r"^(\d) Pts$", lambda m_: f"Free throws ({m_.group(1)} made)", str(_c_.get("result") or "").strip())
+                _res_s = _res + (f" ({int(_pts)} pt{'s' if int(_pts) != 1 else ''})" if pd.notna(_pts) and _res else "")
+                _pcv = _c_.get("play_call")
+                _pcv = "--" if untagged and str(_c_.get("decode_quality")) == "Untagged" else "No play call" if not isinstance(_pcv, str) or not _pcv.strip() or _pcv.strip().lower() == "nan" else _sb_clean(_pcv)
+                _al = [x.strip() for x in str(_c_.get("play_actions") or "").split("|") if x.strip() and x.strip().lower() != "nan"]
+                if not _al and str(_c_.get("primary_action") or "").strip().lower() not in ("", "nan", "none"):
+                    _al = [str(_c_.get("primary_action")).strip()]
+                if not _al and untagged and str(_c_.get("synergy_play_type") or "").strip().lower() not in ("", "nan", "none", "non possession", "no play type"):
+                    _al = [str(_c_.get("synergy_play_type")).strip() + " (Synergy)"]
+                # CONFIRMED BUG (fixed 12/15, the Cal Lutheran brief: a clutch row read "... No Violation (1 pt) nan").
+                # A missing lineup is NaN, which is truthy, so `or` never fell through and "nan" was printed.
+                _lu5 = next((str(v) for v in (_c_.get("offense_lineup"), _c_.get("on_court_lineup"))
+                             if isinstance(v, str) and v.strip() and v.strip().lower() != "nan"), "")
+                _lu5 = _pcs_sur(_lu5) if _lu5 else "--"
+                _ctr.append(
+                    f'<tr><td class="t1">{_sb_esc(str(int(_no)) if pd.notna(_no) else "--")}</td>'
+                    f'<td class="l">{_sb_esc(_pcs_clock(_c_.get("period"), _c_.get("time_remaining_seconds")))}</td>'
+                    + (f'<td class="l nw">{_sb_esc(_pcs_score(_c_.get("game_situation")))}</td>' if score else "")
+                    + f'<td class="l">{_sb_esc(_pcv)}</td><td class="l">{_sb_esc(", ".join(_al) or "--")}</td>'
+                    f'<td class="l">{_sb_esc(str(_c_.get("player") or "").strip())}</td>'
+                    f'<td class="l">{_sb_esc(_res_s)}</td>'
+                    f'<td class="l">{_sb_esc(_lu5)}</td></tr>')
+            _cgs.append(
+                f'<div class="pcs-g"><div class="pcs-gh"><b>vs {_sb_esc(_opp)}</b> <span class="mini">{_sb_esc(_gdate)} \u00b7 '
+                f'{len(_gr)} possession{"s" if len(_gr) != 1 else ""} \u00b7 {_how}</span></div>'
+                '<table class="ob-tbl pcs-t"><thead><tr><th class="t1">Clip</th><th class="l">When</th>' + ('<th class="l">Score</th>' if score else "") +
+                '<th class="l">Play call</th><th class="l">Actions</th><th class="l">Player</th>'
+                '<th class="l">Result</th><th class="l">Five on the floor</th></tr></thead><tbody>'
+                + "".join(_ctr) + '</tbody></table></div>')
+        return _cids, _chead, _cgs
+
+    # CONFIRMED CHANGE (requested 12/26: "Similar to the "Clutch situations" section within the Opponent and UWW offensive sections, I
+    # want one that lists out any End of Half and End of Game situations (within the last 3 minutes) as well as Start of Game and
+    # Start of Half situations (first 3 minutes)"). Every possession with the ball in those windows this season, whatever the score --
+    # the ones not tagged yet too ("any"), so an opponent with little tagging still gets the list. BRIEF_EDGE_MINUTES = 3.
+    def _edge_html(side):
+        try:
+            mins = float(globals().get("BRIEF_EDGE_MINUTES", 3))
+            t = _pcc_all
+            if not isinstance(t, pd.DataFrame) or t.empty or not {"side", "period", "time_remaining_seconds"} <= set(t.columns):
+                return ""
+            t = t[t["side"].astype(str) == ("UWW" if side == "UWW" else "Opponent")]
+            if "possession_side" in t.columns:
+                t = t[t["possession_side"].astype(str) == "Offense"]
+            _spc = globals().get("season_play_calls")
+            t = _spc(t) if callable(_spc) else t
+            if "call_names_other_team" in t.columns:
+                t = t[t["call_names_other_team"].isna()]
+            if t.empty:
+                return ""
+            _gc = _side_clock(side).reindex(t.index)
+            t = t.assign(period=_gc["period"], time_remaining_seconds=_gc["secs"])
+            ck, pr = t["time_remaining_seconds"], t["period"].astype(str).str.upper()
+            h1, late = pr.isin(["H1", "1"]), pr.eq("H2") | pr.str.startswith("OT")
+            m_ = f"{mins:g}"
+            rows, n_all = [], 0
+            for name, hint, mask in (
+                    ("Start of game", f"first {m_} minutes", h1 & (ck >= 1200 - 60 * mins)),
+                    ("End of first half", f"last {m_} minutes", h1 & (ck <= 60 * mins)),
+                    ("Start of second half", f"first {m_} minutes", pr.eq("H2") & (ck >= 1200 - 60 * mins)),
+                    ("End of game", f"last {m_} minutes, overtime too", late & (ck <= 60 * mins))):
+                w = t[mask]
+                p = w[uww_is_possession(w)] if len(w) else w
+                if p.empty:
+                    continue
+                w = w.assign(_po=pr[mask].map(lambda v: 3 + int(v[2:] or 1) if v.startswith("OT") else 1),
+                             _ck=-ck[mask]).sort_values(["game_date", "_po", "_ck", "clip_number"], ascending=[False, True, True, True])
+                n_all += len(p)
+                pts = pd.to_numeric(p["points"], errors="coerce").fillna(0)
+                tg = p[p["decode_quality"].astype(str) != "Untagged"] if "decode_quality" in p.columns else p
+                cc, ca = _clutch_counts(tg)
+                cc = [(k, v) for k, v in cc if k != "No play call"]
+                who = p["player"].dropna().astype(str).str.strip()
+                who = who[~who.str.lower().isin(["", "nan", "none"])].value_counts()
+                line = [x for x in (
+                    "Play calls: " + ", ".join(f"{k} ({v})" for k, v in cc[:4]) if cc else "",
+                    "Actions: " + ", ".join(f"{k} ({v})" for k, v in ca[:4]) if ca else "",
+                    "Finishes: " + ", ".join(f"{uww_surname(k)} ({v})" for k, v in who.head(4).items()) if len(who) else "") if x]
+                if name == "End of game" and "game_situation" in p.columns:
+                    sc = p["game_situation"].map(_pcs_score)
+                    by = [f"{lab} {pts[sc == lab].mean():.2f} PPP ({int((sc == lab).sum())} Poss)"
+                          for lab in ("within 8", "up 10+", "down 10+") if (sc == lab).any()]
+                    if by:
+                        _nos = len(p) - int(sc.isin(["within 8", "up 10+", "down 10+"]).sum())
+                        line.append("By score: " + ", ".join(by) + (f", {_nos} with no score on file" if _nos else ""))
+                ids, hd, games = _pcs_games(w, f"{name}: every possession", name, name, score=name == "End of game", untagged=True)
+                rows.append(
+                    f'<details class="pcs-r"><summary><span class="l">{name} <span class="mini">({hint})</span></span>'
+                    f'<span class="t1">{len(p)}</span><span class="t1">{pts.mean():.2f}</span></summary><div class="pcs-b">'
+                    + (('<p class="mini">' + _sb_esc(" \u00b7 ".join(line)) + "</p>") if line else "") + hd + "".join(games) + "</div></details>")
+            if not rows:
+                return ""
+            return (f'<details class="ob-det"><summary>Starts and ends of halves ({n_all})</summary><div class="card pcs">'
+                    f'<p class="mini">Every possession with the ball in the first {m_} and last {m_} minutes of each half this season, '
+                    'whatever the score. "--" under Play call = not tagged yet.</p>'
+                    '<div class="pcs-h"><span class="l">When <span class="mini">(click one to see its plays)</span></span>'
+                    '<span class="t1">Poss</span><span class="t1">PPP</span></div>' + "".join(rows) + "</div></details>")
+        except Exception as _ee:
+            print(f"  (starts and ends of halves not shown: {type(_ee).__name__}: {_ee})", flush=True)
+            return ""
+
     # CONFIRMED CHANGE (requested 11/23: "a card next to Actions ... that says what each team will do in 'Clutch Situations' ... then
     # a section similar to Play Call Summary ... that lists out the Clutch Situations and how to view them all in Synergy").
     # OUR clutch definition (section 47's _gs_situation, the same rule the clutch lines on the roster cards use): not the first
@@ -13506,6 +13727,10 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 t = t[t["call_names_other_team"].isna()]
             if "decode_quality" in t.columns:
                 t = t[t["decode_quality"].astype(str) != "Untagged"]
+            if {"period", "time_remaining_seconds"} <= set(t.columns):
+                _gc = _side_clock(side).reindex(t.index)
+                t = t.assign(period=_gc["period"].where(_gc["period"].notna(), t["period"]),
+                             time_remaining_seconds=_gc["secs"].where(_gc["secs"].notna(), t["time_remaining_seconds"]))
             if {"game_date", "clip_number"} <= set(t.columns):
                 # (12/6) in game order -- half, then the clock -- not clip number (Hope's H2 clips 211-216 came after OT)
                 _po = t["period"].astype(str).str.upper().map(lambda p: 2 if p == "H2" else (3 + int(p[2:] or 1) if p.startswith("OT") else 1)) \
@@ -14162,6 +14387,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     section(title + footnote(extra_note))
                     _sb_sechead(_sc)
                     add(_sd)
+                    add(_edge_html(side))
                 return
             if extra or _has_tbl:
                 section(title + footnote(extra_note))

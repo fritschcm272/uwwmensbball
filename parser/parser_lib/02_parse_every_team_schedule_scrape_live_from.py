@@ -755,6 +755,51 @@ def _schedule_has_unscored_past_game(path):
     return False
 
 
+# CONFIRMED BUG (fixed 12/24, "Why does Hamline scouting report not look correct"): parser_analysis had TEAM = Hamline Pipers but
+# TEAM_URL was still St. Norbert's page from the run before. St. Norbert's schedule and roster were saved under Hamline's name, so
+# no game was "Hamline's" and the report came out empty, with St. Norbert's players. A FastScout page names its team in its title
+# ("St. Norbert - Schedule"): every saved or scraped team page is now checked against the team it is for.
+_TEAM_WORDS_COMMON = {"north", "south", "east", "west", "saint", "state", "college", "university", "central", "wisconsin", "the"}
+
+
+def _team_page_title(src):
+    """The team a FastScout schedule / roster page says it is (path or html), or None when it doesn't say."""
+    try:
+        if len(str(src)) < 1000 and os.path.exists(str(src)):
+            with open(src, encoding="utf-8", errors="replace") as fh:
+                src = fh.read(400000)
+        m = re.search(r"<title[^>]*>\s*(.*?)\s+-\s+(?:Schedule|Roster)\s*</title>", str(src)[:400000], re.I | re.S)
+        return m.group(1).strip() if m else None
+    except Exception:
+        return None
+
+
+def _team_page_ok(src, team):
+    """False only when the page names a different team."""
+    t = _team_page_title(src)
+    if not t:
+        return True
+    n = lambda v: re.sub(r"[^a-z0-9]+", "", str(v).lower())
+    if n(t) in n(team) or n(team) in n(t):
+        return True
+    w = lambda v: {x for x in re.split(r"[^a-z0-9]+", str(v).lower()) if len(x) > 3} - _TEAM_WORDS_COMMON
+    return bool(w(t) & w(team))
+
+
+def _team_page_set_aside(path, team):
+    """Move a page saved under the wrong team's name out of the way (kept, never deleted), so it is read again."""
+    try:
+        d = os.path.join(os.path.dirname(path) or ".", "_wrong_team_scrapes")
+        os.makedirs(d, exist_ok=True)
+        os.replace(path, os.path.join(d, f"{time.strftime('%Y%m%d_%H%M%S')} {os.path.basename(path)}"))
+        print(f"  !! {os.path.basename(path)} was {_team_page_title(os.path.join(d, sorted(os.listdir(d))[-1])) or 'another team'}'s page, "
+              f"not {team}'s -- moved to _wrong_team_scrapes, and read again", flush=True)
+        return True
+    except OSError as _oe:
+        print(f"  !! {os.path.basename(path)} is not {team}'s page and couldn't be moved ({_oe}) -- not used", flush=True)
+        return False
+
+
 def find_backup_mhtml(opponent_name, schedules_dir):
     """Find a saved schedule snapshot for this opponent in schedules_dir, matched loosely by name -- either a
     genuine ".mhtml" export or this notebook's own live-scrape ".html" cache (see _save_scraped_html)."""
@@ -762,6 +807,9 @@ def find_backup_mhtml(opponent_name, schedules_dir):
                        if _this_season_file(p)):
         base = re.sub(r"(_schedule(?:_\d{4})?\.(mhtml|html)$|\s*-\s*Schedule(?:_\d{4})?\.(mhtml|html)$)", "", os.path.basename(path), flags=re.IGNORECASE)
         if base.lower() in opponent_name.lower():
+            if not _team_page_ok(path, opponent_name):
+                _team_page_set_aside(path, opponent_name)
+                continue
             return path
     return None
 
@@ -1600,6 +1648,13 @@ def _add_extra_games(uww_sched):
         if _m:
             _q = _m.group(3) or f"?league={FASTSCOUT_DOCS_LEAGUE}&season={FASTSCOUT_DOCS_SEASON}"
             url = f"{_m.group(1) or FASTSCOUT_ORIGIN}/teams/{_m.group(2)}{_q}"
+        # the link must be this team's: the team's own page, as linked on the saved schedules, wins (12/24, Hamline)
+        _own, _own_as = _extra_find_team_url(g["opponent"])
+        _tid = lambda u: (re.search(r"/teams/([^/?#]+)", str(u or "")) or [None, None])[1]
+        if _own and _tid(_own) != _tid(url):
+            print(f"  !! TEAM_URL is NOT {g['opponent']}'s page (it is another team's, probably left from an earlier run) -- using "
+                  f"their own instead. If you meant the other team, change TEAM.", flush=True)
+            url, found_as = _own, _own_as
     if not url:
         url, found_as = _extra_find_team_url(g["opponent"])
     if url:
@@ -1883,6 +1938,13 @@ if fastscout_username and fastscout_password and not opponents.empty:
 for _, opp_row in opponents.iterrows():
     opponent_name, opponent_url = opp_row["opponent"], opp_row["opponent_url"]
     opponent_html = scraped_html_by_opponent.get(opponent_name)
+    if opponent_html and not _team_page_ok(opponent_html, opponent_name):
+        find_backup_mhtml(opponent_name, schedules_dir)              # (moves the page just saved under the wrong name)
+        if any(g_ and g_.get("opponent") == opponent_name for g_ in (globals().get("EXTRA_GAMES") or [])):
+            raise RuntimeError(f"STOPPED: the FastScout link given for {opponent_name} is {_team_page_title(opponent_html)}'s page "
+                               f"({opponent_url}). Put {opponent_name}'s own team page in TEAM_URL (parser_analysis) or "
+                               f"\"opponent_url\" (EXTRA_GAMES), or fix the team's name.")
+        opponent_html = None
     if opponent_html:
         opp_schedule, _, _ = build_team_schedule_from_html(opponent_html, source_label="scraped live")
         team_schedules.append(opp_schedule)

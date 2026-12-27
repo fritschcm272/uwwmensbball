@@ -1815,6 +1815,11 @@ def _tag_refresh_people(pkg, g, gd, gc):
         if r is None:
             continue
         new = _tag_people(r, rosters, _gn)
+        # (12/26, "Correct everything") the clock shown on the play: the real one (47), not Synergy's. Shown only -- a play is keyed by
+        # its date, clip number and Synergy text, so no save or batch changes
+        _ck = pd.to_numeric(r.get("time_remaining_seconds"), errors="coerce")
+        if pd.notna(_ck) and isinstance(r.get("period"), str) and "clock" in pl:
+            new["clock"] = f"{r.get('period')} {int(_ck // 60)}:{int(_ck % 60):02d}"
         if any(pl.get(k) != v for k, v in new.items()):
             pl.update(new)
             n += 1

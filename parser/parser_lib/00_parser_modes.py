@@ -308,6 +308,9 @@ def _pm_apply_options(G):
         else:
             _m = _pm_re.search(r"(\d+)", _ptt)
             G["TRACK_NEW_GAME_PACE"] = f"{int(_m.group(1)) if _m else 5} clips at a time"
+    # (12/24) the most minutes a run spends making new close-ups of the screen for the coverage model (53c)
+    if o.get("COVERAGE_CLOSEUP_MINUTES") is not None:
+        G["COVERAGE_CLOSEUP_MINUTES"] = float(o["COVERAGE_CLOSEUP_MINUTES"])
     if o.get("DO_FILM_TAGGING") is False:
         G["RUN_TAG_QUEUE"] = False
     # CONFIRMED CHANGE (requested: an option under DO_FILM_TAGGING, FILM_TAGGING_SUGGESTIONS): False = Film Tagging batches
@@ -509,10 +512,31 @@ def bank_game_for(gid=None, game_date=None, teams=()):
     return None
 
 
+def _bank_same_school(a, b):
+    """The same school under two spellings ("Coe College Kohawks" / "Coe Kohawks", "Wisconsin-(River Falls) Falcons" / "UW-River
+    Falls Falcons", "Milwaukee School of Engineering" / "MSOE Raiders"). The school's words decide, never the mascot."""
+    def words(t):
+        w = [x for x in _pm_re.findall(r"[a-z]+", str(t or "").lower()) if len(x) > 2 and x not in ("university", "college", "the")]
+        return w, (w[:-1] if len(w) > 1 else w)[:2]
+    (wa, sa), (wb, sb) = words(a), words(b)
+    if not wa or not wb:
+        return False
+    if set(sa) <= set(wb) or set(sb) <= set(wa):
+        return True
+    ini = lambda t: "".join(x[0] for x in _pm_re.findall(r"[a-z]+", str(t).lower()))
+    return any(len(w[0]) >= 3 and w[0] == ini(o) for w, o in ((wa, b), (wb, a)))
+
+
 def bank_is_current(b):
-    """True when the banked game's "for" team is this run's upcoming opponent (then its plays count as theirs)."""
-    up = str(globals().get("upcoming_opponent_short") or "").lower()
-    return bool(b) and bool(up) and any(w in up for w in _bank_words(b["for"]))
+    """True when either team in the banked game is this run's upcoming opponent (then its plays count as theirs).
+    CONFIRMED BUG (fixed 12/26: "Why am I missing a lot of the Offensive stuff from the latest COE ... reports"): only the "for" team
+    counted. Platteville @ Coe (12/9) was banked for Platteville, so the 58 Coe possessions the coaches tagged there -- the only
+    tagged Coe offense there is -- never reached the Coe brief, and its offense section fell back to Synergy's play types. A game
+    with no "for" team (Coe @ Elmhurst) never counted for anybody."""
+    up = str(globals().get("upcoming_opponent_short") or "")
+    if not b or not up:
+        return False
+    return any(_bank_same_school(t, up) for t in [b["for"]] + _pm_re.split(r"\s+vs\.?\s+", b["label"]) if t)
 
 
 _PM_TRACKING_ONLY = {"48_jersey_number_recognizer", "49_jersey_number_reader_test", "50b_detector_compare",

@@ -264,6 +264,36 @@ def _tm_cov_labels(y):
     return y.map(one).astype(object)
 
 
+# CONFIRMED CHANGE (requested 12/24: "do steps 1 and 2" -- step 1: split the coverage into two questions). "Over" says what the man
+# guarding the ball did, "Drop" what the screener's man did; on most screens both happen, and the coaches do tag both ("Ball
+# Screen: Over | Ball Screen: High Hedge") -- the one-answer label kept only the first. Every coverage under its question(s):
+COVERAGE_ON_BALL = globals().get("COVERAGE_ON_BALL") or {"Over": "Over", "Fight": "Over", "Under": "Under", "Switch": "Switch"}
+COVERAGE_BIG = globals().get("COVERAGE_BIG") or {
+    "Drop": "Drop", "Ice": "Drop", "Flat Hedge": "Flat Hedge", "Soft Hedge": "Flat Hedge", "Jam": "Flat Hedge",
+    "High Hedge": "High Hedge", "Hard Hedge": "High Hedge", "Hedge": "High Hedge", "Show": "High Hedge",
+    "Show & Get Back": "High Hedge", "Blitz": "High Hedge", "Switch": "Switch"}
+
+
+def _tm_cov_parts(answers):
+    """One clip's coverage answers -> (what the man on the ball did, what the screener's man did), None where not said.
+    A switch answers both, unless the man on the ball already has another answer (then it was a second screen)."""
+    on_t, big_t = ({_tm_cov_key(k): v for k, v in t.items()} for t in (COVERAGE_ON_BALL, COVERAGE_BIG))
+    hand = {_tm_cov_key(k): _tm_cov_key(v) for k, v in COVERAGE_LABEL_RENAMES.items()}
+    on = big = None
+    for a in answers:
+        if a is None or (isinstance(a, float) and pd.isna(a)):
+            continue
+        whole = _tm_cov_key(a)
+        known = lambda k: hand.get(k, k) in on_t or hand.get(k, k) in big_t
+        for k in ([whole] if known(whole) else [_tm_cov_key(z) for z in re.split(r"[|/,+&]", str(a))]):
+            k = hand.get(k, k)
+            if on is None and k in on_t and not (k == "switch" and big is not None):
+                on = on_t[k]
+            if big is None and k in big_t and not (k == "switch" and on != "Switch"):
+                big = big_t[k]
+    return on, big
+
+
 def _tm_fb_key(k):
     """A clip key that reads the same whatever table the clip came from: date only, whole clip number."""
     k = _pl_ckey_norm(k) if "_pl_ckey_norm" in globals() else str(k)
@@ -275,10 +305,33 @@ def _tm_feedback_answers():
     """The app's "Tagging Model Feedback" answers -> {clip key: the latest answer}. Saved as kind "coverage_feedback" with no
     "answers" list on purpose: nothing that reads Film Tagging saves sees them, so no clip becomes tagged or leaves a batch."""
     out = {}
+    for d in _tm_feedback_docs():
+        for a in d.get("feedback") or []:
+            if a.get("clip_key") and a.get("verdict") in ("right", "wrong", "no ball screen", "can't tell"):
+                out[_tm_fb_key(a["clip_key"])] = a
+    return out
+
+
+def _tm_screen_marks():
+    """{clip key: the second a coach marked as the screen, or None = he saw no screen to mark}, the latest save winning -- from
+    "Clips to check" (screen_at) and from "Mark the screens" (marks), both in Tagging Model Feedback."""
+    out = {}
+    for d in _tm_feedback_docs():
+        for a in d.get("feedback") or []:
+            if a.get("clip_key") and isinstance(a.get("screen_at"), (int, float)):
+                out[_tm_fb_key(a["clip_key"])] = float(a["screen_at"])
+        for a in d.get("marks") or []:
+            if a.get("clip_key"):
+                out[_tm_fb_key(a["clip_key"])] = float(a["screen_at"]) if isinstance(a.get("screen_at"), (int, float)) else None
+    return out
+
+
+def _tm_feedback_docs():
+    """Every Tagging Model Feedback save, oldest first."""
     try:
         files = glob.glob(os.path.join(_play_review_file_saves(), "*coverage_feedback*.json"))
     except Exception:
-        return out
+        return []
     docs = []
     for f in files:
         try:
@@ -288,11 +341,7 @@ def _tm_feedback_answers():
             continue
         if isinstance(d, dict) and d.get("kind") == "coverage_feedback":
             docs.append(d)
-    for d in sorted(docs, key=lambda x: str(x.get("saved", ""))):
-        for a in d.get("feedback") or []:
-            if a.get("clip_key") and a.get("verdict") in ("right", "wrong", "no ball screen", "can't tell"):
-                out[_tm_fb_key(a["clip_key"])] = a
-    return out
+    return sorted(docs, key=lambda x: str(x.get("saved", "")))
 
 
 # ---- Which game each clip is from, and matching a game by its file-style name -------------------------------
@@ -718,6 +767,10 @@ def _tm_pipeline(X):
     from sklearn.preprocessing import OneHotEncoder, StandardScaler
     frame_cols = [c for c in X.columns if c.startswith("frame_pc") or c == "has_frames"]
     pos_cols = [c for c in X.columns if c.startswith("pos_f") or c == "has_positions"]
+    cu_cols = [c for c in X.columns if c.startswith("cu_") or c == "has_closeup"]      # (12/24) close-ups of the screen (53c)
+    if cu_cols and "steps" not in X.columns:                                             # the close-ups on their own
+        return Pipeline([("features", ColumnTransformer([("closeups", StandardScaler(), cu_cols)])),
+                         ("clf", LogisticRegression(C=TAG_MODEL_C, max_iter=3000))])
     ct = ColumnTransformer([
         ("steps", CountVectorizer(tokenizer=_tm_split_steps, lowercase=False,
                                   token_pattern=None, binary=True), "steps"),
@@ -729,7 +782,8 @@ def _tm_pipeline(X):
         ("nums", make_pipeline(SimpleImputer(strategy="median", keep_empty_features=True), StandardScaler()), _TM_NUMS),
     ] + ([("frames", StandardScaler(), frame_cols)] if frame_cols else [])
       + ([("positions", make_pipeline(SimpleImputer(strategy="constant", fill_value=0.0), StandardScaler()),
-           pos_cols)] if pos_cols else []))
+           pos_cols)] if pos_cols else [])
+      + ([("closeups", StandardScaler(), cu_cols)] if cu_cols else []))
     return Pipeline([("features", ct), ("clf", LogisticRegression(C=TAG_MODEL_C, max_iter=3000))])
 
 
@@ -1001,6 +1055,31 @@ if RUN_TAG_MODEL and not _tm_src.empty:
               f"(TAG_MODEL_VALIDATION_PLAYS; list in {_vpath})", flush=True)
     if TAG_MODEL_HOLDOUT_GAMES and not _tm_hold.any():
         print(f"  [tag model] no clips matched TAG_MODEL_HOLDOUT_GAMES {TAG_MODEL_HOLDOUT_GAMES}")
+    # CONFIRMED CHANGE (requested 12/24: "You should build the close-up pictures of the screen so we can make the model better").
+    # The coverage field -- and only it -- can also learn from close-ups of the screen (53c). They are extra input sets, scored
+    # like the others on games the model never learned from, and used only when they come out best.
+    _tm_cov_X, _tm_cov_sets, _tm_cov_sig = _tm_X, _tm_sets, ""
+    if globals().get("COVERAGE_CLOSEUPS", True):
+        _tm_step("close-up pictures of the screen, for the ball-screen coverage")
+        try:
+            run_section("53c_screen_closeups")
+            _cu_lab = _tm_lab[TAG_MODEL_TARGETS["ball_screen_coverage"]].notna() & ~_tm_excl
+            _cu_day = pd.to_datetime(_tm_src["game_date"], errors="coerce").fillna(pd.Timestamp("2000-01-01"))
+            _cu_new = _cu_day.sort_values(ascending=False, kind="stable").index
+            _cu_bs = (_tm_src["synergy_string"].fillna("").astype(str).str.contains("P&R|Pick and Pop", regex=True) & ~_cu_lab
+                      & _tm_src.get("track_files", pd.Series("", index=_tm_src.index)).fillna("").astype(str).str.len().gt(0))
+            _cu_order = ([i for i in _cu_new if _cu_lab[i]]
+                         + [i for i in _cu_new if _cu_bs[i]][:int(globals().get("COVERAGE_CLOSEUP_UNTAGGED", 80))])
+            _cu = screen_closeup_matrix(_tm_src, _tm_keys.map(_tm_fb_key).to_dict(), _cu_order, [i for i in _tm_src.index if _cu_lab[i]])
+            if _cu is not None:
+                _tm_cov_X = _tm_X.join(_cu)
+                _cu_pic, _cu_men = ([c for c in _cu.columns if c.startswith(z) or c == "has_closeup"] for z in ("cu_pc", "cu_men"))
+                _tm_cov_sets = {**_tm_sets, "closeups": _cu_pic, "context+closeups": _tm_ctx_cols + _cu_pic,
+                                "closeup positions": _cu_men, "context+closeup positions": _tm_ctx_cols + _cu_men}
+                import hashlib as _cu_hash
+                _tm_cov_sig = _cu_hash.md5(pd.util.hash_pandas_object(_cu.round(4), index=True).values.tobytes()).hexdigest()
+        except Exception as _cue:
+            print(f"  !! [coverage model] close-ups not used this run ({type(_cue).__name__}: {_cue})", flush=True)
     _tm_now = pd.Timestamp.now().isoformat(timespec="seconds")
     _tm_rows = []
     # CONFIRMED CHANGE (requested: speed up reruns). A fingerprint of everything a field's model is built from
@@ -1022,6 +1101,7 @@ if RUN_TAG_MODEL and not _tm_src.empty:
     for _fi, (_field, _col) in enumerate(TAG_MODEL_TARGETS.items(), 1):
         _tm_tf = _tm_time.time()
         _tm_field_how = "reused (unchanged)"
+        _fX, _fsets = (_tm_cov_X, _tm_cov_sets) if _field == "ball_screen_coverage" else (_tm_X, _tm_sets)
         print(f"  [tag model {_tm_clock()}] field {_fi}/{len(TAG_MODEL_TARGETS)}: {_field}...", flush=True)
         _y = _tm_lab[_col].where(~_tm_excl & ~_tm_valid).astype(object) if _col in _tm_lab.columns else pd.Series(dtype=object)
         _path = os.path.join(TAG_MODEL_DIR, f"{_field}.joblib")
@@ -1034,7 +1114,7 @@ if RUN_TAG_MODEL and not _tm_src.empty:
         _model, _only, _share = None, None, None
         _oof = None
         _train = _y_fit.notna() & ~_tm_hold   # held-out games are never trained on
-        _sig = _tm_sig_base + _field
+        _sig = _tm_sig_base + _field + (_tm_cov_sig if _field == "ball_screen_coverage" else "")
         _retrain = bool(TAG_MODEL_RETRAIN)
         _saved = None
         if TAG_MODEL_RETRAIN == "auto" and os.path.exists(_path):
@@ -1090,17 +1170,17 @@ if RUN_TAG_MODEL and not _tm_src.empty:
                 # report says per field what actually helped.
                 _best = None
                 _n_g = int(_tm_groups[_y_fit.notna()].nunique())
-                _n_fits = (len(_tm_sets) + max(len([c for c in TAG_MODEL_C_OPTIONS if c != 0.2]), 0)) * max(_n_g, 1)
+                _n_fits = (len(_fsets) + max(len([c for c in TAG_MODEL_C_OPTIONS if c != 0.2]), 0)) * max(_n_g, 1)
                 print(f"    retraining {_field}: {int(_y_fit.notna().sum()):,} tagged clip(s), "
-                      f"{int(_y_fit.dropna().nunique())} answer(s); trying {len(_tm_sets)} input set(s) then "
+                      f"{int(_y_fit.dropna().nunique())} answer(s); trying {len(_fsets)} input set(s) then "
                       f"{len([c for c in TAG_MODEL_C_OPTIONS if c != 0.2])} model setting(s), each scored with "
                       f"{max(_n_g, 1)} game(s) held out in turn (~{_n_fits} model fits)", flush=True)
-                for _si, (_set_name, _set_cols) in enumerate(_tm_sets.items(), 1):
+                for _si, (_set_name, _set_cols) in enumerate(_fsets.items(), 1):
                     TAG_MODEL_C = 0.2
                     _ts = _tm_time.time()
-                    _p, _c, _how = _tm_score(_tm_X[_set_cols], _y_fit, _tm_groups, _hold_arg, _lim)
+                    _p, _c, _how = _tm_score(_fX[_set_cols], _y_fit, _tm_groups, _hold_arg, _lim)
                     _s_ = _p.notna() & _y_fit.notna()
-                    print(f"      input set {_si}/{len(_tm_sets)} {_set_name} ({len(_set_cols):,} inputs): "
+                    print(f"      input set {_si}/{len(_fsets)} {_set_name} ({len(_set_cols):,} inputs): "
                           f"{round(100 * (_p[_s_] == _y_fit[_s_]).mean()) if _s_.any() else '--'}% right "
                           f"({_tm_time.time() - _ts:.0f} s)", flush=True)
                     _s = _p.notna() & _y_fit.notna()
@@ -1108,7 +1188,7 @@ if RUN_TAG_MODEL and not _tm_src.empty:
                     if _best is None or _acc > _best[0] + 0.005:   # a tie keeps the simpler set
                         _best = (_acc, 0.2, _p, _c, _how, _s, _set_name)
                 _set_name = _best[6]
-                _Xs = _tm_X[_tm_sets[_set_name]]
+                _Xs = _fX[_fsets[_set_name]]
                 for _cval in TAG_MODEL_C_OPTIONS:
                     if _cval == 0.2:
                         continue
@@ -1168,7 +1248,7 @@ if RUN_TAG_MODEL and not _tm_src.empty:
         elif _model is not None:
             _cols_used = _saved["columns"] if not _retrain else list(_Xs.columns)
             _lim_col = TAG_MODEL_LINEUP_LIMITED.get(_field)
-            _proba = _tm_limit(_model.predict_proba(_tm_X[_cols_used]), _model.classes_,
+            _proba = _tm_limit(_model.predict_proba(_fX.reindex(columns=_cols_used, fill_value=0.0)), _model.classes_,
                                _tm_src[_lim_col].tolist() if _lim_col and _lim_col in _tm_src.columns else None)
             _pred[:] = _model.classes_[_proba.argmax(1)]
             _pconf[:] = _proba.max(1).round(2)

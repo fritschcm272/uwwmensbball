@@ -289,6 +289,16 @@ def _ros_local_backup(team_label, year=None):
         base = os.path.basename(p)
         if not (re.search(r"-\s*Roster", base, re.IGNORECASE) and key in base.lower()):
             continue
+        # CONFIRMED BUG (fixed 12/24): "<team> - Roster (web).html" is the college site's page (82) -- it was picked before Hope's
+        # FastScout roster and has no FastScout player lines, so Hope came out with no roster
+        if "(web)" in base.lower():
+            continue
+        # CONFIRMED BUG (fixed 12/24, Hamline): only the first word of the name is matched here, and a page can be saved under the
+        # wrong team -- the page's own title decides (02 _team_page_ok)
+        if not _team_page_ok(p, team_label):
+            if base.lower().startswith(str(team_label).lower()):
+                _team_page_set_aside(p, team_label)
+            continue
         m = re.search(r"_(\d{4})\.(?:m?html)$", base)
         if year is not None:
             if m and m.group(1) == str(year):

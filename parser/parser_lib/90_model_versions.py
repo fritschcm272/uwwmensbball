@@ -94,6 +94,8 @@ def model_versions():
         try:
             import joblib
             for f in sorted(glob.glob(os.path.join(tag_dir, "*.joblib"))):
+                if os.path.basename(f) in ("frame_pca.joblib", "closeup_pca.joblib"):
+                    continue                          # (12/24) how pictures become numbers, not a model
                 field = os.path.splitext(os.path.basename(f))[0]
                 try:
                     d = joblib.load(f)

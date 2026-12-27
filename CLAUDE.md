@@ -215,6 +215,49 @@ tracking and the models.
 
 ---
 
+## OPEN ITEMS -- the one list (checked against the code and data 12/24/2026)
+
+Corey asked for this list 12/24. Keep it current: add here when something is put off, delete the line when it is done. Older "open" /
+"next" notes further down are history; this list wins.
+
+**Ball-screen coverage model**
+1. **Close-up pictures of the screen -- built, ON HOLD** (Corey 12/24: "Let's hold off on the close-up run"). `COVERAGE_CLOSEUP_MINUTES = 0` in
+   parser_models. To pick up: set 240 for one overnight run (4-5 h for all ~350 tagged coverages; clips are kept), read "learned from:" on
+   the `[coverage model]` line, then retest with the saved crops (V-JEPA 2 or another motion model; a learned screen picker).
+2. **Positions instead of pictures (step 3) -- built 12/24, WAITING ON MARKED SCREENS.** Coaches mark them in Tagging Model Feedback > "Mark the
+   screens" (100 clips whose coverage is already tagged; COVERAGE_MARK_CLIPS). At guessed moments the positions are worth nothing (34% v 32%), so wait for
+   ~100+ marks, then set COVERAGE_CLOSEUP_MINUTES = 60 (marked clips go first, 45-70 s each) and read "learned from:".
+   DECIDED, do not raise again unless Corey does: the ~400 ball screens saved in Film Tagging with no coverage are NOT reopened.
+
+**Waiting on Corey**
+3. Film Tagging dropdown Sheet: Play call, Play call subcategory and Ball screen coverage not marked Keep / Remove yet.
+4. "Hawk" (10) and "Hawkeye" (12): the same set? If so, PLAY_CALL_RENAMES.
+5. Man-to-Man on 100% of Coe's / St. Norbert's tagged defense: real, or the Film Tagging default?
+6. Shooting-foul tendencies rank 75-79 on 7-11 fouls: offered a small-sample discount.
+   Also: "Jam" is taught as Flat Hedge and "Ice" as Drop for the screener's man (COVERAGE_BIG in 53) -- my reading, not confirmed.
+7. parser/inputs/uww_clip_frames.csv is still tracked (`git rm --cached` was undone) and over 100 MB: a commit that includes it cannot be pushed.
+
+**Not looked into / not fixed**
+8. UWW @ Carroll 11/7 is in the data under two codes: WWW@CAR (167 clips) and UWWhitewater@Carroll(WI) (24). Possible double counting.
+9. 88 Coe clips have no Team value and are assumed to be offense.
+10. A player FastScout leaves out of its subs is missing from the five-man units (his points are put back).
+11. Player tracking names 26% of floor spots (the brief needs 50%), so per-player film reads stay off.
+12. 47_play_calls takes ~9 of a brief run's minutes; per-game caching was the idea.
+12b. DONE 12/26 (47): clips carry the real game clock (see the 12/26 "Correct everything" entry). First real run still to be checked.
+13. Games not played yet log "no Synergy video link ... posted a day or two late": should say "not played yet".
+
+**Housekeeping (needs Corey's yes)**
+- requirements.txt does not pin Streamlit, and the app uses two things Streamlit says it will remove (`use_container_width`,
+  `st.components.v1.html`). They still work in 1.65; a later release could break the app on a redeploy. Pin it, then replace them.
+14. .git is 27 GB: every old clip video is in it, and the videos branch now keeps its history (VIDEOS_FLATTEN off).
+15. 132 `.ipynb_checkpoints` / `.pyc` files are tracked in git.
+16. 87 clean-up from the 11/14 audit: unused functions, `_sb_has_text` defined twice, two near-copies of the offense section, silent excepts.
+
+**Built, not seen in a real run yet**: the 12/24 changes to 53 / 55c / 55g / 90; the 12/23 formation / play-call and by-hand drive lines on the
+Coe and St. Norbert briefs (they are in the UW-Oshkosh one).
+
+---
+
 ## 1. What the project is
 
 - **Parser** (`parser/`): reads FastScout pages, play-by-play, Synergy exports and the coaches' tags, then writes CSVs and the HTML scouting brief into `data/`.
@@ -6724,3 +6767,146 @@ like to do this every time parser_models is run."
 - **CONFIRMED BUG (fixed, 55c `_push_clip_videos`)**: the "flatten" push at the end re-offers every clip and timed out after 30 min on every
   recent run (12/6 to 12/24). The clips themselves were already on GitHub. Off now (VIDEOS_FLATTEN = False); this supersedes the 11/17 note
   that the flattening push "carries a single commit object". The videos branch now keeps history, so it grows.
+
+
+## 2026-12-24 -- close-up pictures of the screen for the ball-screen coverage model
+
+Requested: "Do not set up those 5 games back into film tagging. You should build the close-up pictures of the screen so we can make the
+model better." (So: never reopen saved plays for coverages unless Corey asks.)
+- **`53c_screen_closeups.py`** (new, run from 53) + **`ball_spotter.pt`** (0.3 MB, trained 12/24 on 627 ball sightings from 98 of our clips).
+  Per clip, ~6 frames a second at 960 wide: players (yolo11n), ball (yolo11s + the spotter), follow the man with the ball with the
+  camera's pan taken out, pick the 2 moments when 2-3 players bunch up on him away from the rest, cut 6 close-ups from 0.4 s before to
+  1.9 s after each, turn them into numbers (yolo11s-cls -> PCA 12). No team colours: that failed too often.
+- Saved per clip: `_tag_model/closeups/<sha>.jpg` (rows = the 2 moments), `.json` (when), numbers in `closeup_numbers_v1.pkl`. Order:
+  tagged coverages newest first, then the COVERAGE_CLOSEUP_UNTAGGED (80) newest ball screens with no coverage. A clip with no film is retried.
+- **`COVERAGE_CLOSEUP_MINUTES`** (parser_models' first cell, 60): the most time a run spends on new ones. ~45 s a clip on 2 cores.
+- Coverage field ONLY gets two more input sets, "closeups" and "context+closeups"; used only when best on held-out games (needs 40+ tagged
+  clips with close-ups). 55g compares every set each run, also with TRAIN_MODELS = False, and prints "(learned from: ...)".
+- **Evidence so far** (95 clips, 11 games, 5 coverages, unseen games): the 2 close-ups 39%, whole court 35%, always the usual 33% -- about 6
+  clips, not proven. By eye one of the 2 moments is players bunched on the ball in ~60% of clips; pair-of-teammates rules managed ~25%.
+  Next: with the crops of all ~350 tagged clips in `_tag_model/closeups`, retest here (other image model, a learned screen picker).
+- F:\Backups\uwwmensbball_tracking was not reachable; test clips came from the old `videos` commits in .git (git reflog origin/videos).
+
+
+## 2026-12-24 -- research: how others read ball-screen coverage (Corey: "what other options could we do")
+
+- McIntyre, Brooks, Guttag, Wiens (Michigan, Sloan 2016): 340 hand-tagged NBA screens, ONLY pairwise distances of the four players, lined up
+  on the screen moment -> 69% on over / under / switch / trap (199 of 340 were "over" = 59%). Arena tracking cameras. About our number of tags.
+- The NBA / AWS version also works from positions (29 body points, 60 a second). Video chatbots: best tactic score 38% (BasketTactics).
+- Coverage is really two questions -- what the on-ball defender did, where the big was and what he did next.
+- Worth testing: Roboflow's basketball detector (has a "player-in-possession" class; its SAM2 tracking runs 1-2 frames a second on a T4 GPU);
+  SkillCorner opendata-basketball (MIT, 10 ACB games, 25 fps, coverage type on picks, labels made by a model); V-JEPA 2.
+- To buy: SkillCorner tracking from broadcast video. No price or Division III coverage found.
+- Corey 12/24: do steps 1 (two questions) and 2 (the coach marks the screen moment).
+
+
+## 2026-12-24 -- coverage as two questions, and the coach marks the screen (steps 1 and 2)
+
+Requested: "Let's hold off on the close-up run ... Then do steps 1 and 2."
+- **Two questions.** 53 `_tm_cov_parts` turns every coverage answer into what the man guarding the ball did (Over / Under / Switch) and what the
+  screener's man did (Drop / Flat Hedge / High Hedge / Switch); maps COVERAGE_ON_BALL / COVERAGE_BIG. Coaches often tag both ("Ball Screen:
+  Over | Ball Screen: Drop"); the one-answer label kept only the first. 55g learns and scores each question on its own (`_cfb_parts`), prints
+  them, writes `parts` in feedback.json and columns in uww_coverage_model_history.csv, and shows both guesses on every clip.
+- Saved tags, Film Tagging and the one-answer model are unchanged; the clips are still picked by the one-answer model.
+- **Harness result (UWW + Coe film only, no other games): screener's man 58% v 50% guessing on 101 clips (High Hedge 10 of 22, Drop 8 of 20);
+  man on the ball 50% v 52% on 98.** An earlier check on the first tag only, 202 clips: 42% v 40% and 59% v 58%. So: a hint for the
+  screener's man, not proof. The next parser_models run scores it on all games.
+- **The app** (Tagging Model Feedback): two dropdowns a clip instead of one, a "Mark the screen here" button (pause, click; the seconds land in a
+  box that can be typed too), saved as `on_ball`, `big`, `screen_at`. `_tmf_answer` works out right / wrong; answering only the question the
+  model's answer does not belong to saves "can't tell" for the score but still teaches that question. Checked in a real browser, before and
+  after a page rerun.
+- **53c** cuts the close-up at the marked moment when there is one (marked clips first), and prints how often its own guess was within a second.
+  Close-ups themselves are on hold.
+Backups: parser/Claude outputs/*_before_twoparts_20261224.py. Not seen in a real run yet.
+
+
+## 2026-12-24 -- step 3: player positions around the screen, and "Mark the screens"
+
+Requested: "Ok, let's continue now that we did steps 1 and 2."
+- **Tested first** on the 98 test clips, unseen games: distances between the four men at the GUESSED moments 34% v 32% always guessing (the
+  two-question version: worse). As expected -- the guess is right on ~60% of clips at best, and many clips hold two screens, where only the
+  coach knows which one he tagged. So the marks come first.
+- **"Mark the screens"** (new tab in Tagging Model Feedback): 55g offers COVERAGE_MARK_CLIPS (100, Corey 12/24) clips whose coverage is ALREADY tagged and not
+  marked (`to_mark` in feedback.json; coverages in turn, newest first; at most 40 minutes of video making a run). The app shows the tag, 10
+  clips a page; Save brings the next 10. Saved as kind "coverage_feedback" with a `marks` list ({clip_key, screen_at}; None = no screen).
+  53 `_tm_screen_marks` reads both kinds of mark. Nothing is tagged again; no Film Tagging batch or saved answer is touched.
+- **Positions** (53c `_cu_men`): the man with the ball, the man nearest to him before the screen, the two others nearest at the screen; their 6
+  distances at 7 moments. Saved with the pictures (closeup_numbers_v2.pkl), offered to the coverage model as "closeup positions" and
+  "context+closeup positions", used only when they score best on unseen games. A planted signal is found (86% v 35%) -- the wiring works;
+  that number says nothing about real film.
+- Checked: the new tab in a real browser (mark, "No screen", save, next 10); a marked clip is cut at its moment (4.27 s for a mark at 4.2).
+Backups: parser/Claude outputs/*_before_marks_20261224.py. Not seen in a real run yet.
+
+
+## 2026-12-24 -- the Hamline report was St. Norbert's pages under Hamline's name
+
+Corey: "Why does Hamline scouting report not look correct".
+- **Cause.** parser_analysis had TEAM = "Hamline Pipers" but TEAM_URL still held St. Norbert's page from the run before. The run saved St.
+  Norbert's schedule and roster as "Hamline Pipers - ...", so no game was Hamline's: "they've played 0", no team stats, lineups or player
+  numbers, St. Norbert's players in the roster, and keys from 66 tagged Hamline possessions only. Every other saved team page was checked: right.
+- **Fixed.** (1) parser_analysis: TEAM_URL = "" (the run finds the team on the saved schedules; Hamline's page is found). (2) 02
+  `_add_extra_games`: a TEAM_URL that belongs to another team is replaced by the team's own page, with a `!!` line. (3) 02 `_team_page_ok`:
+  a FastScout page names its team in its title; a saved page of another team is moved to inputs/_wrong_team_scrapes and read again
+  (schedules and rosters), and a run whose link can't be matched any other way STOPS and says whose page it is.
+- **Also fixed in 21**: "Hope Flying Dutchmen - Roster (web).html" (the college site's page) was picked before Hope's FastScout roster, so
+  Hope had no roster ("no player lines matched"); and a roster was matched on the first word of the name only.
+Tested on copies of the real pages. Backups: 02_ / 21_ / parser_analysis_before_wrongteam_20261224. Needs a parser_analysis run.
+
+
+## 2026-12-26 -- why Coe / St. Norbert / Hamline showed less offense than Alma
+
+Corey: "Why am I missing a lot of the Offensive stuff from the latest COE, St. Norberts, and Hamline scouting reports but the latest Alma one had it".
+The full cards need coach-tagged possessions of THEIR offense; with none, the section is Synergy's play types (12/15). Three different reasons:
+- **Coe -- CONFIRMED BUG (fixed, 00 `bank_is_current`).** The only tagged Coe offense is Platteville @ Coe (12/9, 58 Poss). A banked game counted
+  only for its "for" team (Platteville), so Coe's brief never saw it; a game with no "for" counted for nobody. Now either team in the game
+  counts (`_bank_same_school`: the school's words, never the mascot; initials too, "MSOE").
+- **Coe @ MSOE -- CONFIRMED BUG (fixed, 47 `_pl_opp_offense_label`).** Synergy's "Milwaukee School of Engineering" matched no known name and was
+  treated like a blank Team = Coe's offense: 84 MSOE possessions counted as Coe's (their average read 0.83; 0.78 without them). In a game
+  where other clips name the scouted team, a different name is now the other team. `_pl_team_label` also reads initials.
+- **Hamline -- nothing lost; their offense isn't tagged.** The 66 tagged plays of Hamline @ River Falls are RIVER FALLS' offense (Hamline's 81
+  possessions were skipped with the whole game, 12/22). The first 12/24 report credited them to Hamline (same blank-Team hole, no
+  play-by-play that run) and I told Corey they were Hamline's: wrong. Open batch with their offense: Eau Claire @ Hamline (12/5, 88 Poss).
+- **St. Norbert -- same cards and tables as Alma**, inside the section that is collapsed by default since the 12/23 change.
+Verified: matching on all 38 banked games x 20 teams; 47's tail rebuilt with the corrected rows and the Coe brief rendered (Motion, Play calls,
+Actions, BLOB / SLOB cards + tables). Not seen in a real run. Backups: 00_ / 47_before_bothteams_20261226.py.
+
+
+## 2026-12-26 -- "Starts and ends of halves", and the real game clock (87)
+
+Requested: "Similar to the "Clutch situations" section within the Opponent and UWW offensive sections, I want one that lists out any End of Half and
+End of Game situations (within the last 3 minutes) as well as Start of Game and Start of Half situations (first 3 minutes)."
+- `_edge_html(side)`, right under Clutch situations (and under Synergy's play-type table when none of their offense is tagged). Four rows -- Start of
+  game, End of first half, Start of second half, End of game (overtime's last 3 too) -- each Poss / PPP, opening to most-run calls, actions,
+  finishers (End of game: by score) and one table per game with Synergy links. Every possession, any score, tagged or not ("--" = not tagged).
+  BRIEF_EDGE_MINUTES = 3. The per-game tables are Clutch's own, now a shared function (`_pcs_games`).
+- **CONFIRMED BUG (fixed in the brief): a clip's clock is Synergy's log, and it runs fast** -- 0:00 in the Hope game with 1:22 left; only 28% of
+  shots / turnovers within 10 s of the play-by-play, half off by 46+ s; and after its clock ran out, end-of-half plays were logged as H2.
+  `_game_clock` / `_side_clock` line each game's clips up with the play-by-play in order (same player, same result; halftime gap in the video; the
+  rest placed between by video time). All paired plays within 10 s; the four windows count 89/91/86/102 shots+turnovers v 91/93/89/103 in the play-by-play.
+  Clutch situations now shows these times too (which plays are clutch is unchanged; none of the 49 falls outside the last 5 minutes).
+- (The parser itself was corrected the same day -- next entry.)
+Harness: ~/bt47/clk.py. Backup: 87_before_edges_20261226.py. Not seen in a real run.
+
+## 2026-12-26 -- "Correct everything": the real game clock, points and fives in the parser (47)
+
+Asked: correct the clock in the parser itself, bring back the missing clutch possessions, fix the times in Film Tagging, change no saved tags.
+- **Real clock (47 `_pl_align_game`, `_pl_true_clock`, first thing in `_pl_match`).** Each game's clips are lined up with the play-by-play in game order
+  (same player, same result; halftime = 5+ minutes with no play in the video; a trip to the line is one play). `period` / `time_remaining_seconds`
+  are now the real ones; Synergy's are kept in `synergy_period` / `synergy_clock_s`. Lined-up plays match first (matched_by "synergy string" or the
+  new "game order"); "clock + result" no longer guesses in a lined-up game. Unmatched clips are placed between by video time. A game that doesn't
+  line up (< 15 plays or < half) keeps Synergy's clock. Synergy's own lineup / play-id files are on Synergy's clock: they use `_pl_syn_clock`.
+- `_pl_saved_clocks`: banked / other teams' games get the clock too when `_film_pbp` has their play-by-play (clock only).
+- `_pl_situation_by_clock`: clips with no matched play get their game situation from the score at that moment (the missing clutch possessions).
+- **CONFIRMED BUG (fixed): points counted twice.** Clips sharing a team and clock time each got everything scored then (a floor foul and the three off
+  the inbound = 6). `_pl_shared_points`: each score goes to one clip.
+- **CONFIRMED BUG (fixed): the two fives the wrong way round.** Teams were matched to Synergy's names on words of 4+ letters, so "Coe Kohawks" never fit
+  "CoeCollege": 76 of 78 Coe possessions v Stevens Point listed Stevens Point's five as the offense, and Coe @ MSOE (12/19) took players from the 12/20 game.
+  `_syn_name_fit` / `_syn_side` / `_syn_same_game` compare both teams and take the better fit (banked games, Synergy lookup, play ids).
+- Clip order check leaves out clips whose clock was only worked out from their place in the game.
+- 55c `_tag_refresh_people`: open batches show the corrected clock. 87 `_game_clock` uses the data as it is when `synergy_clock_s` is there.
+- Clip key = date | clip number | Synergy text, no clock in it: no batch reopens or reorders, no saved answer changes.
+Offline run of the whole section, before -> after (12/24 data): matched UWW plays this season 1,321 -> 1,497 of 1,612; points v final scores over 12 full games off
+by 91 -> 28 in all; UWW clutch clips 108 -> 149; clip order problems 47 -> 0; man with the ball in the listed five, Coe's games 83% -> 100%, UWW 100% both.
+UWW offense 0.87 both; Coe 0.72 -> 0.73. No tag, team, side or clip key changed on any of 3,946 clips. Open batches (copies): same plays, only `clock` differs.
+Not seen in a real run. Look for "Game clock: N game(s) lined up". Harness: ~/r47/run.py <47 file> <out> "Coe Kohawks" opp_coe_kohawks.pkl; ~/r47/c3.py, c4.py.
+Backups in parser/Claude outputs: 47_play_calls_before_clock_20261226.py, 55c_play_review_before_clock_20261226.py, 87_before_clock_20261226.py.
