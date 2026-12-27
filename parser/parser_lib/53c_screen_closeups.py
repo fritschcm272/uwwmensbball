@@ -432,3 +432,182 @@ def screen_closeup_matrix(src, keys, order, label=None):
     out["has_closeup"] = 0.0
     out.loc[ok, "has_closeup"] = 1.0
     return out
+
+
+# ---- the two men a coach clicked ------------------------------------------------------------------------------------------
+# CONFIRMED CHANGE (requested 12/27: "Teach the model from player positions around the screen. Analyze how well this does"). Checked on
+# the first 40 marked clips: the guessed moment was within a second on 11 of 40 (luck: 9), and even AT the marked moment the tracker
+# above followed the wrong man on 20 of 35. With the right moment and men (picked by eye), the screener's man stood a median 1.0
+# player-heights from the ball on High Hedge, 2.3 on Flat Hedge and Switch, 3.0 on Drop. So the coach now also clicks the man with the
+# ball and the screener's man, and this measures how far apart they are from the screen to 1.6 s after it.
+# yolo11m at 1280 wide on ~2 seconds only (yolo11n on the whole clip missed men inside the screen). Done once a clip, kept in
+# _tag_model/screen_men_v1.pkl. COVERAGE_MEN_MINUTES (45) = the most time a run spends on new ones.
+_SM_T = (0.0, 0.5, 1.0, 1.6)
+_SM_COLS = [f"cu_gap{k}" for k in range(4)] + [f"cu_near{k}" for k in range(4)] + ["cu_gap_ok"]
+
+
+def _sm_videos():
+    """{clip key: the clip's video in the app's data folder} -- the very video the coach marked, so his seconds and clicks fit it."""
+    base = os.path.join(globals().get("APP_DATA_DIR") or OUTPUT_DIR, "model_feedback", "coverage")
+    try:
+        with open(os.path.join(base, "feedback.json"), encoding="utf-8") as fh:
+            d = json.load(fh)
+    except Exception:
+        d = {}
+    out = {x["clip_key"]: os.path.normpath(os.path.join(base, str(x["clip"]))) for x in (d.get("to_mark") or []) + (d.get("clips") or []) if x.get("clip_key")}
+    return {_tm_fb_key(k): p for k, p in out.items() if os.path.exists(p)}
+
+
+def _sm_window(row, at, video=None, key=None):
+    """the clip's pictures from 0.3 s before the mark to 1.8 s after, 1280 wide, and their times from the clip's start: from the video
+    the coach marked, else from the tracking frames"""
+    import cv2
+    if not video and key:                                           # an earlier feedback clip, still in the folder under its own name
+        video = os.path.join(globals().get("APP_DATA_DIR") or OUTPUT_DIR, "model_feedback", "coverage",
+                             f"clip_{hashlib.sha1(key.encode('utf-8')).hexdigest()[:12]}.mp4")
+    if video and os.path.exists(video):
+        c, F, K = cv2.VideoCapture(video), [], []
+        fps, n, last = c.get(cv2.CAP_PROP_FPS) or 30.0, 0, -9
+        while c.grab():
+            s = n / fps
+            n += 1
+            if s > at + 1.8:
+                break
+            if s >= at - .3 and s - last > .12:
+                ok, x = c.retrieve()
+                if ok:
+                    F.append(cv2.resize(x, (1280, int(round(x.shape[0] * 1280 / x.shape[1])))) if x.shape[1] != 1280 else x)
+                    K.append(s)
+                    last = s
+        c.release()
+        if len(F) >= 5:
+            return F, K
+    files = [f for f in str(row.get("track_files") if isinstance(row.get("track_files"), str) else "").split(";") if f]
+    t = [x for x in str(row.get("track_times") if isinstance(row.get("track_times"), str) else "").split(";") if x]
+    try:
+        t = np.array(t, float)
+    except ValueError:
+        t = np.array([])
+    if not files:
+        return [], []
+    if len(t) != len(files) or not (np.diff(t) > 0).all():
+        t = np.arange(len(files)) / float(globals().get("VISION_TRACK_FPS") or 4)
+    t = t - t[0]
+    base, F, K, last = globals().get("VISION_FRAMES_DIR") or os.path.join(INPUT_DIR, "_vision_frames"), [], [], -9
+    for f, s in zip(files, t):
+        if at - .3 <= s <= at + 1.8 and s - last > .1:
+            x = cv2.imread(os.path.join(base, f))
+            if x is not None:
+                F.append(cv2.resize(x, (1280, int(round(x.shape[0] * 1280 / x.shape[1]))), interpolation=cv2.INTER_AREA) if x.shape[1] != 1280 else x)
+                K.append(float(s))
+                last = s
+    return F, K
+
+
+def _sm_boxes(F):
+    m = globals().get("_sm_model")
+    if m is None:
+        from ultralytics import YOLO
+        if "vision_hooks_ensure" in globals():
+            vision_hooks_ensure()
+        m = globals()["_sm_model"] = YOLO("yolo11m.pt")
+    out = []
+    for x in F:
+        b = m.predict(x, classes=[0], conf=.12, iou=.65, imgsz=1280, verbose=False)[0].boxes.xyxy.cpu().numpy().reshape(-1, 4)
+        h = b[:, 3] - b[:, 1]
+        out.append(b[(h > .06 * x.shape[0]) & (h < .5 * x.shape[0])])
+    return out
+
+
+def _sm_measure(B, t, at, ball, big, shape):
+    """Boxes per frame + the two clicks -> [gap at each _SM_T, the nearest other man to the ball at each _SM_T] in player heights, or None."""
+    from scipy.optimize import linear_sum_assignment
+    H, W = shape[:2]
+    t, z = np.asarray(t, float), int(np.argmin(np.abs(np.asarray(t, float) - at)))
+    if abs(t[z] - at) > .35 or len(B[z]) < 2:
+        return None
+    feet = lambda b: np.c_[(b[:, 0] + b[:, 2]) / 2, b[:, 3]]
+
+    def pick(p, taken=None):
+        x, y, b = p[0] * W, p[1] * H, B[z]
+        dx = np.maximum(np.maximum(b[:, 0] - x, 0), x - b[:, 2])
+        dy = np.maximum(np.maximum(b[:, 1] - y, 0), y - b[:, 3])
+        c = np.hypot(dx, dy) / (b[:, 3] - b[:, 1]) + .25 * np.abs((b[:, 0] + b[:, 2]) / 2 - x) / (b[:, 2] - b[:, 0])
+        if taken is not None:
+            c[taken] = 99
+        return int(c.argmin()) if c.min() < .8 else None
+    h = pick(ball)
+    d = pick(big, h) if h is not None else None
+    if h is None or d is None:
+        return None
+    mh = float(np.mean([B[z][k][3] - B[z][k][1] for k in (h, d)]))
+    N, pan = len(B), np.zeros((len(B), 2))
+    for f in range(1, N):                                           # how far the camera moved: the shift most men share
+        a, b, best = feet(B[f - 1]), feet(B[f]), -9
+        D = b[None] - a[:, None]
+        for v in D.reshape(-1, 2)[np.hypot(*D.reshape(-1, 2).T) < 1.2 * mh] if len(a) and len(b) else ():
+            s = (np.hypot(*(D - v).transpose(2, 0, 1)).min(1) < .12 * mh).sum() - .3 * np.hypot(*v) / mh
+            if s > best:
+                best, pan[f] = s, v
+    cam, Q = np.cumsum(pan, 0), np.full((2, N, 2), np.nan)
+    cur, vel, near = [feet(B[z])[k] - cam[z] for k in (h, d)], [np.zeros(2), np.zeros(2)], np.full(N, np.nan)
+    dist = lambda v: np.hypot(v[..., 0], _CU_DEPTH * v[..., 1]) / mh
+    for f in range(z, N):
+        b = feet(B[f]) - cam[f]
+        who = [None, None]
+        if len(b):
+            C = np.array([np.hypot(*(b - cur[r] - .6 * vel[r]).T) / mh for r in (0, 1)])
+            for r, j in zip(*linear_sum_assignment(np.minimum(C, 1.2))):
+                if C[r, j] < .75:
+                    if f > z:
+                        vel[r] = .5 * vel[r] + .5 * (b[j] - cur[r])
+                    cur[r], who[r] = b[j], j
+            o = [j for j in range(len(b)) if j not in who]
+            near[f] = min([dist(b[j] - cur[0]) for j in o] + [6.0])
+        Q[0, f], Q[1, f] = cur
+    out = []
+    for g in (dist(Q[0] - Q[1]), near):
+        for s in _SM_T:
+            k = int(np.argmin(np.abs(t - at - s)))
+            out.append(float(np.clip(g[max(k, z)], 0, 6)) if np.isfinite(g[max(k, z)]) else np.nan)
+    return out
+
+
+def screen_men_matrix(src, keys):
+    """The two men's distances for every clip with the coach's clicks -> DataFrame (_SM_COLS) on src.index, or None when there are none."""
+    men = _tm_screen_men()
+    if not men:
+        return None
+    path = os.path.join(TAG_MODEL_DIR, "screen_men_v1.pkl")
+    have = _safe_read_pickle(path) if os.path.exists(path) else {}
+    have = have if isinstance(have, dict) else {}
+    name = lambda k: f"{k}@{men[k][0]:.1f}|{men[k][1][0]:.3f},{men[k][1][1]:.3f}|{men[k][2][0]:.3f},{men[k][2][1]:.3f}"
+    vids = _sm_videos()
+    cap, t0, made, bad = float(globals().get("COVERAGE_MEN_MINUTES", 45)), time.time(), 0, 0
+    todo = [i for i in src.index if keys[i] in men and name(keys[i]) not in have]
+    for i in todo:
+        if (time.time() - t0) / 60 >= cap:
+            break
+        try:
+            F, t = _sm_window(src.loc[i], men[keys[i]][0], vids.get(keys[i]), keys[i])
+            if len(F) < 5:
+                continue                                            # its film isn't here (or too few pictures a second)
+            have[name(keys[i])] = _sm_measure(_sm_boxes(F), t, *men[keys[i]], F[0].shape)
+            made += 1
+        except Exception as e:
+            bad += 1
+            if bad == 1:
+                print(f"  !! [coverage model] distances at a marked screen failed: {type(e).__name__}: {str(e)[:120]}", flush=True)
+            if bad >= 5 and not made:
+                break
+    if made:
+        _safe_to_pickle(have, path)
+    out = pd.DataFrame(0.0, index=src.index, columns=_SM_COLS)
+    for i in src.index:
+        v = have.get(name(keys[i])) if keys[i] in men else None
+        if v is not None:
+            out.loc[i] = list(np.nan_to_num(np.array(v, float), nan=2.0)) + [1.0]
+    globals()["_sm_raw"] = {keys[i]: have.get(name(keys[i])) for i in src.index if keys[i] in men}
+    n = int(out["cu_gap_ok"].sum())
+    print(f"  [coverage model] player positions at the screen: {n} clip(s) measured ({made} new, {(time.time() - t0) / 60:.0f} min)", flush=True)
+    return out if n else None

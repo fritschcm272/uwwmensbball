@@ -267,7 +267,8 @@ def _tm_cov_labels(y):
 # CONFIRMED CHANGE (requested 12/24: "do steps 1 and 2" -- step 1: split the coverage into two questions). "Over" says what the man
 # guarding the ball did, "Drop" what the screener's man did; on most screens both happen, and the coaches do tag both ("Ball
 # Screen: Over | Ball Screen: High Hedge") -- the one-answer label kept only the first. Every coverage under its question(s):
-COVERAGE_ON_BALL = globals().get("COVERAGE_ON_BALL") or {"Over": "Over", "Fight": "Over", "Under": "Under", "Switch": "Switch"}
+# CONFIRMED BUG (fixed 12/27): "Stay (screen not used)" -- offered in the app, and 24 "Stay" tags -- was thrown away here.
+COVERAGE_ON_BALL = globals().get("COVERAGE_ON_BALL") or {"Over": "Over", "Fight": "Over", "Under": "Under", "Switch": "Switch", "Stay": "Stay"}
 COVERAGE_BIG = globals().get("COVERAGE_BIG") or {
     "Drop": "Drop", "Ice": "Drop", "Flat Hedge": "Flat Hedge", "Soft Hedge": "Flat Hedge", "Jam": "Flat Hedge",
     "High Hedge": "High Hedge", "Hard Hedge": "High Hedge", "Hedge": "High Hedge", "Show": "High Hedge",
@@ -324,6 +325,27 @@ def _tm_screen_marks():
             if a.get("clip_key"):
                 out[_tm_fb_key(a["clip_key"])] = float(a["screen_at"]) if isinstance(a.get("screen_at"), (int, float)) else None
     return out
+
+
+def _tm_screen_men():
+    """{clip key: (second, [x, y] of the man with the ball, [x, y] of the screener's man)} -- where the coach clicked on the paused
+    picture (12/27), as shares of its width and height. Clips marked before the clicks existed use _screen_men_by_eye*.json."""
+    out, at = {}, _tm_screen_marks()
+    for f in sorted(glob.glob(os.path.join(INPUT_DIR, "_screen_men_by_eye*.json"))):
+        try:
+            with open(f, encoding="utf-8") as fh:
+                for k, v in json.load(fh).items():
+                    out[_tm_fb_key(k)] = (v["ball_xy"], v["big_xy"], v["screen_at"])
+        except Exception as e:
+            print(f"  [coverage model] {os.path.basename(f)} not read ({type(e).__name__}: {e})", flush=True)
+    out = {k: v[:2] for k, v in out.items() if at.get(k) is not None and abs(at[k] - v[2]) < 0.05}      # (marked again since: his place moved)
+    for d in _tm_feedback_docs():
+        for a in (d.get("feedback") or []) + (d.get("marks") or []):
+            if a.get("clip_key") and isinstance(a.get("screen_at"), (int, float)):
+                k = _tm_fb_key(a["clip_key"])
+                if a.get("ball_xy") and a.get("big_xy"):
+                    out[k] = (a["ball_xy"], a["big_xy"])
+    return {k: (at[k], b, g) for k, (b, g) in out.items() if at.get(k) is not None}
 
 
 def _tm_feedback_docs():
@@ -1078,6 +1100,13 @@ if RUN_TAG_MODEL and not _tm_src.empty:
                                 "closeup positions": _cu_men, "context+closeup positions": _tm_ctx_cols + _cu_men}
                 import hashlib as _cu_hash
                 _tm_cov_sig = _cu_hash.md5(pd.util.hash_pandas_object(_cu.round(4), index=True).values.tobytes()).hexdigest()
+            # (12/27) the distances between the man with the ball and the screener's man, from the coach's two clicks
+            _sm = screen_men_matrix(_tm_src, _tm_keys.map(_tm_fb_key).to_dict())
+            if _sm is not None:
+                _tm_cov_X = _tm_cov_X.join(_sm)
+                _tm_cov_sets = {**_tm_cov_sets, "context+screen distances": _tm_ctx_cols + list(_sm.columns)}
+                import hashlib as _cu_hash
+                _tm_cov_sig += _cu_hash.md5(pd.util.hash_pandas_object(_sm.round(3), index=True).values.tobytes()).hexdigest()
         except Exception as _cue:
             print(f"  !! [coverage model] close-ups not used this run ({type(_cue).__name__}: {_cue})", flush=True)
     _tm_now = pd.Timestamp.now().isoformat(timespec="seconds")

@@ -144,10 +144,18 @@ def _cfb_clip(i, key, folder):
 
 
 def _cfb_to_mark(y, key, marks, film):
-    """Clips with a coverage tagged and no marked screen, taking the coverages in turn, newest game first -> [(index, tag)]."""
+    """Clips with a coverage tagged and no marked screen, taking the coverages in turn, newest game first -> [(index, tag)].
+    CONFIRMED CHANGE (12/27, after the first 30 marks): every coverage came from one or two games (all the Jams from one gym), so the model could
+    not be tested on a coverage in a game it hadn't seen. The turn is now per coverage AND game. The old small film (Oshkosh @ Whitewater, 1/3:
+    560 wide, 4 pictures a second) is left out: players can't be told apart there."""
     day = pd.to_datetime(_tm_src["game_date"], errors="coerce").fillna(pd.Timestamp("2000-01-01"))
     want = y.notna() & ~key.isin(set(marks)) & ~key.duplicated() & film
+    if "track_files" in _tm_src.columns:
+        want &= ~_tm_src["track_files"].fillna("").astype(str).str.contains("/track1024|/track640", regex=True)
     o = pd.DataFrame({"cov": y[want], "day": day[want]}).sort_values("day", ascending=False, kind="stable")
+    o["game"] = _tm_src.loc[o.index, "game_code"].astype(str) + o["day"].astype(str)
+    o["nth"] = o.groupby(["cov", "game"]).cumcount()
+    o = o.sort_values("nth", kind="stable")
     o["turn"] = o.groupby("cov").cumcount()
     det = _tm_src["coverage_detail"] if "coverage_detail" in _tm_src.columns else pd.Series(None, index=_tm_src.index, dtype=object)
     rx = re.compile(r"(?:^|\| )(Ball Screen|DHO|Get|Double Drag):\s*([^(|]+)")
@@ -156,6 +164,27 @@ def _cfb_to_mark(y, key, marks, film):
         t = rx.findall(det[i]) if isinstance(det[i], str) else []
         out.append((i, " + ".join(dict.fromkeys(f"{b.strip()}" + ("" if a == "Ball Screen" else f" ({a})") for a, b in t)) or str(y[i])))
     return out
+
+
+def _cfb_positions(big, key):
+    """How far the screener's man stood from the ball when the screen was set, by coverage, from the coach's two clicks (53c
+    screen_men_matrix), and whether that distance alone tells a High Hedge in games it never learned from -> dict or None."""
+    raw = globals().get("_sm_raw") or {}
+    i = [k for k in _tm_src.index if raw.get(key[k]) is not None and pd.notna(big.get(k)) and np.isfinite(raw[key[k]][0])]
+    if len(i) < 8:
+        return None
+    d = pd.DataFrame({"big": [str(big[k]) for k in i], "gap": [raw[key[k]][0] for k in i], "game": [str(_tm_groups[k]) for k in i]})
+    by = [{"coverage": c, "clips": int(len(g)), "gap": round(float(g["gap"].median()), 1)} for c, g in d.groupby("big")]
+    hh, right = d["big"].eq("High Hedge"), 0
+    for g in d["game"].unique():
+        a = d["game"].ne(g)
+        if not a.any():
+            continue
+        cut = max((((d["gap"][a] < t) == hh[a]).mean(), -t) for t in np.arange(.5, 3.05, .1))
+        right += int(((d["gap"][~a] < -cut[1]) == hh[~a]).sum())
+    n = len(d)
+    return {"clips": n, "by": sorted(by, key=lambda r: r["gap"]), "hedge_right_pct": round(100 * right / n),
+            "hedge_baseline_pct": round(100 * max(hh.mean(), 1 - hh.mean()))}
 
 
 def coverage_feedback():
@@ -232,6 +261,16 @@ def coverage_feedback():
     n_mark = sum(v is not None for v in marks.values())
     if n_mark:
         print(f"  [coverage model]   {n_mark} clip(s) have the moment of the screen marked by a coach", flush=True)
+    pos_ = None
+    try:
+        big_y = next((z[2] for q, z in parts if q["key"] == "big"), None)
+        pos_ = _cfb_positions(big_y, key) if big_y is not None else None
+    except Exception as _poe:
+        print(f"  !! [coverage model] player positions were not scored ({type(_poe).__name__}: {_poe})", flush=True)
+    if pos_:
+        print(f"  [coverage model]   screener's man to the ball when the screen is set ({pos_['clips']} marked clips, in player heights): "
+              + ", ".join(f"{r['coverage']} {r['gap']} ({r['clips']})" for r in pos_["by"])
+              + f"; High Hedge or not from that alone: {pos_['hedge_right_pct']}% right in unseen games, always the usual answer {pos_['hedge_baseline_pct']}%", flush=True)
     if chk["high"][1] or chk["low"][1]:
         print("  [coverage model]   coaches' feedback so far: most sure clips "
               f"{chk['high'][0]} of {chk['high'][1]} right, least sure clips {chk['low'][0]} of {chk['low'][1]} right", flush=True)
@@ -295,7 +334,7 @@ def coverage_feedback():
         doc = {"kind": "coverage_feedback", "run": now.strftime("%Y%m%d_%H%M%S"), "built": now.isoformat(timespec="seconds"),
                "accuracy_pct": round(acc), "baseline_pct": round(base), "usual": usual, "clips_scored": int(s.sum()),
                "labels": n_lab, "no_coverage": n_gap, "good_enough": bool(acc - base >= lift), "min_lift": lift, "learned_from": name,
-               "parts": [q for q, _ in parts], "screens_marked": n_mark, "to_mark": to_mark, "to_mark_left": len(left), "by_coverage": by, "by_confidence": bands, "checked": chk, "options": std, "clips": clips}
+               "parts": [q for q, _ in parts], "positions": pos_, "screens_marked": n_mark, "to_mark": to_mark, "to_mark_left": len(left), "by_coverage": by, "by_confidence": bands, "checked": chk, "options": std, "clips": clips}
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(os.path.join(tmp, "feedback.json"), "w", encoding="utf-8") as fh:
             json.dump(doc, fh, indent=1, default=str)

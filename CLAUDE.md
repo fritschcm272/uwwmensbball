@@ -224,9 +224,9 @@ Corey asked for this list 12/24. Keep it current: add here when something is put
 1. **Close-up pictures of the screen -- built, ON HOLD** (Corey 12/24: "Let's hold off on the close-up run"). `COVERAGE_CLOSEUP_MINUTES = 0` in
    parser_models. To pick up: set 240 for one overnight run (4-5 h for all ~350 tagged coverages; clips are kept), read "learned from:" on
    the `[coverage model]` line, then retest with the saved crops (V-JEPA 2 or another motion model; a learned screen picker).
-2. **Positions instead of pictures (step 3) -- built 12/24, WAITING ON MARKED SCREENS.** Coaches mark them in Tagging Ball Screens Model Feedback > "1. Mark when the screen happens" (100 clips whose coverage is
-   already tagged; COVERAGE_MARK_CLIPS). At guessed moments the positions are worth nothing (34% v 32%), so wait for
-   ~100+ marks, then set COVERAGE_CLOSEUP_MINUTES = 120 (marked clips go first, 45-70 s each) and read "learned from:".
+2. **Positions instead of pictures (step 3) -- first test done 12/27 (40 marked), WAITING ON MORE MARKS WITH THE TWO CLICKS.** Coaches mark in Tagging Ball
+   Screens Model Feedback > "1. Mark when the screen happens": time, man with the ball, screener's man. ~300 needed. Each parser_models run measures
+   new ones by itself (COVERAGE_MEN_MINUTES = 45, ~25 s a clip); leave COVERAGE_CLOSEUP_MINUTES = 0. See the 12/27 "player positions" entry.
    DECIDED, do not raise again unless Corey does: the ~400 ball screens saved in Film Tagging with no coverage are NOT reopened.
 
 **Waiting on Corey**
@@ -6920,3 +6920,25 @@ Saves are unchanged (kind "coverage_feedback", list "marks"; nothing reads the "
 Seen working in real runs 12/26: 47's "Game clock: 50 game(s) lined up" (brief and 3 analyses).
 After the 100 are marked: COVERAGE_CLOSEUP_MINUTES = 120 in parser_models, run it, read "learned from:".
 Backup: parser/Claude outputs/streamlit_app_before_ballscreens_name_20261227.py.
+
+## 2026-12-27 -- first test of player positions around the marked screens; the coach now clicks two men
+
+Corey: "Teach the model from player positions around the screen. Analyze how well this does and then give me new clips for both". 10 clips checked + 30 marked.
+- **Result: not good enough yet.** One-answer model with the new answers 28% v 26% guessing (365 clips, unseen games); man on the ball 42% v 41% (now with Stay);
+  screener's man 44% v 33%. Clips to check: most sure 3 of 5 right, least sure 1 of 5.
+- **Why positions had been worth nothing:** the guessed moment was within 1 s of the coach's on 11 of 40 (luck: 9); at the marked moment the tracker had
+  the right ball handler on 15 of 35 (coach, referee, off-ball men otherwise); yolo11n missed men inside the screen.
+- **With the right moment and men** (yolo11m on 2 s; the men picked by eye, knowing the tag, so take it with care): screener's man to the ball at the screen, median
+  player heights: High Hedge 1.0, Switch 2.3, Flat Hedge / Jam 2.4, Drop 3.1 (HH v rest p = 0.004, 32 clips). Alone it calls High Hedge or not 78% v 75% (one
+  clip). All four coverages from positions: 28% v 31% -- no better than guessing. 32 clips from 13 games is too few; the study had 340.
+- **Two clicks** (app `_tmf_mark_script`, `_tmf_mark_read`): "Mark the screen here" pauses, then asks for the man with the ball and the screener's man on the picture
+  (Skip keeps the time only). Box text "6.4 | 51.2,60.3 | 63.0,55.1"; saved as `screen_at`, `ball_xy`, `big_xy` (shares of the picture).
+- **53c `screen_men_matrix`** measures the gap at 0 / 0.5 / 1.0 / 1.6 s from the video the coach marked (_vision_frames no longer holds those games), keeps it in
+  `_tag_model/screen_men_v1.pkl`; 53 offers "context+screen distances" to the coverage model; 55g `_cfb_positions` prints and scores it every run ("By coverage" tab).
+  `inputs/_screen_men_by_eye_20261227.json` = the 34 men I picked by eye for clips marked before the clicks existed (used only while that mark stands).
+- **CONFIRMED BUG (fixed):** "Stay (screen not used)" was dropped from the man-on-the-ball question (53 COVERAGE_ON_BALL).
+- 55g `_cfb_to_mark`: coverages taken in turn per GAME too, and the old small film (Oshkosh @ Whitewater 1/3, 560 wide, 4 fps) is left out.
+- **New clips, made without a parser run:** feedback.json has 10 new clips to check (their videos are the open Film Tagging batches' own, "../../play_tag/...", already on the
+  videos branch) and 69 to mark, reordered. A row was added to uww_coverage_model_history.csv.
+Tested: the two clicks in a real browser; 53c / 55g on the real clips and saves. Not seen in a real parser run. Backups: parser/Claude outputs/*_before_twoclicks_20261227.*,
+feedback_before_20261227.json. How to redo this offline: device ~/covwork (ans.py -> s1.py -> s3.py, saves from the public repo's saves branch).

@@ -8944,16 +8944,13 @@ _TMF_BIG = ["Drop", "Flat Hedge", "High Hedge", "Jam", "Ice", "Blitz", "Switch",
 def _tmf_answer(x, on, big, typed, at):
     """One clip's answers -> what is saved for the models, or None when nothing was filled in."""
     typed = str(typed or "").strip()
-    try:
-        sec = round(float(str(at or "").strip().rstrip("s")), 1)
-        sec = sec if 0 < sec < 300 else None
-    except ValueError:
-        sec = None
+    mark = _tmf_mark_read(at) or {"screen_at": None, "ball_xy": None, "big_xy": None}
+    sec = mark["screen_at"]
     base = {"clip_key": str(x["clip_key"]), "game": x.get("game"), "clip_number": x.get("clip_number"), "group": x["group"],
             "pred": x["pred"], "conf": x["conf"], "verdict": "can't tell", "coverage": None, "on_ball": None, "big": None,
-            "other": typed or None, "screen_at": sec}
+            "other": typed or None, **mark}
     if on == _TMF_NOBS:
-        return {**base, "verdict": "no ball screen", "other": None, "screen_at": None}
+        return {**base, "verdict": "no ball screen", "other": None, "screen_at": None, "ball_xy": None, "big_xy": None}
     if on == _TMF_NONE and big == _TMF_NONE and not typed and sec is None:
         return None
     on, big = (None if v in (_TMF_NONE, _TMF_CANT) else v for v in (on, big))
@@ -8971,18 +8968,60 @@ def _tmf_answer(x, on, big, typed, at):
     return {**base, "verdict": v, "coverage": cov, "on_ball": on_c, "big": big}
 
 
+def _tmf_mark_read(v):
+    """What the "Mark the screen here" box holds -> {"screen_at", "ball_xy", "big_xy"} or None. "6.4", or "6.4 | 51.2,60.3 | 63.0,55.1":
+    the second, then where the coach clicked the man with the ball and the screener's man (percent of the picture)."""
+    p = [x.strip() for x in str(v or "").split("|")]
+    try:
+        sec = round(float(p[0].rstrip("s ")), 1)
+    except ValueError:
+        return None
+    if not 0 < sec < 300:
+        return None
+    xy = [None, None]
+    for k, x in enumerate(p[1:3]):
+        try:
+            q = [round(float(z) / 100, 4) for z in x.split(",")]
+            xy[k] = q if len(q) == 2 and all(0 <= z <= 1 for z in q) else None
+        except ValueError:
+            pass
+    return {"screen_at": sec, "ball_xy": xy[0], "big_xy": xy[1]}
+
+
+def _tmf_mark_text(a):
+    """A saved mark back in the box's own words."""
+    if not a or not a.get("screen_at"):
+        return ""
+    xy = [a.get("ball_xy"), a.get("big_xy")]
+    return f"{a['screen_at']}" + ("".join(f" | {100 * p[0]:.1f},{100 * p[1]:.1f}" for p in xy) if all(xy) else "")
+
+
 def _tmf_mark_script():
-    """Clicking "Mark the screen here" puts the time the clip is paused at in that clip's box (nothing reloads)."""
+    """Clicking "Mark the screen here" pauses the clip and asks for two clicks on the picture; the time and the two spots go into that
+    clip's box (nothing reloads). CONFIRMED CHANGE (12/27, "Teach the model from player positions around the screen"): the two clicks. Even at the
+    marked moment the tracking had the wrong man on 20 of the first 35 clips, so the coach shows who is who."""
     try:
         import streamlit.components.v1 as _mv1
         _mv1.html("""<script>(function(){var P=window.parent,D=P.document;
 if(P.__tmfFn){try{D.removeEventListener('click',P.__tmfFn,true);}catch(e){}}
 P.__tmfFn=P.Function('ev',"var t=ev.target&&ev.target.closest?ev.target.closest('.tmf-mark'):null;if(!t)return;var D=document,"
 +"c=t.closest('[class*=st-key-tmfclip_]');if(!c)return;var v=c.querySelector('video'),b=c.querySelector('[class*=st-key-tmfat_] input');if(!v||!b)return;"
-+"var s=v.currentTime||0;if(s<0.1){t.textContent='Play the clip to the screen first';setTimeout(function(){t.textContent='Mark the screen here';},1800);return;}"
-+"v.pause();Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(b,s.toFixed(1));"
-+"b.dispatchEvent(new Event('input',{bubbles:true}));b.dispatchEvent(new Event('change',{bubbles:true}));"
-+"t.textContent='Marked at '+s.toFixed(1)+' s';setTimeout(function(){t.textContent='Mark the screen here';},1800);");
++"var say=function(x){t.textContent=x;setTimeout(function(){t.textContent='Mark the screen here';},2200);};"
++"var s=v.currentTime||0;if(s<0.1){say('Play the clip to the screen first');return;}v.pause();"
++"var old=c.querySelector('.tmf-pick');if(old)old.remove();"
++"var put=function(x){Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(b,x);"
++"b.dispatchEvent(new Event('input',{bubbles:true}));b.dispatchEvent(new Event('change',{bubbles:true}));};put(s.toFixed(1));"
++"var h=v.parentElement;h.style.position='relative';var o=D.createElement('div');o.className='tmf-pick';"
++"o.style.cssText='position:absolute;z-index:5;cursor:crosshair;background:rgba(0,0,0,.08);left:'+v.offsetLeft+'px;top:'+v.offsetTop+'px;width:'+v.offsetWidth+'px;height:'+v.offsetHeight+'px';"
++"var m=D.createElement('div');m.style.cssText='position:absolute;left:0;right:0;top:0;padding:7px 10px;background:#4b2e83;color:#fff;font-weight:600;font-size:15px;text-align:center';"
++"var x0=D.createElement('span');x0.textContent='Skip';x0.style.cssText='float:right;cursor:pointer;text-decoration:underline;font-weight:400';"
++"var w=D.createElement('span');m.appendChild(x0);m.appendChild(w);o.appendChild(m);h.appendChild(o);"
++"var Q=['1 of 2: click the MAN WITH THE BALL','2 of 2: click the SCREENER\u2019S MAN (the defender guarding the screener)'],got=[];w.textContent=Q[0];"
++"v.addEventListener('play',function(){o.remove();},{once:true});"
++"o.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(e.target===x0){o.remove();say('Marked at '+s.toFixed(1)+' s');return;}if(m.contains(e.target)||got.length>1)return;"
++"var r=o.getBoundingClientRect(),X=100*(e.clientX-r.left)/r.width,Y=100*(e.clientY-r.top)/r.height;got.push(X.toFixed(1)+','+Y.toFixed(1));"
++"var d=D.createElement('div');d.style.cssText='position:absolute;width:16px;height:16px;margin:-10px 0 0 -10px;border-radius:50%;border:3px solid '+(got.length<2?'#ffd200':'#00e5ff')+';left:'+X+'%;top:'+Y+'%';o.appendChild(d);"
++"if(got.length<2){w.textContent=Q[1];return;}put(s.toFixed(1)+' | '+got.join(' | '));w.textContent='Marked';say('Marked at '+s.toFixed(1)+' s + 2 men');setTimeout(function(){o.remove();},900);});");
 D.addEventListener('click',P.__tmfFn,true);})();</script>""", height=0)
     except Exception:
         pass                                             # the seconds can still be typed
@@ -9023,7 +9062,7 @@ def _tmf_show_clip(base, x, n, key, value=""):
                 'border-radius:6px;background:#4b2e83;color:#fff;font-weight:600;cursor:pointer">Mark the screen here</span>',
                 unsafe_allow_html=True)
     with m2.container(key=f"tmfat_{n}"):
-        st.text_input("Screen at (seconds)", value=value, key=key, placeholder="seconds into the clip", label_visibility="collapsed")
+        st.text_input("Screen at (seconds)", value=value, key=key, placeholder="fills in when you mark", label_visibility="collapsed")
 
 
 def _tmf_mark_tab(d, base, run, marks):
@@ -9034,8 +9073,10 @@ def _tmf_mark_tab(d, base, run, marks):
         st.caption("Filled in by the next parser_models run.")
         return
     st.markdown("1. Play the clip.\n2. **Pause it when the screener is set** and the ball handler is about to use the screen.\n"
-                "3. Click the purple **Mark the screen here** button. The time fills in beside it. To change it, pause somewhere else and click again.\n"
-                "4. After the 10 clips, click **Save and show the next ones**. You can stop any time; clips you skip come back.")
+                "3. Click the purple **Mark the screen here** button.\n"
+                "4. Click two men on the picture: **the man with the ball**, then **the screener's man** (the defender guarding the screener). "
+                "Can't see one? Click **Skip** and only the time is kept. To change a mark, click the purple button again.\n"
+                "5. After the 10 clips, click **Save and show the next ones**. You can stop any time; clips you skip come back.")
     st.caption("Two screens in one clip? Mark the one the coverage tag is about. No ball screen? Tick the box under the clip's details.")
     st.caption(f"{len(todo)} left here \u00b7 {sum(v is not None for v in marks.values())} screens marked so far \u00b7 "
                "about 300 is what it takes to teach the model from the players' positions.")
@@ -9066,12 +9107,9 @@ def _tmf_mark_tab(d, base, run, marks):
         if st.session_state.get(f"tmfm_n_{run}_{k}"):
             out.append({"clip_key": k, "screen_at": None})
             continue
-        try:
-            sec = round(float(str(st.session_state.get(f"tmfm_s_{run}_{k}") or "").strip().rstrip("s")), 1)
-        except ValueError:
-            continue
-        if 0 < sec < 300:
-            out.append({"clip_key": k, "screen_at": sec})
+        mark = _tmf_mark_read(st.session_state.get(f"tmfm_s_{run}_{k}"))
+        if mark:
+            out.append({"clip_key": k, **mark})
     if not out:
         st.warning("Mark the screen on at least one clip first.")
         return
@@ -9148,6 +9186,12 @@ def render_tagging_model_feedback():
                 st.markdown(f"**{q['label']}**")
                 st.dataframe(pd.DataFrame([{"Answer": z["coverage"], "Tagged by coaches": z["tagged"], "Model found": z["found"],
                                             "% found": z["found_pct"]} for z in q.get("by") or []]), hide_index=True, use_container_width=True)
+            if d.get("positions"):
+                q = d["positions"]
+                st.markdown("**Player positions at the marked screens**")
+                st.caption(f"How far the screener's man is from the ball when the screen is set, in player heights ({q['clips']} clips): "
+                           + " \u00b7 ".join(f"{r['coverage']} {r['gap']} ({r['clips']})" for r in q["by"])
+                           + f". High Hedge or not from that alone: {q['hedge_right_pct']}% right in games it hadn't seen; always the usual answer gets {q['hedge_baseline_pct']}%.")
             st.caption("How often it was right, by how sure it was: " + " \u00b7 ".join(
                 f"{b['sure']}: {b['right_pct']}% of {b['clips']} clips" for b in d.get("by_confidence") or []))
         with t3:
@@ -9164,7 +9208,8 @@ def render_tagging_model_feedback():
             if not clips:
                 st.caption("No ball-screen clip with video is waiting for a coverage.")
             st.caption("Two questions a clip: what the man guarding the ball did, and what the screener's man did. To mark the screen, pause the "
-                       "clip when the screen is set and click \"Mark the screen here\". Leave anything you're not sure of.")
+                       "clip when the screen is set, click \"Mark the screen here\", then click the man with the ball and the screener's man on the picture. "
+                       "Leave anything you're not sure of.")
             run = str(d.get("run"))
             with st.form(f"tmf_{run}"):
                 for g, head in (("high", "Most sure"), ("low", "Least sure")):
@@ -9179,7 +9224,7 @@ def render_tagging_model_feedback():
                         with st.container(key=f"tmfclip_{n}"):
                             cv, cq = st.columns([3, 2])
                             with cv:
-                                _tmf_show_clip(base, x, n, f"tmf_s_{run}_{k}", f"{was['screen_at']}" if was and was.get("screen_at") else "")
+                                _tmf_show_clip(base, x, n, f"tmf_s_{run}_{k}", _tmf_mark_text(was))
                             with cq:
                                 st.markdown(f"**{x['pred']}** \u00b7 {100 * float(x['conf']):.0f}% sure  \n"
                                             f"Next: {x['second']}, {100 * float(x['second_conf']):.0f}%"
