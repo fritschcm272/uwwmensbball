@@ -1,0 +1,49 @@
+{
+ "kind": "coverage_feedback",
+ "game": "Tagging Model Feedback",
+ "run": "20261226_224049",
+ "coach": "Guest",
+ "saved": "2026-12-27T15:19:15+00:00",
+ "marks": [
+  {
+   "clip_key": "2026-12-18|15|10 Matthew Verkamp > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts",
+   "screen_at": 7.9
+  },
+  {
+   "clip_key": "2026-12-18|60|15 Cody Shen > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 5 Aidan Crawford > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "screen_at": 5.4
+  },
+  {
+   "clip_key": "2026-12-18|68|10 Matthew Verkamp > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 8 Joseph Seifu > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "screen_at": 1.9
+  },
+  {
+   "clip_key": "2026-12-12|2|12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "screen_at": 13.4
+  },
+  {
+   "clip_key": "2026-11-24|35|22 Trey Luehring > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Danny Staskunas > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "screen_at": 13.6
+  },
+  {
+   "clip_key": "2026-11-24|59|10 Andrew Rocksvold > ISO > Top > Drives Left > To Basket > Foul",
+   "screen_at": 4.8
+  },
+  {
+   "clip_key": "2026-01-03|22|5 Matt Imig > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "screen_at": 6.0
+  },
+  {
+   "clip_key": "2026-12-18|45|10 Matthew Verkamp > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 0 Tony Angelo > Cut > Basket > Make 2 Pts",
+   "screen_at": 6.4
+  },
+  {
+   "clip_key": "2026-12-18|72|10 Matthew Verkamp > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts",
+   "screen_at": 17.4
+  },
+  {
+   "clip_key": "2026-12-18|121|15 Cody Shen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Matthew Verkamp > P&R Roll Man > Slips the Pick > To Basket > Make 2 Pts",
+   "screen_at": 2.1
+  }
+ ]
+}
