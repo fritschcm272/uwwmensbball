@@ -1,102 +1,102 @@
 {
  "kind": "coverage_feedback",
- "run": "20261227_183022",
- "built": "2026-12-27T18:30:22+00:00",
+ "run": "20261228_031904",
+ "built": "2026-12-28T03:19:04+00:00",
  "accuracy_pct": 28,
  "baseline_pct": 26,
  "usual": "Switch",
- "clips_scored": 365,
- "labels": 365,
- "no_coverage": 1426,
+ "clips_scored": 358,
+ "labels": 358,
+ "no_coverage": 1428,
  "good_enough": false,
  "min_lift": 3.0,
  "learned_from": "context+frames+positions",
  "parts": [
   {
    "key": "on_ball",
-   "label": "Man guarding the ball",
-   "accuracy_pct": 42,
+   "label": "His defender (guarding the ball)",
+   "accuracy_pct": 41,
    "usual": "Switch",
    "baseline_pct": 41,
-   "clips_scored": 239,
+   "clips_scored": 234,
    "by": [
     {
      "coverage": "Switch",
-     "tagged": 99,
-     "found": 57,
-     "found_pct": 58,
-     "said": 115,
+     "tagged": 97,
+     "found": 58,
+     "found_pct": 60,
+     "said": 117,
      "said_right_pct": 50,
-     "mixed_up_with": "Over (39)"
+     "mixed_up_with": "Over (37)"
     },
     {
      "coverage": "Over",
-     "tagged": 74,
-     "found": 31,
-     "found_pct": 42,
-     "said": 96,
+     "tagged": 73,
+     "found": 30,
+     "found_pct": 41,
+     "said": 94,
      "said_right_pct": 32,
      "mixed_up_with": "Switch (37)"
     },
     {
      "coverage": "Under",
-     "tagged": 37,
-     "found": 13,
-     "found_pct": 35,
-     "said": 27,
-     "said_right_pct": 48,
-     "mixed_up_with": "Over (19)"
+     "tagged": 35,
+     "found": 9,
+     "found_pct": 26,
+     "said": 21,
+     "said_right_pct": 43,
+     "mixed_up_with": "Over (20)"
     },
     {
      "coverage": "Stay",
      "tagged": 29,
      "found": 0,
      "found_pct": 0,
-     "said": 1,
+     "said": 2,
      "said_right_pct": 0,
-     "mixed_up_with": "Switch (16)"
+     "mixed_up_with": "Switch (17)"
     }
    ],
    "learned_from": "context+frames+positions"
   },
   {
    "key": "big",
-   "label": "Screener's man",
+   "label": "Other defender (guarding the screener)",
    "accuracy_pct": 44,
    "usual": "Switch",
    "baseline_pct": 33,
-   "clips_scored": 296,
+   "clips_scored": 292,
    "by": [
     {
      "coverage": "Switch",
-     "tagged": 99,
-     "found": 64,
-     "found_pct": 65,
-     "said": 124,
-     "said_right_pct": 52,
-     "mixed_up_with": "Drop (25)"
+     "tagged": 97,
+     "found": 62,
+     "found_pct": 64,
+     "said": 118,
+     "said_right_pct": 53,
+     "mixed_up_with": "Drop (24)"
     },
     {
      "coverage": "Drop",
      "tagged": 86,
      "found": 49,
      "found_pct": 57,
-     "said": 121,
-     "said_right_pct": 40,
-     "mixed_up_with": "Switch (28)"
+     "said": 120,
+     "said_right_pct": 41,
+     "mixed_up_with": "Switch (26)"
     },
     {
      "coverage": "High Hedge",
-     "tagged": 61,
+     "tagged": 60,
      "found": 17,
      "found_pct": 28,
-     "said": 44,
-     "said_right_pct": 39,
+     "said": 47,
+     "said_right_pct": 36,
      "mixed_up_with": "Drop (24)"
     },
     {
      "coverage": "Flat Hedge",
-     "tagged": 50,
+     "tagged": 49,
      "found": 0,
      "found_pct": 0,
      "said": 7,
@@ -108,594 +108,34 @@
   }
  ],
  "positions": {
-  "clips": 32,
+  "clips": 59,
   "by": [
    {
     "coverage": "High Hedge",
-    "clips": 8,
-    "gap": 1.0
+    "clips": 15,
+    "gap": 1.2
    },
    {
     "coverage": "Switch",
-    "clips": 8,
-    "gap": 2.3
+    "clips": 15,
+    "gap": 1.7
    },
    {
     "coverage": "Flat Hedge",
-    "clips": 10,
-    "gap": 2.4
+    "clips": 16,
+    "gap": 2.1
    },
    {
     "coverage": "Drop",
-    "clips": 6,
+    "clips": 13,
     "gap": 3.1
    }
   ],
-  "hedge_right_pct": 78,
+  "hedge_right_pct": 73,
   "hedge_baseline_pct": 75
  },
- "screens_marked": 40,
+ "screens_marked": 73,
  "to_mark": [
-  {
-   "clip_key": "2026-11-24|29|12 Jared Ryg > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Sean Wesolek > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
-   "clip": "clip_b59136e79196.mp4",
-   "poster": "clip_b59136e79196_poster.jpg",
-   "game": "2026-11-24|Hope@UWWhitewater",
-   "clip_number": 29,
-   "clock": "H1 13:15",
-   "offense": "Hope Flying Dutchmen",
-   "defense": "UW-Whitewater",
-   "synergy": "12 Jared Ryg > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Sean Wesolek > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8194c211bee6ed9ce80bd%2ffullgamevideo%2fclips",
-   "synergy_pos": 29,
-   "tag": "Flat hedge"
-  },
-  {
-   "clip_key": "2026-11-24|91|42 Bryce Appel > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "clip": "clip_031a93dd1f30.mp4",
-   "poster": "clip_031a93dd1f30_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 91,
-   "clock": "H1 5:20",
-   "offense": "Wisconsin Lutheran Warriors",
-   "defense": "Alma Scots",
-   "synergy": "42 Bryce Appel > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 91,
-   "tag": "Drop"
-  },
-  {
-   "clip_key": "2026-11-07|46|35 Rashad Rogers > Post-Up > Right Block > Post Pin > Defense Commits > Turnover",
-   "clip": "clip_4606f3ca06fd.mp4",
-   "poster": "clip_4606f3ca06fd_poster.jpg",
-   "game": "2026-11-07|WWW@CAR",
-   "clip_number": 46,
-   "clock": "H1 7:26",
-   "offense": "UW-Whitewater",
-   "defense": "Carroll (WI) Pioneers",
-   "synergy": "35 Rashad Rogers > Post-Up > Right Block > Post Pin > Defense Commits > Turnover",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ee2d34559f81e3ab11c7/boxscore",
-   "synergy_pos": 75,
-   "tag": "Over + High Hedge"
-  },
-  {
-   "clip_key": "2026-12-18|181|5 Aidan Crawford > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "clip": "clip_7d745bb5a66a.mp4",
-   "poster": "clip_7d745bb5a66a_poster.jpg",
-   "game": "2026-12-18|UWWhitewater@CalLutheran",
-   "clip_number": 181,
-   "clock": "H2 1:41",
-   "offense": "Cal Lutheran Kingsmen",
-   "defense": "UW-Whitewater",
-   "synergy": "5 Aidan Crawford > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac2b48a1a5fa629f21d6138%2ffullgamevideo%2fclips",
-   "synergy_pos": 181,
-   "tag": "Switch"
-  },
-  {
-   "clip_key": "2026-11-07|16|30 Seth Bunders > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "clip": "clip_a729d1de17f3.mp4",
-   "poster": "clip_a729d1de17f3_poster.jpg",
-   "game": "2026-11-07|Elmhurst@Ripon",
-   "clip_number": 16,
-   "clock": "H1 17:04",
-   "offense": "Ripon Redhawks",
-   "defense": "Elmhurst University Bluejays",
-   "synergy": "30 Seth Bunders > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2667a50466db6de75137/boxscore",
-   "synergy_pos": 16,
-   "tag": "Over"
-  },
-  {
-   "clip_key": "2026-02-26|1|11 Marvin Haslett > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
-   "clip": "clip_1e0277e9b1ac.mp4",
-   "poster": "clip_1e0277e9b1ac_poster.jpg",
-   "game": "2026-02-26|MarianWI@MSOE",
-   "clip_number": 1,
-   "clock": "",
-   "offense": "Marian University (WI) Sabres",
-   "defense": "",
-   "synergy": "11 Marvin Haslett > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f699dd64e1561437791e69c85%2ffullgamevideo%2fclips",
-   "synergy_pos": 1,
-   "tag": "Under"
-  },
-  {
-   "clip_key": "2026-11-24|78|1 Danny Staskunas > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Theo Traeder > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Foul",
-   "clip": "clip_93aac7723866.mp4",
-   "poster": "clip_93aac7723866_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 78,
-   "clock": "H1 7:00",
-   "offense": "Wisconsin Lutheran Warriors",
-   "defense": "Alma Scots",
-   "synergy": "1 Danny Staskunas > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Theo Traeder > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Foul",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 78,
-   "tag": "Jam"
-  },
-  {
-   "clip_key": "2026-12-12|122|0 Adam Dugener > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 24 Logan St. Martin > P&R Roll Man > Rolls to Basket > Turnover",
-   "clip": "clip_009f0b8008c3.mp4",
-   "poster": "clip_009f0b8008c3_poster.jpg",
-   "game": "2026-12-12|Alma@UWWhitewater",
-   "clip_number": 122,
-   "clock": "H2 18:58",
-   "offense": "Alma Scots",
-   "defense": "UW-Whitewater",
-   "synergy": "0 Adam Dugener > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 24 Logan St. Martin > P&R Roll Man > Rolls to Basket > Turnover",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab808e56b01d67f9f75ecdd%2ffullgamevideo%2fclips",
-   "synergy_pos": 122,
-   "tag": "High Hedge"
-  },
-  {
-   "clip_key": "2026-12-12|4|12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "clip": "clip_1d63e40dc8a3.mp4",
-   "poster": "clip_1d63e40dc8a3_poster.jpg",
-   "game": "2026-12-12|Alma@UWWhitewater",
-   "clip_number": 4,
-   "clock": "H1 19:02",
-   "offense": "UW-Whitewater",
-   "defense": "Alma Scots",
-   "synergy": "12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab808e56b01d67f9f75ecdd%2ffullgamevideo%2fclips",
-   "synergy_pos": 4,
-   "tag": "Switch"
-  },
-  {
-   "clip_key": "2026-11-22|187|1 Keegan Ladines > P&R Ball Handler > High P&R > Go Away from Pick > Foul",
-   "clip": "clip_d15f0711de90.mp4",
-   "poster": "clip_d15f0711de90_poster.jpg",
-   "game": "2026-11-22|Alma@Earlham",
-   "clip_number": 187,
-   "clock": "H2 4:59",
-   "offense": "Earlham College Quakers",
-   "defense": "Alma Scots",
-   "synergy": "1 Keegan Ladines > P&R Ball Handler > High P&R > Go Away from Pick > Foul",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab808e56b01d67f9f75ecdc/boxscore",
-   "synergy_pos": 187,
-   "tag": "Drop"
-  },
-  {
-   "clip_key": "2026-02-24|28|4 Mike Vuckovic > Hand Off > From Stationary > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
-   "clip": "clip_f7ebf02786a0.mp4",
-   "poster": "clip_f7ebf02786a0_poster.jpg",
-   "game": "2026-02-24|WheatonIL@NorthPark",
-   "clip_number": 28,
-   "clock": "",
-   "offense": "North Park Vikings",
-   "defense": "Wheaton (IL)",
-   "synergy": "4 Mike Vuckovic > Hand Off > From Stationary > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f699dc391dc2261b6874ffc38%2ffullgamevideo%2fclips",
-   "synergy_pos": 28,
-   "tag": "Under (DHO)"
-  },
-  {
-   "clip_key": "2026-11-07|70|30 Seth Bunders > ISO > Right > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
-   "clip": "clip_830a9f64b64f.mp4",
-   "poster": "clip_830a9f64b64f_poster.jpg",
-   "game": "2026-11-07|Elmhurst@Ripon",
-   "clip_number": 70,
-   "clock": "H1 4:48",
-   "offense": "Ripon Redhawks",
-   "defense": "Elmhurst University Bluejays",
-   "synergy": "30 Seth Bunders > ISO > Right > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2667a50466db6de75137/boxscore",
-   "synergy_pos": 70,
-   "tag": "Over"
-  },
-  {
-   "clip_key": "2026-12-05|15|13 Mike Okello > ISO > Left > Drives Right > Defense Commits > Turnover",
-   "clip": "clip_e5e918e294a3.mp4",
-   "poster": "clip_e5e918e294a3_poster.jpg",
-   "game": "2026-12-05|OlivetCollege@UWWhitewater",
-   "clip_number": 15,
-   "clock": "H1 16:52",
-   "offense": "Olivet Comets",
-   "defense": "UW-Whitewater",
-   "synergy": "13 Mike Okello > ISO > Left > Drives Right > Defense Commits > Turnover",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8be88d87a12f99c5b7186%2ffullgamevideo%2fclips",
-   "synergy_pos": 15,
-   "tag": "High Hedge"
-  },
-  {
-   "clip_key": "2026-11-28|3|15 Collin Madson > No Play Type > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts",
-   "clip": "clip_9d1a3cbcbfd3.mp4",
-   "poster": "clip_9d1a3cbcbfd3_poster.jpg",
-   "game": "2026-11-28|UWWhitewater@GustavusAdolphus",
-   "clip_number": 3,
-   "clock": "H1 18:50",
-   "offense": "UW-Whitewater",
-   "defense": "Gustavus Adolphus Golden Gusties",
-   "synergy": "15 Collin Madson > No Play Type > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2e9c5676e45fb3fa628b%2ffullgamevideo%2fclips",
-   "synergy_pos": 3,
-   "tag": "Switch"
-  },
-  {
-   "clip_key": "2026-11-11|30|10 Chris Ketchum > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
-   "clip": "clip_668b4610fa0f.mp4",
-   "poster": "clip_668b4610fa0f_poster.jpg",
-   "game": "2026-11-11|DePauw@Elmhurst",
-   "clip_number": 30,
-   "clock": "H1 13:34",
-   "offense": "Elmhurst University Bluejays",
-   "defense": "DePauw University Tigers",
-   "synergy": "10 Chris Ketchum > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abeb580305bf1f84d1fca8a/boxscore",
-   "synergy_pos": 30,
-   "tag": "Drop"
-  },
-  {
-   "clip_key": "2026-11-11|6|40 Aidyn Boone > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
-   "clip": "clip_682f8fa6f346.mp4",
-   "poster": "clip_682f8fa6f346_poster.jpg",
-   "game": "2026-11-11|DePauw@Elmhurst",
-   "clip_number": 6,
-   "clock": "H1 18:03",
-   "offense": "Elmhurst University Bluejays",
-   "defense": "DePauw University Tigers",
-   "synergy": "40 Aidyn Boone > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abeb580305bf1f84d1fca8a/boxscore",
-   "synergy_pos": 6,
-   "tag": "Jam"
-  },
-  {
-   "clip_key": "2026-02-26|6|4 Mason Dopirak > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts",
-   "clip": "clip_13ac14821172.mp4",
-   "poster": "clip_13ac14821172_poster.jpg",
-   "game": "2026-02-26|MarianWI@MSOE",
-   "clip_number": 6,
-   "clock": "",
-   "offense": "Milwaukee School of Engineering",
-   "defense": "",
-   "synergy": "4 Mason Dopirak > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f699dd64e1561437791e69c85%2ffullgamevideo%2fclips",
-   "synergy_pos": 6,
-   "tag": "Under"
-  },
-  {
-   "clip_key": "2026-11-28|16|15 Collin Madson > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Jr Lukenbill > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
-   "clip": "clip_054b55833038.mp4",
-   "poster": "clip_054b55833038_poster.jpg",
-   "game": "2026-11-28|UWWhitewater@GustavusAdolphus",
-   "clip_number": 16,
-   "clock": "H1 15:28",
-   "offense": "UW-Whitewater",
-   "defense": "Gustavus Adolphus Golden Gusties",
-   "synergy": "15 Collin Madson > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Jr Lukenbill > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2e9c5676e45fb3fa628b%2ffullgamevideo%2fclips",
-   "synergy_pos": 16,
-   "tag": "High Hedge"
-  },
-  {
-   "clip_key": "2026-11-24|6|2 Kelton Mcewen > Hand Off > From Dribble > Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
-   "clip": "clip_39d01e29639e.mp4",
-   "poster": "clip_39d01e29639e_poster.jpg",
-   "game": "2026-11-24|Hope@UWWhitewater",
-   "clip_number": 6,
-   "clock": "H1 18:27",
-   "offense": "UW-Whitewater",
-   "defense": "Hope Flying Dutchmen",
-   "synergy": "2 Kelton Mcewen > Hand Off > From Dribble > Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8194c211bee6ed9ce80bd%2ffullgamevideo%2fclips",
-   "synergy_pos": 6,
-   "tag": "Switch (DHO)"
-  },
-  {
-   "clip_key": "2026-11-07|18|34 Jackson Flowers > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
-   "clip": "clip_a0e160f64456.mp4",
-   "poster": "clip_a0e160f64456_poster.jpg",
-   "game": "2026-11-07|Elmhurst@Ripon",
-   "clip_number": 18,
-   "clock": "H1 16:42",
-   "offense": "Ripon Redhawks",
-   "defense": "Elmhurst University Bluejays",
-   "synergy": "34 Jackson Flowers > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2667a50466db6de75137/boxscore",
-   "synergy_pos": 18,
-   "tag": "Drop"
-  },
-  {
-   "clip_key": "2026-11-22|33|0 Chase Newton > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "clip": "clip_8fbe74cd38c9.mp4",
-   "poster": "clip_8fbe74cd38c9_poster.jpg",
-   "game": "2026-11-22|Alma@Earlham",
-   "clip_number": 33,
-   "clock": "H1 13:24",
-   "offense": "Earlham College Quakers",
-   "defense": "Alma Scots",
-   "synergy": "0 Chase Newton > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab808e56b01d67f9f75ecdc/boxscore",
-   "synergy_pos": 33,
-   "tag": "Flat Hedge"
-  },
-  {
-   "clip_key": "2026-02-26|13|15 Alex Vassilakis > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "clip": "clip_86a77ee88b64.mp4",
-   "poster": "clip_86a77ee88b64_poster.jpg",
-   "game": "2026-02-26|MarianWI@MSOE",
-   "clip_number": 13,
-   "clock": "",
-   "offense": "Marian University (WI) Sabres",
-   "defense": "",
-   "synergy": "15 Alex Vassilakis > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f699dd64e1561437791e69c85%2ffullgamevideo%2fclips",
-   "synergy_pos": 13,
-   "tag": "Under"
-  },
-  {
-   "clip_key": "2026-11-24|3|44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts",
-   "clip": "clip_c95eb74b3d29.mp4",
-   "poster": "clip_c95eb74b3d29_poster.jpg",
-   "game": "2026-11-24|Hope@UWWhitewater",
-   "clip_number": 3,
-   "clock": "H1 19:15",
-   "offense": "Hope Flying Dutchmen",
-   "defense": "UW-Whitewater",
-   "synergy": "44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8194c211bee6ed9ce80bd%2ffullgamevideo%2fclips",
-   "synergy_pos": 3,
-   "tag": "High Hedge"
-  },
-  {
-   "clip_key": "2026-11-24|27|10 Joss Bradley > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
-   "clip": "clip_fe8d5bca40aa.mp4",
-   "poster": "clip_fe8d5bca40aa_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 27,
-   "clock": "H1 15:54",
-   "offense": "Alma Scots",
-   "defense": "Wisconsin Lutheran Warriors",
-   "synergy": "10 Joss Bradley > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 27,
-   "tag": "Switch"
-  },
-  {
-   "clip_key": "2026-11-24|35|33 Sean Wesolek > Post-Up > Left Block > Left Shoulder > Defense Commits > Ball Delivered > 12 Jared Ryg > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "clip": "clip_e4e02e77f708.mp4",
-   "poster": "clip_e4e02e77f708_poster.jpg",
-   "game": "2026-11-24|Hope@UWWhitewater",
-   "clip_number": 35,
-   "clock": "H1 12:23",
-   "offense": "Hope Flying Dutchmen",
-   "defense": "UW-Whitewater",
-   "synergy": "33 Sean Wesolek > Post-Up > Left Block > Left Shoulder > Defense Commits > Ball Delivered > 12 Jared Ryg > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8194c211bee6ed9ce80bd%2ffullgamevideo%2fclips",
-   "synergy_pos": 35,
-   "tag": "Flat Hedge"
-  },
-  {
-   "clip_key": "2026-11-24|112|10 Andrew Rocksvold > Cut > Flash > Miss 2 Pts",
-   "clip": "clip_75aedfd6b95b.mp4",
-   "poster": "clip_75aedfd6b95b_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 112,
-   "clock": "H1 0:49",
-   "offense": "Wisconsin Lutheran Warriors",
-   "defense": "Alma Scots",
-   "synergy": "10 Andrew Rocksvold > Cut > Flash > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 112,
-   "tag": "Drop"
-  },
-  {
-   "clip_key": "2026-11-24|1|1 Danny Staskunas > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
-   "clip": "clip_3257bb4689a1.mp4",
-   "poster": "clip_3257bb4689a1_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 1,
-   "clock": "H1 19:40",
-   "offense": "Wisconsin Lutheran Warriors",
-   "defense": "Alma Scots",
-   "synergy": "1 Danny Staskunas > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 1,
-   "tag": "High Hedge"
-  },
-  {
-   "clip_key": "2026-11-22|12|3 Donovan Collins > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
-   "clip": "clip_42887192b442.mp4",
-   "poster": "clip_42887192b442_poster.jpg",
-   "game": "2026-11-22|Alma@Earlham",
-   "clip_number": 12,
-   "clock": "H1 16:59",
-   "offense": "Alma Scots",
-   "defense": "Earlham College Quakers",
-   "synergy": "3 Donovan Collins > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab808e56b01d67f9f75ecdc/boxscore",
-   "synergy_pos": 12,
-   "tag": "Switch"
-  },
-  {
-   "clip_key": "2026-11-24|103|33 Isaiah Mellock > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
-   "clip": "clip_8159cc329d49.mp4",
-   "poster": "clip_8159cc329d49_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 103,
-   "clock": "H1 2:33",
-   "offense": "Wisconsin Lutheran Warriors",
-   "defense": "Alma Scots",
-   "synergy": "33 Isaiah Mellock > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 103,
-   "tag": "Jam"
-  },
-  {
-   "clip_key": "2026-11-07|22|30 Seth Bunders > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "clip": "clip_db053792cb2c.mp4",
-   "poster": "clip_db053792cb2c_poster.jpg",
-   "game": "2026-11-07|Elmhurst@Ripon",
-   "clip_number": 22,
-   "clock": "H1 15:37",
-   "offense": "Ripon Redhawks",
-   "defense": "Elmhurst University Bluejays",
-   "synergy": "30 Seth Bunders > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2667a50466db6de75137/boxscore",
-   "synergy_pos": 22,
-   "tag": "Drop + Switch"
-  },
-  {
-   "clip_key": "2026-11-07|107|12 Tyshawn Teague-Johnson > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
-   "clip": "clip_29e7bcdd86d5.mp4",
-   "poster": "clip_29e7bcdd86d5_poster.jpg",
-   "game": "2026-11-07|WWW@CAR",
-   "clip_number": 107,
-   "clock": "H2 12:53",
-   "offense": "UW-Whitewater",
-   "defense": "Carroll (WI) Pioneers",
-   "synergy": "12 Tyshawn Teague-Johnson > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ee2d34559f81e3ab11c7/boxscore",
-   "synergy_pos": 151,
-   "tag": "Over + High Hedge"
-  },
-  {
-   "clip_key": "2026-12-12|99|21 Luciano Guerrazzi > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
-   "clip": "clip_cbc20232f830.mp4",
-   "poster": "clip_cbc20232f830_poster.jpg",
-   "game": "2026-12-12|Alma@UWWhitewater",
-   "clip_number": 99,
-   "clock": "H1 3:11",
-   "offense": "Alma Scots",
-   "defense": "UW-Whitewater",
-   "synergy": "21 Luciano Guerrazzi > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab808e56b01d67f9f75ecdd%2ffullgamevideo%2fclips",
-   "synergy_pos": 99,
-   "tag": "Switch"
-  },
-  {
-   "clip_key": "2026-11-11|19|40 Aidyn Boone > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts",
-   "clip": "clip_b29c5546503e.mp4",
-   "poster": "clip_b29c5546503e_poster.jpg",
-   "game": "2026-11-11|DePauw@Elmhurst",
-   "clip_number": 19,
-   "clock": "H1 15:28",
-   "offense": "Elmhurst University Bluejays",
-   "defense": "DePauw University Tigers",
-   "synergy": "40 Aidyn Boone > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abeb580305bf1f84d1fca8a/boxscore",
-   "synergy_pos": 19,
-   "tag": "Jam"
-  },
-  {
-   "clip_key": "2026-11-24|135|20 Cade Kohnen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "clip": "clip_c8a704c8636e.mp4",
-   "poster": "clip_c8a704c8636e_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 135,
-   "clock": "H2 16:32",
-   "offense": "Wisconsin Lutheran Warriors",
-   "defense": "Alma Scots",
-   "synergy": "20 Cade Kohnen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 135,
-   "tag": "Drop"
-  },
-  {
-   "clip_key": "2026-11-28|63|22 Landon Dimler > Cut > Basket > Turnover",
-   "clip": "clip_1daa099b26ff.mp4",
-   "poster": "clip_1daa099b26ff_poster.jpg",
-   "game": "2026-11-28|UWWhitewater@GustavusAdolphus",
-   "clip_number": 63,
-   "clock": "H1 6:34",
-   "offense": "Gustavus Adolphus Golden Gusties",
-   "defense": "UW-Whitewater",
-   "synergy": "22 Landon Dimler > Cut > Basket > Turnover",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2e9c5676e45fb3fa628b%2ffullgamevideo%2fclips",
-   "synergy_pos": 63,
-   "tag": "High Hedge"
-  },
-  {
-   "clip_key": "2026-11-28|5|15 Collin Madson > Non Possession > Non Shooting Foul",
-   "clip": "clip_d7be6d805a85.mp4",
-   "poster": "clip_d7be6d805a85_poster.jpg",
-   "game": "2026-11-28|UWWhitewater@GustavusAdolphus",
-   "clip_number": 5,
-   "clock": "H1 18:27",
-   "offense": "UW-Whitewater",
-   "defense": "Gustavus Adolphus Golden Gusties",
-   "synergy": "15 Collin Madson > Non Possession > Non Shooting Foul",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2e9c5676e45fb3fa628b%2ffullgamevideo%2fclips",
-   "synergy_pos": 5,
-   "tag": "Switch"
-  },
-  {
-   "clip_key": "2026-11-22|148|3 Manny Smith > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "clip": "clip_4cd1ad3201b7.mp4",
-   "poster": "clip_4cd1ad3201b7_poster.jpg",
-   "game": "2026-11-22|Alma@Earlham",
-   "clip_number": 148,
-   "clock": "H2 12:42",
-   "offense": "Earlham College Quakers",
-   "defense": "Alma Scots",
-   "synergy": "3 Manny Smith > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab808e56b01d67f9f75ecdc/boxscore",
-   "synergy_pos": 148,
-   "tag": "Flat Hedge"
-  },
-  {
-   "clip_key": "2026-11-24|158|1 Danny Staskunas > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts",
-   "clip": "clip_a71005e0f0c4.mp4",
-   "poster": "clip_a71005e0f0c4_poster.jpg",
-   "game": "2026-11-24|WisLutheran@Alma",
-   "clip_number": 158,
-   "clock": "H2 11:57",
-   "offense": "Wisconsin Lutheran Warriors",
-   "defense": "Alma Scots",
-   "synergy": "1 Danny Staskunas > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab807b91605a5d96cca9064/boxscore",
-   "synergy_pos": 158,
-   "tag": "Drop"
-  },
-  {
-   "clip_key": "2026-11-24|14|44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > Turnover",
-   "clip": "clip_be25642dda08.mp4",
-   "poster": "clip_be25642dda08_poster.jpg",
-   "game": "2026-11-24|Hope@UWWhitewater",
-   "clip_number": 14,
-   "clock": "H1 17:22",
-   "offense": "Hope Flying Dutchmen",
-   "defense": "UW-Whitewater",
-   "synergy": "44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > Turnover",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8194c211bee6ed9ce80bd%2ffullgamevideo%2fclips",
-   "synergy_pos": 14,
-   "tag": "High Hedge"
-  },
-  {
-   "clip_key": "2026-11-24|44|5 Isaiah Robinson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
-   "clip": "clip_d72d6f45122e.mp4",
-   "poster": "clip_d72d6f45122e_poster.jpg",
-   "game": "2026-11-24|Hope@UWWhitewater",
-   "clip_number": 44,
-   "clock": "H1 9:59",
-   "offense": "UW-Whitewater",
-   "defense": "Hope Flying Dutchmen",
-   "synergy": "5 Isaiah Robinson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8194c211bee6ed9ce80bd%2ffullgamevideo%2fclips",
-   "synergy_pos": 44,
-   "tag": "Switch"
-  },
   {
    "clip_key": "2026-11-24|26|42 Bryce Appel > Post-Up > Right Block > Face-up > Drive Baseline > Miss 2 Pts",
    "clip": "clip_39ec32d299a5.mp4",
@@ -1103,106 +543,106 @@
    "tag": "Flat Hedge"
   }
  ],
- "to_mark_left": 78,
+ "to_mark_left": 153,
  "by_coverage": [
   {
    "coverage": "Switch",
-   "tagged": 96,
+   "tagged": 94,
    "found": 48,
-   "found_pct": 50,
-   "said": 144,
-   "said_right_pct": 33,
-   "mixed_up_with": "Over (21)"
+   "found_pct": 51,
+   "said": 150,
+   "said_right_pct": 32,
+   "mixed_up_with": "Over (25)"
   },
   {
    "coverage": "Over",
-   "tagged": 70,
-   "found": 25,
-   "found_pct": 36,
-   "said": 76,
-   "said_right_pct": 33,
-   "mixed_up_with": "Switch (29)"
-  },
-  {
-   "coverage": "High Hedge",
-   "tagged": 48,
-   "found": 14,
-   "found_pct": 29,
-   "said": 33,
-   "said_right_pct": 42,
-   "mixed_up_with": "Switch (13)"
+   "tagged": 69,
+   "found": 30,
+   "found_pct": 43,
+   "said": 113,
+   "said_right_pct": 27,
+   "mixed_up_with": "Switch (30)"
   },
   {
    "coverage": "Drop",
    "tagged": 47,
-   "found": 6,
-   "found_pct": 13,
-   "said": 47,
-   "said_right_pct": 13,
-   "mixed_up_with": "Switch (19)"
+   "found": 3,
+   "found_pct": 6,
+   "said": 27,
+   "said_right_pct": 11,
+   "mixed_up_with": "Over (18)"
   },
   {
-   "coverage": "Under",
-   "tagged": 34,
-   "found": 8,
-   "found_pct": 24,
-   "said": 33,
-   "said_right_pct": 24,
-   "mixed_up_with": "Over (11)"
+   "coverage": "High Hedge",
+   "tagged": 47,
+   "found": 12,
+   "found_pct": 26,
+   "said": 21,
+   "said_right_pct": 57,
+   "mixed_up_with": "Switch (13)"
   },
   {
    "coverage": "Flat Hedge",
    "tagged": 32,
    "found": 2,
    "found_pct": 6,
-   "said": 26,
-   "said_right_pct": 8,
-   "mixed_up_with": "Switch (16)"
+   "said": 22,
+   "said_right_pct": 9,
+   "mixed_up_with": "Switch (17)"
+  },
+  {
+   "coverage": "Under",
+   "tagged": 32,
+   "found": 5,
+   "found_pct": 16,
+   "said": 22,
+   "said_right_pct": 23,
+   "mixed_up_with": "Over (18)"
   },
   {
    "coverage": "Stay",
    "tagged": 24,
    "found": 0,
    "found_pct": 0,
-   "said": 6,
+   "said": 3,
    "said_right_pct": 0,
-   "mixed_up_with": "Switch (8)"
+   "mixed_up_with": "Switch (10)"
   },
   {
    "coverage": "Jam",
-   "tagged": 14,
+   "tagged": 13,
    "found": 0,
    "found_pct": 0,
    "said": 0,
    "said_right_pct": null,
-   "mixed_up_with": "Switch (5)"
+   "mixed_up_with": "Switch (10)"
   }
  ],
  "by_confidence": [
   {
    "sure": "under 40%",
-   "clips": 163,
+   "clips": 220,
    "right_pct": 28
   },
   {
    "sure": "40-49%",
-   "clips": 69,
-   "right_pct": 32
+   "clips": 54,
+   "right_pct": 20
   },
   {
    "sure": "50-59%",
-   "clips": 37,
-   "right_pct": 19
+   "clips": 29,
+   "right_pct": 38
   },
   {
    "sure": "60-74%",
-   "clips": 36,
-   "right_pct": 22
+   "clips": 25,
+   "right_pct": 32
   },
   {
    "sure": "75% or more",
-   "clips": 60,
-   "right_pct": 33
+   "clips": 30,
+   "right_pct": 30
   }
  ],
  "checked": {
@@ -1218,10 +658,10 @@
  "options": [
   "Switch",
   "Over",
-  "High Hedge",
   "Drop",
-  "Under",
+  "High Hedge",
   "Flat Hedge",
+  "Under",
   "Stay",
   "Jam",
   "Ice",
@@ -1230,273 +670,813 @@
  ],
  "clips": [
   {
-   "clip_key": "2026-11-30|129|13 Marcus Webb > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Luke Reder > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "clip": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_129_110.mp4",
-   "poster": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_129_110_poster.jpg",
+   "clip_key": "2026-11-30|105|2 Roan Demovsky > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 23 Roman Richards > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_105_89.mp4",
+   "poster": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_105_89_poster.jpg",
    "game": "2026-11-30|UWEauClaire@StOlaf",
-   "clip_number": 129,
+   "clip_number": 105,
    "clock": "",
    "offense": "Wisconsin-(Eau Claire) Blugold",
    "defense": "St. Olaf Oles",
-   "synergy": "13 Marcus Webb > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Luke Reder > P&R Roll Man > Pick and Pops > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "synergy": "2 Roan Demovsky > P&R Ball Handler > High P&R > Go Away from Pick > Defense Commits > Ball Delivered > 23 Roman Richards > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
    "synergy_url": "https://apps.synergysports.com/basketball/games/6abd2bbc717eaab3c31511ca/boxscore",
-   "synergy_pos": 129,
+   "synergy_pos": 105,
    "group": "high",
    "rank": 1,
-   "pred": "High Hedge",
-   "conf": 0.997,
-   "second": "Switch",
-   "second_conf": 0.002,
+   "pred": "Switch",
+   "conf": 0.953,
+   "second": "Flat Hedge",
+   "second_conf": 0.021,
    "on_ball": {
     "pred": "Switch",
-    "conf": 0.846
+    "conf": 0.939
    },
    "big": {
     "pred": "High Hedge",
-    "conf": 0.433
+    "conf": 0.337
    }
   },
   {
-   "clip_key": "2026-12-12|193|24 James Jones > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "clip": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_193_116.mp4",
-   "poster": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_193_116_poster.jpg",
+   "clip_key": "2026-12-12|118|5 Omari Bolden > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
+   "clip": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_118_76.mp4",
+   "poster": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_118_76_poster.jpg",
    "game": "2026-12-12|UWOshkosh@NCWesleyan",
-   "clip_number": 193,
-   "clock": "H2 4:01",
+   "clip_number": 118,
+   "clock": "H2 16:11",
    "offense": "North Carolina Wesleyan Battling Bishops",
    "defense": "Wisconsin-(Oshkosh) Titans",
-   "synergy": "24 James Jones > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "synergy": "5 Omari Bolden > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ac5032a291be9e781e9d57e/boxscore",
-   "synergy_pos": 193,
+   "synergy_pos": 118,
    "group": "high",
    "rank": 2,
    "pred": "Switch",
-   "conf": 0.996,
-   "second": "Drop",
-   "second_conf": 0.002,
+   "conf": 0.94,
+   "second": "Flat Hedge",
+   "second_conf": 0.019,
    "on_ball": {
     "pred": "Switch",
-    "conf": 0.986
-   },
-   "big": {
-    "pred": "Switch",
-    "conf": 0.369
-   }
-  },
-  {
-   "clip_key": "2026-12-13|269|12 Malcolm Velmar > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Demeir Pollard > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "clip": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_269_181.mp4",
-   "poster": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_269_181_poster.jpg",
-   "game": "2026-12-13|UWOshkosh@BattenUniversity",
-   "clip_number": 269,
-   "clock": "OT 0:13",
-   "offense": "Batten University Marlins",
-   "defense": "Wisconsin-(Oshkosh) Titans",
-   "synergy": "12 Malcolm Velmar > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Demeir Pollard > Spot-Up > Drives Straight > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
-   "synergy_pos": 269,
-   "group": "high",
-   "rank": 3,
-   "pred": "Switch",
-   "conf": 0.995,
-   "second": "Over",
-   "second_conf": 0.002,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.948
-   },
-   "big": {
-    "pred": "Switch",
-    "conf": 0.526
-   }
-  },
-  {
-   "clip_key": "2026-11-21|207|13 Jerome Smith Jr. > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Makieth Deng > P&R Roll Man > Slips the Pick > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_207_163.mp4",
-   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_207_163_poster.jpg",
-   "game": "2026-11-21|UWEauClaire@NorthPark",
-   "clip_number": 207,
-   "clock": "",
-   "offense": "North Park Vikings",
-   "defense": "Wisconsin-(Eau Claire) Blugold",
-   "synergy": "13 Jerome Smith Jr. > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Makieth Deng > P&R Roll Man > Slips the Pick > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
-   "synergy_pos": 207,
-   "group": "high",
-   "rank": 4,
-   "pred": "Flat Hedge",
-   "conf": 0.994,
-   "second": "High Hedge",
-   "second_conf": 0.006,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.844
-   },
-   "big": {
-    "pred": "High Hedge",
-    "conf": 0.406
-   }
-  },
-  {
-   "clip_key": "2026-11-30|70|10 Kolton Duis > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts",
-   "clip": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_070_55.mp4",
-   "poster": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_070_55_poster.jpg",
-   "game": "2026-11-30|UWEauClaire@StOlaf",
-   "clip_number": 70,
-   "clock": "",
-   "offense": "St. Olaf Oles",
-   "defense": "Wisconsin-(Eau Claire) Blugold",
-   "synergy": "10 Kolton Duis > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd2bbc717eaab3c31511ca/boxscore",
-   "synergy_pos": 70,
-   "group": "high",
-   "rank": 5,
-   "pred": "Switch",
-   "conf": 0.993,
-   "second": "High Hedge",
-   "second_conf": 0.005,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.973
+    "conf": 0.985
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.404
+    "conf": 0.372
    }
   },
   {
-   "clip_key": "2026-12-12|140|20 Nasir Johnson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 15 Markquan Gilbert > P&R Roll Man > Pick and Pops > Drives Left > To Basket > Turnover",
-   "clip": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_140_91.mp4",
-   "poster": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_140_91_poster.jpg",
-   "game": "2026-12-12|UWOshkosh@NCWesleyan",
-   "clip_number": 140,
-   "clock": "H2 12:23",
-   "offense": "North Carolina Wesleyan Battling Bishops",
-   "defense": "Wisconsin-(Oshkosh) Titans",
-   "synergy": "20 Nasir Johnson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 15 Markquan Gilbert > P&R Roll Man > Pick and Pops > Drives Left > To Basket > Turnover",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac5032a291be9e781e9d57e/boxscore",
-   "synergy_pos": 140,
-   "group": "low",
-   "rank": 1,
-   "pred": "Flat Hedge",
-   "conf": 0.312,
-   "second": "Switch",
-   "second_conf": 0.258,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.974
-   },
-   "big": {
-    "pred": "High Hedge",
-    "conf": 0.328
-   }
-  },
-  {
-   "clip_key": "2026-12-13|48|23 Brayden Thorne > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Jeremiah Boateng > P&R Roll Man > Rolls to Basket > Turnover",
-   "clip": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_048_26.mp4",
-   "poster": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_048_26_poster.jpg",
-   "game": "2026-12-13|UWOshkosh@BattenUniversity",
-   "clip_number": 48,
-   "clock": "H1 9:39",
-   "offense": "Batten University Marlins",
-   "defense": "Wisconsin-(Oshkosh) Titans",
-   "synergy": "23 Brayden Thorne > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 7 Jeremiah Boateng > P&R Roll Man > Rolls to Basket > Turnover",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
-   "synergy_pos": 48,
-   "group": "low",
-   "rank": 2,
-   "pred": "Flat Hedge",
-   "conf": 0.328,
-   "second": "High Hedge",
-   "second_conf": 0.269,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.554
-   },
-   "big": {
-    "pred": "High Hedge",
-    "conf": 0.373
-   }
-  },
-  {
-   "clip_key": "2026-12-09|111|2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
-   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_111_103.mp4",
-   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_111_103_poster.jpg",
-   "game": "2026-12-09|CarletonCollege@UWEauClaire",
-   "clip_number": 111,
+   "clip_key": "2026-11-30|159|13 Marcus Webb > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Joey Butz > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_159_140.mp4",
+   "poster": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_159_140_poster.jpg",
+   "game": "2026-11-30|UWEauClaire@StOlaf",
+   "clip_number": 159,
    "clock": "",
    "offense": "Wisconsin-(Eau Claire) Blugold",
-   "defense": "Carleton College Knights",
-   "synergy": "2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
-   "synergy_pos": 111,
-   "group": "low",
+   "defense": "St. Olaf Oles",
+   "synergy": "13 Marcus Webb > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Joey Butz > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd2bbc717eaab3c31511ca/boxscore",
+   "synergy_pos": 159,
+   "group": "high",
    "rank": 3,
-   "pred": "Jam",
-   "conf": 0.33,
-   "second": "Flat Hedge",
-   "second_conf": 0.274,
+   "pred": "Switch",
+   "conf": 0.927,
+   "second": "High Hedge",
+   "second_conf": 0.024,
    "on_ball": {
     "pred": "Switch",
-    "conf": 0.601
+    "conf": 0.967
    },
    "big": {
     "pred": "High Hedge",
-    "conf": 0.295
+    "conf": 0.307
    }
   },
   {
-   "clip_key": "2026-12-13|118|4 Michael Metcalf-Grassman > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts",
-   "clip": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_118_73.mp4",
-   "poster": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_118_73_poster.jpg",
-   "game": "2026-12-13|UWOshkosh@BattenUniversity",
-   "clip_number": 118,
-   "clock": "H2 18:16",
-   "offense": "Wisconsin-(Oshkosh) Titans",
-   "defense": "Batten University Marlins",
-   "synergy": "4 Michael Metcalf-Grassman > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
-   "synergy_pos": 118,
-   "group": "low",
+   "clip_key": "2026-12-12|82|3 Rashod Smith > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 24 James Jones > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_082_54.mp4",
+   "poster": "../../play_tag/tag_2026_12_12_UWOshkosh_NCWesleyan/clip_082_54_poster.jpg",
+   "game": "2026-12-12|UWOshkosh@NCWesleyan",
+   "clip_number": 82,
+   "clock": "H1 2:14",
+   "offense": "North Carolina Wesleyan Battling Bishops",
+   "defense": "Wisconsin-(Oshkosh) Titans",
+   "synergy": "3 Rashod Smith > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 24 James Jones > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac5032a291be9e781e9d57e/boxscore",
+   "synergy_pos": 82,
+   "group": "high",
    "rank": 4,
+   "pred": "Switch",
+   "conf": 0.924,
+   "second": "Drop",
+   "second_conf": 0.028,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.994
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.428
+   }
+  },
+  {
+   "clip_key": "2026-11-18|118|13 Marcus Webb > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 20 Marley Baah-Yeboah > Cut > Basket > Make 2 Pts",
+   "clip": "../../play_tag/tag_2026_11_18_UWEauClaire_StNorbert/clip_118_58.mp4",
+   "poster": "../../play_tag/tag_2026_11_18_UWEauClaire_StNorbert/clip_118_58_poster.jpg",
+   "game": "2026-11-18|UWEauClaire@StNorbert",
+   "clip_number": 118,
+   "clock": "H2 16:13",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "",
+   "synergy": "13 Marcus Webb > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 20 Marley Baah-Yeboah > Cut > Basket > Make 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac00955df179fe22a4305ad/boxscore",
+   "synergy_pos": 118,
+   "group": "high",
+   "rank": 5,
    "pred": "High Hedge",
-   "conf": 0.341,
+   "conf": 0.921,
    "second": "Flat Hedge",
-   "second_conf": 0.211,
+   "second_conf": 0.052,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.875
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.492
+   }
+  },
+  {
+   "clip_key": "2026-12-05|194|2 Roan Demovsky > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Tyler Haney > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "clip": "../../play_tag/tag_2026_12_05_UWEauClaire_HamlinePipers/clip_194_160.mp4",
+   "poster": "../../play_tag/tag_2026_12_05_UWEauClaire_HamlinePipers/clip_194_160_poster.jpg",
+   "game": "2026-12-05|UWEauClaire@HamlinePipers",
+   "clip_number": 194,
+   "clock": "H2 0:30",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Hamline Pipers",
+   "synergy": "2 Roan Demovsky > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Tyler Haney > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd25e20176c722b4b4d115/boxscore",
+   "synergy_pos": 194,
+   "group": "high",
+   "rank": 6,
+   "pred": "Switch",
+   "conf": 0.921,
+   "second": "High Hedge",
+   "second_conf": 0.043,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.996
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.57
+   }
+  },
+  {
+   "clip_key": "2026-11-21|36|4 Mike Vuckovic > P&R Ball Handler > Left P&R > Side > Takes Early Jump Shot > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_036_31.mp4",
+   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_036_31_poster.jpg",
+   "game": "2026-11-21|UWEauClaire@NorthPark",
+   "clip_number": 36,
+   "clock": "",
+   "offense": "North Park Vikings",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "4 Mike Vuckovic > P&R Ball Handler > Left P&R > Side > Takes Early Jump Shot > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
+   "synergy_pos": 36,
+   "group": "high",
+   "rank": 7,
+   "pred": "Flat Hedge",
+   "conf": 0.856,
+   "second": "High Hedge",
+   "second_conf": 0.074,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.937
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.376
+    "conf": 0.335
    }
   },
   {
-   "clip_key": "2026-12-13|176|0 Brandon Beck > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
-   "clip": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_176_123.mp4",
-   "poster": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_176_123_poster.jpg",
-   "game": "2026-12-13|UWOshkosh@BattenUniversity",
-   "clip_number": 176,
-   "clock": "H2 7:17",
-   "offense": "Wisconsin-(Oshkosh) Titans",
-   "defense": "Batten University Marlins",
-   "synergy": "0 Brandon Beck > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
-   "synergy_pos": 176,
-   "group": "low",
-   "rank": 5,
-   "pred": "Switch",
-   "conf": 0.353,
-   "second": "Jam",
-   "second_conf": 0.223,
+   "clip_key": "2026-11-21|83|4 Mike Vuckovic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Jerome Smith Jr. > Spot-Up > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
+   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_083_74.mp4",
+   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_083_74_poster.jpg",
+   "game": "2026-11-21|UWEauClaire@NorthPark",
+   "clip_number": 83,
+   "clock": "",
+   "offense": "North Park Vikings",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "4 Mike Vuckovic > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Jerome Smith Jr. > Spot-Up > Drives Right > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
+   "synergy_pos": 83,
+   "group": "high",
+   "rank": 8,
+   "pred": "Flat Hedge",
+   "conf": 0.818,
+   "second": "Switch",
+   "second_conf": 0.082,
    "on_ball": {
     "pred": "Switch",
-    "conf": 0.953
+    "conf": 0.929
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.362
+   }
+  },
+  {
+   "clip_key": "2026-11-21|68|2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Foul",
+   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_068_61.mp4",
+   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_068_61_poster.jpg",
+   "game": "2026-11-21|UWEauClaire@NorthPark",
+   "clip_number": 68,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "North Park Vikings",
+   "synergy": "2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Foul",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
+   "synergy_pos": 68,
+   "group": "high",
+   "rank": 9,
+   "pred": "Flat Hedge",
+   "conf": 0.812,
+   "second": "Switch",
+   "second_conf": 0.097,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.96
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.412
+    "conf": 0.335
+   }
+  },
+  {
+   "clip_key": "2026-12-09|138|13 Marcus Webb > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_138_130.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_138_130_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 138,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Carleton College Knights",
+   "synergy": "13 Marcus Webb > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 138,
+   "group": "high",
+   "rank": 10,
+   "pred": "Flat Hedge",
+   "conf": 0.807,
+   "second": "High Hedge",
+   "second_conf": 0.09,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.621
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.305
+   }
+  },
+  {
+   "clip_key": "2026-11-21|107|4 Mike Vuckovic > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Turnover",
+   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_107_91.mp4",
+   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_107_91_poster.jpg",
+   "game": "2026-11-21|UWEauClaire@NorthPark",
+   "clip_number": 107,
+   "clock": "",
+   "offense": "North Park Vikings",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "4 Mike Vuckovic > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Turnover",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
+   "synergy_pos": 107,
+   "group": "high",
+   "rank": 11,
+   "pred": "Flat Hedge",
+   "conf": 0.798,
+   "second": "Switch",
+   "second_conf": 0.106,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.943
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.332
+   }
+  },
+  {
+   "clip_key": "2026-12-09|43|2 Tobias Averill > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_043_40.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_043_40_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 43,
+   "clock": "",
+   "offense": "Carleton College Knights",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "2 Tobias Averill > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 43,
+   "group": "high",
+   "rank": 12,
+   "pred": "High Hedge",
+   "conf": 0.767,
+   "second": "Flat Hedge",
+   "second_conf": 0.131,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.546
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.294
+   }
+  },
+  {
+   "clip_key": "2026-11-30|94|3 Isaac Peterson > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 2 Roan Demovsky > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_094_78.mp4",
+   "poster": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_094_78_poster.jpg",
+   "game": "2026-11-30|UWEauClaire@StOlaf",
+   "clip_number": 94,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "St. Olaf Oles",
+   "synergy": "3 Isaac Peterson > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 2 Roan Demovsky > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd2bbc717eaab3c31511ca/boxscore",
+   "synergy_pos": 94,
+   "group": "high",
+   "rank": 13,
+   "pred": "High Hedge",
+   "conf": 0.744,
+   "second": "Switch",
+   "second_conf": 0.137,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.776
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.357
+   }
+  },
+  {
+   "clip_key": "2026-12-13|149|8 Johnathan Anderson > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_149_100.mp4",
+   "poster": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_149_100_poster.jpg",
+   "game": "2026-12-13|UWOshkosh@BattenUniversity",
+   "clip_number": 149,
+   "clock": "H2 11:45",
+   "offense": "Batten University Marlins",
+   "defense": "Wisconsin-(Oshkosh) Titans",
+   "synergy": "8 Johnathan Anderson > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
+   "synergy_pos": 149,
+   "group": "high",
+   "rank": 14,
+   "pred": "Drop",
+   "conf": 0.741,
+   "second": "High Hedge",
+   "second_conf": 0.137,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.795
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.379
+   }
+  },
+  {
+   "clip_key": "2026-12-13|245|23 Brayden Thorne > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Turnover",
+   "clip": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_245_169.mp4",
+   "poster": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_245_169_poster.jpg",
+   "game": "2026-12-13|UWOshkosh@BattenUniversity",
+   "clip_number": 245,
+   "clock": "OT 2:34",
+   "offense": "Batten University Marlins",
+   "defense": "Wisconsin-(Oshkosh) Titans",
+   "synergy": "23 Brayden Thorne > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Turnover",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
+   "synergy_pos": 245,
+   "group": "high",
+   "rank": 15,
+   "pred": "Drop",
+   "conf": 0.739,
+   "second": "High Hedge",
+   "second_conf": 0.131,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.987
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.353
+   }
+  },
+  {
+   "clip_key": "2026-11-18|164|0 Will Stuckey > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts",
+   "clip": "../../play_tag/tag_2026_11_18_UWEauClaire_StNorbert/clip_164_96.mp4",
+   "poster": "../../play_tag/tag_2026_11_18_UWEauClaire_StNorbert/clip_164_96_poster.jpg",
+   "game": "2026-11-18|UWEauClaire@StNorbert",
+   "clip_number": 164,
+   "clock": "H2 7:30",
+   "offense": "St. Norbert Green Knights",
+   "defense": "",
+   "synergy": "0 Will Stuckey > P&R Ball Handler > High P&R > Go Away from Pick > To Basket > Make 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac00955df179fe22a4305ad/boxscore",
+   "synergy_pos": 164,
+   "group": "low",
+   "rank": 1,
+   "pred": "Switch",
+   "conf": 0.306,
+   "second": "Flat Hedge",
+   "second_conf": 0.291,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.793
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.391
+   }
+  },
+  {
+   "clip_key": "2026-12-09|57|2 Roan Demovsky > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Luke Reder > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_057_52.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_057_52_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 57,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Carleton College Knights",
+   "synergy": "2 Roan Demovsky > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Luke Reder > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 57,
+   "group": "low",
+   "rank": 2,
+   "pred": "High Hedge",
+   "conf": 0.312,
+   "second": "Flat Hedge",
+   "second_conf": 0.3,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.837
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.48
+   }
+  },
+  {
+   "clip_key": "2026-12-13|100|4 Malik Johnson > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_100_59.mp4",
+   "poster": "../../play_tag/tag_2026_12_13_UWOshkosh_BattenUniversity/clip_100_59_poster.jpg",
+   "game": "2026-12-13|UWOshkosh@BattenUniversity",
+   "clip_number": 100,
+   "clock": "H1 1:06",
+   "offense": "Batten University Marlins",
+   "defense": "Wisconsin-(Oshkosh) Titans",
+   "synergy": "4 Malik Johnson > P&R Ball Handler > Left P&R > Side > Go Away from Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
+   "synergy_pos": 100,
+   "group": "low",
+   "rank": 3,
+   "pred": "Switch",
+   "conf": 0.325,
+   "second": "High Hedge",
+   "second_conf": 0.309,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.918
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.385
+   }
+  },
+  {
+   "clip_key": "2026-12-09|15|2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Marcus Webb > Spot-Up > Drives Right > Turnover",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_015_14.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_015_14_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 15,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Carleton College Knights",
+   "synergy": "2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 13 Marcus Webb > Spot-Up > Drives Right > Turnover",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 15,
+   "group": "low",
+   "rank": 4,
+   "pred": "Switch",
+   "conf": 0.326,
+   "second": "Flat Hedge",
+   "second_conf": 0.263,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.918
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.353
+   }
+  },
+  {
+   "clip_key": "2026-12-05|28|13 Marcus Webb > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Tyler Haney > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "clip": "../../play_tag/tag_2026_12_05_UWEauClaire_HamlinePipers/clip_028_25.mp4",
+   "poster": "../../play_tag/tag_2026_12_05_UWEauClaire_HamlinePipers/clip_028_25_poster.jpg",
+   "game": "2026-12-05|UWEauClaire@HamlinePipers",
+   "clip_number": 28,
+   "clock": "H1 13:00",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Hamline Pipers",
+   "synergy": "13 Marcus Webb > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Tyler Haney > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd25e20176c722b4b4d115/boxscore",
+   "synergy_pos": 28,
+   "group": "low",
+   "rank": 5,
+   "pred": "Switch",
+   "conf": 0.327,
+   "second": "Flat Hedge",
+   "second_conf": 0.303,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.907
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.441
+   }
+  },
+  {
+   "clip_key": "2026-11-21|179|4 Mike Vuckovic > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_179_146.mp4",
+   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_179_146_poster.jpg",
+   "game": "2026-11-21|UWEauClaire@NorthPark",
+   "clip_number": 179,
+   "clock": "",
+   "offense": "North Park Vikings",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "4 Mike Vuckovic > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
+   "synergy_pos": 179,
+   "group": "low",
+   "rank": 6,
+   "pred": "Switch",
+   "conf": 0.327,
+   "second": "High Hedge",
+   "second_conf": 0.314,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.968
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.361
+   }
+  },
+  {
+   "clip_key": "2026-11-21|8|2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Tyler Haney > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_008_05.mp4",
+   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_008_05_poster.jpg",
+   "game": "2026-11-21|UWEauClaire@NorthPark",
+   "clip_number": 8,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "North Park Vikings",
+   "synergy": "2 Roan Demovsky > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 11 Tyler Haney > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
+   "synergy_pos": 8,
+   "group": "low",
+   "rank": 7,
+   "pred": "Flat Hedge",
+   "conf": 0.337,
+   "second": "Switch",
+   "second_conf": 0.326,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.966
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.323
+   }
+  },
+  {
+   "clip_key": "2026-12-09|117|21 Josh Engelberg > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_117_109.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_117_109_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 117,
+   "clock": "",
+   "offense": "Carleton College Knights",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "21 Josh Engelberg > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 117,
+   "group": "low",
+   "rank": 8,
+   "pred": "High Hedge",
+   "conf": 0.338,
+   "second": "Flat Hedge",
+   "second_conf": 0.29,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.703
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.361
+   }
+  },
+  {
+   "clip_key": "2026-11-30|156|4 Mason Aarness > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts",
+   "clip": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_156_137.mp4",
+   "poster": "../../play_tag/tag_2026_11_30_UWEauClaire_StOlaf/clip_156_137_poster.jpg",
+   "game": "2026-11-30|UWEauClaire@StOlaf",
+   "clip_number": 156,
+   "clock": "",
+   "offense": "St. Olaf Oles",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "4 Mason Aarness > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd2bbc717eaab3c31511ca/boxscore",
+   "synergy_pos": 156,
+   "group": "low",
+   "rank": 9,
+   "pred": "High Hedge",
+   "conf": 0.341,
+   "second": "Switch",
+   "second_conf": 0.316,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.838
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.336
+   }
+  },
+  {
+   "clip_key": "2026-12-09|7|11 Tyler Haney > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 32 Cole Wilcek > Cut > Basket > Miss 2 Pts",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_007_06.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_007_06_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 7,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Carleton College Knights",
+   "synergy": "11 Tyler Haney > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 32 Cole Wilcek > Cut > Basket > Miss 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 7,
+   "group": "low",
+   "rank": 10,
+   "pred": "High Hedge",
+   "conf": 0.345,
+   "second": "Switch",
+   "second_conf": 0.288,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.925
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.327
+   }
+  },
+  {
+   "clip_key": "2026-12-09|116|13 Marcus Webb > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_116_108.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_116_108_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 116,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Carleton College Knights",
+   "synergy": "13 Marcus Webb > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 116,
+   "group": "low",
+   "rank": 11,
+   "pred": "Flat Hedge",
+   "conf": 0.345,
+   "second": "High Hedge",
+   "second_conf": 0.192,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.649
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.311
+   }
+  },
+  {
+   "clip_key": "2026-12-09|34|13 Marcus Webb > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Isaac Peterson > Cut > Basket > Make 2 Pts",
+   "clip": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_034_31.mp4",
+   "poster": "../../play_tag/tag_2026_12_09_CarletonCollege_UWEauClaire/clip_034_31_poster.jpg",
+   "game": "2026-12-09|CarletonCollege@UWEauClaire",
+   "clip_number": 34,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Carleton College Knights",
+   "synergy": "13 Marcus Webb > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Isaac Peterson > Cut > Basket > Make 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2c44a32af70fb7db17bb/boxscore",
+   "synergy_pos": 34,
+   "group": "low",
+   "rank": 12,
+   "pred": "Flat Hedge",
+   "conf": 0.348,
+   "second": "Switch",
+   "second_conf": 0.318,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.952
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.381
+   }
+  },
+  {
+   "clip_key": "2026-11-18|135|12 Ryan Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
+   "clip": "../../play_tag/tag_2026_11_18_UWEauClaire_StNorbert/clip_135_73.mp4",
+   "poster": "../../play_tag/tag_2026_11_18_UWEauClaire_StNorbert/clip_135_73_poster.jpg",
+   "game": "2026-11-18|UWEauClaire@StNorbert",
+   "clip_number": 135,
+   "clock": "H2 12:29",
+   "offense": "St. Norbert Green Knights",
+   "defense": "",
+   "synergy": "12 Ryan Brown > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac00955df179fe22a4305ad/boxscore",
+   "synergy_pos": 135,
+   "group": "low",
+   "rank": 13,
+   "pred": "High Hedge",
+   "conf": 0.352,
+   "second": "Switch",
+   "second_conf": 0.303,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.832
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.382
+   }
+  },
+  {
+   "clip_key": "2026-11-21|133|10 Joey Butz > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Roan Demovsky > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "clip": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_133_114.mp4",
+   "poster": "../../play_tag/tag_2026_11_21_UWEauClaire_NorthPark/clip_133_114_poster.jpg",
+   "game": "2026-11-21|UWEauClaire@NorthPark",
+   "clip_number": 133,
+   "clock": "",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "North Park Vikings",
+   "synergy": "10 Joey Butz > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 2 Roan Demovsky > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
+   "synergy_pos": 133,
+   "group": "low",
+   "rank": 14,
+   "pred": "Flat Hedge",
+   "conf": 0.377,
+   "second": "Switch",
+   "second_conf": 0.34,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.975
+   },
+   "big": {
+    "pred": "Switch",
+    "conf": 0.394
+   }
+  },
+  {
+   "clip_key": "2026-12-05|88|11 Raoul Vaidya > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
+   "clip": "../../play_tag/tag_2026_12_05_UWEauClaire_HamlinePipers/clip_088_75.mp4",
+   "poster": "../../play_tag/tag_2026_12_05_UWEauClaire_HamlinePipers/clip_088_75_poster.jpg",
+   "game": "2026-12-05|UWEauClaire@HamlinePipers",
+   "clip_number": 88,
+   "clock": "H2 19:44",
+   "offense": "Hamline Pipers",
+   "defense": "Wisconsin-(Eau Claire) Blugold",
+   "synergy": "11 Raoul Vaidya > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd25e20176c722b4b4d115/boxscore",
+   "synergy_pos": 88,
+   "group": "low",
+   "rank": 15,
+   "pred": "Flat Hedge",
+   "conf": 0.39,
+   "second": "Switch",
+   "second_conf": 0.389,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.968
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.362
    }
   }
  ]

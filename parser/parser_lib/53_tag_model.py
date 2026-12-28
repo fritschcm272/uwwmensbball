@@ -329,7 +329,8 @@ def _tm_screen_marks():
 
 def _tm_screen_men():
     """{clip key: (second, [x, y] of the man with the ball, [x, y] of the screener's man)} -- where the coach clicked on the paused
-    picture (12/27), as shares of its width and height. Clips marked before the clicks existed use _screen_men_by_eye*.json."""
+    picture (12/27), as shares of its width and height. Clips marked before the three clicks use _screen_men_by_eye*.json. A save with no
+    "on_xy" is from the two-click version, whose second click was mostly the ball handler's own defender: its men are not used."""
     out, at = {}, _tm_screen_marks()
     for f in sorted(glob.glob(os.path.join(INPUT_DIR, "_screen_men_by_eye*.json"))):
         try:
@@ -343,7 +344,7 @@ def _tm_screen_men():
         for a in (d.get("feedback") or []) + (d.get("marks") or []):
             if a.get("clip_key") and isinstance(a.get("screen_at"), (int, float)):
                 k = _tm_fb_key(a["clip_key"])
-                if a.get("ball_xy") and a.get("big_xy"):
+                if a.get("ball_xy") and a.get("on_xy") and a.get("big_xy"):
                     out[k] = (a["ball_xy"], a["big_xy"])
     return {k: (at[k], b, g) for k, (b, g) in out.items() if at.get(k) is not None}
 
@@ -964,6 +965,14 @@ if RUN_TAG_MODEL and not _tm_src.empty:
             _new = _fbk.notna() & _tm_lab[_fbc].isna()
             _tm_lab[_fbc] = _tm_lab[_fbc].where(~_new, _fbk)
             print(f"  [coverage model] {int(_new.sum())} answer(s) from Tagging Ball Screens Model Feedback added to what it learns from", flush=True)
+        # CONFIRMED CHANGE (12/27, second round of marks): "No screen to mark in this clip" on a clip with a coverage tagged (7 of the first 40, mostly
+        # spot-ups and cuts) -- the coverage model doesn't learn from it. The tag itself is not changed.
+        _nos = {k for k, v in _tm_screen_marks().items() if v is None}
+        if _nos:
+            _nok = pd.Series([_tm_fb_key(f"{a}|{b}|{c}") in _nos for a, b, c in zip(_tm_src["game_date"], _tm_src["clip_number"], _tm_src["synergy_string"])],
+                             index=_tm_src.index) & _tm_lab[_fbc].notna()
+            _tm_lab.loc[_nok, _fbc] = None
+            print(f"  [coverage model] {int(_nok.sum())} tagged clip(s) left out: the coach saw no ball screen in them", flush=True)
         for _cf_ in _TM_COV_FIELDS:
             _cc = TAG_MODEL_TARGETS.get(_cf_)
             if not _cc or _cc not in _tm_lab.columns:

@@ -224,7 +224,7 @@ Corey asked for this list 12/24. Keep it current: add here when something is put
 1. **Close-up pictures of the screen -- built, ON HOLD** (Corey 12/24: "Let's hold off on the close-up run"). `COVERAGE_CLOSEUP_MINUTES = 0` in
    parser_models. To pick up: set 240 for one overnight run (4-5 h for all ~350 tagged coverages; clips are kept), read "learned from:" on
    the `[coverage model]` line, then retest with the saved crops (V-JEPA 2 or another motion model; a learned screen picker).
-2. **Positions instead of pictures (step 3) -- first test done 12/27 (40 marked), WAITING ON MORE MARKS WITH THE TWO CLICKS.** Coaches mark in Tagging Ball
+2. **Positions instead of pictures (step 3) -- tested twice 12/27 (73 marked, 65 with the men), WAITING ON MORE MARKS WITH THE THREE CLICKS.** Coaches mark in Tagging Ball
    Screens Model Feedback > "1. Mark when the screen happens": time, man with the ball, screener's man. ~300 needed. Each parser_models run measures
    new ones by itself (COVERAGE_MEN_MINUTES = 45, ~25 s a clip); leave COVERAGE_CLOSEUP_MINUTES = 0. See the 12/27 "player positions" entry.
    DECIDED, do not raise again unless Corey does: the ~400 ball screens saved in Film Tagging with no coverage are NOT reopened.
@@ -6942,3 +6942,33 @@ Corey: "Teach the model from player positions around the screen. Analyze how wel
   videos branch) and 69 to mark, reordered. A row was added to uww_coverage_model_history.csv.
 Tested: the two clicks in a real browser; 53c / 55g on the real clips and saves. Not seen in a real parser run. Backups: parser/Claude outputs/*_before_twoclicks_20261227.*,
 feedback_before_20261227.json. How to redo this offline: device ~/covwork (ans.py -> s1.py -> s3.py, saves from the public repo's saves branch).
+
+## 2026-12-27 (evening) -- second round of marks: the High Hedge signal did not hold up, and the clicks now ask for three men
+
+Corey: "We have finished marking some ball screens ... Teach the model from player positions ... Analyze ... give me new clips for both". 40 more marks: 33 with two
+men, 7 "no screen". Nothing new saved in "Check the model's guesses".
+- **CONFIRMED BUG (mine, fixed): the second click said "THE SCREENER'S MAN"**, read as the man being screened: ~26 of 33 clicks were on the ball handler's own defender (the
+  ball-handler click was right on all 33). The app now asks for three: man with the ball, HIS DEFENDER, THE OTHER DEFENDER (`ball_xy`, `on_xy`, `big_xy`). 53
+  `_tm_screen_men` uses a save's men only when it has `on_xy`; the 33 use inputs/_screen_men_by_eye_20261227b.json (second defender picked by eye with the tag HIDDEN; 2 left out).
+- **Result, not good enough:** one answer 28% v 26% (358 clips); man on the ball 41% v 41%; screener's man 44% v 33% (from the older inputs, not positions).
+- **Positions, blind check on the new clips:** High Hedge 1.6 v Switch 1.2 player heights -- the morning's High Hedge finding (p = 0.004, men picked knowing the tag) did NOT repeat
+  (p = 0.8). Drop was 3.1 both times (p = 0.08 on all 60). All four coverages from positions 33% v 27% on 60 clips, picking the best of 9 settings: not a real gain.
+  Close-ups cut at the marked moment and place (yolo11s-cls): 28% at best v 27%.
+- 53: a tagged clip marked "No screen to mark" (7, mostly spot-ups and cuts) is left out of what the coverage model learns from. The tag is unchanged.
+- `_tag_model/screen_men_v1.pkl` seeded with the 65 measured clips, so the next parser_models doesn't redo them.
+- New clips: 10 new to check, 29 left to mark (of 153 tagged ones with film not marked; the next parser_models run makes videos for more, up to 100). All
+  tagged clips together come to ~225, so 300 needs new coverages: "Check the model's guesses" gives a coverage AND the men at once.
+- `on_xy` is saved but not measured yet: next step, add his distance (Over / Under / Switch) in 53c `_sm_measure`.
+Tested: three clicks in a real browser, 53 / 55g on the real saves. Not seen in a real parser run. Backups: *_before_noscreen_20261227.py,
+streamlit_app_before_threeclicks_20261227.py, feedback_before_20261227b.json. Offline: ~/covwork ans.py -> s1.py -> s5.py; cloud /root/mk (ck.py, blind.py, bm.py).
+
+## 2026-12-27 (night) -- 30 clips to check at a time, and one set of words in Tagging Ball Screens Model Feedback
+
+Corey: "Yes, let's do that and make sure the wordings are clear everywhere."
+- **30 clips** (55g COVERAGE_FEEDBACK_CLIPS 5 -> 15 at each end). No more than a third of a group with the same guess (they came out all Switch), unless there aren't
+  enough others. feedback.json already has 30 new ones, videos on GitHub.
+- **The app** (`_tmf_check_tab`): 10 a page, each page saves on its own; a clip marked but not answered stays with its mark; "Show the clips I already saved" reopens
+  them. It is now tab 1, marking tagged clips tab 2.
+- **Words, the same everywhere (steps, clicks, questions, tables, log): man with the ball, his defender (guarding the ball), screener, other defender (guarding the
+  screener).** Never "the screener's man" in anything a coach reads. Tab names never change with the counts (Streamlit jumps to tab 1 when they do).
+Tested in a real browser: mark, answer, save, next page, reopen and change, tab 2. Not seen in a real parser run. Backups: *_before_30clips_20261227.py.

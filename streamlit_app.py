@@ -8936,7 +8936,7 @@ def _ft_page_and_footer():
 # Tagging saves (no "answers" list), so no clip is marked tagged and no batch changes.
 # CONFIRMED CHANGE (requested 12/24: "do steps 1 and 2"): the coverage is asked as two questions -- the man guarding the ball, the
 # screener's man -- and the coach can mark the moment of the screen: pause the clip there, click "Mark the screen here".
-_TMF_NONE, _TMF_NOBS, _TMF_CANT = "-- not checked", "No ball screen in this clip", "Can't tell"
+_TMF_NONE, _TMF_NOBS, _TMF_CANT = "-- choose", "No ball screen in this clip", "Can't tell"
 _TMF_ON = ["Over", "Under", "Switch", "Stay (screen not used)"]
 _TMF_BIG = ["Drop", "Flat Hedge", "High Hedge", "Jam", "Ice", "Blitz", "Switch", "Stayed with the screener"]
 
@@ -8944,13 +8944,13 @@ _TMF_BIG = ["Drop", "Flat Hedge", "High Hedge", "Jam", "Ice", "Blitz", "Switch",
 def _tmf_answer(x, on, big, typed, at):
     """One clip's answers -> what is saved for the models, or None when nothing was filled in."""
     typed = str(typed or "").strip()
-    mark = _tmf_mark_read(at) or {"screen_at": None, "ball_xy": None, "big_xy": None}
+    mark = _tmf_mark_read(at) or {"screen_at": None, "ball_xy": None, "on_xy": None, "big_xy": None}
     sec = mark["screen_at"]
     base = {"clip_key": str(x["clip_key"]), "game": x.get("game"), "clip_number": x.get("clip_number"), "group": x["group"],
             "pred": x["pred"], "conf": x["conf"], "verdict": "can't tell", "coverage": None, "on_ball": None, "big": None,
             "other": typed or None, **mark}
     if on == _TMF_NOBS:
-        return {**base, "verdict": "no ball screen", "other": None, "screen_at": None, "ball_xy": None, "big_xy": None}
+        return {**base, "verdict": "no ball screen", "other": None, "screen_at": None, "ball_xy": None, "on_xy": None, "big_xy": None}
     if on == _TMF_NONE and big == _TMF_NONE and not typed and sec is None:
         return None
     on, big = (None if v in (_TMF_NONE, _TMF_CANT) else v for v in (on, big))
@@ -8969,8 +8969,9 @@ def _tmf_answer(x, on, big, typed, at):
 
 
 def _tmf_mark_read(v):
-    """What the "Mark the screen here" box holds -> {"screen_at", "ball_xy", "big_xy"} or None. "6.4", or "6.4 | 51.2,60.3 | 63.0,55.1":
-    the second, then where the coach clicked the man with the ball and the screener's man (percent of the picture)."""
+    """What the "Mark the screen here" box holds -> {"screen_at", "ball_xy", "on_xy", "big_xy"} or None. "6.4", or
+    "6.4 | 51.2,60.3 | 55.0,58.1 | 63.0,55.1": the second, then where the coach clicked the man with the ball, his defender and the other
+    defender in the screen (percent of the picture)."""
     p = [x.strip() for x in str(v or "").split("|")]
     try:
         sec = round(float(p[0].rstrip("s ")), 1)
@@ -8978,28 +8979,30 @@ def _tmf_mark_read(v):
         return None
     if not 0 < sec < 300:
         return None
-    xy = [None, None]
-    for k, x in enumerate(p[1:3]):
+    xy = [None, None, None]
+    for k, x in enumerate(p[1:4]):
         try:
             q = [round(float(z) / 100, 4) for z in x.split(",")]
             xy[k] = q if len(q) == 2 and all(0 <= z <= 1 for z in q) else None
         except ValueError:
             pass
-    return {"screen_at": sec, "ball_xy": xy[0], "big_xy": xy[1]}
+    return {"screen_at": sec, "ball_xy": xy[0], "on_xy": xy[1], "big_xy": xy[2]}
 
 
 def _tmf_mark_text(a):
     """A saved mark back in the box's own words."""
     if not a or not a.get("screen_at"):
         return ""
-    xy = [a.get("ball_xy"), a.get("big_xy")]
+    xy = [a.get("ball_xy"), a.get("on_xy"), a.get("big_xy")]
     return f"{a['screen_at']}" + ("".join(f" | {100 * p[0]:.1f},{100 * p[1]:.1f}" for p in xy) if all(xy) else "")
 
 
 def _tmf_mark_script():
-    """Clicking "Mark the screen here" pauses the clip and asks for two clicks on the picture; the time and the two spots go into that
+    """Clicking "Mark the screen here" pauses the clip and asks for three clicks on the picture; the time and the spots go into that
     clip's box (nothing reloads). CONFIRMED CHANGE (12/27, "Teach the model from player positions around the screen"): the two clicks. Even at the
-    marked moment the tracking had the wrong man on 20 of the first 35 clips, so the coach shows who is who."""
+    marked moment the tracking had the wrong man on 20 of the first 35 clips, so the coach shows who is who.
+    CONFIRMED BUG (fixed 12/27, evening): it asked for two men, the second "THE SCREENER'S MAN", which reads like the man being screened -- on about 26
+    of the first 33 clips the coach clicked the ball handler's own defender. Now it asks for both defenders, his own first."""
     try:
         import streamlit.components.v1 as _mv1
         _mv1.html("""<script>(function(){var P=window.parent,D=P.document;
@@ -9016,12 +9019,12 @@ P.__tmfFn=P.Function('ev',"var t=ev.target&&ev.target.closest?ev.target.closest(
 +"var m=D.createElement('div');m.style.cssText='position:absolute;left:0;right:0;top:0;padding:7px 10px;background:#4b2e83;color:#fff;font-weight:600;font-size:15px;text-align:center';"
 +"var x0=D.createElement('span');x0.textContent='Skip';x0.style.cssText='float:right;cursor:pointer;text-decoration:underline;font-weight:400';"
 +"var w=D.createElement('span');m.appendChild(x0);m.appendChild(w);o.appendChild(m);h.appendChild(o);"
-+"var Q=['1 of 2: click the MAN WITH THE BALL','2 of 2: click the SCREENER\u2019S MAN (the defender guarding the screener)'],got=[];w.textContent=Q[0];"
++"var Q=['1 of 3: click the MAN WITH THE BALL','2 of 3: click HIS DEFENDER (the man guarding the ball)','3 of 3: click the OTHER DEFENDER (the man guarding the screener)'],got=[];w.textContent=Q[0];"
 +"v.addEventListener('play',function(){o.remove();},{once:true});"
-+"o.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(e.target===x0){o.remove();say('Marked at '+s.toFixed(1)+' s');return;}if(m.contains(e.target)||got.length>1)return;"
++"o.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(e.target===x0){o.remove();say('Marked at '+s.toFixed(1)+' s');return;}if(m.contains(e.target)||got.length>2)return;"
 +"var r=o.getBoundingClientRect(),X=100*(e.clientX-r.left)/r.width,Y=100*(e.clientY-r.top)/r.height;got.push(X.toFixed(1)+','+Y.toFixed(1));"
-+"var d=D.createElement('div');d.style.cssText='position:absolute;width:16px;height:16px;margin:-10px 0 0 -10px;border-radius:50%;border:3px solid '+(got.length<2?'#ffd200':'#00e5ff')+';left:'+X+'%;top:'+Y+'%';o.appendChild(d);"
-+"if(got.length<2){w.textContent=Q[1];return;}put(s.toFixed(1)+' | '+got.join(' | '));w.textContent='Marked';say('Marked at '+s.toFixed(1)+' s + 2 men');setTimeout(function(){o.remove();},900);});");
++"var d=D.createElement('div');d.textContent=got.length;d.style.cssText='position:absolute;width:18px;height:18px;line-height:18px;margin:-12px 0 0 -12px;border-radius:50%;text-align:center;font:700 12px/18px sans-serif;color:#000;border:2px solid #fff;background:'+['#ffd200','#00e5ff','#7CFC00'][got.length-1]+';left:'+X+'%;top:'+Y+'%';o.appendChild(d);"
++"if(got.length<3){w.textContent=Q[got.length];return;}put(s.toFixed(1)+' | '+got.join(' | '));w.textContent='Marked';say('Marked at '+s.toFixed(1)+' s + 3 men');setTimeout(function(){o.remove();},900);});");
 D.addEventListener('click',P.__tmfFn,true);})();</script>""", height=0)
     except Exception:
         pass                                             # the seconds can still be typed
@@ -9065,6 +9068,28 @@ def _tmf_show_clip(base, x, n, key, value=""):
         st.text_input("Screen at (seconds)", value=value, key=key, placeholder="fills in when you mark", label_visibility="collapsed")
 
 
+# CONFIRMED CHANGE (requested 12/27: "make sure the wordings are clear everywhere"): the same four names in every step, question, click and
+# table -- never "the screener's man", which was read as the man being screened.
+_TMF_WHO = ("Who is who:  **Man with the ball** \u00b7 **His defender** = the man guarding the ball \u00b7 **Screener** = the teammate setting the screen \u00b7 "
+            "**Other defender** = the man guarding the screener")
+_TMF_Q = {"on_ball": "His defender (guarding the ball)", "big": "Other defender (guarding the screener)"}
+_TMF_MARK_STEPS = ("1. Play the clip and **pause it when the screener is set**, just before the man with the ball uses the screen.\n"
+                   "2. Click the purple **Mark the screen here** button.\n"
+                   "3. Click three men on the picture, in this order: **the man with the ball**, **his defender**, **the other defender**. "
+                   "Can't see one of them? Click **Skip**. Made a mistake? Click the purple button again.\n")
+
+
+def _tmf_n(n):
+    return f"{n} clip" + ("" if n == 1 else "s")
+
+
+def _tmf_flash(key):
+    """The message left by the save that just refreshed the page."""
+    msg = st.session_state.pop(key, None)
+    if msg:
+        st.success(msg)
+
+
 def _tmf_mark_tab(d, base, run, marks):
     """CONFIRMED CHANGE (requested 12/24: "let's continue now that we did steps 1 and 2"): clips whose coverage is already tagged,
     only to mark when the screen happened -- 10 at a time, Save brings the next 10. Tags and Film Tagging are not touched."""
@@ -9072,14 +9097,12 @@ def _tmf_mark_tab(d, base, run, marks):
     if not d.get("to_mark"):
         st.caption("Filled in by the next parser_models run.")
         return
-    st.markdown("1. Play the clip.\n2. **Pause it when the screener is set** and the ball handler is about to use the screen.\n"
-                "3. Click the purple **Mark the screen here** button.\n"
-                "4. Click two men on the picture: **the man with the ball**, then **the screener's man** (the defender guarding the screener). "
-                "Can't see one? Click **Skip** and only the time is kept. To change a mark, click the purple button again.\n"
-                "5. After the 10 clips, click **Save and show the next ones**. You can stop any time; clips you skip come back.")
-    st.caption("Two screens in one clip? Mark the one the coverage tag is about. No ball screen? Tick the box under the clip's details.")
-    st.caption(f"{len(todo)} left here \u00b7 {sum(v is not None for v in marks.values())} screens marked so far \u00b7 "
-               "about 300 is what it takes to teach the model from the players' positions.")
+    st.markdown("**These clips already have a coverage. Just show us when the screen happens and who is in it.**")
+    st.markdown(_TMF_MARK_STEPS + "4. After these clips, click **Save and show the next clips**. You can stop any time. Clips you skip come back.")
+    st.caption(_TMF_WHO)
+    st.caption("Two screens in one clip? Mark the one the coverage is about. No ball screen in the clip? Tick the box beside it.")
+    _tmf_flash("tmf_flash_mark")
+    st.markdown(f"**{len(todo)} clips left** \u00b7 {sum(v is not None for v in marks.values())} screens marked so far (the goal is about 300)")
     if not todo:
         st.success("All marked. The next parser_models run brings more.")
         return
@@ -9093,12 +9116,12 @@ def _tmf_mark_tab(d, base, run, marks):
                     _tmf_show_clip(base, x, f"m{n}", f"tmfm_s_{run}_{k}")
                 with cq:
                     _g = str(x.get("game") or "").partition("|")
-                    st.markdown(f"Tagged: **{x.get('tag')}**")
+                    st.markdown(f"Coverage already tagged: **{x.get('tag')}**")
                     st.caption(f"{x.get('offense') or '?'} on offense, {x.get('defense') or '?'} defending  \n"
                                f"{_g[0]} {_g[2]} \u00b7 clip {x.get('clip_number')} \u00b7 {x.get('clock') or ''}  \n{x.get('synergy') or ''}")
-                    st.checkbox("No screen to mark in this clip", key=f"tmfm_n_{run}_{k}")
+                    st.checkbox("There is no ball screen in this clip", key=f"tmfm_n_{run}_{k}")
             st.divider()
-        go = st.form_submit_button("Save and show the next ones", type="primary")
+        go = st.form_submit_button("Save and show the next clips", type="primary")
     if not go:
         return
     out = []
@@ -9111,7 +9134,7 @@ def _tmf_mark_tab(d, base, run, marks):
         if mark:
             out.append({"clip_key": k, **mark})
     if not out:
-        st.warning("Mark the screen on at least one clip first.")
+        st.warning("Nothing saved yet: mark the screen on at least one clip, or tick \"There is no ball screen in this clip\".")
         return
     now = pd.Timestamp.now(tz="UTC")
     doc = {"kind": "coverage_feedback", "game": "Tagging Ball Screens Model Feedback", "run": run, "coach": FT_GUEST_COACH,
@@ -9120,9 +9143,91 @@ def _tmf_mark_tab(d, base, run, marks):
     ok, msg = _pr_github_save(fn, doc)
     if ok:
         st.session_state.setdefault("tmf_marked", {}).update({a["clip_key"]: a["screen_at"] for a in out})
+        st.session_state["tmf_flash_mark"] = f"Saved {_tmf_n(len(out))}."
         st.rerun()
     st.warning(f"Couldn't save to GitHub ({msg}). Download the file and put it in data/play_review_saves instead.")
     st.download_button("Download the file", json.dumps(doc, indent=1), file_name=fn, mime="application/json", key="tmfm_dl")
+
+
+def _tmf_check_tab(d, base, saved):
+    """The model's guesses on clips with no coverage, 10 a page: mark the screen, say what each defender did, save, next page.
+    CONFIRMED CHANGE (requested 12/27: "Yes, let's do that" -- 30 clips at a time instead of 10): in pages, each with its own Save, so a long
+    list can't be lost; the saved ones can still be opened and changed."""
+    clips, run, ss = d.get("clips") or [], str(d.get("run")), st.session_state
+    if not clips:
+        st.caption("No clips are waiting. The next parser_models run brings more.")
+        return
+    todo = [x for x in clips if str(x["clip_key"]) not in saved]
+    st.markdown("**No coach has tagged a coverage on these clips yet. Tell the model what the defense really did.**")
+    st.markdown(_TMF_MARK_STEPS + "4. Answer the two questions beside the clip: what **his defender** did, and what the **other defender** did. "
+                "Not sure? Pick **Can't tell**. No ball screen? Pick **No ball screen in this clip** in the first question.\n"
+                "5. After these clips, click **Save and show the next clips**. You can stop any time. Clips you skip come back.")
+    st.caption(_TMF_WHO)
+    _tmf_flash("tmf_flash_check")
+    st.markdown(f"**{len(todo)} of {len(clips)} clips left**")
+    again = len(todo) < len(clips) and st.toggle("Show the clips I already saved, to change an answer", key=f"tmf_again_{run}")
+    page = [x for x in clips if str(x["clip_key"]) in saved] if again else todo[:10]
+    if not page:
+        st.success("All done, thank you. The next parser_models run learns from your answers and brings new clips.")
+        return
+    c1, c2 = [_TMF_NONE] + _TMF_ON + [_TMF_NOBS, _TMF_CANT], [_TMF_NONE] + _TMF_BIG + [_TMF_CANT]
+    with st.form(f"tmf_{run}_{'again' if again else len(todo)}"):
+        head = None
+        for x in page:
+            k, n, was = str(x["clip_key"]), clips.index(x), saved.get(str(x["clip_key"]))
+            if x.get("group") != head:
+                head = x.get("group")
+                st.markdown("**Clips the model is most sure about**" if head == "high" else "**Clips the model is least sure about**")
+            with st.container(key=f"tmfclip_{n}"):
+                cv, cq = st.columns([3, 2])
+                with cv:
+                    _tmf_show_clip(base, x, n, f"tmf_s_{run}_{k}", _tmf_mark_text(was))
+                with cq:
+                    pct = lambda v: f"{min(99.0, 100 * float(v)):.0f}%"
+                    st.markdown(f"The model's guess: **{x['pred']}** ({pct(x['conf'])} sure)  \nSecond guess: {x['second']} ({pct(x['second_conf'])})")
+                    _g = str(x.get("game") or "").partition("|")
+                    st.caption(f"{x.get('offense') or '?'} on offense, {x.get('defense') or '?'} defending  \n"
+                               f"{_g[0]} {_g[2]} \u00b7 clip {x.get('clip_number')} \u00b7 {x.get('clock') or ''}")
+                    i1 = i2 = 0
+                    if was:
+                        _o = next((o for o in c1 if was.get("on_ball") and o.startswith(str(was["on_ball"]))), None)
+                        i1 = c1.index(_TMF_NOBS if was.get("verdict") == "no ball screen" else _o or _TMF_NONE)
+                        i2 = c2.index(was["big"]) if was.get("big") in c2 else 0
+                    st.selectbox("What did his defender (guarding the ball) do?", c1, index=i1, key=f"tmf_{run}_{k}")
+                    st.selectbox("What did the other defender (guarding the screener) do?", c2, index=i2, key=f"tmf_b_{run}_{k}")
+                    st.text_input("Not in the lists? Type the coverage", value=(str(was.get("other") or "") if was else ""), key=f"tmf_o_{run}_{k}")
+                    if was:
+                        st.caption(f"\u2705 saved {str(was.get('saved'))[:16].replace('T', ' ')} UTC")
+            st.divider()
+        go = st.form_submit_button("Save the changes" if again else "Save and show the next clips", type="primary")
+    if not go:
+        return
+    fb, only = [], 0
+    for x in page:
+        k = str(x["clip_key"])
+        q1, q2, typed = ss.get(f"tmf_{run}_{k}", _TMF_NONE), ss.get(f"tmf_b_{run}_{k}", _TMF_NONE), ss.get(f"tmf_o_{run}_{k}")
+        z = _tmf_answer(x, q1, q2, typed, ss.get(f"tmf_s_{run}_{k}"))
+        if z and q1 == _TMF_NONE and q2 == _TMF_NONE and not str(typed or "").strip():
+            only += 1                                    # marked, but neither question answered: it stays on the page
+        elif z:
+            fb.append(z)
+    stay = f"Still on this page because the questions aren't answered: {_tmf_n(only)}." if only else ""
+    if not fb:
+        st.warning("Nothing saved yet. " + (stay or "Answer at least one clip first."))
+        return
+    now = pd.Timestamp.now(tz="UTC")
+    out = {"kind": "coverage_feedback", "game": "Tagging Ball Screens Model Feedback", "run": run, "coach": FT_GUEST_COACH,
+           "saved": now.isoformat(timespec="seconds"), "feedback": fb}
+    fn = f"play_review_coverage_feedback_{run}_{now.strftime('%Y%m%d_%H%M%S')}.json"
+    ok, msg = _pr_github_save(fn, out)
+    if ok:
+        ss.setdefault("tmf_answered", {}).update({a["clip_key"]: {**a, "saved": out["saved"], "run": run} for a in fb})
+        nomark = sum(a.get("screen_at") is None and a.get("verdict") != "no ball screen" for a in fb)
+        ss["tmf_flash_check"] = " ".join(z for z in (f"Saved {_tmf_n(len(fb))}.", f"No screen was marked on {_tmf_n(nomark)}. To add it, turn on "
+                                                     "\"Show the clips I already saved\" below." if nomark else "", stay) if z)
+        st.rerun()
+    st.warning(f"Couldn't save to GitHub ({msg}). Download the file and put it in data/play_review_saves instead.")
+    st.download_button("Download the file", json.dumps(out, indent=1), file_name=fn, mime="application/json", key="tmf_dl")
 
 
 def _tmf_video(path, poster):
@@ -9152,46 +9257,49 @@ def render_tagging_model_feedback():
         acc, bl = d.get("accuracy_pct"), d.get("baseline_pct")
         st.markdown("**How well the model reads ball-screen coverages**")
         c = st.columns(4)
-        c[0].metric("Model right", f"{acc}%", help=f"On {d.get('clips_scored')} tagged clips, each from a game the model did not learn from.")
-        c[1].metric("Always guessing", f"{bl}%", help=f"What you'd get by saying \"{d.get('usual')}\" every time. The model has to beat this.")
-        c[2].metric("Coverages to learn from", f"{d.get('labels'):,}")
-        c[3].metric("Tagged ball screens with no coverage", f"{d.get('no_coverage'):,}")
+        c[0].metric("Model is right", f"{acc}%", help=f"On {d.get('clips_scored')} tagged clips, each from a game the model did not learn from.")
+        c[1].metric(f"Always say \"{d.get('usual')}\"", f"{bl}%", help=f"How often you'd be right by saying \"{d.get('usual')}\" on every clip. The model has to beat this.")
+        c[2].metric("Coverages learned from", f"{d.get('labels'):,}", help="Clips with a coverage tagged by a coach, in Film Tagging or here.")
+        c[3].metric("Coverage missing", f"{d.get('no_coverage'):,}", help="Ball screens in tagged plays where no coach has tagged the coverage.")
         if d.get("good_enough"):
-            st.success(f"The model beats always guessing by {acc - bl} points, so its coverages are good enough to suggest.")
+            st.success(f"The model beats always saying \"{d.get('usual')}\" by {acc - bl} points, so its coverages are good enough to suggest.")
         else:
-            st.info(f"Not good enough to suggest yet: it needs to beat always guessing by {float(d.get('min_lift') or 5):.0f} points. "
-                    "More coverages tagged is what helps it most.")
+            st.info(f"Not good enough to suggest coverages yet: it has to beat always saying \"{d.get('usual')}\" by {float(d.get('min_lift') or 5):.0f} points. "
+                    "Your answers below are what helps it most.")
         if d.get("parts"):
-            st.caption("As two questions: " + " \u00b7 ".join(
-                f"{q['label'].lower()} {q['accuracy_pct']}% right (always guessing \"{q['usual']}\" gets {q['baseline_pct']}%, {q['clips_scored']} clips)"
+            st.caption("What each defender did: " + " \u00b7 ".join(
+                f"{_TMF_Q.get(q['key'], q['label'])}: model right {q['accuracy_pct']}%, always saying \"{q['usual']}\" {q['baseline_pct']}%"
                 for q in d["parts"]) + ".")
         judged = {g: [a for a in saved.values() if a.get("group") == g and a.get("verdict") in ("right", "wrong")] for g in ("high", "low")}
         if judged["high"] or judged["low"]:
-            st.caption("Clips checked here so far: " + " \u00b7 ".join(
+            st.caption("The model's guesses you have checked so far: " + " \u00b7 ".join(
                 f"{lab} {sum(a['verdict'] == 'right' for a in judged[g])} of {len(judged[g])} right"
                 for g, lab in (("high", "most sure"), ("low", "least sure")) if judged[g]) + ".")
+        saved.update(st.session_state.get("tmf_answered", {}))
         _left = sum(str(x["clip_key"]) not in marks for x in d.get("to_mark") or [])
-        if _left:
-            st.warning(f"**Coaches: {_left} clips need the ball screen marked.** The model has the right coverage for them but doesn't know when "
-                       "in the clip the screen happens. Start with the first tab below.")
-        t4, t1, t2, t3 = st.tabs(["1. Mark when the screen happens", "2. Check the model's guesses", "By coverage", "Run by run"])
+        _left1 = sum(str(x["clip_key"]) not in saved for x in d.get("clips") or [])
+        if _left or _left1:
+            st.warning(f"**Coaches: do tab 1 first ({_left1} clips left), then tab 2 ({_left} clips left).** Save after every page of 10.")
+        # (the labels never change, so saving doesn't jump back to the first tab)
+        t1, t4, t2, t3 = st.tabs(["1. Check the model's guesses", "2. Mark the screen on tagged clips", "How it does by coverage", "Every run so far"])
+        _tmf_mark_script()
         with t4:
             _tmf_mark_tab(d, base, str(d.get("run")), marks)
         with t2:
-            st.dataframe(pd.DataFrame([{"Coverage": r["coverage"], "Tagged by coaches": r["tagged"], "Model found": r["found"],
-                                        "% found": r["found_pct"], "Times model said it": r["said"], "% right when it said it": r["said_right_pct"],
-                                        "Most often called": r["mixed_up_with"] or "--"} for r in d.get("by_coverage") or []]),
+            st.dataframe(pd.DataFrame([{"Coverage": r["coverage"], "Tagged by coaches": r["tagged"], "Model got right": r["found"],
+                                        "% right": r["found_pct"], "Times the model said it": r["said"], "% right when it said it": r["said_right_pct"],
+                                        "When wrong, it said": r["mixed_up_with"] or "--"} for r in d.get("by_coverage") or []]),
                          hide_index=True, use_container_width=True)
             for q in d.get("parts") or []:
-                st.markdown(f"**{q['label']}**")
-                st.dataframe(pd.DataFrame([{"Answer": z["coverage"], "Tagged by coaches": z["tagged"], "Model found": z["found"],
-                                            "% found": z["found_pct"]} for z in q.get("by") or []]), hide_index=True, use_container_width=True)
+                st.markdown(f"**{_TMF_Q.get(q['key'], q['label'])}**")
+                st.dataframe(pd.DataFrame([{"Answer": z["coverage"], "Tagged by coaches": z["tagged"], "Model got right": z["found"],
+                                            "% right": z["found_pct"]} for z in q.get("by") or []]), hide_index=True, use_container_width=True)
             if d.get("positions"):
                 q = d["positions"]
                 st.markdown("**Player positions at the marked screens**")
-                st.caption(f"How far the screener's man is from the ball when the screen is set, in player heights ({q['clips']} clips): "
+                st.caption(f"How far the other defender (guarding the screener) is from the ball when the screen is set, in player heights ({q['clips']} clips): "
                            + " \u00b7 ".join(f"{r['coverage']} {r['gap']} ({r['clips']})" for r in q["by"])
-                           + f". High Hedge or not from that alone: {q['hedge_right_pct']}% right in games it hadn't seen; always the usual answer gets {q['hedge_baseline_pct']}%.")
+                           + f". Telling a High Hedge from that distance alone: right {q['hedge_right_pct']}% of the time in games it hadn't seen; never saying High Hedge would be right {q['hedge_baseline_pct']}%.")
             st.caption("How often it was right, by how sure it was: " + " \u00b7 ".join(
                 f"{b['sure']}: {b['right_pct']}% of {b['clips']} clips" for b in d.get("by_confidence") or []))
         with t3:
@@ -9201,76 +9309,15 @@ def render_tagging_model_feedback():
             else:
                 h = h.assign(run_at=pd.to_datetime(h["run_at"], errors="coerce", utc=True).dt.strftime("%Y-%m-%d %H:%M")).iloc[::-1]
                 st.dataframe(h[["run_at", "accuracy_pct", "baseline_pct", "clips_scored", "labels", "no_coverage"]].rename(columns={
-                    "run_at": "Run (UTC)", "accuracy_pct": "Model right %", "baseline_pct": "Always guessing %", "clips_scored": "Clips scored",
-                    "labels": "Coverages to learn from", "no_coverage": "Ball screens with no coverage"}), hide_index=True, use_container_width=True)
+                    "run_at": "Run (UTC)", "accuracy_pct": "Model is right %", "baseline_pct": "Always the usual coverage %", "clips_scored": "Clips scored",
+                    "labels": "Coverages learned from", "no_coverage": "Coverage missing"}), hide_index=True, use_container_width=True)
         with t1:
-            clips = d.get("clips") or []
-            if not clips:
-                st.caption("No ball-screen clip with video is waiting for a coverage.")
-            st.caption("Two questions a clip: what the man guarding the ball did, and what the screener's man did. To mark the screen, pause the "
-                       "clip when the screen is set, click \"Mark the screen here\", then click the man with the ball and the screener's man on the picture. "
-                       "Leave anything you're not sure of.")
-            run = str(d.get("run"))
-            with st.form(f"tmf_{run}"):
-                for g, head in (("high", "Most sure"), ("low", "Least sure")):
-                    rows = [x for x in clips if x.get("group") == g]
-                    if not rows:
-                        continue
-                    st.markdown(f"**{head}** -- the {len(rows)} ball screens the model is {head.lower()} about")
-                    for x in rows:
-                        k = str(x["clip_key"])
-                        n = clips.index(x)
-                        was = saved.get(k)
-                        with st.container(key=f"tmfclip_{n}"):
-                            cv, cq = st.columns([3, 2])
-                            with cv:
-                                _tmf_show_clip(base, x, n, f"tmf_s_{run}_{k}", _tmf_mark_text(was))
-                            with cq:
-                                st.markdown(f"**{x['pred']}** \u00b7 {100 * float(x['conf']):.0f}% sure  \n"
-                                            f"Next: {x['second']}, {100 * float(x['second_conf']):.0f}%"
-                                            + "".join(f"  \n{lab}: {x[q]['pred']}, {100 * float(x[q]['conf']):.0f}%" for q, lab in
-                                                      (("on_ball", "Man guarding the ball"), ("big", "Screener's man")) if x.get(q)))
-                                _g = str(x.get("game") or "").partition("|")
-                                st.caption(f"{x.get('offense') or '?'} on offense, {x.get('defense') or '?'} defending  \n"
-                                           f"{_g[0]} {_g[2]} \u00b7 clip {x.get('clip_number')} \u00b7 {x.get('clock') or ''}")
-                                c1, c2 = [_TMF_NONE] + _TMF_ON + [_TMF_NOBS, _TMF_CANT], [_TMF_NONE] + _TMF_BIG + [_TMF_CANT]
-                                i1 = i2 = 0
-                                if was:
-                                    _o = next((o for o in c1 if was.get("on_ball") and o.startswith(str(was["on_ball"]))), None)
-                                    i1 = c1.index(_TMF_NOBS if was.get("verdict") == "no ball screen" else _o or _TMF_NONE)
-                                    i2 = c2.index(was["big"]) if was.get("big") in c2 else 0
-                                st.selectbox("Man guarding the ball", c1, index=i1, key=f"tmf_{run}_{k}")
-                                st.selectbox("Screener's man", c2, index=i2, key=f"tmf_b_{run}_{k}")
-                                st.text_input("Something else", value=(str(was.get("other") or "") if was else ""),
-                                              key=f"tmf_o_{run}_{k}", placeholder="something else (optional)", label_visibility="collapsed")
-                                if was:
-                                    st.caption(f"\u2705 saved {was['saved'][:16].replace('T', ' ')} UTC")
-                        st.divider()
-                go = st.form_submit_button("Save for the models", type="primary", disabled=not clips)
-            _tmf_mark_script()
-            if go:
-                ss = st.session_state
-                fb = [z for z in (_tmf_answer(x, ss.get(f"tmf_{run}_{x['clip_key']}", _TMF_NONE), ss.get(f"tmf_b_{run}_{x['clip_key']}", _TMF_NONE),
-                                              ss.get(f"tmf_o_{run}_{x['clip_key']}"), ss.get(f"tmf_s_{run}_{x['clip_key']}")) for x in clips) if z]
-                if not fb:
-                    st.warning("Pick an answer on at least one clip first.")
-                else:
-                    now = pd.Timestamp.now(tz="UTC")
-                    out = {"kind": "coverage_feedback", "game": "Tagging Ball Screens Model Feedback", "run": run, "coach": FT_GUEST_COACH,
-                           "saved": now.isoformat(timespec="seconds"), "feedback": fb}
-                    fn = f"play_review_coverage_feedback_{run}_{now.strftime('%Y%m%d_%H%M%S')}.json"
-                    ok, msg = _pr_github_save(fn, out)
-                    if ok:
-                        saved.update({a["clip_key"]: {**a, "saved": out["saved"], "run": run} for a in fb})
-                        st.success(f"Saved {len(fb)} answer(s). The next parser_models run learns from them and brings 10 new clips.")
-                    else:
-                        st.warning(f"Couldn't save to GitHub ({msg}). Download the file and put it in data/play_review_saves instead.")
-                        st.download_button("Download the file", json.dumps(out, indent=1), file_name=fn, mime="application/json", key="tmf_dl")
+            _tmf_check_tab(d, base, saved)
             if saved:
                 st.download_button(f"Export every answer so far ({len(saved)}, CSV)",
                                    pd.DataFrame(list(saved.values())).to_csv(index=False), file_name="tagging_model_feedback.csv",
                                    mime="text/csv", key="tmf_csv")
-            st.caption("These answers only teach the model. They don't tag the clip or change anything in Film Tagging above.")
+            st.caption("Your answers here only teach the model. They don't tag the clip or change anything in Film Tagging above.")
 
 
 def _ft_footer(lines):

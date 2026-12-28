@@ -1,0 +1,586 @@
+[
+{
+"clip_key": "2026-11-24|29|12 Jared Ryg > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Sean Wesolek > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+"screen_at": 7.4,
+"ball_xy": [
+0.251,
+0.661
+],
+"big_xy": [
+0.288,
+0.652
+],
+"tag": "Flat hedge",
+"game": "2026-11-24|Hope@UWWhitewater",
+"clip": "clip_b59136e79196.mp4",
+"synergy": "12 Jared Ryg > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Sean Wesolek > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-11-24|91|42 Bryce Appel > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+"screen_at": 2.1,
+"ball_xy": [
+0.832,
+0.375
+],
+"big_xy": [
+0.751,
+0.326
+],
+"tag": "Drop",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_031a93dd1f30.mp4",
+"synergy": "42 Bryce Appel > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-11-07|46|35 Rashad Rogers > Post-Up > Right Block > Post Pin > Defense Commits > Turnover",
+"screen_at": 17.2,
+"ball_xy": [
+0.261,
+0.379
+],
+"big_xy": [
+0.316,
+0.369
+],
+"tag": "Over + High Hedge",
+"game": "2026-11-07|WWW@CAR",
+"clip": "clip_4606f3ca06fd.mp4",
+"synergy": "35 Rashad Rogers > Post-Up > Right Block > Post Pin > Defense Commits > Turnover"
+},
+{
+"clip_key": "2026-12-18|181|5 Aidan Crawford > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+"screen_at": 10.3,
+"ball_xy": [
+0.528,
+0.722
+],
+"big_xy": [
+0.491,
+0.657
+],
+"tag": "Switch",
+"game": "2026-12-18|UWWhitewater@CalLutheran",
+"clip": "clip_7d745bb5a66a.mp4",
+"synergy": "5 Aidan Crawford > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-07|16|30 Seth Bunders > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+"screen_at": null,
+"tag": "Over",
+"game": "2026-11-07|Elmhurst@Ripon",
+"clip": "clip_a729d1de17f3.mp4",
+"synergy": "30 Seth Bunders > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-02-26|1|11 Marvin Haslett > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+"screen_at": 19.9,
+"ball_xy": [
+0.51,
+0.67
+],
+"big_xy": [
+0.588,
+0.654
+],
+"tag": "Under",
+"game": "2026-02-26|MarianWI@MSOE",
+"clip": "clip_1e0277e9b1ac.mp4",
+"synergy": "11 Marvin Haslett > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-24|78|1 Danny Staskunas > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Theo Traeder > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Foul",
+"screen_at": 2.2,
+"ball_xy": [
+0.857,
+0.298
+],
+"big_xy": [
+0.731,
+0.301
+],
+"tag": "Jam",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_93aac7723866.mp4",
+"synergy": "1 Danny Staskunas > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Theo Traeder > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Foul"
+},
+{
+"clip_key": "2026-12-12|122|0 Adam Dugener > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 24 Logan St. Martin > P&R Roll Man > Rolls to Basket > Turnover",
+"screen_at": 16.2,
+"ball_xy": [
+0.485,
+0.826
+],
+"big_xy": [
+0.44,
+0.772
+],
+"tag": "High Hedge",
+"game": "2026-12-12|Alma@UWWhitewater",
+"clip": "clip_009f0b8008c3.mp4",
+"synergy": "0 Adam Dugener > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 24 Logan St. Martin > P&R Roll Man > Rolls to Basket > Turnover"
+},
+{
+"clip_key": "2026-12-12|4|12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+"screen_at": 8.3,
+"ball_xy": [
+0.372,
+0.793
+],
+"big_xy": [
+0.358,
+0.709
+],
+"tag": "Switch",
+"game": "2026-12-12|Alma@UWWhitewater",
+"clip": "clip_1d63e40dc8a3.mp4",
+"synergy": "12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-11-22|187|1 Keegan Ladines > P&R Ball Handler > High P&R > Go Away from Pick > Foul",
+"screen_at": 31.7,
+"ball_xy": [
+0.571,
+0.493
+],
+"big_xy": [
+0.516,
+0.514
+],
+"tag": "Drop",
+"game": "2026-11-22|Alma@Earlham",
+"clip": "clip_d15f0711de90.mp4",
+"synergy": "1 Keegan Ladines > P&R Ball Handler > High P&R > Go Away from Pick > Foul"
+},
+{
+"clip_key": "2026-02-24|28|4 Mike Vuckovic > Hand Off > From Stationary > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+"screen_at": 6.8,
+"ball_xy": [
+0.744,
+0.447
+],
+"big_xy": [
+0.608,
+0.438
+],
+"tag": "Under (DHO)",
+"game": "2026-02-24|WheatonIL@NorthPark",
+"clip": "clip_f7ebf02786a0.mp4",
+"synergy": "4 Mike Vuckovic > Hand Off > From Stationary > Top > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-11-07|70|30 Seth Bunders > ISO > Right > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+"screen_at": 13.2,
+"ball_xy": [
+0.354,
+0.596
+],
+"big_xy": [
+0.321,
+0.551
+],
+"tag": "Over",
+"game": "2026-11-07|Elmhurst@Ripon",
+"clip": "clip_830a9f64b64f.mp4",
+"synergy": "30 Seth Bunders > ISO > Right > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts"
+},
+{
+"clip_key": "2026-12-05|15|13 Mike Okello > ISO > Left > Drives Right > Defense Commits > Turnover",
+"screen_at": 14.6,
+"ball_xy": [
+0.237,
+0.582
+],
+"big_xy": [
+0.32,
+0.564
+],
+"tag": "High Hedge",
+"game": "2026-12-05|OlivetCollege@UWWhitewater",
+"clip": "clip_e5e918e294a3.mp4",
+"synergy": "13 Mike Okello > ISO > Left > Drives Right > Defense Commits > Turnover"
+},
+{
+"clip_key": "2026-11-28|3|15 Collin Madson > No Play Type > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts",
+"screen_at": 19.4,
+"ball_xy": [
+0.258,
+0.318
+],
+"big_xy": [
+0.322,
+0.369
+],
+"tag": "Switch",
+"game": "2026-11-28|UWWhitewater@GustavusAdolphus",
+"clip": "clip_9d1a3cbcbfd3.mp4",
+"synergy": "15 Collin Madson > No Play Type > No Dribble Jumper > Guarded > Medium/17' to <3p > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-11|30|10 Chris Ketchum > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+"screen_at": 1.6,
+"ball_xy": [
+0.769,
+0.614
+],
+"big_xy": [
+0.713,
+0.581
+],
+"tag": "Drop",
+"game": "2026-11-11|DePauw@Elmhurst",
+"clip": "clip_668b4610fa0f.mp4",
+"synergy": "10 Chris Ketchum > Spot-Up > Drives Left > To Basket > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-11|6|40 Aidyn Boone > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
+"screen_at": null,
+"tag": "Jam",
+"game": "2026-11-11|DePauw@Elmhurst",
+"clip": "clip_682f8fa6f346.mp4",
+"synergy": "40 Aidyn Boone > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-02-26|6|4 Mason Dopirak > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts",
+"screen_at": null,
+"tag": "Under",
+"game": "2026-02-26|MarianWI@MSOE",
+"clip": "clip_13ac14821172.mp4",
+"synergy": "4 Mason Dopirak > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts"
+},
+{
+"clip_key": "2026-11-28|16|15 Collin Madson > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Jr Lukenbill > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+"screen_at": 18.3,
+"ball_xy": [
+0.103,
+0.744
+],
+"big_xy": [
+0.148,
+0.597
+],
+"tag": "High Hedge",
+"game": "2026-11-28|UWWhitewater@GustavusAdolphus",
+"clip": "clip_054b55833038.mp4",
+"synergy": "15 Collin Madson > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 1 Jr Lukenbill > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-24|6|2 Kelton Mcewen > Hand Off > From Dribble > Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts",
+"screen_at": null,
+"tag": "Switch (DHO)",
+"game": "2026-11-24|Hope@UWWhitewater",
+"clip": "clip_39d01e29639e.mp4",
+"synergy": "2 Kelton Mcewen > Hand Off > From Dribble > Left > Dribble Jumper > Medium/17' to <3p > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-07|18|34 Jackson Flowers > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+"screen_at": 6.4,
+"ball_xy": [
+0.84,
+0.586
+],
+"big_xy": [
+0.684,
+0.546
+],
+"tag": "Drop",
+"game": "2026-11-07|Elmhurst@Ripon",
+"clip": "clip_a0e160f64456.mp4",
+"synergy": "34 Jackson Flowers > Spot-Up > Drives Left > To Basket > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-22|33|0 Chase Newton > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
+"screen_at": 7.0,
+"ball_xy": [
+0.394,
+0.464
+],
+"big_xy": [
+0.436,
+0.473
+],
+"tag": "Flat Hedge",
+"game": "2026-11-22|Alma@Earlham",
+"clip": "clip_8fbe74cd38c9.mp4",
+"synergy": "0 Chase Newton > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-02-26|13|15 Alex Vassilakis > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+"screen_at": null,
+"tag": "Under",
+"game": "2026-02-26|MarianWI@MSOE",
+"clip": "clip_86a77ee88b64.mp4",
+"synergy": "15 Alex Vassilakis > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-11-24|3|44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts",
+"screen_at": 11.4,
+"ball_xy": [
+0.301,
+0.763
+],
+"big_xy": [
+0.35,
+0.758
+],
+"tag": "High Hedge",
+"game": "2026-11-24|Hope@UWWhitewater",
+"clip": "clip_c95eb74b3d29.mp4",
+"synergy": "44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-24|27|10 Joss Bradley > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+"screen_at": null,
+"tag": "Switch",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_fe8d5bca40aa.mp4",
+"synergy": "10 Joss Bradley > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts"
+},
+{
+"clip_key": "2026-11-24|35|33 Sean Wesolek > Post-Up > Left Block > Left Shoulder > Defense Commits > Ball Delivered > 12 Jared Ryg > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+"screen_at": 5.3,
+"ball_xy": [
+0.213,
+0.749
+],
+"big_xy": [
+0.24,
+0.731
+],
+"tag": "Flat Hedge",
+"game": "2026-11-24|Hope@UWWhitewater",
+"clip": "clip_e4e02e77f708.mp4",
+"synergy": "33 Sean Wesolek > Post-Up > Left Block > Left Shoulder > Defense Commits > Ball Delivered > 12 Jared Ryg > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-24|112|10 Andrew Rocksvold > Cut > Flash > Miss 2 Pts",
+"screen_at": 3.1,
+"ball_xy": [
+0.75,
+0.323
+],
+"big_xy": [
+0.623,
+0.368
+],
+"tag": "Drop",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_75aedfd6b95b.mp4",
+"synergy": "10 Andrew Rocksvold > Cut > Flash > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-24|1|1 Danny Staskunas > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+"screen_at": 11.1,
+"ball_xy": [
+0.644,
+0.227
+],
+"big_xy": [
+0.608,
+0.217
+],
+"tag": "High Hedge",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_3257bb4689a1.mp4",
+"synergy": "1 Danny Staskunas > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-22|12|3 Donovan Collins > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
+"screen_at": 23.3,
+"ball_xy": [
+0.578,
+0.462
+],
+"big_xy": [
+0.522,
+0.494
+],
+"tag": "Switch",
+"game": "2026-11-22|Alma@Earlham",
+"clip": "clip_42887192b442.mp4",
+"synergy": "3 Donovan Collins > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-11-24|103|33 Isaiah Mellock > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
+"screen_at": 9.0,
+"ball_xy": [
+0.723,
+0.528
+],
+"big_xy": [
+0.59,
+0.496
+],
+"tag": "Jam",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_8159cc329d49.mp4",
+"synergy": "33 Isaiah Mellock > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-07|22|30 Seth Bunders > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
+"screen_at": 11.3,
+"ball_xy": [
+0.286,
+0.649
+],
+"big_xy": [
+0.24,
+0.53
+],
+"tag": "Drop + Switch",
+"game": "2026-11-07|Elmhurst@Ripon",
+"clip": "clip_db053792cb2c.mp4",
+"synergy": "30 Seth Bunders > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-07|107|12 Tyshawn Teague-Johnson > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+"screen_at": 11.7,
+"ball_xy": [
+0.891,
+0.376
+],
+"big_xy": [
+0.823,
+0.339
+],
+"tag": "Over + High Hedge",
+"game": "2026-11-07|WWW@CAR",
+"clip": "clip_29e7bcdd86d5.mp4",
+"synergy": "12 Tyshawn Teague-Johnson > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts"
+},
+{
+"clip_key": "2026-12-12|99|21 Luciano Guerrazzi > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+"screen_at": 12.0,
+"ball_xy": [
+0.35,
+0.72
+],
+"big_xy": [
+0.389,
+0.746
+],
+"tag": "Switch",
+"game": "2026-12-12|Alma@UWWhitewater",
+"clip": "clip_cbc20232f830.mp4",
+"synergy": "21 Luciano Guerrazzi > Spot-Up > Drives Left > To Basket > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-11|19|40 Aidyn Boone > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts",
+"screen_at": 11.0,
+"ball_xy": [
+0.732,
+0.307
+],
+"big_xy": [
+0.686,
+0.283
+],
+"tag": "Jam",
+"game": "2026-11-11|DePauw@Elmhurst",
+"clip": "clip_b29c5546503e.mp4",
+"synergy": "40 Aidyn Boone > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts"
+},
+{
+"clip_key": "2026-11-24|135|20 Cade Kohnen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+"screen_at": 11.2,
+"ball_xy": [
+0.089,
+0.579
+],
+"big_xy": [
+0.274,
+0.571
+],
+"tag": "Drop",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_c8a704c8636e.mp4",
+"synergy": "20 Cade Kohnen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-28|63|22 Landon Dimler > Cut > Basket > Turnover",
+"screen_at": null,
+"tag": "High Hedge",
+"game": "2026-11-28|UWWhitewater@GustavusAdolphus",
+"clip": "clip_1daa099b26ff.mp4",
+"synergy": "22 Landon Dimler > Cut > Basket > Turnover"
+},
+{
+"clip_key": "2026-11-28|5|15 Collin Madson > Non Possession > Non Shooting Foul",
+"screen_at": 5.6,
+"ball_xy": [
+0.27,
+0.472
+],
+"big_xy": [
+0.334,
+0.43
+],
+"tag": "Switch",
+"game": "2026-11-28|UWWhitewater@GustavusAdolphus",
+"clip": "clip_d7be6d805a85.mp4",
+"synergy": "15 Collin Madson > Non Possession > Non Shooting Foul"
+},
+{
+"clip_key": "2026-11-22|148|3 Manny Smith > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+"screen_at": 13.9,
+"ball_xy": [
+0.587,
+0.498
+],
+"big_xy": [
+0.559,
+0.469
+],
+"tag": "Flat Hedge",
+"game": "2026-11-22|Alma@Earlham",
+"clip": "clip_4cd1ad3201b7.mp4",
+"synergy": "3 Manny Smith > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts"
+},
+{
+"clip_key": "2026-11-24|158|1 Danny Staskunas > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts",
+"screen_at": 11.7,
+"ball_xy": [
+0.283,
+0.318
+],
+"big_xy": [
+0.399,
+0.3
+],
+"tag": "Drop",
+"game": "2026-11-24|WisLutheran@Alma",
+"clip": "clip_a71005e0f0c4.mp4",
+"synergy": "1 Danny Staskunas > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts"
+},
+{
+"clip_key": "2026-11-24|14|44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > Turnover",
+"screen_at": 8.4,
+"ball_xy": [
+0.541,
+0.791
+],
+"big_xy": [
+0.525,
+0.752
+],
+"tag": "High Hedge",
+"game": "2026-11-24|Hope@UWWhitewater",
+"clip": "clip_be25642dda08.mp4",
+"synergy": "44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > Turnover"
+},
+{
+"clip_key": "2026-11-24|44|5 Isaiah Robinson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
+"screen_at": 13.9,
+"ball_xy": [
+0.674,
+0.741
+],
+"big_xy": [
+0.584,
+0.667
+],
+"tag": "Switch",
+"game": "2026-11-24|Hope@UWWhitewater",
+"clip": "clip_d72d6f45122e.mp4",
+"synergy": "5 Isaiah Robinson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover"
+}
+]

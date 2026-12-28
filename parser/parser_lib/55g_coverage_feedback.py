@@ -1,4 +1,4 @@
-# 55g_coverage_feedback.py -- "Tagging Ball Screens Model Feedback": how good the ball-screen coverage model is, and 10 clips to check.
+# 55g_coverage_feedback.py -- "Tagging Ball Screens Model Feedback": how good the ball-screen coverage model is, and 30 clips to check.
 # Run from 55c, right before the clip videos are pushed (parser_models only: it needs the Tag model's inputs from 53).
 #
 # CONFIRMED CHANGE (requested 12/24: "I really want to work on getting the ball screen coverages to be accurate ... I want you
@@ -18,7 +18,8 @@
 # With TRAIN_MODELS = False only this small coverage model is refit (under a minute), so new answers and close-ups still count.
 
 COVERAGE_FEEDBACK = globals().get("COVERAGE_FEEDBACK", True)
-COVERAGE_FEEDBACK_CLIPS = int(globals().get("COVERAGE_FEEDBACK_CLIPS", 5))      # clips at each end
+# CONFIRMED CHANGE (requested 12/27: "Yes, let's do that" -- 30 clips to check at a time instead of 10; the app shows them 10 a page)
+COVERAGE_FEEDBACK_CLIPS = int(globals().get("COVERAGE_FEEDBACK_CLIPS", 15))      # clips at each end
 # CONFIRMED CHANGE (requested 12/24: "let's continue now that we did steps 1 and 2"): the model can only learn what happened AT the
 # screen once it knows when the screen was, and 10 marks a run is too slow (the study we follow had 340). So the clips whose
 # coverage is ALREADY tagged are offered too, only to mark the moment -- the tag is shown, nothing is tagged again and no Film
@@ -72,7 +73,7 @@ def _cfb_best(X, sets, y):
     return out
 
 
-_CFB_PARTS = (("on_ball", "Man guarding the ball"), ("big", "Screener's man"))
+_CFB_PARTS = (("on_ball", "His defender (guarding the ball)"), ("big", "Other defender (guarding the screener)"))
 
 
 def _cfb_parts(X, sets, one, answers, key):
@@ -268,7 +269,7 @@ def coverage_feedback():
     except Exception as _poe:
         print(f"  !! [coverage model] player positions were not scored ({type(_poe).__name__}: {_poe})", flush=True)
     if pos_:
-        print(f"  [coverage model]   screener's man to the ball when the screen is set ({pos_['clips']} marked clips, in player heights): "
+        print(f"  [coverage model]   other defender (guarding the screener) to the ball when the screen is set ({pos_['clips']} marked clips, in player heights): "
               + ", ".join(f"{r['coverage']} {r['gap']} ({r['clips']})" for r in pos_["by"])
               + f"; High Hedge or not from that alone: {pos_['hedge_right_pct']}% right in unseen games, always the usual answer {pos_['hedge_baseline_pct']}%", flush=True)
     if chk["high"][1] or chk["low"][1]:
@@ -296,18 +297,22 @@ def coverage_feedback():
             pred = pd.DataFrame({"pred": m.classes_[o[:, 0]], "conf": top[:, 0], "second": m.classes_[o[:, 1]],
                                  "second_conf": top[:, 1]}, index=_tm_src.index[cand])
             used = set()
+            # (12/27) with 15 at each end, the "most sure" ones came out all Switch: no more than a third of a group with the same guess, unless
+            # there aren't enough others
             for group, asc in (("high", False), ("low", True)):
-                got = 0
-                for i, r_ in pred.sort_values("conf", ascending=asc, kind="stable").head(12 * COVERAGE_FEEDBACK_CLIPS).iterrows():
+                got, same = 0, {}
+                o_ = pred.sort_values("conf", ascending=asc, kind="stable").head(40 * COVERAGE_FEEDBACK_CLIPS)
+                for i, r_, last_ in [(i, r_, False) for i, r_ in o_.iterrows()] + [(i, r_, True) for i, r_ in o_.head(12 * COVERAGE_FEEDBACK_CLIPS).iterrows()]:
                     if got >= COVERAGE_FEEDBACK_CLIPS:
                         break
-                    if i in used:
+                    if i in used or (not last_ and same.get(r_["pred"], 0) >= max(2, COVERAGE_FEEDBACK_CLIPS // 3)):
                         continue
                     x_ = _cfb_clip(i, key, tmp)
                     if x_ is None:
                         continue
                     used.add(i)
                     got += 1
+                    same[r_["pred"]] = same.get(r_["pred"], 0) + 1
                     clips.append({**x_, "group": group, "rank": got, "pred": str(r_["pred"]), "conf": round(float(r_["conf"]), 3),
                                   "second": str(r_["second"]), "second_conf": round(float(r_["second_conf"]), 3)})
         # the two questions, answered for the clips shown
