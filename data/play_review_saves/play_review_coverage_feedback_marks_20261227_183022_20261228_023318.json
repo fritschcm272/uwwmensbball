@@ -1,0 +1,113 @@
+{
+ "kind": "coverage_feedback",
+ "game": "Tagging Ball Screens Model Feedback",
+ "run": "20261227_183022",
+ "coach": "Guest",
+ "saved": "2026-12-28T02:33:18+00:00",
+ "marks": [
+  {
+   "clip_key": "2026-11-22|33|0 Chase Newton > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "screen_at": 7.0,
+   "ball_xy": [
+    0.394,
+    0.464
+   ],
+   "big_xy": [
+    0.436,
+    0.473
+   ]
+  },
+  {
+   "clip_key": "2026-02-26|13|15 Alex Vassilakis > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "screen_at": null
+  },
+  {
+   "clip_key": "2026-11-24|3|44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts",
+   "screen_at": 11.4,
+   "ball_xy": [
+    0.301,
+    0.763
+   ],
+   "big_xy": [
+    0.35,
+    0.758
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|27|10 Joss Bradley > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "screen_at": null
+  },
+  {
+   "clip_key": "2026-11-24|35|33 Sean Wesolek > Post-Up > Left Block > Left Shoulder > Defense Commits > Ball Delivered > 12 Jared Ryg > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "screen_at": 5.3,
+   "ball_xy": [
+    0.213,
+    0.749
+   ],
+   "big_xy": [
+    0.24,
+    0.731
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|112|10 Andrew Rocksvold > Cut > Flash > Miss 2 Pts",
+   "screen_at": 3.1,
+   "ball_xy": [
+    0.75,
+    0.323
+   ],
+   "big_xy": [
+    0.623,
+    0.368
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|1|1 Danny Staskunas > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > P&R Roll Man > Slips the Pick > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "screen_at": 11.1,
+   "ball_xy": [
+    0.644,
+    0.227
+   ],
+   "big_xy": [
+    0.608,
+    0.217
+   ]
+  },
+  {
+   "clip_key": "2026-11-22|12|3 Donovan Collins > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Make 3 Pts",
+   "screen_at": 23.3,
+   "ball_xy": [
+    0.578,
+    0.462
+   ],
+   "big_xy": [
+    0.522,
+    0.494
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|103|33 Isaiah Mellock > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Miss 2 Pts",
+   "screen_at": 9.0,
+   "ball_xy": [
+    0.723,
+    0.528
+   ],
+   "big_xy": [
+    0.59,
+    0.496
+   ]
+  },
+  {
+   "clip_key": "2026-11-07|22|30 Seth Bunders > Spot-Up > Drives Left > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "screen_at": 11.3,
+   "ball_xy": [
+    0.286,
+    0.649
+   ],
+   "big_xy": [
+    0.24,
+    0.53
+   ]
+  }
+ ]
+}
