@@ -1,0 +1,49 @@
+{
+ "kind": "coverage_feedback",
+ "game": "Tagging Model Feedback",
+ "run": "20261226_224049",
+ "coach": "Guest",
+ "saved": "2026-12-27T15:22:09+00:00",
+ "marks": [
+  {
+   "clip_key": "2026-12-12|9|15 Collin Madson > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Defense Commits > Ball Delivered > 12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "screen_at": 6.0
+  },
+  {
+   "clip_key": "2026-11-24|63|33 Isaiah Mellock > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "screen_at": 8.3
+  },
+  {
+   "clip_key": "2026-11-07|11|15 Collin Madson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > To Basket > Miss 2 Pts",
+   "screen_at": 10.5
+  },
+  {
+   "clip_key": "2026-01-03|43|13 Logan Rindfleisch > No Play Type > Turnover",
+   "screen_at": 5.9
+  },
+  {
+   "clip_key": "2026-12-18|74|8 Joseph Seifu > P&R Ball Handler > Right P&R > Side > Go Away from Pick > Turnover",
+   "screen_at": 7.4
+  },
+  {
+   "clip_key": "2026-12-12|11|15 Collin Madson > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "screen_at": 9.9
+  },
+  {
+   "clip_key": "2026-12-12|71|24 Zavier Castillo > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Turnover",
+   "screen_at": 5.8
+  },
+  {
+   "clip_key": "2026-12-12|124|10 Joss Bradley > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "screen_at": 10.9
+  },
+  {
+   "clip_key": "2026-11-24|71|1 Danny Staskunas > Hand Off > From Stationary > Top > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "screen_at": 11.2
+  },
+  {
+   "clip_key": "2026-11-07|15|2 Kelton Mcewen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 15 Collin Madson > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "screen_at": 15.0
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "kind": "coverage_feedback",
+ "game": "Tagging Ball Screens Model Feedback",
+ "run": "20261227_183022",
+ "coach": "Guest",
+ "saved": "2026-12-28T02:38:33+00:00",
+ "marks": [
+  {
+   "clip_key": "2026-11-07|107|12 Tyshawn Teague-Johnson > ISO > Top > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts",
+   "screen_at": 11.7,
+   "ball_xy": [
+    0.891,
+    0.376
+   ],
+   "big_xy": [
+    0.823,
+    0.339
+   ]
+  },
+  {
+   "clip_key": "2026-12-12|99|21 Luciano Guerrazzi > Spot-Up > Drives Left > To Basket > Miss 2 Pts",
+   "screen_at": 12.0,
+   "ball_xy": [
+    0.35,
+    0.72
+   ],
+   "big_xy": [
+    0.389,
+    0.746
+   ]
+  },
+  {
+   "clip_key": "2026-11-11|19|40 Aidyn Boone > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > To Basket > Miss 2 Pts",
+   "screen_at": 11.0,
+   "ball_xy": [
+    0.732,
+    0.307
+   ],
+   "big_xy": [
+    0.686,
+    0.283
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|135|20 Cade Kohnen > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 10 Andrew Rocksvold > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "screen_at": 11.2,
+   "ball_xy": [
+    0.089,
+    0.579
+   ],
+   "big_xy": [
+    0.274,
+    0.571
+   ]
+  },
+  {
+   "clip_key": "2026-11-28|63|22 Landon Dimler > Cut > Basket > Turnover",
+   "screen_at": null
+  },
+  {
+   "clip_key": "2026-11-28|5|15 Collin Madson > Non Possession > Non Shooting Foul",
+   "screen_at": 5.6,
+   "ball_xy": [
+    0.27,
+    0.472
+   ],
+   "big_xy": [
+    0.334,
+    0.43
+   ]
+  },
+  {
+   "clip_key": "2026-11-22|148|3 Manny Smith > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "screen_at": 13.9,
+   "ball_xy": [
+    0.587,
+    0.498
+   ],
+   "big_xy": [
+    0.559,
+    0.469
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|158|1 Danny Staskunas > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Make 3 Pts",
+   "screen_at": 11.7,
+   "ball_xy": [
+    0.283,
+    0.318
+   ],
+   "big_xy": [
+    0.399,
+    0.3
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|14|44 Kyle Blauch > Post-Up > Left Block > Left Shoulder > Dribble Move > Turnover",
+   "screen_at": 8.4,
+   "ball_xy": [
+    0.541,
+    0.791
+   ],
+   "big_xy": [
+    0.525,
+    0.752
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|44|5 Isaiah Robinson > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover",
+   "screen_at": 13.9,
+   "ball_xy": [
+    0.674,
+    0.741
+   ],
+   "big_xy": [
+    0.584,
+    0.667
+   ]
+  }
+ ]
+}

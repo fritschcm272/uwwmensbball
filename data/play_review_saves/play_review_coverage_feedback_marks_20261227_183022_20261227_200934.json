@@ -1,0 +1,121 @@
+{
+ "kind": "coverage_feedback",
+ "game": "Tagging Ball Screens Model Feedback",
+ "run": "20261227_183022",
+ "coach": "Guest",
+ "saved": "2026-12-27T20:09:34+00:00",
+ "marks": [
+  {
+   "clip_key": "2026-11-24|29|12 Jared Ryg > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 33 Sean Wesolek > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts",
+   "screen_at": 7.4,
+   "ball_xy": [
+    0.251,
+    0.661
+   ],
+   "big_xy": [
+    0.288,
+    0.652
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|91|42 Bryce Appel > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "screen_at": 2.1,
+   "ball_xy": [
+    0.832,
+    0.375
+   ],
+   "big_xy": [
+    0.751,
+    0.326
+   ]
+  },
+  {
+   "clip_key": "2026-11-07|46|35 Rashad Rogers > Post-Up > Right Block > Post Pin > Defense Commits > Turnover",
+   "screen_at": 17.2,
+   "ball_xy": [
+    0.261,
+    0.379
+   ],
+   "big_xy": [
+    0.316,
+    0.369
+   ]
+  },
+  {
+   "clip_key": "2026-12-18|181|5 Aidan Crawford > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "screen_at": 10.3,
+   "ball_xy": [
+    0.528,
+    0.722
+   ],
+   "big_xy": [
+    0.491,
+    0.657
+   ]
+  },
+  {
+   "clip_key": "2026-11-07|16|30 Seth Bunders > Off Screen > To Shooter's Left > Straight > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "screen_at": null
+  },
+  {
+   "clip_key": "2026-02-26|1|11 Marvin Haslett > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts",
+   "screen_at": 19.9,
+   "ball_xy": [
+    0.51,
+    0.67
+   ],
+   "big_xy": [
+    0.588,
+    0.654
+   ]
+  },
+  {
+   "clip_key": "2026-11-24|78|1 Danny Staskunas > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 21 Theo Traeder > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Foul",
+   "screen_at": 2.2,
+   "ball_xy": [
+    0.857,
+    0.298
+   ],
+   "big_xy": [
+    0.731,
+    0.301
+   ]
+  },
+  {
+   "clip_key": "2026-12-12|122|0 Adam Dugener > P&R Ball Handler > High P&R > Defense Commits > Ball Delivered > 24 Logan St. Martin > P&R Roll Man > Rolls to Basket > Turnover",
+   "screen_at": 16.2,
+   "ball_xy": [
+    0.485,
+    0.826
+   ],
+   "big_xy": [
+    0.44,
+    0.772
+   ]
+  },
+  {
+   "clip_key": "2026-12-12|4|12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
+   "screen_at": 8.3,
+   "ball_xy": [
+    0.372,
+    0.793
+   ],
+   "big_xy": [
+    0.358,
+    0.709
+   ]
+  },
+  {
+   "clip_key": "2026-11-22|187|1 Keegan Ladines > P&R Ball Handler > High P&R > Go Away from Pick > Foul",
+   "screen_at": 31.7,
+   "ball_xy": [
+    0.571,
+    0.493
+   ],
+   "big_xy": [
+    0.516,
+    0.514
+   ]
+  }
+ ]
+}

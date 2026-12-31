@@ -1,18 +1,21 @@
 scouted_opponent,perspective,team,order,kind,text
-Coe Kohawks,Opponent,Coe Kohawks,1,formation,"When they are running no formation, be aware that they run Motion the most (95%, 0.93 PPP). It's also their most successful play call out of no formation."
-Coe Kohawks,Opponent,Coe Kohawks,2,formation,"When they are running 41, be aware that they run Zaga the most (40%, 0.12 PPP). They were most successful running Ram (35%, 1.29 PPP)."
-Coe Kohawks,Opponent,Coe Kohawks,3,formation,"When they are running Chin, be aware that they run UCLA the most (50%, 2.20 PPP). It's also their most successful play call out of Chin."
-Coe Kohawks,Opponent,Coe Kohawks,4,oob,"On BLOB (2 possessions, 1.00 PPP), no play call has been tagged yet."
-Coe Kohawks,Opponent,Coe Kohawks,5,success,"Most successful play calls overall: Stack Motion (2x, 2.00 PPP) · UCLA (6x, 1.83 PPP) · 77 (5x, 1.80 PPP) (team average 0.89 PPP)."
-Coe Kohawks,Opponent,Coe Kohawks,6,success_actions,"Most successful actions: Down screen (4x, 2.00 PPP) · Flare (5x, 1.00 PPP) · Ball screen (74x, 0.91 PPP) (team average 0.89 PPP)."
-Coe Kohawks,Opponent,Coe Kohawks,7,scorers,Top scorers on tagged plays: Rhoden 42 pts (18) · Bryte 14 pts (8) · Bowman 13 pts (6).
-Coe Kohawks,UWW,UW-Whitewater,1,formation,"When we run no formation, we run Motion the most (21%, 0.71 PPP). Ball-screen coverage of Hedge / Show slowed it down best (3x, 0.00 PPP). We were most successful running Tran-Drag (1%, 2.50 PPP)."
-Coe Kohawks,UWW,UW-Whitewater,2,formation,"When we run 5 Out, we run Motion the most (60%, 0.93 PPP). Opponents struggled to stop it with ball-screen coverage of Switch (3x, 1.00 PPP) but Hedge / Show slowed it down best (2x, 0.00 PPP). We were most successful running Twirl (1%, 3.00 PPP)."
-Coe Kohawks,UWW,UW-Whitewater,3,formation,"When we run Ram, we run Ram the most (43%, 1.33 PPP). It's also our most successful play call out of Ram."
-Coe Kohawks,UWW,UW-Whitewater,4,oob,"On BLOB (40 possessions, 0.97 PPP), we run Motion the most (20%, 0.88 PPP). We were most successful running BLOB (5%, 2.50 PPP)."
-Coe Kohawks,UWW,UW-Whitewater,5,oob,"On SLOB (32 possessions, 0.94 PPP), we run SLOB Motion the most (47%, 0.67 PPP). We were most successful running SLOB (19%, 1.50 PPP)."
-Coe Kohawks,UWW,UW-Whitewater,6,success,"Our most successful play calls: Twirl (2x, 3.00 PPP) · Tran-Drag (2x, 2.50 PPP) · BLOB (2x, 2.50 PPP) (team average 0.88 PPP)."
-Coe Kohawks,UWW,UW-Whitewater,7,success_actions,"Our most successful actions: Isolation (3x, 2.00 PPP) · Down screen (39x, 0.92 PPP) (team average 0.88 PPP)."
-Coe Kohawks,UWW,UW-Whitewater,8,scorers,Our top scorers on tagged plays: Madson 166 pts (76) · McEwen 92 pts (37) · Teague-Johnson 77 pts (39).
-Coe Kohawks,UWW,UW-Whitewater,9,defense,Opponents' ball-screen defense against us: Hedge / Show 10x (0.30 PPP) · Over 6x (0.33 PPP) · Switch 6x (0.50 PPP) · Drop 1x (0.00 PPP).
-Coe Kohawks,UWW,UW-Whitewater,10,advice,"Expect Hedge / Show -- it held us to 0.30 PPP (10x); we scored best against Switch (0.50 PPP, 6x)."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,1,formation,"When they are running no formation, be aware that they run Motion the most (26%, 1.07 PPP). Opponents struggled to stop it with ball-screen coverage of Top Lock / Ice (1x, 2.00 PPP) but Drop slowed it down best (1x, 0.00 PPP). They were most successful running pass corner (1%, 2.50 PPP)."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2,formation,"When they are running 4-1, be aware that they run 41 Motion the most (38%, 0.80 PPP). Ball-screen coverage of Drop slowed it down best (1x, 0.00 PPP). It's also their most successful play call out of 4-1."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,3,formation,"When they are running Horns, be aware that they run Horns the most (33%, 0.22 PPP). They were most successful running Horns Zoom (11%, 2.33 PPP)."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,4,oob,"On BLOB (46 possessions, 0.67 PPP), they run BLOB the most (63%, 0.62 PPP). They were most successful running BLOB Box (4%, 1.00 PPP)."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,5,oob,"On SLOB (23 possessions, 0.83 PPP), they run SLOB the most (52%, 0.83 PPP). It's also their most successful play call out of SLOB."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,6,success,"Most successful play calls overall: Horns Zoom (3x, 2.33 PPP) · Snap (17x, 1.76 PPP) · pass corner (6x, 1.67 PPP) (team average 0.96 PPP)."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,7,success_actions,"Most successful actions: Swing / ball reversal (14x, 1.57 PPP) · Split action (4x, 1.50 PPP) · Pinch post (4x, 1.50 PPP) (team average 0.96 PPP)."
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,8,scorers,Top scorers on tagged plays: Thompson 90 pts (46) · Postel 71 pts (35) · Havlik 67 pts (29).
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,9,defense,Their opponents' ball-screen defense: Drop 4x (1.25 PPP) · Over 3x (1.00 PPP) · Under 3x (0.67 PPP) · Hedge / Show 2x (0.00 PPP).
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,10,advice,Do the same: Hedge / Show held them to 0.00 PPP (2x); do differently than Top Lock / Ice -- they scored 2.00 PPP against it (2x).
+UW-River Falls Falcons,UWW,UW-Whitewater,1,formation,"When we run no formation, we run Motion the most (21%, 0.71 PPP). Ball-screen coverage of Hedge / Show slowed it down best (3x, 0.00 PPP). We were most successful running Tran-Drag (1%, 2.50 PPP)."
+UW-River Falls Falcons,UWW,UW-Whitewater,2,formation,"When we run 5 Out, we run Motion the most (60%, 0.93 PPP). Opponents struggled to stop it with ball-screen coverage of Switch (3x, 1.00 PPP) but Hedge / Show slowed it down best (2x, 0.00 PPP). We were most successful running Twirl (1%, 3.00 PPP)."
+UW-River Falls Falcons,UWW,UW-Whitewater,3,formation,"When we run Ram, we run Ram the most (43%, 1.33 PPP). It's also our most successful play call out of Ram."
+UW-River Falls Falcons,UWW,UW-Whitewater,4,oob,"On BLOB (40 possessions, 0.97 PPP), we run Motion the most (20%, 0.88 PPP). We were most successful running BLOB (5%, 2.50 PPP)."
+UW-River Falls Falcons,UWW,UW-Whitewater,5,oob,"On SLOB (32 possessions, 0.94 PPP), we run SLOB Motion the most (47%, 0.67 PPP). We were most successful running SLOB (19%, 1.50 PPP)."
+UW-River Falls Falcons,UWW,UW-Whitewater,6,success,"Our most successful play calls: Twirl (2x, 3.00 PPP) · Tran-Drag (2x, 2.50 PPP) · BLOB (2x, 2.50 PPP) (team average 0.88 PPP)."
+UW-River Falls Falcons,UWW,UW-Whitewater,7,success_actions,"Our most successful actions: Isolation (3x, 2.00 PPP) · Down screen (39x, 0.92 PPP) (team average 0.88 PPP)."
+UW-River Falls Falcons,UWW,UW-Whitewater,8,scorers,Our top scorers on tagged plays: Madson 166 pts (76) · McEwen 92 pts (37) · Teague-Johnson 77 pts (39).
+UW-River Falls Falcons,UWW,UW-Whitewater,9,defense,Opponents' ball-screen defense against us: Hedge / Show 10x (0.30 PPP) · Over 6x (0.33 PPP) · Switch 6x (0.50 PPP) · Drop 1x (0.00 PPP).
+UW-River Falls Falcons,UWW,UW-Whitewater,10,advice,"Expect Hedge / Show -- it held us to 0.30 PPP (10x); we scored best against Switch (0.50 PPP, 6x)."

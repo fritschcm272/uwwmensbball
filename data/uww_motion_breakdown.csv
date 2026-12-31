@@ -1,37 +1,32 @@
 scouted_opponent,side,team,motion_family,uses,share_pct,ppp,actions,trigger,screener,finish,games
-Coe Kohawks,Banked,Central (IA),SLOB Motion,1,100,0.0,SLOB Motion Slob Motion (1),,,Spot-Up (1),1
-Coe Kohawks,Banked,Coe College Kohawks,Motion,5,50,0.4,Motion (4) · Motion Blob Motion (1),,Kanyon Bryte (1),Hand Off (3) · P&R Ball Handler (2),1
-Coe Kohawks,Banked,Coe College Kohawks,5 Out Motion,3,30,1.0,5 Out Motion (3),,,P&R Ball Handler (2) · Non Possession (1),1
-Coe Kohawks,Banked,Coe College Kohawks,41 Motion,1,10,0.0,41 Motion 41 Motion (1),,,No Play Type (1),1
-Coe Kohawks,Banked,Coe College Kohawks,SLOB Motion,1,10,2.0,SLOB Motion Slob Motion (1),,,P&R Ball Handler (1),1
-Coe Kohawks,Banked,St. Norbert Green Knights,Motion,4,50,1.7,Motion (3) · Motion Spread (1),,,P&R Ball Handler (3) · Post-Up (1),1
-Coe Kohawks,Banked,St. Norbert Green Knights,BLOB Box Motion,2,25,0.7,BLOB Box Motion (2),,,Hand Off (1) · Off Screen (1),1
-Coe Kohawks,Banked,St. Norbert Green Knights,Iform Motion,1,12,3.0,Iform Motion (1),,,P&R Ball Handler (1),1
-Coe Kohawks,Banked,St. Norbert Green Knights,SLOB Motion,1,12,0.0,SLOB Motion Slob Motion (1),,,P&R Ball Handler (1),1
-Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,Motion,2,33,2.0,Motion (1) · Motion Blob Motion (1),,,P&R Ball Handler (2),1
-Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,SLOB Motion,2,33,1.0,SLOB Motion Slob Motion (2),,,P&R Ball Handler (2),1
-Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,5 Out Motion,1,17,0.0,5 Out Motion (1),,,P&R Ball Handler (1),1
-Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,BLOB Box Motion,1,17,0.0,BLOB Box Motion (1),,,Spot-Up (1),1
-Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,Motion,3,75,1.33,Motion Blob Motion (3),,,Hand Off (2) · P&R Ball Handler (1),2
-Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,41 Motion,1,25,0.0,41 Motion 41 Motion (1),,,Spot-Up (1),1
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,Motion,34,72,0.8,Motion (30) · Motion Blob Motion (4),,Kaden MacKenzie (1),P&R Ball Handler (24) · Hand Off (8),4
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,41 Motion,7,15,1.0,41 Motion 41 Motion (7),,,Non Possession (4) · Spot-Up (2),2
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,BLOB Line Motion,3,6,0.67,BLOB Line Motion (3),,,Spot-Up (2) · Cut (1),1
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,SLOB Motion,3,6,1.0,SLOB Motion Slob Motion (3),,,Off Screen (1) · P&R Ball Handler (1),1
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,41 Motion,14,30,0.97,41 Motion 41 Motion (14),,,P&R Ball Handler (6) · Spot-Up (3),3
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,BLOB Box Motion,13,28,0.73,BLOB Box Motion (13),,,Post-Up (4) · Off Screen (3),2
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,SLOB Motion,7,15,0.71,SLOB Motion Slob Motion (7),,,P&R Ball Handler (4) · Hand Off (1),4
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Motion,5,11,0.4,Motion (5),,,P&R Ball Handler (2) · Cut (1),3
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,5 Out Motion,2,4,1.5,5 Out Motion (2),,,Spot-Up (1) · P&R Ball Handler (1),1
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,BLOB Not box Motion,2,4,0.5,BLOB Not box Motion (2),,Jacob Hoefs (1),P&R Ball Handler (1) · Post-Up (1),2
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,DHO,2,4,1.5,DHO (2),,Drew Tengblad (1),P&R Ball Handler (1) · Spot-Up (1),1
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Horns Motion,1,2,0.0,Horns Motion (1),,,No Play Type (1),1
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,Knicks Motion,1,2,3.0,Knicks Motion (1),,,Spot-Up (1),1
-Coe Kohawks,Opponent,Coe Kohawks,Motion,45,92,0.91,Motion (45),,Jackson Newell (2) · Jackson Bowman (1),P&R Ball Handler (36) · Hand Off (5),3
-Coe Kohawks,Opponent,Coe Kohawks,Stack Motion,2,4,2.0,Stack Motion (2),,,No Play Type (2),1
-Coe Kohawks,Opponent,Coe Kohawks,41 Motion,1,2,0.0,41 Motion 41 Motion (1),,,P&R Ball Handler (1),1
-Coe Kohawks,Opponent,Coe Kohawks,Chin Motion,1,2,2.0,Chin Motion Chin Motion (1),,,Post-Up (1),1
-Coe Kohawks,UWW,UW-Whitewater,Motion,134,89,0.82,Motion (126) · Motion Blob Motion (8),Collin Madson (1),Brock Marino (4) · Rashad Rogers (2),P&R Ball Handler (45) · Spot-Up (21),9
-Coe Kohawks,UWW,UW-Whitewater,SLOB Motion,15,10,0.67,SLOB Motion Slob Motion (15),,Brock Marino (2),P&R Ball Handler (12) · Off Screen (2),6
-Coe Kohawks,UWW,UW-Whitewater,5 Motion,1,1,0.0,5 Motion (1),,,No Play Type (1),1
-Coe Kohawks,UWW,UW-Whitewater,BLOB Box Motion,1,1,3.0,BLOB Box Motion (1),,,P&R Ball Handler (1),1
+UW-River Falls Falcons,Banked,Coe College Kohawks,Motion,5,50,0.4,Motion (4) · Motion Blob Motion (1),,Kanyon Bryte (1),Hand Off (3) · P&R Ball Handler (2),1
+UW-River Falls Falcons,Banked,Coe College Kohawks,5 Out Motion,3,30,1.0,5 Out Motion (3),,,P&R Ball Handler (2) · Non Possession (1),1
+UW-River Falls Falcons,Banked,Coe College Kohawks,41 Motion,1,10,0.0,41 Motion 41 Motion (1),,,No Play Type (1),1
+UW-River Falls Falcons,Banked,Coe College Kohawks,SLOB Motion,1,10,2.0,SLOB Motion Slob Motion (1),,,P&R Ball Handler (1),1
+UW-River Falls Falcons,Banked,St. Norbert Green Knights,Motion,4,50,1.7,Motion (3) · Motion Spread (1),,,P&R Ball Handler (3) · Post-Up (1),1
+UW-River Falls Falcons,Banked,St. Norbert Green Knights,BLOB Box Motion,2,25,0.7,BLOB Box Motion (2),,,Hand Off (1) · Off Screen (1),1
+UW-River Falls Falcons,Banked,St. Norbert Green Knights,Iform Motion,1,12,3.0,Iform Motion (1),,,P&R Ball Handler (1),1
+UW-River Falls Falcons,Banked,St. Norbert Green Knights,SLOB Motion,1,12,0.0,SLOB Motion Slob Motion (1),,,P&R Ball Handler (1),1
+UW-River Falls Falcons,Banked,Wisconsin-(Eau Claire) Blugold,Motion,12,55,1.15,Motion (10) · Motion Blob Motion (2),,Joey Butz (1),P&R Ball Handler (12),2
+UW-River Falls Falcons,Banked,Wisconsin-(Eau Claire) Blugold,5 Out Motion,7,32,1.28,5 Out Motion (7),,Luke Reder (2),P&R Ball Handler (5) · Non Possession (2),2
+UW-River Falls Falcons,Banked,Wisconsin-(Eau Claire) Blugold,SLOB Motion,2,9,1.0,SLOB Motion Slob Motion (2),,,P&R Ball Handler (2),1
+UW-River Falls Falcons,Banked,Wisconsin-(Eau Claire) Blugold,BLOB Box Motion,1,5,0.0,BLOB Box Motion (1),,,Spot-Up (1),1
+UW-River Falls Falcons,Banked,Wisconsin-(Oshkosh) Titans,Motion,3,75,1.33,Motion Blob Motion (3),,,Hand Off (2) · P&R Ball Handler (1),2
+UW-River Falls Falcons,Banked,Wisconsin-(Oshkosh) Titans,41 Motion,1,25,0.0,41 Motion 41 Motion (1),,,Spot-Up (1),1
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,Motion,34,72,0.8,Motion (30) · Motion Blob Motion (4),,Kaden MacKenzie (1),P&R Ball Handler (24) · Hand Off (8),4
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,41 Motion,7,15,1.0,41 Motion 41 Motion (7),,,Non Possession (4) · Spot-Up (2),2
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,BLOB Line Motion,3,6,0.67,BLOB Line Motion (3),,,Spot-Up (2) · Cut (1),1
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,SLOB Motion,3,6,1.0,SLOB Motion Slob Motion (3),,,Off Screen (1) · P&R Ball Handler (1),1
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,41 Motion,16,25,0.75,41 Motion 41 Motion (16),,,P&R Ball Handler (8) · Spot-Up (3),5
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,BLOB Box Motion,13,21,0.77,BLOB Box Motion (13),,,Post-Up (4) · Off Screen (3),2
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,Motion,13,21,0.92,Motion (13),,,P&R Ball Handler (5) · Spot-Up (2),6
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,SLOB Motion,10,16,0.7,SLOB Motion Slob Motion (10),,,P&R Ball Handler (6) · Hand Off (1),6
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,5 Out Motion,3,5,1.0,5 Out Motion (3),,,Post-Up (1) · Spot-Up (1),2
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,Horns Motion,3,5,0.67,Horns Motion (3),,,Cut (1) · Spot-Up (1),2
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,BLOB Not box Motion,2,3,0.5,BLOB Not box Motion (2),,Jacob Hoefs (1),P&R Ball Handler (1) · Post-Up (1),2
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,DHO,2,3,1.5,DHO (2),,Drew Tengblad (1),P&R Ball Handler (1) · Spot-Up (1),1
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,Knicks Motion,1,2,3.0,Knicks Motion (1),,,Spot-Up (1),1
+UW-River Falls Falcons,UWW,UW-Whitewater,Motion,134,89,0.82,Motion (126) · Motion Blob Motion (8),Collin Madson (1),Brock Marino (4) · Rashad Rogers (2),P&R Ball Handler (45) · Spot-Up (21),9
+UW-River Falls Falcons,UWW,UW-Whitewater,SLOB Motion,15,10,0.67,SLOB Motion Slob Motion (15),,Brock Marino (2),P&R Ball Handler (12) · Off Screen (2),6
+UW-River Falls Falcons,UWW,UW-Whitewater,5 Motion,1,1,0.0,5 Motion (1),,,No Play Type (1),1
+UW-River Falls Falcons,UWW,UW-Whitewater,BLOB Box Motion,1,1,3.0,BLOB Box Motion (1),,,P&R Ball Handler (1),1

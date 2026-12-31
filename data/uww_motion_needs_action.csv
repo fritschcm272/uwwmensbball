@@ -1,99 +1,106 @@
 scouted_opponent,side,offense_team,game_date,game_code,clip_number,period,time_remaining_seconds,play_title,synergy_string
-Coe Kohawks,UWW,UW-Whitewater,2026-11-07,WWW@CAR,22,H1,837.0,motion-cobra:press(m2m,15 Collin Madson > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,66,H1,411.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Straight > To Basket > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,101,H1,60.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 1 Jr Lukenbill > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,116,H2,1054.0,[app] 5 Out Motion: Man-to-Man,5 Isaiah Robinson > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,119,H2,1019.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,130,H2,893.0,[app] 5 Out Motion: Man-to-Man,5 Isaiah Robinson > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 15 Collin Madson > Cut > Basket > Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,154,H2,639.0,[app] 5 Out Motion: Man-to-Man,25 Taveon Vann > No Play Type > Turnover
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-17,WRF@NOR,687,H1,618.0,slob(snap):m2m,24 Daniel Cleary > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Miss 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-17,WRF@NOR,698,H1,442.0,ATO(RAM):m2m,10 Arhan Bayramlar > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Turnover
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-17,WRF@NOR,703,H1,377.0,slob(booty):m2m,10 Arhan Bayramlar > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Owen Havlik > P&R Roll Man > Pick and Pops > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,8,H1,1096.0,[app] Motion: Run & Jump - Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Left > Early Jumper > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,Banked,Wisconsin-(Eau Claire) Blugold,2026-11-18,UWEauClaire@StNorbert,33,H1,736.0,[app] BLOB Box Motion: Man-to-Man,11 Tyler Haney > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,61,H1,538.0,[app] Motion: Run & Jump - Man-to-Man,15 Collin Madson > Transition > Right Wing > To Basket > Make 2 Pts Foul > 1 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,90,H1,248.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Make 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,165,H2,624.0,[app] 5 Out Motion-over: Man-to-Man,1 Jr Lukenbill > ISO > Top > Drives Right > To Basket > Miss 2 Pts
-Coe Kohawks,Banked,Central (IA),2026-11-20,WRF@Cen,109,H2,849.0,slob(ATO):m2m,4 Gilbert Flagel > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-20,WRF@Cen,118,H2,699.0,slob(ATO):m2m,3 Owen Havlik > Hand Off > From Dribble > Right > To Basket > Miss 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-20,WRF@Cen,145,H2,340.0,SLOB(ATO):m2m,3 Owen Havlik > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-20,WRF@Cen,161,H2,73.0,SLOB(ATO):m2m,14 Reggie Postel > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-21,WRF@WHE,184,H1,1030.0,41(B2):m2m(high hedge),14 Reggie Postel > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-11-21,WRF@WHE,249,H2,1170.0,OPENER(2):m2m,3 Owen Havlik > Cut > Basket > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,28,H1,810.0,[app] 5 Out Motion-ds: Man-to-Man (High Hedge),21 Brock Marino > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,46,H1,584.0,[app] 5 Out Motion-ds-rhino: Man-to-Man,15 Collin Madson > Cut > Basket > Make 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,68,H1,322.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,91,H1,73.0,[app] 5 Out Motion-DS: Man-to-Man,21 Brock Marino > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 2 Kelton Mcewen > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,96,H1,1.0,[app] 5 Out Motion-ds: Man-to-Man,21 Brock Marino > Cut > Basket > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,103,H2,1096.0,[app] Motion: Man-to-Man,35 Rashad Rogers > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,114,H2,943.0,[app] 5 Out Motion-Cobra: Man-to-Man,15 Collin Madson > Post-Up > Right Block > Face-up > Defense Commits > Ball Delivered > 10 Darius Chestnut > Cut > Basket > Make 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,128,H2,734.0,[app] 5 Out Motion-DS-Rhino: Man-to-Man,33 Trent Grunewald > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,159,H2,419.0,[app] 5 Out Motion: Token Press - Man-to-Man,15 Collin Madson > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,169,H2,350.0,[app] 5 Out Motion-ds-cobra: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,198,OT,219.0,[app] 5 Out Motion-Twist: Man-to-Man,15 Collin Madson > No Play Type > Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,215,OT,22.6,[app] 5 Out Motion-ds-cobra: Man-to-Man,5 Isaiah Robinson > Non Possession > Kicked Ball
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,12,H1,1013.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,71,H1,321.0,[app] 5 Out Motion-DS-Cobra-Punch: Token Press - Man-to-Man,21 Brock Marino > Spot-Up > Drives Right > To Basket > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,77,H1,231.0,[app] Offensive rebound 5 Out Motion-DS-Cobra-Post: Token Press - Man-to-Man,15 Collin Madson > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 33 Trent Grunewald > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,86,H1,156.0,[app] 5 Out Motion: Man-to-Man,2 Kelton Mcewen > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,88,H1,136.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,98,H1,58.0,[app] 5 Out Motion-Zoom: Man-to-Man,33 Trent Grunewald > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,131,H2,880.0,[app] 5 Out Motion-DS-Twist: Token Press - Man-to-Man,2 Kelton Mcewen > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,144,H2,728.0,[app] 5 Out Motion-DS-Cobra: Man-to-Man,5 Isaiah Robinson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,146,H2,702.0,[app] Motion: Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Top > Defense Commits > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,150,H2,647.0,[app] 5 Out Motion: Token Press - Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,156,H2,573.0,[app] 5 Out Motion: Token Press - Man-to-Man,33 Trent Grunewald > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,171,H2,429.0,[app] 5 Out Motion-DS-Cobra-Punch: Man-to-Man,15 Collin Madson > Post-Up > Right Block > Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,193,H2,143.0,[app] 5 Out Motion: Token Press - Man-to-Man,15 Collin Madson > ISO > Top > Drives Left > Foul
-Coe Kohawks,Banked,St. Norbert Green Knights,2026-12-05,UWOshkosh@StNorbert,13,H1,1027.0,[app] Spread Motion,30 Cole Uhlenbrauck > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 25 Reid Rosseland > Cut > Basket > Make 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,15,H1,997.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Left Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-05,Hope@UWPlatteville,18,H1,919.0,[app] BLOB Line Motion: Man-to-Man,1 Kaden MacKenzie > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,22,H1,880.0,[app] 4-1 Motion: Man-to-Man,24 Daniel Cleary > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Make 2 Pts
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-05,Hope@UWPlatteville,27,H1,801.0,[app] BLOB Line Motion: Man-to-Man,11 Conley Schauf > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,40,H1,629.0,[app] BLOB Box Motion: Man-to-Man,24 Daniel Cleary > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,44,H1,,[app] Horns Motion: Man-to-Man,1 Jumarion Zelee > No Play Type > Turnover
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,70,H1,258.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,78,H1,170.0,[app] BLOB Box Motion: Man-to-Man,30 Drew Tengblad > Cut > Screen > Make 2 Pts
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-05,Hope@UWPlatteville,89,H2,1144.0,[app] BLOB line Motion: Man-to-Man,24 Ben Forbes > Cut > Flash > Make 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,93,H2,1154.0,[app] Dho-top-pass corner-bs Motion: Man-to-Man,10 Arhan Bayramlar > Spot-Up > Drives Left > To Basket > Miss 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,148,H2,,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Non Possession > Non Shooting Foul
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,149,H2,525.0,[app] BLOB Not box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Right Block > Right Shoulder > Dribble Move > To Basket > Make 2 Pts Foul > 1 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-05,StScholastica@UWRiverFalls,158,H2,433.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Cut > Basket > Make 2 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-09,HamlinePipers@UWRiverFalls,41,H1,632.0,[app] BLOB Box Motion: Man-to-Man,1 Jumarion Zelee > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-09,UWPlatteville@CoeCollege,47,H1,623.0,[app] 4-1 Motion: Man-to-Man,5 Lucas Rameker > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-09,HamlinePipers@UWRiverFalls,51,H1,458.0,[app] Knicks Motion: Man-to-Man,30 Drew Tengblad > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
-Coe Kohawks,Banked,Coe College Kohawks,2026-12-09,UWPlatteville@CoeCollege,67,H1,387.2,[app] 5 Out Motion: Man-to-Man,12 C. Reece Breitenbach > Non Possession > No Violation
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-09,HamlinePipers@UWRiverFalls,109,H2,963.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Miss 2 Pts
-Coe Kohawks,Banked,Coe College Kohawks,2026-12-09,UWPlatteville@CoeCollege,127,H2,938.0,[app] 4-1 Motion: Man-to-Man,22 Jackson Bowman > No Play Type > Turnover
-Coe Kohawks,Banked,Wisconsin-(River Falls) Falcons,2026-12-09,HamlinePipers@UWRiverFalls,138,H2,609.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Non Possession > Non Shooting Foul
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-09,UWPlatteville@CoeCollege,181,H2,388.0,[app] 4-1 Motion: Man-to-Man,1 Kaden MacKenzie > Post-Up > Left Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 20 Sawyer Schipper > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-09,UWPlatteville@CoeCollege,186,H2,354.0,[app] 4-1 Motion: Man-to-Man,22 Max Lucey > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-12,Alma@UWWhitewater,4,H1,1142.0,[app] 5 Out Motion-Rhino: Man-to-Man (Switch),12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,48,H1,,[app] 4-1 Motion: Man-to-Man,0 Logan Luxem > Non Possession > Non Shooting Foul
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,67,H1,,[app] 4-1 Motion,0 Logan Luxem > Non Possession > Non Shooting Foul
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,134,H2,,[app] 4-1 Motion: Man-to-Man,0 Logan Luxem > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-12-12,Alma@UWWhitewater,135,H2,1003.0,[app] 5 Out Motion-DHO,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > To Basket > Foul
-Coe Kohawks,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,142,H2,,[app] 4-1 Motion,1 Kaden MacKenzie > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-12-12,Alma@UWWhitewater,202,H2,305.0,[app] 5 Out Motion,21 Brock Marino > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Foul
-Coe Kohawks,Banked,Wisconsin-(Oshkosh) Titans,2026-12-13,UWOshkosh@BattenUniversity,62,H1,417.0,[app] 4-1 Motion: Man-to-Man,42 Ben Grabner > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,2,H1,1162.0,[app] 5 Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,6,H1,1115.0,[app] 5 Out Motion-Clear-bs 52: Full-court M2M Press - Man-to-Man,35 Rashad Rogers > Post-Up > Left Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,12,H1,1048.0,[app] 5 Out Motion- zoom: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > To Basket > Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,39,H1,681.0,[app] 5 Out Motion-cobra: Man-to-Man,15 Collin Madson > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,42,H1,634.0,[app] 5 Out Motion: Man-to-Man,5 Isaiah Robinson > ISO > Right > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,44,H1,591.0,[app] 5 Out Motion-fox: Man-to-Man,21 Brock Marino > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,100,H2,1065.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,1,H1,1173.0,[app] 5 Out Motion-rhino: Man-to-Man,35 Rashad Rogers > Post-Up > Right Block > Face-up > Drive Baseline > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,6,H1,1097.0,[app] 5 Out Motion-ds-bs: Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Left > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,48,H1,568.0,[app] 5 Out Motion-GO: Man-to-Man,35 Rashad Rogers > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,55,H1,491.0,[app] 5 Out Motion-Rhino: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,69,H1,311.0,[app] 5 Out Motion-ds: Man-to-Man,21 Brock Marino > Cut > Basket > Make 2 Pts
-Coe Kohawks,Opponent,Coe Kohawks,2026-12-19,CoeCollege@MSOE,95,H2,1146.0,[app] Opener (2) CHIN Motion: Man-to-Man,34 Kanyon Bryte > Post-Up > Left Block > Right Shoulder > Dribble Move > To Basket > Make 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,100,H2,1039.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,108,H2,955.0,[app] 5 Out Motion-Rhino: Man-to-Man,12 Tyshawn Teague-Johnson > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,116,H2,838.0,[app] 5 Out Motion: Man-to-Man,21 Brock Marino > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,120,H2,785.0,[app] 5 Out Motion: Man-to-Man,15 Collin Madson > Non Possession > Non Shooting Foul
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,156,H2,435.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > To Basket > Make 2 Pts
-Coe Kohawks,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,170,H2,229.2,[app] 5 Out Motion: Man-to-Man,11 Luke Paddock > Non Possession > No Violation
-Coe Kohawks,Opponent,Coe Kohawks,2026-12-19,CoeCollege@MSOE,212,H2,11.0,[app] Stack Motion: Man-to-Man,5 Zach Strauss > No Play Type > Foul
-Coe Kohawks,Opponent,Coe Kohawks,2026-12-19,CoeCollege@MSOE,216,H2,2.0,[app] Stack Motion: Man-to-Man,3 Dominic Rhoden > No Play Type > Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-07,WWW@CAR,22,H1,837.0,motion-cobra:press(m2m,15 Collin Madson > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-08,WRF@CCK,394,H1,88.0,41-motion:m2m,3 Owen Havlik > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Turnover
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-08,WRF@CCK,412,H2,1016.0,slob (BOOTY):m2m,14 Reggie Postel > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Turnover
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-08,WRF@CCK,425,H2,867.0,ATO(slob#2);pinch(zoom):m2m,5 Jacob Hoefs > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Defense Commits > Ball Delivered > 24 Daniel Cleary > P&R Roll Man > Pick and Pops > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-08,WRF@CCK,448,H2,510.0,slob(BOOTY):m2m,14 Reggie Postel > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-13,WRF@SOO,549,H1,340.0,5out(Jungle):m2m,11 Micah Thompson > Post-Up > Left Block > Left Shoulder > Dribble Move > To Hook > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-13,WRF@SOO,572,H2,1185.0,OPENER(2nd):m2m,11 Micah Thompson > Cut > Screen > Make 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-13,WRF@SOO,586,H2,1002.0,Horns(BACKDOOR):m2m,3 Owen Havlik > Cut > Basket > Make 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-13,WRF@SOO,619,H2,522.0,slob(booty):m2m,14 Reggie Postel > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,66,H1,411.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Straight > To Basket > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,101,H1,60.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 1 Jr Lukenbill > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,116,H2,1054.0,[app] 5 Out Motion: Man-to-Man,5 Isaiah Robinson > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,119,H2,1019.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,130,H2,893.0,[app] 5 Out Motion: Man-to-Man,5 Isaiah Robinson > ISO > Top > Drives Right > Defense Commits > Ball Delivered > 15 Collin Madson > Cut > Basket > Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-14,Ripon@UWWhitewater,154,H2,639.0,[app] 5 Out Motion: Man-to-Man,25 Taveon Vann > No Play Type > Turnover
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-17,WRF@NOR,687,H1,618.0,slob(snap):m2m,24 Daniel Cleary > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-17,WRF@NOR,698,H1,442.0,ATO(RAM):m2m,10 Arhan Bayramlar > P&R Ball Handler > Left P&R > Baseline > Dribble Off Pick > Defense Commits > Turnover
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-17,WRF@NOR,703,H1,377.0,slob(booty):m2m,10 Arhan Bayramlar > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Owen Havlik > P&R Roll Man > Pick and Pops > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,8,H1,1096.0,[app] Motion: Run & Jump - Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Left > Early Jumper > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Eau Claire) Blugold,2026-11-18,UWEauClaire@StNorbert,33,H1,736.0,[app] BLOB Box Motion: Man-to-Man,11 Tyler Haney > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,61,H1,538.0,[app] Motion: Run & Jump - Man-to-Man,15 Collin Madson > Transition > Right Wing > To Basket > Make 2 Pts Foul > 1 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,90,H1,248.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Make 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-18,UWWhitewater@Elmhurst,165,H2,624.0,[app] 5 Out Motion-over: Man-to-Man,1 Jr Lukenbill > ISO > Top > Drives Right > To Basket > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-20,WRF@Cen,118,H2,699.0,slob(ATO):m2m,3 Owen Havlik > Hand Off > From Dribble > Right > To Basket > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-20,WRF@Cen,145,H2,340.0,SLOB(ATO):m2m,3 Owen Havlik > P&R Ball Handler > Right P&R > Baseline > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-20,WRF@Cen,161,H2,73.0,SLOB(ATO):m2m,14 Reggie Postel > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Eau Claire) Blugold,2026-11-21,UWEauClaire@NorthPark,77,H1,,[app] 5 Out Motion: 1-2-2 Press - Man-to-Man,11 Tyler Haney > Non Possession > No Violation
+UW-River Falls Falcons,Banked,Wisconsin-(Eau Claire) Blugold,2026-11-21,UWEauClaire@NorthPark,139,H2,,[app] 5 Out Motion: Token Press - Man-to-Man,2 Roan Demovsky > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-21,WRF@WHE,184,H1,1030.0,41(B2):m2m(high hedge),14 Reggie Postel > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-21,WRF@WHE,249,H2,1170.0,OPENER(2):m2m,3 Owen Havlik > Cut > Basket > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,28,H1,810.0,[app] 5 Out Motion-ds: Man-to-Man (High Hedge),21 Brock Marino > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,46,H1,584.0,[app] 5 Out Motion-ds-rhino: Man-to-Man,15 Collin Madson > Cut > Basket > Make 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,68,H1,322.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,91,H1,73.0,[app] 5 Out Motion-DS: Man-to-Man,21 Brock Marino > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 2 Kelton Mcewen > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,96,H1,1.0,[app] 5 Out Motion-ds: Man-to-Man,21 Brock Marino > Cut > Basket > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,103,H2,1096.0,[app] Motion: Man-to-Man,35 Rashad Rogers > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,114,H2,943.0,[app] 5 Out Motion-Cobra: Man-to-Man,15 Collin Madson > Post-Up > Right Block > Face-up > Defense Commits > Ball Delivered > 10 Darius Chestnut > Cut > Basket > Make 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,128,H2,734.0,[app] 5 Out Motion-DS-Rhino: Man-to-Man,33 Trent Grunewald > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,159,H2,419.0,[app] 5 Out Motion: Token Press - Man-to-Man,15 Collin Madson > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,169,H2,350.0,[app] 5 Out Motion-ds-cobra: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,198,OT,219.0,[app] 5 Out Motion-Twist: Man-to-Man,15 Collin Madson > No Play Type > Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-24,Hope@UWWhitewater,215,OT,22.6,[app] 5 Out Motion-ds-cobra: Man-to-Man,5 Isaiah Robinson > Non Possession > Kicked Ball
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-11-24,BLC@WRF,793,H2,1184.0,opener(2):m2m,14 Reggie Postel > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,12,H1,1013.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,71,H1,321.0,[app] 5 Out Motion-DS-Cobra-Punch: Token Press - Man-to-Man,21 Brock Marino > Spot-Up > Drives Right > To Basket > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,77,H1,231.0,[app] Offensive rebound 5 Out Motion-DS-Cobra-Post: Token Press - Man-to-Man,15 Collin Madson > ISO > Top > Drives Left > Defense Commits > Ball Delivered > 33 Trent Grunewald > Spot-Up > Drives Left > Dribble Jumper > Short to < 17' > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,86,H1,156.0,[app] 5 Out Motion: Man-to-Man,2 Kelton Mcewen > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,88,H1,136.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,98,H1,58.0,[app] 5 Out Motion-Zoom: Man-to-Man,33 Trent Grunewald > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,131,H2,880.0,[app] 5 Out Motion-DS-Twist: Token Press - Man-to-Man,2 Kelton Mcewen > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,144,H2,728.0,[app] 5 Out Motion-DS-Cobra: Man-to-Man,5 Isaiah Robinson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,146,H2,702.0,[app] Motion: Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Top > Defense Commits > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,150,H2,647.0,[app] 5 Out Motion: Token Press - Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,156,H2,573.0,[app] 5 Out Motion: Token Press - Man-to-Man,33 Trent Grunewald > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,171,H2,429.0,[app] 5 Out Motion-DS-Cobra-Punch: Man-to-Man,15 Collin Madson > Post-Up > Right Block > Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-11-28,UWWhitewater@GustavusAdolphus,193,H2,143.0,[app] 5 Out Motion: Token Press - Man-to-Man,15 Collin Madson > ISO > Top > Drives Left > Foul
+UW-River Falls Falcons,Banked,St. Norbert Green Knights,2026-12-05,UWOshkosh@StNorbert,13,H1,1027.0,[app] Spread Motion,30 Cole Uhlenbrauck > Post-Up > Right Block > Right Shoulder > Dribble Move > Defense Commits > Ball Delivered > 25 Reid Rosseland > Cut > Basket > Make 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,15,H1,997.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Left Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-05,Hope@UWPlatteville,18,H1,919.0,[app] BLOB Line Motion: Man-to-Man,1 Kaden MacKenzie > Spot-Up > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,22,H1,880.0,[app] 4-1 Motion: Man-to-Man,24 Daniel Cleary > Post-Up > Left Block > Right Shoulder > Dribble Move > To Drop Step > Make 2 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-05,Hope@UWPlatteville,27,H1,801.0,[app] BLOB Line Motion: Man-to-Man,11 Conley Schauf > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,40,H1,629.0,[app] BLOB Box Motion: Man-to-Man,24 Daniel Cleary > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,44,H1,529.5,[app] Horns Motion: Man-to-Man,1 Jumarion Zelee > No Play Type > Turnover
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,70,H1,258.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Right Block > Right Shoulder > Dribble Move > To Hook > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,78,H1,170.0,[app] BLOB Box Motion: Man-to-Man,30 Drew Tengblad > Cut > Screen > Make 2 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-05,Hope@UWPlatteville,89,H2,1144.0,[app] BLOB line Motion: Man-to-Man,24 Ben Forbes > Cut > Flash > Make 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,93,H2,1154.0,[app] Dho-top-pass corner-bs Motion: Man-to-Man,10 Arhan Bayramlar > Spot-Up > Drives Left > To Basket > Miss 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,148,H2,525.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,149,H2,525.0,[app] BLOB Not box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Right Block > Right Shoulder > Dribble Move > To Basket > Make 2 Pts Foul > 1 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-05,StScholastica@UWRiverFalls,158,H2,433.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Cut > Basket > Make 2 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-09,HamlinePipers@UWRiverFalls,41,H1,632.0,[app] BLOB Box Motion: Man-to-Man,1 Jumarion Zelee > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-09,UWPlatteville@CoeCollege,47,H1,623.0,[app] 4-1 Motion: Man-to-Man,5 Lucas Rameker > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-09,HamlinePipers@UWRiverFalls,51,H1,458.0,[app] Knicks Motion: Man-to-Man,30 Drew Tengblad > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,Banked,Coe College Kohawks,2026-12-09,UWPlatteville@CoeCollege,67,H1,387.2,[app] 5 Out Motion: Man-to-Man,12 C. Reece Breitenbach > Non Possession > No Violation
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-09,HamlinePipers@UWRiverFalls,109,H2,963.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Miss 2 Pts
+UW-River Falls Falcons,Banked,Coe College Kohawks,2026-12-09,UWPlatteville@CoeCollege,127,H2,938.0,[app] 4-1 Motion: Man-to-Man,22 Jackson Bowman > No Play Type > Turnover
+UW-River Falls Falcons,Opponent,UW-River Falls Falcons,2026-12-09,HamlinePipers@UWRiverFalls,138,H2,599.0,[app] BLOB Box Motion: Man-to-Man,11 Micah Thompson > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-09,UWPlatteville@CoeCollege,181,H2,388.0,[app] 4-1 Motion: Man-to-Man,1 Kaden MacKenzie > Post-Up > Left Block > Left Shoulder > Dribble Move > Defense Commits > Ball Delivered > 20 Sawyer Schipper > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-09,UWPlatteville@CoeCollege,186,H2,354.0,[app] 4-1 Motion: Man-to-Man,22 Max Lucey > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-12,Alma@UWWhitewater,4,H1,1142.0,[app] 5 Out Motion-Rhino: Man-to-Man (Switch),12 Tyshawn Teague-Johnson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,48,H1,,[app] 4-1 Motion: Man-to-Man,0 Logan Luxem > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,67,H1,,[app] 4-1 Motion,0 Logan Luxem > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,134,H2,,[app] 4-1 Motion: Man-to-Man,0 Logan Luxem > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-12,Alma@UWWhitewater,135,H2,1003.0,[app] 5 Out Motion-DHO,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > To Basket > Foul
+UW-River Falls Falcons,Banked,Wisconsin-(Platteville) Pioneers,2026-12-12,UWPlatteville@GustavusAdolphus,142,H2,,[app] 4-1 Motion,1 Kaden MacKenzie > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-12,Alma@UWWhitewater,202,H2,305.0,[app] 5 Out Motion,21 Brock Marino > Post-Up > Right Block > Left Shoulder > Dribble Move > To Drop Step > Foul
+UW-River Falls Falcons,Banked,Wisconsin-(Oshkosh) Titans,2026-12-13,UWOshkosh@BattenUniversity,62,H1,417.0,[app] 4-1 Motion: Man-to-Man,42 Ben Grabner > Spot-Up > No Dribble Jumper > Guarded > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,2,H1,1162.0,[app] 5 Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,6,H1,1115.0,[app] 5 Out Motion-Clear-bs 52: Full-court M2M Press - Man-to-Man,35 Rashad Rogers > Post-Up > Left Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,12,H1,1048.0,[app] 5 Out Motion- zoom: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > To Basket > Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,39,H1,681.0,[app] 5 Out Motion-cobra: Man-to-Man,15 Collin Madson > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,42,H1,634.0,[app] 5 Out Motion: Man-to-Man,5 Isaiah Robinson > ISO > Right > Drives Right > Dribble Jumper > Long/3pt > Miss 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,44,H1,591.0,[app] 5 Out Motion-fox: Man-to-Man,21 Brock Marino > Spot-Up > No Dribble Jumper > Open > Long/3pt > Make 3 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-18,UWWhitewater@CalLutheran,100,H2,1065.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,1,H1,1173.0,[app] 5 Out Motion-rhino: Man-to-Man,35 Rashad Rogers > Post-Up > Right Block > Face-up > Drive Baseline > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,6,H1,1097.0,[app] 5 Out Motion-ds-bs: Man-to-Man,12 Tyshawn Teague-Johnson > ISO > Left > Drives Right > Dribble Jumper > Short to < 17' > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,48,H1,568.0,[app] 5 Out Motion-GO: Man-to-Man,35 Rashad Rogers > Post-Up > Right Block > Right Shoulder > Dribble Move > To Jumper > Miss 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,55,H1,491.0,[app] 5 Out Motion-Rhino: Man-to-Man,35 Rashad Rogers > No Play Type > Turnover
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,69,H1,311.0,[app] 5 Out Motion-ds: Man-to-Man,21 Brock Marino > Cut > Basket > Make 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,100,H2,1039.0,[app] 5 Out Motion: Man-to-Man,35 Rashad Rogers > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,108,H2,955.0,[app] 5 Out Motion-Rhino: Man-to-Man,12 Tyshawn Teague-Johnson > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,116,H2,838.0,[app] 5 Out Motion: Man-to-Man,21 Brock Marino > Post-Up > Right Block > Left Shoulder > Dribble Move > To Basket > Make 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,120,H2,785.0,[app] 5 Out Motion: Man-to-Man,15 Collin Madson > Non Possession > Non Shooting Foul
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,156,H2,435.0,[app] 5 Out Motion: Man-to-Man,12 Tyshawn Teague-Johnson > Spot-Up > Drives Right > To Basket > Make 2 Pts
+UW-River Falls Falcons,UWW,UW-Whitewater,2026-12-19,UWWhitewater@Caltech,170,H2,229.2,[app] 5 Out Motion: Man-to-Man,11 Luke Paddock > Non Possession > No Violation
