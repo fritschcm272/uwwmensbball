@@ -11,9 +11,15 @@ Batten University Marlins,offense,transition,8,0.425,1
 Batten University Marlins,defense,all,84,0.898,1
 Batten University Marlins,defense,half court,78,0.877,1
 Batten University Marlins,defense,transition,6,1.167,1
-Bethany Lutheran Vikings,defense,all,63,1.048,1
-Bethany Lutheran Vikings,defense,half court,55,1.036,1
+Bethany Lutheran Vikings,defense,all,63,0.984,1
+Bethany Lutheran Vikings,defense,half court,55,0.964,1
 Bethany Lutheran Vikings,defense,transition,8,1.125,1
+Bethel (MN) Royals,offense,all,76,1.026,1
+Bethel (MN) Royals,offense,half court,73,0.973,1
+Bethel (MN) Royals,offense,transition,3,2.333,1
+Bethel (MN) Royals,defense,all,88,0.784,1
+Bethel (MN) Royals,defense,half court,77,0.74,1
+Bethel (MN) Royals,defense,transition,11,1.091,1
 Cal Lutheran Kingsmen,offense,all,17,1.059,1
 Cal Lutheran Kingsmen,offense,half court,17,1.059,1
 Cal Lutheran Kingsmen,defense,all,65,1.0,1
@@ -46,12 +52,20 @@ Central (IA) Dutch,offense,transition,15,0.933,1
 Central (IA) Dutch,defense,all,80,0.938,1
 Central (IA) Dutch,defense,half court,66,0.924,1
 Central (IA) Dutch,defense,transition,14,1.0,1
-Coe College Kohawks,offense,all,68,0.662,1
-Coe College Kohawks,offense,half court,65,0.692,1
-Coe College Kohawks,offense,transition,3,0.0,1
-Coe College Kohawks,defense,all,58,0.928,1
-Coe College Kohawks,defense,half court,56,0.961,1
-Coe College Kohawks,defense,transition,2,0.0,1
+Coe College Kohawks,offense,all,39,0.859,1
+Coe College Kohawks,offense,half court,39,0.859,1
+Concordia-Moorhead Cobbers,offense,all,70,0.7,1
+Concordia-Moorhead Cobbers,offense,half court,64,0.672,1
+Concordia-Moorhead Cobbers,offense,transition,6,1.0,1
+Concordia-Moorhead Cobbers,defense,all,74,0.77,1
+Concordia-Moorhead Cobbers,defense,half court,68,0.809,1
+Concordia-Moorhead Cobbers,defense,transition,6,0.333,1
+Dubuque,offense,all,69,1.128,1
+Dubuque,offense,half court,59,0.997,1
+Dubuque,offense,transition,10,1.9,1
+Dubuque,defense,all,76,0.934,1
+Dubuque,defense,half court,66,0.918,1
+Dubuque,defense,transition,10,1.04,1
 Elmhurst Bluejays,offense,all,82,0.878,1
 Elmhurst Bluejays,offense,half court,71,0.789,1
 Elmhurst Bluejays,offense,transition,11,1.455,1
@@ -122,12 +136,12 @@ St. Olaf Oles,defense,transition,16,1.375,2
 St. Scholastica Saints,defense,all,54,0.944,1
 St. Scholastica Saints,defense,half court,53,0.962,1
 St. Scholastica Saints,defense,transition,1,0.0,1
-UW-River Falls Falcons,offense,all,533,0.957,8
-UW-River Falls Falcons,offense,half court,463,0.92,8
-UW-River Falls Falcons,offense,transition,70,1.2,8
-UW-River Falls Falcons,defense,all,367,0.807,5
-UW-River Falls Falcons,defense,half court,313,0.802,5
-UW-River Falls Falcons,defense,transition,54,0.833,5
+UW-River Falls Falcons,offense,all,695,0.909,10
+UW-River Falls Falcons,offense,half court,608,0.878,10
+UW-River Falls Falcons,offense,transition,87,1.126,10
+UW-River Falls Falcons,defense,all,513,0.825,7
+UW-River Falls Falcons,defense,half court,450,0.811,7
+UW-River Falls Falcons,defense,transition,63,0.921,7
 UW-Whitewater,offense,all,625,0.874,9
 UW-Whitewater,offense,half court,548,0.834,9
 UW-Whitewater,offense,transition,77,1.156,9
@@ -152,9 +166,11 @@ Wisconsin-(Oshkosh) Titans,offense,transition,24,0.683,2
 Wisconsin-(Oshkosh) Titans,defense,all,230,0.87,3
 Wisconsin-(Oshkosh) Titans,defense,half court,203,0.881,3
 Wisconsin-(Oshkosh) Titans,defense,transition,27,0.793,3
-Wisconsin-(Platteville) Pioneers,offense,all,244,0.777,4
-Wisconsin-(Platteville) Pioneers,offense,half court,238,0.788,4
-Wisconsin-(Platteville) Pioneers,offense,transition,6,0.333,3
-Wisconsin-(Platteville) Pioneers,defense,all,68,0.662,1
-Wisconsin-(Platteville) Pioneers,defense,half court,65,0.692,1
-Wisconsin-(Platteville) Pioneers,defense,transition,3,0.0,1
+Wisconsin-(Platteville) Pioneers,offense,all,262,0.789,4
+Wisconsin-(Platteville) Pioneers,offense,half court,248,0.783,4
+Wisconsin-(Platteville) Pioneers,offense,transition,14,0.886,3
+Wisconsin-(Platteville) Pioneers,defense,all,69,1.128,1
+Wisconsin-(Platteville) Pioneers,defense,half court,59,0.997,1
+Wisconsin-(Platteville) Pioneers,defense,transition,10,1.9,1
+Wisconsin-(Stevens Point) Pointers,defense,all,39,0.859,1
+Wisconsin-(Stevens Point) Pointers,defense,half court,39,0.859,1

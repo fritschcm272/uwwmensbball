@@ -58,7 +58,8 @@
   "eO_khZ6mQuKKyEGMjrWewQ": "6abd2bbc717eaab3c31511ca",
   "pYhIWGTuTXC72WycgnPR-Q": "6abc2d70b41e7aa71335a59c",
   "NxMtIvI1Q1GqhL9rBacXfg": "6ac6ebd55f0868330fda44c6",
-  "lGHk5dCJS3u5nEjuTofq5w": "6abc29ef707032b7a5178bf3"
+  "lGHk5dCJS3u5nEjuTofq5w": "6abc29ef707032b7a5178bf3",
+  "fcj5vFysTVORJtnfhwFq0g": "6ac6ebd45f0868330fda44c0"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -608,7 +609,10 @@
     "Payton Schell",
     "Cole Holzer"
    ]
-  }
+  },
+  "date": "2026-12-29",
+  "label": "Wisconsin-(River Falls) Falcons vs Concordia (Moorhead) Cobbers",
+  "for": "Wisconsin-(River Falls) Falcons"
  },
  "6abc29ef707032b7a5178bf3": {
   "starters": {
@@ -626,6 +630,32 @@
     "Owen Havlik",
     "Reggie Postel"
    ]
+  },
+  "date": "2026-12-19",
+  "label": "Wisconsin-(River Falls) Falcons vs Bethel University (MN) Royals",
+  "for": "Wisconsin-(River Falls) Falcons"
+ },
+ "6ac6ebd55f0868330fda44c6": {
+  "starters": {
+   "IllinoisTech": [
+    "Lamarkis Graham",
+    "Isaiah Dudley",
+    "Nikolai Stanic",
+    "Obrad Kuzmanovic",
+    "James Pilapil"
+   ],
+   "UWRiverFalls": [
+    "Jumarion Zelee",
+    "Owen Havlik",
+    "Micah Thompson",
+    "Reid Tengblad",
+    "Drew Tengblad"
+   ]
   }
+ },
+ "6ac6ebd45f0868330fda44c0": {
+  "date": "2026-12-30",
+  "label": "Wisconsin-(Platteville) Pioneers vs Dubuque",
+  "for": "Wisconsin-(Platteville) Pioneers"
  }
 }
