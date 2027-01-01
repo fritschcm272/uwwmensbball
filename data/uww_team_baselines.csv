@@ -92,6 +92,12 @@ Hope Flying Dutchmen,offense,transition,16,1.062,1
 Hope Flying Dutchmen,defense,all,84,0.821,1
 Hope Flying Dutchmen,defense,half court,66,0.727,1
 Hope Flying Dutchmen,defense,transition,18,1.167,1
+Illinois Tech Scarlet Hawks,offense,all,87,0.655,1
+Illinois Tech Scarlet Hawks,offense,half court,69,0.565,1
+Illinois Tech Scarlet Hawks,offense,transition,18,1.0,1
+Illinois Tech Scarlet Hawks,defense,all,90,0.9,1
+Illinois Tech Scarlet Hawks,defense,half court,73,0.822,1
+Illinois Tech Scarlet Hawks,defense,transition,17,1.235,1
 North Carolina Wesleyan Battling Bishops,offense,all,77,0.73,1
 North Carolina Wesleyan Battling Bishops,offense,half court,62,0.697,1
 North Carolina Wesleyan Battling Bishops,offense,transition,15,0.867,1
@@ -136,12 +142,12 @@ St. Olaf Oles,defense,transition,16,1.375,2
 St. Scholastica Saints,defense,all,54,0.944,1
 St. Scholastica Saints,defense,half court,53,0.962,1
 St. Scholastica Saints,defense,transition,1,0.0,1
-UW-River Falls Falcons,offense,all,695,0.909,10
-UW-River Falls Falcons,offense,half court,608,0.878,10
-UW-River Falls Falcons,offense,transition,87,1.126,10
-UW-River Falls Falcons,defense,all,513,0.825,7
-UW-River Falls Falcons,defense,half court,450,0.811,7
-UW-River Falls Falcons,defense,transition,63,0.921,7
+UW-River Falls Falcons,offense,all,785,0.908,11
+UW-River Falls Falcons,offense,half court,681,0.872,11
+UW-River Falls Falcons,offense,transition,104,1.144,11
+UW-River Falls Falcons,defense,all,600,0.8,8
+UW-River Falls Falcons,defense,half court,519,0.778,8
+UW-River Falls Falcons,defense,transition,81,0.938,8
 UW-Whitewater,offense,all,625,0.874,9
 UW-Whitewater,offense,half court,548,0.834,9
 UW-Whitewater,offense,transition,77,1.156,9

@@ -1,7 +1,7 @@
 {
  "kind": "coverage_feedback",
- "run": "20270101_175452",
- "built": "2027-01-01T17:54:52+00:00",
+ "run": "20270101_205300",
+ "built": "2027-01-01T20:53:00+00:00",
  "accuracy_pct": 27,
  "baseline_pct": 27,
  "usual": "Switch",
@@ -1985,6 +1985,33 @@
    }
   },
   {
+   "clip_key": "2026-12-30|30|42 Joshua Adamsel Jr. > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Foul",
+   "clip": "clip_643cee86c436.mp4",
+   "poster": "clip_643cee86c436_poster.jpg",
+   "game": "2026-12-30|IllinoisTech@UWRiverFalls",
+   "clip_number": 30,
+   "clock": "H1 13:55",
+   "offense": "Illinois Tech Scarlet Hawks",
+   "defense": "UW-River Falls Falcons",
+   "synergy": "42 Joshua Adamsel Jr. > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Foul",
+   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ebd55f0868330fda44c6%2ffullgamevideo%2fclips",
+   "synergy_pos": 30,
+   "group": "low",
+   "rank": 10,
+   "pred": "High Hedge",
+   "conf": 0.2,
+   "second": "Over",
+   "second_conf": 0.193,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.839
+   },
+   "big": {
+    "pred": "Flat Hedge",
+    "conf": 0.318
+   }
+  },
+  {
    "clip_key": "2026-11-11|40|15 Vinnie Adjahoungbeta > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts",
    "clip": "clip_1b8723bee57e.mp4",
    "poster": "clip_1b8723bee57e_poster.jpg",
@@ -1997,7 +2024,7 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6abeb580305bf1f84d1fca8a/boxscore",
    "synergy_pos": 40,
    "group": "low",
-   "rank": 10,
+   "rank": 11,
    "pred": "High Hedge",
    "conf": 0.201,
    "second": "Flat Hedge",
@@ -2024,7 +2051,7 @@
    "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abd40d356451d1dfdf7a43f%2ffullgamevideo%2fclips",
    "synergy_pos": 24,
    "group": "low",
-   "rank": 11,
+   "rank": 12,
    "pred": "High Hedge",
    "conf": 0.201,
    "second": "Over",
@@ -2051,7 +2078,7 @@
    "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8bd5d0414c244b2d5973e%2ffullgamevideo%2fclips",
    "synergy_pos": 150,
    "group": "low",
-   "rank": 12,
+   "rank": 13,
    "pred": "Drop",
    "conf": 0.202,
    "second": "Switch",
@@ -2063,33 +2090,6 @@
    "big": {
     "pred": "Drop",
     "conf": 0.384
-   }
-  },
-  {
-   "clip_key": "2026-11-13|140|1 Kaden MacKenzie > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Foul",
-   "clip": "clip_ec88c0cab92e.mp4",
-   "poster": "clip_ec88c0cab92e_poster.jpg",
-   "game": "2026-11-13|CarletonCollege@UWPlatteville",
-   "clip_number": 140,
-   "clock": "H2 17:33",
-   "offense": "Wisconsin-(Platteville) Pioneers",
-   "defense": "",
-   "synergy": "1 Kaden MacKenzie > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Foul",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2b19e604532b55781421/boxscore",
-   "synergy_pos": 140,
-   "group": "low",
-   "rank": 13,
-   "pred": "High Hedge",
-   "conf": 0.204,
-   "second": "Drop",
-   "second_conf": 0.198,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.806
-   },
-   "big": {
-    "pred": "Drop",
-    "conf": 0.331
    }
   },
   {
