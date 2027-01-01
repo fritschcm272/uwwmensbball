@@ -1,8 +1,7 @@
 opponent,personnel_grouping,minutes_pct,primary_actions_used,note,is_sample
-Coe Kohawks,3G-2W,82.0,"Motion (62x), Ram (10x), Zaga (8x)","102 Poss, 0.84 PPP (their overall 0.89)",False
-Coe Kohawks,4G-1W,5.0,"Motion (3x), Stack Motion (1x)","4 Poss, 1.75 PPP (their overall 0.89)",False
-Coe Kohawks,Small / shooting five (no true big),5.0,--,Only 2 Poss -- too few to read,False
-Coe Kohawks,2G-3W,4.0,Motion (5x),"5 Poss, 0.60 PPP (their overall 0.89)",False
-Coe Kohawks,Two-big lineup,2.0,"Motion (5x), Ram (1x)","6 Poss, 1.00 PPP (their overall 0.89)",False
-Coe Kohawks,Base five (one big),2.0,--,Only 3 Poss -- too few to read,False
-Coe Kohawks,5G,0.0,--,No tagged clips matched this grouping yet,False
+UW-River Falls Falcons,3G-1W-1B,38.0,"Motion (46x), BLOB (28x), DHO (24x)","259 Poss, 0.88 PPP (their overall 0.91)",False
+UW-River Falls Falcons,2G-2W-1B,27.0,"Motion (25x), BLOB (23x), SLOB (9x)","128 Poss, 1.02 PPP (their overall 0.91)",False
+UW-River Falls Falcons,3G-2W,23.0,"Motion (11x), BLOB (7x), BLOB Box Motion (6x)","82 Poss, 0.93 PPP (their overall 0.91)",False
+UW-River Falls Falcons,2G-3W,11.0,"Motion (10x), BLOB (8x), Snap (5x)","59 Poss, 1.08 PPP (their overall 0.91)",False
+UW-River Falls Falcons,3G-2B,1.0,--,Only 2 Poss -- too few to read,False
+UW-River Falls Falcons,2G-1W-2B,0.0,--,Only 3 Poss -- too few to read,False

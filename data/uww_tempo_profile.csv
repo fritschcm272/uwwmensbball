@@ -1,5 +1,5 @@
 opponent,metric,value,note,is_sample
-Coe Kohawks,Possessions per game,71.7,Estimated over 9 game(s): FGA - OREB + TO + 0.475*FTA,False
-Coe Kohawks,Points per possession,1.0,Their scoring over 9 game(s) of film,False
-UW-Whitewater,Possessions per game,67.2,Our own pace over 9 game(s),False
-Coe Kohawks,Early-offense share,41.0,% of 254 tagged possessions shooting inside 10 seconds,False
+UW-River Falls Falcons,Possessions per game,67.9,Estimated over 11 game(s): FGA - OREB + TO + 0.475*FTA,False
+UW-River Falls Falcons,Points per possession,1.08,Their scoring over 11 game(s) of film,False
+UW-Whitewater,Possessions per game,66.8,Our own pace over 11 game(s),False
+UW-River Falls Falcons,Early-offense share,34.0,% of 866 tagged possessions shooting inside 10 seconds,False

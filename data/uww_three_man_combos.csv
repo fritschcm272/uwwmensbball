@@ -1,586 +1,503 @@
 lineup,MIN,PTS,+/-,GP,clean_min,clean_pm,clean_gp,garbage_min,per40,shrunk_per40,off_per40,on_off,side,scouted_opponent,gp_exact
-"Brock Marino, Collin Madson, Darius Chestnut",37.73,53.0,-10.0,5.0,37.73,-10.0,5.0,0.0,-10.60164325470448,-5.146018268364854,5.925925925925926,-16.527569180630408,UWW,Coe Kohawks,True
-"Brock Marino, Collin Madson, Isaiah Robinson",26.55,47.0,1.0,5.0,26.55,1.0,5.0,0.0,1.5065913370998116,0.6010518407212622,4.415537919923623,-2.9089465828238117,UWW,Coe Kohawks,True
-"Brock Marino, Collin Madson, JR Lukenbill",5.37,13.0,6.0,2.0,5.37,6.0,2.0,0.0,44.6927374301676,5.289839100727352,3.591873386463127,41.10086404370447,UWW,Coe Kohawks,True
-"Brock Marino, Collin Madson, Kelton McEwen",63.0,96.0,0.0,6.0,63.0,0.0,6.0,0.0,0.0,0.0,5.0882067418739325,-5.0882067418739325,UWW,Coe Kohawks,True
-"Brock Marino, Collin Madson, Luke Paddock",12.65,22.0,8.0,1.0,12.65,8.0,1.0,0.0,25.296442687747035,6.077872744539411,3.4376074252320383,21.858835262514997,UWW,Coe Kohawks,True
-"Brock Marino, Collin Madson, Trent Grunewald",32.14,48.0,14.0,5.0,32.14,14.0,5.0,0.0,17.423771001866832,7.762683670640421,2.912709730270943,14.511061271595889,UWW,Coe Kohawks,True
-"Brock Marino, Collin Madson, Tyshawn Teague-Johnson",48.62,78.0,-8.0,6.0,48.62,-8.0,6.0,0.0,-6.581653640477169,-3.610923042202663,5.8765290153620136,-12.458182655839183,UWW,Coe Kohawks,True
-"Brock Marino, Collin Madson, Zavier Castillo",12.65,24.0,10.0,3.0,12.65,10.0,3.0,0.0,31.620553359683793,7.597340930674265,3.2084335968832356,28.412119762800558,UWW,Coe Kohawks,True
-"Brock Marino, Darius Chestnut, Isaiah Robinson",9.48,17.0,-4.0,3.0,9.48,-4.0,3.0,0.0,-16.877637130801688,-3.2336297493936943,4.769339957416607,-21.646977088218293,UWW,Coe Kohawks,True
-"Brock Marino, Darius Chestnut, JR Lukenbill",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,4.776981614175416,-124.53746065609158,UWW,Coe Kohawks,True
-"Brock Marino, Darius Chestnut, Kelton McEwen",38.13,60.0,0.0,5.0,38.13,0.0,5.0,0.0,0.0,0.0,4.697156983930778,-4.697156983930778,UWW,Coe Kohawks,True
-"Brock Marino, Darius Chestnut, Luke Paddock",3.6,4.0,-3.0,1.0,3.6,-3.0,1.0,0.0,-33.33333333333333,-2.7522935779816518,4.5793426967860835,-37.912676030119414,UWW,Coe Kohawks,True
-"Brock Marino, Darius Chestnut, Trent Grunewald",27.7,50.0,11.0,3.0,27.7,11.0,3.0,0.0,15.88447653429603,6.499261447562777,3.233242523126665,12.651234011169366,UWW,Coe Kohawks,True
-"Brock Marino, Darius Chestnut, Tyshawn Teague-Johnson",21.84,31.0,-13.0,4.0,21.84,-13.0,4.0,0.0,-23.80952380952381,-8.408796895213454,6.00194180470152,-29.81146561422533,UWW,Coe Kohawks,True
-"Brock Marino, Darius Chestnut, Zavier Castillo",13.48,28.0,3.0,3.0,13.48,3.0,3.0,0.0,8.90207715133531,2.243829468960359,4.020100502512563,4.881976648822747,UWW,Coe Kohawks,True
-"Brock Marino, Isaiah Robinson, JR Lukenbill",2.64,6.0,4.0,1.0,2.64,4.0,1.0,0.0,60.60606060606061,3.7523452157598496,3.7873513603831905,56.81870924567742,UWW,Coe Kohawks,True
-"Brock Marino, Isaiah Robinson, Kelton McEwen",20.91,37.0,5.0,5.0,20.91,5.0,5.0,0.0,9.564801530368245,3.2835330815957975,3.8730121471744616,5.6917893831937825,UWW,Coe Kohawks,True
-"Brock Marino, Isaiah Robinson, Luke Paddock",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,4.318578191180134,-84.31857819118014,UWW,Coe Kohawks,True
-"Brock Marino, Isaiah Robinson, Trent Grunewald",15.969999999999999,30.0,4.0,5.0,15.969999999999999,4.0,5.0,0.0,10.018785222291797,2.858674289798106,3.933364183248496,6.0854210390433,UWW,Coe Kohawks,True
-"Brock Marino, Isaiah Robinson, Tyshawn Teague-Johnson",14.51,24.0,-7.0,5.0,14.51,-7.0,5.0,0.0,-19.297036526533425,-5.136672170243992,5.184033177812337,-24.481069704345764,UWW,Coe Kohawks,True
-"Brock Marino, Isaiah Robinson, Zavier Castillo",8.8,19.0,1.0,4.0,8.8,1.0,4.0,0.0,4.545454545454545,0.819672131147541,4.193466126427337,0.351988419027208,UWW,Coe Kohawks,True
-"Brock Marino, JR Lukenbill, Kelton McEwen",7.04,13.0,1.0,2.0,7.04,1.0,2.0,0.0,5.6818181818181825,0.8503401360544217,4.172657813865629,1.5091603679525534,UWW,Coe Kohawks,True
-"Brock Marino, JR Lukenbill, Trent Grunewald",0.7,2.0,0.0,1.0,0.7,0.0,1.0,0.0,0.0,0.0,4.210176439631056,-4.210176439631056,UWW,Coe Kohawks,True
-"Brock Marino, JR Lukenbill, Tyshawn Teague-Johnson",2.03,5.0,2.0,1.0,2.03,2.0,1.0,0.0,39.40886699507389,1.903402331667856,4.0033361134278564,35.40553088164604,UWW,Coe Kohawks,True
-"Brock Marino, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,4.776981614175416,-124.53746065609158,UWW,Coe Kohawks,True
-"Brock Marino, Kelton McEwen, Luke Paddock",8.68,15.0,7.0,1.0,8.68,7.0,1.0,0.0,32.25806451612903,5.7518488085456045,3.512250389463249,28.745814126665785,UWW,Coe Kohawks,True
-"Brock Marino, Kelton McEwen, Trent Grunewald",35.05,59.0,28.0,6.0,35.05,28.0,6.0,0.0,31.954350927246793,14.923384410393073,1.2244398187829069,30.729911108463885,UWW,Coe Kohawks,True
-"Brock Marino, Kelton McEwen, Tyshawn Teague-Johnson",42.589999999999996,68.0,-9.0,6.0,42.589999999999996,-9.0,6.0,0.0,-8.452688424512797,-4.358881220486742,5.890831609951745,-14.343520034464541,UWW,Coe Kohawks,True
-"Brock Marino, Kelton McEwen, Zavier Castillo",18.96,36.0,13.0,5.0,18.96,13.0,5.0,0.0,27.42616033755274,8.819538670284938,2.9174081745777047,24.508752162975036,UWW,Coe Kohawks,True
-"Brock Marino, Luke Paddock, Trent Grunewald",7.83,13.0,9.0,2.0,7.83,9.0,2.0,0.0,45.97701149425287,7.526656909889191,3.277762079683526,42.699249414569344,UWW,Coe Kohawks,True
-"Brock Marino, Luke Paddock, Tyshawn Teague-Johnson",21.23,42.0,21.0,1.0,21.23,21.0,1.0,0.0,39.5666509656147,13.718765311121999,1.9970631424375918,37.56958782317711,UWW,Coe Kohawks,True
-"Brock Marino, Luke Paddock, Zavier Castillo",18.14,36.0,25.0,2.0,18.14,25.0,2.0,0.0,55.12679162072767,17.19986240110079,1.5134317063942486,53.61335991433342,UWW,Coe Kohawks,True
-"Brock Marino, Mikey Wildes, Trent Grunewald",0.22,2.0,0.0,1.0,0.22,0.0,1.0,0.0,0.0,0.0,4.204586318497413,-4.204586318497413,UWW,Coe Kohawks,True
-"Brock Marino, Mikey Wildes, Tyshawn Teague-Johnson",0.22,2.0,0.0,1.0,0.22,0.0,1.0,0.0,0.0,0.0,4.204586318497413,-4.204586318497413,UWW,Coe Kohawks,True
-"Brock Marino, Mikey Wildes, Zavier Castillo",0.22,2.0,0.0,1.0,0.22,0.0,1.0,0.0,0.0,0.0,4.204586318497413,-4.204586318497413,UWW,Coe Kohawks,True
-"Brock Marino, Trent Grunewald, Tyshawn Teague-Johnson",8.9,18.0,11.0,3.0,8.9,11.0,3.0,0.0,49.43820224719101,8.997955010224949,3.060964203724173,46.37723804346683,UWW,Coe Kohawks,True
-"Brock Marino, Trent Grunewald, Zavier Castillo",22.12,51.0,22.0,5.0,22.12,22.0,5.0,0.0,39.78300180831826,14.166130070830649,1.8845145902653044,37.898487218052956,UWW,Coe Kohawks,True
-"Brock Marino, Tyshawn Teague-Johnson, Zavier Castillo",19.939999999999998,41.0,21.0,4.0,19.939999999999998,21.0,4.0,0.0,42.12637913741224,14.014014014014013,1.989525732174727,40.13685340523752,UWW,Coe Kohawks,True
-"Chris Johnson, Luke Paddock, Mikey Wildes",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,4.21426194965066,-4.21426194965066,UWW,Coe Kohawks,True
-"Chris Johnson, Luke Paddock, Zavier Castillo",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,4.21426194965066,-4.21426194965066,UWW,Coe Kohawks,True
-"Chris Johnson, Luke Paddock, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,4.21426194965066,-4.21426194965066,UWW,Coe Kohawks,True
-"Chris Johnson, Mikey Wildes, Trent Grunewald",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,4.540420819490587,-230.9555151591132,UWW,Coe Kohawks,True
-"Chris Johnson, Mikey Wildes, Tyshawn Teague-Johnson",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,4.540420819490587,-230.9555151591132,UWW,Coe Kohawks,True
-"Chris Johnson, Mikey Wildes, Zavier Castillo",1.58,3.0,-3.0,2.0,1.58,-3.0,2.0,0.0,-75.94936708860759,-2.8860028860028866,4.553658197973066,-80.50302528658065,UWW,Coe Kohawks,True
-"Chris Johnson, Mikey Wildes, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,4.21426194965066,-4.21426194965066,UWW,Coe Kohawks,True
-"Chris Johnson, Trent Grunewald, Tyshawn Teague-Johnson",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,4.540420819490587,-230.9555151591132,UWW,Coe Kohawks,True
-"Chris Johnson, Trent Grunewald, Zavier Castillo",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,4.540420819490587,-230.9555151591132,UWW,Coe Kohawks,True
-"Chris Johnson, Tyshawn Teague-Johnson, Zavier Castillo",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,4.540420819490587,-230.9555151591132,UWW,Coe Kohawks,True
-"Chris Johnson, Zavier Castillo, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,4.21426194965066,-4.21426194965066,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Isaiah Robinson",30.59,55.0,-5.0,7.0,30.59,-5.0,7.0,0.0,-6.538084341288003,-2.833262501770789,5.194177689194902,-11.732262030482904,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, JR Lukenbill",28.7,55.0,1.0,4.0,28.7,1.0,4.0,0.0,1.3937282229965156,0.5822416302765647,4.444044080112902,-3.050315857116386,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Kelton McEwen",73.38,112.0,2.0,8.0,73.38,2.0,8.0,0.0,1.0902153175252114,0.7055918151349444,4.99393098664817,-3.903715669122959,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Luke Paddock",4.98,7.0,0.0,2.0,4.98,0.0,2.0,0.0,0.0,0.0,4.260686755430974,-4.260686755430974,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Rashad Rogers",48.16,79.0,11.0,7.0,48.16,11.0,7.0,0.0,9.136212624584719,4.99092558983666,3.4442070351117766,5.6920055894729416,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Taveon Vann",9.49,17.0,1.0,2.0,9.49,1.0,2.0,0.0,4.214963119072708,0.8082440897150939,4.201680672268908,0.013282446803800418,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Trent Grunewald",34.0,58.0,15.0,6.0,34.0,15.0,6.0,0.0,17.647058823529413,8.108108108108109,2.807188844475635,14.839869979053777,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Tyshawn Teague-Johnson",54.33,80.0,-17.0,8.0,54.33,-17.0,8.0,0.0,-12.51610528253267,-7.208735290999682,7.156798959011059,-19.67290424154373,UWW,Coe Kohawks,True
-"Collin Madson, Darius Chestnut, Zavier Castillo",1.53,0.0,-7.0,1.0,1.53,-7.0,1.0,0.0,-183.0065359477124,-6.742114134360703,4.997223764575235,-188.00375971228763,UWW,Coe Kohawks,True
-"Collin Madson, Isaiah Robinson, JR Lukenbill",36.94,60.0,8.0,4.0,36.94,8.0,4.0,0.0,8.662696264212236,4.159085001299714,3.6946950337140922,4.968001230498144,UWW,Coe Kohawks,True
-"Collin Madson, Isaiah Robinson, Kelton McEwen",146.66,254.0,21.0,8.0,146.66,21.0,8.0,0.0,5.727533069684986,4.500160720025716,3.1617612870228298,2.565771782662156,UWW,Coe Kohawks,True
-"Collin Madson, Isaiah Robinson, Rashad Rogers",126.85,231.0,16.0,8.0,126.85,16.0,8.0,0.0,5.0453291288923925,3.8357806412945763,3.746594005449591,1.2987351234428015,UWW,Coe Kohawks,True
-"Collin Madson, Isaiah Robinson, Taveon Vann",5.13,3.0,-4.0,2.0,5.13,-4.0,2.0,0.0,-31.18908382066277,-3.5453135386660755,4.711160964666292,-35.900244785329065,UWW,Coe Kohawks,True
-"Collin Madson, Isaiah Robinson, Trent Grunewald",32.910000000000004,55.0,10.0,6.0,32.910000000000004,10.0,6.0,0.0,12.154360376785169,5.48621588259498,3.4061188492184176,8.748241527566751,UWW,Coe Kohawks,True
-"Collin Madson, Isaiah Robinson, Tyshawn Teague-Johnson",156.03,278.0,19.0,8.0,156.03,19.0,8.0,0.0,4.870858168300968,3.876957608529307,3.6947010209042292,1.1761571473967387,UWW,Coe Kohawks,True
-"Collin Madson, Isaiah Robinson, Zavier Castillo",7.63,16.0,-1.0,3.0,7.63,-1.0,3.0,0.0,-5.242463958060288,-0.839806844425782,4.405535159559446,-9.647999117619733,UWW,Coe Kohawks,True
-"Collin Madson, JR Lukenbill, Kelton McEwen",60.05,103.0,7.0,5.0,60.05,7.0,5.0,0.0,4.6627810158201495,2.798600699650175,4.1103155661628215,0.552465449657328,UWW,Coe Kohawks,True
-"Collin Madson, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.8851116969612876,83.07141004216916,UWW,Coe Kohawks,True
-"Collin Madson, JR Lukenbill, Rashad Rogers",19.82,33.0,-6.0,3.0,19.82,-6.0,3.0,0.0,-12.108980827447022,-4.012036108324975,5.1475534497382345,-17.256534277185256,UWW,Coe Kohawks,True
-"Collin Madson, JR Lukenbill, Taveon Vann",8.76,18.0,5.0,2.0,8.76,5.0,2.0,0.0,22.831050228310502,4.1017227235438884,3.7396945916083517,19.09135563670215,UWW,Coe Kohawks,True
-"Collin Madson, JR Lukenbill, Trent Grunewald",7.57,11.0,-7.0,3.0,7.57,-7.0,3.0,0.0,-36.98811096433289,-5.886062644523859,5.08244861079738,-42.07055957513027,UWW,Coe Kohawks,True
-"Collin Madson, JR Lukenbill, Tyshawn Teague-Johnson",30.37,49.0,-1.0,5.0,30.37,-1.0,5.0,0.0,-1.317089232795522,-0.5684240443370754,4.707870593915983,-6.0249598267115045,UWW,Coe Kohawks,True
-"Collin Madson, JR Lukenbill, Zavier Castillo",8.879999999999999,21.0,2.0,2.0,8.879999999999999,2.0,2.0,0.0,9.00900900900901,1.6366612111292964,4.081054272353692,4.927954736655318,UWW,Coe Kohawks,True
-"Collin Madson, Kelton McEwen, Luke Paddock",3.37,4.0,-2.0,1.0,3.37,-2.0,1.0,0.0,-23.73887240356083,-1.8445930366612866,4.464784016073223,-28.20365641963405,UWW,Coe Kohawks,True
-"Collin Madson, Kelton McEwen, Rashad Rogers",152.68,270.0,18.0,9.0,152.68,18.0,9.0,0.0,4.7157453497511135,3.7367656217562795,3.8268356852427647,0.8889096645083487,UWW,Coe Kohawks,True
-"Collin Madson, Kelton McEwen, Taveon Vann",8.98,16.0,3.0,2.0,8.98,3.0,2.0,0.0,13.3630289532294,2.449979583503471,3.9688164422395467,9.394212510989853,UWW,Coe Kohawks,True
-"Collin Madson, Kelton McEwen, Trent Grunewald",62.4,108.0,17.0,7.0,62.4,17.0,7.0,0.0,10.897435897435898,6.640625,2.8062673303711616,8.091168567064736,UWW,Coe Kohawks,True
-"Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson",186.45,309.0,-6.0,9.0,186.45,-6.0,9.0,0.0,-1.2872083668543846,-1.0598366085228528,10.041077133728889,-11.328285500583274,UWW,Coe Kohawks,True
-"Collin Madson, Kelton McEwen, Zavier Castillo",21.86,51.0,15.0,4.0,21.86,15.0,4.0,0.0,27.447392497712716,9.699321047526674,2.706917350751758,24.740475146960957,UWW,Coe Kohawks,True
-"Collin Madson, Luke Paddock, Rashad Rogers",0.9,0.0,-2.0,1.0,0.9,-2.0,1.0,0.0,-88.88888888888889,-1.9559902200488999,4.4342211013496655,-93.32310999023855,UWW,Coe Kohawks,True
-"Collin Madson, Luke Paddock, Tyshawn Teague-Johnson",14.93,25.0,9.0,2.0,14.93,9.0,2.0,0.0,24.112525117213664,6.553795740032769,3.344867358708189,20.767657758505475,UWW,Coe Kohawks,True
-"Collin Madson, Luke Paddock, Zavier Castillo",6.58,14.0,11.0,1.0,6.58,11.0,1.0,0.0,66.86930091185411,9.446114212108201,3.0409686048148665,63.82833230703925,UWW,Coe Kohawks,True
-"Collin Madson, Rashad Rogers, Trent Grunewald",32.63,62.0,14.0,6.0,32.63,14.0,6.0,0.0,17.16212074777812,7.710312543026299,2.917046490428441,14.245074257349678,UWW,Coe Kohawks,True
-"Collin Madson, Rashad Rogers, Tyshawn Teague-Johnson",145.96,251.0,9.0,9.0,145.96,9.0,9.0,0.0,2.466429158673609,1.9359001935900193,5.376094915882652,-2.9096657572090425,UWW,Coe Kohawks,True
-"Collin Madson, Rashad Rogers, Zavier Castillo",17.12,43.0,14.0,4.0,17.12,14.0,4.0,0.0,32.71028037383177,9.80392156862745,2.7857578131801164,29.924522560651656,UWW,Coe Kohawks,True
-"Collin Madson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,4.795227076305445,-70.58470076051597,UWW,Coe Kohawks,True
-"Collin Madson, Trent Grunewald, Tyshawn Teague-Johnson",24.03,40.0,2.0,2.0,24.03,2.0,2.0,0.0,3.329171868497711,1.2494143370295174,4.264139769025762,-0.9349679005280511,UWW,Coe Kohawks,True
-"Collin Madson, Trent Grunewald, Zavier Castillo",7.84,20.0,10.0,3.0,7.84,10.0,3.0,0.0,51.0204081632653,8.361204013377925,3.164825228178247,47.85558293508706,UWW,Coe Kohawks,True
-"Collin Madson, Tyshawn Teague-Johnson, Zavier Castillo",19.02,45.0,18.0,5.0,19.02,18.0,5.0,0.0,37.85488958990536,12.19925449000339,2.3343351521694724,35.52055443773589,UWW,Coe Kohawks,True
-"Darius Chestnut, Isaiah Robinson, JR Lukenbill",11.77,23.0,-3.0,4.0,11.77,-3.0,4.0,0.0,-10.195412064570943,-2.3179447556499904,4.686249857126528,-14.881661921697471,UWW,Coe Kohawks,True
-"Darius Chestnut, Isaiah Robinson, Kelton McEwen",1.32,2.0,0.0,1.0,1.32,0.0,1.0,0.0,0.0,0.0,4.217419050525789,-4.217419050525789,UWW,Coe Kohawks,True
-"Darius Chestnut, Isaiah Robinson, Rashad Rogers",26.92,45.0,-4.0,6.0,26.92,-4.0,6.0,0.0,-5.943536404160476,-2.390914524805738,5.01777127325946,-10.961307677419935,UWW,Coe Kohawks,True
-"Darius Chestnut, Isaiah Robinson, Taveon Vann",2.8200000000000003,2.0,-3.0,2.0,2.8200000000000003,-3.0,2.0,0.0,-42.5531914893617,-2.802428771602055,4.569390655038868,-47.12258214440057,UWW,Coe Kohawks,True
-"Darius Chestnut, Isaiah Robinson, Trent Grunewald",15.48,26.0,2.0,4.0,15.48,2.0,4.0,0.0,5.1679586563307485,1.4419610670511895,4.158844765342961,1.0091138909877877,UWW,Coe Kohawks,True
-"Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson",24.76,44.0,-6.0,6.0,24.76,-6.0,6.0,0.0,-9.693053311793214,-3.7059913526868433,5.223016885776182,-14.916070197569397,UWW,Coe Kohawks,True
-"Darius Chestnut, Isaiah Robinson, Zavier Castillo",14.08,17.0,-16.0,4.0,14.08,-16.0,4.0,0.0,-45.45454545454546,-11.834319526627219,6.21314540486121,-51.66769085940667,UWW,Coe Kohawks,True
-"Darius Chestnut, JR Lukenbill, Kelton McEwen",21.14,36.0,-3.0,4.0,21.14,-3.0,4.0,0.0,-5.676442762535477,-1.9627085377821394,4.815173669221057,-10.491616431756533,UWW,Coe Kohawks,True
-"Darius Chestnut, JR Lukenbill, Luke Paddock",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.8851116969612876,83.07141004216916,UWW,Coe Kohawks,True
-"Darius Chestnut, JR Lukenbill, Rashad Rogers",11.13,20.0,3.0,1.0,11.13,3.0,1.0,0.0,10.78167115902965,2.346958732642284,3.9931545921277807,6.788516566901869,UWW,Coe Kohawks,True
-"Darius Chestnut, JR Lukenbill, Taveon Vann",7.92,17.0,4.0,2.0,7.92,4.0,2.0,0.0,20.202020202020204,3.33889816360601,3.8438710042113,16.358149197808906,UWW,Coe Kohawks,True
-"Darius Chestnut, JR Lukenbill, Trent Grunewald",3.05,5.0,-5.0,1.0,3.05,-5.0,1.0,0.0,-65.57377049180329,-4.645760743321719,4.795360767257723,-70.369131259061,UWW,Coe Kohawks,True
-"Darius Chestnut, JR Lukenbill, Tyshawn Teague-Johnson",10.48,21.0,1.0,3.0,10.48,1.0,3.0,0.0,3.8167938931297707,0.7923930269413628,4.213523131672598,-0.39672923854282693,UWW,Coe Kohawks,True
-"Darius Chestnut, JR Lukenbill, Zavier Castillo",1.67,0.0,-5.0,1.0,1.67,-5.0,1.0,0.0,-119.76047904191617,-4.799616030717543,4.776981614175416,-124.53746065609158,UWW,Coe Kohawks,True
-"Darius Chestnut, Kelton McEwen, Mikey Wildes",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,4.09144942360324,,UWW,Coe Kohawks,True
-"Darius Chestnut, Kelton McEwen, Rashad Rogers",34.41,48.0,5.0,5.0,34.41,5.0,5.0,0.0,5.8122638767800066,2.68781077812122,4.03275082488085,1.7795130518991567,UWW,Coe Kohawks,True
-"Darius Chestnut, Kelton McEwen, Taveon Vann",6.67,15.0,4.0,2.0,6.67,4.0,2.0,0.0,23.9880059970015,3.4283265481037066,3.8303385343322254,20.157667462669277,UWW,Coe Kohawks,True
-"Darius Chestnut, Kelton McEwen, Trent Grunewald",32.66,61.0,12.0,6.0,32.66,12.0,6.0,0.0,14.69687691365585,6.606110652353427,3.160421794754915,11.536455118900934,UWW,Coe Kohawks,True
-"Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson",35.43,43.0,-11.0,6.0,35.43,-11.0,6.0,0.0,-12.418854078464578,-5.833222855627734,6.006742261722341,-18.42559634018692,UWW,Coe Kohawks,True
-"Darius Chestnut, Kelton McEwen, Zavier Castillo",11.5,20.0,1.0,4.0,11.5,1.0,4.0,0.0,3.4782608695652173,0.7766990291262135,4.225794477914513,-0.7475336083492956,UWW,Coe Kohawks,True
-"Darius Chestnut, Kelton McEwen, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,4.09144942360324,,UWW,Coe Kohawks,True
-"Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson",4.98,7.0,0.0,2.0,4.98,0.0,2.0,0.0,0.0,0.0,4.260686755430974,-4.260686755430974,UWW,Coe Kohawks,True
-"Darius Chestnut, Mikey Wildes, Trent Grunewald",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,4.09144942360324,,UWW,Coe Kohawks,True
-"Darius Chestnut, Mikey Wildes, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,4.09144942360324,,UWW,Coe Kohawks,True
-"Darius Chestnut, Rashad Rogers, Trent Grunewald",17.39,31.0,7.0,6.0,17.39,7.0,6.0,0.0,16.10120759056929,4.878898762850671,3.601091944008828,12.500115646560463,UWW,Coe Kohawks,True
-"Darius Chestnut, Rashad Rogers, Tyshawn Teague-Johnson",33.88,47.0,-1.0,6.0,33.88,-1.0,6.0,0.0,-1.1806375442739079,-0.5414185165132648,4.758273600732042,-5.9389111450059495,UWW,Coe Kohawks,True
-"Darius Chestnut, Rashad Rogers, Zavier Castillo",12.1,9.0,-18.0,5.0,12.1,-18.0,5.0,0.0,-59.50413223140497,-13.81957773512476,6.406772874181278,-65.91090510558624,UWW,Coe Kohawks,True
-"Darius Chestnut, Taveon Vann, Tyshawn Teague-Johnson",1.57,0.0,-3.0,1.0,1.57,-3.0,1.0,0.0,-76.43312101910828,-2.886697137358672,4.553531763660595,-80.98665278276889,UWW,Coe Kohawks,True
-"Darius Chestnut, Trent Grunewald, Zavier Castillo",14.14,28.0,-2.0,4.0,14.14,-2.0,4.0,0.0,-5.657708628005658,-1.4776505356483192,4.60312437066659,-10.260832998672248,UWW,Coe Kohawks,True
-"Darius Chestnut, Trent Grunewald, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,4.09144942360324,,UWW,Coe Kohawks,True
-"Darius Chestnut, Tyshawn Teague-Johnson, Zavier Castillo",8.24,9.0,-1.0,3.0,8.24,-1.0,3.0,0.0,-4.854368932038835,-0.8291873963515755,4.413137571076976,-9.267506503115811,UWW,Coe Kohawks,True
-"Isaiah Robinson, JR Lukenbill, Kelton McEwen",29.62,44.0,10.0,4.0,29.62,10.0,4.0,0.0,13.50438892640108,5.745475438092502,3.372376622203487,10.132012304197595,UWW,Coe Kohawks,True
-"Isaiah Robinson, JR Lukenbill, Rashad Rogers",8.49,13.0,-5.0,3.0,8.49,-5.0,3.0,0.0,-23.55712603062426,-4.124561765312436,4.869210734911109,-28.426336765535368,UWW,Coe Kohawks,True
-"Isaiah Robinson, JR Lukenbill, Taveon Vann",2.09,3.0,1.0,2.0,2.09,1.0,2.0,0.0,19.138755980861248,0.950344499881207,4.11522633744856,15.023529643412688,UWW,Coe Kohawks,True
-"Isaiah Robinson, JR Lukenbill, Trent Grunewald",4.84,4.0,-4.0,2.0,4.84,-4.0,2.0,0.0,-33.057851239669425,-3.5682426404995535,4.707332791616464,-37.76518403128589,UWW,Coe Kohawks,True
-"Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson",22.15,39.0,9.0,4.0,22.15,9.0,4.0,0.0,16.252821670428894,5.792437650844731,3.4159844513811173,12.836837219047776,UWW,Coe Kohawks,True
-"Isaiah Robinson, JR Lukenbill, Zavier Castillo",1.67,3.0,1.0,1.0,1.67,1.0,1.0,0.0,23.952095808383234,0.9599232061435086,4.110426040104427,19.841669768278805,UWW,Coe Kohawks,True
-"Isaiah Robinson, Kelton McEwen, Rashad Rogers",98.47,175.0,0.0,8.0,98.47,0.0,8.0,0.0,0.0,0.0,5.773759781204893,-5.773759781204893,UWW,Coe Kohawks,True
-"Isaiah Robinson, Kelton McEwen, Taveon Vann",2.31,1.0,-1.0,1.0,2.31,-1.0,1.0,0.0,-17.316017316017316,-0.9454029780193807,4.340326080908129,-21.656343396925443,UWW,Coe Kohawks,True
-"Isaiah Robinson, Kelton McEwen, Trent Grunewald",18.22,32.0,5.0,5.0,18.22,5.0,5.0,0.0,10.976948408342482,3.435245620061835,3.8426828913277635,7.134265517014718,UWW,Coe Kohawks,True
-"Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson",126.76,220.0,8.0,8.0,126.76,8.0,8.0,0.0,2.5244556642473963,1.918925401775006,5.107034940630718,-2.5825792763833215,UWW,Coe Kohawks,True
-"Isaiah Robinson, Kelton McEwen, Zavier Castillo",3.9,6.0,-3.0,3.0,3.9,-3.0,3.0,0.0,-30.76923076923077,-2.733485193621868,4.583181957912975,-35.352412727143744,UWW,Coe Kohawks,True
-"Isaiah Robinson, Luke Paddock, Rashad Rogers",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.8851116969612876,83.07141004216916,UWW,Coe Kohawks,True
-"Isaiah Robinson, Luke Paddock, Trent Grunewald",1.88,3.0,2.0,1.0,1.88,2.0,1.0,0.0,42.5531914893617,1.9102196752626552,4.0016673614005835,38.551524127961116,UWW,Coe Kohawks,True
-"Isaiah Robinson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.8851116969612876,83.07141004216916,UWW,Coe Kohawks,True
-"Isaiah Robinson, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,4.318578191180134,-84.31857819118014,UWW,Coe Kohawks,True
-"Isaiah Robinson, Rashad Rogers, Trent Grunewald",17.05,28.0,8.0,4.0,17.05,8.0,4.0,0.0,18.768328445747798,5.6091148115688,3.481490077753278,15.28683836799452,UWW,Coe Kohawks,True
-"Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson",123.58,220.0,10.0,8.0,123.58,10.0,8.0,0.0,3.236769703835572,2.4452867098667324,4.702918328784379,-1.466148624948807,UWW,Coe Kohawks,True
-"Isaiah Robinson, Rashad Rogers, Zavier Castillo",12.379999999999999,14.0,-17.0,5.0,12.379999999999999,-17.0,5.0,0.0,-54.927302100161555,-12.982054219167622,6.297409474738799,-61.224711574900354,UWW,Coe Kohawks,True
-"Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,4.795227076305445,-70.58470076051597,UWW,Coe Kohawks,True
-"Isaiah Robinson, Trent Grunewald, Tyshawn Teague-Johnson",13.5,22.0,5.0,2.0,13.5,5.0,2.0,0.0,14.814814814814813,3.7383177570093458,3.790598167877552,11.024216646937262,UWW,Coe Kohawks,True
-"Isaiah Robinson, Trent Grunewald, Zavier Castillo",11.879999999999999,22.0,-2.0,5.0,11.879999999999999,-2.0,5.0,0.0,-6.734006734006734,-1.5420200462606015,4.57338859511219,-11.307395329118926,UWW,Coe Kohawks,True
-"Isaiah Robinson, Tyshawn Teague-Johnson, Zavier Castillo",7.8,11.0,-7.0,4.0,7.8,-7.0,4.0,0.0,-35.8974358974359,-5.857740585774059,5.08575141977227,-40.98318731720817,UWW,Coe Kohawks,True
-"JR Lukenbill, Kelton McEwen, Rashad Rogers",18.95,30.0,-6.0,3.0,18.95,-6.0,3.0,0.0,-12.66490765171504,-4.071246819338422,5.134488593266818,-17.799396244981857,UWW,Coe Kohawks,True
-"JR Lukenbill, Kelton McEwen, Taveon Vann",7.51,16.0,5.0,2.0,7.51,5.0,2.0,0.0,26.63115845539281,4.209640075773521,3.7264976568234425,22.904660798569367,UWW,Coe Kohawks,True
-"JR Lukenbill, Kelton McEwen, Trent Grunewald",6.55,11.0,-5.0,3.0,6.55,-5.0,3.0,0.0,-30.53435114503817,-4.296455424274973,4.842615012106537,-35.37696615714471,UWW,Coe Kohawks,True
-"JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",25.34,35.0,-6.0,4.0,25.34,-6.0,4.0,0.0,-9.47119179163378,-3.673094582185491,5.232022355004608,-14.703214146638388,UWW,Coe Kohawks,True
-"JR Lukenbill, Kelton McEwen, Zavier Castillo",10.55,21.0,-3.0,3.0,10.55,-3.0,3.0,0.0,-11.374407582938389,-2.3738872403560833,4.6699698160487495,-16.044377398987137,UWW,Coe Kohawks,True
-"JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.8851116969612876,83.07141004216916,UWW,Coe Kohawks,True
-"JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson",6.0,5.0,-11.0,3.0,6.0,-11.0,3.0,0.0,-73.33333333333333,-9.565217391304348,5.509796755966604,-78.84313008929993,UWW,Coe Kohawks,True
-"JR Lukenbill, Rashad Rogers, Zavier Castillo",4.46,13.0,4.0,1.0,4.46,4.0,1.0,0.0,35.87443946188341,3.598740440845704,3.806644834438939,32.06779462744447,UWW,Coe Kohawks,True
-"JR Lukenbill, Tyshawn Teague-Johnson, Zavier Castillo",2.75,5.0,-3.0,1.0,2.75,-3.0,1.0,0.0,-43.63636363636363,-2.807017543859649,4.568499637862834,-48.20486327422647,UWW,Coe Kohawks,True
-"Kelton McEwen, Luke Paddock, Mikey Wildes",0.02,0.0,0.0,1.0,0.02,0.0,1.0,0.0,0.0,0.0,4.202261480191313,-4.202261480191313,UWW,Coe Kohawks,True
-"Kelton McEwen, Luke Paddock, Rashad Rogers",0.9,0.0,-2.0,1.0,0.9,-2.0,1.0,0.0,-88.88888888888889,-1.9559902200488999,4.4342211013496655,-93.32310999023855,UWW,Coe Kohawks,True
-"Kelton McEwen, Luke Paddock, Trent Grunewald",2.5,2.0,2.0,2.0,2.5,2.0,2.0,0.0,32.0,1.8823529411764706,4.008573894162514,27.991426105837487,UWW,Coe Kohawks,True
-"Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson",7.1,13.0,3.0,1.0,7.1,3.0,1.0,0.0,16.901408450704228,2.5477707006369426,3.9477765558469393,12.953631894857288,UWW,Coe Kohawks,True
-"Kelton McEwen, Luke Paddock, Zavier Castillo",6.21,11.0,7.0,1.0,6.21,7.0,1.0,0.0,45.08856682769726,6.0592945249945895,3.487848784878487,41.60071804281877,UWW,Coe Kohawks,True
-"Kelton McEwen, Luke Paddock, Zay Howard",0.02,0.0,0.0,1.0,0.02,0.0,1.0,0.0,0.0,0.0,4.202261480191313,-4.202261480191313,UWW,Coe Kohawks,True
-"Kelton McEwen, Mikey Wildes, Trent Grunewald",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,4.091675651765226,1995.9083243482348,UWW,Coe Kohawks,True
-"Kelton McEwen, Mikey Wildes, Zay Howard",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,4.091675651765226,1995.9083243482348,UWW,Coe Kohawks,True
-"Kelton McEwen, Rashad Rogers, Trent Grunewald",24.3,45.0,-2.0,5.0,24.3,-2.0,5.0,0.0,-3.292181069958848,-1.244167962674961,4.741724209465667,-8.033905279424514,UWW,Coe Kohawks,True
-"Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",126.08,210.0,-4.0,9.0,126.08,-4.0,9.0,0.0,-1.2690355329949239,-0.9633911368015414,7.129217059197962,-8.398252592192886,UWW,Coe Kohawks,True
-"Kelton McEwen, Rashad Rogers, Zavier Castillo",18.21,38.0,6.0,4.0,18.21,6.0,4.0,0.0,13.179571663920921,4.123002920460402,3.726129482999534,9.453442180921387,UWW,Coe Kohawks,True
-"Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson",1.47,0.0,-2.0,1.0,1.47,-2.0,1.0,0.0,-54.42176870748299,-1.9291053773812394,4.441236884472326,-58.863005591955314,UWW,Coe Kohawks,True
-"Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson",17.93,33.0,2.0,2.0,17.93,2.0,2.0,0.0,4.461795872838818,1.380977041256689,4.18848167539267,0.2733141974461475,UWW,Coe Kohawks,True
-"Kelton McEwen, Trent Grunewald, Zavier Castillo",14.61,34.0,17.0,5.0,14.61,17.0,5.0,0.0,46.54346338124572,12.451931880607948,2.4199124222171005,44.12355095902862,UWW,Coe Kohawks,True
-"Kelton McEwen, Trent Grunewald, Zay Howard",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,4.091675651765226,1995.9083243482348,UWW,Coe Kohawks,True
-"Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",19.51,38.0,4.0,5.0,19.51,4.0,5.0,0.0,8.200922603792925,2.688623760712485,3.9740517795570094,4.226870824235916,UWW,Coe Kohawks,True
-"Luke Paddock, Mikey Wildes, Trent Grunewald",1.67,3.0,-1.0,1.0,1.67,-1.0,1.0,0.0,-23.952095808383234,-0.9599232061435086,4.3326112314614225,-28.284707039844655,UWW,Coe Kohawks,True
-"Luke Paddock, Mikey Wildes, Zavier Castillo",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,4.345040804389605,-19.159855619204418,UWW,Coe Kohawks,True
-"Luke Paddock, Mikey Wildes, Zay Howard",2.7199999999999998,5.0,-1.0,1.0,2.7199999999999998,-1.0,1.0,0.0,-14.705882352941178,-0.9363295880149813,4.345282861201638,-19.051165214142816,UWW,Coe Kohawks,True
-"Luke Paddock, Rashad Rogers, Trent Grunewald",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.8851116969612876,83.07141004216916,UWW,Coe Kohawks,True
-"Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",2.28,3.0,1.0,2.0,2.28,1.0,2.0,0.0,17.54385964912281,0.9460737937559129,4.117401585756016,13.426458063366791,UWW,Coe Kohawks,True
-"Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson",6.23,14.0,11.0,2.0,6.23,11.0,2.0,0.0,70.62600321027287,9.517629245078952,3.037974683544304,67.58802852672856,UWW,Coe Kohawks,True
-"Luke Paddock, Trent Grunewald, Zavier Castillo",9.48,16.0,8.0,3.0,9.48,8.0,3.0,0.0,33.755274261603375,6.467259498787389,3.4066713981547196,30.348602863448654,UWW,Coe Kohawks,True
-"Luke Paddock, Trent Grunewald, Zay Howard",1.67,3.0,-1.0,1.0,1.67,-1.0,1.0,0.0,-23.952095808383234,-0.9599232061435086,4.3326112314614225,-28.284707039844655,UWW,Coe Kohawks,True
-"Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo",15.16,34.0,24.0,1.0,15.16,24.0,1.0,0.0,63.324538258575195,17.403915881073242,1.6158351848111494,61.70870307376405,UWW,Coe Kohawks,True
-"Luke Paddock, Zavier Castillo, Zay Howard",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,4.345040804389605,-19.159855619204418,UWW,Coe Kohawks,True
-"Mikey Wildes, Trent Grunewald, Tyshawn Teague-Johnson",0.75,3.0,-3.0,1.0,0.75,-3.0,1.0,0.0,-160.0,-2.94478527607362,4.543187988254196,-164.5431879882542,UWW,Coe Kohawks,True
-"Mikey Wildes, Trent Grunewald, Zavier Castillo",2.4,6.0,-4.0,2.0,2.4,-4.0,2.0,0.0,-66.66666666666667,-3.7735849056603774,4.67536804608577,-71.34203471275244,UWW,Coe Kohawks,True
-"Mikey Wildes, Trent Grunewald, Zay Howard",1.67,4.0,0.0,1.0,1.67,0.0,1.0,0.0,0.0,0.0,4.221518635782925,-4.221518635782925,UWW,Coe Kohawks,True
-"Mikey Wildes, Tyshawn Teague-Johnson, Zavier Castillo",0.75,3.0,-3.0,1.0,0.75,-3.0,1.0,0.0,-160.0,-2.94478527607362,4.543187988254196,-164.5431879882542,UWW,Coe Kohawks,True
-"Mikey Wildes, Zavier Castillo, Zay Howard",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,4.345040804389605,-19.159855619204418,UWW,Coe Kohawks,True
-"Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson",15.41,23.0,-2.0,2.0,15.41,-2.0,2.0,0.0,-5.191434133679429,-1.4437827107020396,4.62000462000462,-9.81143875368405,UWW,Coe Kohawks,True
-"Rashad Rogers, Trent Grunewald, Zavier Castillo",8.48,12.0,-4.0,4.0,8.48,-4.0,4.0,0.0,-18.867924528301884,-3.3003300330033003,4.7558386411889595,-23.623763169490843,UWW,Coe Kohawks,True
-"Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",14.67,27.0,3.0,4.0,14.67,3.0,4.0,0.0,8.1799591002045,2.1949881104810682,4.033884630899556,4.146074469304943,UWW,Coe Kohawks,True
-"Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",5.75,17.0,7.0,2.0,5.75,7.0,2.0,0.0,48.69565217391305,6.120218579234972,3.4833417607730772,45.21231041313997,UWW,Coe Kohawks,True
-"Trent Grunewald, Zavier Castillo, Zay Howard",1.65,3.0,-1.0,1.0,1.65,-1.0,1.0,0.0,-24.242424242424242,-0.9603841536614646,4.332370584314597,-28.574794826738838,UWW,Coe Kohawks,True
-"Adam Awender, Aleks Jajic, Austin Beeson",1.8,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Aleks Jajic, C. Reece Breitenbach",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Aleks Jajic, Jackson Newell",1.5,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Aleks Jajic, Kaleb Wilgenbusch",0.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Aleks Jajic, Kanyon Bryte",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Aleks Jajic, Will Wehr",0.8,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Austin Beeson, C. Reece Breitenbach",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Austin Beeson, Jackson Newell",1.5,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Austin Beeson, Kaleb Wilgenbusch",0.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Austin Beeson, Kanyon Bryte",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Austin Beeson, Will Wehr",0.8,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Benno Cooper, Jay Akin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Benno Cooper, Joey Cook",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Benno Cooper, Levi Rubin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, C. Reece Breitenbach, Kanyon Bryte",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Jackson Newell, Kaleb Wilgenbusch",0.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Jackson Newell, Will Wehr",0.8,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Jay Akin, Joey Cook",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Jay Akin, Levi Rubin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adam Awender, Joey Cook, Levi Rubin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Benno Cooper, Jay Akin",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Benno Cooper, Levi Rubin",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Benno Cooper, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, C. Reece Breitenbach, Dominic Rhoden",1.4,5.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, C. Reece Breitenbach, Jackson Newell",1.4,5.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, C. Reece Breitenbach, Kaleb Wilgenbusch",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, C. Reece Breitenbach, Zach Strauss",1.2,5.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Dominic Rhoden, Jackson Newell",1.6,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Dominic Rhoden, Kaleb Wilgenbusch",0.4,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Dominic Rhoden, Will Wehr",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Dominic Rhoden, Zach Strauss",1.2,5.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Jackson Newell, Kaleb Wilgenbusch",2.5,3.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Jackson Newell, Kanyon Bryte",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Jackson Newell, Will Wehr",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Jackson Newell, Zach Strauss",3.3,8.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Jay Akin, Levi Rubin",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Jay Akin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Kaleb Wilgenbusch, Kanyon Bryte",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Kaleb Wilgenbusch, Will Wehr",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Kaleb Wilgenbusch, Zach Strauss",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Kanyon Bryte, Zach Strauss",2.1,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Adin Kurak, Levi Rubin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Austin Beeson",0.6000000000000001,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Blake Colvin",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Dominic Rhoden",2.4,5.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Ethan Anderson",3.9,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Jackson Bowman",1.2000000000000002,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Jackson Newell",2.2,2.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Jay Akin",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Kaleb Wilgenbusch",6.8,11.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Kanyon Bryte",2.8,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Levi Rubin",1.6,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Will Wehr",3.5999999999999996,8.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Wyatt Srsen",1.9,4.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Amani Robinson, Zach Strauss",5.8,8.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Blake Colvin",2.1,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, C. Reece Breitenbach",1.7,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Dominic Rhoden",1.8,6.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Ethan Anderson",1.5,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Jackson Newell",5.0,5.0,-8.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Jay Akin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Kaleb Wilgenbusch",2.1999999999999997,0.0,-8.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Kanyon Bryte",2.0,6.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Levi Rubin",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Will Wehr",2.5,8.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Wyatt Srsen",1.7000000000000002,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Austin Beeson, Zach Strauss",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Blake Colvin, Ethan Anderson",0.9,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Blake Colvin, Jackson Newell",1.2000000000000002,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Blake Colvin, Wyatt Srsen",1.7000000000000002,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden",6.300000000000001,17.0,8.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Jackson Newell",2.5,0.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Kaleb Wilgenbusch",5.4,12.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Kanyon Bryte",7.4,21.0,12.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Will Wehr",1.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, C. Reece Breitenbach, Zach Strauss",5.0,13.0,9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Jackson Bowman",5.1,3.0,-5.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Jackson Newell",1.4000000000000001,2.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Jay Akin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Kaleb Wilgenbusch",8.3,10.0,-9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Kanyon Bryte",12.7,31.0,9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Will Wehr",7.0,12.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Dominic Rhoden, Zach Strauss",12.6,22.0,3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Jackson Newell",1.5999999999999999,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Jay Akin",1.7,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Kaleb Wilgenbusch",2.5999999999999996,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Levi Rubin",2.9,5.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Will Wehr",2.5999999999999996,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Ethan Anderson, Wyatt Srsen",1.5,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Bowman, Kaleb Wilgenbusch",5.3,3.0,-3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Bowman, Will Wehr",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Bowman, Zach Strauss",5.9,4.0,-4.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Newell, Jay Akin",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Newell, Kaleb Wilgenbusch",3.9,0.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Newell, Levi Rubin",1.2999999999999998,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Newell, Will Wehr",2.2,2.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Newell, Wyatt Srsen",0.8,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jackson Newell, Zach Strauss",1.7999999999999998,2.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jay Akin, Kaleb Wilgenbusch",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Jay Akin, Levi Rubin",1.7,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Kaleb Wilgenbusch, Kanyon Bryte",6.9,14.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Kaleb Wilgenbusch, Will Wehr",5.8,8.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Kaleb Wilgenbusch, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Kaleb Wilgenbusch, Zach Strauss",9.9,9.0,1.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Kanyon Bryte, Will Wehr",6.0,12.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Kanyon Bryte, Zach Strauss",10.5,23.0,11.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Levi Rubin, Wyatt Srsen",0.6,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Will Wehr, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Aleks Jajic, Will Wehr, Zach Strauss",2.9,6.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Blake Colvin",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Coehn Nitzel",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Dominic Rhoden",1.4000000000000001,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Ethan Anderson",1.0,1.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Jackson Bowman",0.3,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Jackson Newell",0.6000000000000001,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Joey Cook",2.2,5.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Kanyon Bryte",1.1,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Levi Rubin",1.7999999999999998,4.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Will Wehr",1.8,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Austin Beeson, Zach Strauss",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Benno Cooper, Jay Akin",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Benno Cooper, Joseph Haubert",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Benno Cooper, Levi Rubin",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Blake Colvin, Jackson Newell",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, C. Reece Breitenbach, Dominic Rhoden",3.4000000000000004,0.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, C. Reece Breitenbach, Jackson Bowman",4.2,2.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, C. Reece Breitenbach, Kaleb Wilgenbusch",3.1,6.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, C. Reece Breitenbach, Kanyon Bryte",2.9000000000000004,4.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, C. Reece Breitenbach, Zach Strauss",2.9000000000000004,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Coehn Nitzel, Joey Cook",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Coehn Nitzel, Levi Rubin",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Jackson Bowman",10.3,8.0,-7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Jackson Newell",3.1,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Kaleb Wilgenbusch",3.2,5.0,0.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Kanyon Bryte",9.5,8.0,-3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Will Wehr",5.9,9.0,-3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Dominic Rhoden, Zach Strauss",8.0,8.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Ethan Anderson, Jay Akin",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Ethan Anderson, Joey Cook",1.5,1.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Ethan Anderson, Kaleb Wilgenbusch",2.8,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Ethan Anderson, Levi Rubin",2.2,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Ethan Anderson, Will Wehr",3.1999999999999997,5.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Ethan Anderson, Wyatt Srsen",0.6,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Bowman, Jackson Newell",2.0,2.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Bowman, Kaleb Wilgenbusch",3.9000000000000004,7.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Bowman, Kanyon Bryte",4.8,5.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Bowman, Will Wehr",2.5999999999999996,4.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Bowman, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Bowman, Zach Strauss",8.0,11.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Newell, Joseph Haubert",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Newell, Kaleb Wilgenbusch",2.4,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Newell, Kanyon Bryte",0.9,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Newell, Will Wehr",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jackson Newell, Zach Strauss",4.7,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jay Akin, Joey Cook",0.8,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jay Akin, Joseph Haubert",1.4,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jay Akin, Kaleb Wilgenbusch",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Jay Akin, Levi Rubin",2.4,10.0,10.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Joey Cook, Joseph Haubert",0.8,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Joey Cook, Kaleb Wilgenbusch",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Joey Cook, Levi Rubin",2.6,7.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Joey Cook, Will Wehr",0.9,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Joseph Haubert, Kaleb Wilgenbusch",1.6,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Joseph Haubert, Levi Rubin",1.4,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Joseph Haubert, Will Wehr",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kaleb Wilgenbusch, Kanyon Bryte",7.7,17.0,9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kaleb Wilgenbusch, Levi Rubin",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kaleb Wilgenbusch, Will Wehr",9.2,18.0,6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kaleb Wilgenbusch, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kaleb Wilgenbusch, Zach Strauss",8.5,15.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kanyon Bryte, Will Wehr",5.2,7.0,1.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Kanyon Bryte, Zach Strauss",10.1,15.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Levi Rubin, Wyatt Srsen",0.6,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Will Wehr, Wyatt Srsen",3.5999999999999996,6.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Amani Robinson, Will Wehr, Zach Strauss",1.9,2.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Blake Colvin, Ethan Anderson",0.9,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Blake Colvin, Jackson Bowman",1.4,0.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Blake Colvin, Jackson Newell",2.0,3.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Blake Colvin, Kanyon Bryte",0.6,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Blake Colvin, Will Wehr",1.4,0.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Blake Colvin, Wyatt Srsen",1.7000000000000002,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden",8.0,12.0,-10.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Jackson Bowman",11.9,15.0,-12.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Jackson Newell",7.6,7.0,-7.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Kaleb Wilgenbusch",1.4,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Kanyon Bryte",9.2,10.0,-10.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, C. Reece Breitenbach, Zach Strauss",5.5,4.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Coehn Nitzel, Joey Cook",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Coehn Nitzel, Levi Rubin",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Jackson Bowman",22.599999999999998,34.0,-30.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Jackson Newell",16.9,28.0,-14.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Jay Akin",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Kaleb Wilgenbusch",7.0,9.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Kanyon Bryte",20.2,32.0,-8.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Will Wehr",13.299999999999999,21.0,-1.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Wyatt Srsen",1.4,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Dominic Rhoden, Zach Strauss",5.5,12.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Ethan Anderson, Jackson Newell",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Ethan Anderson, Joey Cook",1.0,1.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Ethan Anderson, Levi Rubin",1.2,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Ethan Anderson, Will Wehr",0.4,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Ethan Anderson, Wyatt Srsen",0.9,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Jackson Newell",13.0,20.0,-18.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Kaleb Wilgenbusch",5.6,4.0,-9.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Kanyon Bryte",17.2,24.0,-14.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Will Wehr",8.1,15.0,-2.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Wyatt Srsen",0.7,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Bowman, Zach Strauss",10.7,22.0,0.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Kaleb Wilgenbusch",5.6,6.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Kanyon Bryte",5.8999999999999995,9.0,3.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Levi Rubin",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Will Wehr",8.7,13.0,-4.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Wyatt Srsen",1.8,4.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jackson Newell, Zach Strauss",9.4,17.0,-4.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Jay Akin, Kaleb Wilgenbusch",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Joey Cook, Levi Rubin",1.7999999999999998,4.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Joey Cook, Will Wehr",0.4,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Kaleb Wilgenbusch, Kanyon Bryte",5.0,6.0,-1.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Kaleb Wilgenbusch, Will Wehr",1.2,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Kaleb Wilgenbusch, Zach Strauss",0.7,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Kanyon Bryte, Will Wehr",10.799999999999999,20.0,2.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Kanyon Bryte, Wyatt Srsen",1.1,3.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Kanyon Bryte, Zach Strauss",5.2,7.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Austin Beeson, Will Wehr, Zach Strauss",2.8,10.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Blake Colvin, Jay Akin",1.0,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Blake Colvin, John Elbe",0.8,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Blake Colvin, Joseph Haubert",0.6000000000000001,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Blake Colvin, Levi Rubin",0.6000000000000001,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Jay Akin, Joey Cook",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Jay Akin, John Elbe",0.8,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Jay Akin, Joseph Haubert",0.6000000000000001,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Jay Akin, Levi Rubin",2.2,0.0,-6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Jay Akin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Joey Cook, Levi Rubin",0.7,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, John Elbe, Joseph Haubert",0.4,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, John Elbe, Levi Rubin",0.4,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Joseph Haubert, Levi Rubin",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Benno Cooper, Levi Rubin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Dominic Rhoden, Jackson Bowman",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Dominic Rhoden, Jackson Newell",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Dominic Rhoden, Will Wehr",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Ethan Anderson, Joey Cook",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Ethan Anderson, Levi Rubin",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Ethan Anderson, Wyatt Srsen",1.2,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jackson Bowman, Jackson Newell",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jackson Bowman, Kaleb Wilgenbusch",0.5,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jackson Bowman, Kanyon Bryte",1.1,2.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jackson Bowman, Will Wehr",2.1,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jackson Newell, Will Wehr",1.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jackson Newell, Wyatt Srsen",0.8,3.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jay Akin, John Elbe",0.8,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jay Akin, Joseph Haubert",0.6000000000000001,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Jay Akin, Levi Rubin",0.6000000000000001,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Joey Cook, Levi Rubin",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Joey Cook, Wyatt Srsen",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, John Elbe, Joseph Haubert",0.4,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, John Elbe, Levi Rubin",0.4,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Joseph Haubert, Levi Rubin",0.2,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Kaleb Wilgenbusch, Kanyon Bryte",0.5,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Kaleb Wilgenbusch, Will Wehr",0.5,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Kanyon Bryte, Will Wehr",1.1,2.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Blake Colvin, Levi Rubin, Wyatt Srsen",0.3,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Ethan Anderson",2.5,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman",99.89999999999999,211.0,22.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell",32.9,59.0,-2.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch",23.2,33.0,-13.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Kanyon Bryte",103.7,208.0,16.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Will Wehr",5.2,3.0,-6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Dominic Rhoden, Zach Strauss",88.5,198.0,41.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Ethan Anderson, Jackson Bowman",1.9,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Ethan Anderson, Kanyon Bryte",2.5,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Ethan Anderson, Will Wehr",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Jackson Newell",22.2,42.0,1.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Joseph Haubert",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Kaleb Wilgenbusch",19.8,30.0,-14.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Kanyon Bryte",94.3,195.0,20.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Will Wehr",1.7000000000000002,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Bowman, Zach Strauss",90.7,201.0,36.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch",16.0,14.0,-12.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Kanyon Bryte",25.5,36.0,-7.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Will Wehr",9.8,15.0,-2.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Jackson Newell, Zach Strauss",27.9,59.0,5.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Joseph Haubert, Kanyon Bryte",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Joseph Haubert, Zach Strauss",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte",30.6,50.0,-14.0,4.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kaleb Wilgenbusch, Zach Strauss",17.6,26.0,-14.0,3.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kanyon Bryte, Will Wehr",9.0,15.0,0.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Kanyon Bryte, Zach Strauss",102.6,210.0,29.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"C. Reece Breitenbach, Will Wehr, Zach Strauss",6.5,16.0,6.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Coehn Nitzel, Joey Cook, Levi Rubin",1.2,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Ethan Anderson, Jackson Bowman",1.9,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Ethan Anderson, Kanyon Bryte",2.5,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Ethan Anderson, Will Wehr",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Jackson Newell",61.3,115.0,-7.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Joey Cook",5.8999999999999995,9.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch",74.1,118.0,-4.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Kanyon Bryte",132.9,253.0,6.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Will Wehr",64.7,111.0,-8.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Wyatt Srsen",6.8,15.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Bowman, Zach Strauss",111.3,235.0,15.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Joey Cook",3.8,5.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch",51.8,91.0,18.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Kanyon Bryte",43.699999999999996,72.0,4.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Will Wehr",50.2,86.0,10.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Wyatt Srsen",2.6999999999999997,8.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jackson Newell, Zach Strauss",46.6,101.0,-6.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Jay Akin, Kaleb Wilgenbusch",0.0,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Joey Cook, Kaleb Wilgenbusch",1.8,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Joey Cook, Kanyon Bryte",4.1,4.0,-8.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Joey Cook, Zach Strauss",5.1,7.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte",68.6,116.0,-4.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kaleb Wilgenbusch, Will Wehr",57.8,106.0,28.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kaleb Wilgenbusch, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kaleb Wilgenbusch, Zach Strauss",15.200000000000001,19.0,-11.0,2.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kanyon Bryte, Will Wehr",68.3,120.0,0.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kanyon Bryte, Wyatt Srsen",3.2,7.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Kanyon Bryte, Zach Strauss",107.5,213.0,15.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Will Wehr, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Will Wehr, Zach Strauss",24.0,49.0,-12.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Dominic Rhoden, Wyatt Srsen, Zach Strauss",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jackson Bowman, Kanyon Bryte",1.9,7.0,7.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jackson Newell, Jay Akin",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jackson Newell, Kaleb Wilgenbusch",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jackson Newell, Levi Rubin",1.2999999999999998,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jackson Newell, Will Wehr",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jay Akin, Joey Cook",0.2,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jay Akin, Joseph Haubert",0.2,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Jay Akin, Levi Rubin",1.9,8.0,6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Joey Cook, Joseph Haubert",0.8,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Joey Cook, Kaleb Wilgenbusch",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Joey Cook, Levi Rubin",1.7,3.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Joey Cook, Will Wehr",0.9,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Joey Cook, Wyatt Srsen",0.8999999999999999,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Joseph Haubert, Levi Rubin",0.8,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Joseph Haubert, Wyatt Srsen",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Kaleb Wilgenbusch, Will Wehr",3.0999999999999996,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Kanyon Bryte, Will Wehr",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Ethan Anderson, Levi Rubin, Wyatt Srsen",1.5,0.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Joey Cook",3.3,5.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch",44.2,74.0,10.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Kanyon Bryte",6.9,8.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Will Wehr",38.1,65.0,5.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Wyatt Srsen",2.0,7.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Jackson Newell, Zach Strauss",42.699999999999996,91.0,0.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Joey Cook, Kaleb Wilgenbusch",1.3,2.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Joey Cook, Kanyon Bryte",3.0999999999999996,4.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Joey Cook, Zach Strauss",5.6,7.0,-4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Joseph Haubert, Kanyon Bryte",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Joseph Haubert, Zach Strauss",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte",50.8,87.0,-6.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kaleb Wilgenbusch, Will Wehr",56.9,106.0,23.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kaleb Wilgenbusch, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kaleb Wilgenbusch, Zach Strauss",30.1,55.0,3.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kanyon Bryte, Will Wehr",40.0,73.0,-7.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kanyon Bryte, Wyatt Srsen",2.5,6.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Kanyon Bryte, Zach Strauss",95.2,200.0,29.0,9.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Will Wehr, Wyatt Srsen",2.3,2.0,-5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Will Wehr, Zach Strauss",27.2,58.0,-3.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Bowman, Wyatt Srsen, Zach Strauss",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Jay Akin, Levi Rubin",0.7,2.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Joey Cook, Kaleb Wilgenbusch",3.0,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Joey Cook, Kanyon Bryte",2.5,2.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Joey Cook, Zach Strauss",4.8,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Joseph Haubert, Kaleb Wilgenbusch",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Joseph Haubert, Will Wehr",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte",43.199999999999996,67.0,5.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kaleb Wilgenbusch, Will Wehr",55.6,102.0,35.0,7.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kaleb Wilgenbusch, Zach Strauss",39.8,61.0,-5.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kanyon Bryte, Will Wehr",40.8,75.0,18.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kanyon Bryte, Wyatt Srsen",0.7,1.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Kanyon Bryte, Zach Strauss",45.9,72.0,-4.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Will Wehr, Zach Strauss",44.699999999999996,81.0,5.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jackson Newell, Wyatt Srsen, Zach Strauss",1.7,7.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, Joey Cook, Joseph Haubert",1.0,6.0,6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, Joey Cook, Levi Rubin",1.7,6.0,5.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, John Elbe, Joseph Haubert",0.4,0.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, John Elbe, Levi Rubin",0.4,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, Joseph Haubert, Kaleb Wilgenbusch",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, Joseph Haubert, Levi Rubin",1.8,10.0,10.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, Kaleb Wilgenbusch, Levi Rubin",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Jay Akin, Levi Rubin, Rylen Stiegelmeyer",0.9,0.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joey Cook, Joseph Haubert, Levi Rubin",1.6,6.0,6.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joey Cook, Joseph Haubert, Wyatt Srsen",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joey Cook, Kaleb Wilgenbusch, Kanyon Bryte",3.3,4.0,-3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joey Cook, Kaleb Wilgenbusch, Will Wehr",0.5,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joey Cook, Kaleb Wilgenbusch, Zach Strauss",2.0,2.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joey Cook, Kanyon Bryte, Zach Strauss",3.8,4.0,-1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joey Cook, Levi Rubin, Wyatt Srsen",0.8999999999999999,0.0,-2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joseph Haubert, Kaleb Wilgenbusch, Levi Rubin",0.6,4.0,4.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joseph Haubert, Kaleb Wilgenbusch, Will Wehr",1.0,3.0,3.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joseph Haubert, Kanyon Bryte, Zach Strauss",2.9,6.0,2.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Joseph Haubert, Levi Rubin, Wyatt Srsen",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",54.6,94.0,16.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kaleb Wilgenbusch, Kanyon Bryte, Wyatt Srsen",2.1,4.0,1.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",44.4,67.0,-8.0,5.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kaleb Wilgenbusch, Will Wehr, Wyatt Srsen",1.3,4.0,0.0,1.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kaleb Wilgenbusch, Will Wehr, Zach Strauss",28.299999999999997,49.0,9.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
-"Kanyon Bryte, Will Wehr, Zach Strauss",41.4,83.0,9.0,6.0,,,,,,,,,Opponent,Coe Kohawks,False
+"Brock Marino, Collin Madson, Darius Chestnut",45.1,69.0,2.0,7.0,45.1,2.0,7.0,0.0,1.7738359201773835,0.9400705052878966,3.738412185202961,-1.9645762650255774,UWW,UW-River Falls Falcons,True
+"Brock Marino, Collin Madson, Isaiah Robinson",26.55,47.0,1.0,5.0,26.55,1.0,5.0,0.0,1.5065913370998116,0.6010518407212622,3.667599652543191,-2.1610083154433797,UWW,UW-River Falls Falcons,True
+"Brock Marino, Collin Madson, JR Lukenbill",5.84,13.0,6.0,3.0,5.84,6.0,3.0,0.0,41.09589041095891,5.2356020942408374,3.0334367459496727,38.06245366500924,UWW,UW-River Falls Falcons,True
+"Brock Marino, Collin Madson, Kelton McEwen",83.79,139.0,9.0,8.0,83.79,9.0,8.0,0.0,4.296455424274973,2.9081509007189594,3.35946248600224,0.9369929382727333,UWW,UW-River Falls Falcons,True
+"Brock Marino, Collin Madson, Luke Paddock",28.47,56.0,14.0,3.0,28.47,14.0,3.0,0.0,19.669827889005973,8.178764422374762,2.42412489091438,17.24570299809159,UWW,UW-River Falls Falcons,True
+"Brock Marino, Collin Madson, Trent Grunewald",32.93,48.0,14.0,6.0,32.93,14.0,6.0,0.0,17.00576981475858,7.678595913890031,2.450620006861736,14.555149807896843,UWW,UW-River Falls Falcons,True
+"Brock Marino, Collin Madson, Tyshawn Teague-Johnson",73.66,131.0,11.0,8.0,73.66,11.0,8.0,0.0,5.973391257127342,3.8711947914833718,3.0490294830261617,2.9243617741011803,UWW,UW-River Falls Falcons,True
+"Brock Marino, Collin Madson, Zavier Castillo",19.35,37.0,21.0,5.0,19.35,21.0,5.0,0.0,43.41085271317829,14.153327716933447,1.7076178730670715,41.70323484011122,UWW,UW-River Falls Falcons,True
+"Brock Marino, Darius Chestnut, Isaiah Robinson",9.48,17.0,-4.0,3.0,9.48,-4.0,3.0,0.0,-16.877637130801688,-3.2336297493936943,3.986002641885472,-20.863639772687158,UWW,UW-River Falls Falcons,True
+"Brock Marino, Darius Chestnut, JR Lukenbill",7.01,7.0,-13.0,3.0,7.01,-13.0,3.0,0.0,-74.17974322396576,-11.061476281642204,4.7928475966634405,-78.9725908206292,UWW,UW-River Falls Falcons,True
+"Brock Marino, Darius Chestnut, Kelton McEwen",43.75,72.0,6.0,7.0,43.75,6.0,7.0,0.0,5.485714285714286,2.865671641791045,3.3229282046118214,2.1627860811024644,UWW,UW-River Falls Falcons,True
+"Brock Marino, Darius Chestnut, Luke Paddock",7.17,7.0,-13.0,2.0,7.17,-13.0,2.0,0.0,-72.52440725244072,-11.023955904176383,4.794615278225993,-77.31902253066671,UWW,UW-River Falls Falcons,True
+"Brock Marino, Darius Chestnut, Trent Grunewald",29.89,55.0,8.0,4.0,29.89,8.0,4.0,0.0,10.705921712947475,4.578623551294892,3.0162977377766964,7.689623975170779,UWW,UW-River Falls Falcons,True
+"Brock Marino, Darius Chestnut, Tyshawn Teague-Johnson",34.35,58.0,0.0,6.0,34.35,0.0,6.0,0.0,0.0,0.0,3.836317135549872,-3.836317135549872,UWW,UW-River Falls Falcons,True
+"Brock Marino, Darius Chestnut, Zavier Castillo",25.12,48.0,2.0,5.0,25.12,2.0,5.0,0.0,3.184713375796178,1.2285012285012284,3.558804434077957,-0.3740910582817789,UWW,UW-River Falls Falcons,True
+"Brock Marino, Isaiah Robinson, JR Lukenbill",2.64,6.0,4.0,1.0,2.64,4.0,1.0,0.0,60.60606060606061,3.7523452157598496,3.1937949127409606,57.41226569331965,UWW,UW-River Falls Falcons,True
+"Brock Marino, Isaiah Robinson, Kelton McEwen",20.91,37.0,5.0,5.0,20.91,5.0,5.0,0.0,9.564801530368245,3.2835330815957975,3.237478575509427,6.3273229548588175,UWW,UW-River Falls Falcons,True
+"Brock Marino, Isaiah Robinson, Luke Paddock",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,3.6323185543372154,-83.63231855433722,UWW,UW-River Falls Falcons,True
+"Brock Marino, Isaiah Robinson, Trent Grunewald",15.969999999999999,30.0,4.0,5.0,15.969999999999999,4.0,5.0,0.0,10.018785222291797,2.858674289798106,3.293962637052374,6.724822585239423,UWW,UW-River Falls Falcons,True
+"Brock Marino, Isaiah Robinson, Tyshawn Teague-Johnson",14.51,24.0,-7.0,5.0,14.51,-7.0,5.0,0.0,-19.297036526533425,-5.136672170243992,4.3143875445507405,-23.611424071084166,UWW,UW-River Falls Falcons,True
+"Brock Marino, Isaiah Robinson, Zavier Castillo",8.8,19.0,1.0,4.0,8.8,1.0,4.0,0.0,4.545454545454545,0.819672131147541,3.51697170226058,1.0284828431939648,UWW,UW-River Falls Falcons,True
+"Brock Marino, JR Lukenbill, Kelton McEwen",10.28,17.0,-3.0,3.0,10.28,-3.0,3.0,0.0,-11.673151750972764,-2.386634844868735,3.9005363237445145,-15.573688074717278,UWW,UW-River Falls Falcons,True
+"Brock Marino, JR Lukenbill, Luke Paddock",3.57,3.0,-10.0,1.0,3.57,-10.0,1.0,0.0,-112.04481792717088,-9.180628873077806,4.4808193498239675,-116.52563727699484,UWW,UW-River Falls Falcons,True
+"Brock Marino, JR Lukenbill, Trent Grunewald",3.07,2.0,-6.0,2.0,3.07,-6.0,2.0,0.0,-78.17589576547232,-5.572324123519852,4.110339788089148,-82.28623555356147,UWW,UW-River Falls Falcons,True
+"Brock Marino, JR Lukenbill, Tyshawn Teague-Johnson",5.7,9.0,-2.0,2.0,5.7,-2.0,2.0,0.0,-14.035087719298245,-1.75054704595186,3.767603207057364,-17.80269092635561,UWW,UW-River Falls Falcons,True
+"Brock Marino, JR Lukenbill, Zavier Castillo",5.24,3.0,-15.0,2.0,5.24,-15.0,2.0,0.0,-114.50381679389312,-13.26259946949602,4.95697074010327,-119.4607875339964,UWW,UW-River Falls Falcons,True
+"Brock Marino, JR Lukenbill, Zay Howard",0.9,0.0,0.0,1.0,0.9,0.0,1.0,0.0,0.0,0.0,3.5447294871503554,-3.5447294871503554,UWW,UW-River Falls Falcons,True
+"Brock Marino, Kelton McEwen, Luke Paddock",24.5,49.0,13.0,3.0,24.5,13.0,3.0,0.0,21.22448979591837,8.062015503875969,2.4970587529112342,18.727431043007137,UWW,UW-River Falls Falcons,True
+"Brock Marino, Kelton McEwen, Trent Grunewald",36.67,59.0,22.0,7.0,36.67,22.0,7.0,0.0,23.997818380147258,11.477761836441893,1.6818361693707953,22.31598221077646,UWW,UW-River Falls Falcons,True
+"Brock Marino, Kelton McEwen, Tyshawn Teague-Johnson",66.88,117.0,-2.0,8.0,66.88,-2.0,8.0,0.0,-1.196172248803828,-0.7485029940119761,4.383737403437491,-5.579909652241319,UWW,UW-River Falls Falcons,True
+"Brock Marino, Kelton McEwen, Zavier Castillo",22.31,41.0,16.0,7.0,22.31,16.0,7.0,0.0,28.686687584043035,10.271224522548547,2.1973822489729624,26.48930533507007,UWW,UW-River Falls Falcons,True
+"Brock Marino, Luke Paddock, Trent Grunewald",7.83,13.0,9.0,2.0,7.83,9.0,2.0,0.0,45.97701149425287,7.526656909889191,2.7703389047926863,43.20667258946018,UWW,UW-River Falls Falcons,True
+"Brock Marino, Luke Paddock, Tyshawn Teague-Johnson",37.05,76.0,27.0,3.0,37.05,27.0,3.0,0.0,29.149797570850208,14.01687216093446,1.1882952913799079,27.9615022794703,UWW,UW-River Falls Falcons,True
+"Brock Marino, Luke Paddock, Zavier Castillo",21.71,39.0,15.0,3.0,21.71,15.0,3.0,0.0,27.637033625057576,9.722897423432183,2.289639381797367,25.347394243260208,UWW,UW-River Falls Falcons,True
+"Brock Marino, Mikey Wildes, Trent Grunewald",0.22,2.0,0.0,1.0,0.22,0.0,1.0,0.0,0.0,0.0,3.5392608389863196,-3.5392608389863196,UWW,UW-River Falls Falcons,True
+"Brock Marino, Mikey Wildes, Tyshawn Teague-Johnson",0.22,2.0,0.0,1.0,0.22,0.0,1.0,0.0,0.0,0.0,3.5392608389863196,-3.5392608389863196,UWW,UW-River Falls Falcons,True
+"Brock Marino, Mikey Wildes, Zavier Castillo",0.22,2.0,0.0,1.0,0.22,0.0,1.0,0.0,0.0,0.0,3.5392608389863196,-3.5392608389863196,UWW,UW-River Falls Falcons,True
+"Brock Marino, Trent Grunewald, Tyshawn Teague-Johnson",13.24,23.0,0.0,4.0,13.24,0.0,4.0,0.0,0.0,0.0,3.6469900642898887,-3.6469900642898887,UWW,UW-River Falls Falcons,True
+"Brock Marino, Trent Grunewald, Zavier Castillo",24.54,56.0,17.0,6.0,24.54,17.0,6.0,0.0,27.709861450692745,10.536101642392318,2.1130988113819185,25.59676263931083,UWW,UW-River Falls Falcons,True
+"Brock Marino, Trent Grunewald, Zay Howard",1.15,0.0,-2.0,1.0,1.15,-2.0,1.0,0.0,-69.56521739130436,-1.9441069258809236,3.7286285922153506,-73.2938459835197,UWW,UW-River Falls Falcons,True
+"Brock Marino, Tyshawn Teague-Johnson, Zavier Castillo",30.11,61.0,29.0,6.0,30.11,29.0,6.0,0.0,38.52540684158087,16.54542861218086,0.9735202492211837,37.551886592359686,UWW,UW-River Falls Falcons,True
+"Brock Marino, Tyshawn Teague-Johnson, Zay Howard",1.15,0.0,-2.0,1.0,1.15,-2.0,1.0,0.0,-69.56521739130436,-1.9441069258809236,3.7286285922153506,-73.2938459835197,UWW,UW-River Falls Falcons,True
+"Brock Marino, Zavier Castillo, Zay Howard",0.25,0.0,-2.0,1.0,0.25,-2.0,1.0,0.0,-320.0,-1.9875776397515525,3.7210146571674905,-323.7210146571675,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Luke Paddock, Mikey Wildes",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.545938082465791,-3.545938082465791,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Luke Paddock, Zavier Castillo",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.545938082465791,-3.545938082465791,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Luke Paddock, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.545938082465791,-3.545938082465791,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Mikey Wildes, Trent Grunewald",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,3.814194251464378,-230.229288591087,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Mikey Wildes, Tyshawn Teague-Johnson",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,3.814194251464378,-230.229288591087,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Mikey Wildes, Zavier Castillo",1.58,3.0,-3.0,2.0,1.58,-3.0,2.0,0.0,-75.94936708860759,-2.8860028860028866,3.823308527343483,-79.77267561595107,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Mikey Wildes, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.545938082465791,-3.545938082465791,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Trent Grunewald, Tyshawn Teague-Johnson",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,3.814194251464378,-230.229288591087,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Trent Grunewald, Zavier Castillo",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,3.814194251464378,-230.229288591087,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Tyshawn Teague-Johnson, Zavier Castillo",0.53,1.0,-3.0,1.0,0.53,-3.0,1.0,0.0,-226.4150943396226,-2.960769800148038,3.814194251464378,-230.229288591087,UWW,UW-River Falls Falcons,True
+"Chris Johnson, Zavier Castillo, Zay Howard",1.05,2.0,0.0,1.0,1.05,0.0,1.0,0.0,0.0,0.0,3.545938082465791,-3.545938082465791,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Isaiah Robinson",30.59,55.0,-5.0,7.0,30.59,-5.0,7.0,0.0,-6.538084341288003,-2.833262501770789,4.28849902534113,-10.826583366629134,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, JR Lukenbill",34.47,68.0,9.0,5.0,34.47,9.0,5.0,0.0,10.443864229765014,4.834161407278098,2.9518842861359835,7.49197994362903,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Kelton McEwen",80.47,122.0,-2.0,10.0,80.47,-2.0,10.0,0.0,-0.9941593140300733,-0.6640657425085084,4.548984799733718,-5.543144113763791,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Luke Paddock",8.379999999999999,16.0,6.0,3.0,8.379999999999999,6.0,3.0,0.0,28.639618138424826,4.960727573377429,3.0512470816670905,25.588371056757737,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Rashad Rogers",63.05,102.0,17.0,9.0,63.05,17.0,9.0,0.0,10.78509119746233,6.598738476467735,2.32841191723554,8.45667928022679,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Taveon Vann",9.49,17.0,1.0,2.0,9.49,1.0,2.0,0.0,4.214963119072708,0.8082440897150939,3.522595596755504,0.6923675223172041,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Trent Grunewald",36.17,60.0,13.0,8.0,36.17,13.0,8.0,0.0,14.3765551562068,6.826834711828804,2.5690430314707773,11.807512124736023,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Tyshawn Teague-Johnson",68.72,104.0,-6.0,10.0,68.72,-6.0,10.0,0.0,-3.492433061699651,-2.2075055187637966,4.835200257877347,-8.327633319576998,UWW,UW-River Falls Falcons,True
+"Collin Madson, Darius Chestnut, Zavier Castillo",13.770000000000001,20.0,4.0,3.0,13.770000000000001,4.0,3.0,0.0,11.619462599854755,2.9756369722893803,3.277000140442863,8.342462459411891,UWW,UW-River Falls Falcons,True
+"Collin Madson, Isaiah Robinson, JR Lukenbill",36.94,60.0,8.0,4.0,36.94,8.0,4.0,0.0,8.662696264212236,4.159085001299714,3.0689271129810662,5.59376915123117,UWW,UW-River Falls Falcons,True
+"Collin Madson, Isaiah Robinson, Kelton McEwen",146.66,254.0,21.0,8.0,146.66,21.0,8.0,0.0,5.727533069684986,4.500160720025716,2.4462338191825497,3.2812992505024363,UWW,UW-River Falls Falcons,True
+"Collin Madson, Isaiah Robinson, Rashad Rogers",126.85,231.0,16.0,8.0,126.85,16.0,8.0,0.0,5.0453291288923925,3.8357806412945763,2.928630546889922,2.1166985820024706,UWW,UW-River Falls Falcons,True
+"Collin Madson, Isaiah Robinson, Taveon Vann",5.13,3.0,-4.0,2.0,5.13,-4.0,2.0,0.0,-31.18908382066277,-3.5453135386660755,3.94622126370853,-35.135305084371296,UWW,UW-River Falls Falcons,True
+"Collin Madson, Isaiah Robinson, Trent Grunewald",32.910000000000004,55.0,10.0,6.0,32.910000000000004,10.0,6.0,0.0,12.154360376785169,5.48621588259498,2.842579886296805,9.311780490488363,UWW,UW-River Falls Falcons,True
+"Collin Madson, Isaiah Robinson, Tyshawn Teague-Johnson",156.03,278.0,19.0,8.0,156.03,19.0,8.0,0.0,4.870858168300968,3.876957608529307,2.8074115665356536,2.0634466017653144,UWW,UW-River Falls Falcons,True
+"Collin Madson, Isaiah Robinson, Zavier Castillo",7.63,16.0,-1.0,3.0,7.63,-1.0,3.0,0.0,-5.242463958060288,-0.839806844425782,3.692080487354624,-8.934544445414911,UWW,UW-River Falls Falcons,True
+"Collin Madson, JR Lukenbill, Kelton McEwen",70.0,117.0,10.0,7.0,70.0,10.0,7.0,0.0,5.7142857142857135,3.6363636363636367,3.126768915604194,2.5875167986815195,UWW,UW-River Falls Falcons,True
+"Collin Madson, JR Lukenbill, Luke Paddock",10.85,20.0,8.0,3.0,10.85,8.0,3.0,0.0,29.493087557603687,6.293018682399213,2.88278234993258,26.610305207671107,UWW,UW-River Falls Falcons,True
+"Collin Madson, JR Lukenbill, Rashad Rogers",32.43,56.0,3.0,5.0,32.43,3.0,5.0,0.0,3.700277520814061,1.6567720557779926,3.5245741139612297,0.17570340685283137,UWW,UW-River Falls Falcons,True
+"Collin Madson, JR Lukenbill, Taveon Vann",8.76,18.0,5.0,2.0,8.76,5.0,2.0,0.0,22.831050228310502,4.1017227235438884,3.1464729426462763,19.684577285664226,UWW,UW-River Falls Falcons,True
+"Collin Madson, JR Lukenbill, Trent Grunewald",8.04,11.0,-7.0,4.0,8.04,-7.0,4.0,0.0,-34.82587064676618,-5.828476269775188,4.249913384917427,-39.075784031683604,UWW,UW-River Falls Falcons,True
+"Collin Madson, JR Lukenbill, Tyshawn Teague-Johnson",33.01,53.0,1.0,7.0,33.01,1.0,7.0,0.0,1.2117540139351712,0.5478701547733188,3.725672827099367,-2.513918813164196,UWW,UW-River Falls Falcons,True
+"Collin Madson, JR Lukenbill, Zavier Castillo",14.66,31.0,8.0,3.0,14.66,8.0,3.0,0.0,21.828103683492497,5.854372484449324,2.9085450238078487,18.919558659684647,UWW,UW-River Falls Falcons,True
+"Collin Madson, Kelton McEwen, Luke Paddock",26.53,47.0,-3.0,3.0,26.53,-3.0,3.0,0.0,-4.523181304183942,-1.80369758003908,4.05346716209043,-8.576648466274372,UWW,UW-River Falls Falcons,True
+"Collin Madson, Kelton McEwen, Rashad Rogers",176.75,300.0,10.0,11.0,176.75,10.0,11.0,0.0,2.263083451202263,1.845444059976932,4.389948531637905,-2.1268650804356417,UWW,UW-River Falls Falcons,True
+"Collin Madson, Kelton McEwen, Taveon Vann",8.98,16.0,3.0,2.0,8.98,3.0,2.0,0.0,13.3630289532294,2.449979583503471,3.3332561746255873,10.029772778603812,UWW,UW-River Falls Falcons,True
+"Collin Madson, Kelton McEwen, Trent Grunewald",70.08,116.0,19.0,9.0,70.08,19.0,9.0,0.0,10.844748858447488,6.904069767441861,2.156857458682699,8.687891399764789,UWW,UW-River Falls Falcons,True
+"Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson",222.8,374.0,-3.0,11.0,222.8,-3.0,11.0,0.0,-0.5385996409335727,-0.45662100456621,7.699711260827718,-8.238310901761292,UWW,UW-River Falls Falcons,True
+"Collin Madson, Kelton McEwen, Zavier Castillo",35.81,69.0,14.0,6.0,35.81,14.0,6.0,0.0,15.638089919017034,7.386888273314866,2.4680388962930055,13.170051022724028,UWW,UW-River Falls Falcons,True
+"Collin Madson, Luke Paddock, Rashad Rogers",9.45,14.0,-5.0,3.0,9.45,-5.0,3.0,0.0,-21.164021164021168,-4.044489383215369,4.078416832738564,-25.242437996759733,UWW,UW-River Falls Falcons,True
+"Collin Madson, Luke Paddock, Tyshawn Teague-Johnson",35.11,64.0,11.0,4.0,35.11,11.0,4.0,0.0,12.532042153232696,5.858074823592066,2.7594362865871687,9.772605866645527,UWW,UW-River Falls Falcons,True
+"Collin Madson, Luke Paddock, Zavier Castillo",7.03,14.0,11.0,2.0,7.03,11.0,2.0,0.0,62.588904694167844,9.355730384860726,2.5808830306940727,60.00802166347377,UWW,UW-River Falls Falcons,True
+"Collin Madson, Rashad Rogers, Trent Grunewald",39.69,70.0,16.0,8.0,39.69,16.0,8.0,0.0,16.124968505920886,8.031120592295144,2.2925492150510838,13.832419290869803,UWW,UW-River Falls Falcons,True
+"Collin Madson, Rashad Rogers, Tyshawn Teague-Johnson",164.48,275.0,5.0,11.0,164.48,5.0,11.0,0.0,1.2159533073929962,0.9780907668231613,4.918447795739756,-3.70249448834676,UWW,UW-River Falls Falcons,True
+"Collin Madson, Rashad Rogers, Zavier Castillo",36.42,68.0,18.0,6.0,36.42,18.0,6.0,0.0,19.769357495881383,9.42161737764983,2.0762785179326197,17.693078977948765,UWW,UW-River Falls Falcons,True
+"Collin Madson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,4.018723598584313,-69.80819728279484,UWW,UW-River Falls Falcons,True
+"Collin Madson, Trent Grunewald, Tyshawn Teague-Johnson",27.669999999999998,46.0,6.0,3.0,27.669999999999998,6.0,3.0,0.0,8.673653776653417,3.5466233190483227,3.193651408109939,5.480002368543477,UWW,UW-River Falls Falcons,True
+"Collin Madson, Trent Grunewald, Zavier Castillo",9.58,20.0,10.0,4.0,9.58,10.0,4.0,0.0,41.75365344467642,8.067769261799112,2.688857467374423,39.06479597730199,UWW,UW-River Falls Falcons,True
+"Collin Madson, Tyshawn Teague-Johnson, Zavier Castillo",37.4,73.0,26.0,7.0,37.4,26.0,7.0,0.0,27.807486631016044,13.436692506459947,1.2884362843479769,26.519050346668067,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Isaiah Robinson, JR Lukenbill",11.77,23.0,-3.0,4.0,11.77,-3.0,4.0,0.0,-10.195412064570943,-2.3179447556499904,3.9140766972648056,-14.109488761835749,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Isaiah Robinson, Kelton McEwen",1.32,2.0,0.0,1.0,1.32,0.0,1.0,0.0,0.0,0.0,3.5481156321786793,-3.5481156321786793,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Isaiah Robinson, Rashad Rogers",26.92,45.0,-4.0,6.0,26.92,-4.0,6.0,0.0,-5.943536404160476,-2.390914524805738,4.153887023933152,-10.097423428093627,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Isaiah Robinson, Taveon Vann",2.8200000000000003,2.0,-3.0,2.0,2.8200000000000003,-3.0,2.0,0.0,-42.5531914893617,-2.802428771602055,3.8341283063651095,-46.38731979572681,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Isaiah Robinson, Trent Grunewald",15.48,26.0,2.0,4.0,15.48,2.0,4.0,0.0,5.1679586563307485,1.4419610670511895,3.4781791262250006,1.6897795301057479,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson",24.76,44.0,-6.0,6.0,24.76,-6.0,6.0,0.0,-9.693053311793214,-3.7059913526868433,4.324532109650914,-14.017585421444128,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Isaiah Robinson, Zavier Castillo",14.08,17.0,-16.0,4.0,14.08,-16.0,4.0,0.0,-45.45454545454546,-11.834319526627219,5.15331100231899,-50.607856456864454,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, JR Lukenbill, Kelton McEwen",23.94,40.0,-4.0,6.0,23.94,-4.0,6.0,0.0,-6.683375104427736,-2.502345949327495,4.124205730727731,-10.807580835155466,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, JR Lukenbill, Luke Paddock",8.35,15.0,-1.0,2.0,8.35,-1.0,2.0,0.0,-4.790419161676647,-0.827300930713547,3.698224852071006,-8.488644013747653,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, JR Lukenbill, Rashad Rogers",18.35,35.0,10.0,3.0,18.35,10.0,3.0,0.0,21.798365122615802,6.855184233076264,2.7446526594737843,19.05371246314202,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, JR Lukenbill, Taveon Vann",7.92,17.0,4.0,2.0,7.92,4.0,2.0,0.0,20.202020202020204,3.33889816360601,3.232733738194749,16.969286463825455,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, JR Lukenbill, Trent Grunewald",3.4699999999999998,7.0,-3.0,2.0,3.4699999999999998,-3.0,2.0,0.0,-34.5821325648415,-2.7605244996549345,3.839824465167307,-38.421957030008805,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, JR Lukenbill, Tyshawn Teague-Johnson",13.28,25.0,0.0,5.0,13.28,0.0,5.0,0.0,0.0,0.0,3.6473311355825206,-3.6473311355825206,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, JR Lukenbill, Zavier Castillo",8.03,9.0,-11.0,3.0,8.03,-11.0,3.0,0.0,-54.79452054794521,-9.160941078492609,4.619364375461936,-59.413884923407146,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Kelton McEwen, Mikey Wildes",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,3.4467901766479963,,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Kelton McEwen, Rashad Rogers",40.02,52.0,-2.0,6.0,40.02,-2.0,6.0,0.0,-1.999000499750125,-0.9997500624843787,4.090081552235828,-6.089082051985953,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Kelton McEwen, Taveon Vann",6.67,15.0,4.0,2.0,6.67,4.0,2.0,0.0,23.9880059970015,3.4283265481037066,3.2234297292319027,20.7645762677696,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Kelton McEwen, Trent Grunewald",34.83,63.0,10.0,7.0,34.83,10.0,7.0,0.0,11.484352569623887,5.345449685954831,2.856017333070711,8.628335236553177,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson",44.39,57.0,-11.0,8.0,44.39,-11.0,8.0,0.0,-9.91214237440865,-5.21388790141012,5.042864346949067,-14.955006721357716,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Kelton McEwen, Zavier Castillo",13.48,22.0,0.0,6.0,13.48,0.0,6.0,0.0,0.0,0.0,3.649037449416388,-3.649037449416388,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Kelton McEwen, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,3.4467901766479963,,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Luke Paddock, Rashad Rogers",3.4,9.0,6.0,1.0,3.4,6.0,1.0,0.0,70.58823529411765,5.529953917050692,3.016522315409401,67.57171297870825,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson",4.98,7.0,0.0,2.0,4.98,0.0,2.0,0.0,0.0,0.0,3.5778995894589576,-3.5778995894589576,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Luke Paddock, Zavier Castillo",3.57,3.0,-10.0,1.0,3.57,-10.0,1.0,0.0,-112.04481792717088,-9.180628873077806,4.4808193498239675,-116.52563727699484,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Mikey Wildes, Trent Grunewald",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,3.4467901766479963,,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Mikey Wildes, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,3.4467901766479963,,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Rashad Rogers, Trent Grunewald",19.98,35.0,7.0,8.0,19.98,7.0,8.0,0.0,14.014014014014013,4.668222740913637,3.040307831167906,10.973706182846106,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Rashad Rogers, Tyshawn Teague-Johnson",41.75,55.0,-3.0,8.0,41.75,-3.0,8.0,0.0,-2.874251497005988,-1.4678899082568808,4.207995190862639,-7.082246687868627,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Rashad Rogers, Zavier Castillo",20.05,21.0,-13.0,7.0,20.05,-13.0,7.0,0.0,-25.935162094763093,-8.659450457951706,4.941321803582459,-30.87648389834555,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Taveon Vann, Tyshawn Teague-Johnson",1.57,0.0,-3.0,1.0,1.57,-3.0,1.0,0.0,-76.43312101910828,-2.886697137358672,3.823221519275408,-80.25634253838369,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Trent Grunewald, Tyshawn Teague-Johnson",2.19,5.0,-3.0,1.0,2.19,-3.0,1.0,0.0,-54.794520547945204,-2.844275894761792,3.828623518687329,-58.623144066632534,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Trent Grunewald, Zavier Castillo",16.75,35.0,-3.0,6.0,16.75,-3.0,6.0,0.0,-7.164179104477611,-2.1145374449339207,3.9600226287007354,-11.124201733178346,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Trent Grunewald, Zay Howard",0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.0,,1.0,3.4467901766479963,,UWW,UW-River Falls Falcons,True
+"Darius Chestnut, Tyshawn Teague-Johnson, Zavier Castillo",21.2,32.0,8.0,5.0,21.2,8.0,5.0,0.0,15.09433962264151,5.228758169934641,2.953857881321613,12.140481741319896,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, JR Lukenbill, Kelton McEwen",29.62,44.0,10.0,4.0,29.62,10.0,4.0,0.0,13.50438892640108,5.745475438092502,2.8198458808372022,10.684543045563878,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, JR Lukenbill, Rashad Rogers",8.49,13.0,-5.0,3.0,8.49,-5.0,3.0,0.0,-23.55712603062426,-4.124561765312436,4.069364161849711,-27.626490192473973,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, JR Lukenbill, Taveon Vann",2.09,3.0,1.0,2.0,2.09,1.0,2.0,0.0,19.138755980861248,0.950344499881207,3.463203463203463,15.675552517657785,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, JR Lukenbill, Trent Grunewald",4.84,4.0,-4.0,2.0,4.84,-4.0,2.0,0.0,-33.057851239669425,-3.5682426404995535,3.9435973862203366,-37.001448625889765,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson",22.15,39.0,9.0,4.0,22.15,9.0,4.0,0.0,16.252821670428894,5.792437650844731,2.865055868589437,13.387765801839457,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, JR Lukenbill, Zavier Castillo",1.67,3.0,1.0,1.0,1.67,1.0,1.0,0.0,23.952095808383234,0.9599232061435086,3.459892561230993,20.49220324715224,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Kelton McEwen, Rashad Rogers",98.47,175.0,0.0,8.0,98.47,0.0,8.0,0.0,0.0,0.0,4.5544785705944175,-4.5544785705944175,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Kelton McEwen, Taveon Vann",2.31,1.0,-1.0,1.0,2.31,-1.0,1.0,0.0,-17.316017316017316,-0.9454029780193807,3.6473055530227043,-20.96332286904002,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Kelton McEwen, Trent Grunewald",18.22,32.0,5.0,5.0,18.22,5.0,5.0,0.0,10.976948408342482,3.435245620061835,3.2168791541500106,7.760069254192471,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson",126.76,220.0,8.0,8.0,126.76,8.0,8.0,0.0,2.5244556642473963,1.918925401775006,3.946154090952487,-1.4216984267050905,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Kelton McEwen, Zavier Castillo",3.9,6.0,-3.0,3.0,3.9,-3.0,3.0,0.0,-30.76923076923077,-2.733485193621868,3.843602004163902,-34.61283277339467,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Luke Paddock, Rashad Rogers",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.2756306726416593,83.6808910664888,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Luke Paddock, Trent Grunewald",1.88,3.0,2.0,1.0,1.88,2.0,1.0,0.0,42.5531914893617,1.9102196752626552,3.370453872605953,39.182737616755745,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Luke Paddock, Tyshawn Teague-Johnson",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.2756306726416593,83.6808910664888,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Luke Paddock, Zavier Castillo",0.5,0.0,-1.0,1.0,0.5,-1.0,1.0,0.0,-80.0,-0.9876543209876543,3.6323185543372154,-83.63231855433722,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Rashad Rogers, Trent Grunewald",17.05,28.0,8.0,4.0,17.05,8.0,4.0,0.0,18.768328445747798,5.6091148115688,2.9249422088031323,15.843386236944665,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson",123.58,220.0,10.0,8.0,123.58,10.0,8.0,0.0,3.236769703835572,2.4452867098667324,3.6545792508112536,-0.41780954697568173,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Rashad Rogers, Zavier Castillo",12.379999999999999,14.0,-17.0,5.0,12.379999999999999,-17.0,5.0,0.0,-54.927302100161555,-12.982054219167622,5.226196308998857,-60.15349840916041,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",3.04,0.0,-5.0,1.0,3.04,-5.0,1.0,0.0,-65.78947368421052,-4.646840148698884,4.018723598584313,-69.80819728279484,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Trent Grunewald, Tyshawn Teague-Johnson",13.5,22.0,5.0,2.0,13.5,5.0,2.0,0.0,14.814814814814813,3.7383177570093458,3.1813609675080117,11.633453847306802,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Trent Grunewald, Zavier Castillo",11.879999999999999,22.0,-2.0,5.0,11.879999999999999,-2.0,5.0,0.0,-6.734006734006734,-1.5420200462606015,3.821863857752091,-10.555870591758826,UWW,UW-River Falls Falcons,True
+"Isaiah Robinson, Tyshawn Teague-Johnson, Zavier Castillo",7.8,11.0,-7.0,4.0,7.8,-7.0,4.0,0.0,-35.8974358974359,-5.857740585774059,4.247558807913387,-40.14499470534928,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Kelton McEwen, Luke Paddock",6.07,8.0,-1.0,2.0,6.07,-1.0,2.0,0.0,-6.5897858319604605,-0.8682439765574126,3.678837487353996,-10.268623319314457,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Kelton McEwen, Rashad Rogers",30.12,46.0,-10.0,5.0,30.12,-10.0,5.0,0.0,-13.280212483399733,-5.704506560182544,4.7703653223647375,-18.05057780576447,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Kelton McEwen, Taveon Vann",7.51,16.0,5.0,2.0,7.51,5.0,2.0,0.0,26.63115845539281,4.209640075773521,3.137399649349451,23.49375880604336,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Kelton McEwen, Trent Grunewald",11.32,17.0,-13.0,4.0,11.32,-13.0,4.0,0.0,-45.936395759717314,-10.132501948558069,4.8409244303768,-50.777320190094116,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",31.78,43.0,-11.0,6.0,31.78,-11.0,6.0,0.0,-13.845185651353052,-6.129841181387573,4.887466093203978,-18.73265174455703,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Kelton McEwen, Zavier Castillo",17.259999999999998,33.0,-1.0,5.0,17.259999999999998,-1.0,5.0,0.0,-2.317497103128621,-0.6985679357317499,3.7759894272296037,-6.093486530358225,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Luke Paddock, Rashad Rogers",6.83,13.0,3.0,2.0,6.83,3.0,2.0,0.0,17.569546120058565,2.5624599615631007,3.316749585406302,14.252796534652262,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",4.02,7.0,5.0,3.0,4.02,5.0,3.0,0.0,49.75124378109453,4.543389368468878,3.11234180836213,46.6389019727324,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Luke Paddock, Zavier Castillo",3.57,3.0,-10.0,1.0,3.57,-10.0,1.0,0.0,-112.04481792717088,-9.180628873077806,4.4808193498239675,-116.52563727699484,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Rashad Rogers, Trent Grunewald",3.72,8.0,0.0,1.0,3.72,0.0,1.0,0.0,0.0,0.0,3.5675898186475177,-3.5675898186475177,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson",7.03,5.0,-14.0,4.0,7.03,-14.0,4.0,0.0,-79.65860597439544,-11.907293217095472,4.885242879528066,-84.5438488539235,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Rashad Rogers, Zavier Castillo",13.96,31.0,10.0,3.0,13.96,10.0,3.0,0.0,28.653295128939824,7.412898443291327,2.7164367843008685,25.936858344638956,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Trent Grunewald, Tyshawn Teague-Johnson",1.9,0.0,-6.0,1.0,1.9,-6.0,1.0,0.0,-126.31578947368422,-5.727923627684964,4.099387369332027,-130.41517684301624,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Trent Grunewald, Zavier Castillo",3.72,8.0,0.0,1.0,3.72,0.0,1.0,0.0,0.0,0.0,3.5675898186475177,-3.5675898186475177,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Trent Grunewald, Zay Howard",0.9,0.0,0.0,1.0,0.9,0.0,1.0,0.0,0.0,0.0,3.5447294871503554,-3.5447294871503554,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Tyshawn Teague-Johnson, Zavier Castillo",2.75,5.0,-3.0,1.0,2.75,-3.0,1.0,0.0,-43.63636363636363,-2.807017543859649,3.833515881708653,-47.46987951807229,UWW,UW-River Falls Falcons,True
+"JR Lukenbill, Tyshawn Teague-Johnson, Zay Howard",0.9,0.0,0.0,1.0,0.9,0.0,1.0,0.0,0.0,0.0,3.5447294871503554,-3.5447294871503554,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Luke Paddock, Mikey Wildes",0.02,0.0,0.0,1.0,0.02,0.0,1.0,0.0,0.0,0.0,3.537655622831485,-3.537655622831485,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Luke Paddock, Rashad Rogers",5.6,5.0,-11.0,3.0,5.6,-11.0,3.0,0.0,-78.57142857142858,-9.649122807017545,4.593582764877466,-83.16501133630605,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Luke Paddock, Trent Grunewald",2.5,2.0,2.0,2.0,2.5,2.0,2.0,0.0,32.0,1.8823529411764706,3.3752195032954004,28.6247804967046,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson",26.830000000000002,52.0,5.0,3.0,26.830000000000002,5.0,3.0,0.0,7.454342154304881,2.992667963489451,3.283755070504153,4.170587083800728,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Luke Paddock, Zavier Castillo",6.21,11.0,7.0,1.0,6.21,7.0,1.0,0.0,45.08856682769726,6.0592945249945895,2.9440176641059845,42.14454916359127,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Luke Paddock, Zay Howard",0.02,0.0,0.0,1.0,0.02,0.0,1.0,0.0,0.0,0.0,3.537655622831485,-3.537655622831485,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Mikey Wildes, Trent Grunewald",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,3.446946504297344,1996.5530534957027,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Mikey Wildes, Zay Howard",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,3.446946504297344,1996.5530534957027,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Rashad Rogers, Trent Grunewald",34.83,59.0,-2.0,7.0,34.83,-2.0,7.0,0.0,-2.2968705139247776,-1.0690899371909661,4.037817608824109,-6.3346881227488865,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson",140.47,228.0,-13.0,11.0,140.47,-13.0,11.0,0.0,-3.7018580479817755,-2.881365323876545,6.921336350326102,-10.623194398307877,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Rashad Rogers, Zavier Castillo",33.45,59.0,4.0,6.0,33.45,4.0,6.0,0.0,4.783258594917788,2.1783526208304966,3.435245620061834,1.348012974855954,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson",1.47,0.0,-2.0,1.0,1.47,-2.0,1.0,0.0,-54.42176870748299,-1.9291053773812394,3.7313432835820897,-58.15311199106508,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson",22.4,39.0,0.0,3.0,22.4,0.0,3.0,0.0,0.0,0.0,3.7267971045653265,-3.7267971045653265,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Trent Grunewald, Zavier Castillo",19.82,40.0,15.0,7.0,19.82,15.0,7.0,0.0,30.27245206861756,10.030090270812437,2.2793646271101933,27.993087441507367,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Trent Grunewald, Zay Howard",0.02,1.0,1.0,1.0,0.02,1.0,1.0,0.0,2000.0,0.9995002498750625,3.446946504297344,1996.5530534957027,UWW,UW-River Falls Falcons,True
+"Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",29.38,52.0,2.0,7.0,29.38,2.0,7.0,0.0,2.7229407760381212,1.153070049005477,3.595636646339982,-0.8726958703018606,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Mikey Wildes, Trent Grunewald",1.67,3.0,-1.0,1.0,1.67,-1.0,1.0,0.0,-23.952095808383234,-0.9599232061435086,3.641992169716835,-27.59408797810007,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Mikey Wildes, Zavier Castillo",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,3.6505510050423235,-18.465365819857137,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Mikey Wildes, Zay Howard",2.7199999999999998,5.0,-1.0,1.0,2.7199999999999998,-1.0,1.0,0.0,-14.705882352941178,-0.9363295880149813,3.650717594177106,-18.356599947118283,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Rashad Rogers, Trent Grunewald",1.38,3.0,3.0,1.0,1.38,3.0,1.0,0.0,86.95652173913045,2.899951667472209,3.2756306726416593,83.6808910664888,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",4.0,4.0,-5.0,4.0,4.0,-5.0,4.0,0.0,-50.0,-4.545454545454545,4.027552117897434,-54.027552117897436,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Rashad Rogers, Zavier Castillo",0.45,0.0,0.0,1.0,0.45,0.0,1.0,0.0,0.0,0.0,3.5411086393971036,-3.5411086393971036,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson",6.23,14.0,11.0,2.0,6.23,11.0,2.0,0.0,70.62600321027287,9.517629245078952,2.5761339589658663,68.049869251307,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Trent Grunewald, Zavier Castillo",9.48,16.0,8.0,3.0,9.48,8.0,3.0,0.0,33.755274261603375,6.467259498787389,2.8736298115918517,30.881644450011525,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Trent Grunewald, Zay Howard",1.67,3.0,-1.0,1.0,1.67,-1.0,1.0,0.0,-23.952095808383234,-0.9599232061435086,3.641992169716835,-27.59408797810007,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo",15.61,34.0,24.0,2.0,15.61,24.0,2.0,0.0,61.49903907751441,17.263082179464124,1.4105035497672669,60.08853552774714,UWW,UW-River Falls Falcons,True
+"Luke Paddock, Zavier Castillo, Zay Howard",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,3.6505510050423235,-18.465365819857137,UWW,UW-River Falls Falcons,True
+"Mikey Wildes, Trent Grunewald, Tyshawn Teague-Johnson",0.75,3.0,-3.0,1.0,0.75,-3.0,1.0,0.0,-160.0,-2.94478527607362,3.816100308922406,-163.81610030892242,UWW,UW-River Falls Falcons,True
+"Mikey Wildes, Trent Grunewald, Zavier Castillo",2.4,6.0,-4.0,2.0,2.4,-4.0,2.0,0.0,-66.66666666666667,-3.7735849056603774,3.9216580405389996,-70.58832470720567,UWW,UW-River Falls Falcons,True
+"Mikey Wildes, Trent Grunewald, Zay Howard",1.67,4.0,0.0,1.0,1.67,0.0,1.0,0.0,0.0,0.0,3.5509423654739143,-3.5509423654739143,UWW,UW-River Falls Falcons,True
+"Mikey Wildes, Tyshawn Teague-Johnson, Zavier Castillo",0.75,3.0,-3.0,1.0,0.75,-3.0,1.0,0.0,-160.0,-2.94478527607362,3.816100308922406,-163.81610030892242,UWW,UW-River Falls Falcons,True
+"Mikey Wildes, Zavier Castillo, Zay Howard",2.7,5.0,-1.0,1.0,2.7,-1.0,1.0,0.0,-14.814814814814813,-0.9367681498829039,3.6505510050423235,-18.465365819857137,UWW,UW-River Falls Falcons,True
+"Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson",18.88,29.0,2.0,3.0,18.88,2.0,3.0,0.0,4.237288135593221,1.3586956521739133,3.5061950676363978,0.7310930679568228,UWW,UW-River Falls Falcons,True
+"Rashad Rogers, Trent Grunewald, Zavier Castillo",13.96,20.0,-4.0,6.0,13.96,-4.0,6.0,0.0,-11.46131805157593,-2.965159377316531,4.027820059480598,-15.489138111056528,UWW,UW-River Falls Falcons,True
+"Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",26.32,42.0,2.0,6.0,26.32,2.0,6.0,0.0,3.03951367781155,1.2062726176115803,3.5691031422576986,-0.5295894644461487,UWW,UW-River Falls Falcons,True
+"Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",8.02,22.0,2.0,3.0,8.02,2.0,3.0,0.0,9.975062344139651,1.6659725114535613,3.418250687114581,6.5568116570250705,UWW,UW-River Falls Falcons,True
+"Trent Grunewald, Tyshawn Teague-Johnson, Zay Howard",1.15,0.0,-2.0,1.0,1.15,-2.0,1.0,0.0,-69.56521739130436,-1.9441069258809236,3.7286285922153506,-73.2938459835197,UWW,UW-River Falls Falcons,True
+"Trent Grunewald, Zavier Castillo, Zay Howard",1.9,3.0,-3.0,2.0,1.9,-3.0,2.0,0.0,-63.15789473684211,-2.863961813842482,3.826094878043225,-66.98398961488533,UWW,UW-River Falls Falcons,True
+"Tyshawn Teague-Johnson, Zavier Castillo, Zay Howard",0.25,0.0,-2.0,1.0,0.25,-2.0,1.0,0.0,-320.0,-1.9875776397515525,3.7210146571674905,-323.7210146571675,UWW,UW-River Falls Falcons,True
+"Arhan Bayramlar, Brody Variano, Daniel Cleary",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Brody Variano, Drew Tengblad",0.6,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Brody Variano, Kyle Steinke",2.8000000000000003,3.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Brody Variano, Micah Thompson",2.5,3.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Brody Variano, Owen Havlik",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Brody Variano, Reid Tengblad",2.8000000000000003,3.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Daniel Cleary, Drew Tengblad",26.3,44.0,1.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Daniel Cleary, Ethan Martin",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Daniel Cleary, Jacob Hoefs",23.0,20.0,-28.0,6.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Daniel Cleary, Kyle Steinke",6.3,9.0,-3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Daniel Cleary, Micah Thompson",36.199999999999996,60.0,-11.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Daniel Cleary, Owen Havlik",44.0,83.0,-5.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Daniel Cleary, Reggie Postel",33.2,78.0,18.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Ethan Martin",2.1,4.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Jacob Hoefs",32.2,46.0,-2.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Jumarion Zelee",2.5,5.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Kyle Steinke",23.7,42.0,0.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Micah Thompson",64.9,113.0,-2.0,7.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Owen Havlik",58.1,103.0,-5.0,7.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Reggie Postel",55.8,118.0,23.0,7.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Drew Tengblad, Reid Tengblad",30.8,44.0,15.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Ethan Martin, Jacob Hoefs",3.6,8.0,4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Ethan Martin, Jamil Aziz",2.2,6.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Ethan Martin, Jumarion Zelee",1.1,1.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Ethan Martin, Kyle Steinke",6.8,17.0,7.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Ethan Martin, Micah Thompson",6.7,15.0,6.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Ethan Martin, Owen Havlik",1.5999999999999999,4.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Ethan Martin, Reggie Postel",3.0,8.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jacob Hoefs, Kyle Steinke",18.5,24.0,0.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jacob Hoefs, Micah Thompson",41.1,58.0,-2.0,6.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jacob Hoefs, Owen Havlik",39.3,56.0,-16.0,6.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jacob Hoefs, Reid Tengblad",10.0,16.0,8.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jamil Aziz, Jumarion Zelee",0.8,0.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jamil Aziz, Kyle Steinke",2.2,6.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jamil Aziz, Reggie Postel",1.4,6.0,4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jumarion Zelee, Kyle Steinke",0.8,0.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jumarion Zelee, Micah Thompson",2.5,5.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Jumarion Zelee, Owen Havlik",2.2,4.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Kyle Steinke, Micah Thompson",34.2,64.0,4.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Kyle Steinke, Owen Havlik",16.0,27.0,-2.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Kyle Steinke, Reggie Postel",28.8,62.0,7.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Kyle Steinke, Reid Tengblad",17.7,25.0,-6.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Micah Thompson, Owen Havlik",154.6,276.0,-11.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Micah Thompson, Reggie Postel",136.6,269.0,22.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Micah Thompson, Reid Tengblad",96.7,166.0,20.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Owen Havlik, Reggie Postel",125.0,249.0,29.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Owen Havlik, Reid Tengblad",87.2,149.0,20.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Arhan Bayramlar, Reggie Postel, Reid Tengblad",92.0,167.0,30.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Evan Rogge, Ian Johnson",1.2,2.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Evan Rogge, Treyton Bahr",1.2,2.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Evan Rogge, Weston Schult",1.2,2.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Ian Johnson, Jacob Hoefs",1.3,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Ian Johnson, Jamil Aziz",1.3,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Ian Johnson, Robbie Angiulli",0.8,2.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Ian Johnson, Treyton Bahr",2.0,4.0,4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Ian Johnson, Weston Schult",3.3,4.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Jacob Hoefs, Jamil Aziz",1.3,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Jacob Hoefs, Weston Schult",1.3,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Jamil Aziz, Weston Schult",1.3,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Robbie Angiulli, Treyton Bahr",0.8,2.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Robbie Angiulli, Weston Schult",0.8,2.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ben Evans, Treyton Bahr, Weston Schult",2.0,4.0,4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Drew Tengblad",6.0,14.0,7.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Ethan Martin",2.9,8.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Evan Clausen",0.7,3.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Jacob Hoefs",5.5,14.0,10.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Jumarion Zelee",1.2,3.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Kyle Steinke",2.2,5.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Micah Thompson",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Daniel Cleary, Owen Havlik",1.9000000000000001,4.0,4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Ethan Martin",8.0,18.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Jacob Hoefs",11.9,18.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Jamil Aziz",1.8,3.0,-4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Jumarion Zelee",4.7,6.0,-6.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Kyle Steinke",12.6,18.0,-2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Micah Thompson",15.700000000000001,25.0,-10.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Owen Havlik",7.4,12.0,-6.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Reggie Postel",12.3,27.0,-5.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Drew Tengblad, Reid Tengblad",7.5,12.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Evan Clausen",2.3000000000000003,4.0,-5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Jacob Hoefs",3.6999999999999997,9.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Jamil Aziz",2.2,4.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Jumarion Zelee",3.4000000000000004,7.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Kyle Steinke",1.7999999999999998,3.0,1.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Micah Thompson",6.3,13.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Reggie Postel",5.0,9.0,1.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ethan Martin, Reid Tengblad",0.7,0.0,-4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Ian Johnson",1.6,1.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Jacob Hoefs",0.7999999999999999,3.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Jamil Aziz",3.8000000000000003,5.0,-4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Jumarion Zelee",2.6,4.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Kyle Steinke",0.7,3.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Micah Thompson",2.5,5.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Owen Havlik",2.5,5.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Reggie Postel",2.5,5.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Reid Tengblad",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Clausen, Weston Schult",1.2,1.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Rogge, Ian Johnson",3.5,10.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Rogge, Jamil Aziz",3.5,10.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Rogge, Kyle Steinke",0.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Evan Rogge, Weston Schult",2.6,8.0,4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ian Johnson, Jamil Aziz",5.1,11.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ian Johnson, Jumarion Zelee",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ian Johnson, Kyle Steinke",0.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Ian Johnson, Weston Schult",3.8,9.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jacob Hoefs, Jamil Aziz",1.8,5.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jacob Hoefs, Kyle Steinke",9.200000000000001,15.0,8.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jacob Hoefs, Micah Thompson",4.4,6.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jacob Hoefs, Owen Havlik",4.0,11.0,11.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jacob Hoefs, Reid Tengblad",3.1,3.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jamil Aziz, Jumarion Zelee",2.6,4.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jamil Aziz, Kyle Steinke",4.9,17.0,10.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jamil Aziz, Owen Havlik",5.800000000000001,18.0,7.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jamil Aziz, Reggie Postel",4.0,13.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jamil Aziz, Weston Schult",3.8,9.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jumarion Zelee, Kyle Steinke",1.8,2.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jumarion Zelee, Micah Thompson",5.3,5.0,-5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Jumarion Zelee, Owen Havlik",5.3,5.0,-5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Kyle Steinke, Micah Thompson",23.7,43.0,12.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Kyle Steinke, Owen Havlik",16.5,38.0,22.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Kyle Steinke, Reggie Postel",22.400000000000002,52.0,19.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Kyle Steinke, Reid Tengblad",10.9,19.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Micah Thompson, Owen Havlik",19.0,33.0,7.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Micah Thompson, Reggie Postel",24.6,52.0,15.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Micah Thompson, Reid Tengblad",6.1,13.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Owen Havlik, Reggie Postel",17.1,39.0,12.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Owen Havlik, Reid Tengblad",0.3,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Brody Variano, Reggie Postel, Reid Tengblad",6.8999999999999995,16.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Drew Tengblad, Ethan Martin",2.9,8.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Drew Tengblad, Jacob Hoefs",37.3,65.0,-4.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Drew Tengblad, Jumarion Zelee",23.400000000000002,47.0,-2.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Drew Tengblad, Kyle Steinke",19.900000000000002,43.0,1.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Drew Tengblad, Micah Thompson",13.8,15.0,-9.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Drew Tengblad, Owen Havlik",22.9,45.0,9.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Drew Tengblad, Reggie Postel",26.0,52.0,6.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Ethan Martin, Jacob Hoefs",1.9,5.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Ethan Martin, Jumarion Zelee",1.2,3.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Ethan Martin, Owen Havlik",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Evan Clausen, Jacob Hoefs",0.7,3.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Evan Clausen, Kyle Steinke",0.7,3.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jacob Hoefs, Jumarion Zelee",19.6,46.0,11.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jacob Hoefs, Kyle Steinke",11.5,32.0,3.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jacob Hoefs, Micah Thompson",33.0,46.0,-8.0,6.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jacob Hoefs, Owen Havlik",34.4,51.0,-7.0,6.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jacob Hoefs, Reggie Postel",11.3,21.0,1.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jumarion Zelee, Kyle Steinke",15.3,39.0,7.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jumarion Zelee, Micah Thompson",12.2,20.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jumarion Zelee, Owen Havlik",13.9,25.0,3.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Jumarion Zelee, Reggie Postel",12.200000000000001,18.0,-6.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Kyle Steinke, Micah Thompson",3.2,7.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Kyle Steinke, Owen Havlik",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Kyle Steinke, Reggie Postel",12.3,21.0,4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Micah Thompson, Owen Havlik",42.699999999999996,79.0,-2.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Micah Thompson, Reggie Postel",37.7,76.0,1.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Daniel Cleary, Owen Havlik, Reggie Postel",37.4,85.0,15.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Ethan Martin, Jacob Hoefs",7.8999999999999995,19.0,8.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Ethan Martin, Jamil Aziz",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Ethan Martin, Jumarion Zelee",7.3,19.0,8.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Ethan Martin, Micah Thompson",10.3,21.0,6.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Ethan Martin, Owen Havlik",2.8000000000000003,5.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Ethan Martin, Reggie Postel",9.7,23.0,6.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Ethan Martin, Reid Tengblad",5.7,15.0,7.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jacob Hoefs, Jamil Aziz",0.0,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jacob Hoefs, Jumarion Zelee",26.3,54.0,10.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jacob Hoefs, Kyle Steinke",25.3,43.0,-2.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jacob Hoefs, Micah Thompson",47.7,78.0,9.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jacob Hoefs, Owen Havlik",33.0,62.0,13.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jacob Hoefs, Reggie Postel",9.2,21.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jacob Hoefs, Reid Tengblad",8.0,11.0,8.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jamil Aziz, Jumarion Zelee",1.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jamil Aziz, Micah Thompson",1.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jamil Aziz, Owen Havlik",3.7,5.0,-5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jamil Aziz, Reggie Postel",1.8,3.0,-4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jumarion Zelee, Kyle Steinke",19.4,44.0,4.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jumarion Zelee, Micah Thompson",47.9,76.0,-8.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jumarion Zelee, Owen Havlik",49.0,84.0,2.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jumarion Zelee, Reggie Postel",31.0,50.0,-16.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Jumarion Zelee, Reid Tengblad",17.0,39.0,23.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Kyle Steinke, Micah Thompson",25.5,48.0,3.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Kyle Steinke, Owen Havlik",3.9,8.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Kyle Steinke, Reggie Postel",32.5,69.0,8.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Kyle Steinke, Reid Tengblad",13.3,21.0,0.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Micah Thompson, Owen Havlik",85.1,148.0,-20.0,7.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Micah Thompson, Reggie Postel",79.1,154.0,-10.0,7.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Micah Thompson, Reid Tengblad",32.9,55.0,18.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Owen Havlik, Reggie Postel",63.4,120.0,-10.0,7.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Owen Havlik, Reid Tengblad",32.2,53.0,23.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Drew Tengblad, Reggie Postel, Reid Tengblad",33.8,65.0,17.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Evan Clausen, Jacob Hoefs",1.3,3.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Evan Clausen, Jamil Aziz",3.4000000000000004,7.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Evan Clausen, Jumarion Zelee",2.4000000000000004,5.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Evan Clausen, Reid Tengblad",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Evan Clausen, Weston Schult",1.0,2.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Jamil Aziz",1.2,3.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Jumarion Zelee",0.30000000000000004,1.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Kyle Steinke",1.6,5.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Micah Thompson",7.8,19.0,10.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Owen Havlik",0.2,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Reggie Postel",2.4,7.0,4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Reid Tengblad",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jacob Hoefs, Weston Schult",1.0,2.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jamil Aziz, Jumarion Zelee",4.300000000000001,8.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jamil Aziz, Kyle Steinke",3.3,9.0,4.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jamil Aziz, Reggie Postel",2.5,9.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jamil Aziz, Weston Schult",1.0,2.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jumarion Zelee, Kyle Steinke",6.7,14.0,0.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jumarion Zelee, Micah Thompson",4.7,10.0,0.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jumarion Zelee, Owen Havlik",2.2,5.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jumarion Zelee, Reggie Postel",9.4,24.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Jumarion Zelee, Reid Tengblad",6.2,17.0,8.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Kyle Steinke, Micah Thompson",11.5,23.0,4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Kyle Steinke, Owen Havlik",4.0,6.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Kyle Steinke, Reggie Postel",13.299999999999999,27.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Kyle Steinke, Reid Tengblad",2.3,4.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Micah Thompson, Owen Havlik",3.4,4.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Micah Thompson, Reggie Postel",14.7,27.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Owen Havlik, Reggie Postel",3.1999999999999997,2.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Owen Havlik, Reid Tengblad",3.4000000000000004,7.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ethan Martin, Reggie Postel, Reid Tengblad",5.8,14.0,1.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Ian Johnson, Jacob Hoefs",1.0,0.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Ian Johnson, Jamil Aziz",2.6,1.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Ian Johnson, Jumarion Zelee",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Ian Johnson, Weston Schult",2.2,1.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Jacob Hoefs, Jamil Aziz",2.2,3.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Jacob Hoefs, Jumarion Zelee",0.2,1.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Jacob Hoefs, Kyle Steinke",0.7,3.0,3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Jacob Hoefs, Reid Tengblad",0.1,0.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Jacob Hoefs, Weston Schult",2.0,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Jamil Aziz, Jumarion Zelee",2.8000000000000003,5.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Jamil Aziz, Weston Schult",3.2,3.0,-2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Micah Thompson, Owen Havlik",2.5,5.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Micah Thompson, Reggie Postel",2.5,5.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Clausen, Owen Havlik, Reggie Postel",2.5,5.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Ian Johnson, Jamil Aziz",3.5,10.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Ian Johnson, Kyle Steinke",0.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Ian Johnson, Robbie Angiulli",1.8,4.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Ian Johnson, Treyton Bahr",3.0,6.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Ian Johnson, Weston Schult",5.6,14.0,6.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Jamil Aziz, Kyle Steinke",0.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Jamil Aziz, Weston Schult",2.6,8.0,4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Robbie Angiulli, Treyton Bahr",1.8,4.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Robbie Angiulli, Weston Schult",1.8,4.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Evan Rogge, Treyton Bahr, Weston Schult",3.0,6.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Jacob Hoefs, Jamil Aziz",2.3,0.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Jacob Hoefs, Weston Schult",2.3,0.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Jamil Aziz, Jumarion Zelee",0.4,0.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Jamil Aziz, Kyle Steinke",0.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Jamil Aziz, Weston Schult",6.1,9.0,0.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Robbie Angiulli, Treyton Bahr",2.6,6.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Robbie Angiulli, Weston Schult",2.6,6.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Ian Johnson, Treyton Bahr, Weston Schult",3.8,8.0,4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Jamil Aziz, Jumarion Zelee",0.2,1.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Jamil Aziz, Kyle Steinke",1.8,5.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Jamil Aziz, Owen Havlik",1.8,5.0,5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Jamil Aziz, Weston Schult",3.3,2.0,-3.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Jumarion Zelee, Kyle Steinke",13.4,39.0,10.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Jumarion Zelee, Micah Thompson",22.2,40.0,11.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Jumarion Zelee, Owen Havlik",18.599999999999998,34.0,12.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Kyle Steinke, Micah Thompson",24.6,45.0,15.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Kyle Steinke, Owen Havlik",13.299999999999999,22.0,5.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Kyle Steinke, Reggie Postel",1.4,4.0,-1.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Kyle Steinke, Reid Tengblad",6.2,9.0,0.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Micah Thompson, Owen Havlik",53.5,88.0,-8.0,6.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Micah Thompson, Reggie Postel",20.2,43.0,-1.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Micah Thompson, Reid Tengblad",9.2,18.0,-2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Owen Havlik, Reggie Postel",11.799999999999999,23.0,-4.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Owen Havlik, Reid Tengblad",11.2,20.0,0.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jacob Hoefs, Reggie Postel, Reid Tengblad",4.3,10.0,-5.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Jumarion Zelee, Kyle Steinke",1.9000000000000001,3.0,0.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Jumarion Zelee, Micah Thompson",1.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Jumarion Zelee, Owen Havlik",1.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Jumarion Zelee, Reggie Postel",1.1,3.0,1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Kyle Steinke, Owen Havlik",4.0,15.0,11.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Kyle Steinke, Reggie Postel",4.7,19.0,11.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Micah Thompson, Owen Havlik",1.9,2.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jamil Aziz, Owen Havlik, Reggie Postel",4.0,13.0,2.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Kyle Steinke, Micah Thompson",33.8,60.0,11.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Kyle Steinke, Owen Havlik",17.7,30.0,11.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Kyle Steinke, Reggie Postel",32.3,56.0,6.0,4.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Kyle Steinke, Reid Tengblad",1.8,4.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Micah Thompson, Owen Havlik",62.7,108.0,11.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Micah Thompson, Reggie Postel",42.4,67.0,-10.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Micah Thompson, Reid Tengblad",11.899999999999999,24.0,12.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Owen Havlik, Reggie Postel",36.4,59.0,-5.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Owen Havlik, Reid Tengblad",14.5,31.0,21.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Jumarion Zelee, Reggie Postel, Reid Tengblad",10.1,20.0,3.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Kyle Steinke, Micah Thompson, Owen Havlik",48.1,84.0,18.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Kyle Steinke, Micah Thompson, Reggie Postel",65.2,124.0,15.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Kyle Steinke, Micah Thompson, Reid Tengblad",12.5,24.0,-1.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Kyle Steinke, Owen Havlik, Reggie Postel",38.6,75.0,21.0,5.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Kyle Steinke, Owen Havlik, Reid Tengblad",2.9,4.0,-1.0,1.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Kyle Steinke, Reggie Postel, Reid Tengblad",21.8,43.0,1.0,3.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Micah Thompson, Owen Havlik, Reggie Postel",182.7,345.0,17.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Micah Thompson, Owen Havlik, Reid Tengblad",98.6,175.0,18.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Micah Thompson, Reggie Postel, Reid Tengblad",99.6,185.0,22.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Owen Havlik, Reggie Postel, Reid Tengblad",86.3,155.0,16.0,8.0,,,,,,,,,Opponent,UW-River Falls Falcons,False
+"Robbie Angiulli, Treyton Bahr, Weston Schult",2.6,6.0,2.0,2.0,,,,,,,,,Opponent,UW-River Falls Falcons,False

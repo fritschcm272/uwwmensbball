@@ -69,7 +69,7 @@ Wisconsin-(Oshkosh) Titans,H2,791.0,UW-Whitewater,Joey LaChapell,Make 3 Pts,,Bal
 Wisconsin-(Oshkosh) Titans,H2,775.0,UW-Whitewater,Luke Bara,Miss 2 Pts,,Ball Screen,Offense,2026-01-03,0,Ball Screen,bs:press(rj)(switch),,,Half court
 Wisconsin-(Oshkosh) Titans,H2,764.0,UW-Whitewater,Brandon Beck,Turnover,,5 Out Motion,Offense,2026-01-03,0,Motion,5out(bs):m2m(tl),Ball Screen,,Half court
 Wisconsin-(Oshkosh) Titans,H2,713.0,UW-Whitewater,Jonah Rindfleisch,Foul,,5 Out,Offense,2026-01-03,1.75,5 Out,5out:m2m,,,Half court
-Wisconsin-(Oshkosh) Titans,H2,645.0,UW-Whitewater,Brock Marino,Foul,,5 Out Motion,Offense,2026-01-03,1.04,Motion,5out(ds):press(rj)(switch),Down Screen,,Half court
+Wisconsin-(Oshkosh) Titans,H2,645.0,UW-Whitewater,Brock Marino,Foul,,5 Out Motion,Offense,2026-01-03,1.03,Motion,5out(ds):press(rj)(switch),Down Screen,,Half court
 Wisconsin-(Oshkosh) Titans,H2,628.0,UW-Whitewater,Carter Thomas,Turnover,,Ball Screen,Offense,2026-01-03,0,Ball Screen,bs:switch(stay),,,Half court
 Wisconsin-(Oshkosh) Titans,H2,566.0,UW-Whitewater,Jake Quast,Miss 2 Pts,,Ball Screen,Offense,2026-01-03,0,Ball Screen,bs:press(rj)(switch),,,Half court
 Wisconsin-(Oshkosh) Titans,H2,552.0,UW-Whitewater,Kelton Mcewen,Miss 2 Pts,,BLOB,Offense,2026-01-03,0,BLOB,blob:m2m,,,BLOB
@@ -104,7 +104,7 @@ Eureka Red Devils,H1,408.0,UW-Whitewater,Brock Marino,Miss 2 Pts,,BLOB Line Moti
 Eureka Red Devils,H1,,UW-Whitewater,Micah Bruer,No Violation,,BLOB,Offense,2025-11-15,,BLOB,UWW M2M: BLOB,,,BLOB
 Eureka Red Devils,H1,359.0,UW-Whitewater,Andrew Coker,Miss 2 Pts,,SLOB,Offense,2025-11-15,0,SLOB,UWW M2M: SLOB,,,SLOB
 Eureka Red Devils,H1,356.0,UW-Whitewater,Jaxson Provost,Miss 3 Pts,,BLOB,Offense,2025-11-15,0,BLOB,UWW M2M: BLOB,,,BLOB
-Eureka Red Devils,H1,286.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-15,1.04,Panther,PANTHER: M2M PRESS,,,Half court
+Eureka Red Devils,H1,286.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-15,1.03,Panther,PANTHER: M2M PRESS,,,Half court
 Eureka Red Devils,H1,237.0,UW-Whitewater,Luke Bara,Make 3 Pts,,Flow,Offense,2025-11-15,3,Flow,FLOW: M2M D,,,Half court
 Eureka Red Devils,H1,178.0,UW-Whitewater,Luke Bara,Make 2 Pts,,Cheetah,Offense,2025-11-15,2,Cheetah,OVER CHEETAH: M2M,,,Half court
 Eureka Red Devils,H1,137.0,UW-Whitewater,Luke Bara,Make 3 Pts,,Flow,Offense,2025-11-15,3,Flow,FLOW: M2M D,,,Half court
@@ -154,7 +154,7 @@ Ripon Redhawks,H1,513.0,UW-Whitewater,Kolby Williams,Miss 2 Pts,,BLOB,Offense,20
 Ripon Redhawks,H1,476.0,UW-Whitewater,Collin Madson,Make 2 Pts,,BLOB Line Curl,Offense,2025-11-07,2,BLOB,BLOB-LINE- CURL- M2M,Curl,,BLOB
 Ripon Redhawks,H1,447.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,Snap,Offense,2025-11-07,0,Snap,SNAP- M2M D,,,Half court
 Ripon Redhawks,H1,413.0,UW-Whitewater,Collin Madson,Make 2 Pts,,P4,Offense,2025-11-07,2,P4,P4: M2M D,,,Half court
-Ripon Redhawks,H1,370.0,UW-Whitewater,Brock Marino,Foul,,BLOB Bot,Offense,2025-11-07,1.04,BLOB,BLOB-LINE- BOT: M2M D,,,BLOB
+Ripon Redhawks,H1,370.0,UW-Whitewater,Brock Marino,Foul,,BLOB Bot,Offense,2025-11-07,1.03,BLOB,BLOB-LINE- BOT: M2M D,,,BLOB
 Ripon Redhawks,H1,361.0,UW-Whitewater,Collin Madson,Make 3 Pts,,BLOB Line Curl,Offense,2025-11-07,3,BLOB,BLOB-LINE-CURL- M2M,Curl,,BLOB
 Ripon Redhawks,H1,231.0,UW-Whitewater,Isaac Verges,Turnover,,5 Out DHO,Offense,2025-11-07,0,5 Out,5 OUT- DHO- PASS-FLAIR- RS BS: M2M D SOFT HEDGE,DHO | Pass | Flare | Ball Screen,Right Side,Half court
 Ripon Redhawks,H1,191.0,UW-Whitewater,Richie Warren,Miss 2 Pts,,Twins,Offense,2025-11-07,0,Twins,TWINS- BS RS: M2M D- SWITCH,Ball Screen,Right Side,Half court
@@ -171,7 +171,7 @@ Ripon Redhawks,H2,1079.0,UW-Whitewater,CJ Brown,Make 3 Pts,,SLOB,Offense,2025-11
 Ripon Redhawks,H2,,UW-Whitewater,Brock Marino,Non Shooting Foul,,Panther,Offense,2025-11-07,,Panther,PANTHER : M2M D,,,Half court
 Ripon Redhawks,H2,1053.0,UW-Whitewater,Collin Madson,Miss 3 Pts,,BLOB Line Curl,Offense,2025-11-07,0,BLOB,BLOB-LINE-CURL: M2M D,,,BLOB
 Ripon Redhawks,H2,1022.0,UW-Whitewater,Michael Asman,Foul,,BLOB,Offense,2025-11-07,2.0,BLOB,UWW M2M- BLOB,,,BLOB
-Ripon Redhawks,H2,965.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-07,1.04,Panther,PANTHER: M2M D,,,Half court
+Ripon Redhawks,H2,965.0,UW-Whitewater,Brock Marino,Foul,,Panther,Offense,2025-11-07,1.03,Panther,PANTHER: M2M D,,,Half court
 Ripon Redhawks,H2,897.0,UW-Whitewater,Seth Bunders,Miss 3 Pts,,BLOB,Offense,2025-11-07,0,BLOB,UWW M2M BLOB,,,BLOB
 Ripon Redhawks,H2,812.0,UW-Whitewater,Jake Quast,Make 3 Pts,,SLOB,Offense,2025-11-07,3,SLOB,SLOB: M2M D,,,SLOB
 Ripon Redhawks,H2,714.0,UW-Whitewater,CJ Brown,Turnover,,SLOB,Offense,2025-11-07,0,SLOB,SLOB: UWW M2MD,,,SLOB
@@ -214,7 +214,7 @@ St. Thomas (TX) Celts,H1,546.0,UW-Whitewater,Collin Madson,Foul,,Twins,Offense,2
 St. Thomas (TX) Celts,H1,512.0,UW-Whitewater,Joey Berezowitz,Turnover,,Flow,Offense,2025-11-14,0,Flow,FLow- M2M Press,,,Half court
 St. Thomas (TX) Celts,H1,449.0,UW-Whitewater,Angel Johnson,0 Pts,,ATO (unspecified),Offense,2025-11-14,0,ATO,UWW M2M: ATO,,,ATO
 St. Thomas (TX) Celts,H1,422.0,UW-Whitewater,Jr Lukenbill,Miss 2 Pts,,5 Out,Offense,2025-11-14,0,5 Out,5 Out- M2M,,,Half court
-St. Thomas (TX) Celts,H1,398.0,UW-Whitewater,Brock Marino,Foul,,Flow,Offense,2025-11-14,1.04,Flow,Flow: M2M Press,,,Transition
+St. Thomas (TX) Celts,H1,398.0,UW-Whitewater,Brock Marino,Foul,,Flow,Offense,2025-11-14,1.03,Flow,Flow: M2M Press,,,Transition
 St. Thomas (TX) Celts,H1,354.0,UW-Whitewater,Charles Gitonga,Miss 2 Pts,,BLOB,Offense,2025-11-14,0,BLOB,UWW M2M-BLOB,,,BLOB
 St. Thomas (TX) Celts,H1,336.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,Flow: M2M Press,,,Half court
 St. Thomas (TX) Celts,H1,307.0,UW-Whitewater,Brock Marino,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,Flow: M2M PRESS,,,Half court
@@ -249,10 +249,10 @@ St. Thomas (TX) Celts,H2,476.0,UW-Whitewater,Collin Madson,Miss 2 Pts,,SLOB,Offe
 St. Thomas (TX) Celts,H2,385.0,UW-Whitewater,Kelton Mcewen,Miss 3 Pts,,Flow Ball Screen,Offense,2025-11-14,0,Flow,FLOW: BS- SWITCH- ICE:M2M PRES,Ball Screen,,Half court
 St. Thomas (TX) Celts,H2,332.0,UW-Whitewater,Richie Warren,Make 2 Pts,,Flow,Offense,2025-11-14,2,Flow,FLOW: M2M PRESS,,,Half court
 St. Thomas (TX) Celts,H2,295.0,UW-Whitewater,Collin Madson,Foul,,Flow,Offense,2025-11-14,1.63,Flow,FLOW; M2M PRESS,,,Half court
-St. Thomas (TX) Celts,H2,272.0,UW-Whitewater,Jr Lukenbill,Foul,,Flow,Offense,2025-11-14,1.11,Flow,FLOW:M2M PRESS,,,Half court
+St. Thomas (TX) Celts,H2,272.0,UW-Whitewater,Jr Lukenbill,Foul,,Flow,Offense,2025-11-14,1.16,Flow,FLOW:M2M PRESS,,,Half court
 St. Thomas (TX) Celts,H2,247.0,UW-Whitewater,Richie Warren,Miss 2 Pts,,5 Out,Offense,2025-11-14,0,5 Out,5 OUT: M2M,,,Half court
 St. Thomas (TX) Celts,H2,197.0,UW-Whitewater,Kelton Mcewen,Make 2 Pts,,Flow,Offense,2025-11-14,2,Flow,FLOW: M2M PRESS- SWITCH,,,Half court
-St. Thomas (TX) Celts,H2,132.0,UW-Whitewater,Kelton Mcewen,Foul,,Flow,Offense,2025-11-14,1.44,Flow,FLOW:M2M PRESS,,,Half court
+St. Thomas (TX) Celts,H2,132.0,UW-Whitewater,Kelton Mcewen,Foul,,Flow,Offense,2025-11-14,1.49,Flow,FLOW:M2M PRESS,,,Half court
 St. Thomas (TX) Celts,H2,115.0,UW-Whitewater,Collin Madson,Make 2 Pts,,Flow,Offense,2025-11-14,2,Flow,FLOW: M2M PRESS- SWITCH,,,Half court
 St. Thomas (TX) Celts,H2,72.0,UW-Whitewater,Collin Madson,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,FLOW: M2M PRESS- ICE,,,Half court
 St. Thomas (TX) Celts,H2,19.0,UW-Whitewater,Luke Bara,Make 3 Pts,,Flow,Offense,2025-11-14,3,Flow,FLOW: M2M,,,Transition

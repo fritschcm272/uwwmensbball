@@ -1,11 +1,11 @@
 opponent,situation,crash_pct,who_crashes,note,is_sample
-Coe Kohawks,Their missed layup / dunk,31,"Kanyon Bryte (10), Jackson Bowman (7), Kaleb Wilgenbusch (5)",31% offensive rebound on 107 of 122 misses (15 unpaired),False
-Coe Kohawks,Their missed two-point jumper,36,"Kanyon Bryte (6), Amani Robinson (4), Jackson Newell (2)",36% offensive rebound on 50 of 54 misses (4 unpaired),False
-Coe Kohawks,Their missed three,22,"Kanyon Bryte (9), Dominic Rhoden (3), Kaleb Wilgenbusch (2)",22% offensive rebound on 100 of 114 misses (14 unpaired),False
-Coe Kohawks,Their missed free throw,11,"Kanyon Bryte (1), Dominic Rhoden (1), Austin Beeson (1)",11% offensive rebound on 28 of 36 misses (8 unpaired),False
-Coe Kohawks,All their misses,27,"Kanyon Bryte (26), Jackson Bowman (10), Kaleb Wilgenbusch (9)",27% offensive rebound on 285 of 326 misses (41 unpaired),False
-Coe Kohawks,Opponent missed layup / dunk,73,"Kanyon Bryte (14), Jackson Bowman (10), C. Reece Breitenbach (9)",They secure 73% of 88 opponent misses (9 unpaired),False
-Coe Kohawks,Opponent missed two-point jumper,84,"Kanyon Bryte (13), Kaleb Wilgenbusch (10), C. Reece Breitenbach (9)",They secure 84% of 68 opponent misses (7 unpaired),False
-Coe Kohawks,Opponent missed three,68,"Kanyon Bryte (20), Jackson Newell (15), Jackson Bowman (14)",They secure 68% of 131 opponent misses (13 unpaired),False
-Coe Kohawks,Opponent missed free throw,96,"Will Wehr (5), Dominic Rhoden (3), Kanyon Bryte (3)",They secure 96% of 25 opponent misses (6 unpaired),False
-Coe Kohawks,All opponent misses,75,"Kanyon Bryte (50), Jackson Bowman (33), C. Reece Breitenbach (33)",They secure 75% of 312 opponent misses (35 unpaired),False
+UW-River Falls Falcons,Their missed layup / dunk,33,"Micah Thompson (11), Reid Tengblad (5), Drew Tengblad (4)",33% offensive rebound on 110 of 126 misses (16 unpaired),False
+UW-River Falls Falcons,Their missed two-point jumper,42,"Micah Thompson (10), Daniel Cleary (4), Reid Tengblad (3)",42% offensive rebound on 53 of 58 misses (5 unpaired),False
+UW-River Falls Falcons,Their missed three,26,"Micah Thompson (20), Arhan Bayramlar (4), Owen Havlik (3)",26% offensive rebound on 141 of 156 misses (15 unpaired),False
+UW-River Falls Falcons,Their missed free throw,16,"Drew Tengblad (3), Ethan Martin (1)",16% offensive rebound on 25 of 33 misses (8 unpaired),False
+UW-River Falls Falcons,All their misses,30,"Micah Thompson (41), Drew Tengblad (11), Reid Tengblad (9)",30% offensive rebound on 329 of 373 misses (44 unpaired),False
+UW-River Falls Falcons,Opponent missed layup / dunk,72,"Micah Thompson (21), Reid Tengblad (14), Drew Tengblad (11)",They secure 72% of 112 opponent misses (12 unpaired),False
+UW-River Falls Falcons,Opponent missed two-point jumper,75,"Micah Thompson (12), Owen Havlik (6), Reid Tengblad (6)",They secure 75% of 65 opponent misses (5 unpaired),False
+UW-River Falls Falcons,Opponent missed three,78,"Micah Thompson (33), Reid Tengblad (14), Owen Havlik (13)",They secure 78% of 160 opponent misses (17 unpaired),False
+UW-River Falls Falcons,Opponent missed free throw,89,"Micah Thompson (8), Drew Tengblad (7), Jacob Hoefs (5)",They secure 89% of 36 opponent misses (12 unpaired),False
+UW-River Falls Falcons,All opponent misses,77,"Micah Thompson (74), Reid Tengblad (37), Drew Tengblad (25)",They secure 77% of 373 opponent misses (46 unpaired),False

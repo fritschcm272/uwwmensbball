@@ -1,5 +1,6 @@
 opponent,file,severity,check,detail
-Coe Kohawks,scouting_brief_Coe_Kohawks.html,note,numbers,"""0 of 0"" in: ... 0 of 1, pull-up in isolation 0 of 0 (fouled 1), attacks the close..."
-Coe Kohawks,scouting_brief_Coe_Kohawks.html,note,numbers,"""0 of 0"" in: ... 0 of 1, pull-up in isolation 0 of 0 (fouled 1), attacks the close..."
-Coe Kohawks,scouting_brief_Coe_Kohawks.html,problem,consistency,"our offense average (all) is printed as 0.85, 0.87 -- one pool, one number"
-Coe Kohawks,scouting_brief_Coe_Kohawks.html,problem,consistency,"their offense average (all) is printed as 0.84, 0.89 -- one pool, one number"
+UW-River Falls Falcons,scouting_brief_UW_River_Falls_Falcons.html,fixed,same thing on both sides,"removed the ""struggle with"" card naming Snap -- it is also what they are good at"
+UW-River Falls Falcons,scouting_brief_UW_River_Falls_Falcons.html,fixed,current rotation,"removed the key ""Late in games: foul Cleary, Drew Tengblad and Hoefs; don't foul Steinke, Bayraml"" -- Cleary is not in their current rotation"
+UW-River Falls Falcons,scouting_brief_UW_River_Falls_Falcons.html,problem,consistency,"Daniel Cleary heads the ""Best in the clutch"" card but is not in their current rotation"
+UW-River Falls Falcons,scouting_brief_UW_River_Falls_Falcons.html,problem,consistency,"Daniel Cleary heads the ""Best in the clutch"" card but is not in their current rotation"
+UW-River Falls Falcons,scouting_brief_UW_River_Falls_Falcons.html,problem,wording,"36 words in one sentence -- split it: Drives left (9 of 12), mostly to the rim (9 of 12): 1.08 PPP, 5 of 10 shooting · better going right (1.67 v 0.89 PPP) — anticipate the left ..."

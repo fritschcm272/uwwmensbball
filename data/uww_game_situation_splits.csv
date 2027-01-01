@@ -1,3 +1,4 @@
 opponent,situation,ppp,primary_actions,note,is_sample
-Coe Kohawks,Leading by 10+,0.93,"Motion (13x), 77 (4x)",29 Poss (their overall 0.89 PPP),False
-Coe Kohawks,Trailing by 10+,0.9,Motion (30x),30 Poss (their overall 0.89 PPP),False
+UW-River Falls Falcons,Leading by 10+,1.12,"BLOB (19x), Motion (15x)",147 Poss (their overall 0.91 PPP),False
+UW-River Falls Falcons,Trailing by 10+,0.79,"Motion (16x), BLOB (11x)",63 Poss (their overall 0.91 PPP),False
+UW-River Falls Falcons,"Clutch (last 5 min, margin ≤ 8)",0.92,"Horns (2x), DHO (2x)",26 Poss (their overall 0.91 PPP),False

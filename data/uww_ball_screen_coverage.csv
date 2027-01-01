@@ -1,6 +1,8 @@
 opponent,coverage,freq_pct,ppp,fg_pct,note,is_sample
-Coe Kohawks,Drop,45,0.87,39,Big sags to the paint -- Will Wehr pulls up off it,True
-Coe Kohawks,Hard hedge,25,1.05,47,Big shows well but recovers late -- short roll is open behind it,True
-Coe Kohawks,Switch,15,0.95,43,"Switches 1 through 4, not onto Kanyon Bryte",True
-Coe Kohawks,Ice (side ball screens),10,0.62,31,Forces it baseline; help comes from the nail,True
-Coe Kohawks,Blitz,5,1.3,50,Live-ball turnover risk if Zach Strauss splits it,True
+UW-River Falls Falcons,Drop,29,0.75,33.3,8 tagged ball screens -- most often by (no jersey),False
+UW-River Falls Falcons,Over,18,0.4,33.3,5 tagged ball screens -- most often by (no jersey),False
+UW-River Falls Falcons,Switch,18,1.6,50.0,5 tagged ball screens -- most often by (no jersey),False
+UW-River Falls Falcons,Flat Hedge,14,1.0,66.7,4 tagged ball screens -- most often by (no jersey),False
+UW-River Falls Falcons,Under,11,0.67,33.3,3 tagged ball screens -- most often by (no jersey),False
+UW-River Falls Falcons,High Hedge,7,1.0,100.0,2 tagged ball screens -- most often by (no jersey),False
+UW-River Falls Falcons,Jam,4,0.0,0.0,1 tagged ball screen -- most often by (no jersey),False

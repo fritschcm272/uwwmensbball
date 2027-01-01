@@ -1,117 +1,134 @@
 scouted_opponent,side,lineup,top_calls,tagged_possessions,ppp,grouping
-Coe Kohawks,Opponent,"Aleks Jajic, Amani Robinson, Ethan Anderson, Jay Akin, Levi Rubin",Motion (1x),1,3.0,Small / shooting five (no true big)
-Coe Kohawks,Opponent,"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Will Wehr",Motion (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"Aleks Jajic, C. Reece Breitenbach, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte",77 (1x),1,3.0,3G-2W
-Coe Kohawks,Opponent,"Aleks Jajic, C. Reece Breitenbach, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",Motion (1x),1,2.0,3G-2W
-Coe Kohawks,Opponent,"Aleks Jajic, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr","Shuffle (1x), Jungle (1x), 77 (1x)",3,0.0,3G-2W
-Coe Kohawks,Opponent,"Aleks Jajic, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",Motion (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"Amani Robinson, Austin Beeson, Dominic Rhoden, Jackson Bowman, Will Wehr",Motion (1x),1,2.0,4G-1W
-Coe Kohawks,Opponent,"Amani Robinson, Dominic Rhoden, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",Motion (2x),2,1.5,4G-1W
-Coe Kohawks,Opponent,"Austin Beeson, Blake Colvin, Jackson Bowman, Jackson Newell, Will Wehr",Motion (1x),1,0.0,Base five (one big)
-Coe Kohawks,Opponent,"Austin Beeson, Blake Colvin, Jackson Bowman, Kanyon Bryte, Will Wehr",Motion (1x),1,0.0,Two-big lineup
-Coe Kohawks,Opponent,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell","Motion (2x), Post Set (1x), Flex (1x)",5,0.4,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte",Motion (2x),2,1.5,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte",Motion (1x),1,1.0,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, C. Reece Breitenbach, Jackson Bowman, Jackson Newell, Zach Strauss","Motion (1x), pass 5 (1x)",2,1.0,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, C. Reece Breitenbach, Jackson Newell, Kanyon Bryte, Zach Strauss",Motion (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr",Motion (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr","Zaga (1x), Motion (1x)",2,0.0,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",Motion (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"Austin Beeson, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Wyatt Srsen",Motion (1x),1,1.0,Base five (one big)
-Coe Kohawks,Opponent,"Austin Beeson, Jackson Bowman, Kanyon Bryte, Will Wehr, Zach Strauss",Zaga (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"Blake Colvin, Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr",Motion (1x),1,0.0,Base five (one big)
-Coe Kohawks,Opponent,"Blake Colvin, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr",Motion (1x),1,2.0,Two-big lineup
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Jackson Newell, Zach Strauss",UCLA (1x),1,4.0,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte","Over (1x), DS-BS (1x)",2,0.0,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Zach Strauss","Motion (6x), Ram (2x), Zaga (1x)",13,0.62,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte","Zaga (2x), Motion (1x)",3,0.67,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr",Motion (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Dominic Rhoden, Jackson Newell, Kanyon Bryte, Zach Strauss","Motion (2x), pass 5 (1x)",3,1.67,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",Ram (1x),1,0.0,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss","Motion (3x), Chin (1x), Head Tap (1x)",5,0.4,3G-2W
-Coe Kohawks,Opponent,"C. Reece Breitenbach, Jackson Newell, Kanyon Bryte, Will Wehr, Zach Strauss","Set (1x), Over (1x), Jungle (1x)",3,0.0,3G-2W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr","Ram (3x), Motion (3x), UCLA (1x)",11,1.27,3G-2W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Jackson Newell, Will Wehr, Zach Strauss","Ram (1x), 77 (1x)",2,2.5,3G-2W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Joey Cook, Kaleb Wilgenbusch, Kanyon Bryte",Motion (1x),1,1.0,2G-3W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Joey Cook, Kanyon Bryte, Zach Strauss",Motion (2x),2,0.0,2G-3W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr","Motion (7x), Back-Chin-curl (1x), Ram (1x)",17,0.94,3G-2W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Wyatt Srsen","Motion (3x), Ram (1x)",4,1.0,Two-big lineup
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Kaleb Wilgenbusch, Will Wehr, Zach Strauss",Stack Motion (1x),1,2.0,4G-1W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Bowman, Kanyon Bryte, Will Wehr, Zach Strauss","UCLA (2x), Twist (1x), Zaga (1x)",5,0.8,3G-2W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr","Shuffle (2x), Motion (2x)",4,0.5,3G-2W
-Coe Kohawks,Opponent,"Dominic Rhoden, Jackson Newell, Kanyon Bryte, Will Wehr, Zach Strauss",Over (1x),1,2.0,3G-2W
-Coe Kohawks,Opponent,"Ethan Anderson, Jay Akin, Joey Cook, Joseph Haubert, Levi Rubin",Motion (1x),1,3.0,Small / shooting five (no true big)
-Coe Kohawks,Opponent,"Jackson Bowman, Jackson Newell, Kaleb Wilgenbusch, Will Wehr, Zach Strauss","Motion (1x), Snap (1x), Ram (1x)",3,0.0,3G-2W
-Coe Kohawks,Opponent,"Jackson Bowman, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss","Zaga (1x), UCLA (1x)",2,2.0,3G-2W
-Coe Kohawks,Opponent,"Jackson Newell, Joey Cook, Kaleb Wilgenbusch, Kanyon Bryte, Zach Strauss",Motion (2x),2,1.0,2G-3W
-Coe Kohawks,Opponent,"Jackson Newell, Kaleb Wilgenbusch, Kanyon Bryte, Will Wehr, Zach Strauss",DS-BS (1x),1,0.0,3G-2W
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Isaiah Robinson, Trent Grunewald","Motion (2x), Hawkeye (1x), BLOB Box Motion (1x)",4,0.75,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson","Hawkeye (1x), Motion (1x), SLOB Motion (1x)",3,1.33,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald","Motion (8x), Ram (5x), Hawk (3x)",23,0.82,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson","Motion (6x), Twins (2x), Snap (2x)",16,0.8,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson","Motion (1x), Gold (1x), Ram (1x)",3,0.67,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen",Motion (2x),2,1.0,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald","SLOB Motion (1x), Twins (1x), Zona (1x)",5,1.0,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson","Gold (7x), Zona (2x), Motion (2x)",16,0.56,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Trent Grunewald, Zavier Castillo","Motion (2x), Ram (2x)",4,1.25,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Gold (1x), SLOB Motion (1x)",2,0.0,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (2x), Gold (1x)",3,1.0,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson","Motion (3x), Ram 51 (1x)",4,1.0,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Gold (2x), Flow (1x)",7,0.43,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Zavier Castillo","Gold (1x), Motion (1x), Tran-Drag (1x)",3,0.67,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","Motion (1x), BLOB Isolation (1x), Cheetah (1x)",3,0.67,
-Coe Kohawks,UWW,"Brock Marino, Collin Madson, Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo","Motion (4x), Cheetah (1x), Ram 51 (1x)",9,0.56,
-Coe Kohawks,UWW,"Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo","Hawkeye (2x), Motion (2x), Zona (1x)",6,1.33,
-Coe Kohawks,UWW,"Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo","Motion (1x), Snap (1x)",2,0.0,
-Coe Kohawks,UWW,"Brock Marino, Darius Chestnut, Kelton McEwen, Trent Grunewald, Zavier Castillo","Gold (2x), Twins (1x), Motion (1x)",4,1.75,
-Coe Kohawks,UWW,"Brock Marino, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","Flip it-GOLD (1x), WTF (1x)",2,0.0,
-Coe Kohawks,UWW,"Brock Marino, Isaiah Robinson, Luke Paddock, Trent Grunewald, Zavier Castillo",Gold (1x),1,0.0,
-Coe Kohawks,UWW,"Brock Marino, Kelton McEwen, Luke Paddock, Trent Grunewald, Zavier Castillo","Hawk (1x), Motion (1x)",2,1.0,
-Coe Kohawks,UWW,"Brock Marino, Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo","Gold (3x), Hawkeye (1x)",4,1.0,
-Coe Kohawks,UWW,"Brock Marino, Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo","Gold (3x), Hawkeye (1x), Motion (1x)",5,1.5,
-Coe Kohawks,UWW,"Chris Johnson, Luke Paddock, Mikey Wildes, Zavier Castillo, Zay Howard",Motion (1x),1,0.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Kelton McEwen",Isolation (3x),3,0.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers",Motion (2x),2,1.5,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Taveon Vann",Motion (2x),2,1.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Trent Grunewald","Motion (1x), Gold (1x)",2,0.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson","Ram (2x), Pistol (1x), Snap (1x)",4,1.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald",Motion (2x),2,2.5,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","Gold (2x), Motion (2x), Zona (2x)",12,1.36,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo",Motion (2x),2,0.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",Motion (1x),1,0.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers","Motion (2x), Twins (1x), Snap (1x)",8,0.88,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann","Motion (5x), SLOB (2x), Snap (1x)",11,1.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent Grunewald","Motion (1x), Cheetah (1x)",2,1.5,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",Motion (2x),2,0.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",Motion (1x),1,3.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (3x), Hawkeye (1x), Twins (1x)",5,2.0,
-Coe Kohawks,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (8x), Gold (4x), Twins (1x)",15,0.14,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers","Zona (1x), Motion (1x), Gold (1x)",6,0.67,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Taveon Vann",Flow (1x),1,0.0,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Twins (1x), Motion (1x), Gold (1x)",3,0.67,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (6x), Gold (2x), Cheetah (1x)",11,1.0,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Zavier Castillo",Hawk (1x),1,2.0,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (2x), Gold (1x)",3,1.67,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (33x), Gold (11x), Twins (8x)",89,0.79,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson","SLOB Motion (1x), Twins (1x), Secondary (1x)",3,0.33,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Cheetah (1x), Secondary (1x)",6,0.83,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (5x), Gold (1x), Flow (1x)",7,0.17,
-Coe Kohawks,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Zona (2x), Twirl (1x)",3,1.67,
-Coe Kohawks,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Gold (1x), Ram (1x)",2,0.0,
-Coe Kohawks,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo","Zona (2x), Gold (1x), Motion (1x)",6,1.17,
-Coe Kohawks,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",Motion (2x),2,1.0,
-Coe Kohawks,UWW,"Collin Madson, Kelton McEwen, Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",Motion (1x),1,0.0,
-Coe Kohawks,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Gold (2x), Twins (1x)",12,0.67,
-Coe Kohawks,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (3x), Motion (1x)",4,1.0,
-Coe Kohawks,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","SLOB (2x), Motion (2x), Zona (1x)",6,1.2,
-Coe Kohawks,UWW,"Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",Isolation (1x),1,3.0,
-Coe Kohawks,UWW,"Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson","Twins (1x), Motion (1x)",2,1.5,
-Coe Kohawks,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (1x), Motion (1x)",2,0.0,
-Coe Kohawks,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Gold (2x), Motion (2x), Set #1 (1x)",7,0.0,
-Coe Kohawks,UWW,"Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo","Motion (2x), Cheetah (1x)",3,0.0,
-Coe Kohawks,UWW,"Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",Twins (1x),1,0.0,
-Coe Kohawks,UWW,"Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Cheetah (1x), Motion (1x)",2,0.0,
-Coe Kohawks,UWW,"Isaiah Robinson, Luke Paddock, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Gold (1x), Flow (1x), Motion (1x)",3,1.0,
-Coe Kohawks,UWW,"Kelton Mcewen, Isaiah Robinson, Trent Grunewald, Brock Marino, Collin Madson",Zona (1x),1,2.0,
-Coe Kohawks,UWW,"Kelton Mcewen, Isaiah Robinson, Tyshawn Teague-Johnson, Collin Madson, Brock Marino","Motion (1x), Wing (1x), Hawk (1x)",5,0.4,
-Coe Kohawks,UWW,"Luke Paddock, Mikey Wildes, Trent Grunewald, Zavier Castillo, Zay Howard",Motion (1x),1,0.0,
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Brody Variano, Drew Tengblad, Kyle Steinke, Reid Tengblad",Motion (1x),1,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Brody Variano, Kyle Steinke, Micah Thompson, Reid Tengblad",Chin (2x),2,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Drew Tengblad, Jacob Hoefs, Kyle Steinke","41 Motion (1x), BLOB (1x), Horns (1x)",3,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Drew Tengblad, Jacob Hoefs, Micah Thompson","Motion (2x), Cheetah (1x), BLOB Box #2 (1x)",7,0.57,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Drew Tengblad, Jacob Hoefs, Owen Havlik","DHO (4x), Stagger (1x), Flash (1x)",13,0.77,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Drew Tengblad, Kyle Steinke, Reggie Postel","Motion (2x), pass corner (1x), DHO (1x)",8,1.12,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Drew Tengblad, Micah Thompson, Reggie Postel","SLOB (2x), Motion (1x), flow (1x)",4,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Drew Tengblad, Owen Havlik, Reggie Postel","STS (1x), Away (1x), Pass (1x)",5,2.0,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Jacob Hoefs, Micah Thompson, Owen Havlik","DHO (2x), flow (2x), Dho DHO (1x)",10,0.4,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Daniel Cleary, Micah Thompson, Owen Havlik, Reggie Postel","Motion (6x), 4-1 Ball Screen (2x), Flare (2x)",24,1.0,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Jacob Hoefs, Kyle Steinke, Micah Thompson","BLOB Box Motion (2x), Snap (1x), Motion (1x)",6,0.67,2G-3W
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Jacob Hoefs, Kyle Steinke, Reid Tengblad",Over (1x),1,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Jacob Hoefs, Micah Thompson, Owen Havlik","BLOB (1x), DHO (1x), Motion (1x)",3,0.0,3G-2W
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Jacob Hoefs, Micah Thompson, Reid Tengblad","Motion (1x), 5 Out Down Screen (1x)",2,1.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Jacob Hoefs, Owen Havlik, Reid Tengblad","Motion (1x), 5 Out Ball Screen (1x), BLOB (1x)",3,1.0,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Kyle Steinke, Micah Thompson, Reggie Postel","BLOB (2x), Split (1x), Tristan (1x)",5,1.75,2G-3W
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Kyle Steinke, Reggie Postel, Reid Tengblad","Motion (2x), Cheetah (1x), Split (1x)",11,1.2,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Micah Thompson, Owen Havlik, Reggie Postel","Snap (2x), BLOB Box Motion (2x), Motion (2x)",11,1.1,3G-2W
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Micah Thompson, Reggie Postel, Reid Tengblad","DHO (3x), Motion (3x), BLOB (2x)",12,1.6,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Drew Tengblad, Owen Havlik, Reggie Postel, Reid Tengblad","BLOB (2x), 5 Out Ball Screen (2x), SLOB Motion (1x)",6,0.17,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Ethan Martin, Kyle Steinke, Micah Thompson, Owen Havlik",Chin (1x),1,1.0,2G-3W
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Jacob Hoefs, Kyle Steinke, Owen Havlik, Reid Tengblad","DHO (3x), Pinch (1x)",4,0.5,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Jacob Hoefs, Micah Thompson, Owen Havlik, Reid Tengblad","Horns (1x), Flash (1x)",2,0.5,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Kyle Steinke, Micah Thompson, Owen Havlik, Reggie Postel","SLOB Motion (1x), BLOB (1x), SLOB (1x)",3,1.0,3G-2W
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Kyle Steinke, Micah Thompson, Reggie Postel, Reid Tengblad","Motion (2x), BLOB (2x), Pass (1x)",8,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Arhan Bayramlar, Micah Thompson, Owen Havlik, Reggie Postel, Reid Tengblad","Motion (23x), DHO (11x), BLOB (9x)",92,0.84,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Brody Variano, Daniel Cleary, Drew Tengblad, Ethan Martin, Jacob Hoefs",Motion (1x),1,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Brody Variano, Daniel Cleary, Drew Tengblad, Ethan Martin, Jumarion Zelee",41 Motion (1x),1,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Brody Variano, Daniel Cleary, Drew Tengblad, Jacob Hoefs, Kyle Steinke","SLOB (1x), BLOB (1x), DHO (1x)",3,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Brody Variano, Daniel Cleary, Drew Tengblad, Jacob Hoefs, Owen Havlik","Snap (1x), Drag (1x), Split (1x)",3,1.33,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Brody Variano, Drew Tengblad, Ethan Martin, Jacob Hoefs, Micah Thompson",Pinch (1x),1,2.0,2G-3W
+UW-River Falls Falcons,Opponent,"Brody Variano, Drew Tengblad, Ethan Martin, Micah Thompson, Reggie Postel","41 Motion (2x), Over (1x)",3,1.33,2G-3W
+UW-River Falls Falcons,Opponent,"Brody Variano, Drew Tengblad, Jacob Hoefs, Kyle Steinke, Micah Thompson","BLOB (2x), 5 Out Ball Screen (1x), 4-1 Post Touch (1x)",6,0.0,2G-3W
+UW-River Falls Falcons,Opponent,"Brody Variano, Drew Tengblad, Jumarion Zelee, Micah Thompson, Owen Havlik","DHO (2x), BLOB Box Motion (2x), Motion (1x)",7,0.5,3G-2W
+UW-River Falls Falcons,Opponent,"Brody Variano, Drew Tengblad, Kyle Steinke, Micah Thompson, Reggie Postel",Motion (1x),1,3.0,2G-3W
+UW-River Falls Falcons,Opponent,"Brody Variano, Ethan Martin, Evan Clausen, Jamil Aziz, Jumarion Zelee","41 Motion (1x), Pass Swing (pass across) (1x)",2,1.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Brody Variano, Kyle Steinke, Micah Thompson, Reggie Postel, Reid Tengblad","Motion (2x), Pinch (1x), BLOB (1x)",5,1.4,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Brody Variano, Micah Thompson, Kyle Steinke, Drew Tengblad, Reggie Postel",Motion (1x),1,2.0,
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Drew Tengblad, Jacob Hoefs, Jumarion Zelee, Kyle Steinke","BLOB (4x), Motion (2x), 5 Out Motion (1x)",12,1.33,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Drew Tengblad, Jacob Hoefs, Jumarion Zelee, Micah Thompson",DHO (1x),1,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Drew Tengblad, Jacob Hoefs, Jumarion Zelee, Owen Havlik","Snap (1x), SLOB Motion (1x), BLOB (1x)",4,0.0,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Drew Tengblad, Jacob Hoefs, Micah Thompson, Reggie Postel","BLOB (2x), Cheetah (1x), Pinch (1x)",9,1.29,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Drew Tengblad, Jumarion Zelee, Kyle Steinke, Reggie Postel","flow (2x), Pass (1x), Motion (1x)",6,1.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Drew Tengblad, Jumarion Zelee, Owen Havlik, Reggie Postel","Snap (1x), BLOB Box Motion (1x), Ram #2 (1x)",4,0.75,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Jacob Hoefs, Jumarion Zelee, Kyle Steinke, Micah Thompson",SLOB (1x),1,2.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Jacob Hoefs, Jumarion Zelee, Micah Thompson, Owen Havlik","Spread (1x), 5 Out Motion (1x), DHO (1x)",5,0.6,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Jacob Hoefs, Micah Thompson, Owen Havlik, Reggie Postel","Horns (4x), DHO (2x), Horns Flare (1x)",11,0.4,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Jumarion Zelee, Kyle Steinke, Micah Thompson, Reggie Postel","Motion (1x), DHO (1x)",2,0.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Daniel Cleary, Jumarion Zelee, Micah Thompson, Owen Havlik, Reggie Postel",Motion (1x),1,0.0,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Drew Tengblad, Ethan Martin, Jacob Hoefs, Micah Thompson, Reggie Postel","Snap (1x), Motion (1x)",2,1.5,2G-3W
+UW-River Falls Falcons,Opponent,"Drew Tengblad, Ethan Martin, Micah Thompson, Owen Havlik, Reggie Postel",Motion (1x),1,0.0,2G-3W
+UW-River Falls Falcons,Opponent,"Drew Tengblad, Jacob Hoefs, Jumarion Zelee, Kyle Steinke, Micah Thompson","Pinch (3x), SLOB (2x), Snap (1x)",8,1.43,2G-3W
+UW-River Falls Falcons,Opponent,"Drew Tengblad, Jacob Hoefs, Jumarion Zelee, Micah Thompson, Owen Havlik","Motion (2x), 77 (2x), Horns (1x)",14,0.93,3G-2W
+UW-River Falls Falcons,Opponent,"Drew Tengblad, Jumarion Zelee, Kyle Steinke, Micah Thompson, Reggie Postel",Motion (2x),2,1.0,2G-3W
+UW-River Falls Falcons,Opponent,"Drew Tengblad, Jumarion Zelee, Micah Thompson, Owen Havlik, Reggie Postel","Motion (4x), Snap (2x), pass corner (2x)",15,0.67,3G-2W
+UW-River Falls Falcons,Opponent,"Drew Tengblad, Jumarion Zelee, Owen Havlik, Reggie Postel, Reid Tengblad","Ram (1x), flow (1x)",2,0.0,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Ethan Martin, Jumarion Zelee, Kyle Steinke, Micah Thompson, Reggie Postel","Motion (2x), Stagger (1x), Snap (1x)",5,1.2,2G-3W
+UW-River Falls Falcons,Opponent,"Ethan Martin, Kyle Steinke, Micah Thompson, Owen Havlik, Reggie Postel","BLOB (1x), Spread (1x), 5 Out Motion (1x)",3,0.0,2G-3W
+UW-River Falls Falcons,Opponent,"Ethan Martin, Kyle Steinke, Owen Havlik, Reggie Postel, Reid Tengblad",Flare (1x),1,2.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Jacob Hoefs, Jumarion Zelee, Kyle Steinke, Micah Thompson, Owen Havlik",41 Motion (1x),1,2.0,3G-2W
+UW-River Falls Falcons,Opponent,"Jacob Hoefs, Kyle Steinke, Micah Thompson, Reggie Postel, Reid Tengblad","Set1 (1x), Cheetah (1x)",2,2.0,2G-2W-1B
+UW-River Falls Falcons,Opponent,"Jacob Hoefs, Micah Thompson, Owen Havlik, Reggie Postel, Reid Tengblad","4-1 Ball Screen (3x), 4-1 DHO (1x), Pistol (1x)",5,0.0,3G-1W-1B
+UW-River Falls Falcons,Opponent,"Jumarion Zelee, Micah Thompson, Owen Havlik, Reggie Postel, Reid Tengblad",Split (1x),1,0.0,3G-1W-1B
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Isaiah Robinson, Trent Grunewald","Motion (2x), Hawkeye (1x), BLOB Box Motion (1x)",4,0.75,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Isaiah Robinson, Tyshawn Teague-Johnson","Hawkeye (1x), Motion (1x), SLOB Motion (1x)",3,1.33,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Trent Grunewald","Motion (8x), Ram (5x), Hawk (3x)",23,0.82,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson","Motion (6x), Twins (2x), Snap (2x)",16,0.8,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Darius Chestnut, Luke Paddock, Tyshawn Teague-Johnson","Motion (1x), Gold (1x), Ram (1x)",3,0.67,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen",Motion (2x),2,1.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald","SLOB Motion (1x), Twins (1x), Zona (1x)",5,1.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Kelton McEwen, Tyshawn Teague-Johnson","Gold (7x), Zona (2x), Motion (2x)",16,0.56,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Isaiah Robinson, Trent Grunewald, Zavier Castillo","Motion (2x), Ram (2x)",4,1.25,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Gold (1x), SLOB Motion (1x)",2,0.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (2x), Gold (1x)",3,1.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson","Motion (3x), Ram 51 (1x)",4,1.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Gold (2x), Flow (1x)",7,0.43,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Trent Grunewald, Zavier Castillo","Gold (1x), Motion (1x), Tran-Drag (1x)",3,0.67,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","Motion (1x), BLOB Isolation (1x), Cheetah (1x)",3,0.67,
+UW-River Falls Falcons,UWW,"Brock Marino, Collin Madson, Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo","Motion (4x), Cheetah (1x), Ram 51 (1x)",9,0.56,
+UW-River Falls Falcons,UWW,"Brock Marino, Darius Chestnut, Isaiah Robinson, Trent Grunewald, Zavier Castillo","Hawkeye (2x), Motion (2x), Zona (1x)",6,1.33,
+UW-River Falls Falcons,UWW,"Brock Marino, Darius Chestnut, JR Lukenbill, Kelton McEwen, Zavier Castillo","Motion (1x), Snap (1x)",2,0.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Darius Chestnut, Kelton McEwen, Trent Grunewald, Zavier Castillo","Gold (2x), Twins (1x), Motion (1x)",4,1.75,
+UW-River Falls Falcons,UWW,"Brock Marino, Darius Chestnut, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo","Flip it-GOLD (1x), WTF (1x)",2,0.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Isaiah Robinson, Luke Paddock, Trent Grunewald, Zavier Castillo",Gold (1x),1,0.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Kelton McEwen, Luke Paddock, Trent Grunewald, Zavier Castillo","Hawk (1x), Motion (1x)",2,1.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Kelton McEwen, Luke Paddock, Tyshawn Teague-Johnson, Zavier Castillo","Gold (3x), Hawkeye (1x)",4,1.0,
+UW-River Falls Falcons,UWW,"Brock Marino, Luke Paddock, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo","Gold (3x), Hawkeye (1x), Motion (1x)",5,1.5,
+UW-River Falls Falcons,UWW,"Chris Johnson, Luke Paddock, Mikey Wildes, Zavier Castillo, Zay Howard",Motion (1x),1,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Kelton McEwen",Isolation (3x),3,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers",Motion (2x),2,1.5,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Taveon Vann",Motion (2x),2,1.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Trent Grunewald","Motion (1x), Gold (1x)",2,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, JR Lukenbill, Tyshawn Teague-Johnson","Ram (2x), Pistol (1x), Snap (1x)",4,1.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald",Motion (2x),2,2.5,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson","Gold (2x), Motion (2x), Zona (2x)",12,1.36,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Rashad Rogers, Zavier Castillo",Motion (2x),2,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Isaiah Robinson, Taveon Vann, Tyshawn Teague-Johnson",Motion (1x),1,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Rashad Rogers","Motion (2x), Twins (1x), Snap (1x)",8,0.88,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Taveon Vann","Motion (5x), SLOB (2x), Snap (1x)",11,1.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Trent Grunewald","Motion (1x), Cheetah (1x)",2,1.5,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson",Motion (2x),2,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, JR Lukenbill, Luke Paddock, Tyshawn Teague-Johnson",Motion (1x),1,3.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (3x), Hawkeye (1x), Twins (1x)",5,2.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (8x), Gold (4x), Twins (1x)",15,0.14,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Rashad Rogers","Zona (1x), Motion (1x), Gold (1x)",6,0.67,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Taveon Vann",Flow (1x),1,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Trent Grunewald","Twins (1x), Motion (1x), Gold (1x)",3,0.67,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson","Motion (6x), Gold (2x), Cheetah (1x)",11,1.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, JR Lukenbill, Kelton McEwen, Zavier Castillo",Hawk (1x),1,2.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Trent Grunewald","Motion (2x), Gold (1x)",3,1.67,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Motion (33x), Gold (11x), Twins (8x)",89,0.79,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Taveon Vann, Tyshawn Teague-Johnson","SLOB Motion (1x), Twins (1x), Secondary (1x)",3,0.33,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Cheetah (1x), Secondary (1x)",6,0.83,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (5x), Gold (1x), Flow (1x)",7,0.17,
+UW-River Falls Falcons,UWW,"Collin Madson, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Zona (2x), Twirl (1x)",3,1.67,
+UW-River Falls Falcons,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson","Gold (1x), Ram (1x)",2,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Rashad Rogers, Zavier Castillo","Zona (2x), Gold (1x), Motion (1x)",6,1.17,
+UW-River Falls Falcons,UWW,"Collin Madson, JR Lukenbill, Kelton McEwen, Tyshawn Teague-Johnson, Zavier Castillo",Motion (2x),2,1.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Kelton McEwen, Luke Paddock, Rashad Rogers, Tyshawn Teague-Johnson",Motion (1x),1,0.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Motion (3x), Gold (2x), Twins (1x)",12,0.67,
+UW-River Falls Falcons,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (3x), Motion (1x)",4,1.0,
+UW-River Falls Falcons,UWW,"Collin Madson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","SLOB (2x), Motion (2x), Zona (1x)",6,1.2,
+UW-River Falls Falcons,UWW,"Collin Madson, Kelton McEwen, Trent Grunewald, Tyshawn Teague-Johnson, Zavier Castillo",Isolation (1x),1,3.0,
+UW-River Falls Falcons,UWW,"Darius Chestnut, Isaiah Robinson, JR Lukenbill, Rashad Rogers, Tyshawn Teague-Johnson","Twins (1x), Motion (1x)",2,1.5,
+UW-River Falls Falcons,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Trent Grunewald, Zavier Castillo","Gold (1x), Motion (1x)",2,0.0,
+UW-River Falls Falcons,UWW,"Darius Chestnut, Isaiah Robinson, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Gold (2x), Motion (2x), Set #1 (1x)",7,0.0,
+UW-River Falls Falcons,UWW,"Darius Chestnut, Kelton McEwen, Rashad Rogers, Trent Grunewald, Zavier Castillo","Motion (2x), Cheetah (1x)",3,0.0,
+UW-River Falls Falcons,UWW,"Darius Chestnut, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo",Twins (1x),1,0.0,
+UW-River Falls Falcons,UWW,"Isaiah Robinson, Kelton McEwen, Rashad Rogers, Tyshawn Teague-Johnson, Zavier Castillo","Cheetah (1x), Motion (1x)",2,0.0,
+UW-River Falls Falcons,UWW,"Isaiah Robinson, Luke Paddock, Rashad Rogers, Trent Grunewald, Tyshawn Teague-Johnson","Gold (1x), Flow (1x), Motion (1x)",3,1.0,
+UW-River Falls Falcons,UWW,"Kelton Mcewen, Isaiah Robinson, Trent Grunewald, Brock Marino, Collin Madson",Zona (1x),1,2.0,
+UW-River Falls Falcons,UWW,"Kelton Mcewen, Isaiah Robinson, Tyshawn Teague-Johnson, Collin Madson, Brock Marino","Motion (1x), Wing (1x), Hawk (1x)",5,0.4,
+UW-River Falls Falcons,UWW,"Luke Paddock, Mikey Wildes, Trent Grunewald, Zavier Castillo, Zay Howard",Motion (1x),1,0.0,

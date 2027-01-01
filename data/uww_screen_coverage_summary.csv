@@ -1,71 +1,81 @@
 side,scouted_opponent,perspective,screen_family,screen_type,level,defender,coverage,screens_of_type,share_pct,thin_sample,top_defender,uses,games,poss_with_points,ppp,fg_pct,fga,turnovers,example_titles
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,22,45,False,,10,4,10,0.3,11.1,9,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,22,27,False,,6,4,6,0.5,25.0,4,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-Rhino: Man-to-Man (Switch)"
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,22,23,False,,5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,22,5,False,,1,1,1,0.0,,0,1,[app] 5 Out Pistol: Man-to-Man (Drop)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Over,2,50,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Zoom,Defender x screen x coverage,(no jersey),High Hedge,1,100,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),shad,2,50,True,,1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Flare,Defender x screen x coverage,#23 JIMMY TARJAN,Through,1,100,True,,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,1,100,True,,1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,High Hedge,22,45,False,(no jersey),10,4,10,0.3,11.1,9,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Switch,22,27,False,(no jersey),6,4,6,0.5,25.0,4,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-Rhino: Man-to-Man (Switch)"
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Over,22,23,False,(no jersey),5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Drop,22,5,False,(no jersey),1,1,1,0.0,,0,1,[app] 5 Out Pistol: Man-to-Man (Drop)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Over,2,50,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
-UWW,Coe Kohawks,Defenses UWW faced,Ball screen,Zoom,Screen x coverage,,High Hedge,1,100,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,shad,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Flare,Screen x coverage,,Through,1,100,True,#23 JIMMY TARJAN,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
-UWW,Coe Kohawks,Defenses UWW faced,Off-ball screen,Screen,Screen x coverage,,press,1,100,True,(no jersey),1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,26,35,False,,9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,26,23,False,,6,3,6,0.83,33.3,6,0,"[app] Motion: Man-to-Man (Switch) | bs:m2m(switch,switch)"
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,26,15,False,,4,4,4,1.0,50.0,4,0,[app] Motion: Man-to-Man (Flat Hedge) | [app] Transition (Flat Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,26,8,False,,2,1,2,2.0,100.0,2,0,[app] Motion: Man-to-Man (Drop)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),switch,26,8,False,,2,1,2,1.5,100.0,1,1,[app] Motion: Man-to-Man (switch)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat,26,4,False,,1,1,1,0.0,0.0,1,0,[app] Motion: Man-to-Man (Flat)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat hedge,26,4,False,,1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Hard Hedge,26,4,False,,1,1,1,3.0,100.0,1,0,[app] Motion: Man-to-Man (Hard Hedge)
-UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
-UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,2,50,True,,1,1,1,0.0,0.0,1,0,:m2m(press)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,26,35,False,(no jersey),9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,26,23,False,(no jersey),6,3,6,0.83,33.3,6,0,"[app] Motion: Man-to-Man (Switch) | bs:m2m(switch,switch)"
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,26,15,False,(no jersey),4,4,4,1.0,50.0,4,0,[app] Motion: Man-to-Man (Flat Hedge) | [app] Transition (Flat Hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Drop,26,8,False,(no jersey),2,1,2,2.0,100.0,2,0,[app] Motion: Man-to-Man (Drop)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,switch,26,8,False,(no jersey),2,1,2,1.5,100.0,1,1,[app] Motion: Man-to-Man (switch)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat,26,4,False,(no jersey),1,1,1,0.0,0.0,1,0,[app] Motion: Man-to-Man (Flat)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat hedge,26,4,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Horns #1: Man-to-Man (Flat hedge)
-UWW,Coe Kohawks,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Hard Hedge,26,4,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Motion: Man-to-Man (Hard Hedge)
-UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
-UWW,Coe Kohawks,UWW defense,Off-ball screen,Screen,Screen x coverage,,press,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,:m2m(press)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,30,40,False,,12,3,11,0.76,33.3,9,1,"bs:m2m(over,drop) | BS:m2m(drop)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,30,17,False,,5,3,5,0.6,25.0,4,0,"bs:m2m(over,drop) | bs:m2m2m(over)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Under,30,17,False,,5,2,5,0.8,40.0,5,0,"drag:m2m(under,drop) | bs:m2m(drop,under)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,30,10,False,,3,2,3,1.13,50.0,2,0,bs:m2m(switch) | bs:m2m(SWITCH)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Ice,30,7,False,,2,2,2,1.0,50.0,2,0,dho-pass-cut corner;pinch-split:m2m(ice) | [app] 77 77: Man-to-Man (Ice)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,30,3,False,,1,1,1,2.0,100.0,1,0,Bs:m2m(flathedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,30,3,False,,1,1,1,0.0,0.0,1,0,41(B2):m2m(high hedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),hh,30,3,False,,1,1,1,3.0,100.0,1,0,5out(bs):m2m(HH)
-Banked,Coe Kohawks,Unknown,Ball screen,DHO,Defender x screen x coverage,(no jersey),Switch,1,100,True,,1,1,1,0.0,0.0,1,0,DHO:m2m(Switch)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),2-3,7,29,False,,2,1,2,0.0,0.0,2,0,:2-2-1(2-3)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,7,29,False,,2,1,2,1.0,50.0,2,0,:m2m(press)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Over,7,14,False,,1,1,1,0.0,0.0,1,0,":m2m(over,drop)"
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,7,14,False,,1,1,1,1.4,,0,0,:m2m(switch)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),backdoor,7,14,False,,1,1,0,,,0,1,swing-pinch-away-split:m2m (((BACKDOOR)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Drop,30,40,False,(no jersey),12,3,11,0.76,33.3,9,1,"bs:m2m(over,drop) | BS:m2m(drop)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Over,30,17,False,(no jersey),5,3,5,0.6,25.0,4,0,"bs:m2m(over,drop) | bs:m2m2m(over)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Under,30,17,False,(no jersey),5,2,5,0.8,40.0,5,0,"drag:m2m(under,drop) | bs:m2m(drop,under)"
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Switch,30,10,False,(no jersey),3,2,3,1.13,50.0,2,0,bs:m2m(switch) | bs:m2m(SWITCH)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Ice,30,7,False,(no jersey),2,2,2,1.0,50.0,2,0,dho-pass-cut corner;pinch-split:m2m(ice) | [app] 77 77: Man-to-Man (Ice)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,30,3,False,(no jersey),1,1,1,2.0,100.0,1,0,Bs:m2m(flathedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,High Hedge,30,3,False,(no jersey),1,1,1,0.0,0.0,1,0,41(B2):m2m(high hedge)
-Banked,Coe Kohawks,Unknown,Ball screen,Ball Screen,Screen x coverage,,hh,30,3,False,(no jersey),1,1,1,3.0,100.0,1,0,5out(bs):m2m(HH)
-Banked,Coe Kohawks,Unknown,Ball screen,DHO,Screen x coverage,,Switch,1,100,True,(no jersey),1,1,1,0.0,0.0,1,0,DHO:m2m(Switch)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,2-3,7,29,False,(no jersey),2,1,2,0.0,0.0,2,0,:2-2-1(2-3)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,press,7,29,False,(no jersey),2,1,2,1.0,50.0,2,0,:m2m(press)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,Over,7,14,False,(no jersey),1,1,1,0.0,0.0,1,0,":m2m(over,drop)"
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,Switch,7,14,False,(no jersey),1,1,1,1.4,,0,0,:m2m(switch)
-Banked,Coe Kohawks,Unknown,Off-ball screen,Screen,Screen x coverage,,backdoor,7,14,False,(no jersey),1,1,0,,,0,1,swing-pinch-away-split:m2m (((BACKDOOR)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,22,45,False,,10,4,10,0.3,11.1,9,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,22,27,False,,6,4,6,0.5,25.0,4,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-Rhino: Man-to-Man (Switch)"
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,22,23,False,,5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,22,5,False,,1,1,1,0.0,,0,1,[app] 5 Out Pistol: Man-to-Man (Drop)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Over,2,50,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Zoom,Defender x screen x coverage,(no jersey),High Hedge,1,100,True,,1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Down Screen,Defender x screen x coverage,(no jersey),shad,2,50,True,,1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Flare,Defender x screen x coverage,#23 JIMMY TARJAN,Through,1,100,True,,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,1,100,True,,1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,High Hedge,22,45,False,(no jersey),10,4,10,0.3,11.1,9,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Switch,22,27,False,(no jersey),6,4,6,0.5,25.0,4,1,"motion-ds-straight cut-bs:m2m(switch,switch) | [app] 5 Out Motion-Rhino: Man-to-Man (Switch)"
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Over,22,23,False,(no jersey),5,1,5,0.0,0.0,4,1,snap 30-bs:m2m(over-high hedge) | twins left-bs:m2m(over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Ball Screen,Screen x coverage,,Drop,22,5,False,(no jersey),1,1,1,0.0,,0,1,[app] 5 Out Pistol: Man-to-Man (Drop)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Over,2,50,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,DHO,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,[app] 5 Out Motion: Man-to-Man (Switch)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Ball screen,Zoom,Screen x coverage,,High Hedge,1,100,True,(no jersey),1,1,1,2.0,,0,0,motion-dho-zoom-bs:press(man)((over-high hedge)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,"motion-ds-straight cut-bs:m2m(switch,switch)"
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Down Screen,Screen x coverage,,shad,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,motion-ds-straight cut- ghost: m2m (SHAD)
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Flare,Screen x coverage,,Through,1,100,True,#23 JIMMY TARJAN,1,1,1,0.0,0.0,1,0,Motion-ds-cobra
+UWW,UW-River Falls Falcons,Defenses UWW faced,Off-ball screen,Screen,Screen x coverage,,press,1,100,True,(no jersey),1,1,1,0.0,,0,1,motion-throw5-twirl:m2m(press)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,16,31,False,,5,2,4,1.25,33.3,3,1,"Pistol-BS:m2m(drop) | drag:m2m(under,drop)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,16,19,False,,3,3,3,1.0,0.0,2,0,"dho-dho-bs:m2m(over,highhedge) | bs:m2m(over,drop)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Under,16,19,False,,3,2,3,0.67,33.3,3,0,"drag:m2m(under,drop) | bs:m2m(under)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,16,12,False,,2,2,2,0.0,0.0,2,0,"dho-dho-bs:m2m(over,highhedge) | 41(B2):m2m(high hedge)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Ice,16,12,False,,2,2,2,2.0,100.0,2,0,dho-pass-cut corner;pinch-split:m2m(ice) | bs:m2m(ice)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),hh,16,6,False,,1,1,1,3.0,100.0,1,0,5out(bs):m2m(HH)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,0.0,0.0,1,0,DHO:m2m(Switch)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,DHO,Defender x screen x coverage,(no jersey),split,2,50,True,,1,1,1,0.0,,0,1,dho-dho;Pinch(split):m2m
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),2-3,6,33,False,,2,1,2,0.0,0.0,2,0,:2-2-1(2-3)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,6,33,False,,2,1,2,1.0,50.0,2,0,:m2m(press)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),backdoor,6,17,False,,1,1,0,,,0,1,swing-pinch-away-split:m2m (((BACKDOOR)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),zoom,6,17,False,,1,1,1,0.0,0.0,1,0,ATO(slob#2);pinch(zoom):m2m
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Drop,16,31,False,(no jersey),5,2,4,1.25,33.3,3,1,"Pistol-BS:m2m(drop) | drag:m2m(under,drop)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Over,16,19,False,(no jersey),3,3,3,1.0,0.0,2,0,"dho-dho-bs:m2m(over,highhedge) | bs:m2m(over,drop)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Under,16,19,False,(no jersey),3,2,3,0.67,33.3,3,0,"drag:m2m(under,drop) | bs:m2m(under)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,High Hedge,16,12,False,(no jersey),2,2,2,0.0,0.0,2,0,"dho-dho-bs:m2m(over,highhedge) | 41(B2):m2m(high hedge)"
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,Ice,16,12,False,(no jersey),2,2,2,2.0,100.0,2,0,dho-pass-cut corner;pinch-split:m2m(ice) | bs:m2m(ice)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,Ball Screen,Screen x coverage,,hh,16,6,False,(no jersey),1,1,1,3.0,100.0,1,0,5out(bs):m2m(HH)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,DHO,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,DHO:m2m(Switch)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Ball screen,DHO,Screen x coverage,,split,2,50,True,(no jersey),1,1,1,0.0,,0,1,dho-dho;Pinch(split):m2m
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,2-3,6,33,False,(no jersey),2,1,2,0.0,0.0,2,0,:2-2-1(2-3)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,press,6,33,False,(no jersey),2,1,2,1.0,50.0,2,0,:m2m(press)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,backdoor,6,17,False,(no jersey),1,1,0,,,0,1,swing-pinch-away-split:m2m (((BACKDOOR)
+Opponent,UW-River Falls Falcons,Defenses opponent faced,Off-ball screen,Screen,Screen x coverage,,zoom,6,17,False,(no jersey),1,1,1,0.0,0.0,1,0,ATO(slob#2);pinch(zoom):m2m
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,28,29,False,,8,4,8,0.75,33.3,6,0,"bs:m2m(over,drop) | BS:m2m(drop)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Over,28,18,False,,5,5,5,0.4,33.3,3,1,"bs:m2m(over,drop) | bs:m2m(over,flat hedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,28,18,False,,5,3,5,1.6,50.0,4,0,bs:m2m(switch) | bs:m2m(SWITCH)
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,28,14,False,,4,2,4,1.0,66.7,3,1,":m2m(over,flat hedge) | :m2m(over,flathedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Under,28,11,False,,3,3,3,0.67,33.3,3,0,"bs:m2m(under,jam) | bs:m2m(drop,under)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,28,7,False,,2,1,2,1.0,100.0,1,1,":m2m(over,high hedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Jam,28,4,False,,1,1,1,0.0,0.0,1,0,"bs:m2m(under,jam)"
+Opponent,UW-River Falls Falcons,Opponent defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Over,8,62,False,,5,2,5,0.8,50.0,4,1,":m2m(over,high hedge) | :m2m(over,flat hedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,8,38,False,,3,2,3,2.0,100.0,2,0,":m2m(switch,switch) | :m2m(switch)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Drop,28,29,False,(no jersey),8,4,8,0.75,33.3,6,0,"bs:m2m(over,drop) | BS:m2m(drop)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Over,28,18,False,(no jersey),5,5,5,0.4,33.3,3,1,"bs:m2m(over,drop) | bs:m2m(over,flat hedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Switch,28,18,False,(no jersey),5,3,5,1.6,50.0,4,0,bs:m2m(switch) | bs:m2m(SWITCH)
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,28,14,False,(no jersey),4,2,4,1.0,66.7,3,1,":m2m(over,flat hedge) | :m2m(over,flathedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Under,28,11,False,(no jersey),3,3,3,0.67,33.3,3,0,"bs:m2m(under,jam) | bs:m2m(drop,under)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,28,7,False,(no jersey),2,1,2,1.0,100.0,1,1,":m2m(over,high hedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Ball screen,Ball Screen,Screen x coverage,,Jam,28,4,False,(no jersey),1,1,1,0.0,0.0,1,0,"bs:m2m(under,jam)"
+Opponent,UW-River Falls Falcons,Opponent defense,Off-ball screen,Screen,Screen x coverage,,Over,8,62,False,(no jersey),5,2,5,0.8,50.0,4,1,":m2m(over,high hedge) | :m2m(over,flat hedge)"
+Opponent,UW-River Falls Falcons,Opponent defense,Off-ball screen,Screen,Screen x coverage,,Switch,8,38,False,(no jersey),3,2,3,2.0,100.0,2,0,":m2m(switch,switch) | :m2m(switch)"
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),High Hedge,26,35,False,,9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Switch,26,31,False,,8,3,8,1.0,42.9,7,1,[app] Motion: Man-to-Man (Switch) | [app] Motion: Man-to-Man (switch)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat Hedge,26,19,False,,5,4,5,1.4,60.0,5,0,[app] Motion: Man-to-Man (Flat Hedge) | [app] Transition (Flat Hedge)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Drop,26,8,False,,2,1,2,2.0,100.0,2,0,[app] Motion: Man-to-Man (Drop)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Flat,26,4,False,,1,1,1,0.0,0.0,1,0,[app] Motion: Man-to-Man (Flat)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Defender x screen x coverage,(no jersey),Hard Hedge,26,4,False,,1,1,1,3.0,100.0,1,0,[app] Motion: Man-to-Man (Hard Hedge)
+UWW,UW-River Falls Falcons,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),Switch,2,50,True,,1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
+UWW,UW-River Falls Falcons,UWW defense,Off-ball screen,Screen,Defender x screen x coverage,(no jersey),press,2,50,True,,1,1,1,0.0,0.0,1,0,:m2m(press)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Screen x coverage,,High Hedge,26,35,False,(no jersey),9,4,8,0.25,33.3,3,5,[app] defense: Man-to-Man (High Hedge) | [app] Motion (High Hedge)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Switch,26,31,False,(no jersey),8,3,8,1.0,42.9,7,1,[app] Motion: Man-to-Man (Switch) | [app] Motion: Man-to-Man (switch)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat Hedge,26,19,False,(no jersey),5,4,5,1.4,60.0,5,0,[app] Motion: Man-to-Man (Flat Hedge) | [app] Transition (Flat Hedge)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Drop,26,8,False,(no jersey),2,1,2,2.0,100.0,2,0,[app] Motion: Man-to-Man (Drop)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Flat,26,4,False,(no jersey),1,1,1,0.0,0.0,1,0,[app] Motion: Man-to-Man (Flat)
+UWW,UW-River Falls Falcons,UWW defense,Ball screen,Ball Screen,Screen x coverage,,Hard Hedge,26,4,False,(no jersey),1,1,1,3.0,100.0,1,0,[app] Motion: Man-to-Man (Hard Hedge)
+UWW,UW-River Falls Falcons,UWW defense,Off-ball screen,Screen,Screen x coverage,,Switch,2,50,True,(no jersey),1,1,1,3.0,100.0,1,0,"bs:m2m(switch,switch)"
+UWW,UW-River Falls Falcons,UWW defense,Off-ball screen,Screen,Screen x coverage,,press,2,50,True,(no jersey),1,1,1,0.0,0.0,1,0,:m2m(press)

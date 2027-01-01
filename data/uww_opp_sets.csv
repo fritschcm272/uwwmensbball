@@ -1,10 +1,15 @@
 opponent,situation,set_name,primary_player,action,frequency,our_call,film_ref,is_sample
-Coe Kohawks,Half court,Motion,Dominic Rhoden,Ball Screen,"56 uses in 3 games, 0.93 PPP",Pick one ball-screen coverage and stay in it; no middle,CoeCollege@MSOE Hamilton@CoeCollege UWStevensPoint@CoeCollege,False
-Coe Kohawks,Half court,Ram,Zach Strauss,Ball Screen,"9 uses in 2 games, 1.33 PPP",Pick one ball-screen coverage and stay in it; no middle,CoeCollege@MSOE Hamilton@CoeCollege,False
-Coe Kohawks,Half court,Zaga,Jackson Bowman,Ball Screen,"8 uses in 3 games, 0.12 PPP",Pick one ball-screen coverage and stay in it; no middle,CoeCollege@MSOE Hamilton@CoeCollege UWStevensPoint@CoeCollege,False
-Coe Kohawks,Half court,UCLA,Dominic Rhoden,Ball Screen,"6 uses in 2 games, 1.83 PPP",Pick one ball-screen coverage and stay in it; no middle,CoeCollege@MSOE Hamilton@CoeCollege,False
-Coe Kohawks,Half court,77,Will Wehr,Ball Screen,"5 uses in 2 games, 1.80 PPP",Pick one ball-screen coverage and stay in it; no middle,CoeCollege@MSOE Hamilton@CoeCollege,False
-Coe Kohawks,Half court,Over,Kanyon Bryte,Ball Screen,"4 uses in 3 games, 0.50 PPP",Pick one ball-screen coverage and stay in it; no middle,CoeCollege@MSOE Hamilton@CoeCollege UWStevensPoint@CoeCollege,False
-Coe Kohawks,Half court,Shuffle,Will Wehr,nan,"3 uses in 1 games, 0.00 PPP",,Hamilton@CoeCollege,False
-Coe Kohawks,Half court,Stack Motion,Zach Strauss,nan,"2 uses in 1 games, 2.00 PPP",,CoeCollege@MSOE,False
-Coe Kohawks,Opener (2),Spain,Jackson Bowman,Ball Screen,"2 uses in 2 games, 0.00 PPP",Pick one ball-screen coverage and stay in it; no middle,CoeCollege@MSOE Hamilton@CoeCollege,False
+UW-River Falls Falcons,Half court,Motion,Reggie Postel,Ball Screen,"68 uses in 8 games, 0.96 PPP",Pick one ball-screen coverage and stay in it; no middle,BLC@WRF HamlinePipers@UWRiverFalls StScholastica@UWRiverFalls WRF@CCK WRF@Cen WRF@NOR WRF@SOO WRF@WHE,False
+UW-River Falls Falcons,Half court,DHO,Reggie Postel,DHO -- Top,"36 uses in 8 games, 0.58 PPP",Get into the handoff; force it away from the middle,BLC@WRF HamlinePipers@UWRiverFalls StScholastica@UWRiverFalls WRF@CCK WRF@Cen WRF@NOR WRF@SOO WRF@WHE,False
+UW-River Falls Falcons,Half court,Snap,Drew Tengblad,Ball Screen,"17 uses in 5 games, 1.76 PPP",Pick one ball-screen coverage and stay in it; no middle,BLC@WRF HamlinePipers@UWRiverFalls StScholastica@UWRiverFalls WRF@Cen WRF@SOO,False
+UW-River Falls Falcons,Half court,41 Motion,Reggie Postel,Ball Screen,"15 uses in 5 games, 0.80 PPP",Pick one ball-screen coverage and stay in it; no middle,StScholastica@UWRiverFalls WRF@CCK WRF@NOR WRF@SOO WRF@WHE,False
+UW-River Falls Falcons,Half court,flow,Daniel Cleary,Ball Screen,"10 uses in 3 games, 0.50 PPP",Pick one ball-screen coverage and stay in it; no middle,HamlinePipers@UWRiverFalls StScholastica@UWRiverFalls WRF@CCK,False
+UW-River Falls Falcons,Half court,Pinch,Micah Thompson,Pass,"9 uses in 5 games, 1.56 PPP",,BLC@WRF WRF@CCK WRF@Cen WRF@SOO WRF@WHE,False
+UW-River Falls Falcons,Half court,Horns,Jacob Hoefs,nan,"9 uses in 4 games, 0.22 PPP",,WRF@CCK WRF@Cen WRF@SOO WRF@WHE,False
+UW-River Falls Falcons,Half court,pass corner,Reid Tengblad,Follow,"6 uses in 2 games, 1.67 PPP",,HamlinePipers@UWRiverFalls StScholastica@UWRiverFalls,False
+UW-River Falls Falcons,BLOB,BLOB,Reggie Postel,nan,"29 uses in 6 games, 0.62 PPP",,BLC@WRF WRF@CCK WRF@Cen WRF@NOR WRF@SOO WRF@WHE,False
+UW-River Falls Falcons,BLOB,BLOB Box Motion,Micah Thompson,Down Screen,"12 uses in 2 games, 0.83 PPP",Lock and trail; bump the cutter off the screen,HamlinePipers@UWRiverFalls StScholastica@UWRiverFalls,False
+UW-River Falls Falcons,SLOB,SLOB,Drew Tengblad,nan,"12 uses in 6 games, 0.75 PPP",,BLC@WRF WRF@CCK WRF@Cen WRF@NOR WRF@SOO WRF@WHE,False
+UW-River Falls Falcons,SLOB,SLOB Motion,Owen Havlik,Ball Screen,"9 uses in 5 games, 0.78 PPP",Pick one ball-screen coverage and stay in it; no middle,HamlinePipers@UWRiverFalls StScholastica@UWRiverFalls WRF@CCK WRF@Cen WRF@NOR,False
+UW-River Falls Falcons,ATO,Stagger,Jacob Hoefs,Stagger,"4 uses in 4 games, 1.00 PPP","Trail the first screen, top-lock the second",BLC@WRF StScholastica@UWRiverFalls WRF@CCK WRF@WHE,False
+UW-River Falls Falcons,BLOB,BLOB Box,Daniel Cleary,nan,"2 uses in 2 games, 1.00 PPP",,WRF@CCK WRF@SOO,False

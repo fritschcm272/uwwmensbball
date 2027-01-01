@@ -1,6 +1,10 @@
 opponent,player,call,ft_pct,ft_pct_adj,ftm,fta,games,note,is_sample
-Coe Kohawks,Kanyon Bryte,Foul,54.5,56.1,30,55,9,,False
-Coe Kohawks,Kaleb Wilgenbusch,Foul,56.2,60.0,9,16,9,,False
-Coe Kohawks,Jackson Bowman,Neutral,64.3,66.0,9,14,9,,False
-Coe Kohawks,Dominic Rhoden,Neutral,75.0,74.5,42,56,9,,False
-Coe Kohawks,Zach Strauss,Do not foul,100.0,90.0,12,12,9,,False
+UW-River Falls Falcons,Daniel Cleary,Foul,46.2,53.7,6,13,8,,False
+UW-River Falls Falcons,Drew Tengblad,Foul,45.5,54.1,5,11,11,,False
+UW-River Falls Falcons,Jacob Hoefs,Foul,45.5,54.1,5,11,11,,False
+UW-River Falls Falcons,Micah Thompson,Neutral,67.7,68.1,21,31,11,,False
+UW-River Falls Falcons,Reggie Postel,Neutral,70.6,70.5,24,34,11,,False
+UW-River Falls Falcons,Reid Tengblad,Neutral,76.9,74.7,10,13,10,,False
+UW-River Falls Falcons,Kyle Steinke,Do not foul,85.7,78.5,6,7,11,"6-for-7 -- small sample, but no reason to put him on the line",False
+UW-River Falls Falcons,Arhan Bayramlar,Do not foul,83.3,78.9,10,12,10,,False
+UW-River Falls Falcons,Owen Havlik,Do not foul,87.5,84.0,21,24,11,,False
