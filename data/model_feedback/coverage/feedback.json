@@ -1,7 +1,7 @@
 {
  "kind": "coverage_feedback",
- "run": "20261231_221228",
- "built": "2026-12-31T22:12:28+00:00",
+ "run": "20270101_175452",
+ "built": "2027-01-01T17:54:52+00:00",
  "accuracy_pct": 27,
  "baseline_pct": 27,
  "usual": "Switch",
@@ -62,7 +62,7 @@
   {
    "key": "big",
    "label": "Other defender (guarding the screener)",
-   "accuracy_pct": 43,
+   "accuracy_pct": 44,
    "usual": "Switch",
    "baseline_pct": 33,
    "clips_scored": 296,
@@ -72,27 +72,27 @@
      "tagged": 99,
      "found": 62,
      "found_pct": 63,
-     "said": 121,
-     "said_right_pct": 51,
-     "mixed_up_with": "Drop (22)"
+     "said": 120,
+     "said_right_pct": 52,
+     "mixed_up_with": "Drop (23)"
     },
     {
      "coverage": "Drop",
      "tagged": 87,
-     "found": 49,
-     "found_pct": 56,
-     "said": 118,
+     "found": 50,
+     "found_pct": 57,
+     "said": 120,
      "said_right_pct": 42,
-     "mixed_up_with": "Switch (29)"
+     "mixed_up_with": "Switch (28)"
     },
     {
      "coverage": "High Hedge",
      "tagged": 61,
      "found": 17,
      "found_pct": 28,
-     "said": 49,
+     "said": 48,
      "said_right_pct": 35,
-     "mixed_up_with": "Drop (22)"
+     "mixed_up_with": "Drop (23)"
     },
     {
      "coverage": "Flat Hedge",
@@ -101,7 +101,7 @@
      "found_pct": 0,
      "said": 8,
      "said_right_pct": 0,
-     "mixed_up_with": "Drop (25)"
+     "mixed_up_with": "Drop (24)"
     }
    ],
    "learned_from": "context"
@@ -1208,7 +1208,7 @@
    "tagged": 96,
    "found": 66,
    "found_pct": 69,
-   "said": 206,
+   "said": 204,
    "said_right_pct": 32,
    "mixed_up_with": "Over (10)"
   },
@@ -1219,15 +1219,15 @@
    "found_pct": 3,
    "said": 31,
    "said_right_pct": 6,
-   "mixed_up_with": "Switch (49)"
+   "mixed_up_with": "Switch (47)"
   },
   {
    "coverage": "Drop",
    "tagged": 47,
    "found": 14,
    "found_pct": 30,
-   "said": 39,
-   "said_right_pct": 36,
+   "said": 41,
+   "said_right_pct": 34,
    "mixed_up_with": "Switch (22)"
   },
   {
@@ -1235,7 +1235,7 @@
    "tagged": 47,
    "found": 13,
    "found_pct": 28,
-   "said": 58,
+   "said": 59,
    "said_right_pct": 22,
    "mixed_up_with": "Switch (15)"
   },
@@ -1244,8 +1244,8 @@
    "tagged": 32,
    "found": 2,
    "found_pct": 6,
-   "said": 15,
-   "said_right_pct": 13,
+   "said": 14,
+   "said_right_pct": 14,
    "mixed_up_with": "Switch (21)"
   },
   {
@@ -1288,18 +1288,18 @@
  "by_confidence": [
   {
    "sure": "under 40%",
-   "clips": 200,
-   "right_pct": 20
+   "clips": 198,
+   "right_pct": 21
   },
   {
    "sure": "40-49%",
-   "clips": 78,
+   "clips": 79,
    "right_pct": 29
   },
   {
    "sure": "50-59%",
    "clips": 42,
-   "right_pct": 33
+   "right_pct": 31
   },
   {
    "sure": "60-74%",
@@ -1308,8 +1308,8 @@
   },
   {
    "sure": "75% or more",
-   "clips": 13,
-   "right_pct": 38
+   "clips": 14,
+   "right_pct": 43
   }
  ],
  "checked": {
@@ -1360,7 +1360,7 @@
    },
    "big": {
     "pred": "Switch",
-    "conf": 0.756
+    "conf": 0.754
    }
   },
   {
@@ -1378,16 +1378,16 @@
    "group": "high",
    "rank": 2,
    "pred": "Switch",
-   "conf": 0.936,
+   "conf": 0.935,
    "second": "Over",
-   "second_conf": 0.019,
+   "second_conf": 0.02,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.973
    },
    "big": {
     "pred": "Switch",
-    "conf": 0.8
+    "conf": 0.799
    }
   },
   {
@@ -1405,7 +1405,7 @@
    "group": "high",
    "rank": 3,
    "pred": "Switch",
-   "conf": 0.916,
+   "conf": 0.917,
    "second": "Over",
    "second_conf": 0.036,
    "on_ball": {
@@ -1414,7 +1414,7 @@
    },
    "big": {
     "pred": "Switch",
-    "conf": 0.665
+    "conf": 0.663
    }
   },
   {
@@ -1432,16 +1432,16 @@
    "group": "high",
    "rank": 4,
    "pred": "Switch",
-   "conf": 0.915,
+   "conf": 0.916,
    "second": "High Hedge",
-   "second_conf": 0.046,
+   "second_conf": 0.047,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.936
    },
    "big": {
     "pred": "Switch",
-    "conf": 0.573
+    "conf": 0.572
    }
   },
   {
@@ -1459,7 +1459,7 @@
    "group": "high",
    "rank": 5,
    "pred": "Switch",
-   "conf": 0.912,
+   "conf": 0.913,
    "second": "Over",
    "second_conf": 0.034,
    "on_ball": {
@@ -1468,7 +1468,34 @@
    },
    "big": {
     "pred": "Switch",
-    "conf": 0.779
+    "conf": 0.781
+   }
+  },
+  {
+   "clip_key": "2026-12-29|11|3 Owen Havlik > P&R Ball Handler > Left P&R > Side > Defense Commits > Ball Delivered > 30 Drew Tengblad > P&R Roll Man > Slips the Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip": "clip_4df155412282.mp4",
+   "poster": "clip_4df155412282_poster.jpg",
+   "game": "2026-12-29|Conc(Moorhead)@UWRiverFalls",
+   "clip_number": 11,
+   "clock": "H1 17:18",
+   "offense": "UW-River Falls Falcons",
+   "defense": "Concordia-Moorhead Cobbers",
+   "synergy": "3 Owen Havlik > P&R Ball Handler > Left P&R > Side > Defense Commits > Ball Delivered > 30 Drew Tengblad > P&R Roll Man > Slips the Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2d70b41e7aa71335a59c%2ffullgamevideo%2fclips",
+   "synergy_pos": 11,
+   "group": "high",
+   "rank": 6,
+   "pred": "High Hedge",
+   "conf": 0.814,
+   "second": "Over",
+   "second_conf": 0.047,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.823
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.708
    }
   },
   {
@@ -1484,9 +1511,9 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ab818207c04d5284e260159/boxscore",
    "synergy_pos": 13,
    "group": "high",
-   "rank": 6,
+   "rank": 7,
    "pred": "High Hedge",
-   "conf": 0.789,
+   "conf": 0.788,
    "second": "Switch",
    "second_conf": 0.064,
    "on_ball": {
@@ -1495,7 +1522,7 @@
    },
    "big": {
     "pred": "High Hedge",
-    "conf": 0.544
+    "conf": 0.543
    }
   },
   {
@@ -1511,18 +1538,18 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ee2d34559f81e3ab11c7/boxscore",
    "synergy_pos": 126,
    "group": "high",
-   "rank": 7,
+   "rank": 8,
    "pred": "High Hedge",
-   "conf": 0.746,
+   "conf": 0.747,
    "second": "Switch",
-   "second_conf": 0.128,
+   "second_conf": 0.127,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.842
    },
    "big": {
     "pred": "High Hedge",
-    "conf": 0.563
+    "conf": 0.564
    }
   },
   {
@@ -1538,18 +1565,18 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ee2d34559f81e3ab11c7/boxscore",
    "synergy_pos": 216,
    "group": "high",
-   "rank": 8,
+   "rank": 9,
    "pred": "Over",
-   "conf": 0.729,
+   "conf": 0.73,
    "second": "Switch",
-   "second_conf": 0.115,
+   "second_conf": 0.116,
    "on_ball": {
     "pred": "Over",
     "conf": 0.829
    },
    "big": {
     "pred": "Switch",
-    "conf": 0.323
+    "conf": 0.324
    }
   },
   {
@@ -1565,9 +1592,9 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2667a50466db6de75139/boxscore",
    "synergy_pos": 108,
    "group": "high",
-   "rank": 9,
+   "rank": 10,
    "pred": "High Hedge",
-   "conf": 0.728,
+   "conf": 0.729,
    "second": "Switch",
    "second_conf": 0.118,
    "on_ball": {
@@ -1576,7 +1603,7 @@
    },
    "big": {
     "pred": "High Hedge",
-    "conf": 0.597
+    "conf": 0.599
    }
   },
   {
@@ -1592,18 +1619,18 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ee2d34559f81e3ab11c7/boxscore",
    "synergy_pos": 103,
    "group": "high",
-   "rank": 10,
+   "rank": 11,
    "pred": "Over",
-   "conf": 0.719,
+   "conf": 0.72,
    "second": "Switch",
-   "second_conf": 0.201,
+   "second_conf": 0.202,
    "on_ball": {
     "pred": "Over",
     "conf": 0.848
    },
    "big": {
     "pred": "Switch",
-    "conf": 0.536
+    "conf": 0.535
    }
   },
   {
@@ -1619,7 +1646,7 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ee2d34559f81e3ab11c7/boxscore",
    "synergy_pos": 88,
    "group": "high",
-   "rank": 11,
+   "rank": 12,
    "pred": "Over",
    "conf": 0.719,
    "second": "Switch",
@@ -1646,45 +1673,18 @@
    "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8194c211bee6ed9ce80bd%2ffullgamevideo%2fclips",
    "synergy_pos": 64,
    "group": "high",
-   "rank": 12,
+   "rank": 13,
    "pred": "High Hedge",
-   "conf": 0.711,
+   "conf": 0.714,
    "second": "Switch",
-   "second_conf": 0.107,
+   "second_conf": 0.106,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.864
    },
    "big": {
     "pred": "High Hedge",
-    "conf": 0.506
-   }
-  },
-  {
-   "clip_key": "2026-11-14|2|1 Avery Sanchez > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts",
-   "clip": "clip_5d1f2f5b288f.mp4",
-   "poster": "clip_5d1f2f5b288f_poster.jpg",
-   "game": "2026-11-14|Elmhurst@Hope",
-   "clip_number": 2,
-   "clock": "H1 19:15",
-   "offense": "Hope College Flying Dutchmen",
-   "defense": "Elmhurst University Bluejays",
-   "synergy": "1 Avery Sanchez > P&R Ball Handler > Right P&R > Side > Dribble Off Pick > Dribble Jumper > Short to < 17' > Make 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ab818207c04d5284e260159/boxscore",
-   "synergy_pos": 2,
-   "group": "high",
-   "rank": 13,
-   "pred": "High Hedge",
-   "conf": 0.686,
-   "second": "Switch",
-   "second_conf": 0.117,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.626
-   },
-   "big": {
-    "pred": "High Hedge",
-    "conf": 0.47
+    "conf": 0.507
    }
   },
   {
@@ -1704,7 +1704,7 @@
    "pred": "Over",
    "conf": 0.678,
    "second": "Switch",
-   "second_conf": 0.197,
+   "second_conf": 0.198,
    "on_ball": {
     "pred": "Over",
     "conf": 0.602
@@ -1729,16 +1729,16 @@
    "group": "high",
    "rank": 15,
    "pred": "Over",
-   "conf": 0.615,
+   "conf": 0.616,
    "second": "High Hedge",
-   "second_conf": 0.166,
+   "second_conf": 0.168,
    "on_ball": {
     "pred": "Over",
     "conf": 0.674
    },
    "big": {
     "pred": "High Hedge",
-    "conf": 0.602
+    "conf": 0.604
    }
   },
   {
@@ -1757,7 +1757,7 @@
    "rank": 1,
    "pred": "Flat Hedge",
    "conf": 0.179,
-   "second": "High Hedge",
+   "second": "Drop",
    "second_conf": 0.158,
    "on_ball": {
     "pred": "Switch",
@@ -1765,34 +1765,7 @@
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.318
-   }
-  },
-  {
-   "clip_key": "2026-12-20|114|3 Dominic Rhoden > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Foul",
-   "clip": "clip_d242464afb0d.mp4",
-   "poster": "clip_d242464afb0d_poster.jpg",
-   "game": "2026-12-20|UWStevensPoint@CoeCollege",
-   "clip_number": 114,
-   "clock": "H2 18:42",
-   "offense": "Coe College Kohawks",
-   "defense": "Wisconsin-(Stevens Point) Pointers",
-   "synergy": "3 Dominic Rhoden > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Foul",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ed019674c5f41670bf8e%2ffullgamevideo%2fclips",
-   "synergy_pos": 114,
-   "group": "low",
-   "rank": 2,
-   "pred": "Drop",
-   "conf": 0.19,
-   "second": "Stay",
-   "second_conf": 0.186,
-   "on_ball": {
-    "pred": "Over",
-    "conf": 0.53
-   },
-   "big": {
-    "pred": "Drop",
-    "conf": 0.381
+    "conf": 0.321
    }
   },
   {
@@ -1808,18 +1781,18 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6abeb580305bf1f84d1fca8a/boxscore",
    "synergy_pos": 32,
    "group": "low",
-   "rank": 3,
+   "rank": 2,
    "pred": "Flat Hedge",
    "conf": 0.19,
    "second": "Drop",
-   "second_conf": 0.179,
+   "second_conf": 0.178,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.609
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.38
+    "conf": 0.383
    }
   },
   {
@@ -1835,18 +1808,18 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ab8194c211bee6ed9ce80bc/boxscore",
    "synergy_pos": 2,
    "group": "low",
-   "rank": 4,
+   "rank": 3,
    "pred": "Under",
-   "conf": 0.193,
-   "second": "High Hedge",
-   "second_conf": 0.187,
+   "conf": 0.19,
+   "second": "Over",
+   "second_conf": 0.186,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.47
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.331
+    "conf": 0.334
    }
   },
   {
@@ -1862,72 +1835,18 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ad30069ab39d18c7c695219/boxscore",
    "synergy_pos": 127,
    "group": "low",
-   "rank": 5,
+   "rank": 4,
    "pred": "High Hedge",
-   "conf": 0.193,
+   "conf": 0.192,
    "second": "Switch",
-   "second_conf": 0.19,
+   "second_conf": 0.191,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.828
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.333
-   }
-  },
-  {
-   "clip_key": "2026-11-21|36|4 Mike Vuckovic > P&R Ball Handler > Left P&R > Side > Takes Early Jump Shot > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "clip": "clip_819e13373db4.mp4",
-   "poster": "clip_819e13373db4_poster.jpg",
-   "game": "2026-11-21|UWEauClaire@NorthPark",
-   "clip_number": 36,
-   "clock": "H1 11:49",
-   "offense": "North Park Vikings",
-   "defense": "Wisconsin-(Eau Claire) Blugold",
-   "synergy": "4 Mike Vuckovic > P&R Ball Handler > Left P&R > Side > Takes Early Jump Shot > No Dribble Jumper > Open > Long/3pt > Make 3 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6e850553aba94a169ce07/boxscore",
-   "synergy_pos": 36,
-   "group": "low",
-   "rank": 6,
-   "pred": "Switch",
-   "conf": 0.195,
-   "second": "Under",
-   "second_conf": 0.193,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.81
-   },
-   "big": {
-    "pred": "Switch",
-    "conf": 0.351
-   }
-  },
-  {
-   "clip_key": "2026-12-20|154|5 Zach Strauss > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "clip": "clip_7402b0059e5d.mp4",
-   "poster": "clip_7402b0059e5d_poster.jpg",
-   "game": "2026-12-20|UWStevensPoint@CoeCollege",
-   "clip_number": 154,
-   "clock": "H2 10:32",
-   "offense": "Coe College Kohawks",
-   "defense": "Wisconsin-(Stevens Point) Pointers",
-   "synergy": "5 Zach Strauss > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ed019674c5f41670bf8e%2ffullgamevideo%2fclips",
-   "synergy_pos": 154,
-   "group": "low",
-   "rank": 7,
-   "pred": "Drop",
-   "conf": 0.195,
-   "second": "Switch",
-   "second_conf": 0.192,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.74
-   },
-   "big": {
-    "pred": "Drop",
-    "conf": 0.397
+    "conf": 0.335
    }
   },
   {
@@ -1943,45 +1862,18 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ebd45f0868330fda44bf/boxscore",
    "synergy_pos": 42,
    "group": "low",
-   "rank": 8,
-   "pred": "Switch",
-   "conf": 0.195,
-   "second": "Over",
-   "second_conf": 0.175,
+   "rank": 5,
+   "pred": "High Hedge",
+   "conf": 0.193,
+   "second": "Drop",
+   "second_conf": 0.184,
    "on_ball": {
     "pred": "Over",
-    "conf": 0.481
+    "conf": 0.499
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.33
-   }
-  },
-  {
-   "clip_key": "2026-12-05|129|11 Tyler Haney > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Make 2 Pts",
-   "clip": "clip_3cc5d30d2831.mp4",
-   "poster": "clip_3cc5d30d2831_poster.jpg",
-   "game": "2026-12-05|UWEauClaire@HamlinePipers",
-   "clip_number": 129,
-   "clock": "H2 11:16",
-   "offense": "Wisconsin-(Eau Claire) Blugold",
-   "defense": "Hamline Pipers",
-   "synergy": "11 Tyler Haney > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Make 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd25e20176c722b4b4d115/boxscore",
-   "synergy_pos": 129,
-   "group": "low",
-   "rank": 9,
-   "pred": "Switch",
-   "conf": 0.196,
-   "second": "Over",
-   "second_conf": 0.194,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.668
-   },
-   "big": {
-    "pred": "High Hedge",
-    "conf": 0.292
+    "conf": 0.416
    }
   },
   {
@@ -1997,18 +1889,18 @@
    "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac006fcc868879c1f694ef1%2ffullgamevideo%2fclips",
    "synergy_pos": 115,
    "group": "low",
-   "rank": 10,
+   "rank": 6,
    "pred": "Drop",
-   "conf": 0.196,
+   "conf": 0.194,
    "second": "Switch",
-   "second_conf": 0.155,
+   "second_conf": 0.156,
    "on_ball": {
     "pred": "Switch",
     "conf": 0.527
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.384
+    "conf": 0.386
    }
   },
   {
@@ -2024,10 +1916,10 @@
    "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac006fcc868879c1f694ef1%2ffullgamevideo%2fclips",
    "synergy_pos": 171,
    "group": "low",
-   "rank": 11,
-   "pred": "Drop",
-   "conf": 0.198,
-   "second": "Switch",
+   "rank": 7,
+   "pred": "Switch",
+   "conf": 0.197,
+   "second": "Drop",
    "second_conf": 0.196,
    "on_ball": {
     "pred": "Switch",
@@ -2035,7 +1927,34 @@
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.322
+    "conf": 0.324
+   }
+  },
+  {
+   "clip_key": "2026-12-09|122|3 Dominic Rhoden > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "clip": "clip_57e7808bdced.mp4",
+   "poster": "clip_57e7808bdced_poster.jpg",
+   "game": "2026-12-09|UWPlatteville@CoeCollege",
+   "clip_number": 122,
+   "clock": "H2 16:15",
+   "offense": "Coe College Kohawks",
+   "defense": "Wisconsin-(Platteville) Pioneers",
+   "synergy": "3 Dominic Rhoden > P&R Ball Handler > High P&R > Dribble Off Pick > Dribble Jumper > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6ac6ebd45f0868330fda44bf/boxscore",
+   "synergy_pos": 122,
+   "group": "low",
+   "rank": 8,
+   "pred": "Switch",
+   "conf": 0.198,
+   "second": "Drop",
+   "second_conf": 0.179,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.825
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.46
    }
   },
   {
@@ -2051,9 +1970,9 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2667a50466db6de75137/boxscore",
    "synergy_pos": 117,
    "group": "low",
-   "rank": 12,
+   "rank": 9,
    "pred": "Switch",
-   "conf": 0.199,
+   "conf": 0.198,
    "second": "Drop",
    "second_conf": 0.195,
    "on_ball": {
@@ -2062,61 +1981,7 @@
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.255
-   }
-  },
-  {
-   "clip_key": "2026-12-13|23|0 Brandon Beck > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts",
-   "clip": "clip_5f862ca7393c.mp4",
-   "poster": "clip_5f862ca7393c_poster.jpg",
-   "game": "2026-12-13|UWOshkosh@BattenUniversity",
-   "clip_number": 23,
-   "clock": "H1 14:20",
-   "offense": "Wisconsin-(Oshkosh) Titans",
-   "defense": "Batten University Marlins",
-   "synergy": "0 Brandon Beck > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Make 2 Pts",
-   "synergy_url": "https://apps.synergysports.com/basketball/games/6b20447dad22a292e1ca08fd/boxscore",
-   "synergy_pos": 23,
-   "group": "low",
-   "rank": 13,
-   "pred": "High Hedge",
-   "conf": 0.201,
-   "second": "Switch",
-   "second_conf": 0.181,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.533
-   },
-   "big": {
-    "pred": "Drop",
-    "conf": 0.274
-   }
-  },
-  {
-   "clip_key": "2026-11-06|150|5 Zaryen Moore > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
-   "clip": "clip_4a70d7fbc355.mp4",
-   "poster": "clip_4a70d7fbc355_poster.jpg",
-   "game": "2026-11-06|Franklin@OlivetCollege",
-   "clip_number": 150,
-   "clock": "H2 14:54",
-   "offense": "Franklin Grizzlies",
-   "defense": "Olivet Comets",
-   "synergy": "5 Zaryen Moore > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
-   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8bd5d0414c244b2d5973e%2ffullgamevideo%2fclips",
-   "synergy_pos": 150,
-   "group": "low",
-   "rank": 14,
-   "pred": "Drop",
-   "conf": 0.202,
-   "second": "Switch",
-   "second_conf": 0.155,
-   "on_ball": {
-    "pred": "Switch",
-    "conf": 0.787
-   },
-   "big": {
-    "pred": "Drop",
-    "conf": 0.38
+    "conf": 0.258
    }
   },
   {
@@ -2132,9 +1997,9 @@
    "synergy_url": "https://apps.synergysports.com/basketball/games/6abeb580305bf1f84d1fca8a/boxscore",
    "synergy_pos": 40,
    "group": "low",
-   "rank": 15,
+   "rank": 10,
    "pred": "High Hedge",
-   "conf": 0.203,
+   "conf": 0.201,
    "second": "Flat Hedge",
    "second_conf": 0.173,
    "on_ball": {
@@ -2143,7 +2008,142 @@
    },
    "big": {
     "pred": "Drop",
-    "conf": 0.364
+    "conf": 0.368
+   }
+  },
+  {
+   "clip_key": "2026-11-22|24|34 Kanyon Bryte > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "clip": "clip_d5084a7c8233.mp4",
+   "poster": "clip_d5084a7c8233_poster.jpg",
+   "game": "2026-11-22|Hamilton@CoeCollege",
+   "clip_number": 24,
+   "clock": "H1 14:59",
+   "offense": "Coe College Kohawks",
+   "defense": "Hamilton College",
+   "synergy": "34 Kanyon Bryte > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abd40d356451d1dfdf7a43f%2ffullgamevideo%2fclips",
+   "synergy_pos": 24,
+   "group": "low",
+   "rank": 11,
+   "pred": "High Hedge",
+   "conf": 0.201,
+   "second": "Over",
+   "second_conf": 0.157,
+   "on_ball": {
+    "pred": "Over",
+    "conf": 0.532
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.34
+   }
+  },
+  {
+   "clip_key": "2026-11-06|150|5 Zaryen Moore > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "clip": "clip_4a70d7fbc355.mp4",
+   "poster": "clip_4a70d7fbc355_poster.jpg",
+   "game": "2026-11-06|Franklin@OlivetCollege",
+   "clip_number": 150,
+   "clock": "H2 14:54",
+   "offense": "Franklin Grizzlies",
+   "defense": "Olivet Comets",
+   "synergy": "5 Zaryen Moore > P&R Ball Handler > High P&R > Dribble Off Pick > To Basket > Make 2 Pts",
+   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8bd5d0414c244b2d5973e%2ffullgamevideo%2fclips",
+   "synergy_pos": 150,
+   "group": "low",
+   "rank": 12,
+   "pred": "Drop",
+   "conf": 0.202,
+   "second": "Switch",
+   "second_conf": 0.155,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.787
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.384
+   }
+  },
+  {
+   "clip_key": "2026-11-13|140|1 Kaden MacKenzie > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Foul",
+   "clip": "clip_ec88c0cab92e.mp4",
+   "poster": "clip_ec88c0cab92e_poster.jpg",
+   "game": "2026-11-13|CarletonCollege@UWPlatteville",
+   "clip_number": 140,
+   "clock": "H2 17:33",
+   "offense": "Wisconsin-(Platteville) Pioneers",
+   "defense": "",
+   "synergy": "1 Kaden MacKenzie > P&R Ball Handler > Left P&R > Side > Dribble Off Pick > To Basket > Foul",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abc2b19e604532b55781421/boxscore",
+   "synergy_pos": 140,
+   "group": "low",
+   "rank": 13,
+   "pred": "High Hedge",
+   "conf": 0.204,
+   "second": "Drop",
+   "second_conf": 0.198,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.806
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.331
+   }
+  },
+  {
+   "clip_key": "2026-12-05|129|11 Tyler Haney > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Make 2 Pts",
+   "clip": "clip_3cc5d30d2831.mp4",
+   "poster": "clip_3cc5d30d2831_poster.jpg",
+   "game": "2026-12-05|UWEauClaire@HamlinePipers",
+   "clip_number": 129,
+   "clock": "H2 11:16",
+   "offense": "Wisconsin-(Eau Claire) Blugold",
+   "defense": "Hamline Pipers",
+   "synergy": "11 Tyler Haney > P&R Ball Handler > Left P&R > Side > Go Away from Pick > To Basket > Make 2 Pts",
+   "synergy_url": "https://apps.synergysports.com/basketball/games/6abd25e20176c722b4b4d115/boxscore",
+   "synergy_pos": 129,
+   "group": "low",
+   "rank": 14,
+   "pred": "Switch",
+   "conf": 0.208,
+   "second": "Over",
+   "second_conf": 0.195,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.668
+   },
+   "big": {
+    "pred": "High Hedge",
+    "conf": 0.305
+   }
+  },
+  {
+   "clip_key": "2026-11-06|118|5 Zaryen Moore > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Rohan Pearson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "clip": "clip_a2d65a6ac276.mp4",
+   "poster": "clip_a2d65a6ac276_poster.jpg",
+   "game": "2026-11-06|Franklin@OlivetCollege",
+   "clip_number": 118,
+   "clock": "H2 19:23",
+   "offense": "Franklin Grizzlies",
+   "defense": "Olivet Comets",
+   "synergy": "5 Zaryen Moore > P&R Ball Handler > High P&R > Dribble Off Pick > Defense Commits > Ball Delivered > 3 Rohan Pearson > Spot-Up > No Dribble Jumper > Open > Long/3pt > Miss 3 Pts",
+   "synergy_url": "https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ab8bd5d0414c244b2d5973e%2ffullgamevideo%2fclips",
+   "synergy_pos": 118,
+   "group": "low",
+   "rank": 15,
+   "pred": "Over",
+   "conf": 0.209,
+   "second": "Drop",
+   "second_conf": 0.165,
+   "on_ball": {
+    "pred": "Switch",
+    "conf": 0.731
+   },
+   "big": {
+    "pred": "Drop",
+    "conf": 0.314
    }
   }
  ]
