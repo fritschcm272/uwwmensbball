@@ -1,0 +1,40 @@
+date,team,opponent,player,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,OREB,DREB,AST,TO,STL,BLK,PF
+2026-12-29,UW-Whitewater,Coe,Tyshawn Teague-Johnson,18,8,15,0,2,2,2,4,8,0,2,0,1,1
+2026-12-29,UW-Whitewater,Coe,Rashad Rogers,0,0,5,0,1,0,0,0,3,0,3,1,0,2
+2026-12-29,UW-Whitewater,Coe,Luke Paddock,5,2,3,0,0,1,1,0,2,2,0,0,0,4
+2026-12-29,UW-Whitewater,Coe,Kelton McEwen,11,3,8,1,6,4,4,0,1,2,1,1,0,1
+2026-12-29,UW-Whitewater,Coe,Brock Marino,9,4,6,0,1,1,3,0,5,0,2,1,0,3
+2026-12-29,UW-Whitewater,Coe,Collin Madson,7,3,10,1,3,0,0,1,4,2,0,3,0,0
+2026-12-29,UW-Whitewater,Coe,JR Lukenbill,6,2,2,0,0,2,2,1,1,0,0,0,1,1
+2026-12-29,UW-Whitewater,Coe,Zay Howard,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2026-12-29,UW-Whitewater,Coe,Trent Grunewald,2,1,1,0,0,0,0,0,0,0,1,0,0,0
+2026-12-29,UW-Whitewater,Coe,Darius Chestnut,11,5,8,1,2,0,0,1,0,0,0,0,1,4
+2026-12-29,UW-Whitewater,Coe,Zavier Castillo,4,1,3,0,2,2,2,1,1,1,1,3,1,1
+2026-12-29,Coe,UW-Whitewater,Kaleb Wilgenbusch,6,2,7,1,2,1,2,3,1,1,2,1,0,3
+2026-12-29,Coe,UW-Whitewater,Will Wehr,4,2,7,0,4,0,0,1,5,0,1,1,0,0
+2026-12-29,Coe,UW-Whitewater,Zach Strauss,9,3,8,3,8,0,0,0,0,1,0,0,0,1
+2026-12-29,Coe,UW-Whitewater,Dominic Rhoden,6,2,13,1,5,1,2,1,3,4,3,1,0,5
+2026-12-29,Coe,UW-Whitewater,C. Reece Breitenbach,0,0,2,0,2,0,0,2,2,0,1,0,0,2
+2026-12-29,Coe,UW-Whitewater,Jackson Newell,2,1,3,0,2,0,0,0,2,0,1,0,1,0
+2026-12-29,Coe,UW-Whitewater,Kanyon Bryte,14,5,11,0,0,4,8,8,6,2,3,0,4,1
+2026-12-29,Coe,UW-Whitewater,Jackson Bowman,17,6,13,1,3,4,4,4,2,1,3,1,1,5
+2026-12-29,Coe,UW-Whitewater,Austin Beeson,4,1,2,0,0,2,2,0,1,1,1,1,0,0
+2026-12-29,St. Norbert,Hamline,Cole Uhlenbrauck,13,4,6,3,5,2,2,0,2,0,0,1,0,2
+2026-12-29,St. Norbert,Hamline,Will Stuckey,23,8,13,2,3,5,5,1,0,2,3,1,0,3
+2026-12-29,St. Norbert,Hamline,Reid Rosseland,2,1,2,0,0,0,0,1,4,1,2,1,0,0
+2026-12-29,St. Norbert,Hamline,Connor Pytleski,14,4,8,2,2,4,4,3,1,3,2,2,1,1
+2026-12-29,St. Norbert,Hamline,Cam Lathos,5,2,4,1,1,0,0,0,1,1,0,0,0,1
+2026-12-29,St. Norbert,Hamline,Jaeden Grade,7,2,5,1,4,2,2,0,0,2,0,1,0,1
+2026-12-29,St. Norbert,Hamline,Charlie Geske,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-12-29,St. Norbert,Hamline,Mason Freiburger,2,0,1,0,0,2,2,1,4,0,1,1,0,4
+2026-12-29,St. Norbert,Hamline,Ryan Cox,3,1,4,0,1,1,2,0,2,1,1,0,0,2
+2026-12-29,St. Norbert,Hamline,Ryan Brown,14,5,7,2,2,2,2,0,3,3,2,0,0,2
+2026-12-29,Hamline,St. Norbert,Ethan Wall-Atim,12,4,9,0,0,4,7,2,4,2,2,1,0,1
+2026-12-29,Hamline,St. Norbert,Raoul Vaidya,6,3,9,0,4,0,0,0,0,1,0,0,0,0
+2026-12-29,Hamline,St. Norbert,Braedy Laliberte,7,3,5,0,2,1,1,0,1,0,0,1,0,4
+2026-12-29,Hamline,St. Norbert,Logan Kunz,7,3,6,1,4,0,0,0,2,0,1,1,1,1
+2026-12-29,Hamline,St. Norbert,Trystan Fry,3,1,2,1,2,0,0,0,2,1,3,1,0,2
+2026-12-29,Hamline,St. Norbert,Will Fariss,3,1,2,1,2,0,0,0,0,0,0,1,0,2
+2026-12-29,Hamline,St. Norbert,Nik Domier,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2026-12-29,Hamline,St. Norbert,Dane DeDominces,7,2,2,0,0,3,3,0,3,3,5,2,0,4
+2026-12-29,Hamline,St. Norbert,Kaden Braxton,25,11,16,1,4,2,4,2,0,0,1,1,0,3

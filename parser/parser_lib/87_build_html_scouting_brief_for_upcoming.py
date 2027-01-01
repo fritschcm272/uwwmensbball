@@ -33,6 +33,10 @@ if "uww_surname" not in globals():
         w = str(name if name is not None else "").replace(",", " ").split()
         if not w:
             return ""
+        # (12/29, River Falls' Drew and Reid Tengblad: "foul Tengblad; don't foul Tengblad") two players of one team with one
+        # surname are written with their first names -- uww_set_shared_names fills the set
+        if " ".join(w).lower() in (globals().get("_UWW_SHARED_NAMES") or ()):
+            return " ".join(w)
         suf = ""
         if len(w) > 1 and _UWW_NAME_SUFFIX.match(w[-1]):
             suf = " " + w.pop()
@@ -260,6 +264,28 @@ def last_season_text(record, streak):
 
 
 BRIEF_FIRST_GAMES_MIN = 3        # (requested) a team needs this many games this season before the brief is a regular one
+
+
+def uww_set_shared_names(data_dir, short):
+    """CONFIRMED BUG (fixed 12/29; the UW-River Falls key "foul Cleary and Tengblad; don't foul Tengblad": Drew and Reid
+    Tengblad). Full names (lower case) of players on ONE team, 3+ games each, who share a surname, for uww_surname()."""
+    out = set()
+    for f_, m_ in (("uww_opponent_prior_games_box_score", lambda t: t.astype(str) == str(short)),
+                   ("uww_pbp_box_score", lambda t: t.astype(str).str.contains("Whitewater", case=False, na=False))):
+        try:
+            b_ = pd.read_csv(os.path.join(data_dir, f_ + ".csv"), usecols=["team", "player", "game_date"])
+            g_ = b_[m_(b_["team"])].groupby("player")["game_date"].nunique()
+            by_ = {}
+            for n_ in g_[g_ >= 3].index:
+                w_ = str(n_).replace(",", " ").split()
+                w_ = w_[:-1] if len(w_) > 2 and re.fullmatch(r"(?i)(jr|sr|ii|iii|iv|v)\.?", w_[-1]) else w_
+                if len(w_) >= 2:
+                    by_.setdefault(w_[-1].lower(), []).append(" ".join(str(n_).replace(",", " ").split()).lower())
+            out |= {x for v in by_.values() if len(v) > 1 for x in v}
+        except Exception:
+            continue
+    globals()["_UWW_SHARED_NAMES"] = out
+    return out
 
 
 def brief_type_for(game, n_uww, n_opp, setting="auto"):
@@ -9286,6 +9312,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     try:
                         _tw = {"post": r"post", "cut": r"\bcut", "driv": r"driv|inside", "rim": r"rim|inside", "roll": r"\broll",
                                "three": r"three", "transition": r"transition|sprint back",
+                               "offensive glass": r"box him out", "offensive rebound": r"box him out",      # (12/29)
                                # (12/22, the Coe review: "Bryte: Not a three-point shooter" (80) sat above "Don't allow Coe to
                                # drive to the basket, Bryte most of all" (73)) -- sagging off a non-shooter IS protecting the
                                # paint, so a drive / paint key that names him covers it
@@ -9385,6 +9412,9 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             # paint key into them. They are their own subject.
             if re.search(r"better shots against|take worse shots", h):
                 return "shot-selection"
+            # (12/29) rest is its own subject: "Rest edge ... push the pace" had been folded into "Sprint back after our misses"
+            if re.search(r"^rest edge|^manage our legs|long layoff|shake off the layoff", h):
+                return None
             # (12/7) the press key is about THEIR press (our offense) -- "Pressure the actions they turn it over on" (our defense)
             # had been folded into "Be ready for their Run & Jump press" through the word "press"
             if re.search(r"^be ready for their .*press$|^break their press|^attack their press", h):
@@ -13826,8 +13856,12 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
         def _vs(p):
             if p is None or _team is None:
                 return ""
-            d = p - _team
-            return ("above " if d > 0.05 else "below " if d < -0.05 else "right at ") + f"{_our} average ({_team:.2f})"
+            # (12/29) the keys' own average (83 _KTV_AVG), so one team's offense has one average in the brief
+            _ka = globals().get("_KTV_AVG") or {}
+            _tm = _ka.get("UWW" if _our == "our" else "Opponent") if _ka.get("short") == str(short) else None
+            _tm = _tm if _tm is not None and _tm == _tm and abs(_tm - _team) <= 0.05 else _team
+            d = p - _tm
+            return ("above " if d > 0.05 else "below " if d < -0.05 else "right at ") + f"{_our} average ({_tm:.2f})"
 
         def _card(t, name, value, sub, note, split=""):
             # `split` is a second sub-line of its own (the trigger / screener split), not more text on the first
@@ -16286,6 +16320,7 @@ _sb_game, _sb_scheduled_name, _sb_short = _sb_resolve_matchup(_sb_data)
 _sb_notebook_short = globals().get("upcoming_opponent_short")
 if _sb_notebook_short:
     _sb_short = _sb_notebook_short
+uww_set_shared_names(APP_DATA_DIR, _sb_short)          # (12/29) two players, one surname: first names are written
 
 if _sb_game is None:
     print("No upcoming game found in uww_schedule.csv -- no brief written. Check that the CSV export cell "
@@ -16351,7 +16386,11 @@ else:
         _rt.to_csv(os.path.join(APP_DATA_DIR, "uww_brief_retag.csv"), index=False)
         if len(_rt):
             _rtn = _rt.drop_duplicates(["game_date", "game_code", "clip_number"])
-            print(f"  !! Run parser_models: {len(_rtn)} saved clip(s) the brief flags as untagged ("
+            # CONFIRMED BUG (fixed 12/29): an analysis run said its clips "go back into Film Tagging" -- parser_models reads the
+            # list in the app's own data folder, never an analysis copy's, so nothing is reopened
+            print(f"  Note: {len(_rtn)} saved clip(s) of this team are missing a tag (an analysis run reopens nothing in Film Tagging)"
+                  if globals().get("ANALYSIS_MODE") else
+                  f"  !! Run parser_models: {len(_rtn)} saved clip(s) the brief flags as untagged ("
                   + ", ".join(f"{int(n)} {f}" for f, n in _rt["field"].value_counts().items())
                   + ") go back into Film Tagging ('fix saved plays') on its next run -- uww_brief_retag.csv", flush=True)
         else:

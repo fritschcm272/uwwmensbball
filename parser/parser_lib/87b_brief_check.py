@@ -178,6 +178,9 @@ def brief_check(path, short, data_dir, analysis=False, no_seniors=False):
             _r2 = r"(\d\.\d\d) PPP(?: \((\d+) Poss\))? on " + re.escape(nm_) + r"\b"
             for m in list(re.finditer(_r1, text)) + list(re.finditer(_r2, text)):
                 v, nn = float(m.group(1)), (int(m.group(2)) if m.group(2) else None)
+                # (12/29) an ACTION with the same name as a play call ("weakest action: Pass") is not that play call's row
+                if re.search(r"(?i)\baction:?\s*$", text[max(0, m.start() - 12):m.start()]):
+                    continue
                 if abs(v - p_) > 0.05 and nn == n_ and (nm_, v) not in _seen_pc:
                     _seen_pc.add((nm_, v))
                     add("problem", "numbers", f'{nm_}: {v:.2f} PPP on {nn} possessions here, {p_:.2f} on {n_} in its table: {_bc_ctx(text, m)}')
@@ -376,16 +379,33 @@ def _bc_rotation(short, data_dir):
         return set()
 
 
+def _bc_sur_rx(sur):
+    """CONFIRMED BUG (fixed 12/29): their Ian Johnson was found inside our "Teague-Johnson", so the brief dropped "Counter with
+    Madson, Robinson, McEwen, Rogers, Teague-Johnson" and warned six times. A surname never matches part of a hyphenated one."""
+    return r"(?<![\w-])" + re.escape(sur) + r"(?![\w-])"
+
+
+def _bc_our_surnames(data_dir):
+    """Surnames on OUR team: a bare surname both teams have can't be pinned on the opponent."""
+    try:
+        b = pd.read_csv(os.path.join(data_dir, "uww_pbp_box_score.csv"), usecols=["team", "player"])
+        return {str(n).split()[-1] for n in b[b["team"].astype(str).str.contains("Whitewater", case=False, na=False)]["player"].dropna().unique()}
+    except Exception:
+        return set()
+
+
 def _bcr_rotation(body, text, short, data_dir, B):
     """(12/17, the Caltech brief: "Who closes it down: Ryan Rodrigue" and "Rodrigue is not a three-point threat" -- he started
     two games in November and has not played since)."""
     out = []
+    _ours = _bc_our_surnames(data_dir)
     for p in sorted(_bc_rotation(short, data_dir)):
         sur = str(p).split()[-1]
-        if len(sur) >= 3 and re.search(r"\b" + re.escape(sur) + r"\b", B["keys"]):
+        sur = str(p) if sur in _ours else sur
+        if len(sur) >= 3 and re.search(_bc_sur_rx(sur), B["keys"]):
             out.append(("problem", "consistency", f"{p} is on the Keys to Victory but is not in their current rotation"))
         for t, n, _x in B["cards"]:
-            if n == p or (len(sur) >= 3 and re.search(r"\b" + re.escape(sur) + r"\b", n)):
+            if n == p or (len(sur) >= 3 and re.search(_bc_sur_rx(sur), n)):
                 out.append(("problem", "consistency", f'{p} heads the "{t}" card but is not in their current rotation'))
     return out
 
@@ -535,7 +555,9 @@ def brief_autofix(doc, short, data_dir):
             doc = doc[:m.start()] + doc[_bc_div_end(doc, m.start()):]
             fixes.append(("same thing on both sides", f'removed the "struggle with" card naming {nm} -- it is also what they are good at'))
     # 2. current rotation: a key on the KTV cards naming a player who is not in it
-    out_rot = {str(p).split()[-1] for p in _bc_rotation(short, data_dir) if len(str(p).split()[-1]) >= 3}
+    _oursn = _bc_our_surnames(data_dir)
+    out_rot = {str(p) if str(p).split()[-1] in _oursn else str(p).split()[-1]
+               for p in _bc_rotation(short, data_dir) if len(str(p).split()[-1]) >= 3}
     _kc = re.search(r'<div class="lcards ktv-cards">', doc)
     if out_rot and _kc:
         _ke = doc.find('<details class="rosdet"><summary><span class="rd-open">All ', _kc.start())
@@ -543,7 +565,7 @@ def brief_autofix(doc, short, data_dir):
         seg = doc[_kc.start():_ke]
         for m in list(re.finditer(r'<div class="lc-n"[^>]*>(.*?)</div>\s*(<ul class="ktv-bul">.*?</ul>)?', seg, flags=re.S))[::-1]:
             hd = _bc_text(m.group(1))
-            who = next((w for w in out_rot if re.search(r"\b" + re.escape(w) + r"\b", hd)), None)
+            who = next((w for w in out_rot if re.search(_bc_sur_rx(w), hd)), None)
             if who:
                 seg = seg[:m.start()] + seg[m.end():]
                 fixes.append(("current rotation", f'removed the key "{hd[:80]}" -- {who} is not in their current rotation'))

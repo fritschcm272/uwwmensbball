@@ -142,6 +142,59 @@ def scout_file_game_date(path):
         return None
 
 
+# CONFIRMED BUG (fixed 12/29; the UW-River Falls brief carried Olivet's keys and UW-Oshkosh's players): two reports saved under
+# River Falls' name were other teams' -- FastScout's documents page had not opened, the run was on the library of EVERY team's
+# reports, and the row was matched on the date alone. A saved report names its team in the page title ("Olivet -
+# ScoutBuilder"), so every report is checked against its own file name here, where all of them are listed: one that names
+# another team is moved to <inputs>/_wrong_team_scrapes (kept, never deleted) and never read. No title = left alone.
+_SCOUT_TEAM_WORDS_COMMON = {"north", "south", "east", "west", "saint", "state", "college", "university", "central",
+                            "wisconsin", "the"}
+
+
+def scout_page_team(src):
+    """The team a FastScout report page (path or html) says it is about, or None when it doesn't say."""
+    try:
+        if len(str(src)) < 1000:
+            with open(src, encoding="utf-8", errors="replace") as fh:
+                src = fh.read(400000)
+        m = re.search(r"<title[^>]*>\s*(.*?)\s+-\s+ScoutBuilder\s*</title>", str(src)[:400000], re.I | re.S)
+        return (m.group(1).replace("&amp;", "&").replace("&#39;", "'").strip() or None) if m else None
+    except Exception:
+        return None
+
+
+def scout_team_matches(page_team, team):
+    """False only when the page names a different team than `team`."""
+    if not page_team or not team:
+        return True
+    n = lambda v: re.sub(r"[^a-z0-9]+", "", str(v).lower())
+    if n(page_team) in n(team) or n(team) in n(page_team):
+        return True
+    w = lambda v: {x for x in re.split(r"[^a-z0-9]+", str(v).lower()) if len(x) > 3} - _SCOUT_TEAM_WORDS_COMMON
+    return bool(w(page_team) & w(team))
+
+
+def _scout_drop_wrong_team(paths):
+    keep = []
+    for p in paths:
+        base = re.sub(r"^\d+_\d+_\d+\s+|_scout\.html$", "", os.path.basename(p), flags=re.I)
+        sides = [x.strip() for x in base.split(" @ ", 1)]
+        opp = next((x for x in sides if "whitewater" not in x.lower()), None) if len(sides) == 2 else None
+        got = scout_page_team(p) if opp and p.lower().endswith(".html") else None
+        if scout_team_matches(got, opp):
+            keep.append(p)
+            continue
+        try:
+            d = os.path.join(os.path.dirname(p) or ".", "_wrong_team_scrapes")
+            os.makedirs(d, exist_ok=True)
+            os.replace(p, os.path.join(d, f"{datetime.now():%Y%m%d_%H%M%S} {os.path.basename(p)}"))
+            _what = "moved to _wrong_team_scrapes"
+        except OSError as _oe:
+            _what = f"couldn't be moved ({_oe}), not read"
+        print(f"  !! {os.path.basename(p)} is {got}'s scouting report, not {opp}'s -- {_what}", flush=True)
+    return keep
+
+
 def find_scout_files(directory, extensions=("pdf", "html")):
     """Glob the scouting reports in `directory`, dropping the upcoming game's own report when
     `before_scout` is "yes".
@@ -154,7 +207,7 @@ def find_scout_files(directory, extensions=("pdf", "html")):
     paths = []
     for ext in extensions:
         paths.extend(glob.glob(f"{directory}/*_scout.{ext}"))
-    paths = sorted(paths)
+    paths = _scout_drop_wrong_team(sorted(paths))
     if not _before_scout_enabled:
         return paths
 

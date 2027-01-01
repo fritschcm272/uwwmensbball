@@ -14,6 +14,10 @@ if "uww_surname" not in globals():
         w = str(name if name is not None else "").replace(",", " ").split()
         if not w:
             return ""
+        # (12/29, River Falls' Drew and Reid Tengblad: "foul Tengblad; don't foul Tengblad") two players of one team with one
+        # surname are written with their first names -- uww_set_shared_names fills the set
+        if " ".join(w).lower() in (globals().get("_UWW_SHARED_NAMES") or ()):
+            return " ".join(w)
         suf = ""
         if len(w) > 1 and _UWW_NAME_SUFFIX.match(w[-1]):
             suf = " " + w.pop()
@@ -221,7 +225,7 @@ def _ktv_src(text, label):
 
 
 _KTV_FILM_RX = (r"\bPPP\b|tagged|on film|play call|\bsets?\b|\blooks?\b|coverage|man-to-man|\bzone\b|\bpress|"
-                r"hand ?off|\bdho\b|ball screen|pick|spot-?up|post-?up|\bcuts?\b|isolation|\biso\b|off screen|transition|"
+                r"hand ?off|\bdho\b|ball screen|pick|spot-?up|post-?up|\bcuts?\b|isolation|\biso\b|off screen|transition|\bdrives?\b|"
                 r"\bshots? \(|shot mix|finish(es|ing)? it|\bruns? it|possessions?\b(?! a game)|\battempts\b|% FG|\bon it\b")
 
 
@@ -354,6 +358,31 @@ def _ktv_load(name):
         return pd.DataFrame()
 
 
+def uww_set_shared_names(data_dir, short):
+    """CONFIRMED BUG (fixed 12/29; the UW-River Falls key "foul Cleary and Tengblad; don't foul Tengblad": Drew and Reid
+    Tengblad). Full names (lower case) of players on ONE team, 3+ games each, who share a surname, for uww_surname()."""
+    out = set()
+    for f_, m_ in (("uww_opponent_prior_games_box_score", lambda t: t.astype(str) == str(short)),
+                   ("uww_pbp_box_score", lambda t: t.astype(str).str.contains("Whitewater", case=False, na=False))):
+        try:
+            b_ = pd.read_csv(os.path.join(data_dir, f_ + ".csv"), usecols=["team", "player", "game_date"])
+            g_ = b_[m_(b_["team"])].groupby("player")["game_date"].nunique()
+            by_ = {}
+            for n_ in g_[g_ >= 3].index:
+                w_ = str(n_).replace(",", " ").split()
+                w_ = w_[:-1] if len(w_) > 2 and re.fullmatch(r"(?i)(jr|sr|ii|iii|iv|v)\.?", w_[-1]) else w_
+                if len(w_) >= 2:
+                    by_.setdefault(w_[-1].lower(), []).append(" ".join(str(n_).replace(",", " ").split()).lower())
+            out |= {x for v in by_.values() if len(v) > 1 for x in v}
+        except Exception:
+            continue
+    globals()["_UWW_SHARED_NAMES"] = out
+    return out
+
+
+uww_set_shared_names(APP_DATA_DIR, globals().get("upcoming_opponent_short"))
+
+
 def _ktv_pool_plus(d):
     """(12/17) this season's clips plus the upcoming opponent's possessions in games only Synergy has (uww_synergy_extra) --
     the pool the offense section reads, so a key and the card under it count the same possessions."""
@@ -394,6 +423,23 @@ def _ktv_rotation_box(ours=False):
         return g.assign(stl=g["STL"] / g["gp"], blk=g["BLK"] / g["gp"])[["gp", "stl", "blk"]]
     except Exception:
         return pd.DataFrame()
+
+
+def _ktv_vs_others(b):
+    """'against 0.75 for other teams' -- the comparison every play-type key uses."""
+    return f"against {b:.2f} for other teams"
+
+
+def _ktv_shooters3():
+    """(12/29) Their real three-point shooters: 36%+ on 15+ attempts this season, most attempts first (full names, max 3)."""
+    try:
+        b = _ktv_load("uww_opponent_prior_games_box_score")
+        b = b[b["team"].astype(str) == str(_ktv_short)]
+        g = b.assign(**{c: pd.to_numeric(b[c], errors="coerce").fillna(0) for c in ("FG3M", "FG3A")}).groupby("player")[["FG3M", "FG3A"]].sum()
+        g = g[(g["FG3A"] >= int(globals().get("KTV_SHOOTER_MIN_3PA", 15))) & (g["FG3M"] / g["FG3A"].clip(lower=1) >= 0.36)]
+        return list(g.sort_values("FG3A", ascending=False).index[:3])
+    except Exception:
+        return []
 
 
 def _ktv_team_3p():
@@ -1434,6 +1480,16 @@ def _ktv_base_def_sentence():
         _n = int(_mn.group(1)) if _mn else None
     except Exception:
         pass
+    # (12/29, River Falls: "plays Man-to-Man 100% of the time" with 286 of 575 defensive possessions untagged) the share is of the
+    # TAGGED possessions, and says so when under KTV_BASE_DEF_MIN_TAGGED (75%) of them are tagged
+    try:
+        _dp = _ktv_all_poss()
+        _all_n = int((_dp["defense_team"].astype(str) == str(_ktv_short)).sum())
+    except Exception:
+        _all_n = 0
+    if _n and _all_n and _n < float(globals().get("KTV_BASE_DEF_MIN_TAGGED", 0.75)) * _all_n:
+        return _ktv_src(f"{_ktv_nm} plays {nm} on {pct}% of the defensive possessions tagged so far ({_n} tagged, {_all_n - _n} not)",
+                        f"Film Tagging: the defense coaches tagged on {_ktv_nm}'s defensive possessions")
     return _ktv_src(f"{_ktv_nm} plays {nm} {pct}% of the time on defense",
                     "Film Tagging: the defense coaches tagged on " + (f"{_n} of " if _n else "") + f"{_ktv_nm}'s defensive possessions")
 
@@ -1516,6 +1572,14 @@ def _ktv_all_poss():
     except Exception:
         d = pd.DataFrame()
     _KTV_ALL_POSS["d"] = d
+    # (12/29) the four averages every key uses, for the brief's offense cards ("our offense average is printed as 0.85, 0.87")
+    try:
+        _w = lambda c_: d[c_].astype(str).str.contains("Whitewater", case=False, na=False)            # noqa: E731
+        _t = lambda c_: d[c_].astype(str) == str(_ktv_short)                                          # noqa: E731
+        globals()["_KTV_AVG"] = {"short": str(_ktv_short), "UWW": float(d[_w("offense_team")]["_pts"].mean()),
+                                 "Opponent": float(d[_t("offense_team")]["_pts"].mean())}
+    except Exception:
+        globals()["_KTV_AVG"] = {}
     return d
 
 
@@ -1941,7 +2005,13 @@ try:
         def _funnel_head(_a, _pc, _det, _overall):
             _call = _KTV_FUNNEL.get(str(_a).strip().lower())
             _pl = (_det[4] if _det and len(_det) > 4 else {}) or {}
-            _weak = sorted([(p, a_, m_) for p, (a_, m_) in _pl.items() if a_ >= 2 and m_ / a_ <= float(_pc) / 100 + 0.05],
+            # CONFIRMED BUG (fixed 12/29, the UW-River Falls brief: "Go under off-ball screens for Tengblad" on 0 of 2 -- Drew
+            # Tengblad, 41% from three). A man is named on KTV_FUNNEL_NAME_MIN (5)+ of these shots, and a real shooter (36%+ on 15+
+            # threes) is never the one to go under / help off: he is the exception in the headline.
+            _guns = _ktv_shooters3() if str(_a).strip().lower() in ("p&r ball handler", "hand off", "handoff", "off screen", "spot-up") else []
+            _gun_l = {str(g_).strip().lower() for g_ in _guns}
+            _weak = sorted([(p, a_, m_) for p, (a_, m_) in _pl.items() if a_ >= int(globals().get("KTV_FUNNEL_NAME_MIN", 5))
+                            and m_ / a_ <= float(_pc) / 100 + 0.05 and str(p).strip().lower() not in _gun_l],
                            key=lambda x: -x[1])[:2]
             _strong = sorted([(p, a_, m_) for p, (a_, m_) in _pl.items()
                               if a_ >= 4 and _overall is not None and 100 * m_ / a_ >= _overall + 5], key=lambda x: -x[1])[:1]
@@ -1963,6 +2033,8 @@ try:
                 p, a_, m_ = _strong[0]
                 _h += f" -- except {uww_surname(p)}: stay attached to him"
                 _st += (" -- but " if _st else "") + f"{uww_surname(p)} makes {m_} of {a_}"
+            elif _guns and re.search(r"(?i)go under|help off", _h):
+                _h += " -- but not for " + (lambda q_: q_[0] if len(q_) == 1 else ", ".join(q_[:-1]) + " or " + q_[-1])([uww_surname(g_) for g_ in _guns])
             return _h, (f"{_noun[0].upper() + _noun[1:]}, {_st}." if _st else "")
 
         for _, _k in _dk.iterrows():
@@ -2283,7 +2355,7 @@ try:
         # are method and sample, so they move to the EVIDENCE (the app shows it when the key is opened).
         _r0 = _rows[0][1]
         _sw = _season.get(_lu_key(_r0["uww_lineup"]))
-        _reason = [f"This five is {float(_r0['rate']) * 40:+.1f} points per 40 minutes against opponent units like "
+        _reason = [f"This five is {float(_r0['rate']) * 40:+.1f} points per 40 minutes (in {float(_r0['MIN']):.0f} minutes) against opponent units like "
                    f"{_ktv_nm}'s most-used lineup ({_ktv_last_names(_target)})"
                    + (f", and {_sw[0]:+.0f} in {_sw[1]:.0f} minutes season-wide." if _sw else ".")]
         _reason += _ktv_lineup_bullets([p.strip() for p in str(_r0["uww_lineup"]).split(",")], us=True)   # (12/2)
@@ -3306,6 +3378,11 @@ try:
                      impact=_t['uses'] / _ktv_team_games(False) / float(globals().get("KTV_GOTO_FULL_PG", 8)), confidence=_t['uses'] / 20)
             # (12/10) per game over THEIR games on film -- the summary's own "games" is the games the call was tagged in (1 for Alma)
             # Their most productive set with volume, when it isn't the same one.
+            if pd.notna(_t.get("ppp")) and pd.notna(_t.get("team_ppp")) and int(_t["uses"]) >= 10 and \
+                    _t["ppp"] <= _t["team_ppp"] - float(globals().get("KTV_GOTO_LIVE_GAP", 0.10)):
+                _live_row = _ktv_rows[-1]          # renamed below when no better call takes this key over (12/29)
+            else:
+                _live_row = None
             _eff = _theirs[_theirs["_ppp_adj"].notna()].sort_values("_ppp_adj", ascending=False)
             # CONFIRMED CHANGE (12/6, item 38: "Horns #1 key: 77 on 4 possessions"): "their best play call" needs
             # KTV_BEST_CALL_MIN_USES (6) uses -- their most-run call (above) keeps the 4-use floor
@@ -3338,14 +3415,30 @@ try:
                     _k1 = next((r_ for r_ in reversed(_ktv_rows[:-1]) if str(r_.get("headline")).startswith("Take away their go-to play call:")), None)
                     if _k1 is not None and str(_k2.get("headline")).startswith("Know their best play call:"):
                         _ktv_rows.pop()
-                        _k1["headline"] = f"Take away their go-to play calls: {_t['name']} and {_e['name']}"
-                        _k1["reasoning"] = (str(_k1.get("reasoning") or "").strip() + " " + str(_k2.get("reasoning") or "").strip()).strip()
-                        _k1["evidence"] = (str(_k1.get("evidence") or "").strip() + f"\nBest play call: {_e['name']}, " + str(_k2.get("evidence") or "").strip()).strip()
-                        _edg = max(0.0, min(1.0, max((_t['ppp'] - _t['team_ppp']) / 0.5 if pd.notna(_t.get('ppp')) else 0.0,
-                                                     (_e['ppp'] - _e['team_ppp']) / 0.5)))
-                        _k1["impact"] = _ktv_clip((int(_t['uses']) + int(_e['uses'])) / _ktv_team_games(False)
-                                                  / float(globals().get("KTV_GOTO_FULL_PG", 8)) + 0.25 * _edg)
-                        _k1["confidence"] = _ktv_clip((int(_t['uses']) + int(_e['uses'])) / 20)
+                        # CONFIRMED BUG (fixed 12/29, the UW-River Falls brief: "Take away their go-to play calls: DHO and Snap" --
+                        # DHO scores 0.61 PPP). A go-to call KTV_GOTO_LIVE_GAP (0.10)+ under their average is one to live with:
+                        # the key is about the call that scores, sized by that call alone.
+                        _live = pd.notna(_t.get("ppp")) and pd.notna(_t.get("team_ppp")) and \
+                            _t["ppp"] <= _t["team_ppp"] - float(globals().get("KTV_GOTO_LIVE_GAP", 0.10))
+                        if _live:
+                            _k1["headline"] = f"Take away their best play call: {_e['name']} -- live with {_t['name']}"
+                            _k1["reasoning"] = (str(_k2.get("reasoning") or "").strip() + " " + str(_k1.get("reasoning") or "").strip()).strip()
+                            _k1["evidence"] = (f"Best play call: {_e['name']}, " + str(_k2.get("evidence") or "").strip() + "\n"
+                                               + f"Most-run play call: {_t['name']}, " + str(_k1.get("evidence") or "").strip()).strip()
+                            _k1["impact"], _k1["confidence"] = _k2.get("impact"), _k2.get("confidence")
+                        else:
+                            _k1["headline"] = f"Take away their go-to play calls: {_t['name']} and {_e['name']}"
+                            _k1["reasoning"] = (str(_k1.get("reasoning") or "").strip() + " " + str(_k2.get("reasoning") or "").strip()).strip()
+                            _k1["evidence"] = (str(_k1.get("evidence") or "").strip() + f"\nBest play call: {_e['name']}, " + str(_k2.get("evidence") or "").strip()).strip()
+                            _edg = max(0.0, min(1.0, max((_t['ppp'] - _t['team_ppp']) / 0.5 if pd.notna(_t.get('ppp')) else 0.0,
+                                                         (_e['ppp'] - _e['team_ppp']) / 0.5)))
+                            _k1["impact"] = _ktv_clip((int(_t['uses']) + int(_e['uses'])) / _ktv_team_games(False)
+                                                      / float(globals().get("KTV_GOTO_FULL_PG", 8)) + 0.25 * _edg)
+                            _k1["confidence"] = _ktv_clip((int(_t['uses']) + int(_e['uses'])) / 20)
+
+            if _live_row is not None and str(_live_row["headline"]).startswith("Take away their go-to play call:"):
+                _live_row["headline"] = f"Live with their go-to play call: {_t['name']}"
+                _live_row["impact"] = _ktv_clip(0.5 * float(_live_row.get("impact") or 0))
 
         _ours = _calls[(_calls["side"] == "UWW") & _calls["_ppp_adj"].notna()].sort_values(["_ppp_adj", "uses"], ascending=False)
         _ours = _ours[pd.to_numeric(_ours["uses"], errors="coerce") >= int(globals().get("KTV_OUR_CALL_MIN_USES", 8))]   # (12/12)
@@ -4606,6 +4699,26 @@ try:
             _e_th = [x for x in (_gain(_tO, _ntO, _aO), _gain(_tD, _ntD, _aD)) if x is not None]
             _g_us = sum(_e_us) / len(_e_us) if _e_us else 0.0
             _g_th = sum(_e_th) / len(_e_th) if _e_th else 0.0
+            # CONFIRMED CHANGE (requested 12/29, the UW-River Falls review: "Run after our stops" at 0.92 allowed, "above their 0.86
+            # average", when other teams allow 1.1). Transition beats the half court for everyone, so running is an edge only when
+            # THEY don't get back better than other teams (KTV_GET_BACK_GAP 0.15). Getting back stays measured against their own
+            # half court (a stop there turns a transition trip into a half-court one), plus half of what they add over others.
+            _trb = {}
+            try:
+                _tap = _ktv_all_poss()
+                _tap = _tap[uww_is_transition(_tap)]
+                for _e_, _c_ in (("D", "defense_team"), ("O", "offense_team")):
+                    _tx_ = _tap[_tap[_c_].astype(str) != str(_ktv_short)]["_pts"].dropna()
+                    _trb[_e_] = float(_tx_.mean()) if len(_tx_) >= int(globals().get("KTV_OTHERS_MIN", 40)) else None
+            except Exception as _tbe:
+                _ktv_problems.append(f"Transition v other teams: {type(_tbe).__name__}: {_tbe}")
+            _get_back = bool(_trb.get("D") is not None and _tTD is not None and _ntTD >= 30
+                             and _tTD <= _trb["D"] - float(globals().get("KTV_GET_BACK_GAP", 0.15)))
+            if _get_back:
+                _g_us = 0.0
+            if _trb.get("O") is not None and _tO is not None and _ntO >= 30:
+                _g_th += 0.5 * (_tO - _trb["O"])
+            globals()["_KTV_THEY_GET_BACK"] = _get_back
             _thr = float(globals().get("KTV_TEMPO_MIN_GAIN", 0.05))
             _tempo_head = ("Transition decides it: run after our stops, sprint back after our misses" if _g_us > _thr and _g_th > _thr
                            else "Push the ball in transition" if _g_us > _thr
@@ -4624,7 +4737,8 @@ try:
                                         (f"in transition ({_ntTD} Poss", _sit(_thD, "Transition"))], "Transition")
                     _tl.append(_sx)
                 if _tO is not None and _ntO >= _KTV_MU_MIN_CLIPS and _tD is not None and _ntD >= _KTV_MU_MIN_CLIPS:
-                    _sx = (f"{_ktv_nm} score {_tO:.2f} PPP in transition ({_ntO} Poss), {_ktv_against(_tO, _aO, 'their')}. "
+                    _oot = f" and {_trb['O']:.2f} for other teams" if _trb.get("O") is not None else ""
+                    _sx = (f"{_ktv_nm} score {_tO:.2f} PPP in transition ({_ntO} Poss), {_ktv_against(_tO, _aO, 'their')}{_oot}. "
                            f"We give up {_tD:.2f} in transition ({_ntD} Poss), {_ktv_against(_tD, _aD, 'our')}.")   # (12/19)
                     _ktv_links_at(_sx, [(f"in transition ({_ntO} Poss", _sit(_thO, "Transition")),
                                         (f"in transition ({_ntD} Poss", _sit(_usD, "Transition"))], "Transition")
@@ -4636,6 +4750,22 @@ try:
                         _sf = f"{uww_surname(_fw.index[0])} finishes the most{_ktv_share(int(_fw.iloc[0]), _ntO)} -- find him first."   # "<Sur> finishes the most" is matched by 87's coverage check   # (12/19)
                         _ktv_links_at(_sf, [(f"({int(_fw.iloc[0])} of {_ntO}", _tx[_tx["player"].astype(str) == _fw.index[0]])], "Transition")
                         _tl.append(_sf)
+                    # CONFIRMED CHANGE (requested 12/29: the key named only Bayramlar, not Havlik, who gets to the rim on half of his)
+                    try:
+                        _fn1 = _fw.index[0] if len(_fw) else None
+                        _rimx = re.compile(r"(?i)to basket|at rim|layup|dunk|putback|drop step|hook")
+                        _rm = _tx.assign(_rim=_tx["synergy_string"].astype(str).map(
+                            lambda d_: bool(_rimx.search(re.split(r"\s*>\s*(?=\d+ [A-Z][^>]*>)", d_)[-1]))))
+                        _rm = _rm.groupby(_rm["player"].astype(str))["_rim"].agg(["sum", "count"])
+                        _rm = _rm[(_rm["count"] >= 10) & (_rm["sum"] >= 0.5 * _rm["count"]) & (_rm.index != str(_fn1))
+                                  & ~_rm.index.str.strip().str.lower().isin(_KTV_WITHIN_SKIP)].sort_values("sum", ascending=False).head(2)
+                        if len(_rm):
+                            _rp = [f"{uww_surname(n_)} ({int(r_['sum'])} of {int(r_['count'])} trips)" for n_, r_ in _rm.iterrows()]
+                            _sr2 = f"{_ktv_and(_rp)} {'gets' if len(_rp) == 1 else 'get'} to the rim on the break: stop the ball early."
+                            _ktv_links_at(_sr2, [(x_.rstrip(")"), _tx[_tx["player"].astype(str) == n_]) for x_, n_ in zip(_rp, _rm.index)], "Transition")
+                            _tl.append(_sr2)
+                    except Exception as _rme:
+                        _ktv_problems.append(f"Transition rim runner: {type(_rme).__name__}: {_rme}")
                 # (12/17, the Caltech review: "Push the ball in transition" carried "Caltech score 0.58 PPP in transition ... we
                 # give up 1.04" -- the other end's sentence) a one-end tempo key keeps its own end's sentences
                 if _tempo_head.startswith("Push"):
@@ -4652,7 +4782,21 @@ try:
                 # transition offense against theirs) and "Sprint back after our misses" (Defense: their transition offense against
                 # our transition defense, and who finishes theirs), each scored on its own end's gain. They can't contradict each
                 # other the way "Push the ball" and "Slow it down" did (12/6). KTV_TEMPO_ONE_KEY = True keeps the single key.
-                _split = (_tempo_head.startswith("Transition decides it") and len(_tl) >= 2
+                if _get_back and _tempo_head.startswith("Slow the game down"):
+                    _tl2 = [x for x in _tl if not x.startswith("We score") and ("in transition" in x or " finishes the most" in x or " to the rim on the break" in x)]
+                    _ktv_add("\U0001f3c3", "Sprint back after our misses: stop their transition",
+                             f"Transition from film, this season (all film, both tags): theirs {_g_th:+.2f} PPP",
+                             " ".join(_tl2), "Data-Driven", "Defense", impact=_ktv_clip(0.15 + max(_g_th, 0) / 0.2),
+                             confidence=_ktv_clip(min([n for n in (_ntO, _ntD) if n] or [0]) / 30.0))
+                    _gbs = f"{_ktv_nm} give up {_tTD:.2f} PPP in transition ({_ntTD} Poss), {_ktv_vs_others(_trb['D'])}"
+                    _ktv_links_at(_gbs, [(f"({_ntTD} Poss", _sit(_thD, "Transition"))], "Transition")
+                    _ktv_add("\U0001f3c3", "Don't count on transition points: they get back", f"Transition from film, this season: "
+                             f"{_tTD - _trb['D']:+.2f} PPP v what other teams allow on {_ntTD}",
+                             _gbs + "." + (f" We score {_tU:.2f} on ours ({_ntU} Poss), so run when it is there, off turnovers most of all."
+                                           if _tU is not None else ""), "Data-Driven", "Offense",
+                             impact=_ktv_clip(0.10 + (_trb["D"] - _tTD)), confidence=_ktv_clip(_ntTD / 30.0))
+                    _tempo_head = None
+                _split = (bool(_tempo_head) and _tempo_head.startswith("Transition decides it") and len(_tl) >= 2
                           and not globals().get("KTV_TEMPO_ONE_KEY", False))
                 if _split:
                     _off_l = [x for x in _tl if x.startswith("We score")]
@@ -5162,6 +5306,7 @@ _KTV_MIN_GAMES = int(globals().get("READ_MIN_GAMES", 3) or 3)
 _KTV_OURS = ("counter with", "feature the", "call our best set", "go to our best play call")
 _KTV_SET_KEYS = ("take away their go-to set:", "know their best set:", "call our best set:",
                   "take away their go-to play call:", "take away their go-to play calls:", "know their best play call:",
+                  "take away their best play call:", "live with their go-to play call:",
                   "go to our best play call:")
 _KTV_LINK_TOPICS = (
     ("rebounding", r"rebound|\bglass\b|box[- ]?out|second[- ]chance|\bcrash"),
@@ -5532,7 +5677,7 @@ def _ktv_sq_our_plays(kinds, noun=None):
             return []
         m = d["synergy_string"].astype(str).map(lambda s_: any(k in _ktv_shot_kinds(s_) for k in kinds))
         x = d[m]
-        mn = int(globals().get("KTV_SQ_PLAYS_MIN", 3))
+        mn = int(globals().get("KTV_SQ_PLAYS_MIN", 5))       # (12/29) was 3: "Run our ball screens in Hawkeye (1.67 PPP, 3 Poss)"
         if len(x) < 2 * mn:
             return []
         p, p0 = float(x["_pts"].mean()), float(d["_pts"].mean())
@@ -5636,7 +5781,7 @@ _KTV_MATCHUP_KINDS = bool(globals().get("KTV_MATCHUP_KINDS", True))
 _KTV_MK_SHOTS = ("rim", "short", "mid", "three", "open three", "guarded three", "catch-and-shoot", "pull-up")
 _KTV_MK_NOUN = {"pt:cut": "cuts", "pt:transition": "transition", "pt:p&r ball handler": "ball screens", "pt:p&r roll man": "the roll man",
                 "pt:spot-up": "spot-ups", "pt:post-up": "post-ups", "pt:iso": "isolation", "pt:hand off": "handoffs",
-                "pt:off screen": "off-ball screens", "pt:offensive rebound": "putbacks", "rim": "shots at the rim", "three": "threes",
+                "pt:p&r": "ball screens", "pt:off screen": "off-ball screens", "pt:offensive rebound": "putbacks", "rim": "shots at the rim", "three": "threes",
                 "open three": "open threes", "guarded three": "guarded threes", "catch-and-shoot": "catch-and-shoot jumpers",
                 "pull-up": "pull-ups", "short": "short jumpers", "mid": "mid-range jumpers"}
 
@@ -5653,10 +5798,29 @@ def _ktv_mk_sides():
     d["_pts"] = pd.to_numeric(d["points"], errors="coerce")
     d = d[d["_pts"].notna() & d["synergy_string"].notna()]
     d["_k"] = d["synergy_string"].astype(str).map(_ktv_shot_kinds)
+    # (12/29) a ball screen is one play whoever finishes it: the ball handler's and the roll man's possessions together
+    d["_k"] = d["_k"].map(lambda ks: ks + ["pt:p&r"] if any(k.startswith("pt:p&r") for k in ks) else ks)
     d["_shot"] = d["_k"].map(lambda ks: any(k in ("rim", "short", "mid", "three") for k in ks))
     w = lambda c: d[c].astype(str).str.contains("Whitewater", case=False, na=False)                       # noqa: E731
     t = lambda c: d[c].astype(str).str.contains(re.escape(str(_ktv_nm)), case=False, na=False)            # noqa: E731
+    # CONFIRMED CHANGE (requested 12/29: "Yes, build all of that" -- the UW-River Falls review: "Attack them with spot-ups and
+    # cuts" scored a full edge although River Falls defends both as well as anyone). Spot-ups, cuts and transition beat a team's
+    # OWN average for nearly every team on file, so that comparison called them an edge in every brief. Each kind is now set
+    # against the same kind for every OTHER team on our film, on the same end (_ktv_mk_stat).
+    globals()["_KTV_MK_OTH"] = {"ourO": d[~w("offense_team")], "ourD": d[~w("defense_team")],
+                                "theyO": d[~t("offense_team")], "theyD": d[~t("defense_team")]}
     return {"ourO": d[w("offense_team")], "ourD": d[w("defense_team")], "theyO": d[t("offense_team")], "theyD": d[t("defense_team")]}
+
+
+def _ktv_mk_others(s_, k):
+    """(PPP, possessions) of kind k for every other team on that end; (None, n) under KTV_OTHERS_MIN (40) possessions."""
+    o = (globals().get("_KTV_MK_OTH") or {}).get(s_)
+    if o is None or not len(o):
+        return None, 0
+    x = o[o["_k"].map(lambda ks: k in ks)]
+    return (float(x["_pts"].mean()) if len(x) >= int(globals().get("KTV_OTHERS_MIN", 40)) else None), len(x)
+
+
 
 
 def _ktv_mk_stat(side, k):
@@ -5676,9 +5840,29 @@ def _ktv_matchup_kind_keys(net, full):
                               float(globals().get("KTV_MK_TAKES", 0.15)), float(globals().get("KTV_MK_OFTEN", 10)))
     # open / guarded is how the defense played the shot, not something either team chooses ("Contest every three" covers it)
     # (12/7) transition is the tempo key's ("Transition decides it" covers both ends) -- two keys on it merged into one card
-    kinds = [k for k in _KTV_MK_NOUN if k not in ("open three", "guarded three", "pt:transition")]
+    kinds = [k for k in _KTV_MK_NOUN if k not in ("open three", "guarded three", "pt:transition", "pt:p&r ball handler", "pt:p&r roll man")]
     st = {k: {s_: _ktv_mk_stat(S[s_], k) for s_ in S} for k in kinds}
-    ok = lambda k, s_: st[k][s_][2] >= mn and st[k][s_][1] is not None                                    # noqa: E731
+    _oth = {}                 # (12/29) kind -> True when all four sides are set against other teams, not their own average
+    for k in kinds:
+        _ob = {s_: _ktv_mk_others(s_, k)[0] for s_ in S}
+        _oth[k] = all(v is not None for v in _ob.values()) and bool(globals().get("KTV_VS_OTHER_TEAMS", True))
+        if _oth[k]:
+            st[k] = {s_: (v[0], v[1], v[2], _ob[s_], v[4]) for s_, v in st[k].items()}
+    _each, _both = float(globals().get("KTV_MK_EACH", 0.05)), float(globals().get("KTV_MK_BOTH", 0.15))
+
+    def _edge(k, a_, b_):
+        """Both halves point the same way: 0.05+ each and 0.15+ together against other teams (0.10+ each against own averages)."""
+        return (dl(k, a_) >= _each and dl(k, b_) >= _each and dl(k, a_) + dl(k, b_) >= _both) if _oth[k] else \
+            (dl(k, a_) >= good and dl(k, b_) >= good)
+
+    def _vs_(k, v, b, who, tail=""):
+        return _ktv_vs_others(b) if _oth[k] else _ktv_against(v, b, who, tail)
+
+    def _size(v, k):
+        # an edge over other teams is smaller than one over a team's own average (0.20 is a lot): counted double
+        return _ktv_clip(0.25 + v * (2.0 if _oth[k] else 1.0))
+    # (12/29) against other teams the edges are finer, so each side needs KTV_MK_MIN_OTH (25)+ possessions of it
+    ok = lambda k, s_: st[k][s_][2] >= (int(globals().get("KTV_MK_MIN_OTH", 25)) if _oth.get(k) else mn) and st[k][s_][1] is not None                                    # noqa: E731
     dl = lambda k, s_: st[k][s_][1] - st[k][s_][3]                                                          # noqa: E731
     nm = _ktv_nm
     wrote = False
@@ -5716,27 +5900,58 @@ def _ktv_matchup_kind_keys(net, full):
         _sh_ = "" if k.startswith("pt:") else " on shots"
         # (12/19) two sentences, one per team, rate first: "They give up 0.88 PPP on spot-ups (181 Poss), against their 0.78
         # average. We score 1.06 on ours (154 Poss), against our 0.87 average."
-        sx = (f"{lead_a} {pa:.2f} PPP {_onk(k)} ({na} Poss), {_ktv_against(pa, ba, 'their', _sh_)}{tail}. "
+        sx = (f"{lead_a} {pa:.2f} PPP {_onk(k)} ({na} Poss), {_vs_(k, pa, ba, 'their', _sh_)}{tail}. "
               f"{mid_b[:1].upper() + mid_b[1:]} {pb:.2f} {'on ours' if b_ == 'ourO' else _onk(k)} ({nb} Poss), "
-              f"{_ktv_against(pb, bb, 'our', _sh_)}")
+              f"{_vs_(k, pb, bb, 'our', _sh_)}")
         _ktv_links_at(sx, [(f"{_onk(k)} ({na} Poss", xa), (f"({nb} Poss", xb)], f"{_KTV_MK_NOUN[k]}")
         return sx + "."
 
     # 1 ATTACK
     att = _pick([((dl(k, "ourO") + dl(k, "theyD")) * min(st[k]["ourO"][2], st[k]["theyD"][2]) ** 0.5, k) for k in kinds
-                 if ok(k, "ourO") and ok(k, "theyD") and dl(k, "ourO") >= good and dl(k, "theyD") >= good])
+                 if ok(k, "ourO") and ok(k, "theyD") and _edge(k, "ourO", "theyD")])
     if att:
         ks = [k for _, k in att]
-        _with = {"pt:p&r ball handler": "ball screens", "pt:p&r roll man": "ball screens, looking for the roller",
+        # (12/29) ball screens: the roller is named when he is the better half of it for us and against them
+        def _rollx(s_):
+            x_ = S[s_][S[s_]["_k"].map(lambda ks: "pt:p&r roll man" in ks)]
+            return x_, (float(x_["_pts"].mean()) if len(x_) >= 10 else None), _ktv_mk_others(s_, "pt:p&r roll man")[0]
+        _ru, _rt = _rollx("ourO"), _rollx("theyD")
+        _roller = all(v is not None for v in (_ru[1], _rt[1], _ru[2], _rt[2])) and _ru[1] > _ru[2] and _rt[1] > _rt[2]
+        _with = {"pt:p&r": "ball screens" + (", hit the roller" if _roller else ""),
                  "pt:transition": "the push in transition", "rim": "drives to the rim", "pt:offensive rebound": "the offensive glass"}
         hd = "Attack them with " + _ktv_and([_with.get(k, _KTV_MK_NOUN[k]) for k in ks])
+        if ", hit the roller" in hd:
+            hd = hd.replace(", hit the roller", "") + (": hit the roller" if len(ks) == 1 else " -- hit the roller")
         bits, more = [], []
         for k in ks:
-            bits.append(_pair(k, "theyD", "ourO", "They give up", "we score"))
+            # CONFIRMED CHANGE (requested 12/29: "Make those changes" -- the card led with a call on 3 possessions, never said who
+            # rolls, and left "our most-used one scores only 0.63" off). A card shows four lines, so both teams share the first.
+            if k == "pt:p&r" and _oth[k] and _roller:
+                (_xa, _pa, _na, _ba, _sa), (_xb, _pb, _nb, _bb, _sb) = st[k]["theyD"], st[k]["ourO"]
+                _s1_ = (f"They give up {_pa:.2f} PPP on ball screens ({_na} Poss), {_ktv_vs_others(_ba)}; we score {_pb:.2f} ({_nb} Poss), "
+                        f"against {_bb:.2f}")
+                _ktv_links_at(_s1_, [(f"({_na} Poss", _xa), (f"({_nb} Poss", _xb)], "Ball screens")
+                bits.append(_s1_ + ".")
+                _sr_ = f"The roller: they give up {_rt[1]:.2f} PPP ({len(_rt[0])} Poss), {_ktv_vs_others(_rt[2])}"
+                _ktv_links_at(_sr_, [(f"PPP ({len(_rt[0])} Poss", _rt[0])], "Roll man")
+                bits.append(_sr_ + ".")
+                _rg = _ru[0].groupby(_ru[0]["player"].astype(str).str.strip())["_pts"].agg(["mean", "count"])
+                _rg = _rg[(_rg["count"] >= 5) & ~_rg.index.str.lower().isin(_KTV_WITHIN_SKIP)].sort_values("mean", ascending=False).head(2)
+                _so_ = f"Our roller scores {_ru[1]:.2f} ({len(_ru[0])} Poss), against {_ru[2]:.2f} for other teams"
+                _lk_o = [(f"({len(_ru[0])} Poss", _ru[0])]
+                if len(_rg):
+                    _wh = [f"{uww_surname(n_)} {r_['mean']:.2f} ({int(r_['count'])})" for n_, r_ in _rg.iterrows()]
+                    _so_ += ": " + _ktv_and(_wh)
+                    _lk_o += [(w_.rstrip(")"), _ru[0][_ru[0]["player"].astype(str).str.strip() == n_]) for w_, n_ in zip(_wh, _rg.index)]
+                _ktv_links_at(_so_, _lk_o, "Our roll man")
+                bits.append(_so_ + ".")
+            else:
+                bits.append(_pair(k, "theyD", "ourO", "They give up", "we score"))
             _mo = []
             if k.startswith("pt:"):
                 _mo = [b_.rstrip(".") + "." for b_ in _ktv_sq_our_plays(
                     (k,) if not k.startswith("pt:p&r") else ("pt:p&r ball handler", "pt:p&r roll man"), noun=_KTV_MK_NOUN[k])]
+                _mo.sort(key=lambda b_: not b_.startswith("Our most-used one"))      # (12/29) the warning first: it is on the card
             if not _mo:
                 # (12/12) who finishes ours, when there is nothing else to say about our side (shots at the rim)
                 _xo = st[k]["ourO"][0]
@@ -5750,10 +5965,10 @@ def _ktv_matchup_kind_keys(net, full):
             more.extend(_mo)
         bits += more
         _ktv_add("\U0001f3af", hd, "Synergy tags, tagged film this season: " + "; ".join(
-                     f"{_KTV_MK_NOUN[k]}: ours {dl(k, 'ourO'):+.2f} PPP v our average on {st[k]['ourO'][2]}, theirs allowed {dl(k, 'theyD'):+.2f} "
-                     f"v their average on {st[k]['theyD'][2]}" for k in ks),
+                     f"{_KTV_MK_NOUN[k]}: ours {dl(k, 'ourO'):+.2f} PPP v {'other teams' if _oth[k] else 'our average'} on {st[k]['ourO'][2]}, "
+                     f"theirs allowed {dl(k, 'theyD'):+.2f} v {'other teams' if _oth[k] else 'their average'} on {st[k]['theyD'][2]}" for k in ks),
                  " ".join(bits), "Data-Driven", "Offense",
-                 impact=_ktv_clip(0.25 + max(dl(k, "ourO") + dl(k, "theyD") for k in ks)),
+                 impact=max(_size(dl(k, "ourO") + dl(k, "theyD"), k) for k in ks),
                  confidence=_ktv_clip(min(min(st[k]["ourO"][2], st[k]["theyD"][2]) for k in ks) / 40))
         wrote = True
     # 2 COUNTER
@@ -5766,7 +5981,7 @@ def _ktv_matchup_kind_keys(net, full):
         # (12/17, the brief check's one-average rule: "below their 1.05 average" next to "their 0.89" -- a shot kind is measured
         # against their average ON SHOTS, and now says so)
         _osh = "" if k.startswith("pt:") or k not in _KTV_MK_SHOTS else " on shots"
-        sx = (f"They hold teams to {pa:.2f} PPP {_onk(k)} ({na} Poss), {_ktv_against(pa, ba, 'their', _osh)}. It is {sh:.0f}% of "
+        sx = (f"They hold teams to {pa:.2f} PPP {_onk(k)} ({na} Poss), {_vs_(k, pa, ba, 'their', _osh)}. It is {sh:.0f}% of "
               f"our offense ({pp:.2f} PPP, {n} Poss)")     # (12/19) one thing per sentence
         _ktv_links_at(sx, [(f"{_onk(k)} ({na} Poss", xa), (f"{pp:.2f} PPP, {n} Poss", x)], f"{_KTV_MK_NOUN[k]}")
         bits = [sx + "."]
@@ -5781,7 +5996,7 @@ def _ktv_matchup_kind_keys(net, full):
                           f"Our {_KTV_MK_NOUN[k]}")
             bits.append(_sw + ".")
         _ktv_add("\U0001f6a7", f"They take away {_KTV_MK_NOUN[k]} -- have a counter ready",
-                 f"Synergy tags, tagged film this season: {_KTV_MK_NOUN[k]} {dl(k, 'theyD'):+.2f} PPP v their average allowed on "
+                 f"Synergy tags, tagged film this season: {_KTV_MK_NOUN[k]} {dl(k, 'theyD'):+.2f} PPP v {'what other teams allow' if _oth[k] else 'their average allowed'} on "
                  f"{st[k]['theyD'][2]}; {sh:.0f}% of our possessions", " ".join(bits), "Data-Driven", "Offense",
                  impact=_ktv_clip(0.2 - dl(k, "theyD") + sh / 100), confidence=_ktv_clip(min(n, st[k]["theyD"][2]) / 40))
         wrote = True
@@ -5800,7 +6015,7 @@ def _ktv_matchup_kind_keys(net, full):
     _is3 = lambda k: k in ("three", "open three", "guarded three", "catch-and-shoot")  # noqa: E731
     _cold3 = _th3 is not None and _th3 < float(globals().get("KTV_STOP3_MIN_PCT", 31))
     stp = _pick([((dl(k, "theyO") + dl(k, "ourD")) * min(st[k]["theyO"][2], st[k]["ourD"][2]) ** 0.5, k) for k in kinds
-                 if ok(k, "theyO") and ok(k, "ourD") and dl(k, "theyO") >= good and dl(k, "ourD") >= good
+                 if ok(k, "theyO") and ok(k, "ourD") and _edge(k, "theyO", "ourD")
                  and not (_cold3 and _is3(k))])
     if stp:
         ks = [k for _, k in stp]
@@ -5811,8 +6026,8 @@ def _ktv_matchup_kind_keys(net, full):
             _osh = "" if k.startswith("pt:") or k not in _KTV_MK_SHOTS else " on shots"     # (12/17) see the counter key
             # (12/19) "They score 1.13 PPP on threes (137 Poss), against their 1.02 average on shots. We give up 1.08 on threes
             # (150 Poss), against our 0.96 average on shots." -- the share of their offense is in the key's evidence and the app
-            sx = (f"They score {pp:.2f} PPP {_onk(k)} ({n} Poss), {_ktv_against(pp, base, 'their', _osh)}. "
-                  f"We give up {pb:.2f} {_onk(k)} ({nb} Poss), {_ktv_against(pb, bb, 'our', _osh)}")   # (12/12; 12/19 our side says "on shots" too)
+            sx = (f"They score {pp:.2f} PPP {_onk(k)} ({n} Poss), {_vs_(k, pp, base, 'their', _osh)}. "
+                  f"We give up {pb:.2f} {_onk(k)} ({nb} Poss), {_vs_(k, pb, bb, 'our', _osh)}")   # (12/12; 12/19 our side says "on shots" too)
             _ktv_links_at(sx, [(f"{_onk(k)} ({n} Poss", x), (f"({nb} Poss", xb)], f"{nm} {_KTV_MK_NOUN[k]}")
             bits.append(sx + ".")
             fw = x["player"].dropna().astype(str) if "player" in x.columns else pd.Series(dtype=object)
@@ -5823,13 +6038,163 @@ def _ktv_matchup_kind_keys(net, full):
                 bits.append(sf + ".")
         _ktv_add("\U0001f6e1", "Take away their " + _ktv_and([_KTV_MK_NOUN[k] for k in ks]),
                  "Synergy tags, tagged film this season: " + "; ".join(
-                     f"{_KTV_MK_NOUN[k]}: theirs {dl(k, 'theyO'):+.2f} PPP v their average on {st[k]['theyO'][2]}, ours allowed "
-                     f"{dl(k, 'ourD'):+.2f} v our average on {st[k]['ourD'][2]}" for k in ks),
+                     f"{_KTV_MK_NOUN[k]}: theirs {dl(k, 'theyO'):+.2f} PPP v {'other teams' if _oth[k] else 'their average'} on {st[k]['theyO'][2]}, "
+                     f"ours allowed {dl(k, 'ourD'):+.2f} v {'other teams' if _oth[k] else 'our average'} on {st[k]['ourD'][2]}" for k in ks),
                  " ".join(bits), "Data-Driven", "Defense",
-                 impact=_ktv_clip(0.25 + max(dl(k, "theyO") + dl(k, "ourD") for k in ks)),
+                 impact=max(_size(dl(k, "theyO") + dl(k, "ourD"), k) for k in ks),
                  confidence=_ktv_clip(min(min(st[k]["theyO"][2], st[k]["ourD"][2]) for k in ks) / 40))
         wrote = True
+    # CONFIRMED CHANGE (requested 12/29: "Yes, build all of that" -- the UW-River Falls review). Three keys the engine had no
+    # place for:
+    #   4 BALL SCREENS   the action they use most, good at it (0.05+ over other teams), and we defend it well (0.05+ better
+    #                    than other teams): strength against strength -- keep doing what we do
+    #   5 THEIR SCORER   a main scorer's inside / one-on-one game, better than other teams' players on the same play, where our
+    #                    defense gives up more than other defenses -- with "box him out" when he is their offensive rebounder
+    #   6 OUR SHOOTERS   what our own players do much better than other teams' players on the same play
+    for _new in (_ktv_mk_ball_screens, _ktv_mk_scorer, _ktv_mk_our_best):
+        try:
+            wrote = bool(_new(S, st, _oth, [k for _, k in stp], [k for _, k in att])) or wrote
+        except Exception as _ne:
+            _ktv_problems.append(f"{_new.__name__}: {type(_ne).__name__}: {_ne}")
     return wrote
+
+
+def _ktv_mk_ball_screens(S, st, oth, stopped, attacked):
+    k = "pt:p&r"
+    if k in stopped or not oth.get(k):
+        return False
+    (x, pp, n, b, _s1), (xb, pb, nb, bb, _s2) = st[k]["theyO"], st[k]["ourD"]
+    if min(n, nb) < 30 or pp - b < 0.05 or bb - pb < 0.05:
+        return False
+    hc = S["theyO"][~uww_is_transition(S["theyO"])]
+    used = hc[hc["synergy_string"].astype(str).str.contains("P&R", na=False)]
+    share = 100.0 * len(used) / len(hc) if len(hc) else 0.0
+    if share < float(globals().get("KTV_BS_MIN_SHARE", 25)):
+        return False
+    s1 = f"They use a ball screen on {share:.0f}% of their half-court possessions ({len(used)} of {len(hc)})"
+    _ktv_links_at(s1, [(f"({len(used)} of {len(hc)}", used)], f"{_ktv_nm} ball screens")
+    s2 = f"The ball handler and roller score {pp:.2f} PPP on them ({n} Poss), {_ktv_vs_others(b)}"
+    _ktv_links_at(s2, [(f"({n} Poss", x)], f"{_ktv_nm} ball screens")
+    s3 = f"We give up only {pb:.2f} ({nb} Poss), {_ktv_vs_others(bb)}: keep guarding it the way we have"
+    _ktv_links_at(s3, [(f"({nb} Poss", xb)], "Ball screens against us")
+    bits = [s1 + ".", s2 + ".", s3 + "."]
+    h_ = x[x["_k"].map(lambda ks: "pt:p&r ball handler" in ks)]
+    v_ = h_["player"].dropna().astype(str).value_counts() if len(h_) else pd.Series(dtype=int)
+    if len(v_) and int(v_.iloc[0]) >= 5:
+        s4 = f"{uww_surname(v_.index[0])} finishes the most as the ball handler ({int(v_.iloc[0])} of {len(h_)})"
+        _ktv_links_at(s4, [(f"({int(v_.iloc[0])} of {len(h_)}", h_[h_["player"].astype(str) == v_.index[0]])], f"{_ktv_nm} ball handlers")
+        bits.append(s4 + ".")
+    _ktv_add("\U0001f6e1", "Stick with our ball-screen coverage",
+             f"Synergy tags, tagged film this season: ball screens: theirs {pp - b:+.2f} PPP v other teams on {n}, ours allowed "
+             f"{pb - bb:+.2f} v other teams on {nb}", " ".join(bits), "Data-Driven", "Defense",
+             impact=_ktv_clip(0.25 + 2 * min(0.25, pp - b)), confidence=_ktv_clip(min(n, nb) / 40))
+    return True
+
+
+def _ktv_mk_scorer(S, st, oth, stopped, attacked):
+    bx = _ktv_load("uww_opponent_prior_games_box_score")
+    bx = bx[bx["team"].astype(str) == str(_ktv_short)]
+    if bx.empty:
+        return False
+    t = bx.assign(**{c_: pd.to_numeric(bx[c_], errors="coerce").fillna(0) for c_ in ("PTS", "OREB")}).groupby("player").agg(
+        pts=("PTS", "sum"), orb=("OREB", "sum"), g=("game_date", "nunique"))
+    t["share"] = t["pts"] / max(float(t["pts"].sum()), 1.0)
+    rot = set(_ktv_rotation_box(False).index)
+    t = t[(t["share"] >= float(globals().get("KTV_SCORER_MIN_SHARE", 0.14))) & (t.index.isin(rot) if rot else True)] \
+        .sort_values("pts", ascending=False).head(2)
+    # his own finishes -- his roster card's number also counts his passes out of the play, so the wording says which this is
+    say = {"pt:post-up": ("post-ups", "finishing his own post-ups"), "pt:iso": ("one-on-ones", "finishing his own isolations"),
+           "pt:cut": ("cuts", "on cuts"), "pt:p&r ball handler": ("ball screens", "finishing his own ball screens")}
+    wrote = False
+    for p, r in t.iterrows():
+        mine = S["theyO"][S["theyO"]["player"].astype(str).str.strip().str.lower() == str(p).strip().lower()]
+        best = None
+        for k, (noun, how) in say.items():
+            if k in stopped:
+                continue
+            x, d_ = mine[mine["_k"].map(lambda ks: k in ks)], S["ourD"][S["ourD"]["_k"].map(lambda ks: k in ks)]
+            b, bd = _ktv_mk_others("theyO", k)[0], _ktv_mk_others("ourD", k)[0]
+            if len(x) < 20 or len(x) < 0.20 * len(mine) or len(d_) < 15 or b is None or bd is None:
+                continue
+            a, g = float(x["_pts"].mean()), float(d_["_pts"].mean())
+            if a - b < 0.05 or g - bd < 0.05:
+                continue
+            if best is None or (a - b) + (g - bd) > best[0]:
+                best = ((a - b) + (g - bd), noun, how, x, d_, a, b, g, bd)
+        if best is None:
+            continue
+        e, noun, how, x, d_, a, b, g, bd = best
+        sur = uww_surname(str(p))
+        glass = r["orb"] >= 0.25 * float(pd.to_numeric(bx["OREB"], errors="coerce").fillna(0).sum()) and r["orb"] / r["g"] >= 2.0
+        s1 = f"{sur} scores {a:.2f} PPP {how} ({len(x)} Poss), {_ktv_vs_others(b)}; we give up {g:.2f} on {noun} ({len(d_)} Poss), against {bd:.2f}"
+        _ktv_links_at(s1, [(f"({len(x)} Poss", x), (f"({len(d_)} Poss", d_)], f"{sur} {noun}")
+        # (requested 12/29) how to guard him: the block he works from on 55%+ of them, and the brief's standing post answer
+        s2 = ""
+        if noun == "post-ups":
+            _all_p = mine[mine["synergy_string"].astype(str).str.contains(re.escape(str(p)) + r" > Post-Up", na=False)]
+            _bl = _all_p["synergy_string"].astype(str).str.extract(r"Post-Up > (Left|Right) Block", expand=False).dropna()
+            s2 = "Front him and bring help from the baseline"
+            if len(_bl) >= 10 and _bl.value_counts().iloc[0] / len(_bl) >= 0.55:
+                _bs = _bl.value_counts().index[0]
+                s2 += f": he works from the {_bs.lower()} block most ({int((_bl == _bs).sum())} of {len(_bl)})"
+                _ktv_links_at(s2, [(f"({int((_bl == _bs).sum())} of {len(_bl)}", _all_p.loc[_bl.index[_bl == _bs]])], f"{sur} {_bs.lower()} block")
+            _ktv_src(s2, "Film: Synergy play types and Film Tagging")
+        s3 = f"He leads them with {r['pts'] / r['g']:.1f} points a game" if p == t.index[0] else f"He scores {r['pts'] / r['g']:.1f} points a game"
+        bits = [s1 + "."] + ([s2 + "."] if s2 else [])
+        if glass:
+            _all_o = int(pd.to_numeric(bx["OREB"], errors="coerce").fillna(0).sum())
+            bits.append(_ktv_src(f"He has {int(r['orb'])} of their {_all_o} offensive rebounds: find him on every shot", "Box scores, this season") + ".")
+        bits.append(_ktv_src(s3, "Box scores, this season") + ".")
+        _ktv_add("\U0001f6e1", f"Take away {sur}'s {noun}" + (" and box him out" if glass else ""),
+                 f"Synergy tags, tagged film this season: his {noun} {a - b:+.2f} PPP v other teams' on {len(x)}; ours allowed {g - bd:+.2f} on {len(d_)}",
+                 " ".join(bits), "Data-Driven", "Defense", impact=_ktv_clip(0.25 + 2 * e), confidence=_ktv_clip(min(len(x), len(d_)) / 40))
+        wrote = True
+    return wrote
+
+
+def _ktv_mk_our_best(S, st, oth, stopped, attacked):
+    mn = int(globals().get("KTV_OUR_BEST_MIN", 10))
+    noun = {"pt:spot-up": ("spot-ups", "on spot-ups"), "pt:cut": ("cuts", "on cuts"), "pt:post-up": ("post-ups", "posting up"),
+            "pt:off screen": ("off-ball screens", "coming off screens"), "pt:iso": ("one-on-ones", "in isolation"),
+            "pt:p&r ball handler": ("ball screens", "handling the ball screen"), "pt:hand off": ("handoffs", "on handoffs")}
+    rot = {str(x).strip().lower() for x in _ktv_rotation_box(True).index}
+    c = []
+    for k, (nn, how) in noun.items():
+        b = _ktv_mk_others("ourO", k)[0]
+        if b is None:
+            continue
+        x = S["ourO"][S["ourO"]["_k"].map(lambda ks: k in ks)]
+        for p, g in x.groupby(x["player"].astype(str).str.strip()):
+            if len(g) >= mn and float(g["_pts"].mean()) - b >= 0.20 and (not rot or p.lower() in rot) and p.lower() not in _KTV_WITHIN_SKIP:
+                c.append(((float(g["_pts"].mean()) - b) * len(g) ** 0.5, p, nn, how, g, b))
+    c.sort(key=lambda z: -z[0])
+    pick, seen = [], set()
+    for z in c:
+        if z[1] not in seen:
+            seen.add(z[1])
+            pick.append(z)
+    pick = pick[:3]
+    if not pick:
+        return False
+    bits = []
+    for _e, p, nn, how, g, b in pick:
+        sx = f"{uww_surname(p)} scores {g['_pts'].mean():.2f} PPP {how} ({len(g)} Poss), {_ktv_vs_others(b)}"
+        lk = _ktv_looks(g).astype(str).str.strip()
+        lk = lk[~lk.str.lower().isin(_KTV_WITHIN_SKIP | {"none", "nan"}) & ~lk.str.lower().str.contains(r"^(?:no play call|blob|slob|elob)\b|isolation", regex=True)]
+        q = g.loc[lk.index].groupby(lk)["_pts"].agg(["mean", "count"])
+        q = q[(q["count"] >= 2) & (q["mean"] >= g["_pts"].mean() - 0.25)].sort_values(["count", "mean"], ascending=False).head(2)
+        _ktv_links_at(sx, [(f"({len(g)} Poss", g)], f"{uww_surname(p)} {nn}")
+        bits.append(sx + (" -- most out of " + _ktv_and([str(i) for i in q.index]) if len(q) else "") + ".")
+    _byn = {}
+    for z in pick:
+        _byn.setdefault(z[2], []).append(uww_surname(z[1]))
+    _hp = [f"{_ktv_and(v_)} {n_}" for n_, v_ in _byn.items()]
+    hd = "Get " + (_hp[0] if len(_hp) == 1 else ", ".join(_hp[:-1]) + (", and " if any(" and " in x_ for x_ in _hp) else " and ") + _hp[-1])
+    _ktv_add("\U0001f3af", hd, "Synergy tags, tagged film this season: " + "; ".join(
+                 f"{uww_surname(z[1])} {z[2]} {z[4]['_pts'].mean() - z[5]:+.2f} PPP v other teams on {len(z[4])}" for z in pick),
+             " ".join(bits), "Data-Driven", "Offense", impact=_ktv_clip(0.25 + pick[0][4]["_pts"].mean() - pick[0][5]),
+             confidence=_ktv_clip(sum(len(z[4]) for z in pick) / 40))
+    return True
 
 
 def ktv_shot_quality_keys(net, full):
@@ -5987,16 +6352,33 @@ def ktv_shot_quality_keys(net, full):
             _p3 = _p3[_p3["FG3A"] >= int(globals().get("KTV_SHOOTER_MIN_3PA", 15))]
             _p3 = _p3.assign(pct=100 * _p3["FG3M"] / _p3["FG3A"])
             if _tp3 is not None:
-                _p3 = _p3[(_p3["pct"] >= 36) & (_p3["pct"] >= _tp3 + 8)].sort_values("FG3A", ascending=False).head(2)
+                # CONFIRMED CHANGE (requested 12/29, the UW-River Falls review: the key named Bayramlar only, not Drew Tengblad (15 of
+                # 37) or Havlik (12 of 26), and never said Postel is 10 of 44). A team we contest: every shooter at 36%+ on 15+
+                # is named, up to three, and a 15+ attempt player at 28% or worse is the one to help off.
+                _alls3 = _p3.copy()
+                _fine3 = _tp3 >= float(globals().get("KTV_STOP3_MIN_PCT", 31)) and not _poor3
+                _p3 = _p3[(_p3["pct"] >= 36) & ((_p3["pct"] >= _tp3 + 8) | _fine3)].sort_values("FG3A", ascending=False).head(3 if _fine3 else 2)
+                _leave3 = _alls3[(_alls3["pct"] <= float(globals().get("KTV_LEAVE3_MAX_PCT", 28)))].sort_values("FG3A", ascending=False).head(1) if _fine3 else _alls3.iloc[0:0]
+                if len(_leave3):
+                    _lvn = uww_surname(str(_leave3.index[0]))
+                    globals()["_KTV_THREES_LEAVE"] = _lvn
                 for _pn3, _r3 in _p3.iterrows():
                     _shooters.append(uww_surname(str(_pn3)))
-                if len(_p3):
+                if len(_p3) and _fine3:
+                    bits.insert(1, _ktv_src("Stay home on " + _ktv_and([f"{uww_surname(str(n_))} ({int(r_['FG3M'])} of {int(r_['FG3A'])}, {r_['pct']:.0f}%)"
+                                                              for n_, r_ in _p3.iterrows()]) + ".", "Box scores, this season"))
+                    if len(_leave3):
+                        _l3r = _leave3.iloc[0]
+                        bits.insert(2, _ktv_src(f"Help off {_lvn} ({int(_l3r['FG3M'])} of {int(_l3r['FG3A'])}, {_l3r['pct']:.0f}%).",
+                                                "Box scores, this season"))
+                elif len(_p3):
                     bits.insert(1, "Except " + _ktv_and([f"{uww_surname(str(n_))}: {r_['pct']:.0f}% from three ({int(r_['FG3M'])} of "
                                                          f"{int(r_['FG3A'])})" for n_, r_ in _p3.iterrows()])
                                 + f", against {_tp3:.0f}% for the team -- close out on {'him' if len(_p3) == 1 else 'them'}.")
         except Exception as _s3e:
             _ktv_problems.append(f"threes key shooters: {type(_s3e).__name__}: {_s3e}")
         globals()["_KTV_THREES_EXCEPT"] = list(_shooters)
+        _lv_name = globals().pop("_KTV_THREES_LEAVE", None)
         # CONFIRMED CHANGE (requested 12/17: "build all of these" -- the Caltech review: "Contest every three" told us to close out
         # hard on a team that makes 27% of its threes, against the Williamson / Geffen / Balami cards' "live with his threes").
         # A team under KTV_STOP3_MIN_PCT (31%) from three in the box scores (40+ attempts) gets "Live with their threes" -- the help
@@ -6008,6 +6390,8 @@ def ktv_shot_quality_keys(net, full):
         _h3 = ("Live with their threes" if _cold3 else "Contest threes without flying by" if _poor3 else "Contest every three")
         if _shooters and (_poor3 or _cold3):
             _h3 += ", except " + _ktv_and(_shooters) + ": close out"
+        elif _lv_name and _h3 == "Contest every three":
+            _h3 = f"Contest every three, except {_lv_name}: help off him"
         if _cold3:
             bits.insert(0, f"They make {_c3t[0]:.0f}% of their threes as a team ({_c3t[2]} of {_c3t[1]}), "
                            "so the three is the shot to give them -- the help goes to the paint.")
@@ -6687,7 +7071,9 @@ def _ktv_situation_keys():
                     _hd = None
                     if _tired(_RT) and not _tired(_RU):
                         _hd = (f"Rest edge: {_ktv_nm} are on a back-to-back -- push the pace" if _RT["days"] <= 1
-                               else f"Rest edge: {_ktv_nm} are playing a lot of games -- push the pace")
+                               else f"Rest edge: this is {_ktv_nm}'s {_ord(_RT['n5'])} game in 5 days -- push the pace")
+                        if globals().get("_KTV_THEY_GET_BACK"):      # (12/29) not "push the pace" at a team that gets back
+                            _hd = _hd.replace(" -- push the pace", " -- make their starters work on both ends")
                     elif _tired(_RU) and not _tired(_RT):
                         _hd = ("Manage our legs: we are on a back-to-back" if _RU["days"] <= 1
                                else "Manage our legs: we are playing a lot of games")
@@ -6878,7 +7264,10 @@ def _ktv_situation_keys():
                 _ktv_add("⚖️", f"{_lead}: expect " + _ktv_and([c[1] for c in _ch[:2]]),
                          f"Tagged film from {_ktv_nm}'s own games, this season: {len(_So)} offensive and {len(_Sd)} defensive "
                          f"possessions {_st}", " ".join(_rs), "Data-Driven", _KTV_INT,
-                         impact=_ktv_clip(0.15 + _ch[0][0] / 60.0), confidence=_ktv_clip(max(len(_So), len(_Sd)) / 30.0))
+                         impact=_ktv_clip(0.15 + _ch[0][0] / 60.0), confidence=_ktv_clip(max(len(_So), len(_Sd)) / 30.0),
+                         # (requested 12/29) what they do up or down 10+ is a note for the bench, not a key to winning: in the
+                         # All-keys table and the app, not on a card. KTV_MARGIN_ON_BRIEF = True puts it back.
+                         brief_eligible=bool(globals().get("KTV_MARGIN_ON_BRIEF", False)))
 
         # -- 6. Inbounds: BLOB + SLOB against the half-court offense --
         if not _fc.empty and "play_situation" in _fc.columns:
@@ -6954,7 +7343,7 @@ try:
         if _is_set:
             # (12/10) a merged set key names two calls ("Set #1 and Set #2"): the "how" of each
             _hw = [_ktv_set_how(n_.strip(), _ours) for n_ in re.split(r"\s+and\s+(?=\S)", str(_row["headline"]).split(":", 1)[1].strip())] \
-                if str(_row["headline"]).lower().startswith("take away their go-to play calls:") else [_ktv_set_how(str(_row["headline"]).split(":", 1)[1].strip(), _ours)]
+                if str(_row["headline"]).lower().startswith("take away their go-to play calls:") else [_ktv_set_how(re.split(r"\s+-- live with ", str(_row["headline"]).split(":", 1)[1])[0].strip(), _ours)]
             _how = " ".join(h_ for h_, _e_ in _hw if h_)
             _how_ev = "\n".join(e_ for _h_, e_ in _hw if e_)
             if _how:
@@ -7088,7 +7477,7 @@ except Exception as _tce:
 # him ("Contest threes without flying by, except Collins: close out") -- one key on their three-point shooting, not two.
 try:
     _x3 = [n_ for n_ in (globals().get("_KTV_THREES_EXCEPT") or []) if n_]
-    _k3 = next((r for r in _ktv_rows if str(r.get("headline") or "").startswith(("Contest threes without flying by, except",
+    _k3 = next((r for r in _ktv_rows if str(r.get("headline") or "").startswith(("Contest threes without flying by, except", "Contest every three",
                                                                                      "Live with their threes, except"))), None)
     if _x3 and _k3 is not None:
         for _r in list(_ktv_rows):
@@ -7237,14 +7626,29 @@ try:
                 continue
             if _kd != "drive":
                 _find.append(_ss[0])
-            _his += [x for x in _ss[1:] if re.search(r"\b" + re.escape(_sur) + r"\b", x) or x.startswith("They play without a true big")]
+            # (12/29) a key about HIM ("Take away Thompson's post-ups") keeps every line of its own
+            _his += [x for x in _ss[1:] if re.search(r"\b" + re.escape(_sur) + r"\b", x) or x.startswith("They play without a true big")
+                     or str(_r.get("headline") or "").startswith(f"Take away {_sur}'s ")]
         _nouns = []
         for _kd, _ in _parts:
             _nn = next(n_ for k_, _rx, n_ in _IN_K if k_ == _kd)
             if _nn not in _nouns:
                 _nouns.append(_nn)
         _old = [str(_r["headline"]) for _, _r in _parts]
-        _lead["headline"] = f"Take away {_sur} inside: " + _ktv_and(_nouns)
+        _lead["headline"] = f"Take away {_sur} inside: " + _ktv_and(_nouns) + (
+            " -- and box him out" if any("box him out" in x_ for x_ in _old) else "")
+        # (requested 12/29) a drives line folded in keeps only HIS part, and sits third on the card: the headline says "drives"
+        _dr = [x for x in _his if re.match(re.escape(_sur) + r" makes \d+% of his drives \(\d+ of \d+\)", x)]
+        for _d0 in _dr:
+            _d1 = re.match(re.escape(_sur) + r" makes \d+% of his drives \(\d+ of \d+\)", _d0).group(0)
+            for _kk_, _lv_ in list(_KTV_CLIP_LINKS.items()):
+                if not isinstance(_kk_, tuple):          # a whole-sentence link: nothing to carry over
+                    continue
+                _sk_, _an_ = _kk_
+                if _an_ and _an_ in _d1 and _ktv_link_key(_d0).startswith(_sk_[:40]):
+                    _KTV_CLIP_LINKS[(_ktv_link_key(_d1), _an_)] = dict(_lv_, sentence=_d1)
+            _his = [x for x in _his if x != _d0]
+            _his.insert(min(1, len(_his)), _d1 + ".")
         _lead["reasoning"] = " ".join(dict.fromkeys(_find + _his))
         _lead["evidence"] = ("\n".join(str(_r.get("evidence") or "") for _, _r in _parts) + "\nCombined from: " + "; ".join(_old)).strip()
         _iv = [x_ for _, _r in _parts for x_ in (_r.get("impact"),) if x_ is not None and x_ == x_]
@@ -7273,6 +7677,33 @@ try:
         _pk["impact"] = max(float(_pk.get("impact") or 0), float(globals().get("KTV_PUSH_TOV_W", 0.6)) * _ktv_ff_size(float(_tf["net"])))
 except Exception as _pke:
     _ktv_problems.append(f"push / turnovers: {type(_pke).__name__}: {_pke}")
+
+# (12/29) a "go at transition" on their combo / lineup key contradicts "Don't count on transition points: they get back"
+if globals().get("_KTV_THEY_GET_BACK"):
+    for _r in _ktv_rows:
+        if str(_r.get("source")) == "Lineup Scouting" and "go at transition" in str(_r.get("headline")):
+            _r["headline"] = re.sub(r",?\s*(?:and )?go at transition", "", str(_r["headline"])).rstrip(" :")
+            _r["reasoning"] = " ".join(x for x in re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bJr\.)(?<!\bSr\.)\s+(?=[A-Z0-9])", str(_r.get("reasoning") or ""))
+                                       if "on transition" not in x)
+
+# CONFIRMED CHANGE (requested 12/29, the UW-River Falls review: "Get to the line, and go at Cleary early"). When the free-throw
+# factor is ours, the key about their foul-prone big says what it is worth and takes that factor's size when it is bigger.
+try:
+    _bk = next((r for r in _ktv_rows if str(r.get("headline") or "").startswith("Go at their bigs early: ")), None)
+    _ffr = _KTV_FF.get("FTR") if isinstance(_KTV_FF, dict) else None
+    if _bk is not None and _ffr and float(_ffr["net"]) >= 0.5:
+        _who_b = str(_bk["headline"]).split(": ", 1)[1]
+        _bk["headline"] = f"Get to the free-throw line: go at {_who_b} early"
+        _ps_ = re.split(r"(?<=[.!?])\s+(?=[A-Z])", str(_bk["reasoning"]).strip(), maxsplit=1)
+        _ln = _ktv_src(f"We should shoot {_ffr['cu']:.0f} free throws to their {_ffr['ct']:.0f}, worth {_ffr['net']:+.1f} points a game to us",
+                       "Box scores: the four-factor model")
+        _bk["reasoning"] = _ps_[0] + " " + _ln + "." + (" " + _ps_[1] if len(_ps_) > 1 else "")
+        _bk["impact"] = max(float(_bk.get("impact") or 0), _ktv_ff_size(float(_ffr["net"])))
+        _bk["confidence"] = max(float(_bk.get("confidence") or 0), 0.8)
+        # one key on the line: the bare four-factor key folds in
+        _ktv_rows[:] = [r for r in _ktv_rows if not str(r.get("headline") or "").startswith("Win the free-throw battle")]
+except Exception as _bke:
+    _ktv_problems.append(f"bigs / free throws: {type(_bke).__name__}: {_bke}")
 
 # Both ends of one situation are one key, in Intangibles (the rule: anything about both offense and defense goes there):
 # after timeouts, late and close, baseline / sideline inbounds. Each end keeps its own sentences, ours first.

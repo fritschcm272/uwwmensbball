@@ -422,7 +422,10 @@ def _scout_upcoming_game():
     if _u.empty:
         return None, None
     _r = _u.iloc[0]
-    _d = _r.get("_parsed_date") if "_parsed_date" in _u.columns else None
+    # (12/29) an added game (EXTRA_GAMES / parser_analysis) sits on a placeholder date; its report carries the real one
+    _d = pd.to_datetime(_r.get("real_date"), errors="coerce") if "real_date" in _u.columns and _r.get("real_date") else None
+    if _d is None or pd.isna(_d):
+        _d = _r.get("_parsed_date") if "_parsed_date" in _u.columns else None
     if _d is None or pd.isna(_d):
         _f, _yr = globals().get("parse_schedule_date"), globals().get("uww_season_start_year")
         _d = _f(_r.get("date"), _yr) if callable(_f) else None

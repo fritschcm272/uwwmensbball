@@ -6972,3 +6972,129 @@ Corey: "Yes, let's do that and make sure the wordings are clear everywhere."
 - **Words, the same everywhere (steps, clicks, questions, tables, log): man with the ball, his defender (guarding the ball), screener, other defender (guarding the
   screener).** Never "the screener's man" in anything a coach reads. Tab names never change with the counts (Streamlit jumps to tab 1 when they do).
 Tested in a real browser: mark, answer, save, next page, reopen and change, tab 2. Not seen in a real parser run. Backups: *_before_30clips_20261227.py.
+
+## 2026-12-29 -- the UW-River Falls analysis brief: another team's scouting reports, wrong year, wrong game
+
+Corey: "scouting_brief_UW_River_Falls.html did not work correctly". The 20:17 `parser_analysis` run finished, but the brief
+had OLIVET's keys / team strengths, UW-OSHKOSH's notes, "they've played 0 games" (First Games brief), no starters and no
+roster details, and "no game scheduled" (we play there Sat, Jan 2, 2027). Four causes, each fixed in general:
+
+1. **Another team's report saved under River Falls' name.** `02._extra_game_scout_report` always asked for NEXT season's
+   documents page (`season=27`; right only before a season). That tab does not exist, so the click fell through to FastScout's
+   library of EVERY team's reports, and the row was matched on the date alone: `12_5_26 UW-Whitewater @ UW-River
+   Falls_scout.html` (from 12/4) is Olivet's, `1_3_26 ... UW-River Falls Falcons_scout.html` (12/29) is UW-Oshkosh's.
+   Now: the season is the one the game is in; a row naming the team is preferred; a report page whose title ("Olivet -
+   ScoutBuilder") names another team is never saved; and `01.find_scout_files` checks every saved report's title and moves
+   wrong ones to `inputs/_wrong_team_scrapes`. Over both seasons' files only those two are flagged.
+2. **REFERENCE_DATE "2026-01-02" for Jan 2, 2027.** `00._pm_analysis_setup` reads a date before the season that lands in it
+   one year later as that later year, with a `!!` line.
+3. **Two names for one team.** With files for "UW-River Falls" and "UW-River Falls Falcons", 20 took the first match; the
+   games and roster are under the full name. The longest match wins now.
+4. **"No game scheduled".** `02._analysis_scheduled_game`: when the analyzed team is on UWW's schedule on / after the run's
+   date, that game's date, place and scouting report are used. No scheduled game = no report looked for.
+
+Also: any older report on an opponent counted as "already have it", so the NEXT game's own report was not downloaded -- this
+would have blocked River Falls' real Jan 2 report, and every second meeting (`_scout_on_file`). 08's date check uses an added
+game's `real_date`. The new-season check is skipped mid-season (about 2 minutes a run). 47 `_scv_one_spelling`: "Switch" /
+"switch", "Flat Hedge" / "Flat hedge" are one coverage in uww_screen_coverage.
+
+Tested offline: cells 1-58 replayed on a linked copy of inputs (full name, 20 players, their 9 games, Away, Jan 2), plus the
+date / report / rematch rules on their own. NOT seen in a real run: the FastScout download itself and the finished brief.
+The new brief is `scouting_brief_UW_River_Falls_Falcons.html`; the old `scouting_brief_UW_River_Falls.html` is the bad one.
+The app's data\ also holds River Falls rows made from Olivet's report (uww_opponent_game_plans / _rosters) until the next
+parser_models / parser_brief run. Backups: `parser/Claude outputs/*_before_1229.py`.
+
+## 2026-12-29 (late) -- Keys to Victory: measured against OTHER teams, and the UW-River Falls review built
+
+Corey asked whether the River Falls keys were in the right order; approved the review with "Yes, build all of that."
+
+**The scoring fault.** The matchup engine (83 `_ktv_matchup_kind_keys`) set each play type against the team's OWN average.
+Spot-ups, cuts and transition beat that for nearly every team, so they scored a full edge in every brief. Each kind is now set
+against the same kind for every other team on film, same end (`_KTV_MK_OTH`, `_ktv_mk_others`, wording "against 0.74 for other
+teams"). Needs 40+ possessions by others (`KTV_OTHERS_MIN`), 25+ on each side (`KTV_MK_MIN_OTH`), 0.05+ each and 0.15+ together
+(`KTV_MK_EACH`, `KTV_MK_BOTH`). `KTV_VS_OTHER_TEAMS = False` = the old way. Play CALLS still use the team's own average.
+
+**New keys (83):** ball handler + roll man are one kind, `pt:p&r` ("Attack them with ball screens: hit the roller");
+`_ktv_mk_ball_screens` "Stick with our ball-screen coverage"; `_ktv_mk_scorer` "Take away <scorer>'s post-ups and box him out"
+(his own finishes; his roster card also counts passes out, so its number differs); `_ktv_mk_our_best` "Get McEwen spot-ups ...";
+"Don't count on transition points: they get back" (allow 0.15+ less than others, `KTV_GET_BACK_GAP`) replaces "Run after our stops".
+
+**Bullets fixed:** a go-to call 0.10+ under their average is one to live with ("Take away their best play call: Snap -- live with
+DHO"); threes key names up to 3 shooters (36%+, 15+) and who to help off (28% or worse, 15+); "go under" names a man on 5+ shots
+and never a shooter; "Man-to-Man 100%" gives tagged / not tagged; "Go at their bigs early" -> "Get to the free-throw line: go at
+<him> early" when the FT factor is ours; rest edge is its own key; "If we get up / fall behind 10+" is off the cards
+(`KTV_MARGIN_ON_BRIEF`), still in the All-keys table.
+
+**Two players, one surname** (Drew / Reid Tengblad): `uww_set_shared_names` + `uww_surname` (same function in 47 / 83 / 87 -- keep
+them identical) print first names for 3+ game players on one team who share a surname.
+
+**87b:** a surname no longer matches inside a hyphenated one (their Ian Johnson v our Teague-Johnson had REMOVED a valid key); an
+action named like a play call ("Pass") isn't compared to that call's row. **87:** offense cards use the keys' average
+(`_KTV_AVG`), so 0.85 / 0.87 is one number; an analysis no longer says clips "go back into Film Tagging". **47:** an analysis run
+fetches the coaches' newest saves through the app's own saves folder (NOT testable offline).
+
+Tested offline: full 83-87 rebuilds for River Falls (brief check 9 problems -> 1, wording), Coe and St. Norbert (0); keys for
+Hamline. NOT seen in a real run. The cards still show 3 keys each (Corey, 11/24), so River Falls' 4th Defense key ("Stick with
+our ball-screen coverage") and 4th Offense key are in the All-keys table. Backups: `parser/Claude outputs/*_before_1229b.py`.
+Offline harness: `~/kt2/run.py <data folder> <out> "<Opponent>"` on the device VM.
+
+
+## 2026-12-29 (last round, 21:53) -- Keys to Victory wording, tested 12/31
+CONFIRMED CHANGE (requested: "Make those changes but leave it at 3 keys per card."). `83_assemble_every_key_to_victory_into_one.py`:
+the ball-screen card puts both teams on one line, names our rollers and warns when our most-used ball-screen set scores
+below our own rate; `KTV_SQ_PLAYS_MIN` 3 -> 5; the post key says how to guard him ("Front him and bring help from the
+baseline"); the first transition line carries the other teams' number and names who gets to the rim on the break; "Counter
+with" prints that five's OWN minutes against similar units; source labels say Box scores / Film. Backup:
+`parser/Claude outputs/..._before_1229c.py`.
+Tested 12/31 on copies of three teams' data (River Falls, Coe, St. Norbert): no errors in 83 / 85 / 86 / 87. Brief check: Coe
+and St. Norbert clean; River Falls has one 36-word sentence. NOT seen in a real parser run yet.
+
+## 2026-12-31 -- "What if" game simulations (new notebook, nothing else touched)
+CONFIRMED CHANGE (requested: "I want to run a simulation study that helps play out the game from a certain situation. Maybe
+create a notebook in the parser folder that allows me to do something similar in the future.").
+- `parser/game_simulation.ipynb` = the settings (GAME, HALF, CLOCK, PLANS, CHANGE, N) + one run cell. Code:
+  `parser_lib/game_simulation.py`. No parser job runs it. It only READS `inputs*/*_pbp.html`; it writes under
+  `parser/simulations/` (`games/` = play-by-plays saved by hand, `reports/`, `extra_box.csv` = box scores for games the
+  parser has not saved yet, `_league_late_game.json` = cache, re-measured when the number of saved games changes).
+- How it works: possession by possession. Time used, shot mix, turnovers, foul speed and rebounds late in games are measured
+  from every saved D-III play-by-play (333 on 12/31). Player rates = season so far + this game up to the moment, pulled
+  toward the league average (`SHRINK`). Exhibitions never count. Bonus: one-and-one on fouls 7-9, two from 10; offensive
+  fouls count toward the team total.
+- `PLANS`: the FIRST is what really happened. `start` (seconds), `guard_first`, `quick`, `target`. We never foul when ahead
+  or when within 3 with more than 35 s left. Built for when we are BEHIND.
+- **The test to repeat if the engine is changed:** `backtest(F)` plays average teams from 153 real late states (leader up 4-12,
+  60-150 s, one per game): tie-or-win 4.7% simulated v 4.6% real; regulation wins 3.4% v 2.6%.
+- FastScout quirk: "2 of 2" can be listed before "1 of 2", and team events carry the team's name ("Wis.-Whitewater").
+- First study: St. Norbert 12/30, down 52-60 at 1:34, their ball, our next foul the 9th. Guard then foul 0.55%, foul at
+  1:34 0.63%, foul and take our time on offense 0.44% (200,000 finishes each). Report:
+  `simulations/reports/St_Norbert_12_30_26_foul_at_1_34.html`, copy beside the St. Norbert brief
+  (`what_if_foul_at_1_34.html`).
+- `simulations/games/12_30_26 ..._pbp.html` was rebuilt from the FastScout page (shot types shortened to 2PT / 3PT, no TV
+  timeouts or jump balls). It is for the simulation only. Rows of `extra_box.csv` are ignored once that game's play-by-play is
+  in `inputs/`.
+- 12/31, requested: the report no longer has "Our chance as the real game went on", "For next time: when to start fouling"
+  or "What would change the answer" (nor are they simulated any more); "Who to foul" sits in the answer box at the top.
+- 12/31, requested ("Add a section to the bottom ... how the outcome could have changed most by something the coach could
+  have done ... give the top 3 things but explain only the main one"): `coach_levers` / `_coach_html`, whole game, hindsight
+  from the play-by-play: the substitution stretch that cost most, the best five that was broken up, their best shooter
+  getting loose; ranked by points, first one explained. `BRIEF` in the notebook = the brief to check the shooter line against
+  (None = skip). New league facts: `lead` (what a margin is worth at each minute, two even teams) and `runs` (3 minutes after
+  a 7-0 run: +0.19 with a timeout, 126 cases; +0.21 without, 857 -- a timeout alone does not stop a run).
+  St. Norbert 12/30: Madson and Rogers out at 10:54 H1 up 16-14 with McEwen and Teague-Johnson already sitting -> 3-13.
+- 12/31, requested: "What we could have changed most" sits above "How this works, and how far to trust it"; each of the three
+  has its own closed "Why" section (what happened, what to do instead, what it was worth) and none is open by default.
+- 12/31, requested: "How this works, and how far to trust it" starts closed and holds the two notes that were under "What we could have changed most".
+
+
+## 2026-12-31 -- "Every game in Film Tagging": names, player-name titles, every Synergy game
+CONFIRMED CHANGE (requested: "Weren't there more River Falls games that were tagged from Synergy?" -> "Yes, make those 4 fixes").
+`streamlit_app.py`, `_ft_games_summary` and helpers; display only, no save, batch or parser file touched.
+- Games show as "UW-River Falls at Carleton" (`_ft_game_name`: the code's two sides matched to the teams its clips name); the
+  code moved to a last column, "Code". The search box looks in both, so "River" finds WRF@CCK.
+- A Synergy Title that is only a player's name (`decode_note` "title is a player name...") counts as not tagged yet, not as
+  tagged: WRF@NOR 77 of 183, BV@WPL 62 of 183, WWW@AC and WWW@COE 0. New statuses "Partly tagged in Synergy" (more than 5% left)
+  and "Player names only".
+- Every game in `parser/inputs/uww_plays.csv` (the coach-tagged Synergy exports) is listed even when the parser keeps it out of
+  uww_play_calls (two other teams): WRF@CCK, WRF@SOO, WEC@WSP, Cal@WST, BV@WPL. Its counts match 47's game by game. If that file
+  is ever renamed or ignored in git, those games drop off the list and nothing else changes.
+Backup: `parser/Claude outputs/streamlit_app_before_everygame_20261231.py`.

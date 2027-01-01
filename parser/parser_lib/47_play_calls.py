@@ -17,6 +17,10 @@ if "uww_surname" not in globals():
         w = str(name if name is not None else "").replace(",", " ").split()
         if not w:
             return ""
+        # (12/29, River Falls' Drew and Reid Tengblad: "foul Tengblad; don't foul Tengblad") two players of one team with one
+        # surname are written with their first names -- uww_set_shared_names fills the set
+        if " ".join(w).lower() in (globals().get("_UWW_SHARED_NAMES") or ()):
+            return " ".join(w)
         suf = ""
         if len(w) > 1 and _UWW_NAME_SUFFIX.match(w[-1]):
             suf = " " + w.pop()
@@ -2971,7 +2975,13 @@ def _sync_saves_branch(d):
             print("  [saves] git not found (not on the PATH, no GitHub Desktop / Git for Windows install) -- saves on the app's saves "
                   "branch were not fetched. Set GIT_EXE = r\"C:\\path\\to\\git.exe\" to point at it.", flush=True)
             return
-        run_ = lambda *a: _sp.run([git_, "-C", d, *a], capture_output=True, text=True, timeout=90)
+        # CONFIRMED BUG (fixed 12/29): parser_analysis works on a copy of the data folder outside the repo, so it never fetched the
+        # coaches' newest saves. The app's own saves folder (FILM_TAGGING_DATA_DIR) is read from git; new files go to both.
+        _src_d = d
+        _app_d = globals().get("FILM_TAGGING_DATA_DIR")
+        if _app_d and os.path.isdir(os.path.join(str(_app_d), os.path.basename(d))) and os.path.abspath(str(_app_d)) != os.path.abspath(os.path.dirname(d)):
+            _src_d = os.path.join(str(_app_d), os.path.basename(d))
+        run_ = lambda *a: _sp.run([git_, "-C", _src_d, *a], capture_output=True, text=True, timeout=90)
         top = run_("rev-parse", "--show-toplevel")
         if top.returncode != 0:
             print("  [saves] not inside a git repository -- saves on the app's saves branch were not fetched", flush=True)
@@ -2983,7 +2993,7 @@ def _sync_saves_branch(d):
         if run_("fetch", "origin", f"+refs/heads/{br}:refs/remotes/origin/{br}").returncode != 0:
             print(f"  [saves] couldn't fetch branch '{br}' from GitHub (none yet, or offline) -- using the saves already here", flush=True)
             return
-        rel = os.path.relpath(d, top_dir).replace(os.sep, "/")
+        rel = os.path.relpath(_src_d, top_dir).replace(os.sep, "/")
         ls = _sp.run([git_, "-C", top_dir, "ls-tree", "-r", f"origin/{br}", "--", rel], capture_output=True, text=True, timeout=90)
         # "<mode> blob <sha>\t<path>" -> {path: sha}. CONFIRMED BUG (fixed; a coach's 7 saves on the branch were never copied,
         # silently): reading each file by "branch:path" failed on Windows for those names and the failure wasn't reported.
@@ -6045,7 +6055,18 @@ def _scv_summarize(pairs):
                                          ascending=[True, True, True, True, False]).reset_index(drop=True)
 
 
-screen_coverage = _scv_pairs(play_calls)
+def _scv_one_spelling(pairs):
+    """CONFIRMED BUG (fixed 12/29): "Switch" and "switch", "Flat Hedge" and "Flat hedge" were separate rows in the brief's
+    "How we have guarded screens" table, their possessions split. Coverages that differ only by capitals, spaces or
+    punctuation are one coverage, under the spelling the coaches use most. Different words stay apart ("hh" is not guessed)."""
+    if pairs.empty or "coverage" not in pairs.columns:
+        return pairs
+    key = pairs["coverage"].map(lambda v: re.sub(r"[^a-z0-9]+", "", str(v).lower()) if pd.notna(v) else "")
+    best = {k: g.value_counts().index[0] for k, g in pairs["coverage"].groupby(key) if k and g.notna().any()}
+    return pairs.assign(coverage=[best.get(k, v) for k, v in zip(key, pairs["coverage"])])
+
+
+screen_coverage = _scv_one_spelling(_scv_pairs(play_calls))
 screen_coverage_summary = _scv_summarize(screen_coverage)
 if screen_coverage.empty:
     print("  screen_coverage: no clips with defensive coverage details yet (needs the structured tags, "

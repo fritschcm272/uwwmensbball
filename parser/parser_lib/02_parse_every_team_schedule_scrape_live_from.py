@@ -1060,7 +1060,7 @@ def _scout_pdf_already_exists(opponent, scout_files):
     return any(opponent_key in os.path.basename(p).lower() for p in scout_files)
 
 
-def _find_matching_scout_document_row(docs_soup, game_date):
+def _find_matching_scout_document_row(docs_soup, game_date, team=None):
     """Within an opponent's FastScout '/documents' page HTML, find the <tr> whose 'Game Date' column matches
     game_date (comparing month/day only, since the visible text format varies). Returns (row_element,
     row_index_within_body_rows) on a match, or (None, seen_dates) with whatever date text WAS found, so a
@@ -1077,6 +1077,11 @@ def _find_matching_scout_document_row(docs_soup, game_date):
 
     body_rows = [r for r in docs_table.find_all("tr") if r.find_all("td")]
     seen_dates = []
+    # (12/29) the library lists every team's reports: with `team`, a row that names it is used before one matched by date only
+    if team:
+        _tw = {x for x in re.split(r"[^a-z0-9]+", str(team).lower()) if len(x) > 3} - _TEAM_WORDS_COMMON
+        _named = [r for r in body_rows if _tw & set(re.split(r"[^a-z0-9]+", r.get_text(" ", strip=True).lower()))]
+        body_rows = _named + [r for r in body_rows if not any(r is x for x in _named)]
     for row_idx, row_el in enumerate(body_rows):
         cells = row_el.find_all("td")
         if date_col_idx >= len(cells):
@@ -1198,7 +1203,7 @@ def _download_matching_scout_pdf(page, docs_url, opponent, game_date, location, 
 
     docs_soup = BeautifulSoup(page.content(), "lxml")
     try:
-        matched_row_el, row_idx_or_seen_dates = _find_matching_scout_document_row(docs_soup, game_date)
+        matched_row_el, row_idx_or_seen_dates = _find_matching_scout_document_row(docs_soup, game_date, opponent)
     except Exception as e:
         # Surface the ACTUAL url/title Playwright ended up on, not just docs_url we asked for -- a table
         # with the wrong headers (e.g. a stats/efficiency panel instead of a documents list) usually means
@@ -1228,6 +1233,7 @@ def _download_matching_scout_pdf(page, docs_url, opponent, game_date, location, 
     # too, as a second, exact line of defense, before doing any browser work at all.
     _lm = _scout_row_last_modified(docs_soup, matched_row_el)
     globals()["_scout_last_mod_seen"] = _lm
+    _bak = None
     if os.path.exists(dest_path):
         _rec = _scout_lm_read().get(filename)
         _newer = False
@@ -1403,8 +1409,15 @@ def _download_matching_scout_pdf(page, docs_url, opponent, game_date, location, 
         else:
             print(f"    [{opponent}] {_spinner_count} loading spinner(s) still visible after 30s -- saving anyway (some stat tiles may be incomplete).")
 
+        # CONFIRMED BUG (fixed 12/29, see scout_page_team in 01): never save another team's report under this team's name
+        _html = page.content()
+        _got = scout_page_team(_html)
+        if not scout_team_matches(_got, opponent):
+            if _bak and os.path.exists(_bak) and not os.path.exists(dest_path):
+                os.replace(_bak, dest_path)
+            raise RuntimeError(f"the report dated {game_date:%b %d, %Y} is {_got}'s, not {opponent}'s -- not saved")
         with open(dest_path, "w", encoding="utf-8") as f:
-            f.write(page.content())
+            f.write(_html)
         _scout_lm_write(filename, _lm)
     except Exception as e:
         raise RuntimeError(
@@ -1468,11 +1481,23 @@ if next_upcoming_date is not None and not _before_scout_enabled and fastscout_us
             print(f"  (upcoming game's report: couldn't check FastScout's Last Modified -- {type(_re).__name__}: "
                   f"{str(_re)[:160]})", flush=True)
 
+
+def _scout_on_file(opponent, d):
+    """CONFIRMED BUG (fixed 12/29): any report on this opponent counted as "already have it", so the next game's own report was
+    never downloaded when an older one was on file (a second meeting in the season, or a wrong one). The NEXT game needs the
+    report for its own date; a past game is as before."""
+    if next_upcoming_date is not None and d is not None and pd.notna(d) and d == next_upcoming_date:
+        return _scout_pdf_already_exists(opponent, [p for p in scout_pdf_files
+                                                    if (scout_file_game_date(p) or datetime(1900, 1, 1)).date() == d.date()])
+    return _scout_pdf_already_exists(opponent, scout_pdf_files)
+
+
 games_needing_scout_pdf = raw_uww_games[
     raw_uww_games["opponent_url"].notna()
     & raw_uww_games["parsed_date"].notna()
     & in_scope_mask
-    & ~raw_uww_games["opponent"].apply(lambda o: _scout_pdf_already_exists(o, scout_pdf_files))
+    & ~pd.Series([_scout_on_file(o, d) for o, d in zip(raw_uww_games["opponent"], raw_uww_games["parsed_date"])],
+                 index=raw_uww_games.index, dtype=bool)
 ]
 
 if not fastscout_username or not fastscout_password:
@@ -1619,6 +1644,32 @@ def _extra_note(g):
     return f"{rd:%a}, {rd:%b} {rd.day}, {rd.year}"
 
 
+def _analysis_scheduled_game(g):
+    """CONFIRMED CHANGE (12/29, the UW-River Falls brief said "no game scheduled", Neutral, four days before we play there):
+    parser_analysis makes up a game against its team. When the team is on UWW's own FastScout schedule on or after the run's
+    date, that game's date and place are used instead, so the coaches' report for it is found by its date."""
+    if not g.get("analysis"):
+        return
+    sc = globals().get("raw_uww_games")
+    if sc is None or getattr(sc, "empty", True) or "parsed_date" not in sc.columns:
+        return
+    n = lambda v: re.sub(r"[^a-z0-9]+", "", str(v).lower())
+    me = n(g["opponent"])
+    hit = sc[[bool(n(o)) and (n(o) in me or me in n(o)) and d is not None and pd.notna(d) and d >= reference_date
+              for o, d in zip(sc["opponent"], sc["parsed_date"])]]
+    if hit.empty:
+        g["scheduled"] = False
+        return
+    r = hit.sort_values("parsed_date").iloc[0]
+    d, loc = pd.Timestamp(r["parsed_date"]), str(r.get("location") or "")
+    g["location"] = "Home" if loc.lower().startswith("home") else "Away" if loc.lower().startswith("away") else "Neutral"
+    g["real_date"], g["scheduled"] = f"{d:%b} {d.day}, {d.year}", True
+    if g.get("note"):
+        g["note"] = f"team analysis \u2014 we play them {d:%a}, {d:%b} {d.day}, {d.year}"
+    print(f"  EXTRA_GAMES: {g['opponent']} is on our schedule -- {d:%a}, {d:%b} {d.day}, {d.year}, {g['location']}: that date and "
+          f"place are used", flush=True)
+
+
 def _add_extra_games(uww_sched):
     games = [g for g in (globals().get("EXTRA_GAMES") or []) if g and g.get("opponent")]
     if not games:
@@ -1626,6 +1677,7 @@ def _add_extra_games(uww_sched):
     if len(games) > 1:
         print(f"  EXTRA_GAMES: {len(games)} listed -- only the first is used (one upcoming game at a time).")
     g = games[0]
+    _analysis_scheduled_game(g)
     played = uww_sched[uww_sched.get("Upcoming", pd.Series("No", index=uww_sched.index)) != "Yes"]
     last = max((d for d in (parse_schedule_date(x, uww_season_start_year) for x in played["date"]) if d), default=None)
     slot = reference_date
@@ -1699,6 +1751,10 @@ def _new_season_check(uww_sched):
     if up.empty:
         return {}
     nxt_year = int(uww_season_start_year) + 1
+    # (12/29) only a game AFTER this season can mean the next one has started; a mid-season run spent 2 minutes on it
+    _grd = pd.to_datetime(games[0].get("real_date"), errors="coerce") if games[0].get("real_date") else None
+    if _grd is not None and pd.notna(_grd) and _grd < pd.Timestamp(nxt_year, 8, 1):
+        return {}
     nxt = f"{nxt_year % 100:02d}"
     cache_p = os.path.join(INPUT_DIR, "_new_season_check.json")
     try:
@@ -1783,6 +1839,9 @@ def _extra_game_scout_report(uww_sched):
     if rd is None or pd.isna(rd):
         print("  Scout report for the EXTRA_GAMES game: no real_date -- can't match it on FastScout's documents page")
         return None
+    if g.get("analysis") and not g.get("scheduled"):
+        print(f"  Scout report: we have no game scheduled with {g['opponent']}, so there is no report of ours to look for")
+        return None
     up = uww_sched[uww_sched["Upcoming"] == "Yes"]
     opp_url = str(up.iloc[-1].get("opponent_url") or "") if not up.empty else ""
     location = g.get("location") or (up.iloc[-1].get("location") if not up.empty else "Away")
@@ -1829,7 +1888,11 @@ def _extra_game_scout_report(uww_sched):
         print(f"  Scout report for the upcoming game: none posted on FastScout when checked {str(cache['checked'])[:16]} "
               f"({cache.get('why', '')}) -- checked again after {globals().get('EXTRA_SCOUT_CHECK_HOURS', 6)} hour(s)")
         return None
-    nxt = f"{(int(uww_season_start_year) + 1) % 100:02d}"
+    # CONFIRMED BUG (fixed 12/29): always asked for NEXT season's documents page (right only before a season). A game inside
+    # this season has no such page, the tab wasn't found, and the run ended up in the library of every team's reports. The
+    # season is the one the game is in.
+    _gs = rd.year if rd.month >= 8 else rd.year - 1
+    nxt = f"{_gs % 100:02d}"
     base = opp_url.split("?")[0].rstrip("/")
     docs_url = f"{base}/documents?league={FASTSCOUT_DOCS_LEAGUE}&season={nxt}"
     _old_season = globals().get("FASTSCOUT_DOCS_SEASON")
@@ -1857,7 +1920,7 @@ def _extra_game_scout_report(uww_sched):
         saved = run_in_fastscout_session(
             lambda page: _download_matching_scout_pdf(page, docs_url, opponent, rd.to_pydatetime(), location))
         print(f"  Scout report for the upcoming game: downloaded {os.path.basename(saved)} from {opponent}'s "
-              f"{int(uww_season_start_year) + 1}-{str(int(uww_season_start_year) + 2)[-2:]} documents page")
+              f"{_gs}-{str(_gs + 1)[-2:]} documents page")
         return saved
     except Exception as e:
         why = f"{type(e).__name__}: {str(e)[:200]}"

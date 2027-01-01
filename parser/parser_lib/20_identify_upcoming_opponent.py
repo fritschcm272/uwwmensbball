@@ -24,7 +24,11 @@ else:
     upcoming_game = _upcoming_rows.iloc[0]
     upcoming_opponent = upcoming_game["opponent"]
     upcoming_opponent_short = next(
-        (s for s in scouted_opponents if re.search(re.escape(s), upcoming_opponent, re.IGNORECASE)), None
+        # CONFIRMED BUG (fixed 12/29): the first match was taken, so with files for both "UW-River Falls" and "UW-River Falls
+        # Falcons" the brief ran on the short one while the schedule, roster and games were under the full name (0 games
+        # played, no roster details). The longest match -- the schedule's own name when there is one -- wins.
+        (s for s in sorted(scouted_opponents, key=len, reverse=True)
+         if re.search(re.escape(s), upcoming_opponent, re.IGNORECASE)), None
     )
     if upcoming_opponent_short is None:
         # CONFIRMED BUG (fixed here): leaving this as None switched OFF the entire upcoming-game

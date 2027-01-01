@@ -55,7 +55,10 @@
   "S_OvtWLnThaOalPgYyVcWw": "6ac5032a291be9e781e9d57e",
   "UzHmbTZvTda6PiFhylggzw": "6abc2c44a32af70fb7db17bb",
   "20CZAFkgRW2izFlO63xOrw": "6ac6e850553aba94a169ce07",
-  "eO_khZ6mQuKKyEGMjrWewQ": "6abd2bbc717eaab3c31511ca"
+  "eO_khZ6mQuKKyEGMjrWewQ": "6abd2bbc717eaab3c31511ca",
+  "pYhIWGTuTXC72WycgnPR-Q": "6abc2d70b41e7aa71335a59c",
+  "NxMtIvI1Q1GqhL9rBacXfg": "6ac6ebd55f0868330fda44c6",
+  "lGHk5dCJS3u5nEjuTofq5w": "6abc29ef707032b7a5178bf3"
  },
  "6ab818207c04d5284e260158": {
   "date": "2026-11-07",
@@ -436,7 +439,7 @@
   },
   "date": "2026-12-09",
   "label": "Hamline Pipers vs Wisconsin-(River Falls) Falcons",
-  "for": ""
+  "for": "Wisconsin-(River Falls) Falcons"
  },
  "6ac00955df179fe22a4305ad": {
   "starters": {
@@ -457,7 +460,7 @@
   },
   "date": "2026-11-18",
   "label": "St. Norbert Green Knights vs Wisconsin-(Eau Claire) Blugold",
-  "for": ""
+  "for": "St. Norbert Green Knights"
  },
  "6abd25e20176c722b4b4d115": {
   "date": "2026-12-05",
@@ -582,11 +585,47 @@
  "6abc2c44a32af70fb7db17bb": {
   "date": "2026-12-09",
   "label": "Wisconsin-(Eau Claire) Blugold vs Carleton College Knights",
-  "for": ""
+  "for": "Carleton College Knights"
  },
  "6ac6e850553aba94a169ce07": {
   "date": "2026-11-21",
   "label": "Wisconsin-(Eau Claire) Blugold vs North Park Vikings",
   "for": ""
+ },
+ "6abc2d70b41e7aa71335a59c": {
+  "starters": {
+   "UWRiverFalls": [
+    "Micah Thompson",
+    "Reid Tengblad",
+    "Owen Havlik",
+    "Drew Tengblad",
+    "Arhan Bayramlar"
+   ],
+   "Conc(Moorhead)": [
+    "Alex Franson",
+    "Grady Guida",
+    "Grant Andersen",
+    "Payton Schell",
+    "Cole Holzer"
+   ]
+  }
+ },
+ "6abc29ef707032b7a5178bf3": {
+  "starters": {
+   "BethelUniMN": [
+    "Evan Strand",
+    "Nick Schultz",
+    "Jack Charbonneau",
+    "Blake Schmitz",
+    "Cole Johnson"
+   ],
+   "UWRiverFalls": [
+    "Drew Tengblad",
+    "Arhan Bayramlar",
+    "Micah Thompson",
+    "Owen Havlik",
+    "Reggie Postel"
+   ]
+  }
  }
 }

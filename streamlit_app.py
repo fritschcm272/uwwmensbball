@@ -9359,14 +9359,15 @@ def _ft_footer(lines):
             _f_st = _fc1.multiselect("Status", _st_all, default=[], placeholder="All statuses", key="ftsum_status")
             _se_all = sorted(_fts["Season"].unique(), reverse=True)
             _f_se = _fc2.selectbox("Season", ["All"] + _se_all, index=0, key="ftsum_season")
-            _f_q = _fc3.text_input("Game contains", "", key="ftsum_q", placeholder="e.g. Alma, UWWhitewater, Hope@")
+            _f_q = _fc3.text_input("Game contains", "", key="ftsum_q", placeholder="Team name or code, e.g. River Falls, Alma, WRF")
             if _f_st:
                 _fts = _fts[_fts["Status"].isin(_f_st)]
             if _f_se != "All":
                 _fts = _fts[_fts["Season"] == _f_se]
             if _f_q.strip():
                 _qn = re.sub(r"[^a-z0-9@]", "", _f_q.lower())
-                _fts = _fts[_fts["Game"].astype(str).str.lower().str.replace(r"[^a-z0-9@]", "", regex=True).str.contains(_qn, regex=False)]
+                _hay = [_fts[c].astype(str).str.lower().str.replace(r"[^a-z0-9@]", "", regex=True) for c in ("Game", "Code")]
+                _fts = _fts[_hay[0].str.contains(_qn, regex=False) | _hay[1].str.contains(_qn, regex=False)]
             _fts = _fts.drop(columns=["Season"])
             if _fts.empty:
                 st.caption("No game matches these filters.")
@@ -9379,13 +9380,90 @@ def _ft_footer(lines):
                          column_config={"% tagged": st.column_config.ProgressColumn("% tagged", min_value=0, max_value=100,
                                                                                     format="%d%%")})
             st.caption("Tagged = saved with an answer or an action in Film Tagging, or tagged in a Synergy playlist export "
-                       "(the Title field) -- the two columns after it split the count. Skipped = saved with nothing on it, or the whole game "
+                       "(the Title field) -- the two columns after it split the count. A Synergy Title that is only a player's name is not a tag, "
+                       "so it counts as not tagged yet. Skipped = saved with nothing on it, or the whole game "
                        "skipped. Possessions come from the parser's last run when the game is in it, otherwise from the clips "
                        "saved and still in the game's batch -- so a game the parser no longer carries can show fewer than it "
                        "had. Saves made since the last parser run already count here.")
 
 
 _FT_LAST_DOCS = None
+
+
+# CONFIRMED CHANGE (requested 12/31: "Weren't there more River Falls games that were tagged from Synergy?" -> "Yes, make those 4
+# fixes"): "Every game in Film Tagging" (1) is searched by team name as well as by code (a Synergy export calls River Falls
+# "WRF"), (2) shows full team names, (3) no longer counts a clip whose Title is only a player's name as tagged, and (4) lists
+# every game in the coach-tagged Synergy exports, also one between two other teams (the parser leaves those out of
+# uww_play_calls). (4) reads the parser's own file of those exports, parser/inputs/uww_plays.csv; without it nothing changes.
+@st.cache_data(show_spinner=False, max_entries=2)
+def _ft_export_games(path, mtime, size):
+    """{"date|code": {"n": clips, "names": titles that are only a player's name, "blank": no title, "teams": [...]}}"""
+    u = pd.read_csv(path, low_memory=False, usecols=lambda c: c in ("Title", "Player", "Team", "Game", "Date"))
+    if not {"Title", "Player", "Team", "Game", "Date"} <= set(u.columns):
+        return {}
+    u = u[u["Game"].notna()]
+    t = u["Title"].fillna("").astype(str).str.strip().str.lower().str.strip(" -")
+    who = set(u["Player"].dropna().astype(str).str.strip().str.lower())
+    key = pd.to_datetime(u["Date"], errors="coerce").dt.strftime("%Y-%m-%d").fillna("") + "|" + u["Game"].astype(str)
+    out = {}
+    for k, ix in key.groupby(key).groups.items():
+        out[k] = {"n": len(ix), "names": int(t.loc[ix].isin(who).sum()), "blank": int(t.loc[ix].eq("").sum()),
+                  "teams": sorted(set(u.loc[ix, "Team"].dropna().astype(str)))}
+    return out
+
+
+def _ft_team_name(name):
+    """Synergy's or FastScout's team name without the mascot: "Wisconsin-(River Falls) Falcons" -> "UW-River Falls"."""
+    n = str(name or "").strip()
+    m = re.match(r"(?:Wisconsin|UW)-\s*\(?([^)]+?)\)", n)
+    if m:
+        return "UW-" + m[1].strip()
+    n = re.sub(r"(?<=\S)\s+(?:Battling\s+)?(?:Kingsmen|Marlins|Saints|Bishops|Continentals|Rams)$", "", strip_known_mascot_suffix(n))
+    return re.sub(r"(?<=\S)\s+College$", "", n) or n
+
+
+def _ft_code_side(part):
+    """One side of a game code when no team name is on file: "UWRiverFalls" -> "UW-River Falls", "Carroll(WI)" -> "Carroll (WI)"."""
+    p = re.sub(r"^UW(?=[A-Z][a-z])", "UW-", str(part))
+    p = re.sub(r" College$", "", re.sub(r"(?<=[a-z])(?=[A-Z(])", " ", p))
+    return re.sub(r"\bSt (?=[A-Z])", "St. ", p).replace("( ", "(")
+
+
+def _ft_game_name(code, teams):
+    """"WRF@CCK" + the two teams its clips name -> "UW-River Falls at Carleton". Home / away come from the code; each side is
+    given to the team it fits best (initials, start of a word, or the name itself). Unsure -> the code, spelled out."""
+    code = str(code or "")
+    if "@" not in code:
+        return code
+    sides = code.split("@", 1)
+    full = [t for t in dict.fromkeys(str(t).strip() for t in teams or []) if t]
+    short = {}
+    for t in full:                                             # the same team under two names counts once
+        short.setdefault(_ft_team_name(t), t)
+
+    def fit(side, name, whole):
+        c = re.sub(r"[^a-z]", "", side.lower())
+        words = re.findall(r"[a-z]+", re.sub(r"\b(st|mt)\.", r"\1", whole.lower()))
+        flat = re.sub(r"[^a-z]", "", name.lower())
+        if not c or not words:
+            return 0
+        ini = "".join(w[0] for w in words)
+        uw = "w" + "".join(w[0] for w in re.findall(r"[a-z]+", name.lower())[1:]) if name.startswith("UW-") else ""
+        if c == flat or (len(c) >= 5 and (flat.startswith(c) or c.startswith(flat))):
+            return 5
+        if uw and (c == uw or (len(uw) == 2 and c in (uw[0] + words[1][:2], uw * 2, "www" if words[1:2] == ["whitewater"] else "?"))):
+            return 4
+        if c == ini or any(w.startswith(c) for w in words if len(c) >= 2):
+            return 3
+        it = iter("".join(words))
+        return 1 if all(ch in it for ch in c) else 0
+    names = list(short)
+    if len(names) == 2:
+        a = fit(sides[0], names[0], short[names[0]]) + fit(sides[1], names[1], short[names[1]])
+        z = fit(sides[0], names[1], short[names[1]]) + fit(sides[1], names[0], short[names[0]])
+        if a != z:
+            return f"{names[0]} at {names[1]}" if a > z else f"{names[1]} at {names[0]}"
+    return f"{_ft_code_side(sides[0])} at {_ft_code_side(sides[1])}"
 
 
 def _ft_games_summary(docs=None, batches=None):
@@ -9395,6 +9473,7 @@ def _ft_games_summary(docs=None, batches=None):
     is long gone (finished, or a past opponent's) is still listed. Read-only: nothing here changes a batch or a save.
         Tagged        clips saved with an answer or an action (the latest save for a clip decides)
         Skipped       clips saved with nothing on them, or "Skip this whole game" (every clip of the game)
+                      A Synergy Title that is only a player's name is NOT a tag (12/31): it counts as not tagged yet.
         Not tagged    the rest of the game's clips -- from the parser's last run (uww_play_calls: the captured clips) or the
                       clips still in the game's open batch
     Returns a DataFrame, newest game first."""
@@ -9432,10 +9511,13 @@ def _ft_games_summary(docs=None, batches=None):
     # video and so no Film Tagging batch) is listed too, and every row says how many of its tags came from Film Tagging and
     # how many from the Synergy export. A game with no captured clips counts all of its clips. Exhibitions are left out.
     caught, caught_tag, caught_skip, syn_tag, app_tag = {}, {}, {}, {}, {}
+    names_only, teams, exh = {}, {}, set()
     try:
         pc = load_table("uww_play_calls")
         if not pc.empty and {"game_date", "game_code", "clip_number"} <= set(pc.columns):
             if "exhibition" in pc.columns:
+                _ex = pc[pc["exhibition"].astype(str).str.lower().eq("true")]
+                exh = set(_ex["game_date"].astype(str).str[:10] + "|" + _ex["game_code"].astype(str))
                 pc = pc[~pc["exhibition"].astype(str).str.lower().eq("true")]
             _cap = pd.Series(False, index=pc.index)
             for c in ("track_files", "frame_files"):
@@ -9446,17 +9528,37 @@ def _ft_games_summary(docs=None, batches=None):
             pc = pc[_cap | ~_gk0.isin(_has_cap)].drop_duplicates(["game_date", "game_code", "clip_number"])
             _gk = pc["game_date"].astype(str).str[:10] + "|" + pc["game_code"].astype(str)
             caught = _gk.value_counts().to_dict()
+            for c in ("offense_team", "defense_team"):
+                if c in pc.columns:
+                    for g, v in pc[c].dropna().astype(str).groupby(_gk).unique().items():
+                        teams.setdefault(g, set()).update(v)
+            _nm = (pc["decode_note"].astype(str).str.contains("title is a player name", regex=False)
+                   if "decode_note" in pc.columns else pd.Series(False, index=pc.index))
             _sk = pc["skipped"].astype(str).str.lower().eq("true") if "skipped" in pc.columns else pd.Series(False, index=pc.index)
-            _tg = (pc["decode_quality"].astype(str).ne("Untagged") & ~_sk) if "decode_quality" in pc.columns else pd.Series(False, index=pc.index)
+            names_only = _gk[_nm & ~_sk].value_counts().to_dict()
+            _tg = (pc["decode_quality"].astype(str).ne("Untagged") & ~_sk & ~_nm) if "decode_quality" in pc.columns else pd.Series(False, index=pc.index)
             caught_tag = _gk[_tg].value_counts().to_dict()      # tagged by the parser's count (Synergy Title tags too)
             caught_skip = _gk[_sk].value_counts().to_dict()
             _tf = pc["tag_format"].astype(str) if "tag_format" in pc.columns else pd.Series("", index=pc.index)
             app_tag = _gk[_tg & _tf.eq("App")].value_counts().to_dict()
             syn_tag = _gk[_tg & ~_tf.eq("App")].value_counts().to_dict()
-            for g in syn_tag:                                   # a game tagged only in a Synergy export
+            for g in list(syn_tag) + list(names_only):          # a game tagged only in a Synergy export
                 info.setdefault(g, {"tag": set(), "skip": {}, "saves": 0, "last": ""})
     except Exception:
-        caught, caught_tag, caught_skip, syn_tag, app_tag = {}, {}, {}, {}, {}
+        caught, caught_tag, caught_skip, syn_tag, app_tag, names_only = {}, {}, {}, {}, {}, {}
+    try:                                                        # every coach-tagged Synergy export (see _ft_export_games)
+        _xp = os.path.join(os.path.dirname(os.path.abspath(DATA_DIR)), "parser", "inputs", "uww_plays.csv")
+        _xs = os.stat(_xp)
+        for g, x in _ft_export_games(_xp, _xs.st_mtime, _xs.st_size).items():
+            if g in exh or not g.partition("|")[0]:
+                continue
+            teams.setdefault(g, set()).update(x["teams"])
+            if g not in caught:                                 # not in the parser's file for this scouting context
+                caught[g], names_only[g] = x["n"], x["names"]
+                syn_tag[g] = caught_tag[g] = x["n"] - x["names"] - x["blank"]
+                info.setdefault(g, {"tag": set(), "skip": {}, "saves": 0, "last": ""})
+    except Exception:
+        pass
     if not info:
         return pd.DataFrame()
     whole = _ft_skipped_games(docs)
@@ -9476,14 +9578,16 @@ def _ft_games_summary(docs=None, batches=None):
         n_app = max(n_tag - n_syn, len(tag), int(app_tag.get(g, 0))) if n_tag else 0
         status = ("Skipped whole game" if whole_skip else
                   "Open batch" if left.get(g) and n_left else
-                  "Tagged in Synergy" if n_syn and not r["saves"] and not left.get(g) and not n_left else
+                  "Tagged in Synergy" if n_syn and not r["saves"] and not left.get(g) and n_left <= .05 * total else
+                  "Partly tagged in Synergy" if n_syn and not r["saves"] and not left.get(g) else
+                  "Player names only" if names_only.get(g) and not n_tag and not r["saves"] and not left.get(g) else
                   "Done" if total and not n_left else "Not in a batch now")
         _d, _, _c = g.partition("|")
-        rows.append({"Date": _d, "Game": _c or g, "Possessions": total or None, "Tagged": n_tag,
+        rows.append({"Date": _d, "Game": _ft_game_name(_c or g, sorted(teams.get(g, ()))), "Possessions": total or None, "Tagged": n_tag,
                      "In Film Tagging": min(n_app, n_tag), "In Synergy export": n_syn, "Skipped": n_skip,
                      "Not tagged yet": n_left if total else None,
                      "% tagged": round(100 * n_tag / total) if total else None,
-                     "Status": status, "Last save": r["last"] or "--"})
+                     "Status": status, "Last save": r["last"] or "--", "Code": _c or g})
     out = pd.DataFrame(rows).sort_values(["Date", "Game"], ascending=[False, True]).reset_index(drop=True)
     for c in ("Possessions", "Not tagged yet", "% tagged"):
         out[c] = pd.to_numeric(out[c], errors="coerce").round().astype("Int64")

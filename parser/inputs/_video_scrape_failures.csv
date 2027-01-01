@@ -48,7 +48,15 @@ https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.
 Call log:
   - waiting for locator(""table"") to be visible
 ",2026-12-26T18:13:19
-https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ee2d34559f81e3ab11ca%2ffullgamevideo%2fclips,Coe Kohawks,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6abc2d70b41e7aa71335a59c%2ffullgamevideo%2fclips,Concordia-Moorhead Cobbers,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
 Call log:
   - waiting for locator(""table"") to be visible
-",2026-12-26T23:54:15
+",2026-12-29T20:57:17
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6ac6ebd55f0868330fda44c6%2ffullgamevideo%2fclips,Illinois Tech Scarlet Hawks,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-29T20:58:17
+https://editor-web.synergysports.com/video?playlistUrl=https%3a%2f%2fbasketball.synergysportstech.com%2fapi%2fgames%2f6b3615a57d69ad1f7d144f61%2ffullgamevideo%2fclips,St. Norbert Green Knights,"TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(""table"") to be visible
+",2026-12-31T14:03:26

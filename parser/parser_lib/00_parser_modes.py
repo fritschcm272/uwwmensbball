@@ -557,6 +557,22 @@ def _pm_analysis_setup(G, o):
         raise ValueError(f"parser_analysis: SEASON {season!r} -- only the parser's current season ({cur}) can be analyzed "
                          f"so far (last season's FastScout files were moved to the inputs_<season> folder by the season switch)")
     ref = str(o.get("REFERENCE_DATE") or "").strip() or _pm_pd.Timestamp.now().strftime("%Y-%m-%d")
+    # CONFIRMED BUG (fixed 12/29; "scouting_brief_UW_River_Falls.html did not work correctly"): REFERENCE_DATE was typed
+    # "2026-01-02" for a game on Jan 2, 2027. The season switch fell back to today, but the made-up game kept Jan 3, 2026 and
+    # another team's report from that day was downloaded. January-July dates typed with the season's first year mean the year
+    # after: a date before the season that lands inside it one year later is read that way, and the run says so.
+    _sy = _pm_re.match(r"\s*(\d{4})\s*-", season if season and season.lower() != "auto" else cur)
+    try:
+        _rt = _pm_pd.Timestamp(ref)
+        if _sy:
+            _s0 = _pm_pd.Timestamp(int(_sy.group(1)), 8, 1)
+            if _rt < _s0 <= _rt + _pm_pd.DateOffset(years=1):
+                _fix = (_rt + _pm_pd.DateOffset(years=1)).strftime("%Y-%m-%d")
+                print(f"  !! REFERENCE_DATE {ref} is before the {season or cur} season started -- read as {_fix} (the same day this "
+                      f"season). Type the year as {_fix[:4]} to stop this message.", flush=True)
+                ref = _fix
+    except Exception:
+        pass
     G["REFERENCE_DATE"] = ref
     nxt = (_pm_pd.Timestamp(ref) + _pm_pd.Timedelta(days=1)).strftime("%b %d, %Y")
     # CONFIRMED CHANGE (requested 12/3: "I want both the Keys to Victory and Team Comparison to be in there. I want the entire
@@ -567,7 +583,8 @@ def _pm_analysis_setup(G, o):
     full = o.get("ANALYSIS_FULL_BRIEF")
     full = bool(G.get("ANALYSIS_FULL_BRIEF", True)) if full is None else bool(full)
     G["ANALYSIS_FULL_BRIEF"] = full
-    g = {"opponent": team, "location": "Neutral", "type": "scrimmage", "real_date": nxt}
+    # "analysis": 02 (_analysis_scheduled_game) swaps in the real date and place when this team IS on our schedule
+    g = {"opponent": team, "location": "Neutral", "type": "scrimmage", "real_date": nxt, "analysis": True}
     if full:
         g["note"] = "team analysis \u2014 no game scheduled"
     if o.get("TEAM_URL"):
