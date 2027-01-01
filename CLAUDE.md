@@ -7098,3 +7098,21 @@ CONFIRMED CHANGE (requested: "Weren't there more River Falls games that were tag
   uww_play_calls (two other teams): WRF@CCK, WRF@SOO, WEC@WSP, Cal@WST, BV@WPL. Its counts match 47's game by game. If that file
   is ever renamed or ignored in git, those games drop off the list and nothing else changes.
 Backup: `parser/Claude outputs/streamlit_app_before_everygame_20261231.py`.
+
+
+## 2027-01-01 -- Coe 12/29 and St. Norbert 12/30 missing from Film Tagging
+Asked: "determine why the latest 2 UWW games are not available in film tagging". From `models_20261231_134742.log` and
+`models_20270101_081958.log`:
+- **Coe:** on 12/31 an "Export: RF" window was still open in Synergy Editor, so the parser rightly did not press OK. Before the 1/1
+  run a Coe export folder with ONE clip (number 231 of 231) appeared on F: (not made by the parser), and the run took it as the
+  whole game.
+- **St. Norbert:** never tried. `VISION_WAIT_FOR_COACHES = True` works on one unfinished game a side, oldest first, so it waited
+  behind Coe. River Falls - Illinois Tech 12/30 waited the same way behind River Falls - Concordia.
+CONFIRMED BUG (fixed, `46_frame_capture.py`, `_vx_too_small`): an export folder with less than half of the clips Synergy has for the
+game (`VISION_EXPORT_MIN_SHARE` 0.5 of `inputs/_bank/<id>_lineups.csv`; under 60 when that is not on file) is moved to `_uncoded` and
+the game exported again. Never when more than that is already captured. If the NEW export is that small too, it is not used and a
+`!!` line says to close Synergy Editor. Tested on a stand-in of the folders (6 cases), not in a real run yet.
+CONFIRMED CHANGE (requested): `VISION_WAIT_FOR_COACHES = False` in parser_nb cell 108 for this catch-up run. **SET IT BACK TO True**
+once the three games are in Film Tagging. `VISION_REEXPORT_GAMES` stays [] -- the new check redoes Coe by itself, and a game left in
+that list would be thrown away and exported again on every run.
+Backups in `parser/Claude outputs/`: `46_frame_capture_before_smallexport_20270101.py`, `parser_nb_before_20270101.ipynb`.

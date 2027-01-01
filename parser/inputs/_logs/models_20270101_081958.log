@@ -3834,3 +3834,146 @@ Film Tagging: 4 game(s) with film left out -- not part of this run (the upcoming
   [videos] adding 67 clip file(s) to the videos git folder (reading each file)...
   [gap] 12 s since the line above
   [videos] 12 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 1 of 5 -- 67 clip file(s), 120 MB...
+  [gap] 64 s since the line above
+  [videos] 12 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 1 of 5 pushed (1016s so far)
+  [videos] adding 75 clip file(s) to the videos git folder (reading each file)...
+  [gap] 13 s since the line above
+  [videos] 13 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 2 of 5 -- 75 clip file(s), 119 MB...
+  [gap] 61 s since the line above
+  [videos] 13 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 2 of 5 pushed (1089s so far)
+  [videos] adding 80 clip file(s) to the videos git folder (reading each file)...
+  [gap] 15 s since the line above
+  [videos] 14 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 3 of 5 -- 80 clip file(s), 118 MB...
+  [gap] 60 s since the line above
+  [videos] 14 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 3 of 5 pushed (1164s so far)
+  [videos] adding 84 clip file(s) to the videos git folder (reading each file)...
+  [gap] 23 s since the line above
+  [videos] 15 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 4 of 5 -- 84 clip file(s), 119 MB...
+  [gap] 60 s since the line above
+  [videos] 15 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 4 of 5 pushed (1247s so far)
+  [videos] adding 20 clip file(s) to the videos git folder (reading each file)...
+  [videos] 16 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 5 of 5 -- 20 clip file(s), 26 MB...
+  [gap] 17 s since the line above
+  [videos] 16 of 16: tag_2026_12_30_UWPlatteville_Dubuque part 5 of 5 pushed (1268s so far)
+  [videos] clearing old clips out of the videos git folder...
+  [gap] 209 s since the line above
+  [videos] 'videos' branch = 3326 clip file(s) (1478s)
+  [time] 55c_play_review: 109.4 min
+
+===== cell 135 55d_defensive_roles =====
+Defensive roles: 595 player(s) -- 479 from play-by-play only, 97 from position only, 10 from coach tags, 7 from film tracking, 2 from coach tags + film (11 marked low sample)
+  roles: Low Activity 268; Point of Attack 144; Mobile Big 68; Helper 68; Anchor Big 33; Wing Stopper 13; Chaser 1
+
+===== cell 136 55e_film_quality =====
+Film on UW-River Falls Falcons: no tracked games yet; 615 coach-tagged possessions on offense, 412 on defense.
+Film on UW-Whitewater: 2 tracked games (11/7/26 vs Carroll (WI) Pioneers; 11/14/26 vs Ripon Red Hawks, 13 clips) -- players named on 26% of floor spots, court placed on 100% of frames; 1327 coach-tagged possessions on offense, 1132 on defense. Brief: per-player film reads off (named 26%, needs 50%), court sections off (placed 100%, shot spots agree 17% -- needs 60% and 80%). The app shows everything either way.
+
+===== cell 137 55f_play_videos =====
+[play videos] 36 play video(s) on file, checked less than 24 h ago -- not checked again
+
+===== cell 139 56_compute_biggest_scoring_runs_and_largest =====
+
+===== cell 141 57_surface_clutch_time_events_with_lineup =====
+
+===== cell 143 58_cross_reference_actual_pbp_turnovers =====
+
+===== cell 145 59_cross_reference_actual_pbp_rebounding =====
+
+===== cell 147 60_compute_scoring_margin_and_minutes_played =====
+
+===== cell 149 61_add_minutes_played_onto_reconstructed_box =====
+
+===== cell 151 62_identify_lineups_on_court_during_each_team =====
+
+===== cell 153 63_season_wide_5_man_lineup_analysis_across =====
+
+===== cell 155 64_uww_performance_vs_opponent_lineup_profile =====
+
+===== cell 157 65_diagnose_spot_up_struggles =====
+
+===== cell 159 66_check_contest_mechanic_patterns_across_all =====
+
+===== cell 161 67_contest_level =====
+
+===== cell 164 68_investigate_why_guarded_catch_and_shoot =====
+
+===== cell 167 69_structured_coaching_flags_recommendations =====
+
+===== cell 169 70_expected_box_score_for_upcoming_game =====
+
+===== cell 172 71_reconstruct_box_score_for_opponent_games =====
+
+===== cell 174 72_minutes_played_for_upcoming_opponent_prior =====
+
+===== cell 176 73_replace_upcoming_opponent_pdf_scouting =====
+
+===== cell 178 74_replace_upcoming_opponent_team_totals_with =====
+
+===== cell 180 75_back_fill_past_scouted_opponents_player =====
+
+===== cell 182 76_rebuild_player_comparisons_with_pbp =====
+
+===== cell 183 77_rebuild_player_comparisons_with_pbp_2 =====
+
+===== cell 184 78_rebuild_player_comparisons_with_pbp_3 =====
+
+===== cell 186 79_head_to_head =====
+
+===== cell 187 80_head_to_head_2 =====
+
+===== cell 189 81_extract_and_save_team_logos_from_pbp_mhtml =====
+
+===== cell 191 82_extract_player_headshots_from_scouting =====
+
+===== cell 193 83_assemble_every_key_to_victory_into_one =====
+
+===== cell 195 84_style_matchups =====
+
+===== cell 197 85_scouting_notes_and_keys_to_defending =====
+
+===== cell 199 86_game_plan =====
+
+===== cell 201 86b_two_for_one =====
+
+===== cell 203 87_build_html_scouting_brief_for_upcoming =====
+
+===== cell 205 88_tracking_review_export =====
+
+===== cell 207 46a_frame_archive =====
+Frame archive: 32,487 tracking frame(s) are packed in clip videos -- unpacked automatically when a step reads them.
+  [gap] 246 s since the line above
+  [saves] saves branch not fetched (TimeoutExpired: Command '['C:\\Program Files\\Git\\cmd\\git.EXE', '-C', '../data\\play_review_saves', 'fetch', 'origin', '+refs/heads/saves:refs/remotes/origin/saves']' timed out after 90 seconds)
+  Player checks: 841 made before the tracking reset (2026-10-14 02:47 UTC) set aside -- they were on the old frames. Only checks on the new 1920-wide frames are used.
+  [gap] 24 s since the line above
+  [saves] fetched branch 'saves': 0 new saved review file(s) copied into data/play_review_saves (451 on the branch; its newest commit: 2026-12-27 20:38:33 -0600  Play review: Tagging Ball Screens Model Feedback by Guest)
+Frame archive: Nov_14_2026_Elmhurst@Hope -- WOULD remove 8 JPEG(s) written from its Synergy export
+Frame archive: Nov_14_2026_Ripon@UWWhitewater -- WOULD remove 8 JPEG(s) written from its Synergy export
+Frame archive: Nov_15_2026_OlivetCollege@TransylvaniaUni -- WOULD remove 8 JPEG(s) written from its Synergy export
+Frame archive: Nov_6_2026_AndersonIND@Hope -- WOULD remove 8 JPEG(s) written from its Synergy export
+Frame archive: Nov_6_2026_GustavusAdolphus@TransylvaniaUni -- WOULD remove 8 JPEG(s) written from its Synergy export
+Frame archive: Nov_7_2026_Franklin@Hope -- WOULD remove 8 JPEG(s) written from its Synergy export
+Frame archive: Nov_7_2026_GustavusAdolphus@Wash_StLouis -- WOULD remove 8 JPEG(s) written from its Synergy export
+Frame archive: Nov_7_2026_UWWhitewater@Carroll_WI -- WOULD remove 2 JPEG(s) written from its Synergy export
+  [time] 46a_frame_archive: 5.8 min
+
+===== cell 209 89_cleanup =====
+Cleanup (DELETING): 0 item(s), 0 KB
+  done -- freed about 0 KB
+
+===== cell 211 90_model_versions =====
+Model versions: 17 model(s) -> ../data\uww_model_versions.csv (no new versions this run)
+
+===== cell 212  =====
+Run time: 254 min across 59 section(s) -- the slowest:
+   109.4 min  55c_play_review
+    72.3 min  46_frame_capture
+    26.5 min  53_tag_model
+    18.0 min  47_play_calls
+     9.8 min  02_parse_every_team_schedule_scrape_live_from
+     5.8 min  55g_coverage_feedback
+     5.8 min  46a_frame_archive
+     2.3 min  51_court_mapping
+     2.1 min  46a_frame_archive
+     0.7 min  36_parse_play_by_play_mhtml_files_into
+     0.5 min  08_parse_each_opponent_fastscout_scoutbuilder
+     0.2 min  26_parse_play_by_play_events_for_opponent

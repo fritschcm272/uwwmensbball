@@ -1624,7 +1624,33 @@ def _vx_reexport_wanted(label, folder):
     return False
 
 
-def _vx_set_aside(folder, gid, label, cache):
+def _vx_too_small(folder, gid, url, cache):
+    """CONFIRMED BUG (fixed 1/1/2027; Coe 12/29: "determine why the latest 2 UWW games are not available in film tagging"). The
+    export folder held ONE clip of 231 (one clip exported by hand), it was taken as the whole game, so the game was never
+    exported and every later game of ours waited behind it. An export with less than half of the clips Synergy has for the
+    game (VISION_EXPORT_MIN_SHARE of inputs/_bank/<id>_lineups.csv; fewer than 60 when that isn't on file) is not the game.
+    -> "1 of 231" or None. Never when more of the game than that is already captured: those clips may be tagged."""
+    try:
+        n = len(pd.read_csv(os.path.join(folder, "Export.csv"), low_memory=False, encoding_errors="replace"))
+    except Exception:
+        return None                                        # can't tell: as before
+    full = 0
+    try:
+        full = len(pd.read_csv(os.path.join(INPUT_DIR, "_bank", f"{gid}_lineups.csv"), usecols=[0]))
+    except Exception:
+        pass
+    need = float(globals().get("VISION_EXPORT_MIN_SHARE", 0.5)) * full if full >= 100 else 60
+    if n >= need:
+        return None
+    have = 0
+    if isinstance(cache, pd.DataFrame) and not cache.empty and {"source_url", "frame_files"} <= set(cache.columns):
+        have = int(cache.loc[cache["source_url"] == url, "frame_files"].notna().sum())
+    if have >= need:
+        return None
+    return f"{n} of {full}" if full >= 100 else f"{n}"
+
+
+def _vx_set_aside(folder, gid, label, cache, why="VISION_REEXPORT_GAMES"):
     """CONFIRMED CHANGE (requested 11/15: "a re-export path, so you don't have to hand-move folders"). Moves a stale export
     out of the export folder into <SYNERGY_EXPORT_DIR>\\_uncoded\\ (two levels down, where _vx_find_export doesn't look),
     forgets it in the registry and drops its clips from uww_clip_frames.csv, so the game is exported again from scratch.
@@ -1655,7 +1681,7 @@ def _vx_set_aside(folder, gid, label, cache):
                 json.dump(reg, fh, indent=1)
         except Exception:
             pass
-    print(f"  [export] {label}: VISION_REEXPORT_GAMES -- "
+    print(f"  [export] {label}: {why} -- "
           + (f"its old export was moved to {dest} and its captured clips dropped" if dest else
              "it has no export folder any more (deleted by hand?), so its captured clips were dropped")
           + "; the game is exported again.", flush=True)
@@ -2145,6 +2171,14 @@ def _vision_from_exports(sources, cache):
         if folder is not None and _vx_reexport_wanted(label, folder):
             cache = _vx_set_aside(folder, gid, label, cache)
             folder = None
+        # (1/1) a folder with only a few of the game's clips is not its export: set it aside and export the game
+        if folder is not None and sys.platform == "win32" and globals().get("VISION_EXPORT_AUTO", True):
+            _few = _vx_too_small(folder, gid, url, cache)
+            if _few:
+                cache = _vx_set_aside(folder, gid, label, cache, why=f"its export has only {_few} clip(s)")
+                if os.path.isdir(folder):                  # couldn't be moved (said above)
+                    continue
+                folder = None
         _vx_new = False                                   # exported by this run (then its box is closed / cache cleared)
         if folder is None:
             # (11/15, requested) don't export a game Synergy hasn't finished logging: every clip's Title / Synergy String
@@ -2186,6 +2220,11 @@ def _vision_from_exports(sources, cache):
                     _sst_clear_cache(folder)
                 except Exception as e:
                     print(f"  [export] cache not cleared ({type(e).__name__}: {e})", flush=True)
+        _few = _vx_too_small(folder, gid, url, cache) if _vx_new else None
+        if _few:                                           # don't take it as the game; the next run exports it again
+            print(f"  !! [export] {label}: the export Synergy Editor just made has only {_few} clip(s), so it was not used. "
+                  f"Close Synergy Editor completely (any other playlist or export window too) and run again.", flush=True)
+            continue
         cache = _vis_dedupe(_vx_ingest(label, url, folder, cache))
         cache.to_csv(VISION_CACHE, index=False)
     return cache
