@@ -7116,3 +7116,67 @@ CONFIRMED CHANGE (requested): `VISION_WAIT_FOR_COACHES = False` in parser_nb cel
 once the three games are in Film Tagging. `VISION_REEXPORT_GAMES` stays [] -- the new check redoes Coe by itself, and a game left in
 that list would be thrown away and exported again on every run.
 Backups in `parser/Claude outputs/`: `46_frame_capture_before_smallexport_20270101.py`, `parser_nb_before_20270101.ipynb`.
+
+### 2027-01-01 (afternoon) -- after `models_20270101_125246.log`
+- Illinois Tech @ River Falls is in Film Tagging (199 clips). The small-export check worked: Coe's 1-clip folder was moved to
+  `_uncoded`. Coe's new export then failed: Synergy Editor stayed on the Illinois Tech edit, so OK was not pressed.
+- St. Norbert 12/30: Synergy had not finished logging it (its Game Breakdown had no play clips). Re-checked every run.
+- CONFIRMED BUG (fixed, `46_frame_capture.py`): when the export window is for another game, `_sst_restart_editor` closes Synergy
+  Editor, opens this game in a fresh one and tries ONE more time (`_sst_editor_export` -> `_sst_editor_export_once`). The Editor is
+  only force-closed when it holds a full-game edit the parser opened; a coach's own playlist ("Export: RF") that won't close gets a
+  `!!` line instead, and nothing is touched while an export is still being written. Tested with a stand-in Editor (7 cases), not
+  in a real run yet. Backup: `parser/Claude outputs/46_frame_capture_before_editorretry_20270101.py`.
+- `VISION_WAIT_FOR_COACHES` stays False until Coe AND St. Norbert are in, then back to True. `VISION_RECENT_GAMES = 2`: once the
+  1/2 River Falls game counts as played (REFERENCE_DATE 1/3 or later), Coe is the 3rd most recent and is no longer captured.
+- St. Norbert 12/30 IS logged (seen on Synergy 1/1, 15:55: 201 clips, 140 play clips). CONFIRMED BUG (fixed, `_syn_game_logged`,
+  `_syn_logged_text`): the "is it logged" check could read the breakdown page before its numbers loaded. It now waits up to 60 s
+  for the table's own rows, and only a loaded table without play clips means "not logged". The game was also added to
+  `inputs/_synergy_logged.json` by hand, so the next run exports it. Not seen in a real run yet.
+
+
+## 2027-01-01 (evening) -- coaches' keys filed under the wrong end, and the River Falls ranking review
+CONFIRMED BUG (fixed; Corey: "Yes, fix those that are in the wrong area of the brief"). `83_assemble_every_key_to_victory_into_one.py`;
+backup `parser/Claude outputs/83_..._before_20270101.py`.
+- "Defensive pressure and communication" printed under Offense ("communicat" = Intangibles, then it took the end of the key it was
+  linked to) and "Ball Movement and Attacking Closeouts" under Defense ("closeout"). New `_ktv_own_end` / `_KTV_END_RX`: a coaches'
+  key whose words name exactly one end is filed there first. Checked on every coaches' key on file (12 opponents): the changed
+  ones are all to the right end (St. Norbert's "Ball Movement & Closeout Attacks" had the same fault).
+- "Pack the paint" is a strength of their DEFENSE: Offense now.
+- A coaches' item about one end no longer gives its +10 or its sentence to a key on the other end ("Pack the paint" had backed
+  "Don't allow River Falls to drive", "Very good defensive rebounding team" had backed "Box out Thompson").
+Tested offline with full 83-87 rebuilds for River Falls and 83 for St. Norbert / Coe (those copies hold no coaches' report, so they only show nothing else moved). NOT seen in a real run: needs parser_brief.
+
+**Ranking review -- PROPOSED, NOT BUILT (waiting on Corey).** The coaches' top three: offense = run after our stops, early shot, line /
+Cleary; defense = Thompson inside, sprint back, stick with our ball-screen coverage. Tried on a copy (device VM `~/k0102/ed2.py`):
+(1) transition, shot clock and coverage count as naming something (+15, was +8; "sprint" / "stick with" were not action verbs);
+(2) "win the ... battle" / "close the ... gap" keys get 0 action points and one coaches' bonus at most;
+(3) the ball-screen key's size uses our edge too (0.33), not only theirs (0.07). Result: defense = sprint 87, Thompson 87, ball screens 86;
+offense = run 81 first. Early shot stays 62: 0.85 v 0.80 and 0.82 v 0.80 is a small edge.
+Also found: **Cleary has not played since Dec 9** (missed Dec 19, 29, 30), so 87b removes the free-throw key when it reaches a card;
+83's "Go at their bigs early" does not check the rotation. Reid Tengblad is next at 4.9 fouls per 40 (bar 5.0). "Bayramlar ... find him
+first" goes by count only (0.73 PPP in transition; Havlik 1.53). Only 17 of our 149 ball screens defended have a coverage tagged.
+
+
+## 2027-01-01 (night) -- the coaches' order built into the keys, and an executive summary to email
+CONFIRMED CHANGE (requested: "Yes, let's do all of these"). The PROPOSED list in the section above is now BUILT. Backups
+`parser/Claude outputs/83_... / 87_..._before_20270101.py` (83's is from before the wrong-area fix too).
+- **Scoring (83):** transition, shot clock and coverage count as naming something; "sprint" / "stick with" are instructions; computed
+  "Win the ... battle" / "Close the ... gap" keys (`_KTV_RESULT_RX`) get 0 action points and the coaches' bonus once; the ball-screen
+  key's size = their edge + ours (cap 0.35). 87: a team key that a player's own tendency also backs gets `KTV_MERGE_BONUS` (+4).
+- **Rotation (83 `_ktv_in_rotation`):** the bigs / free-throw key, the late-game foul key and the transition names never name a man out of
+  their rotation; `KTV_BIG_FOUL_MIN` 5.0 -> 4.5. 87: "Best in the clutch" cards skip them too.
+- **Bullets (83):** sprint back names who SCORES on the break (`_ktv_tr_hurt`, 8+ trips at the team's rate or better); run after our stops
+  says who to get it to and who gets the early look; the ball-screen key says how often we send a second defender ("Defense Commits"),
+  that it leaks on the kick-out, and who passes out of it; it names our coverage once 10+ are tagged and one is half of them
+  (`KTV_OUR_COV_MIN`); an attack-closeouts key shows our drives off the catch (`_ktv_closeout_line`).
+- **87:** "Closes games ..." stays on the player card, never a key; "How we guard ball screens" is a WHAT TO TAG NEXT row; the long drive
+  line is two sentences.
+Tested offline, full 83-87: River Falls, Coe, St. Norbert -- no errors, brief check 0 problems. River Falls: Defense = Thompson 91, sprint
+back 87, ball screens 86; Offense = run 81, ball movement / closeouts 80, free-throw line (Reid Tengblad) 66. Early shot 62, now also a line
+on the run key. NOT seen in a real run.
+
+CONFIRMED CHANGE (requested: "a cell at the very bottom of parser_brief and parser_analysis ... He is needing an executive summary").
+New `parser_lib/exec_summary.py` (`show_exec_summary`), last cell of both notebooks: reads the FINISHED brief's HTML (KTV cards, the
+roster card of the best player) and shows 3 offense keys, 3 defense keys, each with one number from its own bullets, and 3 tendencies,
+with a "Copy for email" button. Best player = top scorer a game in the rotation; `BEST_PLAYER` overrides. It changes no file. It reads
+87's markup (`lcards ktv-cards`, `lc-n`, `ktv-bul`, `ktv-why`, `p-hd-nm`, `kt-t`, `kt-todo`): change those and change it here too.

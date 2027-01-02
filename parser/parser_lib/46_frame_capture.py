@@ -1191,7 +1191,75 @@ def _sst_export_estimate_gb(game_id):
         return None
 
 
+def _sst_exe_name():
+    cmd = _sst_editor_handler() or ""
+    m = re.match(r'^\s*"([^"]+)"|^\s*(\S+)', cmd)
+    return os.path.basename((m.group(1) or m.group(2)) if m else "Synergy.Editor.Basketball.exe")
+
+
+def _sst_restart_editor(dlg_name, link):
+    """Synergy Editor is stuck on another edit: close its export window and the Editor, then open `link` again in a fresh one.
+    The Editor is asked to close the normal way. It is only ENDED when that doesn't work and what it has open is a full-game
+    edit this parser opened ("Export - Edit - <game> - <Mon d, yyyy>"): never a coach's own playlist ("Export: RF"), and never
+    while it is still writing an export. -> True when the link was opened again."""
+    auto, exe = _sst_uia(), _sst_exe_name()
+    ours = bool(re.match(r"(?i)^\s*export - edit - \S+@.+ - [a-z]{3} \d{1,2}, \d{4}\s*$", str(dlg_name or "")))
+    pids = _sst_editor_pids(exe)
+    wins = _sst_editor_windows(auto, pids)
+    for w in wins:                                         # an export still being written: hands off
+        for c in _sst_walk(auto, w, 12):
+            m = re.search(r"(?i)processing\D*(\d+)\D+(\d+)", c.Name or "")
+            if m and m.group(1) != m.group(2):
+                print("  [export] Synergy Editor is still writing another export -- left alone.", flush=True)
+                return False
+    for w in sorted(wins, key=lambda w: not re.search(r"(?i)^\s*export\b", w.Name or "")):   # the export window first
+        try:
+            w.GetWindowPattern().Close()
+            time.sleep(1)
+        except Exception:
+            pass
+    t0 = time.time()
+    while time.time() - t0 < 25 and _sst_editor_pids(exe):
+        time.sleep(1)
+    left = _sst_editor_pids(exe)
+    if left and not ours:
+        print(f"  !! [export] Synergy Editor has {dlg_name!r} open and would not close by itself (it may be asking to save). "
+              f"Close Synergy Editor by hand, then run again.", flush=True)
+        return False
+    for pid in left:
+        try:
+            subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True, timeout=30)
+        except Exception:
+            pass
+    t0 = time.time()
+    while time.time() - t0 < 15 and _sst_editor_pids(exe):
+        time.sleep(1)
+    time.sleep(3)
+    try:
+        os.startfile(link)
+    except OSError as e:
+        print(f"  [export] Windows couldn't open the link again ({e}).", flush=True)
+        return False
+    return True
+
+
 def _sst_editor_export(link, export_dir, game_id=None):
+    """CONFIRMED BUG (fixed 1/1/2027; "can you see why the UWW games are still not in there"): Synergy Editor sometimes stays on
+    the edit it already had open (Coe 12/29: on "RF" on 12/31, on Illinois Tech @ River Falls on 1/1) and the game was given up
+    for the run. The Editor is now closed, started fresh on this game, and the export tried ONE more time."""
+    r = _sst_editor_export_once(link, export_dir, game_id)
+    if isinstance(r, tuple) and r[0] == "wrong game":
+        print("  [export] closing Synergy Editor and opening this game again in a fresh one...", flush=True)
+        try:
+            ok = _sst_restart_editor(r[1], link)
+        except Exception as e:
+            print(f"  [export] couldn't restart Synergy Editor ({type(e).__name__}: {e})", flush=True)
+            ok = False
+        r = _sst_editor_export_once(link, export_dir, game_id) if ok else False
+    return r is True
+
+
+def _sst_editor_export_once(link, export_dir, game_id=None):
     from urllib.parse import urlparse, parse_qs
     import shutil as _sh
     auto = _sst_uia()
@@ -1278,9 +1346,8 @@ def _sst_editor_export(link, export_dir, game_id=None):
     # the export window names the edit it exports ("Export - Edit - UWWhitewater@Wash(StLouis) - Mar 7, 2026"): it must be this game
     _norm = lambda x: re.sub(r"\s+", " ", str(x or "")).strip().lower()
     if title and _norm(title) not in _norm(dlg.Name):
-        print(f"  [export] the export window is for {dlg.Name!r}, not this game ({title!r}) -- the game may still be loading. "
-              f"OK NOT pressed; raise SYNERGY_EDITOR_LOAD_WAIT and run again.", flush=True)
-        return False
+        print(f"  [export] the export window is for {dlg.Name!r}, not this game ({title!r}) -- OK NOT pressed.", flush=True)
+        return ("wrong game", dlg.Name)
     box = _sst_find_location_box(auto, dlg)
     if box is None:
         print(f"  [export] couldn't find the Location box -- OK NOT pressed. Send {dump}.", flush=True)
@@ -1530,6 +1597,14 @@ _SST_BREAKDOWN = "https://apps.synergysports.com/basketball/games/{gid}/breakdow
 _VX_LOGGED_FILE = "_synergy_logged.json"
 
 
+def _syn_logged_text(txt):
+    """The Game Breakdown page's text -> True (logged), False (its table is up, without play clips), None (no table yet)."""
+    low = re.sub(r"\s+", " ", str(txt or "")).lower()
+    if re.search(r"(all play clips|possessions \+ assists) [1-9]\d*", low):
+        return True
+    return False if re.search(r"all clips \d+", low) else None
+
+
 def _syn_game_logged(gid, label=""):
     """CONFIRMED CHANGE (requested 11/15: "a pre-export check" -- have frame capture ask Synergy whether the game is fully
     logged before exporting). Has Synergy finished logging this game's play types? True / False / None = couldn't tell.
@@ -1557,13 +1632,23 @@ def _syn_game_logged(gid, label=""):
     def _work(page):
         try:
             _syn_capture(page, _SST_BREAKDOWN.format(gid=gid))
-            txt = page.inner_text("body")
+            # CONFIRMED BUG (fixed 1/1/2027; Corey: "Synergy shows that the St. Norbert game should have been completed"): the
+            # page's own buttons and headings ("ALL CLIPS", "ALL POSSESSIONS", "Game Breakdown") are there before its numbers
+            # are, so a slow page could read as "not logged". Only the table's rows count now ("All Play Clips 140"), they
+            # get up to 60 s to appear, and "not logged" needs the table itself ("All Clips 224") to have loaded without them.
+            t0, seen = time.time(), None
+            while time.time() - t0 < 60:
+                v = _syn_logged_text(page.inner_text("body"))
+                if v:
+                    return True
+                if v is False:
+                    seen = seen or time.time()
+                    if time.time() - seen > 15:            # the table is up and still has no play clips
+                        return False
+                page.wait_for_timeout(2000)
+            return False if seen else None                 # never loaded: say nothing rather than block
         except Exception:
             return None
-        low = re.sub(r"\s+", " ", str(txt or "")).lower()
-        if "all clips" not in low and "game breakdown" not in low:
-            return None                                    # the page never loaded -- say nothing rather than block
-        return any(k in low for k in ("all play clips", "all possessions", "possessions + assists"))
 
     try:
         r = run_in_fastscout_session(_work)
