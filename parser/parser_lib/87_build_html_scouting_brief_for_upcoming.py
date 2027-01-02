@@ -4903,7 +4903,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _bh = max(_hm, key=lambda h_: _hm[h_][1])
                 _wh = "left" if _bh == "right" else "right"
                 if _hm[_bh][1] - _hm[_wh][1] >= float(globals().get("BRIEF_KT_HAND_GAP", 0.25)):
-                    _hd_ += f" \u00b7 better going {_bh} ({_hm[_bh][1]:.2f} v {_hm[_wh][1]:.2f} PPP)"
+                    _hd_ += f". Better going {_bh} ({_hm[_bh][1]:.2f} v {_hm[_wh][1]:.2f} PPP)"
             return _hd_
         m = re.match(r"((?:When in transition|In transition) [^.]+?\(\d+ trips[^)]*\))\. ", b)
         if m:
@@ -8185,12 +8185,18 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
             if t.empty or not {"game_situation", "side", "possession_side"} <= set(t.columns):
                 return {}
             t = t[t["game_situation"].astype(str).str.startswith("Clutch") & (t["side"].astype(str) == side)]
+            _rot_cl = _sb_rotation(short, str(side) == "UWW")
             out = {}
             for _poss, _col, _i in (("Offense", "offense_lineup", 0), ("Defense", "defense_lineup", 2)):
                 if _col not in t.columns:
                     continue
                 for _, r_ in t[t["possession_side"].astype(str) == _poss].iterrows():
                     _nm = [x.strip() for x in str(r_.get(_col) or "").split(",") if x.strip()]
+                    if _rot_cl is not None:          # (2027-01-01) Cleary headed this card three games after he last played
+                        if three:
+                            _nm = [x for x in _nm if _xkey(x) in _rot_cl]
+                        elif any(_xkey(x) not in _rot_cl for x in _nm):
+                            continue
                     if len(_nm) < (3 if three else 5):
                         continue
                     _p = float(pd.to_numeric(pd.Series([r_.get("points")]), errors="coerce").fillna(0).iloc[0])
@@ -9299,6 +9305,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                     if _dv < float(globals().get("BRIEF_KT_KTV_MIN_DATA", 0.60)):
                         _low_k = 0 if _low_k == -1 else _low_k
                         continue
+                    # CONFIRMED CHANGE (2027-01-01, Corey: "Yes, let's do all of these"): "Closes games: on the floor for 98% of their late,
+                    # close possessions" says who plays, not what to do about him -- it stays on his card
+                    if str(_b.get("head") or "").startswith("Closes games"):
+                        _low_k = 0 if _low_k == -1 else _low_k
+                        continue
                     if not _b.get("todo") and _e["g"] != "late":     # a key says what to do (Collins' "His threes (5 of 15)" did not)
                         _low_k = 0 if _low_k == -1 else _low_k
                         continue
@@ -9324,7 +9335,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                         _nm_rx = r"\b" + re.escape(_sur) + r"\b"
                         _cov = ktv[(ktv["headline"].astype(str).str.contains(_nm_rx, regex=True, na=False)
                                     | ktv.get("reasoning", pd.Series("", index=ktv.index)).astype(str).str.contains(
-                                        _nm_rx + r" (?:finishes|takes) the most", regex=True, na=False))
+                                        _nm_rx + r"(?: (?:finishes|takes) the most|[^.]*(?: most on the break|passes out of \d+ of his))", regex=True, na=False))
                                    & ktv["category"].astype(str).isin(["Defense", "Offense"])
                                    & ktv["headline"].astype(str).str.contains("|".join(_tk) if _tk else r"^$", case=False, regex=True, na=False)
                                    & (ktv["brief_eligible"].astype(str).str.lower() != "false")] if _tk and not ktv.empty else pd.DataFrame()
@@ -9332,8 +9343,11 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                             _ix_ = _cov.index[0]
                             _ev0 = next((float(mm_.group(1)) for l_, _ in _b["parts"]
                                          for mm_ in [re.match(r"Size of the edge: ([\d.]+) of 1", str(l_))] if mm_), 0.5)
+                            # (2027-01-01) a team key and his card saying the same thing is noticed twice: the same +4 any combined
+                            # keys get (KTV_MERGE_BONUS)
                             _sc_ = round(min(100.0, float(KTV_BRIEF_RULES["source_points"].get("Player Tendencies", 20))
-                                             + 40 * _ev0 * _w_k + 15 * _dv + (15 if _b.get("todo") else 8)), 1)
+                                             + 40 * _ev0 * _w_k + 15 * _dv + (15 if _b.get("todo") else 8)
+                                             + float(globals().get("KTV_MERGE_BONUS", 4))), 1)
                             if _sc_ > float(pd.to_numeric(ktv.at[_ix_, "priority_score"], errors="coerce") or 0):
                                 ktv.at[_ix_, "priority_score"] = _sc_
                             ktv.at[_ix_, "evidence"] = (str(ktv.at[_ix_, "evidence"] or "").rstrip()
@@ -14686,6 +14700,24 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                             "why": f"{len(_vb) - len(_miss)} of the {len(_vb)} ball screens run against them have a coverage "
                                    f"tagged, and ball screens are {100 * _us_bs:.0f}% of our offense." + _cov_us,
                             "moves": "how we attack their ball-screen defense; HOW THEY GUARD SCREENS"})
+        # (2027-01-01, Corey: "Yes, let's do all of these") how WE guard ball screens -- "Stick with our ball-screen coverage" can't
+        # name the coverage until it is tagged -- as much as THEIR offense uses ball screens
+        try:
+            _wd = x["defense_team"].astype(str).str.contains("whitewater", case=False, na=False)
+            _td = x["offense_team"].astype(str) == str(short)
+            _vo = x[_wd & _bs]
+            _th_bs = float((_td & _bs).sum()) / max(int(_td.sum()), 1)
+            if len(_vo) >= 20:
+                _miss = _vo[_blank("defense_coverage").loc[_vo.index]]
+                if len(_miss) >= 10:
+                    _f = len(_miss) / len(_vo)
+                    out.append({"value": 1.6 * _th_bs * _f + 0.15 * _f, "rows": _miss, "noun": "coverages",
+                                "what": "How we guard ball screens -- tag our coverage (drop, hedge, switch, ice ...)",
+                                "why": f"{len(_vo) - len(_miss)} of the {len(_vo)} ball screens we have defended have a coverage tagged, and "
+                                       f"ball screens are {100 * _th_bs:.0f}% of {sur}'s offense.",
+                                "moves": "which coverage the \"Stick with our ball-screen coverage\" key names"})
+        except Exception as _woe:
+            print(f"  [brief] our ball-screen coverage tagging note skipped ({type(_woe).__name__}: {_woe})", flush=True)
         # 2) zone or man
         _vd = x[_defm]
         if len(_vd) >= 20 and "defense_type" in x.columns:
