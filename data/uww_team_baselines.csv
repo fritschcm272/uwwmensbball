@@ -54,6 +54,12 @@ Central (IA) Dutch,defense,half court,66,0.924,1
 Central (IA) Dutch,defense,transition,14,1.0,1
 Coe College Kohawks,offense,all,39,0.859,1
 Coe College Kohawks,offense,half court,39,0.859,1
+Coe Kohawks,offense,all,95,0.632,1
+Coe Kohawks,offense,half court,84,0.536,1
+Coe Kohawks,offense,transition,11,1.364,1
+Coe Kohawks,defense,all,82,0.866,1
+Coe Kohawks,defense,half court,69,0.855,1
+Coe Kohawks,defense,transition,13,0.923,1
 Concordia-Moorhead Cobbers,offense,all,70,0.7,1
 Concordia-Moorhead Cobbers,offense,half court,64,0.672,1
 Concordia-Moorhead Cobbers,offense,transition,6,1.0,1
@@ -128,11 +134,12 @@ Ripon Red Hawks,offense,transition,12,1.25,1
 Ripon Red Hawks,defense,all,89,0.82,1
 Ripon Red Hawks,defense,half court,73,0.795,1
 Ripon Red Hawks,defense,transition,16,0.938,1
-St. Norbert Green Knights,offense,all,141,1.07,2
-St. Norbert Green Knights,offense,half court,130,1.052,2
-St. Norbert Green Knights,offense,transition,11,1.273,2
-St. Norbert Green Knights,defense,all,67,0.969,1
-St. Norbert Green Knights,defense,half court,67,0.969,1
+St. Norbert Green Knights,offense,all,211,1.023,3
+St. Norbert Green Knights,offense,half court,195,1.009,3
+St. Norbert Green Knights,offense,transition,16,1.188,3
+St. Norbert Green Knights,defense,all,146,0.808,2
+St. Norbert Green Knights,defense,half court,144,0.805,2
+St. Norbert Green Knights,defense,transition,2,1.0,1
 St. Olaf Oles,offense,all,146,0.716,2
 St. Olaf Oles,offense,half court,137,0.691,2
 St. Olaf Oles,offense,transition,9,1.111,2
@@ -148,12 +155,12 @@ UW-River Falls Falcons,offense,transition,104,1.144,11
 UW-River Falls Falcons,defense,all,600,0.8,8
 UW-River Falls Falcons,defense,half court,519,0.778,8
 UW-River Falls Falcons,defense,transition,81,0.938,8
-UW-Whitewater,offense,all,625,0.874,9
-UW-Whitewater,offense,half court,548,0.834,9
-UW-Whitewater,offense,transition,77,1.156,9
-UW-Whitewater,defense,all,504,0.843,8
-UW-Whitewater,defense,half court,441,0.798,8
-UW-Whitewater,defense,transition,63,1.159,6
+UW-Whitewater,offense,all,786,0.852,11
+UW-Whitewater,offense,half court,694,0.817,11
+UW-Whitewater,offense,transition,92,1.12,11
+UW-Whitewater,defense,all,669,0.822,10
+UW-Whitewater,defense,half court,590,0.775,10
+UW-Whitewater,defense,transition,79,1.177,8
 Wheaton (IL) Thunder,offense,all,72,0.875,1
 Wheaton (IL) Thunder,offense,half court,53,0.906,1
 Wheaton (IL) Thunder,offense,transition,19,0.789,1

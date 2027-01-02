@@ -14711,7 +14711,7 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                 _miss = _vo[_blank("defense_coverage").loc[_vo.index]]
                 if len(_miss) >= 10:
                     _f = len(_miss) / len(_vo)
-                    out.append({"value": 1.6 * _th_bs * _f + 0.15 * _f, "rows": _miss, "noun": "coverages",
+                    out.append({"value": 1.6 * _th_bs * _f + 0.15 * _f, "rows": _miss, "noun": "coverages", "no_reopen": True,
                                 "what": "How we guard ball screens -- tag our coverage (drop, hedge, switch, ice ...)",
                                 "why": f"{len(_vo) - len(_miss)} of the {len(_vo)} ball screens we have defended have a coverage tagged, and "
                                        f"ball screens are {100 * _th_bs:.0f}% of {sur}'s offense.",
@@ -14897,7 +14897,14 @@ def _sb_build_html(_sb_d, game, scheduled_name, short):
                       'big the gap already looks, and how thin the tagged sample is. The red arrow opens the clips in Film '
                       'Tagging, the purple one in Synergy.</p><ol class="tn-list">']
                 for r in _tn:
-                    _h.append(f'<li><b>{_sb_esc(r["what"])}</b>{_ktv_untag_flag(r["rows"], r["noun"])}'
+                    # CONFIRMED BUG (fixed 2027-01-01): "How we guard ball screens" had put 121 saved clips from OUR games on the list
+                    # parser_models reopens in Film Tagging. Corey: our tagged games are not set up again unless he asks -- the row
+                    # shows the count and the arrows, and reopens nothing.
+                    _nrt = len(_SB_RETAG)
+                    _tfl = _ktv_untag_flag(r["rows"], r["noun"])
+                    if r.get("no_reopen"):
+                        del _SB_RETAG[_nrt:]
+                    _h.append(f'<li><b>{_sb_esc(r["what"])}</b>{_tfl}'
                               f'<div class="mini">{_sb_esc(r["why"])} Could move: {_sb_esc(r["moves"])}.</div></li>')
                 _h.append("</ol>" + _tag_questions() + _tag_next_ours() + "</div>")
                 _tagnext_html = ["".join(_h)]
@@ -16422,6 +16429,8 @@ else:
             # list in the app's own data folder, never an analysis copy's, so nothing is reopened
             print(f"  Note: {len(_rtn)} saved clip(s) of this team are missing a tag (an analysis run reopens nothing in Film Tagging)"
                   if globals().get("ANALYSIS_MODE") else
+                  f"  Note: {len(_rtn)} saved clip(s) are missing a tag; nothing is reopened in Film Tagging (BRIEF_RETAG_AUTO = False)"
+                  if not globals().get("BRIEF_RETAG_AUTO", True) else
                   f"  !! Run parser_models: {len(_rtn)} saved clip(s) the brief flags as untagged ("
                   + ", ".join(f"{int(n)} {f}" for f, n in _rt["field"].value_counts().items())
                   + ") go back into Film Tagging ('fix saved plays') on its next run -- uww_brief_retag.csv", flush=True)

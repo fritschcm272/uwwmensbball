@@ -7180,3 +7180,10 @@ New `parser_lib/exec_summary.py` (`show_exec_summary`), last cell of both notebo
 roster card of the best player) and shows 3 offense keys, 3 defense keys, each with one number from its own bullets, and 3 tendencies,
 with a "Copy for email" button. Best player = top scorer a game in the rotation; `BEST_PLAYER` overrides. It changes no file. It reads
 87's markup (`lcards ktv-cards`, `lc-n`, `ktv-bul`, `ktv-why`, `p-hd-nm`, `kt-t`, `kt-todo`): change those and change it here too.
+
+CONFIRMED BUG (fixed the same night): the new WHAT TO TAG NEXT row "How we guard ball screens" put 121 saved clips from OUR games on
+`uww_brief_retag.csv`, which parser_models reopens in Film Tagging. The row no longer feeds that list (`no_reopen`), and the 121 rows were
+taken out of the file before any parser_models run read them. The 250 River Falls clips (the 12/6 rule) are still on it.
+
+CONFIRMED CHANGE (requested 2027-01-01: "No, do not add those River Falls clips."): `BRIEF_RETAG_AUTO = False` in parser_nb cell 2, so
+parser_models reopens nothing from `uww_brief_retag.csv`. The brief still lists the clips and says nothing is reopened. True = the 12/6 rule.
