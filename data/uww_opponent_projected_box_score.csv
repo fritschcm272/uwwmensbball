@@ -1,1 +1,12 @@
-name,jersey_number,role,position,MIN,projected_PTS,projected_REB,projected_AST,comp_used,comp_from_game,similarity_score,projection_basis
+opponent,game_date,name,jersey_number,role,position,MIN,projected_PTS,projected_REB,projected_AST,comp_used,comp_from_game,similarity_score,projection_basis
+UW-River Falls Falcons,"Sat, Jan 2",Reid Tengblad,#34,Starter,C,,26.8,3.0,1.0,Cam Lathos,St. Norbert Green Knights,8.63,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Jumarion Zelee,#1,Bench,G,,26.8,4.0,1.0,Kaleb Wilgenbusch,Coe Kohawks,9.33,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Reggie Postel,#14,Starter,G,,8.9,0.0,1.0,Jack Cherry,Elmhurst Bluejays,8.96,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Kyle Steinke,#21,Bench,F,,8.9,0.0,0.0,Jack Field,Ripon Red Hawks,9.23,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Owen Havlik,#3,Starter,G,,0.0,0.0,1.0,Cade Collins,Cal Lutheran Kingsmen,9.71,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Brody Variano,#0,Bench,,,0.0,1.0,0.0,Lucas Parker,Carroll (WI) Pioneers,0.5,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Jacob Hoefs,#5,Bench,,,0.0,1.0,0.0,Lucas Parker,Carroll (WI) Pioneers,0.5,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Arhan Bayramlar,#10,Starter,G,,,,,Ryan Cohen,Washington-St. Louis Bears,9.71,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Micah Thompson,#11,Starter,F,,,,,Micah Thompson,UW-River Falls Falcons,9.17,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Drew Tengblad,#30,Bench,F,,,,,Evan Clausen,UW-River Falls Falcons,9.0,No season stats recorded for this player yet -- insufficient data to project.
+UW-River Falls Falcons,"Sat, Jan 2",Daniel Cleary,#24,Bench,C,,,,,Oskar Kangas,UW-Oshkosh Titans,7.5,No season stats recorded for this player yet -- insufficient data to project.

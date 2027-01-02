@@ -1,20 +1,20 @@
 opponent,day,date,segment,minutes,detail,ties_to,schedule_is_sample,is_sample
 UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Warm-up / dynamic,10,,,True,True
 UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Individual,12,Catch-and-shoot and free-throw reps,"Player flags: Marino, Madson",True,True
-UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Defensive install,12,Stay attached to their cutters,Key 14,True,True
-UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Defensive install,12,Box out Thompson,Key 15,True,True
-UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Defensive install,12,"Switch or go under their handoffs -- but not for Drew Tengblad, Havlik or Bayramlar",Key 16,True,True
+UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Defensive install,12,Stay attached to their cutters,Key 16,True,True
+UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Defensive install,12,Box out Thompson,Key 17,True,True
+UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Defensive install,12,"Switch or go under their handoffs -- but not for Drew Tengblad, Havlik or Bayramlar",Key 18,True,True
 UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Scout team,15,"Scout team runs Motion, DHO, Snap",Opponent sets,True,True
 UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Defensive emphasis,10,"Reps in press -- they scored 0.73 PPP against it on 13 Poss, their lowest",What to play them in,True,True
 UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Press reps,8,Press reps -- pressure moved their turnover rate +5.8 points (17% to 23%) over 13 pressed possessions,Pressure response,True,True
-UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Offensive emphasis,10,Defensive pressure and communication,Key 1,True,True
-UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Offensive emphasis,10,Opponent strength: Very good defensive rebounding team,Key 2,True,True
+UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Offensive emphasis,10,Ball Movement and Attacking Closeouts,Key 1,True,True
+UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Offensive emphasis,10,Opponent strength: Pack the paint and make it difficult,Key 2,True,True
 UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Special situations,8,"Defend BLOB, BLOB Box Motion, SLOB",Opponent sets,True,True
 UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Late game,8,"Foul-list reps -- foul: Cleary, Drew Tengblad, Hoefs",Late-game foul list,True,True
-UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- counter with Madson, Robinson, McEwen, Rogers, Teague-Johnson",Key 30,True,True
+UW-River Falls Falcons,Practice 1,"Thu, Dec 31",Live 5-on-5,15,"Scout team in their personnel; stop on key violations -- counter with Madson, Robinson, McEwen, Rogers, Teague-Johnson",Key 31,True,True
 UW-River Falls Falcons,Practice 2 (light),"Fri, Jan 1",Warm-up / dynamic,10,,,True,True
-UW-River Falls Falcons,Practice 2 (light),"Fri, Jan 1",Defensive walkthrough,10,Stay attached to their cutters,Key 14,True,True
+UW-River Falls Falcons,Practice 2 (light),"Fri, Jan 1",Defensive walkthrough,10,Stay attached to their cutters,Key 16,True,True
 UW-River Falls Falcons,Practice 2 (light),"Fri, Jan 1",Scout team,15,"Scout team runs Motion, DHO, Snap",Opponent sets,True,True
-UW-River Falls Falcons,Practice 2 (light),"Fri, Jan 1",Offensive emphasis,10,Defensive pressure and communication,Key 1,True,True
+UW-River Falls Falcons,Practice 2 (light),"Fri, Jan 1",Offensive emphasis,10,Ball Movement and Attacking Closeouts,Key 1,True,True
 UW-River Falls Falcons,Practice 2 (light),"Fri, Jan 1",Special situations,8,"Defend BLOB, BLOB Box Motion, SLOB",Opponent sets,True,True
 UW-River Falls Falcons,Game day,"Sat, Jan 2",Shootaround,45,"Walk their sets, matchups and the foul list; 50 game-speed shots each",Matchups,True,True
